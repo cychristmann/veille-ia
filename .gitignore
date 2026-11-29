@@ -35,3 +35,6 @@ consommation-locale/
 # Exports de goûts déposés depuis l'app (gouts.py) : restent sur le PC (dépôt public).
 # Seul le profil résumé, preferences/profil.json, est publié.
 preferences/mes-gouts-*.json
+
+# Prototype galaxie : données régénérables (donnees_galaxie.py)
+prototypes/galaxie/galaxie.json

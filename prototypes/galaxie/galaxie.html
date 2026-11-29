@@ -1,0 +1,515 @@
+<title>Galaxie de la veille</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Vue de nuit, choisie pour un seul thème : un ciel où chaque section a sa couleur d'étoiles.
+     Plein écran : la galaxie au fond, les commandes flottent par-dessus. */
+  :root {
+    color-scheme: dark;
+    --ciel: #070b18;
+    --ciel-2: #0e1530;
+    --voile: rgba(10, 15, 34, 0.84);
+    --trait: rgba(150, 170, 230, 0.2);
+    --texte: #e8ecfb;
+    --texte-2: #a9b3d6;
+    --texte-3: #7884ad;
+    --pilote: #f5ad2c;
+    --titre: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+    --corps: "Inter", "Segoe UI", system-ui, sans-serif;
+  }
+  html, body { height: 100%; }
+  body { background: radial-gradient(ellipse at 50% 40%, var(--ciel-2), var(--ciel) 70%); color: var(--texte);
+         font-family: var(--corps); overflow: hidden; }
+  #scene { position: fixed; inset: 0; }
+
+  .haut { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; right: 0; z-index: 5; pointer-events: none;
+          display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-start; justify-content: space-between;
+          padding-block: 14px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .haut > * { pointer-events: auto; }
+  .marque { min-width: 0; }
+  .marque h1 { margin: 0; font: 600 1.35rem/1.15 var(--titre); letter-spacing: .01em; text-wrap: balance; }
+  .marque p { margin: 4px 0 0; color: var(--texte-2); font-size: .82rem; }
+  .recherche input { width: min(220px, 52vw); min-height: 40px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--trait);
+                     background: var(--voile); color: var(--texte); font: inherit; font-size: .9rem; }
+  .recherche input::placeholder { color: var(--texte-3); }
+  input:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--pilote); outline-offset: 2px; }
+
+  .legende { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .legende button, .legende span { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 4px 10px; border-radius: 999px;
+                    border: 1px solid var(--trait); background: var(--voile); color: var(--texte-2); font: inherit; font-size: .78rem; }
+  .legende button { cursor: pointer; }
+  .legende button[aria-pressed="false"] { opacity: .45; }
+  .legende i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c); }
+
+  .bas { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; padding-top: 18px;
+         padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+         padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+         background: linear-gradient(to top, rgba(7, 11, 24, .94) 60%, rgba(7, 11, 24, 0)); }
+  .plage { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; max-width: 900px; margin: 0 auto; }
+  .lecture { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--trait); background: var(--voile);
+             color: var(--texte); font-size: 1rem; cursor: pointer; }
+  /* Réglette à deux curseurs : deux glissières superposées, seuls leurs boutons captent le doigt. */
+  .curseurs { flex: 1 1 320px; min-width: 0; max-width: 520px; }
+  .bornes { position: relative; height: 18px; font-size: .8rem; font-weight: 600; color: var(--texte); font-variant-numeric: tabular-nums; }
+  .bornes span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+  .glissiere { position: relative; height: 36px; }
+  .glissiere .rail, .glissiere .choix { position: absolute; top: 50%; height: 6px; margin-top: -3px; border-radius: 3px; }
+  .glissiere .rail { left: 0; right: 0; background: var(--trait); }
+  .glissiere .choix { background: var(--pilote); }
+  .glissiere input[type=range] { position: absolute; inset: 0; width: 100%; height: 36px; margin: 0; background: none;
+                                 -webkit-appearance: none; appearance: none; pointer-events: none; }
+  .glissiere input[type=range]::-webkit-slider-runnable-track { background: none; height: 36px; }
+  .glissiere input[type=range]::-moz-range-track { background: none; height: 36px; }
+  .glissiere input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; pointer-events: auto; cursor: grab;
+                                                       width: 24px; height: 24px; margin-top: 6px; border-radius: 50%;
+                                                       background: var(--texte); border: 3px solid var(--pilote); box-shadow: 0 0 10px rgba(245, 173, 44, .5); }
+  .glissiere input[type=range]::-moz-range-thumb { pointer-events: auto; cursor: grab; width: 18px; height: 18px; border-radius: 50%;
+                                                   background: var(--texte); border: 3px solid var(--pilote); box-shadow: 0 0 10px rgba(245, 173, 44, .5); }
+  .glissiere input[type=range]:focus-visible { outline: none; }
+  .glissiere input[type=range]:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--texte); outline-offset: 2px; }
+  .glissiere input[type=range]:focus-visible::-moz-range-thumb { outline: 2px solid var(--texte); outline-offset: 2px; }
+  .raccourcis { display: flex; gap: 6px; }
+  .raccourcis button { min-height: 34px; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--trait); background: none;
+                       color: var(--texte-2); font: inherit; font-size: .8rem; cursor: pointer; }
+  .raccourcis button[aria-pressed="true"] { color: var(--ciel); background: var(--pilote); border-color: var(--pilote); font-weight: 600; }
+  .etat-plage { width: 100%; text-align: center; font-size: .8rem; color: var(--texte-2); font-variant-numeric: tabular-nums; min-height: 1.2em; }
+  .etat-plage strong { color: var(--texte); font-weight: 600; }
+
+  .etiquettes { position: fixed; inset: 0; pointer-events: none; z-index: 2; overflow: hidden; }
+  .etiquettes span { position: absolute; transform: translate(-50%, -105%); white-space: nowrap; font: 500 .74rem/1 var(--corps);
+                     color: var(--texte); text-shadow: 0 0 6px var(--ciel), 0 0 2px var(--ciel); opacity: .9; }
+  .etiquettes span.forte { font-size: .86rem; font-weight: 600; }
+
+  .fiche { position: fixed; z-index: 6; right: max(16px, env(safe-area-inset-right, 0px)); top: calc(env(safe-area-inset-top, 0px) + 120px);
+           width: min(360px, calc(100vw - 32px)); max-height: calc(100% - 270px); overflow-y: auto;
+           background: var(--voile); backdrop-filter: blur(10px); border: 1px solid var(--trait); border-radius: 16px; padding: 16px; }
+  .fiche header { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+  .fiche h2 { margin: 0; font: 600 1.25rem/1.2 var(--titre); overflow-wrap: anywhere; }
+  .fiche .fermer { flex: none; width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--trait); background: none; color: var(--texte-2); cursor: pointer; font-size: 1rem; }
+  .fiche .sous { margin: 4px 0 0; color: var(--texte-2); font-size: .82rem; }
+  .fiche h3 { margin: 16px 0 6px; font: 600 .72rem/1 var(--corps); text-transform: uppercase; letter-spacing: .08em; color: var(--texte-3); }
+  .badge { display: block; margin: 10px 0 0; padding: 8px 10px; border-radius: 10px; border: 1px solid rgba(245, 173, 44, .35);
+           background: rgba(245, 173, 44, .1); color: var(--texte); font-size: .82rem; line-height: 1.45; }
+  .badge b { color: var(--pilote); font-weight: 600; }
+  .courbe { width: 100%; height: 64px; display: block; }
+  .courbe-legende { display: flex; justify-content: space-between; font-size: .72rem; color: var(--texte-3); font-variant-numeric: tabular-nums; }
+  .repartition { display: flex; height: 8px; border-radius: 4px; overflow: hidden; background: var(--trait); }
+  .repartition span { background: var(--c); }
+  .repartition-legende { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; font-size: .76rem; color: var(--texte-2); }
+  .fiche ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+  .fiche li a, .fiche li span.t { color: var(--texte); text-decoration: none; font-size: .86rem; line-height: 1.4; overflow-wrap: anywhere; }
+  .fiche li a:hover { text-decoration: underline; }
+  .fiche li small { display: block; margin-top: 2px; color: var(--texte-3); font-size: .74rem; }
+  .fiche .vide { color: var(--texte-3); font-size: .84rem; margin: 0; }
+  .voisins { display: flex; flex-wrap: wrap; gap: 6px; }
+  .voisins button { padding: 4px 9px; border-radius: 999px; border: 1px solid var(--trait); background: none; color: var(--texte-2); font: inherit; font-size: .76rem; cursor: pointer; }
+
+  .message { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; padding: 24px; color: var(--texte-2); z-index: 1; }
+  .aide { position: fixed; z-index: 4; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(118px + env(safe-area-inset-bottom, 0px));
+          font-size: .74rem; color: var(--texte-3); max-width: 280px; }
+
+  @media (max-width: 640px) {
+    .fiche { top: auto; bottom: calc(150px + env(safe-area-inset-bottom, 0px)); max-height: 46%; }
+    .aide { display: none; }
+    .marque h1 { font-size: 1.15rem; }
+  }
+</style>
+
+<div id="scene" aria-label="Galaxie des entités de la veille : chaque étoile est un acteur ou un produit de l'IA"></div>
+<div class="etiquettes" id="etiquettes" aria-hidden="true"></div>
+<p class="message" id="message">Chargement de la galaxie…</p>
+
+<div class="haut">
+  <div class="marque">
+    <h1>Galaxie de la veille</h1>
+    <p id="resume">—</p>
+    <div class="legende" id="legende" role="group" aria-label="Sections affichées"></div>
+  </div>
+  <form class="recherche" id="form-recherche" role="search">
+    <input id="cherche" list="liste-entites" placeholder="Trouver : Nvidia, Claude…" autocomplete="off" aria-label="Trouver une entité">
+    <datalist id="liste-entites"></datalist>
+  </form>
+</div>
+
+<p class="aide">Glisse pour tourner, molette ou pincement pour zoomer, touche une étoile pour sa fiche.</p>
+
+<aside class="fiche" id="fiche" hidden aria-live="polite"></aside>
+
+<div class="bas">
+  <div class="plage">
+    <button type="button" class="lecture" id="lecture" aria-label="Faire défiler les jours de la plage">▶</button>
+    <div class="curseurs">
+      <div class="bornes" aria-hidden="true"><span id="libelle-debut"></span><span id="libelle-fin"></span></div>
+      <div class="glissiere" id="glissiere">
+        <div class="rail"></div>
+        <div class="choix" id="choix"></div>
+        <input type="range" id="debut" min="0" max="1" step="1" value="0" aria-label="Premier jour de la période">
+        <input type="range" id="fin" min="0" max="1" step="1" value="1" aria-label="Dernier jour de la période">
+      </div>
+    </div>
+    <div class="raccourcis" id="raccourcis" role="group" aria-label="Plages toutes prêtes">
+      <button type="button" data-jours="7">7 jours</button>
+      <button type="button" data-jours="14">14 jours</button>
+      <button type="button" data-jours="0">Tout</button>
+    </div>
+    <p class="etat-plage" id="etat-plage" aria-live="polite"></p>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1.73.4/dist/3d-force-graph.min.js"></script>
+<script>
+const SECTIONS = {
+  fr: { nom: "France", couleur: "#7b93ff" },
+  us: { nom: "États-Unis", couleur: "#3fc8e4" },
+  cn: { nom: "Chine", couleur: "#f2687f" },
+  dev: { nom: "Outils & code", couleur: "#5ad69e" },
+};
+const PILOTE = "#f5ad2c";
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, texte) => { const e = document.createElement(tag); if (cls) e.className = cls; if (texte != null) e.textContent = texte; return e; };
+const jm = (d) => `${d.slice(8, 10)}/${d.slice(5, 7)}`;
+const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+let D, A, graphe, choisi = null, maxRef = 1, maxLien = 1;
+let debut = 0, fin = 0, jourJoue = null;  // indices dans D.jours
+const actives = new Set(Object.keys(SECTIONS));
+
+// --- Mesures sur la plage choisie ----------------------------------------------------
+const dansPlage = (j) => jourJoue == null ? j >= debut && j <= fin : j === jourJoue;
+function valeur(n) {
+  if (jourJoue != null) return n.jours[jourJoue];
+  let s = 0; for (let j = debut; j <= fin; j++) s += n.jours[j]; return s;
+}
+const visible = (n) => actives.has(n.section);
+const allumee = (n) => visible(n) && valeur(n) > 0;
+
+function couleur(n) {
+  if (!visible(n)) return "rgba(0,0,0,0)";
+  if (valeur(n) === 0) return "#232b47";
+  if (choisi && n !== choisi && !choisi.voisins.has(n.id)) return "#2f3858";
+  return n.pilote ? PILOTE : SECTIONS[n.section].couleur;
+}
+let maxJour = 1;
+function taille(n) {
+  const r = Math.min(1, valeur(n) / (jourJoue != null ? maxJour : maxRef));
+  return 0.5 + 30 * r * r + 7 * Math.sqrt(r);
+}
+
+// Test de la 3D : le contexte ouvert pour le test est rendu aussitôt (le navigateur n'en
+// accorde qu'un nombre limité ; sans cela, chaque mise à jour de la page en gardait un).
+function webglDisponible() {
+  try {
+    const c = document.createElement("canvas");
+    const gl = c.getContext("webgl2") || c.getContext("webgl");
+    if (!gl) return false;
+    gl.getExtension("WEBGL_lose_context")?.loseContext();
+    return true;
+  } catch { return false; }
+}
+const MESSAGE_3D = "La 3D n'a pas pu démarrer. Ferme cet onglet puis rouvre la galaxie : le navigateur libérera la mémoire graphique.";
+
+async function demarrer() {
+  if (typeof ForceGraph3D !== "function") { $("message").textContent = "La bibliothèque 3D n'a pas pu se charger. Vérifie ta connexion puis recharge la page."; return; }
+  if (!webglDisponible()) { $("message").textContent = MESSAGE_3D; return; }
+  try { D = await (await fetch("galaxie.json")).json(); }
+  catch { $("message").textContent = "Les données de la galaxie sont introuvables."; return; }
+  A = D.articles;  // [titre, média, lien, n° du jour, note, section]
+
+  const parId = new Map();
+  for (const n of D.noeuds) {
+    n.jours = new Array(D.jours.length).fill(0);
+    const sec = {};
+    for (const k of n.a) { n.jours[A[k][3]] += 1; sec[A[k][5]] = (sec[A[k][5]] || 0) + 1; }
+    n.section = Object.entries(sec).sort((x, y) => y[1] - x[1])[0][0];  // couleur fixe : section principale
+    n.pilote = !!(n.pari || n.rubrique);
+    n.voisins = new Set();
+    parId.set(n.id, n);
+  }
+  for (const l of D.liens) { parId.get(l.source).voisins.add(l.target); parId.get(l.target).voisins.add(l.source); }
+  maxLien = Math.max(...D.liens.map((l) => l.n));
+
+  for (const [code, s] of Object.entries(SECTIONS)) {
+    const b = el("button");
+    b.type = "button"; b.dataset.code = code; b.setAttribute("aria-pressed", "true"); b.style.setProperty("--c", s.couleur);
+    b.append(el("i"), document.createTextNode(s.nom));
+    b.addEventListener("click", () => {
+      if (actives.has(code)) actives.delete(code); else actives.add(code);
+      b.setAttribute("aria-pressed", String(actives.has(code)));
+      rafraichir();
+    });
+    $("legende").append(b);
+  }
+  const pil = el("span"); pil.style.setProperty("--c", PILOTE);
+  pil.append(el("i"), document.createTextNode("Pari ou rubrique du pilote"));
+  $("legende").append(pil);
+  for (const n of D.noeuds) { const o = el("option"); o.value = n.id; $("liste-entites").append(o); }
+
+  for (const id of ["debut", "fin"]) { $(id).min = "0"; $(id).max = String(D.jours.length - 1); }
+  try {
+    creerGraphe();
+  } catch (erreur) {
+    graphe = null;
+    $("message").textContent = MESSAGE_3D;
+    console.error(erreur);
+    return;
+  }
+  $("message").hidden = true;
+  raccourci(14);
+  requestAnimationFrame(boucleEtiquettes);
+}
+
+function creerGraphe() {
+  graphe = ForceGraph3D({ controlType: "orbit" })($("scene"))
+    .backgroundColor("rgba(0,0,0,0)")
+    .showNavInfo(false)
+    .graphData({ nodes: D.noeuds, links: D.liens })
+    .nodeId("id")
+    .nodeRelSize(3.2)
+    .nodeVal(taille)
+    .nodeColor(couleur)
+    .nodeOpacity(0.92)
+    .nodeResolution(14)
+    .nodeLabel((n) => `${n.id} · ${valeur(n)} article${valeur(n) >= 2 ? "s" : ""}`)
+    .nodeVisibility(visible)
+    .linkVisibility((l) => allumee(l.source) && allumee(l.target))
+    .linkColor((l) => choisi && (l.source === choisi || l.target === choisi) ? "#f5d38a" : "#8fa3e6")
+    .linkOpacity(0.4)
+    .linkWidth((l) => choisi && (l.source === choisi || l.target === choisi) ? 1.4 : 0.35 + 1.4 * (l.n / maxLien))
+    .onNodeClick(choisir)
+    .onBackgroundClick(() => choisir(null))
+    .warmupTicks(80)
+    .cooldownTicks(200);
+  graphe.d3Force("charge").strength(-55);
+  // Légère attraction vers le centre : sans elle, les entités sans lien partaient très loin.
+  graphe.d3Force("gravite", (alpha) => {
+    for (const n of D.noeuds) { n.vx -= n.x * 0.07 * alpha; n.vy -= n.y * 0.07 * alpha; n.vz -= n.z * 0.07 * alpha; }
+  });
+  graphe.cameraPosition({ z: innerWidth < 640 ? 520 : 400 });
+
+  const controles = graphe.controls();
+  if (controles && !reduit) { controles.autoRotate = true; controles.autoRotateSpeed = 0.35; }
+  $("scene").addEventListener("pointerdown", () => { if (controles) controles.autoRotate = false; }, { passive: true });
+  window.addEventListener("resize", () => graphe && graphe.width(innerWidth).height(innerHeight));
+  // Avant une mise à jour ou un départ de la page : rendre la mémoire graphique.
+  window.addEventListener("pagehide", () => { try { graphe?._destructor?.(); graphe?.renderer?.().dispose(); } catch {} });
+}
+
+// --- Plage de dates ----------------------------------------------------------------------
+const dateLongue = (i) => new Date(D.jours[i] + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+function majCurseurs() {
+  $("debut").value = String(debut); $("fin").value = String(fin);
+  const dernier = D.jours.length - 1 || 1;
+  $("choix").style.left = `calc(12px + (100% - 24px) * ${debut / dernier})`;
+  $("choix").style.right = `calc(12px + (100% - 24px) * ${1 - fin / dernier})`;
+  // Chaque date au-dessus de son curseur ; une seule étiquette quand ils sont proches.
+  const proches = (fin - debut) / dernier < 0.22;
+  $("libelle-debut").textContent = proches ? (debut === fin ? dateLongue(debut) : `${dateLongue(debut)} → ${dateLongue(fin)}`) : dateLongue(debut);
+  $("libelle-debut").style.left = `calc(12px + (100% - 24px) * ${proches ? (debut + fin) / 2 / dernier : debut / dernier})`;
+  $("libelle-fin").hidden = proches;
+  $("libelle-fin").textContent = dateLongue(fin);
+  $("libelle-fin").style.left = `calc(12px + (100% - 24px) * ${fin / dernier})`;
+  $("debut").setAttribute("aria-valuetext", D.jours[debut]); $("fin").setAttribute("aria-valuetext", D.jours[fin]);
+  // Curseurs collés tout à droite : celui du début doit rester attrapable.
+  $("debut").style.zIndex = debut >= D.jours.length - 2 ? "3" : "1";
+}
+function appliquerPlage(i, j, raccourciActif) {
+  arreterLecture();
+  debut = Math.min(i, j); fin = Math.max(i, j);
+  majCurseurs();
+  for (const b of $("raccourcis").children) b.setAttribute("aria-pressed", String(b.dataset.jours === String(raccourciActif)));
+  majPlage();
+}
+function raccourci(nb) {
+  const j = D.jours.length - 1;
+  appliquerPlage(nb ? Math.max(0, j - nb + 1) : 0, j, nb);
+}
+function majPlage() {
+  // L'échelle des tailles suit la plage : une semaine calme n'a pas que des poussières.
+  maxRef = Math.max(1, ...D.noeuds.map(valeurPlage));
+  const nbArticles = A.reduce((s, a) => s + (a[3] >= debut && a[3] <= fin ? 1 : 0), 0);
+  const actifs = D.noeuds.filter((n) => valeurPlage(n) > 0).length;
+  $("resume").textContent = `${actifs} acteurs et produits de l'IA, cités dans ${nbArticles.toLocaleString("fr-FR")} articles`;
+  etatPlage();
+  rafraichir();
+  if (choisi) remplirFiche(choisi);
+}
+function valeurPlage(n) { let s = 0; for (let j = debut; j <= fin; j++) s += n.jours[j]; return s; }
+function etatPlage() {
+  const zone = $("etat-plage");
+  const nbJours = fin - debut + 1;
+  if (jourJoue != null) {
+    const d = new Date(D.jours[jourJoue] + "T12:00:00");
+    const top = D.noeuds.filter(visible).sort((a, b) => b.jours[jourJoue] - a.jours[jourJoue])[0];
+    zone.replaceChildren(el("strong", "", d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })),
+      document.createTextNode(top && top.jours[jourJoue] ? ` · en tête : ${top.id}` : ""));
+  } else {
+    zone.replaceChildren(el("strong", "", `${nbJours} jour${nbJours > 1 ? "s" : ""} de veille`),
+      document.createTextNode(` · du ${jm(D.jours[debut])} au ${jm(D.jours[fin])}`));
+  }
+}
+// Les curseurs ne se croisent pas : le début reste avant (ou sur) la fin.
+let attente = null;
+function glisser(qui) {
+  let i = Number($("debut").value), j = Number($("fin").value);
+  if (i > j) { if (qui === "debut") i = j; else j = i; }
+  if (attente) cancelAnimationFrame(attente);
+  attente = requestAnimationFrame(() => { attente = null; appliquerPlage(i, j, null); });
+  debut = i; fin = j; majCurseurs();
+}
+$("debut").addEventListener("input", () => glisser("debut"));
+$("fin").addEventListener("input", () => glisser("fin"));
+for (const b of $("raccourcis").children) b.addEventListener("click", () => raccourci(Number(b.dataset.jours)));
+
+// --- Lecture jour par jour dans la plage ----------------------------------------------
+let minuteur = null;
+function arreterLecture() {
+  if (minuteur) clearInterval(minuteur);
+  minuteur = null;
+  if (jourJoue != null) { jourJoue = null; }
+  $("lecture").textContent = "▶"; $("lecture").setAttribute("aria-label", "Faire défiler les jours de la plage");
+}
+$("lecture").addEventListener("click", () => {
+  if (minuteur) { arreterLecture(); etatPlage(); rafraichir(); if (choisi) remplirFiche(choisi); return; }
+  $("lecture").textContent = "❚❚"; $("lecture").setAttribute("aria-label", "Arrêter le défilement");
+  let j = debut;
+  const pas = () => {
+    if (j > fin) { arreterLecture(); etatPlage(); rafraichir(); if (choisi) remplirFiche(choisi); return; }
+    jourJoue = j; maxJour = Math.max(1, ...D.noeuds.map((n) => n.jours[j]));
+    etatPlage(); rafraichir(); if (choisi) remplirFiche(choisi);
+    j += 1;
+  };
+  pas();
+  minuteur = setInterval(pas, 1100);
+});
+
+// --- Rendu ----------------------------------------------------------------------------------
+function rafraichir() {
+  if (!graphe) return;
+  graphe.nodeVal(graphe.nodeVal()).nodeColor(graphe.nodeColor())
+    .nodeVisibility(graphe.nodeVisibility()).linkVisibility(graphe.linkVisibility())
+    .linkColor(graphe.linkColor()).linkWidth(graphe.linkWidth());
+}
+
+// Noms des plus grandes étoiles, projetés de la 3D vers l'écran à chaque image.
+function boucleEtiquettes() {
+  const zone = $("etiquettes");
+  if (graphe) {
+    const candidats = D.noeuds.filter((n) => allumee(n) && n.x != null)
+      .sort((a, b) => valeur(b) - valeur(a)).slice(0, innerWidth < 640 ? 10 : 18);
+    if (choisi && !candidats.includes(choisi)) candidats.push(choisi);
+    while (zone.children.length < candidats.length) zone.append(el("span"));
+    [...zone.children].forEach((s, i) => {
+      const n = candidats[i];
+      if (!n) { s.hidden = true; return; }
+      // Au-dessus de la sphère : rayon = taille relative × racine cubique du volume (3d-force-graph).
+      const p = graphe.graph2ScreenCoords(n.x, n.y + 3.2 * Math.cbrt(taille(n)) * 1.15, n.z);
+      s.hidden = p.x < -50 || p.y < -20 || p.x > innerWidth + 50 || p.y > innerHeight + 20;
+      s.style.left = `${p.x}px`; s.style.top = `${p.y}px`;
+      s.textContent = n.id;
+      s.className = i < 5 || n === choisi ? "forte" : "";
+      s.style.color = n === choisi ? PILOTE : "";
+    });
+  }
+  requestAnimationFrame(boucleEtiquettes);
+}
+
+function choisir(n) {
+  choisi = n;
+  rafraichir();
+  if (!n) { $("fiche").hidden = true; return; }
+  const controles = graphe.controls(); if (controles) controles.autoRotate = false;
+  const d = Math.hypot(n.x, n.y, n.z) || 1, recul = 1 + 140 / d;
+  graphe.cameraPosition({ x: n.x * recul, y: n.y * recul, z: n.z * recul }, n, reduit ? 0 : 1200);
+  remplirFiche(n);
+}
+
+function remplirFiche(n) {
+  const fiche = $("fiche");
+  fiche.replaceChildren();
+  const articles = n.a.filter((k) => dansPlage(A[k][3]));
+  const periode = jourJoue != null ? `le ${jm(D.jours[jourJoue])}` : `du ${jm(D.jours[debut])} au ${jm(D.jours[fin])}`;
+  const tete = el("header"), titres = el("div");
+  titres.append(el("h2", "", n.id), el("p", "sous", `${articles.length} article${articles.length > 1 ? "s" : ""} ${periode} · surtout ${SECTIONS[n.section].nom}`));
+  const fermer = el("button", "fermer", "✕"); fermer.type = "button"; fermer.setAttribute("aria-label", "Fermer la fiche");
+  fermer.addEventListener("click", () => choisir(null));
+  tete.append(titres, fermer);
+  fiche.append(tete);
+  if (n.rubrique) { const b = el("p", "badge"); b.append(el("b", "", "Pilote · "), document.createTextNode(n.rubrique)); fiche.append(b); }
+  if (n.pari) { const b = el("p", "badge"); b.append(el("b", "", "Pari en cours · "), document.createTextNode(n.pari)); fiche.append(b); }
+
+  fiche.append(el("h3", "", "Articles par jour"), courbe(n));
+  const leg = el("div", "courbe-legende");
+  const serie = n.jours.slice(debut, fin + 1);
+  leg.append(el("span", "", jm(D.jours[debut])), el("span", "", `pic : ${Math.max(...serie)}`), el("span", "", jm(D.jours[fin])));
+  fiche.append(leg);
+
+  if (!articles.length) { fiche.append(el("h3", "", "Articles"), el("p", "vide", "Aucun article sur cette période.")); fiche.hidden = false; return; }
+
+  fiche.append(el("h3", "", "Où on en parle"));
+  const barre = el("div", "repartition"), legR = el("div", "repartition-legende");
+  for (const [code, s] of Object.entries(SECTIONS)) {
+    const v = articles.filter((k) => A[k][5] === code).length; if (!v) continue;
+    const span = el("span"); span.style.setProperty("--c", s.couleur); span.style.flex = String(v); barre.append(span);
+    legR.append(el("span", "", `${s.nom} ${v}`));
+  }
+  fiche.append(barre, legR);
+
+  fiche.append(el("h3", "", "Articles marquants"));
+  const ol = el("ol");
+  const tops = [...articles].sort((x, y) => (A[y][4] || 0) - (A[x][4] || 0) || A[y][3] - A[x][3]).slice(0, 5);
+  for (const k of tops) {
+    const [t, s, l, j, note] = A[k];
+    const li = el("li"), sur = /^https?:\/\//.test(l);
+    const lien = el(sur ? "a" : "span", sur ? "" : "t", t);
+    if (sur) { lien.href = l; lien.target = "_blank"; lien.rel = "noopener noreferrer"; }
+    li.append(lien, el("small", "", `${s} · ${jm(D.jours[j])}${Number.isInteger(note) ? ` · ${note}/10` : ""}`));
+    ol.append(li);
+  }
+  fiche.append(ol);
+
+  const voisins = [...n.voisins].map((id) => D.noeuds.find((x) => x.id === id)).filter(allumee)
+    .sort((a, b) => valeur(b) - valeur(a)).slice(0, 10);
+  if (voisins.length) {
+    fiche.append(el("h3", "", "Cité avec"));
+    const v = el("div", "voisins");
+    for (const x of voisins) { const b = el("button", "", x.id); b.type = "button"; b.addEventListener("click", () => choisir(x)); v.append(b); }
+    fiche.append(v);
+  }
+  fiche.hidden = false;
+}
+
+function courbe(n) {
+  const ns = "http://www.w3.org/2000/svg", serie = n.jours.slice(debut, fin + 1);
+  const L = 280, H = 64, max = Math.max(1, ...serie), w = L / serie.length;
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", `0 0 ${L} ${H}`); svg.setAttribute("class", "courbe"); svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", `Articles par jour du ${jm(D.jours[debut])} au ${jm(D.jours[fin])} : ${serie.join(", ")}`);
+  serie.forEach((v, i) => {
+    const r = document.createElementNS(ns, "rect"), h = Math.max(1.5, (v / max) * (H - 6));
+    r.setAttribute("x", String(i * w + Math.min(1.5, w * 0.15))); r.setAttribute("width", String(Math.max(1, w - Math.min(3, w * 0.3))));
+    r.setAttribute("y", String(H - h)); r.setAttribute("height", String(h)); r.setAttribute("rx", "2");
+    r.setAttribute("fill", debut + i === jourJoue ? PILOTE : SECTIONS[n.section].couleur);
+    r.setAttribute("opacity", v ? "0.9" : "0.25");
+    svg.append(r);
+  });
+  return svg;
+}
+
+$("form-recherche").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const q = $("cherche").value.trim().toLowerCase();
+  if (!q || !D) return;
+  const n = D.noeuds.find((x) => x.id.toLowerCase() === q) || D.noeuds.find((x) => x.id.toLowerCase().includes(q));
+  if (!n) return;
+  if (!actives.has(n.section)) {
+    actives.add(n.section);
+    for (const b of $("legende").querySelectorAll("button")) b.setAttribute("aria-pressed", String(actives.has(b.dataset.code)));
+  }
+  choisir(n); $("cherche").blur();
+});
+$("cherche").addEventListener("change", () => $("form-recherche").requestSubmit());
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") choisir(null); });
+
+demarrer();
+</script>
