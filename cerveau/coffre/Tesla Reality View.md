@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "China"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Alibaba
 ---
 
 # Tesla Reality View
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

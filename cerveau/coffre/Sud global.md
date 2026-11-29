@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "Veille France 2026-11-12 : Marchés financiers et investissements IA"
+community: "Veille France 2026-11-22 : Marchés et finance"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-11-12__Marchés_financiers_et_investissements_IA
+  - community/Veille_France_2026-11-22__Marchés_et_finance
 ---
 
 # Sud global
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Appel à l’action de Bridgetown]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-12__Marchés_financiers_et_investissements_IA
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-22__Marchés_et_finance

@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Veille France 2026-11-27 : Finance et économie
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Banque d'Angleterre]] - concept - veilles/veille-ia-fr-2026-11-27-t2.md
-- [[Veille France 2026-11-27  Finance et économie]] - document - veilles/veille-ia-fr-2026-11-27-t2.md
+- [[AI Market Trends]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[Apollo Go (萝卜快跑)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Baidu]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[ChangXin Memory Technologies (长鑫科技)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[MEOMURU]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
+- [[Suno]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
+- [[University of Science and Technology of China (中国科大)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - document - veilles/veille-ia-cn-2026-11-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 2 edges to [[_COMMUNITY_Meta_1]]
+- 2 edges to [[_COMMUNITY_AI Act_2]]
+- 1 edge to [[_COMMUNITY_ABB]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28]]
+- 1 edge to [[_COMMUNITY_Libertify_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-27  Finance et économie]] - degree 3, connects to 2 communities
+- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - degree 7, connects to 3 communities
+- [[AI Market Trends]] - degree 6, connects to 3 communities
+- [[Suno]] - degree 5, connects to 2 communities
+- [[Baidu]] - degree 5, connects to 2 communities

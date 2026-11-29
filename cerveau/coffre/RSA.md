@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "concept"
-community: "Claude"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Claude
+  - community/Hypothèse_de_Riemann
 ---
 
 # RSA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hypothèse de Riemann]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Claude
+#graphify/concept #graphify/INFERRED #community/Hypothèse_de_Riemann

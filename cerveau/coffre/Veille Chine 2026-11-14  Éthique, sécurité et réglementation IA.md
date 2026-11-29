@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique"
+community: "AI Ethics, Security and Regulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
+  - community/AI_Ethics_Security_and_Regulation
 ---
 
 # Veille Chine 2026-11-14 : Éthique, sécurité et réglementation IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics, Security and Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
+#graphify/document #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation

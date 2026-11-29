@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t2.md"
 type: "document"
-community: "Apple"
+community: "Veille Chine 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_Chine_2026-11-17
 ---
 
 # Veille Outils & code 2026-11-22
@@ -37,4 +37,4 @@ tags:
 - [[WaitFeed]] - `references` [EXTRACTED]
 - [[gitroots]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17

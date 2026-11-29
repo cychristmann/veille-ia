@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Trust3 AI"
+community: "Verda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Verda
 ---
 
 # DATAW.AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[RWIP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trust3_AI
+#graphify/concept #graphify/EXTRACTED #community/Verda

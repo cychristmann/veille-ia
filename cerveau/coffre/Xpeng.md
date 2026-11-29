@@ -16,7 +16,6 @@ tags:
 - [[Feuilleton  Xpeng ouvre l’écosystème IA physique]] - `references` [EXTRACTED]
 - [[Physical AI Ecosystem]] - `references` [EXTRACTED]
 - [[Tesla]] - `conceptually_related_to` [EXTRACTED]
-- [[Turing]] - `references` [EXTRACTED]
 - [[Turing AI Co-driving]] - `references` [EXTRACTED]
 - [[Turing Architecture]] - `references` [EXTRACTED]
 - [[VLA]] - `references` [EXTRACTED]

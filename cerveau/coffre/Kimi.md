@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
 type: "concept"
-community: "Tencent"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Elon_Musk
 ---
 
 # Kimi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Doubao]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

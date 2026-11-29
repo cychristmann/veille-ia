@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Wuhan University of Science and Technology"
+community: "Claude Sheets"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Claude_Sheets
 ---
 
 # Nanjing University of Aeronautics and Astronautics
 
-#graphify/code #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/code #graphify/EXTRACTED #community/Claude_Sheets

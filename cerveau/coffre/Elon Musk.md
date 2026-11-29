@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
 type: "concept"
-community: "Elon Musk"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_France_2026-11-25
 ---
 
 # Elon Musk
 
 ## Connections
+- [[Claude]] - `references` [EXTRACTED]
 - [[Dario Amodei (Anthropic)]] - `conceptually_related_to` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]
 - [[Grok 4.8]] - `references` [EXTRACTED]
@@ -22,4 +23,4 @@ tags:
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

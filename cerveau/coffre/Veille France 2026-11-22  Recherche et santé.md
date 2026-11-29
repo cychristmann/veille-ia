@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t1.md"
 type: "document"
-community: "Veille France 2026-11-22 : Recherche et santé"
+community: "UK ICO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Recherche_et_santé
+  - community/UK_ICO
 ---
 
 # Veille France 2026-11-22 : Recherche et santé
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Recherche_et_santé
+#graphify/document #graphify/EXTRACTED #community/UK_ICO

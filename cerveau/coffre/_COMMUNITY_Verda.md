@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Verda
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Dossier  Preuve assistée par IA de l’hypothèse de Riemann]] - document - dossiers/2026-11-22-1.md
+- [[DATAW.AI]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[RWIP]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

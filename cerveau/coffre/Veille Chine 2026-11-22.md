@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "document"
-community: "China"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/China
+  - community/Alibaba
 ---
 
 # Veille Chine 2026-11-22
 
 ## Connections
 - [[AI Short Dramas]] - `references` [EXTRACTED]
-- [[Tencent Chatterfly]] - `references` [EXTRACTED]
+- [[Chatterfly]] - `references` [EXTRACTED]
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/China
+#graphify/document #graphify/EXTRACTED #community/Alibaba

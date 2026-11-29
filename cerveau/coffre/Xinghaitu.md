@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t7.md"
 type: "concept"
-community: "Deploying AI into Workplaces: What Leaders Need to Know"
+community: "Veille Chine 2026-11-26 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+  - community/Veille_Chine_2026-11-26__Autres_articles
 ---
 
 # Xinghaitu
@@ -14,4 +14,4 @@ tags:
 - [[Bochuan Data]] - `shares_data_with` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles

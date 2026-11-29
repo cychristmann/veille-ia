@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "Veille France 2026-11-25"
+community: "SpaceX"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/SpaceX
 ---
 
 # 4RISE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Sino Biological]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/code #graphify/EXTRACTED #community/SpaceX

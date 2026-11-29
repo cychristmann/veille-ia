@@ -28,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_AI Act_2]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 1 community

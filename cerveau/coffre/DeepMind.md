@@ -1,0 +1,32 @@
+---
+source_file: "dossiers/2026-11-29-1.md"
+type: "concept"
+community: "DeepMind"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/DeepMind
+---
+
+# DeepMind
+
+## Connections
+- [[Dossier L'auto-amélioration chez DeepMind]] - `references` [EXTRACTED]
+- [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - `references` [EXTRACTED]
+- [[Gemini 4 Argon]] - `references` [EXTRACTED]
+- [[Gemini 4 Carbon]] - `references` [EXTRACTED]
+- [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
+- [[Gemini 4 Neon]] - `references` [EXTRACTED]
+- [[Gemini Decisions]] - `references` [EXTRACTED]
+- [[Gemini Robotics 2.5]] - `references` [EXTRACTED]
+- [[Google]] - `references` [INFERRED]
+- [[Neel Nanda]] - `references` [EXTRACTED]
+- [[Shane Legg]] - `references` [EXTRACTED]
+- [[Signal]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-25 (T3)]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

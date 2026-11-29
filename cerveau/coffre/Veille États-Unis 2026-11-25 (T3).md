@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t3.md"
 type: "document"
-community: "Nvidia"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/DeepMind
 ---
 
 # Veille États-Unis 2026-11-25 (T3)
 
 ## Connections
-- [[Google DeepMind]] - `references` [EXTRACTED]
+- [[DeepMind]] - `references` [EXTRACTED]
 - [[USC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nvidia
+#graphify/document #graphify/EXTRACTED #community/DeepMind

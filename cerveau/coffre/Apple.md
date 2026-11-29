@@ -16,6 +16,7 @@ tags:
 - [[Apple AI Agent]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Feuilleton Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `references` [EXTRACTED]
+- [[Feuilleton OpenAI poursuit Apple pour vol de secrets et pressions]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]
 - [[HomeView 27.2.1]] - `references` [EXTRACTED]
 - [[Logic Pro]] - `references` [EXTRACTED]
@@ -25,6 +26,7 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI and Apple Lawsuit]] - `references` [EXTRACTED]
+- [[OpenAI vs Apple Legal Dispute]] - `references` [EXTRACTED]
 - [[Siri]] - `references` [EXTRACTED]
 - [[Siri AI]] - `references` [EXTRACTED]
 - [[Talkie]] - `references` [EXTRACTED]
@@ -42,5 +44,6 @@ tags:
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Apple

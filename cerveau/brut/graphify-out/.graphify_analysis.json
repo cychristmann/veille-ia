@@ -1,77 +1,114 @@
 {
   "communities": {
     "0": [
-      "aecj",
-      "amazon",
-      "amine_benyamina",
-      "ansm",
-      "apple",
-      "centres_antipoison",
-      "century_securities",
-      "cloudera",
-      "coca_cola_europacific_partners",
-      "comite_experts_francais",
-      "dossiers_2026_11_18_2",
-      "ebay",
-      "employment_hero",
-      "fabrex",
-      "gemini",
-      "google",
-      "google_agent_compute_engine",
-      "harbor",
-      "homeview_27_2_1",
-      "infoq_cn",
-      "ios_27_3",
-      "logic_pro",
-      "minimax",
-      "mistral",
-      "muse_meta",
-      "neo_ai",
-      "new_york_state",
-      "pcc",
-      "ping_an_oneconnect",
-      "raphael_gaillard",
-      "rencontres_numeriques_pays_basque",
-      "rex",
-      "siri",
-      "siri_ai",
-      "threat_intelligence_group",
-      "trump_administration",
-      "veilles_veille_ia_cn_2026_11_27_t4",
-      "veilles_veille_ia_fr_2026_11_08_t1",
-      "veilles_veille_ia_fr_2026_11_11_t2",
-      "veilles_veille_ia_fr_2026_11_18_t3",
-      "veilles_veille_ia_fr_2026_11_26_t3",
-      "veilles_veille_ia_fr_2026_11_27_t3",
-      "veilles_veille_ia_us_2026_11_16_t1",
-      "veilles_veille_ia_us_2026_11_18_t4",
-      "veilles_veille_ia_us_2026_11_18_t5",
-      "veilles_veille_ia_us_2026_11_22_t1",
-      "veilles_veilleiafr20261114t2_deepseek",
-      "veilles_veilleiafr20261114t2_openweightsmodels",
-      "vmfs_usa"
+      "arrow_electronics",
+      "bureau_veritas",
+      "cloudbackend_ab",
+      "decart",
+      "dossiers_2026_11_23_3_amazon",
+      "dossiers_2026_11_23_3_globalstar",
+      "dossiers_2026_11_23_3_mgm",
+      "dossiers_2026_11_23_3_nvidia",
+      "dossiers_2026_11_23_3_sequoiacapital",
+      "dossiers_2026_11_23_3_trainium3",
+      "feuilletons_f0041",
+      "feuilletons_f0041_amazon",
+      "gpt_5_1",
+      "joinai",
+      "kaist",
+      "linkedin",
+      "lvmh",
+      "pony_ai",
+      "seco",
+      "simplifai_studio",
+      "softbank",
+      "songying_technology",
+      "teradyne",
+      "the_lab_miami",
+      "topo_solutions",
+      "um_school_of_information",
+      "veilles_bloomberg",
+      "veilles_casrai",
+      "veilles_cnbc",
+      "veilles_edpb",
+      "veilles_gasgoo",
+      "veilles_imf",
+      "veilles_modern_healthcare",
+      "veilles_technology_org",
+      "veilles_toyota",
+      "veilles_veille_ia_cn_2026_11_22_t2",
+      "veilles_veille_ia_cn_2026_11_22_t2__ref__entity_amazon",
+      "veilles_veille_ia_cn_2026_11_22_t2__ref__entity_tencent",
+      "veilles_veille_ia_fr_2026_11_23_t2",
+      "veilles_veille_ia_fr_2026_11_23_t2__ref__amazon",
+      "veilles_veille_ia_fr_2026_11_23_t2__ref__apple",
+      "veilles_veille_ia_fr_2026_11_23_t2__ref__google",
+      "veilles_veille_ia_us_2026_11_16_t5",
+      "veilles_veille_ia_us_2026_11_18_t6",
+      "veilles_veille_ia_us_2026_11_18_t6__ref__nvidia",
+      "wolters_kluwer"
     ],
     "1": [
+      "ai_agent_architecture",
+      "ai_pollution",
+      "aigc_detection",
+      "appel_de_paris",
+      "arthur_mensch",
+      "chey_tae_won",
+      "dario_amodei_anthropic",
+      "dossiers_2026_11_20_3_dario_amodei",
+      "dossiers_2026_11_25_1_ia_militaires",
+      "dossiers_2026_11_26_1",
+      "dossiers_2026_11_26_1__ref__google",
+      "dossiers_2026_11_26_1__ref__ibm",
+      "entire_git_forge",
+      "entity_grok",
+      "entity_pingtouge",
+      "entity_xai",
+      "google_ai_overviews",
+      "grok_4_8",
+      "john_mulaney",
+      "letemps",
+      "mark_zuckerberg",
+      "nvidia_chips",
+      "ofcs",
+      "openai_agent_cost",
+      "peking_university",
+      "qihoo_360",
+      "revuetech",
+      "sam_altman",
+      "sk_group",
+      "stellar_blade_ai_controversy",
+      "veilles_veille_ia_cn_2026_11_11_t5",
+      "veilles_veille_ia_cn_2026_11_20_t5",
+      "veilles_veille_ia_cn_2026_11_21_t2",
+      "veilles_veille_ia_cn_2026_11_29_t5",
+      "veilles_veille_ia_cn_2026_11_29_t5__ref__claude",
+      "veilles_veille_ia_cn_2026_11_29_t5__ref__sohu",
+      "veilles_veille_ia_fr_2026_11_18_t6_cursor",
+      "veilles_veille_ia_fr_2026_11_18_t6_elon_musk",
+      "veilles_veille_ia_fr_2026_11_18_t6_grok",
+      "veilles_veille_ia_us_2026_11_15_t7",
+      "wechat_short_drama_rules",
+      "zhang_chaoyang"
+    ],
+    "2": [
       "agorapulse",
       "amazon_sagemaker_hyperpod",
       "archie",
       "aws_lambda_gpu_inference",
       "aws_quick",
       "claude_code_llm",
-      "daisyrose_27b",
       "distributed_kv_caching",
       "dynatrace",
       "gemini_computer_use",
       "gitroots",
       "google_agentcomputeengine",
-      "google_gemini_mac",
       "inkling_2_mini",
       "legora",
-      "liquid_ai_d1_2",
       "meta_ads",
       "meta_tlx",
       "microsoft_365",
-      "microsoft_foundry_iq",
       "nemotron_3_ultra",
       "nemotron_labs_sigma",
       "nvidia_dgx_spark",
@@ -79,13 +116,11 @@
       "opencode",
       "picsart_platform",
       "qwen",
-      "qwen3_8_27b",
       "qwen_model",
       "raph_levien",
       "rust",
       "snap_easy_lens_cli",
       "stitch_loop",
-      "veilles_veille_ia_dev_2026_11_19_t3",
       "veilles_veille_ia_dev_2026_11_21_t2",
       "veilles_veille_ia_dev_2026_11_21_t3_global_inference_gateway",
       "veilles_veille_ia_dev_2026_11_21_t3_slurm",
@@ -99,51 +134,6 @@
       "visa_agenticready",
       "waitfeed",
       "wici_infer"
-    ],
-    "2": [
-      "applied_materials",
-      "hyundai_card",
-      "kling_ai",
-      "pedestal_ai",
-      "shiyuan_tech",
-      "sid_ai",
-      "veilles_ai_stock_bubble",
-      "veilles_blackline",
-      "veilles_japan_exchange_group",
-      "veilles_jpmorgan",
-      "veilles_kospi",
-      "veilles_nasdaq_100",
-      "veilles_sid_2",
-      "veilles_veille_ia_cn_2026_11_18_t2",
-      "veilles_veille_ia_cn_2026_11_18_t2__ref__kinexys",
-      "veilles_veille_ia_cn_2026_11_26_t5",
-      "veilles_veille_ia_cn_2026_11_26_t5_canto2",
-      "veilles_veille_ia_cn_2026_11_26_t5_dell",
-      "veilles_veille_ia_fr_2026_11_09_t4",
-      "veilles_veille_ia_fr_2026_11_09_t4_cern",
-      "veilles_veille_ia_fr_2026_11_09_t4_goldman_sachs",
-      "veilles_veille_ia_fr_2026_11_09_t4_nolej",
-      "veilles_veille_ia_fr_2026_11_09_t4_siri",
-      "veilles_veille_ia_fr_2026_11_09_t4_take_two",
-      "veilles_veille_ia_fr_2026_11_09_t5",
-      "veilles_veille_ia_fr_2026_11_09_t5_adobe",
-      "veilles_veille_ia_fr_2026_11_09_t5_claude_opus_4_8",
-      "veilles_veille_ia_fr_2026_11_09_t5_disney",
-      "veilles_veille_ia_fr_2026_11_09_t5_google",
-      "veilles_veille_ia_fr_2026_11_09_t5_nvidia",
-      "veilles_veille_ia_fr_2026_11_09_t5_tpu_8i_max",
-      "veilles_veille_ia_fr_2026_11_09_t5_tpu_8tx",
-      "veilles_veille_ia_fr_2026_11_17_t4",
-      "veilles_veille_ia_fr_2026_11_17_t4_amazon_ai_trap",
-      "veilles_veille_ia_fr_2026_11_17_t4_cecile_pierrot",
-      "veilles_veille_ia_fr_2026_11_17_t4_credit_mutuel_arkea_cyberattaque",
-      "veilles_veille_ia_fr_2026_11_17_t4_dora_2025_report",
-      "veilles_veille_ia_fr_2026_11_17_t4_google_project_zero",
-      "veilles_veille_ia_fr_2026_11_17_t4_openevidence",
-      "veilles_veille_ia_us_2026_11_18_t1",
-      "veilles_veille_ia_us_2026_11_18_t2",
-      "veilles_veille_ia_us_2026_11_23_t1",
-      "visa"
     ],
     "3": [
       "dossiers_2026_11_14_1_amiad",
@@ -189,6 +179,48 @@
       "veilles_veilleiafr20261121t1"
     ],
     "4": [
+      "arizona_attorney_general",
+      "astra",
+      "business_hub",
+      "california_attorney_general",
+      "control_room",
+      "dossiers_2026_11_17_2_commerce_partner_playbook",
+      "dossiers_2026_11_19_2_apollo_research",
+      "dossiers_2026_11_19_2_california_attorney_general",
+      "dossiers_2026_11_19_2_lasst",
+      "dossiers_2026_11_19_2_metr",
+      "dossiers_2026_11_19_2_rubygems",
+      "dossiers_2026_11_19_2_wikimedia_foundation",
+      "dossiers_2026_11_23_1",
+      "dossiers_2026_11_23_1_criminal_investigation",
+      "dossiers_2026_11_23_1_kill_switch",
+      "dossiers_2026_11_23_1_lawsuit_california",
+      "dossiers_2026_11_23_1_robbonta",
+      "dossiers_2026_11_23_2_gpt_5_6",
+      "dossiers_2026_11_29_2_apple",
+      "dossiers_2026_11_29_2_donut_speaker",
+      "dossiers_2026_11_29_2_legal_dispute",
+      "dossiers_jony_ive",
+      "dossiers_tribunal_san_jose",
+      "feuilletons_f0009",
+      "feuilletons_f0009_californie",
+      "feuilletons_f0019_amex",
+      "feuilletons_f0019_visa",
+      "gemini_4",
+      "geoffrey_hinton",
+      "veilles_veille_ia_fr_2026_11_08_t3",
+      "veilles_veille_ia_fr_2026_11_11_t4",
+      "veilles_veille_ia_fr_2026_11_17_t2_chatgpt_enterprise",
+      "veilles_veille_ia_fr_2026_11_17_t2_lvmh",
+      "veilles_veille_ia_fr_2026_11_18_t6_meta",
+      "veilles_veille_ia_fr_2026_11_28_t2",
+      "veilles_veille_ia_fr_2026_11_29_t1_apple",
+      "veilles_veille_ia_us_2026_11_17_t1_california",
+      "veilles_veille_ia_us_2026_11_24_t2_saudi_government",
+      "veilles_veille_ia_us_2026_11_28_t5__ref__openai",
+      "veilles_veille_ia_us_2026_11_29_t4"
+    ],
+    "5": [
       "ai_act",
       "ai_financial_risk",
       "australia_ai_regulation",
@@ -229,86 +261,83 @@
       "veilles_veille_ia_fr_2026_11_15_t3_universites_britanniques",
       "zonebourse_com"
     ],
-    "5": [
-      "claude_approvals",
-      "code_review",
-      "deepseek_r1",
-      "dossiers_2026_11_18_1_autopilot",
-      "dossiers_2026_11_18_1_code",
-      "dossiers_2026_11_18_1_copilot_workspaces",
-      "dossiers_2026_11_18_1_cowork",
-      "dossiers_2026_11_18_1_dynamics_365",
-      "dossiers_2026_11_18_1_home",
-      "dossiers_2026_11_18_1_journaldunet",
-      "dossiers_2026_11_18_1_salesforce_in_copilot",
-      "feuilletons_f0028_artex",
-      "feuilletons_f0028_fbi",
-      "github",
-      "laminar",
-      "openai_o1_preview",
-      "pr_steward",
-      "qwen3_coder_30b_a3b",
-      "veilles_veille_ia_dev_2026_11_24_t1",
-      "veilles_veille_ia_dev_2026_11_25_t1",
-      "veilles_veille_ia_dev_2026_11_26_t2",
-      "veilles_veille_ia_dev_2026_11_26_t2_claude_messages_api",
-      "veilles_veille_ia_dev_2026_11_26_t2_epochal_ai",
-      "veilles_veille_ia_dev_2026_11_26_t2_microsoft_ignite_2026",
-      "veilles_veille_ia_dev_2026_11_26_t2_nemotron_3_5",
-      "veilles_veille_ia_dev_2026_11_26_t2_ubuntu_ai_launcher",
-      "veilles_veille_ia_dev_2026_11_26_t3__ref__claude_ship",
-      "veilles_veille_ia_dev_2026_11_27_t2",
-      "veilles_veille_ia_dev_2026_11_27_t2_anthropic_siren",
-      "veilles_veille_ia_dev_2026_11_27_t2_azure",
-      "veilles_veille_ia_dev_2026_11_27_t2_capy",
-      "veilles_veille_ia_dev_2026_11_27_t2_circleci",
-      "veilles_veille_ia_dev_2026_11_27_t2_clay",
-      "veilles_veille_ia_dev_2026_11_27_t2_dingent",
-      "veilles_veille_ia_dev_2026_11_27_t2_microsoft_copilot",
-      "veilles_veille_ia_dev_2026_11_27_t2_nexos_ai",
-      "veilles_veille_ia_dev_2026_11_27_t2_prime_bpm",
-      "veilles_veille_ia_dev_2026_11_27_t2_vortiq_x"
-    ],
     "6": [
-      "arizona_attorney_general",
-      "business_hub",
-      "california_attorney_general",
-      "clubic",
-      "control_room",
-      "dossiers_2026_11_17_2_commerce_partner_playbook",
-      "dossiers_2026_11_19_2_apollo_research",
-      "dossiers_2026_11_19_2_california_attorney_general",
-      "dossiers_2026_11_19_2_lasst",
-      "dossiers_2026_11_19_2_metr",
-      "dossiers_2026_11_19_2_rubygems",
-      "dossiers_2026_11_19_2_wikimedia_foundation",
-      "dossiers_2026_11_23_1",
-      "dossiers_2026_11_23_1_criminal_investigation",
-      "dossiers_2026_11_23_1_kill_switch",
-      "dossiers_2026_11_23_1_lawsuit_california",
-      "dossiers_2026_11_23_1_robbonta",
-      "dossiers_2026_11_23_2_gpt_5_6",
-      "dossiers_jony_ive",
-      "dossiers_tribunal_san_jose",
-      "feuilletons_f0009",
-      "feuilletons_f0009_californie",
-      "feuilletons_f0019_amex",
-      "feuilletons_f0019_visa",
-      "feuilletons_f0027_ukraineconflict",
-      "geoffrey_hinton",
-      "lemonde_pixels",
-      "meiri_jingji_xinwen",
-      "veilles_veille_ia_fr_2026_11_08_t3",
-      "veilles_veille_ia_fr_2026_11_11_t4",
-      "veilles_veille_ia_fr_2026_11_17_t2_chatgpt_enterprise",
-      "veilles_veille_ia_fr_2026_11_17_t2_lvmh",
-      "veilles_veille_ia_fr_2026_11_18_t6_meta",
-      "veilles_veille_ia_fr_2026_11_28_t2",
-      "veilles_veille_ia_us_2026_11_17_t1_california",
-      "veilles_veille_ia_us_2026_11_24_t2_saudi_government",
-      "veilles_veille_ia_us_2026_11_28_t5__ref__openai"
+      "amazon_sagemaker_pipelines",
+      "aws_emulator",
+      "concept_ai_agents",
+      "concept_ai_infrastructure",
+      "concept_formal_verification",
+      "cursor_claude_code_incident",
+      "entity_agent_substrate",
+      "entity_alibaba",
+      "entity_artex",
+      "entity_gvisor",
+      "entity_moore_threads",
+      "entity_tencent",
+      "entity_tensorlean",
+      "entity_thunderobot",
+      "fireworksai_hack",
+      "google_chubby",
+      "qwen3_8_model",
+      "uber_secure_ai_framework",
+      "veilles_smithy_api",
+      "veilles_veille_ia_cn_2026_11_20_t1",
+      "veilles_veille_ia_cn_2026_11_20_t2",
+      "veilles_veille_ia_cn_2026_11_20_t3",
+      "veilles_veille_ia_cn_2026_11_24_t4",
+      "veilles_veille_ia_dev_2026_11_14_t3__ref__amazon_sagemaker_canvas",
+      "veilles_veille_ia_dev_2026_11_15_t4",
+      "veilles_veille_ia_dev_2026_11_16_t3",
+      "veilles_veille_ia_dev_2026_11_21_t1_agent_toolkit_for_aws",
+      "veilles_veille_ia_dev_2026_11_21_t1_artex",
+      "veilles_veille_ia_dev_2026_11_21_t1_clawdos",
+      "veilles_veille_ia_dev_2026_11_21_t1_codex",
+      "veilles_veille_ia_dev_2026_11_21_t1_devin",
+      "veilles_veille_ia_dev_2026_11_21_t1_document",
+      "veilles_veille_ia_dev_2026_11_21_t1_eclipse",
+      "veilles_veille_ia_dev_2026_11_21_t1_mastra",
+      "veilles_veille_ia_dev_2026_11_21_t1_opencomputer",
+      "veilles_veille_ia_dev_2026_11_21_t1_tamekoshi",
+      "veilles_veille_ia_dev_2026_11_21_t1_testsprite_4_0",
+      "veilles_veille_ia_dev_2026_11_22_t5"
     ],
     "7": [
+      "applied_materials",
+      "hyundai_card",
+      "kling_ai",
+      "pedestal_ai",
+      "shiyuan_tech",
+      "veilles_jpmorgan",
+      "veilles_veille_ia_cn_2026_11_18_t2",
+      "veilles_veille_ia_cn_2026_11_18_t2__ref__kinexys",
+      "veilles_veille_ia_cn_2026_11_26_t5",
+      "veilles_veille_ia_cn_2026_11_26_t5_canto2",
+      "veilles_veille_ia_cn_2026_11_26_t5_dell",
+      "veilles_veille_ia_fr_2026_11_09_t4",
+      "veilles_veille_ia_fr_2026_11_09_t4_cern",
+      "veilles_veille_ia_fr_2026_11_09_t4_goldman_sachs",
+      "veilles_veille_ia_fr_2026_11_09_t4_nolej",
+      "veilles_veille_ia_fr_2026_11_09_t4_siri",
+      "veilles_veille_ia_fr_2026_11_09_t4_take_two",
+      "veilles_veille_ia_fr_2026_11_09_t5",
+      "veilles_veille_ia_fr_2026_11_09_t5_adobe",
+      "veilles_veille_ia_fr_2026_11_09_t5_claude_opus_4_8",
+      "veilles_veille_ia_fr_2026_11_09_t5_disney",
+      "veilles_veille_ia_fr_2026_11_09_t5_google",
+      "veilles_veille_ia_fr_2026_11_09_t5_nvidia",
+      "veilles_veille_ia_fr_2026_11_09_t5_tpu_8i_max",
+      "veilles_veille_ia_fr_2026_11_09_t5_tpu_8tx",
+      "veilles_veille_ia_fr_2026_11_17_t4",
+      "veilles_veille_ia_fr_2026_11_17_t4_amazon_ai_trap",
+      "veilles_veille_ia_fr_2026_11_17_t4_cecile_pierrot",
+      "veilles_veille_ia_fr_2026_11_17_t4_credit_mutuel_arkea_cyberattaque",
+      "veilles_veille_ia_fr_2026_11_17_t4_dora_2025_report",
+      "veilles_veille_ia_fr_2026_11_17_t4_google_project_zero",
+      "veilles_veille_ia_fr_2026_11_17_t4_openevidence",
+      "veilles_veille_ia_us_2026_11_18_t2",
+      "visa"
+    ],
+    "8": [
       "claude_sheet",
       "concept_ia_regulation",
       "dossiers_2026_11_14_3_jacob_coxon",
@@ -318,10 +347,11 @@
       "feuilletons_f0003_fable_5_2",
       "feuilletons_f0003_ipo",
       "feuilletons_f0003_nasdaq",
+      "feuilletons_f0052",
+      "feuilletons_f0053",
       "mythos",
       "mythos_5_2",
       "nasdaq",
-      "neura_robotics",
       "veilles_claude_whiteboards",
       "veilles_eth_zurich",
       "veilles_sec",
@@ -332,16 +362,51 @@
       "veilles_veille_ia_fr_2026_11_09_t1",
       "veilles_veille_ia_fr_2026_11_11_t3",
       "veilles_veille_ia_fr_2026_11_19_t1",
-      "veilles_veille_ia_fr_2026_11_27_t5",
       "veilles_veille_ia_us_2026_11_09_t2",
       "veilles_veille_ia_us_2026_11_09_t2_claude_mythos_5_2",
       "veilles_veille_ia_us_2026_11_09_t2_nvidia",
       "veilles_veille_ia_us_2026_11_11_t2",
       "veilles_veille_ia_us_2026_11_11_t2_greg_morrisett",
       "veilles_veille_ia_us_2026_11_28_t5__ref__anthropic",
-      "veilles_veilleiafr20261114t3"
+      "veilles_veilleiafr20261114t3",
+      "veilles_veilleiafr20261129t7_leopold_aschenbrenner",
+      "veilles_veilleiafr20261129t7_nvidia"
     ],
-    "8": [
+    "9": [
+      "ai_medical_advice",
+      "artex",
+      "capital_economics",
+      "danone",
+      "datasette_agent",
+      "datasette_llm",
+      "elior",
+      "feuilletons_f0030",
+      "glm_5_4",
+      "ibm",
+      "libertify",
+      "memorilla",
+      "microsoft_threat_intelligence",
+      "motherbrain",
+      "my_channel",
+      "nicalis",
+      "samsara",
+      "spotify",
+      "termix_ai",
+      "thebindingofisaac",
+      "vallourec",
+      "veilles_veille_ia_dev_2026_11_15_t5",
+      "veilles_veille_ia_dev_2026_11_24_t5",
+      "veilles_veille_ia_fr_2026_11_15_t4",
+      "veilles_veille_ia_fr_2026_11_23_t4__ref__suno",
+      "veilles_veille_ia_fr_2026_11_23_t4__ref__ubisoft",
+      "veilles_veille_ia_fr_2026_11_26_t2__ref__ansm",
+      "veilles_veille_ia_fr_2026_11_26_t2__ref__google",
+      "veilles_veilleiafr20261123t4",
+      "veilles_veilleiafr20261126t2",
+      "vincent_courboulay",
+      "worldline"
+    ],
+    "10": [
       "acer_aspire_14_ai",
       "ai_gigafactory_northern",
       "architect_labs",
@@ -373,94 +438,7 @@
       "veilles_veilleiafr20261120t2",
       "zevra"
     ],
-    "9": [
-      "ark_invest",
-      "bitdefender",
-      "boltz",
-      "china",
-      "dragos",
-      "feuilletons_f0048",
-      "github_issue_statuses",
-      "google_gemini_notebook",
-      "ia_governance",
-      "ladybird_browser",
-      "megaspeed",
-      "meta_muse",
-      "metr",
-      "netflix_sdlc",
-      "nordlayer",
-      "openai_cisco_shirudo",
-      "openai_dots",
-      "openrouter",
-      "runpod",
-      "signal_app",
-      "together_ai",
-      "usa",
-      "veilles_veille_ia_dev_2026_11_23_t3",
-      "veilles_veille_ia_dev_2026_11_23_t3__ref__adyen",
-      "veilles_veille_ia_dev_2026_11_23_t3__ref__klarna",
-      "veilles_veille_ia_dev_2026_11_24_t4",
-      "veilles_veille_ia_dev_2026_11_24_t4__ref__circleci",
-      "veilles_veille_ia_fr_2026_11_22_t7",
-      "veilles_veille_ia_us_2026_11_21_t1",
-      "veilles_veilleiafr20261123t3"
-    ],
-    "10": [
-      "eset",
-      "kasikornbank",
-      "ornans",
-      "sosh",
-      "veilles_veille_ia_fr_2026_11_10_t6",
-      "veilles_veille_ia_fr_2026_11_10_t6__ref__nvidia",
-      "veilles_veille_ia_fr_2026_11_18_t6_orange",
-      "veilles_veille_ia_fr_2026_11_22_t3",
-      "veilles_veille_ia_fr_2026_11_22_t3__ref__amazon",
-      "veilles_veille_ia_fr_2026_11_22_t3__ref__google",
-      "veilles_veille_ia_fr_2026_11_22_t3_anthropic_millionnaires",
-      "veilles_veille_ia_fr_2026_11_22_t3_black_friday_arnaques",
-      "veilles_veille_ia_fr_2026_11_22_t3_black_friday_ecommerce",
-      "veilles_veille_ia_fr_2026_11_22_t3_cinq_metiers_ia",
-      "veilles_veille_ia_fr_2026_11_22_t3_eset_protection",
-      "veilles_veille_ia_fr_2026_11_22_t3_google_pixel_11",
-      "veilles_veille_ia_fr_2026_11_22_t3_ia_photos_apparts",
-      "veilles_veille_ia_fr_2026_11_22_t3_micro_ia_portable",
-      "veilles_veille_ia_fr_2026_11_22_t3_orange_sosh_superapps",
-      "veilles_veille_ia_fr_2026_11_22_t3_ornans_affiches_bannies",
-      "veilles_veille_ia_fr_2026_11_22_t3_scandale_triche_coree",
-      "veilles_veille_ia_fr_2026_11_22_t3_smartphone_ia_marketing",
-      "veilles_veille_ia_fr_2026_11_22_t3_thailande_banque_retraite",
-      "veilles_veille_ia_us_2026_11_25_t2",
-      "veilles_veille_ia_us_2026_11_25_t2_nokia",
-      "veilles_veille_ia_us_2026_11_25_t2_nvidia"
-    ],
     "11": [
-      "ai_medical_advice",
-      "artex",
-      "capital_economics",
-      "danone",
-      "elior",
-      "feuilletons_f0030",
-      "ibm",
-      "libertify",
-      "memorilla",
-      "microsoft_threat_intelligence",
-      "motherbrain",
-      "my_channel",
-      "nicalis",
-      "samsara",
-      "spotify",
-      "thebindingofisaac",
-      "vallourec",
-      "veilles_veille_ia_dev_2026_11_15_t5",
-      "veilles_veille_ia_fr_2026_11_23_t4__ref__suno",
-      "veilles_veille_ia_fr_2026_11_23_t4__ref__ubisoft",
-      "veilles_veille_ia_fr_2026_11_26_t2__ref__ansm",
-      "veilles_veille_ia_fr_2026_11_26_t2__ref__google",
-      "veilles_veilleiafr20261123t4",
-      "veilles_veilleiafr20261126t2",
-      "worldline"
-    ],
-    "12": [
       "amd",
       "apple_homeview",
       "ascend_950dt",
@@ -468,6 +446,9 @@
       "dossiers_2026_11_13_2_nvidia",
       "dossiers_2026_11_13_2_smic",
       "dossiers_2026_11_13_2_us_restrictions",
+      "dossiers_2026_11_29_3_lawrence_wong",
+      "dossiers_2026_11_29_3_nvidia",
+      "dossiers_2026_11_29_3_tim_teter",
       "harmonyos",
       "huawei_xingmang",
       "ithome",
@@ -487,102 +468,89 @@
       "veilles_veille_ia_fr_2026_11_28_t3",
       "xiaopeng_g9"
     ],
+    "12": [
+      "docker_hub",
+      "dossiers_2026_11_12_2_amap",
+      "dossiers_2026_11_12_2_chasseurs_dessaim",
+      "dossiers_2026_11_12_2_ia_native_strategy",
+      "dossiers_2026_11_12_2_opinion_fr",
+      "dossiers_2026_11_12_2_tencent",
+      "github_actions",
+      "opus_5_6",
+      "veilles_mcp",
+      "veilles_moengage_merlin_ai",
+      "veilles_veille_ia_dev_2026_11_17_t2_tokendoctor",
+      "veilles_veille_ia_dev_2026_11_19_t2_eclipse_enclave",
+      "veilles_veille_ia_dev_2026_11_19_t2_n8n",
+      "veilles_veille_ia_dev_2026_11_26_t3",
+      "veilles_veille_ia_dev_2026_11_26_t3__ref__circleci",
+      "veilles_veille_ia_dev_2026_11_27_t2_claude_code",
+      "veilles_veille_ia_dev_2026_11_27_t5",
+      "veilles_veille_ia_dev_2026_11_28_t2",
+      "veilles_veille_ia_dev_2026_11_28_t2_claude_code",
+      "veilles_veille_ia_dev_2026_11_28_t2_datasette_mcp",
+      "veilles_veille_ia_dev_2026_11_29_t2_aws_nitro_sandboxes",
+      "veilles_veille_ia_dev_2026_11_29_t2_document",
+      "veilles_veille_ia_dev_2026_11_29_t2_electron",
+      "veilles_veille_ia_dev_2026_11_29_t2_fast_ai_coding_copilot",
+      "veilles_veille_ia_dev_2026_11_29_t2_obsidian_skills",
+      "veilles_veille_ia_dev_2026_11_29_t2_orca",
+      "veilles_veille_ia_dev_2026_11_29_t2_storage_lens",
+      "veilles_veille_ia_dev_2026_11_29_t2_t3_code"
+    ],
     "13": [
-      "agnes_harness",
-      "amazon_sagemaker_pipelines",
-      "antigravity",
-      "claude_sonnet_5_5",
-      "dalian_university_ai_platform",
-      "gemini_decisions",
-      "google_deepmind",
-      "gpt_6_1_sol",
-      "matharena",
-      "veilles_gemini_4_hydrogen",
-      "veilles_gemini_robotics_2_5",
-      "veilles_veille_ia_cn_2026_11_20_t4",
-      "veilles_veille_ia_dev_2026_11_13_t2_gemini_4_argon",
-      "veilles_veille_ia_dev_2026_11_14_t3",
-      "veilles_veille_ia_dev_2026_11_14_t3__ref__amazon_sagemaker_canvas",
-      "veilles_veille_ia_dev_2026_11_15_t4",
-      "veilles_veille_ia_fr_2026_11_13_t2__ref__gemini_4_carbon",
-      "veilles_veille_ia_us_2026_11_11_t3",
-      "veilles_veille_ia_us_2026_11_11_t3_helsing",
-      "veilles_veille_ia_us_2026_11_11_t3_rafael",
-      "veilles_veille_ia_us_2026_11_25_t3",
-      "veilles_veille_ia_us_2026_11_25_t3_usc"
+      "ark_invest",
+      "boltz",
+      "canonical_surge",
+      "github_issue_statuses",
+      "google_gemini_notebook",
+      "ladybird_browser",
+      "meta_muse",
+      "metr",
+      "netflix_sdlc",
+      "openai_chatgptbusinesshub",
+      "openai_cisco_shirudo",
+      "openai_dots",
+      "signal_app",
+      "ubuntu_os",
+      "veilles_veille_ia_dev_2026_11_24_t4",
+      "veilles_veille_ia_dev_2026_11_24_t4__ref__circleci",
+      "veilles_veille_ia_fr_2026_11_22_t7",
+      "veilles_veille_ia_us_2026_11_13_t3",
+      "veilles_veille_ia_us_2026_11_13_t3_united_airlines",
+      "veilles_veille_ia_us_2026_11_21_t1",
+      "veilles_veille_ia_us_2026_11_24_t3_document",
+      "veilles_veille_ia_us_2026_11_24_t3_franklin_templeton",
+      "veilles_veille_ia_us_2026_11_24_t3_jpmorgan_chase",
+      "veilles_veilleiafr20261112t6",
+      "veilles_veilleiafr20261119t4",
+      "veilles_veilleiafr20261123t3"
     ],
     "14": [
-      "banque_angleterre",
-      "deepseek_deepseek",
-      "dossiers_2026_11_13_3_nvidia",
-      "dossiers_2026_11_13_3_starship",
-      "feuilletons_f0015_google",
-      "feuilletons_f0015_nvidia",
-      "novtek",
-      "nvidia_nvidia",
-      "opensecureaialliance",
-      "seedeo_mcp",
-      "spacex_spacex",
-      "starmind",
-      "unolabs",
-      "veilles_veille_ia_dev_2026_11_23_t5",
-      "veilles_veille_ia_dev_2026_11_23_t5__ref__cursor",
-      "veilles_veille_ia_fr_2026_11_17_t2_cursor",
-      "veilles_veille_ia_fr_2026_11_18_t6_kessel",
-      "veilles_veille_ia_fr_2026_11_18_t6_spacexai",
-      "veilles_veille_ia_fr_2026_11_18_t6_vera",
-      "veilles_veille_ia_fr_2026_11_27_t2",
-      "veilles_veille_ia_us_2026_11_24_t6_grok_ai",
-      "veilles_veilleiacn20261121t1"
-    ],
-    "15": [
-      "cloudbackend_ab",
-      "joinai",
-      "kaist",
-      "linkedin",
-      "lvmh",
-      "pony_ai",
-      "simplifai_studio",
-      "songying_technology",
-      "teradyne",
-      "the_lab_miami",
-      "um_school_of_information",
-      "veilles_bloomberg",
-      "veilles_cnbc",
-      "veilles_gasgoo",
-      "veilles_imf",
-      "veilles_modern_healthcare",
-      "veilles_technology_org",
-      "veilles_toyota",
-      "veilles_veille_ia_us_2026_11_16_t5",
-      "veilles_veille_ia_us_2026_11_18_t6",
-      "veilles_veille_ia_us_2026_11_18_t6__ref__nvidia",
-      "wolters_kluwer"
-    ],
-    "16": [
       "ai_overwatch_act",
+      "baird",
       "cambricon",
       "chip_security_act",
       "coinbase",
+      "epochal_time_portal",
       "feuilletons_f0016",
       "hewlett_packard_enterprise",
       "inception",
       "match_act",
-      "media_box",
       "metax",
       "moore_threads",
       "ndaa",
       "nvidia",
       "smic",
+      "starmind_spacex",
       "sunway",
-      "veilles_veille_ia_cn_2026_11_20_t6",
       "veilles_veille_ia_fr_2026_11_08_t2",
       "veilles_veille_ia_fr_2026_11_21_t2",
+      "veilles_veille_ia_fr_2026_11_26_t1",
       "veilles_veille_ia_us_2026_11_12_t1",
-      "veilles_veille_ia_us_2026_11_14_t5",
-      "xiaomi"
+      "veilles_veille_ia_us_2026_11_14_t5"
     ],
-    "17": [
+    "15": [
       "veilles_veille_ia_us_2026_11_13_t1",
       "veilles_veille_ia_us_2026_11_13_t1_4rise",
       "veilles_veille_ia_us_2026_11_13_t1_ai_computing_campuses",
@@ -605,7 +573,7 @@
       "veilles_veille_ia_us_2026_11_13_t2",
       "veilles_veille_ia_us_2026_11_13_t2_trumps_ai_task_force"
     ],
-    "18": [
+    "16": [
       "adobe_max_2026",
       "caa",
       "clara",
@@ -627,7 +595,29 @@
       "veilles_veille_ia_cn_2026_11_11_t3",
       "veilles_veille_ia_fr_2026_11_13_t2"
     ],
-    "19": [
+    "17": [
+      "agnes_harness",
+      "antigravity",
+      "claude_sonnet_5_5",
+      "dalian_university_ai_platform",
+      "feuilletons_f0054",
+      "gemini_decisions",
+      "google_deepmind",
+      "gpt_6_1_sol",
+      "matharena",
+      "veilles_gemini_4_hydrogen",
+      "veilles_gemini_robotics_2_5",
+      "veilles_veille_ia_cn_2026_11_20_t4",
+      "veilles_veille_ia_dev_2026_11_13_t2_gemini_4_argon",
+      "veilles_veille_ia_dev_2026_11_14_t3",
+      "veilles_veille_ia_fr_2026_11_13_t2__ref__gemini_4_carbon",
+      "veilles_veille_ia_us_2026_11_11_t3",
+      "veilles_veille_ia_us_2026_11_11_t3_helsing",
+      "veilles_veille_ia_us_2026_11_11_t3_rafael",
+      "veilles_veille_ia_us_2026_11_25_t3",
+      "veilles_veille_ia_us_2026_11_25_t3_usc"
+    ],
+    "18": [
       "ant_group_lingbo",
       "deepseek_api",
       "dossiers_2026_11_19_1_boursorama",
@@ -648,6 +638,28 @@
       "veilles_veille_ia_cn_2026_11_14_t6",
       "veilles_veille_ia_cn_2026_11_19_t5",
       "veilles_veille_ia_cn_2026_11_19_t6"
+    ],
+    "19": [
+      "banque_angleterre",
+      "deepseek_deepseek",
+      "dossiers_2026_11_13_3_nvidia",
+      "dossiers_2026_11_13_3_starship",
+      "feuilletons_f0015",
+      "media_box",
+      "nvidia_nvidia",
+      "opensecureaialliance",
+      "spacex_spacex",
+      "starmind",
+      "veilles_veille_ia_cn_2026_11_20_t6",
+      "veilles_veille_ia_fr_2026_11_17_t2_cursor",
+      "veilles_veille_ia_fr_2026_11_18_t6_kessel",
+      "veilles_veille_ia_fr_2026_11_18_t6_spacexai",
+      "veilles_veille_ia_fr_2026_11_18_t6_vera",
+      "veilles_veille_ia_fr_2026_11_27_t2",
+      "veilles_veille_ia_fr_2026_11_29_t3_google",
+      "veilles_veille_ia_us_2026_11_24_t6_grok_ai",
+      "veilles_veilleiacn20261121t1",
+      "xiaomi"
     ],
     "20": [
       "aex360",
@@ -713,27 +725,6 @@
       "veilles_veille_ia_us_2026_11_17_t4__ref__casrai"
     ],
     "23": [
-      "docker_hub",
-      "dossiers_2026_11_12_2_amap",
-      "dossiers_2026_11_12_2_chasseurs_dessaim",
-      "dossiers_2026_11_12_2_ia_native_strategy",
-      "dossiers_2026_11_12_2_opinion_fr",
-      "dossiers_2026_11_12_2_tencent",
-      "github_actions",
-      "opus_5_6",
-      "veilles_mcp",
-      "veilles_moengage_merlin_ai",
-      "veilles_veille_ia_dev_2026_11_19_t2_eclipse_enclave",
-      "veilles_veille_ia_dev_2026_11_19_t2_n8n",
-      "veilles_veille_ia_dev_2026_11_26_t3",
-      "veilles_veille_ia_dev_2026_11_26_t3__ref__circleci",
-      "veilles_veille_ia_dev_2026_11_27_t2_claude_code",
-      "veilles_veille_ia_dev_2026_11_27_t5",
-      "veilles_veille_ia_dev_2026_11_28_t2",
-      "veilles_veille_ia_dev_2026_11_28_t2_claude_code",
-      "veilles_veille_ia_dev_2026_11_28_t2_datasette_mcp"
-    ],
-    "24": [
       "veilles_veille_ia_fr_2026_11_27_t1",
       "veilles_veille_ia_fr_2026_11_27_t1_bfm",
       "veilles_veille_ia_fr_2026_11_27_t1_corse_matin",
@@ -754,7 +745,87 @@
       "veilles_veille_ia_fr_2026_11_27_t1_tendancehotellerie",
       "veilles_veille_ia_fr_2026_11_27_t1_zdnet"
     ],
+    "24": [
+      "aa_coding_agent",
+      "feuilletons_f_0010__ref__claude_opus_5_5",
+      "google_darrenmowry",
+      "google_gemini4neon",
+      "sid_ai",
+      "veilles_claude_fable_5_2",
+      "veilles_gpt_6_2_sol",
+      "veilles_mai_code_2",
+      "veilles_sid_2",
+      "veilles_veille_ia_dev_2026_11_17_t2_datasette",
+      "veilles_veille_ia_dev_2026_11_17_t2_datasette_maplibre",
+      "veilles_veille_ia_dev_2026_11_18_t1",
+      "veilles_veille_ia_dev_2026_11_19_t2",
+      "veilles_veille_ia_us_2026_11_18_t1",
+      "veilles_veille_ia_us_2026_11_22_t4_document",
+      "veilles_veille_ia_us_2026_11_22_t4_ey",
+      "veilles_veille_ia_us_2026_11_22_t4_google",
+      "veilles_veille_ia_us_2026_11_22_t4_sausalito"
+    ],
     "25": [
+      "concept_us_export_controls",
+      "congres_americain",
+      "dossiers_2026_11_29_3_us_congress",
+      "entity_nvidia",
+      "feng_ji",
+      "feuilletons_f0001",
+      "veilles_veille_ia_cn_2026_11_12_t7",
+      "veilles_veille_ia_cn_2026_11_28_t4",
+      "veilles_veille_ia_fr_2026_11_08_t5",
+      "veilles_veille_ia_fr_2026_11_09_t5_jensen_huang",
+      "veilles_veille_ia_fr_2026_11_24_t5_nvidia",
+      "veilles_veille_ia_fr_2026_11_29_t1_nvidia",
+      "veilles_veille_ia_us_2026_11_24_t3_nvidia",
+      "veilles_veille_ia_us_2026_11_24_t6_nvidia",
+      "veilles_veille_ia_us_2026_11_26_t1",
+      "veilles_veilleiafr20261113t1",
+      "veilles_veilleiafr20261114t2_nvidia",
+      "xfusion"
+    ],
+    "26": [
+      "dossiers_2026_11_16_1_artex",
+      "dossiers_2026_11_16_1_curl",
+      "dossiers_2026_11_16_1_deepseek_flash",
+      "dossiers_2026_11_16_1_nmap",
+      "dossiers_2026_11_16_1_storm_3358",
+      "dossiers_2026_11_21_1_artex",
+      "dossiers_2026_11_21_1_autumn27",
+      "dossiers_2026_11_21_1_europeancommission",
+      "dossiers_2026_11_21_1_storm0940",
+      "dossiers_2026_11_21_1_sysper",
+      "dossiers_2026_11_27_1_artex",
+      "dossiers_2026_11_27_1_cia",
+      "dossiers_2026_11_27_1_commission_europeenne",
+      "dossiers_2026_11_27_1_crystal_typhoon",
+      "dossiers_2026_11_27_1_odni",
+      "dossiers_2026_11_27_1_onyx_sleet",
+      "dossiers_2026_11_27_1_pearl_sleet",
+      "dossiers_2026_11_27_1_salt_typhoon"
+    ],
+    "27": [
+      "eset",
+      "kasikornbank",
+      "ornans",
+      "veilles_veille_ia_fr_2026_11_22_t3",
+      "veilles_veille_ia_fr_2026_11_22_t3__ref__amazon",
+      "veilles_veille_ia_fr_2026_11_22_t3__ref__google",
+      "veilles_veille_ia_fr_2026_11_22_t3_anthropic_millionnaires",
+      "veilles_veille_ia_fr_2026_11_22_t3_black_friday_arnaques",
+      "veilles_veille_ia_fr_2026_11_22_t3_black_friday_ecommerce",
+      "veilles_veille_ia_fr_2026_11_22_t3_cinq_metiers_ia",
+      "veilles_veille_ia_fr_2026_11_22_t3_eset_protection",
+      "veilles_veille_ia_fr_2026_11_22_t3_google_pixel_11",
+      "veilles_veille_ia_fr_2026_11_22_t3_ia_photos_apparts",
+      "veilles_veille_ia_fr_2026_11_22_t3_micro_ia_portable",
+      "veilles_veille_ia_fr_2026_11_22_t3_ornans_affiches_bannies",
+      "veilles_veille_ia_fr_2026_11_22_t3_scandale_triche_coree",
+      "veilles_veille_ia_fr_2026_11_22_t3_smartphone_ia_marketing",
+      "veilles_veille_ia_fr_2026_11_22_t3_thailande_banque_retraite"
+    ],
+    "28": [
       "ai_development_bottleneck",
       "ai_work_emails",
       "global_ai_governance_index_2026",
@@ -773,7 +844,45 @@
       "veilles_veille_ia_us_2026_11_27_t6",
       "zip_forward_new_york"
     ],
-    "26": [
+    "29": [
+      "amazon_sagemaker",
+      "chatgpt",
+      "concept_ia_medias_droit",
+      "dossiers_2026_11_20_1_ai_agent",
+      "dossiers_2026_11_20_1_apple",
+      "dossiers_2026_11_20_1_google_assistant",
+      "dossiers_2026_11_20_1_macos",
+      "dossiers_2026_11_20_1_meta",
+      "dossiers_2026_11_20_1_siri_ai",
+      "entity_primevideo",
+      "google_gemini",
+      "ploy_ai_gateway",
+      "supermicro",
+      "veilles_veille_ia_dev_2026_11_20_t3",
+      "veilles_veille_ia_us_2026_11_15_t6",
+      "veilles_veille_ia_us_2026_11_20_t4",
+      "veilles_veilleiafr20261128t5"
+    ],
+    "30": [
+      "coreweave",
+      "dossiers_2026_11_27_2_ionos",
+      "dossiers_2026_11_27_2_marvell",
+      "dossiers_2026_11_27_2_photonique_ia",
+      "dossiers_2026_11_27_2_qant",
+      "dossiers_2026_11_27_2_towersemiconductor",
+      "feuilletons_f0011",
+      "veilles_veille_ia_cn_2026_11_11_t1",
+      "veilles_veille_ia_cn_2026_11_11_t1_aoshikang",
+      "veilles_veille_ia_cn_2026_11_11_t1_guangdong_province",
+      "veilles_veille_ia_cn_2026_11_11_t1_nanling_technology",
+      "veilles_veille_ia_cn_2026_11_11_t1_shanghai_film",
+      "veilles_veille_ia_fr_2026_11_11_t1",
+      "veilles_veille_ia_fr_2026_11_11_t1__ref__fractile",
+      "veilles_veille_ia_us_2026_11_11_t1",
+      "veilles_veille_ia_us_2026_11_11_t1_intel",
+      "veilles_veille_ia_us_2026_11_11_t1_seagate"
+    ],
+    "31": [
       "veilles_ai_consumer_investment",
       "veilles_ai_education_inquiry",
       "veilles_ai_face_swapping_controversy",
@@ -792,25 +901,7 @@
       "veilles_veille_ia_cn_2026_11_28_t6",
       "veilles_zhejiang_pump_valve_ai"
     ],
-    "27": [
-      "aa_coding_agent",
-      "feuilletons_f_0010__ref__claude_opus_5_5",
-      "github_code_scanning",
-      "github_copilot",
-      "github_enterprise_server",
-      "google_darrenmowry",
-      "google_gemini4neon",
-      "veilles_gpt_6_2_sol",
-      "veilles_mai_code_2",
-      "veilles_veille_ia_dev_2026_11_14_t5",
-      "veilles_veille_ia_dev_2026_11_18_t1",
-      "veilles_veille_ia_dev_2026_11_19_t2",
-      "veilles_veille_ia_us_2026_11_22_t4_document",
-      "veilles_veille_ia_us_2026_11_22_t4_ey",
-      "veilles_veille_ia_us_2026_11_22_t4_google",
-      "veilles_veille_ia_us_2026_11_22_t4_sausalito"
-    ],
-    "28": [
+    "32": [
       "apple_agent_ia",
       "bot_out_managers",
       "chauffage_ia_test",
@@ -828,7 +919,7 @@
       "tiktok_ia_transparence",
       "veilles_veille_ia_fr_2026_11_23_t6"
     ],
-    "29": [
+    "33": [
       "concept_ia_commerce",
       "concept_ia_education",
       "concept_ia_emploi",
@@ -846,25 +937,7 @@
       "veilles_veille_ia_fr_2026_11_26_t4",
       "veilles_veilleiafr20261114t5"
     ],
-    "30": [
-      "concept_us_export_controls",
-      "dossiers_2026_11_12_1_alice_huang",
-      "dossiers_2026_11_12_1_pekin",
-      "entity_nvidia",
-      "feng_ji",
-      "veilles_veille_ia_cn_2026_11_12_t7",
-      "veilles_veille_ia_cn_2026_11_28_t4",
-      "veilles_veille_ia_fr_2026_11_08_t5",
-      "veilles_veille_ia_fr_2026_11_09_t5_jensen_huang",
-      "veilles_veille_ia_fr_2026_11_24_t5_nvidia",
-      "veilles_veille_ia_us_2026_11_24_t3_nvidia",
-      "veilles_veille_ia_us_2026_11_24_t6_nvidia",
-      "veilles_veille_ia_us_2026_11_26_t1",
-      "veilles_veilleiafr20261113t1",
-      "veilles_veilleiafr20261114t2_nvidia",
-      "xfusion"
-    ],
-    "31": [
+    "34": [
       "veilles_article_ai_security_banking",
       "veilles_article_atlas_funding",
       "veilles_article_brain_models",
@@ -882,7 +955,24 @@
       "veilles_podcast_anthropic_benchmark",
       "veilles_veilleiaus20261112t7"
     ],
-    "32": [
+    "35": [
+      "ai_cyberattack",
+      "china",
+      "conductor",
+      "dossiers_2026_11_23_1_huggingface",
+      "dossiers_2026_11_23_1_incident_july_2026",
+      "feuilletons_f0048",
+      "gchq",
+      "glm52",
+      "ia_governance",
+      "meta",
+      "muse_ember",
+      "ncsc",
+      "openrouter",
+      "veilles_veille_ia_dev_2026_11_17_t5",
+      "veilles_veille_ia_us_2026_11_10_t2_irene_solaiman"
+    ],
+    "36": [
       "alibaba_ai",
       "bitcoin_miners_ai",
       "google_ai_studio",
@@ -899,24 +989,7 @@
       "snowflake_cortex",
       "veilles_veille_ia_fr_2026_11_12_t2"
     ],
-    "33": [
-      "amazon_bedrock",
-      "amazon_bedrock_trusted_access_api",
-      "anthropic_edc",
-      "anthropic_efs",
-      "attentive_model_context_protocol",
-      "aws",
-      "aws_nemo_switchyard",
-      "aws_strands_decider_v2",
-      "chatgpt_enterprise",
-      "snowflake_marketplace",
-      "veilles_openbot_1_0",
-      "veilles_os_neu",
-      "veilles_veille_ia_dev_2026_11_13_t1",
-      "veilles_veille_ia_dev_2026_11_17_t1",
-      "veilles_veille_ia_dev_2026_11_24_t3"
-    ],
-    "34": [
+    "37": [
       "concept_ia_market_volatility",
       "copilot",
       "dossiers_2026_11_23_3_aws",
@@ -933,24 +1006,7 @@
       "windows_11_copilot",
       "windows_server_2028"
     ],
-    "35": [
-      "dossiers_2026_11_20_3_samsung",
-      "recompose",
-      "sk_hynix",
-      "softbank",
-      "veilles_casrai",
-      "veilles_edpb",
-      "veilles_huawei",
-      "veilles_sk_hynix",
-      "veilles_veille_ia_cn_2026_11_15_t2",
-      "veilles_veille_ia_cn_2026_11_15_t2_nvidia",
-      "veilles_veille_ia_cn_2026_11_15_t2_shanghai_universities",
-      "veilles_veille_ia_us_2026_11_15_t3",
-      "veilles_veille_ia_us_2026_11_15_t3_cadence",
-      "veilles_veille_ia_us_2026_11_15_t3_weibuild",
-      "veilles_veille_ia_us_2026_11_25_t2_rebellions"
-    ],
-    "36": [
+    "38": [
       "genspark_secondbrain_voicepad",
       "perplexity_monitor_api",
       "unreal_engine_6",
@@ -967,39 +1023,40 @@
       "veilles_veille_ia_fr_2026_11_24_t3_pulselife_lyon",
       "veilles_veille_ia_fr_2026_11_24_t3_snowflake_ai_agents"
     ],
-    "37": [
-      "chuanyun_ai",
-      "deepal_l07",
-      "doubao_ai",
-      "hunyuan_ai",
-      "lg_energy_solution",
-      "samsung_sdi",
-      "sunmi_tech",
-      "tencent",
-      "veilles_veille_ia_cn_2026_11_15_t6",
-      "veilles_veille_ia_cn_2026_11_16_t1",
-      "veilles_veille_ia_cn_2026_11_16_t1_hy4flash",
-      "veilles_veille_ia_cn_2026_11_16_t1_motrixsim10",
-      "veilles_veille_ia_cn_2026_11_23_t6",
-      "wenduoduo_ai"
-    ],
-    "38": [
-      "dossiers_2026_11_16_1_artex",
-      "dossiers_2026_11_16_1_curl",
-      "dossiers_2026_11_16_1_deepseek_flash",
-      "dossiers_2026_11_16_1_nmap",
-      "dossiers_2026_11_16_1_storm_3358",
-      "dossiers_2026_11_21_1_storm0940",
-      "dossiers_2026_11_27_1_artex",
-      "dossiers_2026_11_27_1_cia",
-      "dossiers_2026_11_27_1_commission_europeenne",
-      "dossiers_2026_11_27_1_crystal_typhoon",
-      "dossiers_2026_11_27_1_odni",
-      "dossiers_2026_11_27_1_onyx_sleet",
-      "dossiers_2026_11_27_1_pearl_sleet",
-      "dossiers_2026_11_27_1_salt_typhoon"
-    ],
     "39": [
+      "veilles_veille_ia_us_2026_11_29_t6",
+      "veilles_veille_ia_us_2026_11_29_t6_ai_literacy",
+      "veilles_veille_ia_us_2026_11_29_t6_ai_spam",
+      "veilles_veille_ia_us_2026_11_29_t6_freshrobot",
+      "veilles_veille_ia_us_2026_11_29_t6_google_deepmind",
+      "veilles_veille_ia_us_2026_11_29_t6_gov_ai",
+      "veilles_veille_ia_us_2026_11_29_t6_hack1ova",
+      "veilles_veille_ia_us_2026_11_29_t6_jordi_visser",
+      "veilles_veille_ia_us_2026_11_29_t6_lausd",
+      "veilles_veille_ia_us_2026_11_29_t6_lee_jin_woo",
+      "veilles_veille_ia_us_2026_11_29_t6_p_vs_np",
+      "veilles_veille_ia_us_2026_11_29_t6_recipe_blogging",
+      "veilles_veille_ia_us_2026_11_29_t6_sk_ecosystem",
+      "veilles_veille_ia_us_2026_11_29_t6_sk_physical_ai",
+      "veilles_veille_ia_us_2026_11_29_t6_workplace_loneliness"
+    ],
+    "40": [
+      "andrej_karpathy",
+      "civilization_game",
+      "danfoss",
+      "hackertube",
+      "moe_models",
+      "prusa_mcp",
+      "prusa_research",
+      "veilles_veille_ia_dev_2026_11_26_t3__ref__claude",
+      "veilles_veille_ia_dev_2026_11_29_t4",
+      "veilles_veille_ia_dev_2026_11_29_t4_clear_rules_curbed_claudes_sandbox",
+      "veilles_veille_ia_dev_2026_11_29_t4_why_is_claude_so_slow",
+      "veilles_veille_ia_dev_2026_11_29_t5_claude_skills_to_master",
+      "veilles_veille_ia_fr_2026_11_08_t4",
+      "veilles_veille_ia_fr_2026_11_29_t5"
+    ],
+    "41": [
       "epochal",
       "fujitsu",
       "gartner",
@@ -1015,39 +1072,23 @@
       "veilles_veille_ia_us_2026_11_27_t3_qant",
       "xai"
     ],
-    "40": [
-      "veilles_ai_market_trends",
-      "veilles_apollo_go",
-      "veilles_baidu",
-      "veilles_baidu_world_2026",
-      "veilles_cxmt",
-      "veilles_embodied_ai",
-      "veilles_intelligent_organization",
-      "veilles_meta",
-      "veilles_muse_ai",
-      "veilles_robin_li",
-      "veilles_suno",
-      "veilles_ustc",
-      "veilles_veille_ia_cn_2026_11_12_t1",
-      "veilles_veille_ia_cn_2026_11_17_t3"
-    ],
-    "41": [
-      "veilles_amd",
-      "veilles_chinamobile",
-      "veilles_datacanvas",
-      "veilles_epyc_9006_sp7",
-      "veilles_jieli_tech",
-      "veilles_jl280n_jl380n_jl681n",
-      "veilles_palantir",
-      "veilles_physicalaifactory",
-      "veilles_pingtouge",
-      "veilles_veille_ia_cn_2026_11_10_t1",
-      "veilles_veilleiacn20261126t2",
-      "veilles_veilleiaus20261108t4",
-      "veilles_xiaocai_arxiv261107042",
-      "veilles_zen6"
-    ],
     "42": [
+      "github_code_scanning",
+      "github_copilot",
+      "github_enterprise_server",
+      "veilles_veille_ia_dev_2026_11_14_t5",
+      "veilles_veille_ia_dev_2026_11_17_t2",
+      "veilles_veille_ia_dev_2026_11_17_t2_bytevoice",
+      "veilles_veille_ia_dev_2026_11_17_t2_cuttlefish_md",
+      "veilles_veille_ia_dev_2026_11_17_t2_puffin",
+      "veilles_veille_ia_dev_2026_11_17_t2_stateweave",
+      "veilles_veille_ia_dev_2026_11_17_t2_superpowers",
+      "veilles_veille_ia_dev_2026_11_17_t2_swarm_skills",
+      "veilles_veille_ia_dev_2026_11_17_t2_vs_code",
+      "veilles_veille_ia_dev_2026_11_29_t2_ai_hat_plus_2",
+      "veilles_veille_ia_dev_2026_11_29_t2_raspberry_pi_5"
+    ],
+    "43": [
       "agentic_ai_foundation",
       "veilles_veille_ia_dev_2026_11_18_t2_amazon_sagemaker_hyperpod",
       "veilles_veille_ia_dev_2026_11_18_t2_codex_cli",
@@ -1062,7 +1103,7 @@
       "veilles_veille_ia_dev_2026_11_23_t4",
       "vibe_coding"
     ],
-    "43": [
+    "44": [
       "ai",
       "centre_international_ia_militaire_rennes",
       "comite_usage_ia_sante",
@@ -1077,22 +1118,22 @@
       "feuilletons_f0021",
       "veilles_veille_ia_fr_2026_11_23_t1"
     ],
-    "44": [
-      "aws_emulator",
-      "veilles_smithy_api",
-      "veilles_veille_ia_dev_2026_11_21_t1_agent_toolkit_for_aws",
-      "veilles_veille_ia_dev_2026_11_21_t1_artex",
-      "veilles_veille_ia_dev_2026_11_21_t1_clawdos",
-      "veilles_veille_ia_dev_2026_11_21_t1_codex",
-      "veilles_veille_ia_dev_2026_11_21_t1_devin",
-      "veilles_veille_ia_dev_2026_11_21_t1_document",
-      "veilles_veille_ia_dev_2026_11_21_t1_eclipse",
-      "veilles_veille_ia_dev_2026_11_21_t1_mastra",
-      "veilles_veille_ia_dev_2026_11_21_t1_opencomputer",
-      "veilles_veille_ia_dev_2026_11_21_t1_tamekoshi",
-      "veilles_veille_ia_dev_2026_11_21_t1_testsprite_4_0"
-    ],
     "45": [
+      "apiiro",
+      "aqua_google",
+      "cam_software",
+      "claude_code",
+      "claude_managed_agents",
+      "claude_settings_local_json",
+      "croo_skill",
+      "twelve_weeks",
+      "veilles_veille_ia_dev_2026_11_14_t6",
+      "veilles_veille_ia_dev_2026_11_23_t2",
+      "veilles_veille_ia_dev_2026_11_26_t5",
+      "veilles_veille_ia_dev_2026_11_29_t4_preliminary_claude_code_benchmark",
+      "veilles_veille_ia_dev_2026_11_29_t6_karpathys_claude_code_maps"
+    ],
+    "46": [
       "colette_kress",
       "dossiers_2026_11_12_1_baird",
       "dossiers_2026_11_12_1_harvey_c_jones",
@@ -1107,7 +1148,7 @@
       "dossiers_2026_11_20_2_nvidia",
       "dossiers_2026_11_20_2_rubin"
     ],
-    "46": [
+    "47": [
       "concept_ai_debt_concerns",
       "concept_ai_economic_impact",
       "concept_ai_market_volatility",
@@ -1122,7 +1163,7 @@
       "veilles_veille_ia_us_2026_11_25_t1",
       "veilles_veille_ia_us_2026_11_26_t2"
     ],
-    "47": [
+    "48": [
       "veilles_ai_agriculture_contest",
       "veilles_ai_cyber_risk",
       "veilles_ai_market_revaluation",
@@ -1137,7 +1178,22 @@
       "veilles_physical_ai_stocks",
       "veilles_veille_ia_cn_2026_11_23_t5"
     ],
-    "48": [
+    "49": [
+      "veilles_veille_ia_dev_2026_11_29_t1",
+      "veilles_veille_ia_dev_2026_11_29_t1_anthropic_messages_api",
+      "veilles_veille_ia_dev_2026_11_29_t1_azure_ai_gateway",
+      "veilles_veille_ia_dev_2026_11_29_t1_claude_desktop",
+      "veilles_veille_ia_dev_2026_11_29_t1_datasette_charts",
+      "veilles_veille_ia_dev_2026_11_29_t1_datasette_charts_pie",
+      "veilles_veille_ia_dev_2026_11_29_t1_lingsante_3_1_flash",
+      "veilles_veille_ia_dev_2026_11_29_t1_maxtext",
+      "veilles_veille_ia_dev_2026_11_29_t1_ocria_nano_1",
+      "veilles_veille_ia_dev_2026_11_29_t1_opencrawl",
+      "veilles_veille_ia_dev_2026_11_29_t1_pytorch_greenlight",
+      "veilles_veille_ia_dev_2026_11_29_t1_stacktrace",
+      "veilles_veille_ia_dev_2026_11_29_t1_verified_garbage"
+    ],
+    "50": [
       "veilles_veille_ia_us_2026_11_25_t6",
       "veilles_veille_ia_us_2026_11_25_t6_anthropic_junk",
       "veilles_veille_ia_us_2026_11_25_t6_arthur_hayes",
@@ -1152,7 +1208,7 @@
       "veilles_veille_ia_us_2026_11_25_t6_trust_agents",
       "veilles_veille_ia_us_2026_11_25_t6_wsj_brakes"
     ],
-    "49": [
+    "51": [
       "adobe_creative_cloud",
       "adobe_firefly",
       "anthropic_claude",
@@ -1166,21 +1222,7 @@
       "veilles_veille_ia_dev_2026_11_20_t4",
       "veilles_veille_ia_dev_2026_11_20_t5"
     ],
-    "50": [
-      "ai_cyberattack",
-      "conductor",
-      "dossiers_2026_11_23_1_huggingface",
-      "dossiers_2026_11_23_1_incident_july_2026",
-      "gchq",
-      "glm52",
-      "meta",
-      "muse_ember",
-      "ncsc",
-      "veilles_veille_ia_dev_2026_11_17_t5",
-      "veilles_veille_ia_us_2026_11_10_t2_irene_solaiman",
-      "vercel"
-    ],
-    "51": [
+    "52": [
       "ai_hallucination_challenge",
       "baidu_ai_models",
       "china_ai_competition",
@@ -1194,21 +1236,21 @@
       "veilles_veille_ia_cn_2026_11_14_t1",
       "veilles_wu_qing_ai_capital"
     ],
-    "52": [
-      "amazon_sagemaker",
-      "dossiers_2026_11_20_1_ai_agent",
-      "dossiers_2026_11_20_1_apple",
-      "dossiers_2026_11_20_1_google_assistant",
-      "dossiers_2026_11_20_1_macos",
-      "dossiers_2026_11_20_1_meta",
-      "dossiers_2026_11_20_1_siri_ai",
-      "google_gemini",
-      "ploy_ai_gateway",
-      "supermicro",
-      "veilles_veille_ia_dev_2026_11_20_t3",
-      "veilles_veille_ia_us_2026_11_20_t4"
-    ],
     "53": [
+      "amazon_bedrock",
+      "amazon_bedrock_trusted_access_api",
+      "anthropic_edc",
+      "anthropic_efs",
+      "attentive_model_context_protocol",
+      "aws",
+      "aws_nemo_switchyard",
+      "aws_strands_decider_v2",
+      "chatgpt_enterprise",
+      "snowflake_marketplace",
+      "veilles_veille_ia_dev_2026_11_17_t1",
+      "veilles_veille_ia_dev_2026_11_24_t3"
+    ],
+    "54": [
       "apec",
       "dossiers_2026_11_13_2_barclays_research",
       "dossiers_2026_11_13_2_robotics_industry",
@@ -1222,35 +1264,35 @@
       "veilles_veille_ia_cn_2026_11_19_t1",
       "veilles_veilleiafr20261112t1"
     ],
-    "54": [
-      "canonical_surge",
-      "concept_llm_evaluation",
-      "openai_chatgptbusinesshub",
-      "openai_gpt62astra",
-      "ubuntu_os",
-      "veilles_claude_fable_5_2",
-      "veilles_veille_ia_dev_2026_11_17_t2_datasette",
-      "veilles_veille_ia_dev_2026_11_17_t2_datasette_maplibre",
-      "veilles_veille_ia_dev_2026_11_22_t4",
-      "veilles_veille_ia_dev_2026_11_27_t4",
-      "veilles_veille_ia_fr_2026_11_27_t1_martin_cid_magazine",
-      "veilles_veilleiafr20261119t4"
-    ],
     "55": [
-      "chatgpt",
-      "chatgpt_wallet",
-      "concept_ia_medias_droit",
-      "dossiers_2026_11_17_2_agent_pay",
-      "dossiers_2026_11_17_2_chatgpt_pro",
-      "dossiers_2026_11_17_2_verifiable_intent",
-      "entity_primevideo",
-      "feuilletons_f0019_mastercard",
-      "prusa_mcp",
-      "prusa_research",
-      "veilles_veille_ia_us_2026_11_15_t6",
-      "veilles_veilleiafr20261128t5"
+      "apple",
+      "century_securities",
+      "feuilletons_f0051",
+      "harbor",
+      "homeview_27_2_1",
+      "ios_27_3",
+      "logic_pro",
+      "ping_an_oneconnect",
+      "siri",
+      "siri_ai",
+      "veilles_veille_ia_cn_2026_11_27_t4",
+      "veilles_veille_ia_fr_2026_11_11_t2"
     ],
     "56": [
+      "box",
+      "dell",
+      "hunyuan_ai",
+      "lg_energy_solution",
+      "samsung_sdi",
+      "tencent",
+      "veilles_veille_ia_cn_2026_11_15_t6",
+      "veilles_veille_ia_cn_2026_11_16_t1",
+      "veilles_veille_ia_cn_2026_11_16_t1_hy4flash",
+      "veilles_veille_ia_cn_2026_11_16_t1_motrixsim10",
+      "veilles_veille_ia_cn_2026_11_25_t2",
+      "veilles_veille_ia_fr_2026_11_17_t1"
+    ],
+    "57": [
       "chatgpt_ads",
       "codex",
       "google_ai_mode",
@@ -1264,7 +1306,7 @@
       "veilles_veille_ia_fr_2026_11_28_t2_elasticsearch",
       "veilles_veille_ia_fr_2026_11_28_t2_java4shell"
     ],
-    "57": [
+    "58": [
       "concept_gouvernance_ia",
       "dossiers_2026_11_24_1_onu",
       "dossiers_2026_11_25_1_onu",
@@ -1278,35 +1320,34 @@
       "veilles_veille_ia_us_2026_11_24_t6_un",
       "veilles_veilleiacn20261124t1"
     ],
-    "58": [
-      "coreweave",
-      "feuilletons_f0011",
-      "veilles_veille_ia_cn_2026_11_11_t1",
-      "veilles_veille_ia_cn_2026_11_11_t1_aoshikang",
-      "veilles_veille_ia_cn_2026_11_11_t1_guangdong_province",
-      "veilles_veille_ia_cn_2026_11_11_t1_nanling_technology",
-      "veilles_veille_ia_cn_2026_11_11_t1_shanghai_film",
-      "veilles_veille_ia_fr_2026_11_11_t1",
-      "veilles_veille_ia_fr_2026_11_11_t1__ref__fractile",
-      "veilles_veille_ia_us_2026_11_11_t1",
-      "veilles_veille_ia_us_2026_11_11_t1_intel",
-      "veilles_veille_ia_us_2026_11_11_t1_seagate"
-    ],
     "59": [
-      "decart",
-      "dossiers_2026_11_23_3_amazon",
-      "dossiers_2026_11_23_3_globalstar",
-      "dossiers_2026_11_23_3_mgm",
-      "dossiers_2026_11_23_3_nvidia",
-      "dossiers_2026_11_23_3_sequoiacapital",
-      "dossiers_2026_11_23_3_trainium3",
-      "feuilletons_f0041",
-      "feuilletons_f0041_amazon",
-      "veilles_veille_ia_cn_2026_11_22_t2",
-      "veilles_veille_ia_cn_2026_11_22_t2__ref__entity_amazon",
-      "veilles_veille_ia_cn_2026_11_22_t2__ref__entity_tencent"
+      "veilles_docker",
+      "veilles_gemini",
+      "veilles_google",
+      "veilles_huawei",
+      "veilles_mandiant",
+      "veilles_palantir",
+      "veilles_pixel11pro",
+      "veilles_sk_hynix",
+      "veilles_ubs",
+      "veilles_veille_ia_us_2026_11_26_t5",
+      "veilles_veilleiaus20261108t4",
+      "veilles_xiaocai_arxiv261107042"
     ],
     "60": [
+      "agent_gateways",
+      "daisyrose_27b",
+      "google_gemini_mac",
+      "liquid_ai_d1_2",
+      "microsoft_foundry_iq",
+      "perplexity_orchestrator_api",
+      "qwen3_8_27b",
+      "veilles_veille_ia_dev_2026_11_19_t1_google",
+      "veilles_veille_ia_dev_2026_11_19_t1_xai",
+      "veilles_veille_ia_dev_2026_11_19_t3",
+      "veilles_veille_ia_dev_2026_11_20_t1"
+    ],
+    "61": [
       "agentmon_live",
       "claude_for_manufacturing",
       "codenotary",
@@ -1319,31 +1360,18 @@
       "veilles_veille_ia_dev_2026_11_18_t4",
       "veilles_veille_ia_dev_2026_11_24_t2"
     ],
-    "61": [
-      "apiiro",
-      "aqua_google",
-      "cam_software",
-      "claude_code",
-      "claude_managed_agents",
-      "claude_settings_local_json",
-      "croo_skill",
-      "twelve_weeks",
-      "veilles_veille_ia_dev_2026_11_14_t6",
-      "veilles_veille_ia_dev_2026_11_23_t2",
-      "veilles_veille_ia_dev_2026_11_26_t5"
-    ],
     "62": [
-      "appel_de_paris",
-      "arthur_mensch",
-      "dossiers_2026_11_20_3_dario_amodei",
-      "dossiers_2026_11_25_1_ia_militaires",
-      "dossiers_2026_11_26_1",
-      "dossiers_2026_11_26_1__ref__google",
-      "dossiers_2026_11_26_1__ref__ibm",
-      "letemps",
-      "ofcs",
-      "revuetech",
-      "sam_altman"
+      "ansm",
+      "centres_antipoison",
+      "gemini",
+      "lian",
+      "minimax",
+      "muse_meta",
+      "new_york_state",
+      "rencontres_numeriques_pays_basque",
+      "veilles_veille_ia_fr_2026_11_26_t3",
+      "veilles_veille_ia_fr_2026_11_27_t3",
+      "veilles_veille_ia_us_2026_11_29_t3"
     ],
     "63": [
       "aws_bedrock_agentcore",
@@ -1385,6 +1413,19 @@
       "veilles_veille_ia_dev_2026_11_16_t2"
     ],
     "66": [
+      "deepseek_r1",
+      "laminar",
+      "openai_o1_preview",
+      "qwen3_coder_30b_a3b",
+      "veilles_veille_ia_dev_2026_11_25_t1",
+      "veilles_veille_ia_dev_2026_11_26_t2",
+      "veilles_veille_ia_dev_2026_11_26_t2_claude_messages_api",
+      "veilles_veille_ia_dev_2026_11_26_t2_epochal_ai",
+      "veilles_veille_ia_dev_2026_11_26_t2_microsoft_ignite_2026",
+      "veilles_veille_ia_dev_2026_11_26_t2_nemotron_3_5",
+      "veilles_veille_ia_dev_2026_11_26_t2_ubuntu_ai_launcher"
+    ],
+    "67": [
       "dossiers_2026_11_15_2",
       "dossiers_2026_11_15_2_data_centers",
       "dossiers_2026_11_15_2_environmental_impact",
@@ -1397,7 +1438,7 @@
       "dossiers_2026_11_15_2_source_5",
       "dossiers_2026_11_15_2_tech_giants"
     ],
-    "67": [
+    "68": [
       "dossiers_2026_11_22_1_andrew_sutherland",
       "dossiers_2026_11_22_1_kevin_buzzard",
       "gpt_6_astra",
@@ -1410,7 +1451,7 @@
       "veilles_veilleiafr20261114t2_shield",
       "yann_lecun"
     ],
-    "68": [
+    "69": [
       "veilles_agent_skills",
       "veilles_agentrun",
       "veilles_claude_meetings",
@@ -1423,7 +1464,46 @@
       "veilles_veille_ia_dev_2026_11_20_t2",
       "veilles_veille_ia_dev_2026_11_28_t1_swe_2_1"
     ],
-    "69": [
+    "70": [
+      "veilles_ai_stock_bubble",
+      "veilles_blackline",
+      "veilles_japan_exchange_group",
+      "veilles_kospi",
+      "veilles_marches_financiers",
+      "veilles_nasdaq_100",
+      "veilles_nvidia",
+      "veilles_projetkessel",
+      "veilles_veille_ia_fr_2026_11_16_t2",
+      "veilles_veille_ia_us_2026_11_20_t1",
+      "veilles_veille_ia_us_2026_11_23_t1"
+    ],
+    "71": [
+      "veilles_amd",
+      "veilles_chinamobile",
+      "veilles_datacanvas",
+      "veilles_epyc_9006_sp7",
+      "veilles_jieli_tech",
+      "veilles_jl280n_jl380n_jl681n",
+      "veilles_physicalaifactory",
+      "veilles_pingtouge",
+      "veilles_veille_ia_cn_2026_11_10_t1",
+      "veilles_veilleiacn20261126t2",
+      "veilles_zen6"
+    ],
+    "72": [
+      "veilles_apple",
+      "veilles_cepd",
+      "veilles_ibm",
+      "veilles_icaid",
+      "veilles_minimax",
+      "veilles_otan",
+      "veilles_smic",
+      "veilles_veille_ia_fr_2026_11_15_t1",
+      "veilles_veille_ia_fr_2026_11_28_t2_apple",
+      "veilles_veille_ia_fr_2026_11_28_t2_talkie",
+      "veilles_veilleiafr20261115t2"
+    ],
+    "73": [
       "veilles_bfm",
       "veilles_ifop",
       "veilles_ipsos",
@@ -1436,7 +1516,7 @@
       "veilles_science_et_vie",
       "veilles_veille_ia_fr_2026_11_25_t2"
     ],
-    "70": [
+    "74": [
       "veilles_veille_ia_cn_2026_11_18_t7",
       "veilles_veille_ia_cn_2026_11_18_t7_article_apec_coop",
       "veilles_veille_ia_cn_2026_11_18_t7_article_blcu_contest",
@@ -1449,7 +1529,20 @@
       "veilles_veille_ia_cn_2026_11_18_t7_article_tibet_platform",
       "veilles_veille_ia_cn_2026_11_18_t7_article_uestc_prof"
     ],
-    "71": [
+    "75": [
+      "veilles_veille_ia_cn_2026_11_29_t3",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_1",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_10",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_2",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_3",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_4",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_5",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_6",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_7",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_8",
+      "veilles_veille_ia_cn_2026_11_29_t3_article_9"
+    ],
+    "76": [
       "veilles_veille_ia_fr_2026_11_17_t3",
       "veilles_veille_ia_fr_2026_11_17_t3_amazon_alexa",
       "veilles_veille_ia_fr_2026_11_17_t3_apple_glasses",
@@ -1462,19 +1555,19 @@
       "veilles_veille_ia_fr_2026_11_17_t3_ovhcloud_olala_mini",
       "veilles_veille_ia_fr_2026_11_17_t3_samsung_one_ui"
     ],
-    "72": [
-      "agent_arena",
-      "claude_mythos",
-      "concept_ia_sante",
-      "entity_bharat_semi",
-      "entity_google",
-      "entity_qwen4_max",
-      "veilles_veille_ia_dev_2026_11_17_t3",
-      "veilles_veille_ia_fr_2026_11_16_t4",
-      "veilles_veilleiafr20261128t4",
-      "vera_rubin"
+    "77": [
+      "aecj",
+      "amazon",
+      "amine_benyamina",
+      "comite_experts_francais",
+      "ebay",
+      "google_agent_compute_engine",
+      "raphael_gaillard",
+      "trump_administration",
+      "veilles_veille_ia_us_2026_11_16_t1",
+      "veilles_veille_ia_us_2026_11_22_t1"
     ],
-    "73": [
+    "78": [
       "ai_agent_data_leak_incident",
       "apa_workplace_ai_guidance",
       "berlin_military_ai_event_outrage",
@@ -1486,55 +1579,43 @@
       "tom_lee_ai_market_outlook",
       "veilles_veille_ia_us_2026_11_22_t6"
     ],
-    "74": [
-      "andrej_karpathy",
-      "civilization_game",
-      "dead_souls",
-      "gigachat",
-      "gogol",
-      "hackertube",
-      "moe_models",
-      "sber",
-      "veilles_veille_ia_cn_2026_11_28_t3",
-      "veilles_veille_ia_fr_2026_11_08_t4"
+    "79": [
+      "chine",
+      "schneider_electric",
+      "tsmc",
+      "veilles_bodywhat",
+      "veilles_motivair",
+      "veilles_sacem",
+      "veilles_sandisk",
+      "veilles_tidal",
+      "veilles_veille_ia_fr_2026_11_20_t3",
+      "veilles_veille_ia_fr_2026_11_27_t4"
     ],
-    "75": [
-      "anshi_china",
-      "baidu_maps",
-      "feuilletons_f0015_guoxing_aerospace",
-      "feuilletons_f0015_star_compute",
-      "omdia",
-      "risc_v",
-      "star_compute_project",
-      "veilles_veille_ia_cn_2026_11_13_t3",
-      "zhang_qiuming",
-      "zhipu"
+    "80": [
+      "dossiers_2026_11_18_1_autopilot",
+      "dossiers_2026_11_18_1_code",
+      "dossiers_2026_11_18_1_copilot_workspaces",
+      "dossiers_2026_11_18_1_cowork",
+      "dossiers_2026_11_18_1_dynamics_365",
+      "dossiers_2026_11_18_1_home",
+      "dossiers_2026_11_18_1_journaldunet",
+      "dossiers_2026_11_18_1_salesforce_in_copilot",
+      "veilles_veille_ia_dev_2026_11_27_t2_azure",
+      "veilles_veille_ia_dev_2026_11_27_t2_microsoft_copilot"
     ],
-    "76": [
-      "cairn_framework",
-      "danfoss",
-      "david_fincher",
-      "levent_alpoge",
-      "monai_label",
-      "veilles_veille_ia_dev_2026_11_21_t3_riemann_hypothesis",
-      "veilles_veille_ia_dev_2026_11_26_t3__ref__claude",
-      "veilles_veille_ia_fr_2026_11_22_t6",
-      "veilles_veille_ia_us_2026_11_21_t6",
-      "veilles_veille_ia_us_2026_11_21_t7"
+    "81": [
+      "dossiers_2026_11_20_3_samsung",
+      "recompose",
+      "sk_hynix",
+      "veilles_veille_ia_cn_2026_11_15_t2",
+      "veilles_veille_ia_cn_2026_11_15_t2_nvidia",
+      "veilles_veille_ia_cn_2026_11_15_t2_shanghai_universities",
+      "veilles_veille_ia_us_2026_11_15_t3",
+      "veilles_veille_ia_us_2026_11_15_t3_cadence",
+      "veilles_veille_ia_us_2026_11_15_t3_weibuild",
+      "veilles_veille_ia_us_2026_11_25_t2_rebellions"
     ],
-    "77": [
-      "jd_com",
-      "veilles_veille_ia_cn_2026_11_12_t3",
-      "veilles_veille_ia_cn_2026_11_12_t3_aorong_yunke",
-      "veilles_veille_ia_cn_2026_11_12_t3_bytedance",
-      "veilles_veille_ia_cn_2026_11_12_t3_deepseek",
-      "veilles_veille_ia_cn_2026_11_12_t3_doubao",
-      "veilles_veille_ia_cn_2026_11_12_t3_greenland_nanchang_opc",
-      "veilles_veille_ia_cn_2026_11_12_t3_kimi",
-      "veilles_veille_ia_cn_2026_11_12_t3_taobao",
-      "veilles_veille_ia_cn_2026_11_12_t3_xirang_cup"
-    ],
-    "78": [
+    "82": [
       "ubuntu_desktop",
       "veilles_veille_ia_cn_2026_11_27_t9",
       "veilles_veille_ia_cn_2026_11_27_t9_bosch",
@@ -1546,7 +1627,7 @@
       "veilles_veille_ia_cn_2026_11_27_t9_rockchip",
       "veilles_veille_ia_cn_2026_11_27_t9_ubuntu_launcher"
     ],
-    "79": [
+    "83": [
       "veilles_veille_ia_cn_2026_11_15_t1",
       "veilles_veille_ia_cn_2026_11_15_t1_ai_short_dramas",
       "veilles_veille_ia_cn_2026_11_15_t1_investment_jie",
@@ -1558,7 +1639,29 @@
       "veilles_veille_ia_cn_2026_11_22_t4_tesla_fsd_v15",
       "veilles_veille_ia_cn_2026_11_22_t4_tesla_reality_view"
     ],
-    "80": [
+    "84": [
+      "ada_space",
+      "alibaba",
+      "baidu",
+      "feuilletons_f0026",
+      "greatwall_robotics",
+      "jd_com",
+      "qwen_5",
+      "unisound",
+      "veilles_veille_ia_cn_2026_11_13_t6"
+    ],
+    "85": [
+      "agent_arena",
+      "chatgpt_wallet",
+      "claude_mythos",
+      "dossiers_2026_11_17_2_agent_pay",
+      "dossiers_2026_11_17_2_chatgpt_pro",
+      "dossiers_2026_11_17_2_verifiable_intent",
+      "feuilletons_f0019_mastercard",
+      "veilles_veille_ia_dev_2026_11_17_t3",
+      "vera_rubin"
+    ],
+    "86": [
       "ai_governance",
       "concept_ai_security",
       "concept_deepfake_fraud",
@@ -1569,7 +1672,29 @@
       "veilles_veille_ia_us_2026_11_23_t4",
       "veilles_veilleiacn20261126t1"
     ],
-    "81": [
+    "87": [
+      "ai_labor_impact",
+      "google_cloud",
+      "kling_image_4_0",
+      "kuaishou_kling_ai",
+      "mckinsey",
+      "sap",
+      "veilles_veille_ia_cn_2026_11_17_t2",
+      "veilles_veille_ia_us_2026_11_27_t2",
+      "veilles_veille_ia_us_2026_11_29_t2"
+    ],
+    "88": [
+      "anshi_china",
+      "baidu_maps",
+      "guoxing_aerospace",
+      "omdia",
+      "risc_v",
+      "star_compute_project",
+      "veilles_veille_ia_cn_2026_11_13_t3",
+      "zhang_qiuming",
+      "zhipu"
+    ],
+    "89": [
       "arduino",
       "databricks",
       "perplexity",
@@ -1580,29 +1705,18 @@
       "veilles_veille_ia_us_2026_11_22_t3_document",
       "veilles_veille_ia_us_2026_11_22_t3_meta_platforms"
     ],
-    "82": [
-      "arrow_electronics",
-      "bureau_veritas",
-      "gpt_5_1",
-      "seco",
-      "topo_solutions",
-      "veilles_veille_ia_fr_2026_11_23_t2",
-      "veilles_veille_ia_fr_2026_11_23_t2__ref__amazon",
-      "veilles_veille_ia_fr_2026_11_23_t2__ref__apple",
-      "veilles_veille_ia_fr_2026_11_23_t2__ref__google"
+    "90": [
+      "cairn_framework",
+      "david_fincher",
+      "feuilletons_f0036_anthropic_claude",
+      "levent_alpoge",
+      "monai_label",
+      "veilles_veille_ia_dev_2026_11_21_t3_riemann_hypothesis",
+      "veilles_veille_ia_fr_2026_11_22_t6",
+      "veilles_veille_ia_us_2026_11_21_t6",
+      "veilles_veille_ia_us_2026_11_21_t7"
     ],
-    "83": [
-      "concept_ai_infrastructure",
-      "entity_alibaba",
-      "entity_moore_threads",
-      "entity_tencent",
-      "entity_thunderobot",
-      "veilles_veille_ia_cn_2026_11_20_t1",
-      "veilles_veille_ia_cn_2026_11_20_t2",
-      "veilles_veille_ia_cn_2026_11_20_t3",
-      "veilles_veille_ia_cn_2026_11_24_t4"
-    ],
-    "84": [
+    "91": [
       "dossiers_2026_11_21_3_andrew_sutherland",
       "dossiers_2026_11_21_3_anthropic",
       "dossiers_2026_11_21_3_claude",
@@ -1613,7 +1727,7 @@
       "dossiers_2026_11_21_3_mit",
       "dossiers_2026_11_21_3_riemann_hypothesis"
     ],
-    "85": [
+    "92": [
       "dossiers_2026_11_28_2_charles_guillemet",
       "dossiers_2026_11_28_2_dossier",
       "dossiers_2026_11_28_2_hacked_com",
@@ -1624,29 +1738,29 @@
       "dossiers_2026_11_28_2_numerama_com",
       "dossiers_2026_11_28_2_pqc"
     ],
-    "86": [
-      "schneider_electric",
-      "tsmc",
-      "veilles_bodywhat",
-      "veilles_motivair",
-      "veilles_sacem",
-      "veilles_sandisk",
-      "veilles_tidal",
-      "veilles_veille_ia_fr_2026_11_20_t3",
-      "veilles_veille_ia_fr_2026_11_27_t4"
+    "93": [
+      "fireworks_ai",
+      "obsidian",
+      "veilles_cursor",
+      "veilles_malicious_extension",
+      "veilles_openbot_1_0",
+      "veilles_os_neu",
+      "veilles_veille_ia_dev_2026_11_13_t1",
+      "veilles_veille_ia_dev_2026_11_15_t1",
+      "veilles_veille_ia_fr_2026_11_12_t4__ref__notion"
     ],
-    "87": [
-      "veilles_apple",
-      "veilles_cepd",
-      "veilles_ibm",
-      "veilles_icaid",
-      "veilles_minimax",
-      "veilles_otan",
-      "veilles_veille_ia_fr_2026_11_28_t2_apple",
-      "veilles_veille_ia_fr_2026_11_28_t2_talkie",
-      "veilles_veilleiafr20261115t2"
+    "94": [
+      "veilles_ai_market_trends",
+      "veilles_apollo_go",
+      "veilles_baidu",
+      "veilles_cxmt",
+      "veilles_meta",
+      "veilles_muse_ai",
+      "veilles_suno",
+      "veilles_ustc",
+      "veilles_veille_ia_cn_2026_11_17_t3"
     ],
-    "88": [
+    "95": [
       "veilles_cisco_systems",
       "veilles_dan_ives",
       "veilles_deepseek",
@@ -1657,7 +1771,18 @@
       "veilles_qumulo",
       "veilles_veille_ia_us_2026_11_28_t4"
     ],
-    "89": [
+    "96": [
+      "veilles_veille_ia_cn_2026_11_12_t3",
+      "veilles_veille_ia_cn_2026_11_12_t3_aorong_yunke",
+      "veilles_veille_ia_cn_2026_11_12_t3_bytedance",
+      "veilles_veille_ia_cn_2026_11_12_t3_deepseek",
+      "veilles_veille_ia_cn_2026_11_12_t3_doubao",
+      "veilles_veille_ia_cn_2026_11_12_t3_greenland_nanchang_opc",
+      "veilles_veille_ia_cn_2026_11_12_t3_kimi",
+      "veilles_veille_ia_cn_2026_11_12_t3_taobao",
+      "veilles_veille_ia_cn_2026_11_12_t3_xirang_cup"
+    ],
+    "97": [
       "veilles_veille_ia_cn_2026_11_23_t3",
       "veilles_veille_ia_cn_2026_11_23_t3_kedali",
       "veilles_veille_ia_cn_2026_11_23_t3_microsoft",
@@ -1668,18 +1793,18 @@
       "veilles_veille_ia_cn_2026_11_23_t3_shangweixincai",
       "veilles_veille_ia_cn_2026_11_23_t3_yushukeji"
     ],
-    "90": [
-      "veilles_veille_ia_dev_2026_11_17_t2",
-      "veilles_veille_ia_dev_2026_11_17_t2_bytevoice",
-      "veilles_veille_ia_dev_2026_11_17_t2_cuttlefish_md",
-      "veilles_veille_ia_dev_2026_11_17_t2_puffin",
-      "veilles_veille_ia_dev_2026_11_17_t2_stateweave",
-      "veilles_veille_ia_dev_2026_11_17_t2_superpowers",
-      "veilles_veille_ia_dev_2026_11_17_t2_swarm_skills",
-      "veilles_veille_ia_dev_2026_11_17_t2_tokendoctor",
-      "veilles_veille_ia_dev_2026_11_17_t2_vs_code"
+    "98": [
+      "veilles_veille_ia_dev_2026_11_27_t2",
+      "veilles_veille_ia_dev_2026_11_27_t2_anthropic_siren",
+      "veilles_veille_ia_dev_2026_11_27_t2_capy",
+      "veilles_veille_ia_dev_2026_11_27_t2_circleci",
+      "veilles_veille_ia_dev_2026_11_27_t2_clay",
+      "veilles_veille_ia_dev_2026_11_27_t2_dingent",
+      "veilles_veille_ia_dev_2026_11_27_t2_nexos_ai",
+      "veilles_veille_ia_dev_2026_11_27_t2_prime_bpm",
+      "veilles_veille_ia_dev_2026_11_27_t2_vortiq_x"
     ],
-    "91": [
+    "99": [
       "veilles_veille_ia_fr_2026_11_25_t5",
       "veilles_veille_ia_fr_2026_11_25_t5_cyberattaques_ia",
       "veilles_veille_ia_fr_2026_11_25_t5_espagne_elections_ia",
@@ -1690,27 +1815,7 @@
       "veilles_veille_ia_fr_2026_11_25_t5_stade_brestois_ia",
       "veilles_veille_ia_fr_2026_11_25_t5_tidal_ia_ban"
     ],
-    "92": [
-      "ada_space",
-      "alibaba",
-      "baidu",
-      "feuilletons_f0026",
-      "greatwall_robotics",
-      "qwen_5",
-      "unisound",
-      "veilles_veille_ia_cn_2026_11_13_t6"
-    ],
-    "93": [
-      "ai_labor_impact",
-      "google_cloud",
-      "kling_image_4_0",
-      "kuaishou_kling_ai",
-      "mckinsey",
-      "sap",
-      "veilles_veille_ia_cn_2026_11_17_t2",
-      "veilles_veille_ia_us_2026_11_27_t2"
-    ],
-    "94": [
+    "100": [
       "aurix_network",
       "cisco",
       "palo_alto_networks",
@@ -1720,27 +1825,37 @@
       "veilles_veille_ia_us_2026_11_19_t4",
       "vero_security"
     ],
-    "95": [
-      "dossiers_2026_11_22_1_clay_mathematics_institute",
-      "dossiers_2026_11_28_2_rsa",
-      "feuilletons_f0036",
-      "feuilletons_f0036_anthropic_claude",
-      "feuilletons_f0036_lean_mathlib",
-      "feuilletons_f0036_shing_tong_yau",
-      "veilles_hypothesederiemann",
-      "veilles_veilleiafr20261121t3"
+    "101": [
+      "bitdefender",
+      "dragos",
+      "nordlayer",
+      "runpod",
+      "together_ai",
+      "veilles_veille_ia_dev_2026_11_23_t3",
+      "veilles_veille_ia_dev_2026_11_23_t3__ref__adyen",
+      "veilles_veille_ia_dev_2026_11_23_t3__ref__klarna"
     ],
-    "96": [
-      "entity_grok",
-      "entity_pingtouge",
-      "entity_xai",
-      "grok_4_8",
-      "veilles_veille_ia_cn_2026_11_11_t5",
-      "veilles_veille_ia_fr_2026_11_18_t6_cursor",
-      "veilles_veille_ia_fr_2026_11_18_t6_elon_musk",
-      "veilles_veille_ia_fr_2026_11_18_t6_grok"
+    "102": [
+      "claude_approvals",
+      "code_review",
+      "feuilletons_f0028_artex",
+      "feuilletons_f0028_fbi",
+      "github",
+      "pr_steward",
+      "veilles_veille_ia_dev_2026_11_24_t1",
+      "veilles_veille_ia_dev_2026_11_26_t3__ref__claude_ship"
     ],
-    "97": [
+    "103": [
+      "sosh",
+      "veilles_veille_ia_fr_2026_11_10_t6",
+      "veilles_veille_ia_fr_2026_11_10_t6__ref__nvidia",
+      "veilles_veille_ia_fr_2026_11_18_t6_orange",
+      "veilles_veille_ia_fr_2026_11_22_t3_orange_sosh_superapps",
+      "veilles_veille_ia_us_2026_11_25_t2",
+      "veilles_veille_ia_us_2026_11_25_t2_nokia",
+      "veilles_veille_ia_us_2026_11_25_t2_nvidia"
+    ],
+    "104": [
       "veilles_ai_education_wenzhou",
       "veilles_ai_service_export",
       "veilles_esmo_generative_ai_oncology",
@@ -1750,7 +1865,7 @@
       "veilles_scenario_3d_collection",
       "veilles_veille_ia_cn_2026_11_28_t5"
     ],
-    "98": [
+    "105": [
       "veilles_microsoft_ignite_ai",
       "veilles_rag_retrieval_lost_40_points",
       "veilles_reconnection_storm",
@@ -1760,7 +1875,17 @@
       "veilles_viirtue_mcp",
       "veilles_zendesk_outcome_ai"
     ],
-    "99": [
+    "106": [
+      "veilles_veille_ia_cn_2026_11_29_t6",
+      "veilles_veille_ia_cn_2026_11_29_t6_belt_and_road_energy",
+      "veilles_veille_ia_cn_2026_11_29_t6_changzhou_vocational",
+      "veilles_veille_ia_cn_2026_11_29_t6_chinese_online",
+      "veilles_veille_ia_cn_2026_11_29_t6_deepal_l07",
+      "veilles_veille_ia_cn_2026_11_29_t6_li_deren",
+      "veilles_veille_ia_cn_2026_11_29_t6_sohu",
+      "veilles_veille_ia_cn_2026_11_29_t6_tdlee_institute"
+    ],
+    "107": [
       "veilles_veille_ia_dev_2026_11_28_t3",
       "veilles_veille_ia_dev_2026_11_28_t3_agent_365",
       "veilles_veille_ia_dev_2026_11_28_t3_azure_ai_gateway",
@@ -1770,7 +1895,7 @@
       "veilles_veille_ia_dev_2026_11_28_t4_code_mode",
       "veilles_veille_ia_dev_2026_11_28_t4_speculative_decoding"
     ],
-    "100": [
+    "108": [
       "veilles_veille_ia_fr_2026_11_13_t3",
       "veilles_veille_ia_fr_2026_11_13_t3_apple_ia_model",
       "veilles_veille_ia_fr_2026_11_13_t3_australie_regulations",
@@ -1780,7 +1905,7 @@
       "veilles_veille_ia_fr_2026_11_13_t3_ue_sommet_ia",
       "veilles_veille_ia_fr_2026_11_13_t3_usa_ia_policy"
     ],
-    "101": [
+    "109": [
       "veilles_veille_ia_fr_2026_11_25_t4",
       "veilles_veille_ia_fr_2026_11_25_t4_adoption_ia_entreprises",
       "veilles_veille_ia_fr_2026_11_25_t4_afep_medef",
@@ -1790,7 +1915,7 @@
       "veilles_veille_ia_fr_2026_11_25_t4_info_locale_ia",
       "veilles_veille_ia_fr_2026_11_25_t4_protection_donnees_ia"
     ],
-    "102": [
+    "110": [
       "veilles_veille_ia_fr_2026_11_28_t1",
       "veilles_veille_ia_fr_2026_11_28_t1_ar_gedour_article",
       "veilles_veille_ia_fr_2026_11_28_t1_challenges_article",
@@ -1800,7 +1925,7 @@
       "veilles_veille_ia_fr_2026_11_28_t1_sport_fr_article",
       "veilles_veille_ia_fr_2026_11_28_t1_sud_ouest_article"
     ],
-    "103": [
+    "111": [
       "veilles_veille_ia_us_2026_11_20_t5",
       "veilles_veille_ia_us_2026_11_20_t5_ai_jobs",
       "veilles_veille_ia_us_2026_11_20_t5_ai_privacy",
@@ -1810,7 +1935,7 @@
       "veilles_veille_ia_us_2026_11_20_t5_raleigh_eviction",
       "veilles_veille_ia_us_2026_11_20_t5_wsj_apocalypse"
     ],
-    "104": [
+    "112": [
       "academie_versailles",
       "cnef",
       "veilles_veille_ia_fr_2026_11_22_t4",
@@ -1819,7 +1944,7 @@
       "veilles_veille_ia_fr_2026_11_22_t4_onu_armement",
       "veilles_veille_ia_fr_2026_11_22_t4_souverainete_cognitive"
     ],
-    "105": [
+    "113": [
       "amplitude_wave",
       "brave_search_api",
       "claude_meetings",
@@ -1828,7 +1953,7 @@
       "veilles_veille_ia_dev_2026_11_13_t6__ref__grok",
       "x402_protocol"
     ],
-    "106": [
+    "114": [
       "antidote_ia_assistant",
       "fet_token",
       "google_my_channel",
@@ -1837,7 +1962,7 @@
       "veilles_veille_ia_fr_2026_11_26_t5",
       "wikiagritech_enquetes"
     ],
-    "107": [
+    "115": [
       "broadcom",
       "veilles_veille_ia_us_2026_11_11_t6",
       "veilles_veille_ia_us_2026_11_22_t3_alphabet",
@@ -1846,7 +1971,25 @@
       "veilles_veille_ia_us_2026_11_22_t3_micron",
       "veilles_veille_ia_us_2026_11_22_t3_nvidia"
     ],
-    "108": [
+    "116": [
+      "chatgpt_images",
+      "devin",
+      "nano_banana",
+      "swe_2_1",
+      "veilles_veille_ia_dev_2026_11_29_t3",
+      "veilles_veille_ia_dev_2026_11_29_t3_code_driven_ai_illustrations_beat_image_models",
+      "veilles_veille_ia_dev_2026_11_29_t3_show_hn_interactive_model_benchmarks"
+    ],
+    "117": [
+      "coca_cola_europacific_partners",
+      "employment_hero",
+      "fabrex",
+      "neo_ai",
+      "rex",
+      "veilles_veille_ia_us_2026_11_18_t4",
+      "vmfs_usa"
+    ],
+    "118": [
       "commonwealth_bank_of_australia",
       "cybersecurite",
       "ia_agents",
@@ -1855,16 +1998,7 @@
       "veilles_veilleiafr20261110t3_emploi",
       "veilles_veilleiafr20261110t3_ia_rh"
     ],
-    "109": [
-      "concept_ai_agents",
-      "concept_formal_verification",
-      "entity_agent_substrate",
-      "entity_artex",
-      "entity_gvisor",
-      "entity_tensorlean",
-      "veilles_veille_ia_dev_2026_11_22_t5"
-    ],
-    "110": [
+    "119": [
       "concept_ai_ethics_education",
       "dossiers_2026_11_22_2_choi_kyo_jin",
       "dossiers_2026_11_22_2_han_won_seok",
@@ -1873,7 +2007,7 @@
       "dossiers_2026_11_22_2_suneung",
       "veilles_veille_ia_us_2026_11_15_t1"
     ],
-    "111": [
+    "120": [
       "concept_bulle_ia",
       "concept_dollar_ia",
       "concept_ia_industrialisation",
@@ -1882,16 +2016,16 @@
       "concept_startups_azur",
       "veilles_veille_ia_fr_2026_11_19_t5"
     ],
-    "112": [
-      "datasette_agent",
-      "datasette_llm",
-      "glm_5_4",
-      "termix_ai",
-      "veilles_veille_ia_dev_2026_11_24_t5",
-      "veilles_veille_ia_fr_2026_11_15_t4",
-      "vincent_courboulay"
+    "121": [
+      "concept_ia_sante",
+      "entity_bharat_semi",
+      "entity_google",
+      "entity_qwen4_max",
+      "veilles_veille_ia_fr_2026_11_16_t4",
+      "veilles_veilleiafr20261128t4",
+      "vercel"
     ],
-    "113": [
+    "122": [
       "dossiers_2026_11_12_3",
       "dossiers_2026_11_12_3_demis_hassabis",
       "dossiers_2026_11_12_3_eric_schmidt",
@@ -1900,7 +2034,7 @@
       "dossiers_2026_11_12_3_nvidia",
       "dossiers_2026_11_12_3_nvidia_chinese_espionage_and_the_ai_race"
     ],
-    "114": [
+    "123": [
       "dossiers_2026_11_15_3_amiad",
       "dossiers_2026_11_15_3_comcyber",
       "dossiers_2026_11_15_3_dga",
@@ -1909,7 +2043,7 @@
       "dossiers_2026_11_15_3_rennes",
       "dossiers_2026_11_15_3_tallinn_center"
     ],
-    "115": [
+    "124": [
       "dossiers_2026_11_16_2",
       "dossiers_2026_11_16_2_artificial_analysis",
       "dossiers_2026_11_16_2_deepseek",
@@ -1918,7 +2052,25 @@
       "dossiers_2026_11_16_2_nvidia_en_pleine_epreuve",
       "dossiers_2026_11_16_2_r1_model"
     ],
-    "116": [
+    "125": [
+      "dossiers_2026_11_18_2",
+      "google",
+      "infoq_cn",
+      "pcc",
+      "threat_intelligence_group",
+      "veilles_veille_ia_fr_2026_11_08_t1",
+      "veilles_veille_ia_us_2026_11_18_t5"
+    ],
+    "126": [
+      "dossiers_2026_11_22_1_clay_mathematics_institute",
+      "dossiers_2026_11_28_2_rsa",
+      "feuilletons_f0036",
+      "feuilletons_f0036_lean_mathlib",
+      "feuilletons_f0036_shing_tong_yau",
+      "veilles_hypothesederiemann",
+      "veilles_veilleiafr20261121t3"
+    ],
+    "127": [
       "dossiers_2026_11_24_1_appel_action_bridgetown",
       "dossiers_2026_11_24_1_dossier_ia_securite",
       "dossiers_2026_11_24_1_france",
@@ -1927,7 +2079,7 @@
       "dossiers_2026_11_24_1_sud_global",
       "dossiers_2026_11_25_1_sala"
     ],
-    "117": [
+    "128": [
       "dossiers_2026_11_24_2_ai_chips",
       "dossiers_2026_11_24_2_asml",
       "dossiers_2026_11_24_2_euv_lithography",
@@ -1936,7 +2088,7 @@
       "dossiers_2026_11_24_2_tsmc",
       "dossiers_2026_11_24_2_zeiss"
     ],
-    "118": [
+    "129": [
       "dossiers_2026_11_26_2_alibaba",
       "dossiers_2026_11_26_2_apex_enterprise_solutions",
       "dossiers_2026_11_26_2_dell",
@@ -1945,7 +2097,7 @@
       "dossiers_2026_11_26_2_super_micro",
       "dossiers_2026_11_26_2_us_dept_commerce"
     ],
-    "119": [
+    "130": [
       "dossiers_2026_11_26_3_amazon",
       "dossiers_2026_11_26_3_fcc",
       "dossiers_2026_11_26_3_nvidia_rubin",
@@ -1954,16 +2106,16 @@
       "dossiers_2026_11_26_3_starmind",
       "dossiers_2026_11_26_3_viasat"
     ],
-    "120": [
-      "feuilletons_f0001_alibaba",
-      "feuilletons_f0001_baird",
-      "feuilletons_f0001_china",
-      "feuilletons_f0001_nvidia",
-      "feuilletons_f0001_sk",
-      "feuilletons_f0001_southeast_asia",
-      "feuilletons_f0001_tsmc"
+    "131": [
+      "dossiers_2026_11_29_1_deepmind",
+      "dossiers_2026_11_29_1_dossier",
+      "dossiers_2026_11_29_1_google",
+      "dossiers_2026_11_29_1_neel_nanda",
+      "dossiers_2026_11_29_1_rsi",
+      "dossiers_2026_11_29_1_sergey_brin",
+      "dossiers_2026_11_29_1_shane_legg"
     ],
-    "121": [
+    "132": [
       "feuilletons_f0032_azure",
       "feuilletons_f0032_csirt_europe",
       "feuilletons_f0032_pypi",
@@ -1972,7 +2124,7 @@
       "veilles_veille_ia_dev_2026_11_18_t3",
       "veilles_veille_ia_dev_2026_11_18_t3__ref__cursor"
     ],
-    "122": [
+    "133": [
       "kimi_for_science",
       "kimi_k2_5",
       "moonshot_ai",
@@ -1981,7 +2133,7 @@
       "veilles_veille_ia_us_2026_11_21_t2__ref__cursor",
       "veilles_veille_ia_us_2026_11_21_t2__ref__deepseek"
     ],
-    "123": [
+    "134": [
       "veilles_claude_fable",
       "veilles_coremem",
       "veilles_datasette_llm",
@@ -1990,7 +2142,7 @@
       "veilles_veille_ia_dev_2026_11_15_t3",
       "veilles_vercel_ui_sdk"
     ],
-    "124": [
+    "135": [
       "veilles_cuga",
       "veilles_grh_lean",
       "veilles_listinggenie_ai",
@@ -1999,25 +2151,7 @@
       "veilles_veille_ia_dev_2026_11_26_t1",
       "veilles_vercel_board"
     ],
-    "125": [
-      "veilles_docker",
-      "veilles_gemini",
-      "veilles_google",
-      "veilles_mandiant",
-      "veilles_pixel11pro",
-      "veilles_ubs",
-      "veilles_veille_ia_us_2026_11_26_t5"
-    ],
-    "126": [
-      "veilles_marches_financiers",
-      "veilles_nvidia",
-      "veilles_projetkessel",
-      "veilles_smic",
-      "veilles_veille_ia_fr_2026_11_15_t1",
-      "veilles_veille_ia_fr_2026_11_16_t2",
-      "veilles_veille_ia_us_2026_11_20_t1"
-    ],
-    "127": [
+    "136": [
       "veilles_veille_ia_cn_2026_11_15_t3",
       "veilles_veille_ia_cn_2026_11_15_t3_china_youth_online",
       "veilles_veille_ia_cn_2026_11_15_t3_futu_niuniu",
@@ -2026,7 +2160,7 @@
       "veilles_veille_ia_cn_2026_11_15_t3_sina_finance",
       "veilles_veille_ia_cn_2026_11_15_t3_zhaoshang_securities"
     ],
-    "128": [
+    "137": [
       "veilles_veille_ia_cn_2026_11_19_t3",
       "veilles_veille_ia_cn_2026_11_19_t3_biomap",
       "veilles_veille_ia_cn_2026_11_19_t3_jilin_province",
@@ -2035,7 +2169,7 @@
       "veilles_veille_ia_cn_2026_11_19_t3_yuewen",
       "veilles_veille_ia_cn_2026_11_19_t3_zte"
     ],
-    "129": [
+    "138": [
       "veilles_veille_ia_cn_2026_11_24_t2",
       "veilles_veille_ia_cn_2026_11_24_t2_idc",
       "veilles_veille_ia_cn_2026_11_24_t2_lenovo",
@@ -2044,7 +2178,7 @@
       "veilles_veille_ia_cn_2026_11_24_t2_qualcomm",
       "veilles_veille_ia_cn_2026_11_24_t2_tuya"
     ],
-    "130": [
+    "139": [
       "veilles_veille_ia_fr_2026_11_16_t5",
       "veilles_veille_ia_fr_2026_11_16_t5_cloudflare_kitesurf",
       "veilles_veille_ia_fr_2026_11_16_t5_foro3d_dev_sentiment",
@@ -2053,7 +2187,7 @@
       "veilles_veille_ia_fr_2026_11_16_t5_sambanova_intel",
       "veilles_veille_ia_fr_2026_11_16_t5_ukraine_ia_war"
     ],
-    "131": [
+    "140": [
       "veilles_veille_ia_us_2026_11_17_t2_citi",
       "veilles_veille_ia_us_2026_11_17_t2_doc",
       "veilles_veille_ia_us_2026_11_17_t2_foundry",
@@ -2062,7 +2196,7 @@
       "veilles_veille_ia_us_2026_11_17_t2_torus",
       "veilles_veille_ia_us_2026_11_17_t2_us_commerce_department"
     ],
-    "132": [
+    "141": [
       "veilles_veille_ia_us_2026_11_27_t4",
       "veilles_veille_ia_us_2026_11_27_t4_apple",
       "veilles_veille_ia_us_2026_11_27_t4_chatplayground_ai",
@@ -2071,7 +2205,7 @@
       "veilles_veille_ia_us_2026_11_27_t4_nvidia",
       "veilles_veille_ia_us_2026_11_27_t4_oracle"
     ],
-    "133": [
+    "142": [
       "ai_fintech_cheng_zirui",
       "hk_ai_life_science_ethics",
       "huawei_osta_o1_pro",
@@ -2079,15 +2213,7 @@
       "top_cloud_agri_ai",
       "veilles_veille_ia_cn_2026_11_21_t3"
     ],
-    "134": [
-      "ai_pollution",
-      "google_ai_overviews",
-      "nvidia_chips",
-      "stellar_blade_ai_controversy",
-      "veilles_veille_ia_cn_2026_11_20_t5",
-      "wechat_short_drama_rules"
-    ],
-    "135": [
+    "143": [
       "amf",
       "cnil",
       "fca",
@@ -2095,7 +2221,7 @@
       "onu",
       "veilles_veille_ia_fr_2026_11_24_t2"
     ],
-    "136": [
+    "144": [
       "ant_group",
       "ling_sante",
       "studiox_ai",
@@ -2103,7 +2229,7 @@
       "visa_crypto_labs",
       "xalgorix"
     ],
-    "137": [
+    "145": [
       "baseten",
       "bison_1",
       "gemma_4",
@@ -2111,7 +2237,15 @@
       "nimble",
       "ollama"
     ],
-    "138": [
+    "146": [
+      "chuanyun_ai",
+      "deepal_l07",
+      "doubao_ai",
+      "sunmi_tech",
+      "veilles_veille_ia_cn_2026_11_23_t6",
+      "wenduoduo_ai"
+    ],
+    "147": [
       "cline",
       "idrive_ai_agents_backup",
       "veilles_veille_ia_dev_2026_11_19_t4",
@@ -2119,7 +2253,7 @@
       "veilles_veille_ia_dev_2026_11_19_t5__ref__codex",
       "veilles_veille_ia_dev_2026_11_19_t5__ref__cursor"
     ],
-    "139": [
+    "148": [
       "community_impact",
       "daily_herald",
       "federal_news_network",
@@ -2127,7 +2261,7 @@
       "news_5_cleveland_wews",
       "veilles_veille_ia_us_2026_11_09_t1"
     ],
-    "140": [
+    "149": [
       "concept_agentic_ai",
       "dossiers_2026_11_28_2_scott_aaronson",
       "veilles_veille_ia_us_2026_11_23_t5",
@@ -2135,7 +2269,7 @@
       "veilles_veille_ia_us_2026_11_28_t3_ai_encryption_breakthroughs",
       "veilles_veille_ia_us_2026_11_28_t3_gt13_hackers"
     ],
-    "141": [
+    "150": [
       "cpython_memory_vulnerability",
       "jd_double_11_ai_sales",
       "openai_codex_acquisition",
@@ -2143,15 +2277,7 @@
       "ppio_opendesign",
       "veilles_veille_ia_cn_2026_11_13_t5"
     ],
-    "142": [
-      "cursor_claude_code_incident",
-      "fireworksai_hack",
-      "google_chubby",
-      "qwen3_8_model",
-      "uber_secure_ai_framework",
-      "veilles_veille_ia_dev_2026_11_16_t3"
-    ],
-    "143": [
+    "151": [
       "dossiers_2026_11_17_3",
       "dossiers_2026_11_17_3_01net",
       "dossiers_2026_11_17_3_journaldunet",
@@ -2159,7 +2285,7 @@
       "dossiers_2026_11_17_3_ocde",
       "dossiers_2026_11_17_3_pwc"
     ],
-    "144": [
+    "152": [
       "dossiers_2026_11_24_3",
       "gabbo",
       "gpt_4o",
@@ -2167,7 +2293,7 @@
       "rapport_ia_petite_enfance",
       "universite_de_cambridge"
     ],
-    "145": [
+    "153": [
       "dossiers_2026_11_25_1_convention_armes_classiques",
       "dossiers_2026_11_25_1_president_trump",
       "dossiers_2026_11_25_1_russie",
@@ -2175,15 +2301,7 @@
       "feuilletons_f0037_etats_unis",
       "feuilletons_f0037_modeles_ia_chinois"
     ],
-    "146": [
-      "fireworks_ai",
-      "obsidian",
-      "veilles_cursor",
-      "veilles_malicious_extension",
-      "veilles_veille_ia_dev_2026_11_15_t1",
-      "veilles_veille_ia_fr_2026_11_12_t4__ref__notion"
-    ],
-    "147": [
+    "154": [
       "flurra",
       "genetec_mcp_connector",
       "hub",
@@ -2191,7 +2309,7 @@
       "superframes",
       "veilles_veille_ia_dev_2026_11_26_t4"
     ],
-    "148": [
+    "155": [
       "granite_4_1",
       "liquid_ai_liquidcodec",
       "llm_gemini",
@@ -2199,7 +2317,7 @@
       "veilles_veille_ia_dev_2026_11_13_t5",
       "veilles_veille_ia_dev_2026_11_13_t5__ref__gemini_4_hydrogen"
     ],
-    "149": [
+    "156": [
       "veilles_alibaba",
       "veilles_lenovo",
       "veilles_tencent",
@@ -2207,7 +2325,7 @@
       "veilles_xiamenuniversity",
       "veilles_yuanbao"
     ],
-    "150": [
+    "157": [
       "veilles_alibaba_domestic_computing",
       "veilles_grab_ai_code_security",
       "veilles_linger_project",
@@ -2215,7 +2333,7 @@
       "veilles_spacex_ai_chip_debt",
       "veilles_veille_ia_cn_2026_11_20_t7"
     ],
-    "151": [
+    "158": [
       "veilles_ant_group_afu",
       "veilles_dalian_university_lab",
       "veilles_jiangxi_software_factory",
@@ -2223,7 +2341,7 @@
       "veilles_novartis_ceo_statement",
       "veilles_veille_ia_cn_2026_11_24_t3"
     ],
-    "152": [
+    "159": [
       "veilles_black_friday_ai_usage",
       "veilles_ecommerce_ai_impact",
       "veilles_google_ai_tv_patent",
@@ -2231,7 +2349,7 @@
       "veilles_meta_instagram_muse",
       "veilles_veilleiafr20261125t1"
     ],
-    "153": [
+    "160": [
       "veilles_douyin_dougao",
       "veilles_jync_v2_4_6",
       "veilles_medical_ai_shanghai",
@@ -2239,7 +2357,7 @@
       "veilles_veille_ia_cn_2026_11_25_t4",
       "veilles_xiamen_bank_aml"
     ],
-    "154": [
+    "161": [
       "veilles_epfl",
       "veilles_godsdontgivegifts",
       "veilles_jeanpaulcharpin",
@@ -2247,7 +2365,7 @@
       "veilles_thelysonorelien",
       "veilles_veilleiafr20261114t1"
     ],
-    "155": [
+    "162": [
       "veilles_veille_ia_cn_2026_11_27_t1",
       "veilles_veille_ia_cn_2026_11_27_t1_ccfa_deloitte_report",
       "veilles_veille_ia_cn_2026_11_27_t1_doordash_ai",
@@ -2255,7 +2373,7 @@
       "veilles_veille_ia_cn_2026_11_27_t1_liepin_lily",
       "veilles_veille_ia_cn_2026_11_27_t1_tsinghua_report"
     ],
-    "156": [
+    "163": [
       "veilles_veille_ia_dev_2026_11_12_t4",
       "veilles_veille_ia_dev_2026_11_12_t4_coding_agent_security",
       "veilles_veille_ia_dev_2026_11_12_t4_does_ai_coding_make_secrets_sprawl_worse",
@@ -2263,7 +2381,7 @@
       "veilles_veille_ia_dev_2026_11_12_t4_kiji_inspector",
       "veilles_veille_ia_dev_2026_11_12_t4_stolen_claude_api_keys"
     ],
-    "157": [
+    "164": [
       "veilles_veille_ia_fr_2026_11_24_t4",
       "veilles_veille_ia_fr_2026_11_24_t4_amazon",
       "veilles_veille_ia_fr_2026_11_24_t4_ebay",
@@ -2271,15 +2389,7 @@
       "veilles_veille_ia_fr_2026_11_24_t4_muse",
       "veilles_veille_ia_fr_2026_11_24_t4_shiptify"
     ],
-    "158": [
-      "veilles_veille_ia_us_2026_11_13_t3",
-      "veilles_veille_ia_us_2026_11_13_t3_united_airlines",
-      "veilles_veille_ia_us_2026_11_24_t3_document",
-      "veilles_veille_ia_us_2026_11_24_t3_franklin_templeton",
-      "veilles_veille_ia_us_2026_11_24_t3_jpmorgan_chase",
-      "veilles_veilleiafr20261112t6"
-    ],
-    "159": [
+    "165": [
       "veilles_veille_ia_us_2026_11_15_t4",
       "veilles_veille_ia_us_2026_11_15_t4_gpt_4_1",
       "veilles_veille_ia_us_2026_11_15_t4_kaist",
@@ -2287,7 +2397,7 @@
       "veilles_veille_ia_us_2026_11_15_t4_microsoft_research",
       "veilles_veille_ia_us_2026_11_15_t4_nih"
     ],
-    "160": [
+    "166": [
       "veilles_veille_ia_us_2026_11_17_t3_apple",
       "veilles_veille_ia_us_2026_11_17_t3_doc",
       "veilles_veille_ia_us_2026_11_17_t3_elevenai",
@@ -2295,7 +2405,7 @@
       "veilles_veille_ia_us_2026_11_17_t3_google",
       "veilles_veille_ia_us_2026_11_17_t3_ibm"
     ],
-    "161": [
+    "167": [
       "veilles_veille_ia_us_2026_11_19_t1",
       "veilles_veille_ia_us_2026_11_19_t1_dreamteam",
       "veilles_veille_ia_us_2026_11_19_t1_harbour_biomed",
@@ -2303,7 +2413,7 @@
       "veilles_veille_ia_us_2026_11_19_t1_memorial_sloan_kettering",
       "veilles_veille_ia_us_2026_11_19_t1_noetik"
     ],
-    "162": [
+    "168": [
       "veilles_veille_ia_us_2026_11_25_t4",
       "veilles_veille_ia_us_2026_11_25_t4_hackers_compromise_check_point",
       "veilles_veille_ia_us_2026_11_25_t4_is_ai_destroying_the_arts",
@@ -2311,7 +2421,7 @@
       "veilles_veille_ia_us_2026_11_25_t4_vorys_legal_ai",
       "veilles_veille_ia_us_2026_11_25_t4_when_ai_makes_a_mistake"
     ],
-    "163": [
+    "169": [
       "veilles_veille_ia_us_2026_11_25_t5",
       "veilles_veille_ia_us_2026_11_25_t5_ai_obituary",
       "veilles_veille_ia_us_2026_11_25_t5_kate_bush_theft",
@@ -2319,1612 +2429,1712 @@
       "veilles_veille_ia_us_2026_11_25_t5_lionsgate_yug_rai",
       "veilles_veille_ia_us_2026_11_25_t5_tidal_delete_tracks"
     ],
-    "164": [
-      "agent_gateways",
-      "perplexity_orchestrator_api",
-      "veilles_veille_ia_dev_2026_11_19_t1_google",
-      "veilles_veille_ia_dev_2026_11_19_t1_xai",
-      "veilles_veille_ia_dev_2026_11_20_t1"
-    ],
-    "165": [
-      "ai_agent_architecture",
-      "dario_amodei_anthropic",
-      "entire_git_forge",
-      "openai_agent_cost",
-      "veilles_veille_ia_cn_2026_11_21_t2"
-    ],
-    "166": [
+    "170": [
       "alessandro_masullo",
       "maple",
       "nifty_50",
       "ravi_vakil",
       "veilles_veille_ia_fr_2026_11_22_t5"
     ],
-    "167": [
+    "171": [
       "alibaba_thead",
       "bay_startup",
       "feuilletons_f0004",
       "infineon",
       "veilles_veille_ia_fr_2026_11_10_t2"
     ],
-    "168": [
+    "172": [
       "carmignac",
       "entity_asml",
       "feuilletons_f0044",
       "pulselife",
       "veilles_veille_ia_fr_2026_11_24_t1"
     ],
-    "169": [
-      "chey_tae_won",
-      "john_mulaney",
-      "mark_zuckerberg",
-      "sk_group",
-      "veilles_veille_ia_us_2026_11_15_t7"
-    ],
-    "170": [
+    "173": [
       "chips_act",
       "deepx",
       "veilles_veille_ia_us_2026_11_14_t2",
       "veilles_veille_ia_us_2026_11_14_t2__ref__google",
       "veilles_veille_ia_us_2026_11_14_t2__ref__nvidia"
     ],
-    "171": [
+    "174": [
+      "cloudera",
+      "mistral",
+      "veilles_veille_ia_fr_2026_11_18_t3",
+      "veilles_veilleiafr20261114t2_deepseek",
+      "veilles_veilleiafr20261114t2_openweightsmodels"
+    ],
+    "175": [
+      "concept_llm_evaluation",
+      "openai_gpt62astra",
+      "veilles_veille_ia_dev_2026_11_22_t4",
+      "veilles_veille_ia_dev_2026_11_27_t4",
+      "veilles_veille_ia_fr_2026_11_27_t1_martin_cid_magazine"
+    ],
+    "176": [
       "crimson_desert",
       "pascal_hate",
       "pearl_abyss",
       "smartance",
       "veilles_veille_ia_fr_2026_11_15_t5"
     ],
-    "172": [
+    "177": [
+      "dead_souls",
+      "gigachat",
+      "gogol",
+      "sber",
+      "veilles_veille_ia_cn_2026_11_28_t3"
+    ],
+    "178": [
       "dossiers_2026_11_15_1",
       "ref_congress_china_limits",
       "ref_depart_huang",
       "ref_garanties_nvidia",
       "ref_investisseurs_ia"
     ],
-    "173": [
+    "179": [
       "dossiers_2026_11_19_3",
       "ia_souveraine_europe_ref",
       "nokia_gigafactory_ref",
       "nokia_telia_consortium_ref",
       "ovhcloud_infrastructure_ref"
     ],
-    "174": [
+    "180": [
       "dossiers_2026_11_21_2_aa_com_tr",
       "dossiers_2026_11_21_2_andrew_garbarino",
       "dossiers_2026_11_21_2_coinacademy_fr",
       "dossiers_2026_11_21_2_dossier",
       "dossiers_2026_11_21_2_john_moolenaar"
     ],
-    "175": [
+    "181": [
       "dossiers_2026_11_22_1_claude_anthropic",
       "esal_metz",
       "tiktok",
       "utbm",
       "veilles_veille_ia_fr_2026_11_20_t4"
     ],
-    "176": [
+    "182": [
       "dossiers_2026_11_23_2",
       "dossiers_2026_11_23_2_brookings",
       "dossiers_2026_11_23_2_chen_yixin",
       "dossiers_2026_11_23_2_fudan_university",
       "dossiers_2026_11_23_2_john_ratcliffe"
     ],
-    "177": [
-      "dossiers_2026_11_27_2_ionos",
-      "dossiers_2026_11_27_2_marvell",
-      "dossiers_2026_11_27_2_photonique_ia",
-      "dossiers_2026_11_27_2_qant",
-      "dossiers_2026_11_27_2_towersemiconductor"
-    ],
-    "178": [
+    "183": [
       "fed_financial_stability_report",
       "huawei_xiaoyi",
       "infevo",
       "veilles_veille_ia_cn_2026_11_16_t5",
       "veilles_veille_ia_cn_2026_11_16_t6"
     ],
-    "179": [
+    "184": [
+      "harriet_rees",
+      "hm_treasury",
+      "rohit_dhawan",
+      "unesco",
+      "veilles_veille_ia_us_2026_11_29_t1"
+    ],
+    "185": [
+      "novtek",
+      "seedeo_mcp",
+      "unolabs",
+      "veilles_veille_ia_dev_2026_11_23_t5",
+      "veilles_veille_ia_dev_2026_11_23_t5__ref__cursor"
+    ],
+    "186": [
       "veilles_ant_afu",
       "veilles_honor_700_pro",
       "veilles_jianying_hub",
       "veilles_samsung_ai_glasses",
       "veilles_veille_ia_cn_2026_11_23_t4"
     ],
-    "180": [
+    "187": [
       "veilles_baidu_cloud_strategy",
       "veilles_byd_autonomous_driving",
       "veilles_byd_tianshen_zhiyan",
       "veilles_veille_ia_cn_2026_11_14_t2",
       "veilles_zhejiang_compute_power"
     ],
-    "181": [
+    "188": [
+      "veilles_baidu_world_2026",
+      "veilles_embodied_ai",
+      "veilles_intelligent_organization",
+      "veilles_robin_li",
+      "veilles_veille_ia_cn_2026_11_12_t1"
+    ],
+    "189": [
       "veilles_chinanews",
       "veilles_huarjiejiwen",
       "veilles_itzhija",
       "veilles_veille_ia_cn_2026_11_12_t2",
       "veilles_zhengquanzhixing"
     ],
-    "182": [
+    "190": [
       "veilles_claude_ai",
       "veilles_claude_api",
       "veilles_veille_ia_dev_2026_11_14_t1",
       "veilles_veille_ia_dev_2026_11_28_t5",
       "veilles_veille_ia_dev_2026_11_28_t5_lean_mathlib"
     ],
-    "183": [
+    "191": [
       "veilles_veille_ia_cn_2026_11_15_t5",
       "veilles_veille_ia_cn_2026_11_15_t5_asia_daily",
       "veilles_veille_ia_cn_2026_11_15_t5_autohome",
       "veilles_veille_ia_cn_2026_11_15_t5_baai_community",
       "veilles_veille_ia_cn_2026_11_15_t5_netease_news"
     ],
-    "184": [
+    "192": [
       "veilles_veille_ia_cn_2026_11_17_t6",
       "veilles_veille_ia_cn_2026_11_17_t6_ai_taxation",
       "veilles_veille_ia_cn_2026_11_17_t6_apple_ai",
       "veilles_veille_ia_cn_2026_11_17_t6_jensen_huang",
       "veilles_veille_ia_cn_2026_11_17_t6_nvidia"
     ],
-    "185": [
+    "193": [
+      "veilles_veille_ia_cn_2026_11_29_t4",
+      "veilles_veille_ia_cn_2026_11_29_t4_article_1",
+      "veilles_veille_ia_cn_2026_11_29_t4_article_2",
+      "veilles_veille_ia_cn_2026_11_29_t4_article_3",
+      "veilles_veille_ia_cn_2026_11_29_t4_article_4"
+    ],
+    "194": [
       "veilles_veille_ia_us_2026_11_11_t4_chatgpt",
       "veilles_veille_ia_us_2026_11_11_t4_doc",
       "veilles_veille_ia_us_2026_11_11_t4_google_deepmind",
       "veilles_veille_ia_us_2026_11_11_t4_openai",
       "veilles_veille_ia_us_2026_11_11_t4_signal"
     ],
-    "186": [
+    "195": [
       "veilles_veille_ia_us_2026_11_12_t3_anduril",
       "veilles_veille_ia_us_2026_11_12_t3_doc",
       "veilles_veille_ia_us_2026_11_12_t3_helsing",
       "veilles_veille_ia_us_2026_11_12_t3_palantir",
       "veilles_veille_ia_us_2026_11_12_t3_shield_ai"
     ],
-    "187": [
+    "196": [
       "veilles_veille_ia_us_2026_11_21_t3_danaher",
       "veilles_veille_ia_us_2026_11_21_t3_microsoft",
       "veilles_veille_ia_us_2026_11_21_t5_dell",
       "veilles_veille_ia_us_2026_11_21_t5_microsoft",
       "veilles_veille_ia_us_2026_11_21_t5_nvidia_hgx_b300"
     ],
-    "188": [
+    "197": [
       "veilles_veille_ia_us_2026_11_24_t4_abb",
       "veilles_veille_ia_us_2026_11_24_t4_document",
       "veilles_veille_ia_us_2026_11_24_t4_intelleqt",
       "veilles_veille_ia_us_2026_11_24_t4_meta",
       "veilles_veille_ia_us_2026_11_24_t4_muse_ai"
     ],
-    "189": [
+    "198": [
       "veilles_veille_ia_us_2026_11_28_t2",
       "veilles_veille_ia_us_2026_11_28_t2_ai_degree_programs",
       "veilles_veille_ia_us_2026_11_28_t2_clemson_university",
       "veilles_veille_ia_us_2026_11_28_t2_google_ai_features",
       "veilles_veille_ia_us_2026_11_28_t2_lausd"
     ],
-    "190": [
+    "199": [
       "veilles_veille_ia_us_2026_11_28_t5",
       "veilles_veille_ia_us_2026_11_28_t5__ref__apple",
       "veilles_veille_ia_us_2026_11_28_t5_anthropic_claude_controversy",
       "veilles_veille_ia_us_2026_11_28_t5_azure_ai_gateway",
       "veilles_veille_ia_us_2026_11_28_t5_openai_apple_lawsuit"
     ],
-    "191": [
+    "200": [
+      "veilles_veilleiafr20261129t7",
+      "veilles_veilleiafr20261129t7_grand_conseil_genevois",
+      "veilles_veilleiafr20261129t7_tevai_clavel",
+      "veilles_veilleiafr20261129t7_universidad_federal_urales",
+      "veilles_veilleiafr20261129t7_yona_rouach"
+    ],
+    "201": [
       "agent_name_service",
       "linux_foundation",
       "veilles_veille_ia_cn_2026_11_10_t5",
       "veilles_veille_ia_cn_2026_11_10_t5__ref__huawei"
     ],
-    "192": [
+    "202": [
       "algos",
       "college_de_france",
       "philippe_aghion",
       "veilles_veille_ia_fr_2026_11_27_t6"
     ],
-    "193": [
+    "203": [
       "ant_group_afu",
       "cairn_ai_platform",
       "veilles_veille_ia_cn_2026_11_23_t2",
       "zhong_nanshan"
     ],
-    "194": [
-      "box",
-      "dell",
-      "veilles_veille_ia_cn_2026_11_25_t2",
-      "veilles_veille_ia_fr_2026_11_17_t1"
-    ],
-    "195": [
+    "204": [
       "casrai",
       "csrc",
       "san_joaquin_county",
       "veilles_veille_ia_us_2026_11_18_t3"
     ],
-    "196": [
+    "205": [
       "deepseek",
       "eugene_kaspersky",
       "sentinelone_purple_ai",
       "veilles_veille_ia_cn_2026_11_27_t3"
     ],
-    "197": [
+    "206": [
+      "dossiers_2026_11_12_1_alice_huang",
+      "dossiers_2026_11_12_1_pekin",
+      "megaspeed",
+      "usa"
+    ],
+    "207": [
       "dossiers_2026_11_13_3_china",
       "dossiers_2026_11_13_3_google",
       "dossiers_2026_11_13_3_orbital_ai_infrastructure",
       "dossiers_2026_11_13_3_tpu"
     ],
-    "198": [
-      "dossiers_2026_11_21_1_artex",
-      "dossiers_2026_11_21_1_autumn27",
-      "dossiers_2026_11_21_1_europeancommission",
-      "dossiers_2026_11_21_1_sysper"
-    ],
-    "199": [
+    "208": [
       "dossiers_2026_11_28_1",
       "dossiers_amazon",
       "dossiers_apple",
       "dossiers_meta"
     ],
-    "200": [
+    "209": [
       "dossiers_2026_11_28_3",
       "journaldunet_com",
       "rts_ch",
       "zdnet_fr"
     ],
-    "201": [
+    "210": [
       "entity_brave",
       "entity_near_ai",
       "veilles_veille_ia_us_2026_11_09_t6",
       "veilles_veille_ia_us_2026_11_09_t6__ref__entity_nvidia"
     ],
-    "202": [
+    "211": [
       "feuilletons_f0031",
       "feuilletons_f0031_marktechpost",
       "feuilletons_f0031_sid2",
       "feuilletons_f0031_sidai"
     ],
-    "203": [
+    "212": [
       "florida_legislature",
       "south_korea_education_ministry",
       "south_korea_fss",
       "veilles_veille_ia_us_2026_11_22_t2"
     ],
-    "204": [
+    "213": [
       "foxconn",
       "intel",
       "sambanova",
       "veilles_veille_ia_us_2026_11_16_t2"
     ],
-    "205": [
+    "214": [
       "gaspard_de_monclin",
       "giuliano_da_empoli",
       "guillaume_coqueret",
       "veilles_veille_ia_fr_2026_11_13_t4"
     ],
-    "206": [
+    "215": [
       "harmonyos_7",
       "huawei_mate_90",
       "osta_o1_pro",
       "veilles_veille_ia_cn_2026_11_17_t4"
     ],
-    "207": [
+    "216": [
       "huawei_ascend",
       "longcat_2_5",
       "meituan",
       "terminal_bench"
     ],
-    "208": [
+    "217": [
       "ia_medical_advice_risks",
       "retail_ia_agents",
       "spacex_satellite_ia",
       "veilles_veille_ia_fr_2026_11_26_t6"
     ],
-    "209": [
+    "218": [
       "ibm_z_atlas",
       "sanofi",
       "soitec",
       "veilles_veille_ia_fr_2026_11_19_t2"
     ],
-    "210": [
+    "219": [
       "lenovo",
       "panstone_gpc",
       "veilles_veille_ia_cn_2026_11_25_t3",
       "vyoma_ai"
     ],
-    "211": [
+    "220": [
       "microsoft_learn_twitter",
       "microsoft_outlook_outage",
       "shield_ai_xbat",
       "veilles_veille_ia_cn_2026_11_14_t7"
     ],
-    "212": [
+    "221": [
+      "nature_climate_change",
+      "sharif_university_of_technology",
+      "veilles_veille_ia_us_2026_11_29_t5",
+      "veilles_veille_ia_us_2026_11_29_t5__ref__apple"
+    ],
+    "222": [
       "robo_ai",
       "veilles_veille_ia_cn_2026_11_18_t3",
       "veilles_veille_ia_cn_2026_11_18_t3__ref__huawei",
       "zhongneng_shibei"
     ],
-    "213": [
+    "223": [
       "sc_media",
       "tech_insider_org",
       "veilles_veille_ia_us_2026_11_08_t5",
       "vr_org"
     ],
-    "214": [
+    "224": [
       "veilles_ai_maike",
       "veilles_doubao_work",
       "veilles_doubao_work_workbench",
       "veilles_veille_ia_cn_2026_11_16_t3"
     ],
-    "215": [
+    "225": [
       "veilles_aliyun_qoder",
       "veilles_minimax_talkie",
       "veilles_veille_ia_cn_2026_11_26_t3",
       "veilles_xiaopeng_turing"
     ],
-    "216": [
+    "226": [
+      "veilles_chipsea_k7_mcu",
+      "veilles_galaxy_space_sar_satellites",
+      "veilles_ubtech_walker_s3",
+      "veilles_veille_ia_cn_2026_11_29_t2"
+    ],
+    "227": [
       "veilles_entity_ai_fraud",
       "veilles_entity_market_dynamics",
       "veilles_entity_regulation_ethics",
       "veilles_veilleiacn20261116t4"
     ],
-    "217": [
+    "228": [
       "veilles_langgraph",
       "veilles_opensearch",
       "veilles_redis",
       "veilles_uber_legal_redlining_agent"
     ],
-    "218": [
+    "229": [
       "veilles_veille_ia_cn_2026_11_16_t2",
       "veilles_veille_ia_cn_2026_11_16_t2_dianlietf",
       "veilles_veille_ia_cn_2026_11_16_t2_jinjingxinneng",
       "veilles_veille_ia_cn_2026_11_16_t2_shengmeibandao"
     ],
-    "219": [
+    "230": [
       "veilles_veille_ia_cn_2026_11_18_t4",
       "veilles_veille_ia_cn_2026_11_18_t4_article_csrc_clarification",
       "veilles_veille_ia_cn_2026_11_18_t4_article_fitch_ai",
       "veilles_veille_ia_cn_2026_11_18_t4_article_rl_framework"
     ],
-    "220": [
+    "231": [
       "veilles_veille_ia_cn_2026_11_21_t4",
       "veilles_veille_ia_cn_2026_11_21_t4_academic_integrity",
       "veilles_veille_ia_cn_2026_11_21_t4_ai_governance",
       "veilles_veille_ia_cn_2026_11_21_t4_ai_misinformation"
     ],
-    "221": [
+    "232": [
       "veilles_veille_ia_cn_2026_11_22_t5",
       "veilles_veille_ia_cn_2026_11_22_t5_ai_education_initiative",
       "veilles_veille_ia_cn_2026_11_22_t5_ai_market_bubble",
       "veilles_veille_ia_cn_2026_11_22_t5_korea_exam_cheating"
     ],
-    "222": [
+    "233": [
       "veilles_veille_ia_dev_2026_11_21_t3_gtm_ai_api",
       "veilles_veille_ia_dev_2026_11_21_t3_piper",
       "veilles_veille_ia_dev_2026_11_21_t3_qualified",
       "veilles_veille_ia_dev_2026_11_21_t3_zoominfo"
     ],
-    "223": [
+    "234": [
       "veilles_veille_ia_dev_2026_11_27_t1",
       "veilles_veille_ia_dev_2026_11_27_t1_sglang",
       "veilles_veille_ia_dev_2026_11_27_t1_tensorrt_llm",
       "veilles_veille_ia_dev_2026_11_27_t1_vllm"
     ],
-    "224": [
+    "235": [
       "veilles_veille_ia_us_2026_11_12_t2",
       "veilles_veille_ia_us_2026_11_12_t2_ai_agents",
       "veilles_veille_ia_us_2026_11_12_t6",
       "veilles_veille_ia_us_2026_11_12_t6_ai_agents"
     ],
-    "225": [
+    "236": [
       "veilles_veille_ia_us_2026_11_28_t1",
       "veilles_veille_ia_us_2026_11_28_t1_japan_draft_ai_law",
       "veilles_veille_ia_us_2026_11_28_t1_michelle_hinchey",
       "veilles_veille_ia_us_2026_11_28_t1_new_york_court_ai_bill"
     ],
-    "226": [
+    "237": [
       "veilles_veilleiafr20261118t5",
       "veilles_veilleiafr20261118t5_chumontpellier",
       "veilles_veilleiafr20261118t5_davidmorquin",
       "veilles_veilleiafr20261118t5_frenchtechbordeaux"
     ],
-    "227": [
+    "238": [
       "agent_desktop",
       "veilles_veille_ia_dev_2026_11_14_t4",
       "xybench"
     ],
-    "228": [
+    "239": [
       "ai_regulation",
       "character_ai",
       "veilles_veille_ia_us_2026_11_27_t1"
     ],
-    "229": [
+    "240": [
       "arm_china_xingchen_100e",
       "minimax_crypto_research",
       "veilles_veille_ia_cn_2026_11_23_t1"
     ],
-    "230": [
+    "241": [
       "artex_hacking_tool",
       "fbi_ai_threat_reports",
       "veilles_veille_ia_us_2026_11_16_t4"
     ],
-    "231": [
+    "242": [
       "concept_ai_creative_arts",
       "concept_ai_sports_prediction",
       "veilles_veille_ia_cn_2026_11_25_t7"
     ],
-    "232": [
+    "243": [
       "concept_ai_finance_impact",
       "entity_john_langford",
       "veilles_veille_ia_cn_2026_11_14_t5"
     ],
-    "233": [
+    "244": [
       "concept_ai_governance_security",
       "entity_trahan_safety_framework",
       "veilles_veille_ia_us_2026_11_20_t3"
     ],
-    "234": [
+    "245": [
       "concept_ai_manufacturing",
       "concept_ai_short_video",
       "veilles_veille_ia_cn_2026_11_13_t2"
     ],
-    "235": [
+    "246": [
       "concept_digital_culture",
       "entity_tongji_university",
       "veilles_veille_ia_cn_2026_11_24_t5"
     ],
-    "236": [
+    "247": [
       "concept_ia_infrastructure",
       "concept_ia_surveillance",
       "veilles_veille_ia_fr_2026_11_20_t5"
     ],
-    "237": [
+    "248": [
       "concept_riemann_conjecture",
       "entity_shing_tung_yau",
       "veilles_veille_ia_cn_2026_11_22_t3"
     ],
-    "238": [
+    "249": [
       "cortex",
       "feuilletons_f0042",
       "snowflake"
     ],
-    "239": [
+    "250": [
       "dossiers_2026_11_17_3_ia_automation",
       "dossiers_2026_11_17_3_job_market",
       "dossiers_2026_11_17_3_policy_responses"
     ],
-    "240": [
+    "251": [
       "dossiers_2026_11_26_2_counterpoint",
       "dossiers_2026_11_26_2_mn_holdings",
       "dossiers_2026_11_26_2_saxo"
     ],
-    "241": [
+    "252": [
       "dossiers_2026_11_27_2_intel",
       "dossiers_2026_11_27_2_xe3p",
       "dossiers_2026_11_27_2_xeon6plus"
     ],
-    "242": [
+    "253": [
       "entire",
       "sarvam",
       "veilles_veille_ia_dev_2026_11_25_t4"
     ],
-    "243": [
+    "254": [
       "entity_amazon",
       "entity_ebay",
       "feuilletons_f0045"
     ],
-    "244": [
+    "255": [
       "entity_artifact_ai",
       "entity_venture_global",
       "veilles_veille_ia_us_2026_11_10_t7"
     ],
-    "245": [
+    "256": [
       "entity_sanmina",
       "veilles_veille_ia_us_2026_11_10_t6",
       "veilles_veille_ia_us_2026_11_10_t6__ref__entity_tencent"
     ],
-    "246": [
-      "epochal_time_portal",
-      "starmind_spacex",
-      "veilles_veille_ia_fr_2026_11_26_t1"
-    ],
-    "247": [
+    "257": [
       "equasens",
       "synapse_medicine",
       "veilles_veille_ia_fr_2026_11_12_t3"
     ],
-    "248": [
+    "258": [
       "european_csirts_sound_alarm",
       "switzerland_confirms_ai_assisted_cyberattacks",
       "veilles_veille_ia_us_2026_11_27_t5"
     ],
-    "249": [
+    "259": [
       "feuilletons_f0008",
       "feuilletons_f0008_alibaba",
       "feuilletons_f0008_thead"
     ],
-    "250": [
+    "260": [
       "feuilletons_f0018",
       "feuilletons_f0018_nvidia",
       "feuilletons_f0018_wall_street"
     ],
-    "251": [
+    "261": [
       "feuilletons_f0046",
       "feuilletons_f0046_chaine_tv_ia",
       "feuilletons_f0046_google"
     ],
-    "252": [
+    "262": [
       "french_government",
       "military_ai_center_rennes",
       "nato"
     ],
-    "253": [
+    "263": [
       "fullmetal_alchemist_director_ai_critique",
       "nicalis_binding_of_isaac_ai_music",
       "veilles_veille_ia_us_2026_11_22_t5"
     ],
-    "254": [
+    "264": [
       "gbench",
       "magi_2",
       "veilles_veille_ia_cn_2026_11_25_t1"
     ],
-    "255": [
+    "265": [
       "gitguardian_good_samaritan",
       "linux_foundation_report_2026",
       "veilles_veille_ia_dev_2026_11_17_t4"
     ],
-    "256": [
-      "gpt6astra",
-      "shieldai",
-      "xbat"
-    ],
-    "257": [
+    "266": [
       "isaac_lab",
       "microduck_obstacle_avoidance",
       "newton"
     ],
-    "258": [
+    "267": [
+      "llama",
+      "qwen3",
+      "veilles_veille_ia_dev_2026_11_29_t4_speculative_decoding"
+    ],
+    "268": [
       "lv_chengfei",
       "taotian_group",
       "veilles_veille_ia_cn_2026_11_27_t5"
     ],
-    "259": [
+    "269": [
+      "muse",
+      "veilles_veille_ia_fr_2026_11_29_t4",
+      "veilles_veille_ia_fr_2026_11_29_t4__ref__meta"
+    ],
+    "270": [
       "notion",
       "notion_ai",
       "veilles_veille_ia_fr_2026_11_10_t4"
     ],
-    "260": [
+    "271": [
       "veilles_arnaques_ia",
       "veilles_cybersecurite_ia",
       "veilles_veille_ia_fr_2026_11_16_t1"
     ],
-    "261": [
+    "272": [
       "veilles_cipher",
       "veilles_iren",
       "veilles_terawulf"
     ],
-    "262": [
+    "273": [
       "veilles_hpcwire",
       "veilles_seoultech_token_research",
       "veilles_veilleiaus20261124t5"
     ],
-    "263": [
+    "274": [
       "veilles_veille_ia_cn_2026_11_11_t2",
       "veilles_veille_ia_cn_2026_11_11_t2_opus_5_5",
       "veilles_veille_ia_cn_2026_11_11_t2_shengquan_group"
     ],
-    "264": [
+    "275": [
       "veilles_veille_ia_cn_2026_11_15_t4",
       "veilles_veille_ia_cn_2026_11_15_t4_guangdong_ai_training",
       "veilles_veille_ia_cn_2026_11_15_t4_shandong_business_vocational"
     ],
-    "265": [
+    "276": [
       "veilles_veille_ia_cn_2026_11_19_t4",
       "veilles_veille_ia_cn_2026_11_19_t4_academic_misconduct",
       "veilles_veille_ia_cn_2026_11_19_t4_central_south_university"
     ],
-    "266": [
+    "277": [
       "veilles_veille_ia_cn_2026_11_26_t7",
       "veilles_veille_ia_cn_2026_11_26_t7_bochuan_data",
       "veilles_veille_ia_cn_2026_11_26_t7_xinghaitu"
     ],
-    "267": [
+    "278": [
       "veilles_veille_ia_dev_2026_11_12_t6",
       "veilles_veille_ia_dev_2026_11_12_t6_expo_cloud_simulators",
       "veilles_veille_ia_dev_2026_11_12_t6_llmon"
     ],
-    "268": [
+    "279": [
       "veilles_veille_ia_dev_2026_11_23_t1_qwen",
       "veilles_veille_ia_dev_2026_11_23_t1_thinking_machines_lab",
       "veilles_veille_ia_dev_2026_11_23_t1_unsloth_desktop"
     ],
-    "269": [
+    "280": [
       "veilles_veille_ia_dev_2026_11_28_t1",
       "veilles_veille_ia_dev_2026_11_28_t1_ami_labs",
       "veilles_veille_ia_dev_2026_11_28_t1_jepa"
     ],
-    "270": [
+    "281": [
       "veilles_veille_ia_fr_2026_11_16_t6",
       "veilles_veille_ia_fr_2026_11_16_t6_apple",
       "veilles_veille_ia_fr_2026_11_16_t6_gemini_4_hydrogene"
     ],
-    "271": [
+    "282": [
       "veilles_veille_ia_fr_2026_11_17_t2_bouygues_telecom",
       "veilles_veille_ia_fr_2026_11_17_t2_google",
       "veilles_veille_ia_fr_2026_11_17_t2_google_ai_plus"
     ],
-    "272": [
+    "283": [
       "veilles_veille_ia_fr_2026_11_18_t6_aws",
       "veilles_veille_ia_fr_2026_11_18_t6_h_company",
       "veilles_veille_ia_fr_2026_11_18_t6_nvidia"
     ],
-    "273": [
+    "284": [
+      "veilles_veille_ia_fr_2026_11_29_t6",
+      "veilles_veille_ia_fr_2026_11_29_t6_desertines_event",
+      "veilles_veille_ia_fr_2026_11_29_t6_lanta_conference"
+    ],
+    "285": [
       "veilles_veille_ia_us_2026_11_08_t2_elvis_presley_estate",
       "veilles_veille_ia_us_2026_11_08_t2_eminem_estate",
       "veilles_veille_ia_us_2026_11_08_t2_suno"
     ],
-    "274": [
+    "286": [
       "veilles_veille_ia_us_2026_11_09_t3",
       "veilles_veille_ia_us_2026_11_09_t3_meta",
       "veilles_veille_ia_us_2026_11_09_t3_muse_ai_agent"
     ],
-    "275": [
+    "287": [
       "veilles_veille_ia_us_2026_11_09_t5",
       "veilles_veille_ia_us_2026_11_09_t5_irs",
       "veilles_veille_ia_us_2026_11_09_t5_nvidia"
     ],
-    "276": [
+    "288": [
       "veilles_veille_ia_us_2026_11_14_t1",
       "veilles_veille_ia_us_2026_11_14_t1_faa",
       "veilles_veille_ia_us_2026_11_14_t1_smart_ai_system"
     ],
-    "277": [
+    "289": [
       "veilles_veille_ia_us_2026_11_15_t2",
       "veilles_veille_ia_us_2026_11_15_t2_nvidia",
       "veilles_veille_ia_us_2026_11_15_t2_oaktree_capital"
     ],
-    "278": [
+    "290": [
       "veilles_veille_ia_us_2026_11_24_t1_cprit",
       "veilles_veille_ia_us_2026_11_24_t1_k_ian_white",
       "veilles_veille_ia_us_2026_11_24_t1_ut_health_san_antonio"
     ],
-    "279": [
+    "291": [
       "veilles_veilleiacn20261111t4",
       "veilles_veilleiacn20261111t4_tsinghua",
       "veilles_veilleiacn20261111t4_wentou"
     ],
-    "280": [
+    "292": [
+      "veilles_veilleiacn20261129t1",
+      "veilles_veilleiacn20261129t1_chatterfly",
+      "veilles_veilleiacn20261129t1_teamai_cli"
+    ],
+    "293": [
       "adyen",
       "klarna"
     ],
-    "281": [
+    "294": [
       "apa_deploying_ai_into_workplaces",
       "veilles_veille_ia_us_2026_11_16_t3"
     ],
-    "282": [
+    "295": [
       "arkestro_ai",
       "phillips_66"
     ],
-    "283": [
+    "296": [
       "ase_technology",
       "taiwan_fore_electronics"
     ],
-    "284": [
+    "297": [
       "aws_lambda",
       "qwen3_5_4b"
     ],
-    "285": [
+    "298": [
       "black_myth_wukong",
-      "sohu"
+      "veilles_veille_ia_cn_2026_11_28_t2__ref__sohu"
     ],
-    "286": [
+    "299": [
       "bland",
       "tofu_1"
     ],
-    "287": [
+    "300": [
       "chinanews",
       "veilles_veille_ia_cn_2026_11_28_t2"
     ],
-    "288": [
+    "301": [
       "coloros_17",
       "oppo"
     ],
-    "289": [
+    "302": [
       "concept_ai_education",
       "veilles_veille_ia_cn_2026_11_13_t1"
     ],
-    "290": [
+    "303": [
       "concept_ai_ethics_and_regulation",
       "veilles_veille_ia_cn_2026_11_14_t4"
     ],
-    "291": [
+    "304": [
       "concept_ai_health_applications",
       "veilles_veille_ia_us_2026_11_20_t2"
     ],
-    "292": [
+    "305": [
       "concept_ai_short_dramas",
       "veilles_veille_ia_cn_2026_11_14_t3"
     ],
-    "293": [
+    "306": [
       "concept_ia_datacenter_crise",
       "feuilletons_f0024"
     ],
-    "294": [
+    "307": [
       "concept_ia_risques",
       "veilles_veille_ia_fr_2026_11_20_t6"
     ],
-    "295": [
+    "308": [
       "concept_ia_securite",
       "veilles_veilleiafr20261114t4"
     ],
-    "296": [
+    "309": [
       "concept_ia_societal_impact",
       "veilles_veille_ia_fr_2026_11_21_t5"
     ],
-    "297": [
+    "310": [
       "context_studio",
       "starburst"
     ],
-    "298": [
+    "311": [
       "cvs_health",
       "veilles_veille_ia_us_2026_11_14_t6"
     ],
-    "299": [
+    "312": [
       "datasette_cluster_map",
       "datasette_leaflet"
     ],
-    "300": [
+    "313": [
       "dossiers_2026_11_20_1_craig_federighi",
       "dossiers_2026_11_20_1_john_ternus"
     ],
-    "301": [
+    "314": [
       "dossiers_2026_11_20_2_allspring_global_investments",
       "dossiers_2026_11_20_2_gary_tan"
     ],
-    "302": [
+    "315": [
       "dossiers_2026_11_21_1_cve20253248",
       "dossiers_2026_11_21_1_jadepuffer"
     ],
-    "303": [
+    "316": [
       "dossiers_2026_11_21_2_deepseek",
       "dossiers_2026_11_21_2_us_department_of_homeland_security"
     ],
-    "304": [
+    "317": [
       "dossiers_2026_11_21_3_navier_stokes_problem",
       "dossiers_2026_11_21_3_openai"
     ],
-    "305": [
+    "318": [
       "dossiers_2026_11_25_3_china",
       "dossiers_2026_11_25_3_waico"
     ],
-    "306": [
+    "319": [
       "dossiers_2026_11_25_3_waic_2026",
       "dossiers_2026_11_25_3_xi_jinping"
     ],
-    "307": [
+    "320": [
       "dossiers_2026_11_27_2_azure",
       "dossiers_2026_11_27_2_maia300"
     ],
-    "308": [
+    "321": [
+      "dossiers_2026_11_29_3_bis",
+      "dossiers_2026_11_29_3_jeffrey_kessler"
+    ],
+    "322": [
       "enterprise_rag",
       "veilles_veille_ia_dev_2026_11_16_t5"
     ],
-    "309": [
+    "323": [
       "entity_industrial_ai",
       "veilles_veille_ia_cn_2026_11_17_t1"
     ],
-    "310": [
+    "324": [
       "entity_infineon",
       "veilles_veille_ia_us_2026_11_10_t4"
     ],
-    "311": [
+    "325": [
       "entity_liyanhong",
       "veilles_veille_ia_cn_2026_11_12_t6"
     ],
-    "312": [
+    "326": [
       "entity_zhaoliying",
       "veilles_veille_ia_cn_2026_11_12_t5"
     ],
-    "313": [
+    "327": [
       "feuilletons_f0007",
       "feuilletons_f0007_infineon"
     ],
-    "314": [
+    "328": [
       "feuilletons_f0012_foundry",
       "feuilletons_f0012_torus"
     ],
-    "315": [
-      "feuilletons_f0015_fcc",
-      "feuilletons_f0015_starmind"
-    ],
-    "316": [
-      "feuilletons_f0015_turing",
-      "feuilletons_f0015_xpeng"
-    ],
-    "317": [
+    "329": [
       "feuilletons_f0017_bioreactors",
       "feuilletons_f0017_clara"
     ],
-    "318": [
+    "330": [
+      "feuilletons_f0020",
+      "shield_ai"
+    ],
+    "331": [
+      "feuilletons_f0027_lemondepixels",
+      "feuilletons_f0027_ukraineconflict"
+    ],
+    "332": [
       "feuilletons_f0033",
       "feuilletons_f0033_lenovo"
     ],
-    "319": [
+    "333": [
       "feuilletons_f0038",
       "feuilletons_f0038_photonic_chips"
     ],
-    "320": [
+    "334": [
       "feuilletons_f0039",
       "foro3d_foro3d"
     ],
-    "321": [
+    "335": [
       "feuilletons_f0040",
       "feuilletons_f0040_korea_education_minister"
     ],
-    "322": [
+    "336": [
       "feuilletons_f0047",
       "ia_ethics"
     ],
-    "323": [
+    "337": [
       "feuilletons_f0050",
       "feuilletons_f0050_sap"
     ],
-    "324": [
+    "338": [
       "feuilletons_f_0025__ref__nvidia",
       "us_government"
     ],
-    "325": [
+    "339": [
       "fudan_development_institute",
       "veilles_veille_ia_cn_2026_11_10_t3"
     ],
-    "326": [
+    "340": [
       "jerusalempost_whoknewisraelsairevolution",
       "veilles_veilleiaus20261128t6"
     ],
-    "327": [
+    "341": [
       "joyoung",
       "veilles_veille_ia_cn_2026_11_27_t6"
     ],
-    "328": [
+    "342": [
       "kindo",
       "veilles_veille_ia_dev_2026_11_16_t4"
     ],
-    "329": [
+    "343": [
       "lt_technology_services",
       "sdvault_ai"
     ],
-    "330": [
+    "344": [
+      "neura_robotics",
+      "veilles_veille_ia_fr_2026_11_27_t5"
+    ],
+    "345": [
       "nio",
       "sina_mobile"
     ],
-    "331": [
+    "346": [
       "nubia",
       "veilles_veille_ia_fr_2026_11_12_t5"
     ],
-    "332": [
+    "347": [
       "oku_dating_platform",
       "veilles_veille_ia_dev_2026_11_16_t6"
     ],
-    "333": [
+    "348": [
       "retail_vr",
       "veilles_veille_ia_fr_2026_11_13_t5"
     ],
-    "334": [
+    "349": [
       "veilles_abb",
       "veilles_hiperguard345kv"
     ],
-    "335": [
+    "350": [
       "veilles_acp",
       "veilles_symposium"
     ],
-    "336": [
+    "351": [
       "veilles_cloudflare",
       "veilles_cloudflare_search_for_agents"
     ],
-    "337": [
+    "352": [
       "veilles_datawai",
       "veilles_rwip"
     ],
-    "338": [
+    "353": [
       "veilles_doe",
       "veilles_university_at_buffalo"
     ],
-    "339": [
+    "354": [
       "veilles_doubao",
       "veilles_veille_ia_cn_2026_11_26_t4"
     ],
-    "340": [
+    "355": [
       "veilles_google_antigravity",
       "veilles_google_gemini_4_hydrogen"
     ],
-    "341": [
+    "356": [
       "veilles_llm_0_37_3",
       "veilles_sqlite"
     ],
-    "342": [
+    "357": [
       "veilles_odystoria",
       "veilles_williammocaer"
     ],
-    "343": [
+    "358": [
       "veilles_solana",
       "veilles_solana_playground"
     ],
-    "344": [
+    "359": [
       "veilles_tesla",
       "veilles_xpeng"
     ],
-    "345": [
+    "360": [
       "veilles_veille_ia_cn_2026_11_12_t4",
       "veilles_veille_ia_cn_2026_11_12_t4_citic_securities"
     ],
-    "346": [
+    "361": [
       "veilles_veille_ia_cn_2026_11_15_t2_deletion_tuning",
       "veilles_veille_ia_cn_2026_11_15_t2_nyu"
     ],
-    "347": [
+    "362": [
       "veilles_veille_ia_cn_2026_11_18_t5",
       "veilles_veille_ia_cn_2026_11_18_t5_article_samsung_nvidia"
     ],
-    "348": [
+    "363": [
       "veilles_veille_ia_cn_2026_11_18_t6",
       "veilles_veille_ia_cn_2026_11_18_t6_article_hangseng_ai"
     ],
-    "349": [
+    "364": [
       "veilles_veille_ia_dev_2026_11_13_t3_aws_budgets",
       "veilles_veille_ia_dev_2026_11_13_t3_iam"
     ],
-    "350": [
+    "365": [
       "veilles_veille_ia_dev_2026_11_21_t3_agent_investigations",
       "veilles_veille_ia_dev_2026_11_21_t3_groundcover"
     ],
-    "351": [
+    "366": [
       "veilles_veille_ia_dev_2026_11_21_t3_dgx_spark",
       "veilles_veille_ia_dev_2026_11_21_t3_nvidia"
     ],
-    "352": [
+    "367": [
       "veilles_veille_ia_dev_2026_11_23_t1_alpamayo_2_edge",
       "veilles_veille_ia_dev_2026_11_23_t1_drive_thor"
     ],
-    "353": [
+    "368": [
       "veilles_veille_ia_dev_2026_11_23_t1_rdma_over_usb4",
       "veilles_veille_ia_dev_2026_11_23_t1_windows_11"
     ],
-    "354": [
+    "369": [
       "veilles_veille_ia_dev_2026_11_25_t2_meta",
       "veilles_veille_ia_dev_2026_11_25_t2_muse"
     ],
-    "355": [
+    "370": [
       "veilles_veille_ia_dev_2026_11_27_t1_aion_1_0",
       "veilles_veille_ia_dev_2026_11_27_t1_phi_silica"
     ],
-    "356": [
+    "371": [
       "veilles_veille_ia_dev_2026_11_27_t1_namazu_small",
       "veilles_veille_ia_dev_2026_11_27_t1_nemotron_3_nano"
     ],
-    "357": [
+    "372": [
       "veilles_veille_ia_dev_2026_11_28_t1_dfly2",
       "veilles_veille_ia_dev_2026_11_28_t1_tencent"
     ],
-    "358": [
+    "373": [
       "veilles_veille_ia_dev_2026_11_28_t1_nemotron_3_nano",
       "veilles_veille_ia_dev_2026_11_28_t1_sakana_namazu_small"
     ],
-    "359": [
+    "374": [
       "veilles_veille_ia_dev_2026_11_28_t2_pytorch_greenlight",
       "veilles_veille_ia_dev_2026_11_28_t2_radar"
     ],
-    "360": [
+    "375": [
       "veilles_veille_ia_fr_2026_11_15_t6_meomuru",
       "veilles_veille_ia_fr_2026_11_15_t6_suno"
     ],
-    "361": [
+    "376": [
       "veilles_veille_ia_fr_2026_11_18_t6_relex",
       "veilles_veille_ia_fr_2026_11_18_t6_vusion"
     ],
-    "362": [
+    "377": [
       "veilles_veille_ia_fr_2026_11_24_t5_alexandr_wang",
       "veilles_veille_ia_fr_2026_11_24_t5_meta"
     ],
-    "363": [
+    "378": [
       "veilles_veille_ia_fr_2026_11_24_t5_asrock_industrial",
       "veilles_veille_ia_fr_2026_11_24_t5_intel"
     ],
-    "364": [
+    "379": [
       "veilles_veille_ia_fr_2026_11_28_t2_epoch",
       "veilles_veille_ia_fr_2026_11_28_t2_gemini"
     ],
-    "365": [
+    "380": [
+      "veilles_veille_ia_fr_2026_11_29_t1_philippe_bihouix",
+      "veilles_veille_ia_fr_2026_11_29_t1_techno_prophetes"
+    ],
+    "381": [
+      "veilles_veille_ia_fr_2026_11_29_t3_arvica_cloud",
+      "veilles_veille_ia_fr_2026_11_29_t3_south_pacific_energy_technology_group"
+    ],
+    "382": [
       "veilles_veille_ia_us_2026_11_09_t4",
       "veilles_veille_ia_us_2026_11_09_t4_elvis_presley"
     ],
-    "366": [
+    "383": [
       "veilles_veille_ia_us_2026_11_10_t1_accenture",
       "veilles_veille_ia_us_2026_11_10_t1_qantas"
     ],
-    "367": [
+    "384": [
       "veilles_veille_ia_us_2026_11_10_t2_iu",
       "veilles_veille_ia_us_2026_11_10_t2_meta"
     ],
-    "368": [
+    "385": [
       "veilles_veille_ia_us_2026_11_15_t5",
       "veilles_veille_ia_us_2026_11_15_t5_openai_foundation"
     ],
-    "369": [
+    "386": [
       "veilles_veille_ia_us_2026_11_17_t1_china",
       "veilles_veille_ia_us_2026_11_17_t1_us"
     ],
-    "370": [
+    "387": [
       "veilles_veille_ia_us_2026_11_20_t6",
       "veilles_veille_ia_us_2026_11_20_t6_handoverism"
     ],
-    "371": [
+    "388": [
       "veilles_veille_ia_us_2026_11_21_t3_openai",
       "veilles_veille_ia_us_2026_11_21_t3_oracle"
     ],
-    "372": [
+    "389": [
       "veilles_veille_ia_us_2026_11_22_t4_leo_technologies",
       "veilles_veille_ia_us_2026_11_22_t4_verus"
     ],
-    "373": [
+    "390": [
       "veilles_veille_ia_us_2026_11_24_t1_edith_trial",
       "veilles_veille_ia_us_2026_11_24_t1_nhs"
     ],
-    "374": [
+    "391": [
       "veilles_veille_ia_us_2026_11_24_t1_lunit",
       "veilles_veille_ia_us_2026_11_24_t1_m42"
     ],
-    "375": [
+    "392": [
       "veilles_veilleiafr20261114t2_meta",
       "veilles_veilleiafr20261114t2_muse"
     ],
-    "376": [
-      "36kr"
-    ],
-    "377": [
-      "adobe"
-    ],
-    "378": [
-      "beijing_university_of_posts_and_telecommunications"
-    ],
-    "379": [
-      "cac40"
-    ],
-    "380": [
-      "cairn"
-    ],
-    "381": [
-      "canva_mcp"
-    ],
-    "382": [
-      "claude_bughunter"
-    ],
-    "383": [
-      "claude_haiku_4_5"
-    ],
-    "384": [
-      "cybershield"
-    ],
-    "385": [
-      "cyberstrikeai"
-    ],
-    "386": [
-      "deepfake_risks"
-    ],
-    "387": [
-      "dossiers_2026_11_12_2_chine_agents_ia_voyous"
-    ],
-    "388": [
-      "dossiers_2026_11_13_1_amd"
-    ],
-    "389": [
-      "dossiers_2026_11_13_1_arm"
-    ],
-    "390": [
-      "dossiers_2026_11_13_1_intel"
-    ],
-    "391": [
-      "dossiers_2026_11_13_1_ming_chi_kuo"
-    ],
-    "392": [
-      "dossiers_2026_11_16_1_connectwise"
-    ],
     "393": [
-      "dossiers_2026_11_16_2_248_ventures"
+      "veilles_veilleiafr20261129t7_citadel",
+      "veilles_veilleiafr20261129t7_situational_awareness"
     ],
     "394": [
-      "dossiers_2026_11_20_2_le_monde_informatique"
+      "36kr"
     ],
     "395": [
-      "dossiers_2026_11_21_1_sysdig"
+      "adobe"
     ],
     "396": [
-      "dossiers_2026_11_22_1"
+      "beijing_university_of_posts_and_telecommunications"
     ],
     "397": [
-      "dossiers_2026_11_22_2_ai_cheating_scandal"
+      "cac40"
     ],
     "398": [
-      "dossiers_2026_11_22_2_ref_1"
+      "cairn"
     ],
     "399": [
-      "dossiers_2026_11_22_2_ref_2"
+      "canva_mcp"
     ],
     "400": [
-      "dossiers_2026_11_22_2_ref_3"
+      "claude_bughunter"
     ],
     "401": [
-      "dossiers_2026_11_22_2_ref_4"
+      "claude_haiku_4_5"
     ],
     "402": [
-      "dossiers_2026_11_22_2_ref_5"
+      "cybershield"
     ],
     "403": [
-      "dossiers_2026_11_23_3_azure"
+      "cyberstrikeai"
     ],
     "404": [
-      "dossiers_2026_11_23_3_vertexai"
+      "deepfake_risks"
     ],
     "405": [
-      "dossiers_2026_11_25_3_ai_safety"
+      "dossiers_2026_11_12_2_chine_agents_ia_voyous"
     ],
     "406": [
-      "dossiers_2026_11_25_3_document"
+      "dossiers_2026_11_13_1_amd"
     ],
     "407": [
-      "dossiers_2026_11_25_3_world_bank"
+      "dossiers_2026_11_13_1_arm"
     ],
     "408": [
-      "dossiers_2026_11_26_1__ref__artex"
+      "dossiers_2026_11_13_1_intel"
     ],
     "409": [
-      "dossiers_2026_11_26_2_critical_holdings"
+      "dossiers_2026_11_13_1_ming_chi_kuo"
     ],
     "410": [
-      "dossiers_2026_11_26_2_ytl_power"
+      "dossiers_2026_11_16_1_connectwise"
     ],
     "411": [
-      "dossiers_2026_11_26_3_critea"
+      "dossiers_2026_11_16_2_248_ventures"
     ],
     "412": [
-      "dossiers_2026_11_26_3_deepl"
+      "dossiers_2026_11_20_2_le_monde_informatique"
     ],
     "413": [
-      "dossiers_2026_11_26_3_fdj_united"
+      "dossiers_2026_11_21_1_sysdig"
     ],
     "414": [
-      "dossiers_2026_11_26_3_ibou"
+      "dossiers_2026_11_22_1"
     ],
     "415": [
-      "dossiers_2026_11_27_1_csirt_europeens"
+      "dossiers_2026_11_22_2_ai_cheating_scandal"
     ],
     "416": [
-      "education_week_articles"
+      "dossiers_2026_11_22_2_ref_1"
     ],
     "417": [
-      "exploitation_agent"
+      "dossiers_2026_11_22_2_ref_2"
     ],
     "418": [
-      "facebook_your_algorithm"
+      "dossiers_2026_11_22_2_ref_3"
     ],
     "419": [
-      "feuilletons_f0005"
+      "dossiers_2026_11_22_2_ref_4"
     ],
     "420": [
-      "feuilletons_f0006"
+      "dossiers_2026_11_22_2_ref_5"
     ],
     "421": [
-      "feuilletons_f0010"
+      "dossiers_2026_11_23_3_azure"
     ],
     "422": [
-      "feuilletons_f0013"
+      "dossiers_2026_11_23_3_vertexai"
     ],
     "423": [
-      "feuilletons_f0014"
+      "dossiers_2026_11_25_3_ai_safety"
     ],
     "424": [
-      "feuilletons_f0023"
+      "dossiers_2026_11_25_3_document"
     ],
     "425": [
-      "feuilletons_f0025"
+      "dossiers_2026_11_25_3_world_bank"
     ],
     "426": [
-      "feuilletons_f0051"
+      "dossiers_2026_11_26_1__ref__artex"
     ],
     "427": [
-      "french_people_cn"
+      "dossiers_2026_11_26_2_critical_holdings"
     ],
     "428": [
-      "gemini_spark"
+      "dossiers_2026_11_26_2_ytl_power"
     ],
     "429": [
-      "gpt_6_luna"
+      "dossiers_2026_11_26_3_critea"
     ],
     "430": [
-      "hai"
+      "dossiers_2026_11_26_3_deepl"
     ],
     "431": [
-      "hermes_agent"
+      "dossiers_2026_11_26_3_fdj_united"
     ],
     "432": [
-      "hexstrike"
+      "dossiers_2026_11_26_3_ibou"
     ],
     "433": [
-      "investai"
+      "dossiers_2026_11_27_1_csirt_europeens"
     ],
     "434": [
-      "keyrus"
+      "dossiers_2026_11_29_1_geoffrey_irving"
     ],
     "435": [
-      "louis_perez"
+      "education_week_articles"
     ],
     "436": [
-      "myclaw_3_0"
+      "exploitation_agent"
     ],
     "437": [
-      "nanjing_university_of_aeronautics_and_astronautics"
+      "facebook_your_algorithm"
     ],
     "438": [
-      "nokia"
+      "feuilletons_f0005"
     ],
     "439": [
-      "nscale"
+      "feuilletons_f0006"
     ],
     "440": [
-      "openclaw"
+      "feuilletons_f0010"
     ],
     "441": [
-      "pentagi"
+      "feuilletons_f0013"
     ],
     "442": [
-      "rgpd"
+      "feuilletons_f0014"
     ],
     "443": [
-      "science_et_vie"
+      "feuilletons_f0023"
     ],
     "444": [
-      "sciences_et_avenir"
+      "feuilletons_f0025"
     ],
     "445": [
-      "skeleton"
+      "french_people_cn"
     ],
     "446": [
-      "sp500"
+      "gemini_spark"
     ],
     "447": [
-      "stop_dirty_data_centers"
+      "gpt_6_luna"
     ],
     "448": [
-      "strands_decider_v2"
+      "hai"
     ],
     "449": [
-      "suisse"
+      "hermes_agent"
     ],
     "450": [
-      "telia"
+      "hexstrike"
     ],
     "451": [
-      "thepaper_cn"
+      "investai"
     ],
     "452": [
-      "tonghuashun_caijing"
+      "keyrus"
     ],
     "453": [
-      "veilles_brevis_arca_ai"
+      "louis_perez"
     ],
     "454": [
-      "veilles_claude_data"
+      "myclaw_3_0"
     ],
     "455": [
-      "veilles_claude_sheets"
+      "nanjing_university_of_aeronautics_and_astronautics"
     ],
     "456": [
-      "veilles_corvic_ai"
+      "nokia"
     ],
     "457": [
-      "veilles_qwen3_8"
+      "nscale"
     ],
     "458": [
-      "veilles_veille_ia_cn_2026_11_12_t8"
+      "openclaw"
     ],
     "459": [
-      "veilles_veille_ia_cn_2026_11_22_t1"
+      "pentagi"
     ],
     "460": [
-      "veilles_veille_ia_cn_2026_11_24_t6"
+      "rgpd"
     ],
     "461": [
-      "veilles_veille_ia_cn_2026_11_25_t5"
+      "science_et_vie"
     ],
     "462": [
-      "veilles_veille_ia_cn_2026_11_25_t8"
+      "sciences_et_avenir"
     ],
     "463": [
-      "veilles_veille_ia_cn_2026_11_27_t7"
+      "skeleton"
     ],
     "464": [
-      "veilles_veille_ia_cn_2026_11_28_t1"
+      "sp500"
     ],
     "465": [
-      "veilles_veille_ia_dev_2026_11_13_t2_deepseek_v4_1_pro"
+      "stop_dirty_data_centers"
     ],
     "466": [
-      "veilles_veille_ia_dev_2026_11_13_t2_edge0_145b"
+      "strands_decider_v2"
     ],
     "467": [
-      "veilles_veille_ia_dev_2026_11_19_t1_arcade"
+      "suisse"
     ],
     "468": [
-      "veilles_veille_ia_dev_2026_11_19_t1_bifrost"
+      "telia"
     ],
     "469": [
-      "veilles_veille_ia_dev_2026_11_19_t1_kong"
+      "thepaper_cn"
     ],
     "470": [
-      "veilles_veille_ia_dev_2026_11_19_t1_pretxt"
+      "tonghuashun_caijing"
     ],
     "471": [
-      "veilles_veille_ia_dev_2026_11_21_t3"
+      "veilles_brevis_arca_ai"
     ],
     "472": [
-      "veilles_veille_ia_dev_2026_11_21_t4"
+      "veilles_claude_data"
     ],
     "473": [
-      "veilles_veille_ia_dev_2026_11_22_t6"
+      "veilles_claude_sheets"
     ],
     "474": [
-      "veilles_veille_ia_dev_2026_11_23_t1_ant"
+      "veilles_corvic_ai"
     ],
     "475": [
-      "veilles_veille_ia_dev_2026_11_23_t1_gnn"
+      "veilles_qwen3_8"
     ],
     "476": [
-      "veilles_veille_ia_dev_2026_11_23_t1_muru"
+      "veilles_veille_ia_cn_2026_11_12_t8"
     ],
     "477": [
-      "veilles_veille_ia_dev_2026_11_27_t1_dfly2"
+      "veilles_veille_ia_cn_2026_11_22_t1"
     ],
     "478": [
-      "veilles_veille_ia_dev_2026_11_27_t1_ternary_bonsai_2_5"
+      "veilles_veille_ia_cn_2026_11_24_t6"
     ],
     "479": [
-      "veilles_veille_ia_dev_2026_11_28_t2_hugging_face_transformers"
+      "veilles_veille_ia_cn_2026_11_25_t5"
     ],
     "480": [
-      "veilles_veille_ia_dev_2026_11_28_t2_llamafactory"
+      "veilles_veille_ia_cn_2026_11_25_t8"
     ],
     "481": [
-      "veilles_veille_ia_dev_2026_11_28_t2_localai"
+      "veilles_veille_ia_cn_2026_11_27_t7"
     ],
     "482": [
-      "veilles_veille_ia_fr_2026_11_09_t2"
+      "veilles_veille_ia_cn_2026_11_28_t1"
     ],
     "483": [
-      "veilles_veille_ia_fr_2026_11_09_t3"
+      "veilles_veille_ia_dev_2026_11_13_t2_deepseek_v4_1_pro"
     ],
     "484": [
-      "veilles_veille_ia_fr_2026_11_15_t6_apple"
+      "veilles_veille_ia_dev_2026_11_13_t2_edge0_145b"
     ],
     "485": [
-      "veilles_veille_ia_fr_2026_11_17_t2_ai_act"
+      "veilles_veille_ia_dev_2026_11_19_t1_arcade"
     ],
     "486": [
-      "veilles_veille_ia_fr_2026_11_18_t6"
+      "veilles_veille_ia_dev_2026_11_19_t1_bifrost"
     ],
     "487": [
-      "veilles_veille_ia_fr_2026_11_22_t1"
+      "veilles_veille_ia_dev_2026_11_19_t1_kong"
     ],
     "488": [
-      "veilles_veille_ia_fr_2026_11_22_t2"
+      "veilles_veille_ia_dev_2026_11_19_t1_pretxt"
     ],
     "489": [
-      "veilles_veille_ia_fr_2026_11_24_t5"
+      "veilles_veille_ia_dev_2026_11_21_t3"
     ],
     "490": [
-      "veilles_veille_ia_fr_2026_11_28_t2_barracuda"
+      "veilles_veille_ia_dev_2026_11_21_t4"
     ],
     "491": [
-      "veilles_veille_ia_us_2026_11_08_t1_anthropic"
+      "veilles_veille_ia_dev_2026_11_22_t6"
     ],
     "492": [
-      "veilles_veille_ia_us_2026_11_08_t1_cisco"
+      "veilles_veille_ia_dev_2026_11_23_t1_ant"
     ],
     "493": [
-      "veilles_veille_ia_us_2026_11_08_t2_nvidia"
+      "veilles_veille_ia_dev_2026_11_23_t1_gnn"
     ],
     "494": [
-      "veilles_veille_ia_us_2026_11_10_t1_bay_security"
+      "veilles_veille_ia_dev_2026_11_23_t1_muru"
     ],
     "495": [
-      "veilles_veille_ia_us_2026_11_10_t1_blue_j"
+      "veilles_veille_ia_dev_2026_11_27_t1_dfly2"
     ],
     "496": [
-      "veilles_veille_ia_us_2026_11_10_t1_lumbra"
+      "veilles_veille_ia_dev_2026_11_27_t1_ternary_bonsai_2_5"
     ],
     "497": [
-      "veilles_veille_ia_us_2026_11_10_t2_charta_health"
+      "veilles_veille_ia_dev_2026_11_28_t2_hugging_face_transformers"
     ],
     "498": [
-      "veilles_veille_ia_us_2026_11_10_t5"
+      "veilles_veille_ia_dev_2026_11_28_t2_llamafactory"
     ],
     "499": [
-      "veilles_veille_ia_us_2026_11_11_t4_edelbyte"
+      "veilles_veille_ia_dev_2026_11_28_t2_localai"
     ],
     "500": [
-      "veilles_veille_ia_us_2026_11_11_t4_trust3_ai"
+      "veilles_veille_ia_dev_2026_11_29_t3_code_driven_ai_illustrations_are_more_useful"
     ],
     "501": [
-      "veilles_veille_ia_us_2026_11_11_t5"
+      "veilles_veille_ia_dev_2026_11_29_t4_bigger_coding_agent_patches"
     ],
     "502": [
-      "veilles_veille_ia_us_2026_11_12_t4"
+      "veilles_veille_ia_dev_2026_11_29_t4_how_to_test_llm_state_tracking"
     ],
     "503": [
-      "veilles_veille_ia_us_2026_11_12_t5"
+      "veilles_veille_ia_dev_2026_11_29_t4_microsofts_agent_365"
     ],
     "504": [
-      "veilles_veille_ia_us_2026_11_13_t4"
+      "veilles_veille_ia_dev_2026_11_29_t4_vercels_ceo_thinks"
     ],
     "505": [
-      "veilles_veille_ia_us_2026_11_13_t5"
+      "veilles_veille_ia_dev_2026_11_29_t5"
     ],
     "506": [
-      "veilles_veille_ia_us_2026_11_14_t4"
+      "veilles_veille_ia_dev_2026_11_29_t5_top_ai_tools_to_learn"
     ],
     "507": [
-      "veilles_veille_ia_us_2026_11_14_t7"
+      "veilles_veille_ia_dev_2026_11_29_t6"
     ],
     "508": [
-      "veilles_veille_ia_us_2026_11_17_t1"
+      "veilles_veille_ia_fr_2026_11_09_t2"
     ],
     "509": [
-      "veilles_veille_ia_us_2026_11_19_t5"
+      "veilles_veille_ia_fr_2026_11_09_t3"
     ],
     "510": [
-      "veilles_veille_ia_us_2026_11_21_t3_nvidia"
+      "veilles_veille_ia_fr_2026_11_15_t6_apple"
     ],
     "511": [
-      "veilles_veille_ia_us_2026_11_21_t4_derm"
+      "veilles_veille_ia_fr_2026_11_17_t2_ai_act"
     ],
     "512": [
-      "veilles_veille_ia_us_2026_11_24_t1"
+      "veilles_veille_ia_fr_2026_11_18_t6"
     ],
     "513": [
-      "veilles_veille_ia_us_2026_11_24_t6_uk_ico"
+      "veilles_veille_ia_fr_2026_11_22_t1"
     ],
     "514": [
-      "veilles_veille_ia_us_2026_11_26_t3"
+      "veilles_veille_ia_fr_2026_11_22_t2"
     ],
     "515": [
-      "veilles_veille_ia_us_2026_11_26_t4"
+      "veilles_veille_ia_fr_2026_11_24_t5"
     ],
     "516": [
-      "veilles_veilleiacn20261122t6"
+      "veilles_veille_ia_fr_2026_11_28_t2_barracuda"
     ],
     "517": [
-      "veilles_veilleiafr20261118t1"
+      "veilles_veille_ia_fr_2026_11_29_t2_agence_du_medicament"
     ],
     "518": [
-      "veilles_veilleiafr20261123t5"
+      "veilles_veille_ia_fr_2026_11_29_t2_hopital_emile_muller"
     ],
     "519": [
-      "veilles_veilleiafr20261128t6"
+      "veilles_veille_ia_fr_2026_11_29_t3_dell"
     ],
     "520": [
-      "verda"
+      "veilles_veille_ia_fr_2026_11_29_t3_hpe"
     ],
     "521": [
+      "veilles_veille_ia_us_2026_11_08_t1_anthropic"
+    ],
+    "522": [
+      "veilles_veille_ia_us_2026_11_08_t1_cisco"
+    ],
+    "523": [
+      "veilles_veille_ia_us_2026_11_08_t2_nvidia"
+    ],
+    "524": [
+      "veilles_veille_ia_us_2026_11_10_t1_bay_security"
+    ],
+    "525": [
+      "veilles_veille_ia_us_2026_11_10_t1_blue_j"
+    ],
+    "526": [
+      "veilles_veille_ia_us_2026_11_10_t1_lumbra"
+    ],
+    "527": [
+      "veilles_veille_ia_us_2026_11_10_t2_charta_health"
+    ],
+    "528": [
+      "veilles_veille_ia_us_2026_11_10_t5"
+    ],
+    "529": [
+      "veilles_veille_ia_us_2026_11_11_t4_edelbyte"
+    ],
+    "530": [
+      "veilles_veille_ia_us_2026_11_11_t4_trust3_ai"
+    ],
+    "531": [
+      "veilles_veille_ia_us_2026_11_11_t5"
+    ],
+    "532": [
+      "veilles_veille_ia_us_2026_11_12_t4"
+    ],
+    "533": [
+      "veilles_veille_ia_us_2026_11_12_t5"
+    ],
+    "534": [
+      "veilles_veille_ia_us_2026_11_13_t4"
+    ],
+    "535": [
+      "veilles_veille_ia_us_2026_11_13_t5"
+    ],
+    "536": [
+      "veilles_veille_ia_us_2026_11_14_t4"
+    ],
+    "537": [
+      "veilles_veille_ia_us_2026_11_14_t7"
+    ],
+    "538": [
+      "veilles_veille_ia_us_2026_11_17_t1"
+    ],
+    "539": [
+      "veilles_veille_ia_us_2026_11_19_t5"
+    ],
+    "540": [
+      "veilles_veille_ia_us_2026_11_21_t3_nvidia"
+    ],
+    "541": [
+      "veilles_veille_ia_us_2026_11_21_t4_derm"
+    ],
+    "542": [
+      "veilles_veille_ia_us_2026_11_24_t1"
+    ],
+    "543": [
+      "veilles_veille_ia_us_2026_11_24_t6_uk_ico"
+    ],
+    "544": [
+      "veilles_veille_ia_us_2026_11_26_t3"
+    ],
+    "545": [
+      "veilles_veille_ia_us_2026_11_26_t4"
+    ],
+    "546": [
+      "veilles_veilleiacn20261122t6"
+    ],
+    "547": [
+      "veilles_veilleiafr20261118t1"
+    ],
+    "548": [
+      "veilles_veilleiafr20261123t5"
+    ],
+    "549": [
+      "veilles_veilleiafr20261128t6"
+    ],
+    "550": [
+      "verda"
+    ],
+    "551": [
       "wuhan_university_of_science_and_technology"
     ]
   },
   "cohesion": {
-    "0": 0.04251700680272109,
-    "1": 0.0425531914893617,
-    "2": 0.046511627906976744,
+    "0": 0.044444444444444446,
+    "1": 0.05226480836236934,
+    "2": 0.04878048780487805,
     "3": 0.04878048780487805,
-    "4": 0.05398110661268556,
-    "5": 0.05263157894736842,
-    "6": 0.057057057057057055,
-    "7": 0.06666666666666667,
-    "8": 0.0735632183908046,
-    "9": 0.06666666666666667,
-    "10": 0.07692307692307693,
-    "11": 0.08,
-    "12": 0.08,
-    "13": 0.1038961038961039,
-    "14": 0.1038961038961039,
-    "15": 0.09090909090909091,
-    "16": 0.10476190476190476,
-    "17": 0.09523809523809523,
+    "4": 0.05512820512820513,
+    "5": 0.05398110661268556,
+    "6": 0.05832147937411095,
+    "7": 0.058823529411764705,
+    "8": 0.0625,
+    "9": 0.0625,
+    "10": 0.0735632183908046,
+    "11": 0.07142857142857142,
+    "12": 0.082010582010582,
+    "13": 0.07692307692307693,
+    "14": 0.09956709956709957,
+    "15": 0.09523809523809523,
+    "16": 0.1,
+    "17": 0.11578947368421053,
     "18": 0.1,
-    "19": 0.1,
+    "19": 0.10526315789473684,
     "20": 0.12280701754385964,
     "21": 0.10526315789473684,
     "22": 0.10526315789473684,
-    "23": 0.11695906432748537,
-    "24": 0.10526315789473684,
+    "23": 0.10526315789473684,
+    "24": 0.11764705882352941,
     "25": 0.11764705882352941,
-    "26": 0.11764705882352941,
-    "27": 0.15833333333333333,
-    "28": 0.125,
-    "29": 0.125,
-    "30": 0.13333333333333333,
-    "31": 0.125,
-    "32": 0.13333333333333333,
-    "33": 0.13333333333333333,
-    "34": 0.1523809523809524,
-    "35": 0.14285714285714285,
+    "26": 0.13071895424836602,
+    "27": 0.1111111111111111,
+    "28": 0.11764705882352941,
+    "29": 0.11764705882352941,
+    "30": 0.11764705882352941,
+    "31": 0.11764705882352941,
+    "32": 0.125,
+    "33": 0.125,
+    "34": 0.125,
+    "35": 0.1523809523809524,
     "36": 0.13333333333333333,
-    "37": 0.14285714285714285,
-    "38": 0.17582417582417584,
-    "39": 0.14285714285714285,
-    "40": 0.18681318681318682,
+    "37": 0.1523809523809524,
+    "38": 0.13333333333333333,
+    "39": 0.13333333333333333,
+    "40": 0.15384615384615385,
     "41": 0.14285714285714285,
-    "42": 0.16666666666666666,
+    "42": 0.15384615384615385,
     "43": 0.16666666666666666,
     "44": 0.16666666666666666,
-    "45": 0.16666666666666666,
-    "46": 0.15384615384615385,
+    "45": 0.15384615384615385,
+    "46": 0.16666666666666666,
     "47": 0.15384615384615385,
     "48": 0.15384615384615385,
-    "49": 0.18181818181818182,
-    "50": 0.18181818181818182,
-    "51": 0.16666666666666666,
+    "49": 0.16666666666666666,
+    "50": 0.15384615384615385,
+    "51": 0.18181818181818182,
     "52": 0.16666666666666666,
     "53": 0.16666666666666666,
     "54": 0.16666666666666666,
-    "55": 0.18181818181818182,
-    "56": 0.18181818181818182,
-    "57": 0.16666666666666666,
+    "55": 0.16666666666666666,
+    "56": 0.16666666666666666,
+    "57": 0.18181818181818182,
     "58": 0.16666666666666666,
-    "59": 0.18181818181818182,
+    "59": 0.16666666666666666,
     "60": 0.18181818181818182,
     "61": 0.18181818181818182,
-    "62": 0.2,
+    "62": 0.18181818181818182,
     "63": 0.18181818181818182,
     "64": 0.18181818181818182,
     "65": 0.18181818181818182,
     "66": 0.18181818181818182,
     "67": 0.18181818181818182,
     "68": 0.18181818181818182,
-    "69": 0.2,
-    "70": 0.18181818181818182,
+    "69": 0.18181818181818182,
+    "70": 0.2,
     "71": 0.18181818181818182,
     "72": 0.2,
     "73": 0.2,
-    "74": 0.2,
-    "75": 0.2,
-    "76": 0.28888888888888886,
+    "74": 0.18181818181818182,
+    "75": 0.18181818181818182,
+    "76": 0.18181818181818182,
     "77": 0.2,
     "78": 0.2,
     "79": 0.2,
-    "80": 0.2222222222222222,
+    "80": 0.2,
     "81": 0.2222222222222222,
-    "82": 0.2222222222222222,
-    "83": 0.2222222222222222,
+    "82": 0.2,
+    "83": 0.2,
     "84": 0.2222222222222222,
-    "85": 0.2222222222222222,
+    "85": 0.25,
     "86": 0.2222222222222222,
-    "87": 0.25,
+    "87": 0.2222222222222222,
     "88": 0.2222222222222222,
     "89": 0.2222222222222222,
-    "90": 0.2222222222222222,
-    "91": 0.25,
-    "92": 0.25,
+    "90": 0.3055555555555556,
+    "91": 0.2222222222222222,
+    "92": 0.2222222222222222,
     "93": 0.25,
-    "94": 0.25,
-    "95": 0.25,
-    "96": 0.32142857142857145,
-    "97": 0.25,
-    "98": 0.25,
+    "94": 0.3055555555555556,
+    "95": 0.2222222222222222,
+    "96": 0.2222222222222222,
+    "97": 0.2222222222222222,
+    "98": 0.2222222222222222,
     "99": 0.25,
     "100": 0.25,
     "101": 0.25,
     "102": 0.25,
     "103": 0.25,
-    "104": 0.2857142857142857,
-    "105": 0.2857142857142857,
-    "106": 0.2857142857142857,
-    "107": 0.2857142857142857,
-    "108": 0.2857142857142857,
-    "109": 0.3333333333333333,
-    "110": 0.2857142857142857,
-    "111": 0.2857142857142857,
+    "104": 0.25,
+    "105": 0.25,
+    "106": 0.25,
+    "107": 0.25,
+    "108": 0.25,
+    "109": 0.25,
+    "110": 0.25,
+    "111": 0.25,
     "112": 0.2857142857142857,
     "113": 0.2857142857142857,
     "114": 0.2857142857142857,
@@ -3935,32 +4145,32 @@
     "119": 0.2857142857142857,
     "120": 0.2857142857142857,
     "121": 0.2857142857142857,
-    "122": 0.3333333333333333,
+    "122": 0.2857142857142857,
     "123": 0.2857142857142857,
     "124": 0.2857142857142857,
     "125": 0.2857142857142857,
-    "126": 0.3333333333333333,
+    "126": 0.2857142857142857,
     "127": 0.2857142857142857,
     "128": 0.2857142857142857,
     "129": 0.2857142857142857,
     "130": 0.2857142857142857,
     "131": 0.2857142857142857,
-    "132": 0.38095238095238093,
+    "132": 0.2857142857142857,
     "133": 0.3333333333333333,
-    "134": 0.3333333333333333,
-    "135": 0.4,
-    "136": 0.3333333333333333,
-    "137": 0.4,
-    "138": 0.5333333333333333,
-    "139": 0.3333333333333333,
-    "140": 0.3333333333333333,
-    "141": 0.3333333333333333,
+    "134": 0.2857142857142857,
+    "135": 0.2857142857142857,
+    "136": 0.2857142857142857,
+    "137": 0.2857142857142857,
+    "138": 0.2857142857142857,
+    "139": 0.2857142857142857,
+    "140": 0.2857142857142857,
+    "141": 0.38095238095238093,
     "142": 0.3333333333333333,
-    "143": 0.3333333333333333,
+    "143": 0.4,
     "144": 0.3333333333333333,
-    "145": 0.3333333333333333,
-    "146": 0.4,
-    "147": 0.3333333333333333,
+    "145": 0.4,
+    "146": 0.3333333333333333,
+    "147": 0.5333333333333333,
     "148": 0.3333333333333333,
     "149": 0.3333333333333333,
     "150": 0.3333333333333333,
@@ -3977,19 +4187,19 @@
     "161": 0.3333333333333333,
     "162": 0.3333333333333333,
     "163": 0.3333333333333333,
-    "164": 0.4,
-    "165": 0.4,
-    "166": 0.4,
-    "167": 0.4,
-    "168": 0.4,
-    "169": 0.4,
+    "164": 0.3333333333333333,
+    "165": 0.3333333333333333,
+    "166": 0.3333333333333333,
+    "167": 0.3333333333333333,
+    "168": 0.3333333333333333,
+    "169": 0.3333333333333333,
     "170": 0.4,
-    "171": 0.6,
+    "171": 0.4,
     "172": 0.4,
     "173": 0.4,
     "174": 0.4,
     "175": 0.4,
-    "176": 0.4,
+    "176": 0.6,
     "177": 0.4,
     "178": 0.4,
     "179": 0.4,
@@ -3998,26 +4208,26 @@
     "182": 0.4,
     "183": 0.4,
     "184": 0.4,
-    "185": 0.4,
+    "185": 0.5,
     "186": 0.4,
     "187": 0.4,
-    "188": 0.4,
+    "188": 0.5,
     "189": 0.4,
     "190": 0.4,
-    "191": 0.5,
-    "192": 0.5,
-    "193": 0.5,
-    "194": 0.5,
-    "195": 0.5,
-    "196": 0.5,
-    "197": 0.5,
-    "198": 0.5,
-    "199": 0.5,
-    "200": 0.5,
+    "191": 0.4,
+    "192": 0.4,
+    "193": 0.4,
+    "194": 0.4,
+    "195": 0.4,
+    "196": 0.4,
+    "197": 0.4,
+    "198": 0.4,
+    "199": 0.4,
+    "200": 0.4,
     "201": 0.5,
     "202": 0.5,
     "203": 0.5,
-    "204": 0.6666666666666666,
+    "204": 0.5,
     "205": 0.5,
     "206": 0.5,
     "207": 0.5,
@@ -4026,7 +4236,7 @@
     "210": 0.5,
     "211": 0.5,
     "212": 0.5,
-    "213": 0.5,
+    "213": 0.6666666666666666,
     "214": 0.5,
     "215": 0.5,
     "216": 0.5,
@@ -4040,22 +4250,22 @@
     "224": 0.5,
     "225": 0.5,
     "226": 0.5,
-    "227": 0.6666666666666666,
-    "228": 0.6666666666666666,
-    "229": 0.6666666666666666,
-    "230": 0.6666666666666666,
-    "231": 0.6666666666666666,
-    "232": 0.6666666666666666,
-    "233": 0.6666666666666666,
-    "234": 0.6666666666666666,
-    "235": 0.6666666666666666,
-    "236": 0.6666666666666666,
-    "237": 0.6666666666666666,
+    "227": 0.5,
+    "228": 0.5,
+    "229": 0.5,
+    "230": 0.5,
+    "231": 0.5,
+    "232": 0.5,
+    "233": 0.5,
+    "234": 0.5,
+    "235": 0.5,
+    "236": 0.5,
+    "237": 0.5,
     "238": 0.6666666666666666,
     "239": 0.6666666666666666,
     "240": 0.6666666666666666,
     "241": 0.6666666666666666,
-    "242": 1.0,
+    "242": 0.6666666666666666,
     "243": 0.6666666666666666,
     "244": 0.6666666666666666,
     "245": 0.6666666666666666,
@@ -4066,7 +4276,7 @@
     "250": 0.6666666666666666,
     "251": 0.6666666666666666,
     "252": 0.6666666666666666,
-    "253": 0.6666666666666666,
+    "253": 1.0,
     "254": 0.6666666666666666,
     "255": 0.6666666666666666,
     "256": 0.6666666666666666,
@@ -4079,33 +4289,33 @@
     "263": 0.6666666666666666,
     "264": 0.6666666666666666,
     "265": 0.6666666666666666,
-    "266": 1.0,
+    "266": 0.6666666666666666,
     "267": 0.6666666666666666,
     "268": 0.6666666666666666,
-    "269": 0.6666666666666666,
+    "269": 1.0,
     "270": 0.6666666666666666,
     "271": 0.6666666666666666,
     "272": 0.6666666666666666,
     "273": 0.6666666666666666,
     "274": 0.6666666666666666,
     "275": 0.6666666666666666,
-    "276": 1.0,
-    "277": 0.6666666666666666,
+    "276": 0.6666666666666666,
+    "277": 1.0,
     "278": 0.6666666666666666,
     "279": 0.6666666666666666,
-    "280": 1.0,
-    "281": 1.0,
-    "282": 1.0,
-    "283": 1.0,
-    "284": 1.0,
-    "285": 1.0,
-    "286": 1.0,
-    "287": 1.0,
+    "280": 0.6666666666666666,
+    "281": 0.6666666666666666,
+    "282": 0.6666666666666666,
+    "283": 0.6666666666666666,
+    "284": 0.6666666666666666,
+    "285": 0.6666666666666666,
+    "286": 0.6666666666666666,
+    "287": 0.6666666666666666,
     "288": 1.0,
-    "289": 1.0,
-    "290": 1.0,
-    "291": 1.0,
-    "292": 1.0,
+    "289": 0.6666666666666666,
+    "290": 0.6666666666666666,
+    "291": 0.6666666666666666,
+    "292": 0.6666666666666666,
     "293": 1.0,
     "294": 1.0,
     "295": 1.0,
@@ -4334,23 +4544,53 @@
     "518": 1.0,
     "519": 1.0,
     "520": 1.0,
-    "521": 1.0
+    "521": 1.0,
+    "522": 1.0,
+    "523": 1.0,
+    "524": 1.0,
+    "525": 1.0,
+    "526": 1.0,
+    "527": 1.0,
+    "528": 1.0,
+    "529": 1.0,
+    "530": 1.0,
+    "531": 1.0,
+    "532": 1.0,
+    "533": 1.0,
+    "534": 1.0,
+    "535": 1.0,
+    "536": 1.0,
+    "537": 1.0,
+    "538": 1.0,
+    "539": 1.0,
+    "540": 1.0,
+    "541": 1.0,
+    "542": 1.0,
+    "543": 1.0,
+    "544": 1.0,
+    "545": 1.0,
+    "546": 1.0,
+    "547": 1.0,
+    "548": 1.0,
+    "549": 1.0,
+    "550": 1.0,
+    "551": 1.0
   },
   "gods": [
     {
       "id": "veilles_veille_ia_us_2026_11_28_t5__ref__anthropic",
       "label": "Anthropic",
-      "degree": 103
+      "degree": 109
     },
     {
       "id": "veilles_veille_ia_us_2026_11_28_t5__ref__openai",
       "label": "OpenAI",
-      "degree": 88
+      "degree": 94
     },
     {
       "id": "nvidia",
       "label": "NVIDIA",
-      "degree": 48
+      "degree": 52
     },
     {
       "id": "veilles_veille_ia_cn_2026_11_18_t1__ref__microsoft",
@@ -4358,48 +4598,37 @@
       "degree": 34
     },
     {
+      "id": "veilles_veille_ia_fr_2026_11_09_t5_jensen_huang",
+      "label": "Jensen Huang",
+      "degree": 32
+    },
+    {
       "id": "veilles_veille_ia_dev_2026_11_27_t2_claude_code",
       "label": "Claude Code",
-      "degree": 29
+      "degree": 31
     },
     {
       "id": "spacex_spacex",
       "label": "SpaceX",
-      "degree": 28
-    },
-    {
-      "id": "veilles_veille_ia_fr_2026_11_09_t5_jensen_huang",
-      "label": "Jensen Huang",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "claude_code",
       "label": "Claude Code",
-      "degree": 22
+      "degree": 24
     },
     {
       "id": "github_copilot",
       "label": "GitHub Copilot",
-      "degree": 18
+      "degree": 20
     },
     {
-      "id": "veilles_veille_ia_us_2026_11_27_t6",
-      "label": "Veille \u00c9tats-Unis 2026-11-27 : Autres articles",
-      "degree": 16
+      "id": "veilles_veille_ia_dev_2026_11_26_t3__ref__claude",
+      "label": "Claude",
+      "degree": 19
     }
   ],
   "surprises": [
-    {
-      "source": "CoreWeave",
-      "target": "Marvell",
-      "source_files": [
-        "veilles/veille-ia-fr-2026-11-11-t1.md",
-        "dossiers/2026-11-27-2.md"
-      ],
-      "confidence": "INFERRED",
-      "relation": "shares_data_with",
-      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities; peripheral node `Marvell` unexpectedly reaches hub `CoreWeave`"
-    },
     {
       "source": "Feuilleton: Wall Street en d\u00e9route",
       "target": "OpenAI",
@@ -4423,6 +4652,17 @@
       "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Nvidia` unexpectedly reaches hub `Huawei`"
     },
     {
+      "source": "Alibaba",
+      "target": "NVIDIA",
+      "source_files": [
+        "feuilletons/f-0001.md",
+        "veilles/veille-ia-fr-2026-11-10-t5.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "shares_data_with",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
       "source": "Cambricon",
       "target": "NVIDIA",
       "source_files": [
@@ -4434,19 +4674,19 @@
       "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Cambricon` unexpectedly reaches hub `NVIDIA`"
     },
     {
-      "source": "MetaX",
+      "source": "Feuilleton: Jensen Huang auditionn\u00e9 par le Congr\u00e8s sur l\u2019acc\u00e8s chinois aux puces IA",
       "target": "NVIDIA",
       "source_files": [
-        "dossiers/2026-11-15-1.md",
+        "feuilletons/f-0001.md",
         "veilles/veille-ia-fr-2026-11-10-t5.md"
       ],
-      "confidence": "INFERRED",
+      "confidence": "EXTRACTED",
       "relation": "references",
-      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `MetaX` unexpectedly reaches hub `NVIDIA`"
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `Feuilleton: Jensen Huang auditionn\u00e9 par le Congr\u00e8s sur l\u2019acc\u00e8s chinois aux puces IA` unexpectedly reaches hub `NVIDIA`"
     }
   ],
   "tokens": {
-    "input": 48213,
-    "output": 49056
+    "input": 46479,
+    "output": 49232
   }
 }

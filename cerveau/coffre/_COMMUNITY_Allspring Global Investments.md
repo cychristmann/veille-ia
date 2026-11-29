@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[ASE Technology]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
-- [[Taiwan Fore Electronics]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
+- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[OPPO]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

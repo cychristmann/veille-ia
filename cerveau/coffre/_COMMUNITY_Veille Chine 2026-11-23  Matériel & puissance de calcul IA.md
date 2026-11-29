@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-23 : Matériel & puissance de calcul IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[MiniMax Cryptographic Attacks Research]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
-- [[Veille Chine 2026-11-23  Matériel & puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-11-23-t1.md
-- [[安谋科技 星辰100e (Arm China Xingchen 100e)]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[Dianli ETF Jingshun (159158)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[JinJing XinNeng (01783)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[Shengmei Semiconductor]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - document - veilles/veille-ia-cn-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 

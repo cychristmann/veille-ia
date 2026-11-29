@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-1.md"
 type: "concept"
-community: "Apple"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/SpaceX
 ---
 
 # Google Assistant
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

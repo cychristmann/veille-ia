@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-11-14 : Incident FAA et Intelligence Artificielle"
+community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Incident_FAA_et_Intelligence_Artificielle
+  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
 ---
 
 # Veille États-Unis 2026-11-21 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[MONAI Label]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Incident_FAA_et_Intelligence_Artificielle
+#graphify/document #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis

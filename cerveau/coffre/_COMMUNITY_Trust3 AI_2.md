@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton L’Australie crée un organe de régulation dédié à l’intelligence artificielle]] - document - feuilletons/f-0005.md
+- [[Code-driven AI illustrations are more useful than images from dedicated image models]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[RDMA over USB4]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
-- [[Windows 11]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

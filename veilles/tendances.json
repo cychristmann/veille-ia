@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-11-28T08:50+01:00",
+  "genere_a": "2026-11-29T08:24+01:00",
   "periode": {
-    "du": "2026-11-22",
-    "au": "2026-11-28",
+    "du": "2026-11-23",
+    "au": "2026-11-29",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -12,19 +12,28 @@
     "fr",
     "us"
   ],
-  "synthese": "La semaine a été marquée par une accélération de l'adoption des agents IA et des débats intenses sur la régulation et la sécurité, notamment avec l'implication des gouvernements face aux risques de cyberattaques et aux décisions judiciaires. Les marchés financiers et industriels ont oscillé entre des investissements massifs dans les puces, les data centers et les craintes de surévaluation ou de bulle, avec une attention particulière portée aux stratégies boursières de Nvidia et aux acquisitions de géants comme Amazon. Dans le domaine de la recherche et de la santé, des avancées majeures ont été signalées, telles que l'aide de l'IA dans la preuve de l'hypothèse de Riemann et des diagnostics médicaux accrus. Enfin, le secteur du développement logiciel a vu la prolifération d'outils d'automatisation des pull-requests et de gestion de code par des agents spécialisés.",
+  "synthese": "La semaine a été marquée par une omniprésence de l’intelligence artificielle dans les stratégies industrielles, les marchés financiers et les débats réglementaires. Les tensions géopolitiques et les restrictions sur les puces se sont intensifiées, illustrées par l'audition de Jensen Huang au Congrès et la suspension des expéditions de serveurs Nvidia vers l'Asie du Sud-Est. Sur le plan technologique, les agents IA de codage et d'automatisation, menés notamment par Claude Ship et Claude Code, ont gagné en adoption malgré des préoccupations croissantes sur la sécurité et la revue de code. Les conflits juridiques se multiplient également, avec des plaintes croisées entre OpenAI et Apple pour vol de secrets commerciaux. Enfin, la santé et la recherche scientifique continuent d'intégrer massivement l'IA, comme en témoignent les avancées sur le dépistage cardiaque et la validation de preuves mathématiques.",
   "montants": [
     {
-      "nom": "Agents IA et automatisation du code",
-      "explication": "Les outils d'agents autonomes, à l'instar de Claude Ship et des plateformes de codage, se multiplient pour automatiser les pull-requests et la revue de code. Cette tendance transforme le développement logiciel tout en posant des défis de sécurité et de gestion de la mémoire.",
+      "nom": "Agents IA de codage et d'automatisation",
+      "explication": "Les outils d'assistance au développement et de gestion des pull-requests, notamment Claude Code et Claude Ship d'Anthropic, se multiplient et gagnent en autonomie. Ils sont adoptés massivement par les développeurs pour automatiser la programmation, soulevant toutefois des défis de revue de code et de sécurité des infrastructures.",
       "regions": [
         "us",
-        "dev"
+        "dev",
+        "cn"
       ]
     },
     {
-      "nom": "Régulation et encadrement juridique de l'IA",
-      "explication": "Les gouvernements et autorités à travers le monde renforcent les lois et les contrôles pour encadrer l'usage de l'IA, de la sécurité des données aux décisions judiciaires. Des projets de sanctions internationales et de nouvelles normes émergent face aux risques de deepfakes et d'abus.",
+      "nom": "Conflits juridiques et industriels entre géants",
+      "explication": "Les relations entre les acteurs majeurs de l'IA se crispent, marquées par des accusations de vol de secrets commerciaux et des plaintes croissantes. OpenAI et Apple s'affrontent ouvertement en justice tandis que des enquêtes et restrictions réglementaires pèsent sur l'écosystème.",
+      "regions": [
+        "us",
+        "fr"
+      ]
+    },
+    {
+      "nom": "Contrôles à l'exportation et tensions sur les puces",
+      "explication": "Les restrictions américaines sur l'exportation de puces et de serveurs IA s'alourdissent, entraînant des suspensions d'expéditions vers l'Asie du Sud-Est. Ces mesures menacent directement le développement des modèles chinois et perturbent les marchés financiers.",
       "regions": [
         "us",
         "cn",
@@ -32,8 +41,8 @@
       ]
     },
     {
-      "nom": "Inquiétudes financières et bulle des marchés IA",
-      "explication": "La rentabilité des investissements et l'explosion de l'endettement des entreprises spécialisées alimentent les craintes d'un krach boursier ou d'une correction. Malgré des rachats et des investissements massifs, les fluctuations des actions de Nvidia et les restrictions à l'exportation fragilisent le secteur.",
+      "nom": "Régulation mondiale et sécurité des infrastructures",
+      "explication": "Face aux risques de cyberattaques dopées à l'IA et à l'autonomie croissante des modèles, les gouvernements et autorités intensifient les projets de loi et les cadres de gouvernance. Des pays comme le Japon, les États-Unis et divers régulateurs européens cherchent à encadrer strictement l'utilisation des agents autonomes.",
       "regions": [
         "us",
         "fr",
@@ -41,67 +50,78 @@
       ]
     }
   ],
-  "retombes": [],
+  "retombes": [
+    {
+      "nom": "Frénésie des investissements boursiers sans discernement",
+      "explication": "Alors qu'en début de période les marchés s'enflammaient uniformément pour les valorisations de l'IA, l'attention se déplace vers des doutes profonds sur la rentabilité réelle et la durabilité des dépenses des Big Tech. Les craintes d'une bulle financière et d'une compression des budgets masquées par les rebonds de Nvidia retombent au profit d'une analyse plus prudente de la dette.",
+      "regions": [
+        "us",
+        "cn",
+        "fr"
+      ]
+    }
+  ],
   "a_surveiller": [
-    "L'évolution des restrictions américaines à l'exportation de puces et leurs répercussions sur les marchés asiatiques et mondiaux.",
-    "L'impact de l'adoption des agents IA autonomes sur la sécurité des infrastructures critiques et la prévention des cyberattaques.",
-    "La validation et la portée réelle de l'utilisation de l'intelligence artificielle dans la résolution de problèmes mathématiques complexes comme l'hypothèse de Riemann."
+    "Les suites données au conflit judiciaire et aux accusations de vol de secrets commerciaux entre OpenAI et Apple.",
+    "L'impact des nouvelles restrictions américaines à l'exportation de puces sur la chaîne d'approvisionnement et le développement des modèles en Asie.",
+    "L'adoption concrète et la sécurité des agents autonomes de codage et de défense des systèmes informatiques en entreprise.",
+    "L'évolution des discussions internationales sur la mise en place d'un cadre mondial de sécurité de l'IA sous l'égide des institutions publiques."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 127,
-      "mentions_precedentes": 142
-    },
-    {
-      "nom": "Google",
-      "mentions": 47,
-      "mentions_precedentes": 48
+      "mentions": 142,
+      "mentions_precedentes": 136
     },
     {
       "nom": "OpenAI",
+      "mentions": 48,
+      "mentions_precedentes": 51
+    },
+    {
+      "nom": "Google",
       "mentions": 46,
-      "mentions_precedentes": 53
+      "mentions_precedentes": 54
     },
     {
       "nom": "Nvidia",
-      "mentions": 40,
-      "mentions_precedentes": 57
-    },
-    {
-      "nom": "Amazon",
-      "mentions": 22,
-      "mentions_precedentes": 33
-    },
-    {
-      "nom": "Meta",
-      "mentions": 20,
-      "mentions_precedentes": 9
+      "mentions": 38,
+      "mentions_precedentes": 52
     },
     {
       "nom": "Microsoft",
-      "mentions": 15,
-      "mentions_precedentes": 58
+      "mentions": 18,
+      "mentions_precedentes": 55
     },
     {
       "nom": "Apple",
-      "mentions": 15,
-      "mentions_precedentes": 22
+      "mentions": 17,
+      "mentions_precedentes": 20
+    },
+    {
+      "nom": "Meta",
+      "mentions": 16,
+      "mentions_precedentes": 15
+    },
+    {
+      "nom": "Amazon",
+      "mentions": 16,
+      "mentions_precedentes": 36
     },
     {
       "nom": "xAI",
-      "mentions": 9,
-      "mentions_precedentes": 6
-    },
-    {
-      "nom": "Alibaba",
-      "mentions": 9,
-      "mentions_precedentes": 14
+      "mentions": 8,
+      "mentions_precedentes": 9
     },
     {
       "nom": "DeepSeek",
       "mentions": 6,
-      "mentions_precedentes": 5
+      "mentions_precedentes": 4
+    },
+    {
+      "nom": "Alibaba",
+      "mentions": 6,
+      "mentions_precedentes": 17
     },
     {
       "nom": "ByteDance",
@@ -110,13 +130,13 @@
     },
     {
       "nom": "Mistral",
-      "mentions": 4,
-      "mentions_precedentes": 4
+      "mentions": 3,
+      "mentions_precedentes": 5
     },
     {
       "nom": "Union européenne",
-      "mentions": 2,
-      "mentions_precedentes": 5
+      "mentions": 1,
+      "mentions_precedentes": 6
     },
     {
       "nom": "Hugging Face",

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "document"
-community: "Solana"
+community: "Cloudflare"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Solana
+  - community/Cloudflare
 ---
 
 # Feuilleton: Expériences d'IA désignant des civils comme cibles militaires
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Solana
+#graphify/document #graphify/EXTRACTED #community/Cloudflare

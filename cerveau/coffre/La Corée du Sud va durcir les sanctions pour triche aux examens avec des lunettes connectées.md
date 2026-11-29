@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "Telia"
+community: "Charta Health"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Telia
+  - community/Charta_Health
 ---
 
 # La Corée du Sud va durcir les sanctions pour triche aux examens avec des lunettes connectées
 
-#graphify/document #graphify/EXTRACTED #community/Telia
+#graphify/document #graphify/EXTRACTED #community/Charta_Health

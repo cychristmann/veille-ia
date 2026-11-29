@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Veille Outils & code 2026-11-14"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # Adobe Creative Cloud
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

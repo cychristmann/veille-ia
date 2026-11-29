@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t3.md"
 type: "concept"
-community: "Charta Health"
+community: "Veille France 2026-11-23 : Marchés financiers et économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Charta_Health
+  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
 ---
 
 # Education Week AI Coverage
 
-#graphify/concept #graphify/EXTRACTED #community/Charta_Health
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques

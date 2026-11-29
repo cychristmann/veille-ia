@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "document"
-community: "AI Governance"
+community: "Andrej Karpathy"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Andrej_Karpathy
 ---
 
 # Veille Chine 2026-11-28 : Médias, divertissement et création de contenu
@@ -14,4 +14,4 @@ tags:
 - [[Andrej Karpathy]] - `references` [EXTRACTED]
 - [[GigaChat]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/Andrej_Karpathy

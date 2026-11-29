@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
 type: "concept"
-community: "ChatGPT Wallet"
+community: "Qwen4-Max"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/Qwen4-Max
 ---
 
 # Gemini voix d'assistant sur mesure
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-24  Applications et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-Max

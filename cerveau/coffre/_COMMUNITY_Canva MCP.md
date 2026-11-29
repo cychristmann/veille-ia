@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Canva MCP
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Canva MCP]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

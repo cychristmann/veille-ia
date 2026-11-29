@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Military AI Center (Rennes)
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Regulation]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
-- [[Character.ai]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
-- [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-11-27-t1.md
+- [[LangGraph]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[OpenSearch]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Redis]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Uber Legal Redlining Agent]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

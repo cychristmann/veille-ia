@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0034.md"
 type: "document"
-community: "AI Act"
+community: "Libertify"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Libertify
 ---
 
 # Feuilleton: Alliance européenne pour le développement d'une IA souveraine de bout en bout
@@ -16,4 +16,4 @@ tags:
 - [[Qwant]] - `references` [EXTRACTED]
 - [[Shadow]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Libertify

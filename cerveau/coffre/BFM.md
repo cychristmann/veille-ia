@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/ChatGPT
 ---
 
 # BFM
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-25  Santé, médecine et recherche]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

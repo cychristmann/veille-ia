@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t1.md"
 type: "concept"
-community: "Kong"
+community: "Veille France 2026-11-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kong
+  - community/Veille_France_2026-11-24
 ---
 
 # Phi Silica
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aion 1.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Kong
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24

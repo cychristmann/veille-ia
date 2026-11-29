@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "Taotian Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/Taotian_Group
 ---
 
 # Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Taotian_Group

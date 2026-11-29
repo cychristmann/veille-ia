@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
-community: "Your Algorithm"
+community: "Education Week AI Coverage"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Your_Algorithm
+  - community/Education_Week_AI_Coverage
 ---
 
 # Verus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LEO Technologies]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm
+#graphify/concept #graphify/EXTRACTED #community/Education_Week_AI_Coverage

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "document"
-community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
+community: "Veille États-Unis 2026-11-15 : Matériel et robotique IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+  - community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
 ---
 
 # Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA
@@ -22,4 +22,4 @@ tags:
 - [[note.com]] - `cites` [EXTRACTED]
 - [[numerama.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA

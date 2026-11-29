@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-12 : Sécurité et gouvernance"
+community: "Veille États-Unis 2026-11-15 : Matériel et robotique IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12__Sécurité_et_gouvernance
+  - community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
 ---
 
 # AI encryption breakthroughs
@@ -14,4 +14,4 @@ tags:
 - [[Scott Aaronson]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12__Sécurité_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA

@@ -11,7 +11,7 @@ tags:
 # Signal
 
 ## Connections
-- [[Google DeepMind]] - `references` [EXTRACTED]
+- [[DeepMind]] - `references` [EXTRACTED]
 - [[Muse]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Risques et cybersécurité]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
 type: "code"
-community: "Elon Musk"
+community: "AI Act"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/AI_Act
 ---
 
 # OpenAI
@@ -26,6 +26,7 @@ tags:
 - [[Apple]] - `references` [EXTRACTED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Arizona Attorney General]] - `cites` [EXTRACTED]
+- [[Astra]] - `references` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[California]] - `references` [EXTRACTED]
 - [[California Attorney General]] - `references` [EXTRACTED]
@@ -36,16 +37,17 @@ tags:
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
 - [[ChatGPT Wallet]] - `references` [INFERRED]
 - [[Cisco]] - `references` [EXTRACTED]
-- [[Clubic]] - `cites` [EXTRACTED]
 - [[Codex]] - `references` [INFERRED]
 - [[Commerce Partner Playbook]] - `references` [EXTRACTED]
 - [[Control Room]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Dario Amodei]] - `references` [EXTRACTED]
 - [[Donald Trump]] - `references` [EXTRACTED]
+- [[Donut Speaker]] - `references` [EXTRACTED]
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
+- [[Feuilleton OpenAI poursuit Apple pour vol de secrets et pressions]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute]] - `conceptually_related_to` [INFERRED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
@@ -56,7 +58,6 @@ tags:
 - [[Jony Ive]] - `conceptually_related_to` [EXTRACTED]
 - [[July 2026 AI Incident]] - `references` [EXTRACTED]
 - [[LVMH]] - `references` [EXTRACTED]
-- [[Le Monde Pixels]] - `cites` [EXTRACTED]
 - [[Legal Advocates for Science & Technology (LASST)]] - `references` [EXTRACTED]
 - [[METR]] - `references` [EXTRACTED]
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
@@ -67,6 +68,7 @@ tags:
 - [[Navier-Stokes Problem]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenAI and Apple Lawsuit]] - `references` [EXTRACTED]
+- [[OpenAI vs Apple Legal Dispute]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Radeon Linux Driver]] - `references` [EXTRACTED]
@@ -97,6 +99,7 @@ tags:
 - [[Veille France 2026-11-27  Société, éthique et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28  Sécurité et abus]] - `references` [EXTRACTED]
+- [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -108,8 +111,9 @@ tags:
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - `cites` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
-- [[每日经济新闻]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Elon_Musk
+#graphify/code #graphify/EXTRACTED #community/AI_Act

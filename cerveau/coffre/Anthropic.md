@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t1.md"
 type: "code"
-community: "David Tepper"
+community: "AI Act"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/David_Tepper
+  - community/AI_Act
 ---
 
 # Anthropic
@@ -37,9 +37,12 @@ tags:
 - [[Fable 5.2 & Mythos 5.2]] - `references` [EXTRACTED]
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
 - [[Feuilleton  Protestations et tensions autour d'Anthropic après son IPO]] - `references` [EXTRACTED]
+- [[Feuilleton Anthropic migre son API en Rust, réduit de 70 % la consommation CPU]] - `references` [EXTRACTED]
+- [[Feuilleton Anthropic réfute les accusations de sabotage de Claude]] - `references` [EXTRACTED]
 - [[Goldman Sachs]] - `conceptually_related_to` [INFERRED]
 - [[IPO d'Anthropic]] - `references` [EXTRACTED]
 - [[Jacob Coxon]] - `references` [EXTRACTED]
+- [[Leopold Aschenbrenner]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `conceptually_related_to` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
@@ -100,6 +103,8 @@ tags:
 - [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27  Finance et économie]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27  Société, éthique et culture]] - `references` [EXTRACTED]
+- [[Veille France 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
@@ -112,5 +117,6 @@ tags:
 - [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Applications et outils IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/David_Tepper
+#graphify/code #graphify/EXTRACTED #community/AI_Act

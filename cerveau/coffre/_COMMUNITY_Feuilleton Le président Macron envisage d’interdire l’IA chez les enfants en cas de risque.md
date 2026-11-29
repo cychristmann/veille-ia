@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[248 Ventures]] - concept - dossiers/2026-11-16-2.md
+- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 

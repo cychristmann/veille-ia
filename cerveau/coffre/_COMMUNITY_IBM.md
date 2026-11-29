@@ -12,7 +12,7 @@ members: 9
 - [[ElevenLabs]] - code - veilles/veille-ia-us-2026-11-17-t3.md
 - [[Feuilleton Intensification confirmée des cyberattaques assistées par IA]] - document - feuilletons/f-0030.md
 - [[Foundry]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[IBM]] - concept - feuilletons/f-0030.md
+- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
 - [[Torus]] - code - veilles/veille-ia-us-2026-11-17-t2.md
 - [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
 - [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - document - veilles/veille-ia-us-2026-11-17-t3.md
@@ -26,15 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Microsoft]]
 - 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15  Recherche, outils et modèles IA]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Nvidia]]
 - 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
-- 1 edge to [[_COMMUNITY_Nvidia_1]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]]
 
 ## Top bridge nodes
 - [[IBM]] - degree 8, connects to 4 communities

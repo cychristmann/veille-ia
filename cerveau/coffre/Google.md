@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-18-2.md"
+source_file: "veilles/veille-ia-fr-2026-11-28-t4.md"
 type: "concept"
 community: "Google"
 tags:
@@ -18,6 +18,7 @@ tags:
 - [[Agent Compute Engine]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Chaîne TV générée par IA]] - `references` [EXTRACTED]
+- [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
 - [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - `references` [EXTRACTED]
@@ -34,6 +35,7 @@ tags:
 - [[Orbital AI Infrastructure]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Pixel 11 Pro]] - `references` [EXTRACTED]
+- [[Sergey Brin]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[TPU]] - `references` [EXTRACTED]
 - [[TPU 8i Max]] - `references` [EXTRACTED]

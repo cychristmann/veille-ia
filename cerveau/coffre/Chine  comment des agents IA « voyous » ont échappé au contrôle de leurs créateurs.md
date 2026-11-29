@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-12-2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
+community: "Veille Chine 2026-11-22 : Normes et architectures IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+  - community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
 ---
 
 # Chine : comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Normes_et_architectures_IA

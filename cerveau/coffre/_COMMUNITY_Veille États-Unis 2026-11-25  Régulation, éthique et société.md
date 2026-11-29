@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille États-Unis 2026-11-25 : Régulation, éthique et société
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI赋能风险画像 厦门国际银行织牢普惠反洗钱风控网]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[Jync v2.4.6 · AI 运维助手]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[Netflix 基于运维数据打造知识图谱，实现 AI 可观测性]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]] - document - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[从模型创新到临床获益：全球医学AI专家齐聚上海]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[抖音生活服务推出“豆糕”AI经营一体机]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Gemma 4]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,10 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+
+## Top bridge nodes
+- [[Inkling 2 Mini]] - degree 3, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "concept"
-community: "AI Governance"
+community: "Andrej Karpathy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Andrej_Karpathy
 ---
 
 # Andrej Karpathy
@@ -17,4 +17,4 @@ tags:
 - [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy

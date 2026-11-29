@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-1.md"
 type: "concept"
-community: "Feuilleton : Microsoft impulsa standards ouverts de transparence pour agents IA"
+community: "Craig Federighi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Microsoft_impulsa_standards_ouverts_de_transparence_pour_agents_IA
+  - community/Craig_Federighi
 ---
 
 # John Ternus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Craig Federighi]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Microsoft_impulsa_standards_ouverts_de_transparence_pour_agents_IA
+#graphify/concept #graphify/EXTRACTED #community/Craig_Federighi

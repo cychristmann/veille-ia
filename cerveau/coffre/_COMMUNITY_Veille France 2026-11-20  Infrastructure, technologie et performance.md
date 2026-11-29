@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille France 2026-11-20 : Infrastructure, technologie et performance
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Infrastructure IA (Cloud, Supercalculateurs, Centres de données)]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
+- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

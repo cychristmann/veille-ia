@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Justine Cassell"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Justine_Cassell
+  - community/Claude_Code
 ---
 
 # Justine Cassell
@@ -14,4 +14,4 @@ tags:
 - [[INRIA Paris]] - `references` [EXTRACTED]
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Justine_Cassell
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

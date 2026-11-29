@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # 36Kr
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[36Kr]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 

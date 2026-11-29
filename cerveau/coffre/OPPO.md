@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "RDMA over USB4"
+community: "Allspring Global Investments"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/RDMA_over_USB4
+  - community/Allspring_Global_Investments
 ---
 
 # OPPO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ColorOS 17]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/RDMA_over_USB4
+#graphify/concept #graphify/INFERRED #community/Allspring_Global_Investments

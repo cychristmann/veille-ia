@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-11-t4.md"
 type: "concept"
-community: "Veille France 2026-11-11 : Régulation, éthique et risques de l'IA"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-11__Régulation_éthique_et_risques_de_lIA
+  - community/AI_Act
 ---
 
 # Geoffrey Hinton
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-11  Régulation, éthique et risques de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-11__Régulation_éthique_et_risques_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

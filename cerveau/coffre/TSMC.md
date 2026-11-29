@@ -1,18 +1,18 @@
 ---
-source_file: "dossiers/2026-11-24-2.md"
+source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "TSMC"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/TSMC
+  - community/ASML
 ---
 
 # TSMC
 
 ## Connections
 - [[ASML]] - `references` [EXTRACTED]
-- [[China]] - `references` [EXTRACTED]
+- [[Chine]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/TSMC
+#graphify/concept #graphify/EXTRACTED #community/ASML

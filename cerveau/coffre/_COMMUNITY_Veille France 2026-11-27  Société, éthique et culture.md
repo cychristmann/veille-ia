@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Veille France 2026-11-27 : Société, éthique et culture
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[NEURA Robotics]] - concept - veilles/veille-ia-fr-2026-11-27-t5.md
-- [[Veille France 2026-11-27  Société, éthique et culture]] - document - veilles/veille-ia-fr-2026-11-27-t5.md
+- [[Coca-Cola Europacific Partners]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Employment Hero]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Fabrex]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[NEO AI]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Rex (AI Agent)]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[VMFS USA]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - document - veilles/veille-ia-us-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-27  Société, éthique et culture]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - degree 5, connects to 1 community

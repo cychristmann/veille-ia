@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Agents IA
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Agents IA]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
-- [[Commonwealth Bank of Australia]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
-- [[Cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-18-t3.md
-- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - document - veilles/veille-ia-fr-2026-11-18-t2.md
+- [[Centre de défense IA à Rennes]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Enquête Malaisie sur filiale MegaspeedNvidia]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Mission Capgemini sur les risques cyber de l'IA]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Modèle économique IA d'Apple]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Politiques IA aux États-Unis]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Régulation IA en Australie]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Sommet inédit de l'UE sur l'IA]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Veille France 2026-11-13]] - document - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[xFusion]] - concept - veilles/veille-ia-fr-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Nvidia]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes
-- [[Agents IA]] - degree 4, connects to 2 communities
-- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - degree 3, connects to 2 communities
-- [[Cybersécurité]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-13]] - degree 11, connects to 3 communities

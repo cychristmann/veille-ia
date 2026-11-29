@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-2.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
 ---
 
 # Data-centers
@@ -15,4 +15,4 @@ tags:
 - [[Empreinte environnementale]] - `conceptually_related_to` [EXTRACTED]
 - [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux

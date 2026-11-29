@@ -1,32 +1,20 @@
 ---
 type: community
-members: 19
+members: 7
 ---
 
 # Jensen Huang
 
-**Members:** 19 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Bloomberg Technology]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Reuters]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[ASML Holding]] - concept - feuilletons/f-0044.md
+- [[Carmignac]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[Feuilleton ASML augmente sa capacité de production pour soutenir l’essor de l’IA]] - document - feuilletons/f-0044.md
+- [[Hewlett-Packard Enterprise]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[PulseLife]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[Sunway]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[Veille France 2026-11-24  Marché et investissements IA]] - document - veilles/veille-ia-fr-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 3 edges to [[_COMMUNITY_Nvidia]]
+- 1 edge to [[_COMMUNITY_AI Act_2]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
+- [[Veille France 2026-11-24  Marché et investissements IA]] - degree 6, connects to 2 communities
+- [[Hewlett-Packard Enterprise]] - degree 3, connects to 1 community
+- [[Sunway]] - degree 2, connects to 1 community

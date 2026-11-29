@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Normes et architectures IA"
+community: "Claude Sheets"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
+  - community/Claude_Sheets
 ---
 
 # AI Safety
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
+#graphify/concept #graphify/EXTRACTED #community/Claude_Sheets

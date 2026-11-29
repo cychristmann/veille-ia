@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t5.md"
 type: "document"
-community: "Veille France 2026-11-27 : Société, éthique et culture"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Société_éthique_et_culture
+  - community/AI_Act
 ---
 
 # Veille France 2026-11-27 : Société, éthique et culture
@@ -15,4 +15,4 @@ tags:
 - [[NEURA Robotics]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-27__Société_éthique_et_culture
+#graphify/document #graphify/EXTRACTED #community/AI_Act

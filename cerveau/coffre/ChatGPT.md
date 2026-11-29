@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "ChatGPT"
+community: "SpaceX"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/SpaceX
 ---
 
 # ChatGPT
@@ -22,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/SpaceX

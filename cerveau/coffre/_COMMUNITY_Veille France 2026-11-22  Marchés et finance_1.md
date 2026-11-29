@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille France 2026-11-22 : Marchés et finance
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Hub]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Nvidia]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
-- [[Hub]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 2 communities

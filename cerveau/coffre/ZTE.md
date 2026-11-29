@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-20"
+community: "Dossier : IA générative : un nouveau vecteur de menaces nucléaires"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-11-20
+  - community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
 ---
 
 # ZTE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SeedRealtime 1.0]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-20
+#graphify/concept #graphify/INFERRED #community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires

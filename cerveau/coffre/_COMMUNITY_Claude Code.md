@@ -1,14 +1,13 @@
 ---
 type: community
-members: 31
+members: 26
 ---
 
 # Claude Code
 
-**Members:** 31 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[AMI Labs]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
 - [[Agent Skills]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
 - [[Amap]] - concept - dossiers/2026-11-12-2.md
 - [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
@@ -22,11 +21,10 @@ members: 31
 - [[Codex]] - concept - veilles/veille-ia-dev-2026-11-19-t5.md
 - [[Eclipse Enclave]] - concept - veilles/veille-ia-dev-2026-11-19-t2.md
 - [[IDrive AI Agents Backup]] - concept - veilles/veille-ia-dev-2026-11-19-t4.md
-- [[JEPA Architecture]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Karpathy's Claude Code Maps 31 US Datasets]] - document - veilles/veille-ia-dev-2026-11-29-t6.md
 - [[L'Opinion.fr]] - concept - dossiers/2026-11-12-2.md
-- [[MoEngage Merlin AI]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Model Context Protocol (MCP)]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 - [[Opus 5.6]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Preliminary Claude Code benchmark reports a bad bargain longer sessions, fewer GPU wins]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 - [[TestSprite 4.0]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
 - [[Twelve Weeks]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
 - [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
@@ -34,10 +32,7 @@ members: 31
 - [[Veille Outils & code 2026-11-19  Autres articles]] - document - veilles/veille-ia-dev-2026-11-19-t5.md
 - [[Veille Outils & code 2026-11-19  Sécurité et défense des agents IA]] - document - veilles/veille-ia-dev-2026-11-19-t4.md
 - [[Veille Outils & code 2026-11-26 (T5)]] - document - veilles/veille-ia-dev-2026-11-26-t5.md
-- [[Veille Outils & code 2026-11-27 (T5)]] - document - veilles/veille-ia-dev-2026-11-27-t5.md
-- [[Veille Outils & code 2026-11-28]] - document - veilles/veille-ia-dev-2026-11-28-t2.md
 - [[claudesettings.local.json]] - code - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[datasette-mcp]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 - [[n8n]] - concept - veilles/veille-ia-dev-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
@@ -48,34 +43,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Model Context Protocol (MCP)]]
 - 3 edges to [[_COMMUNITY_Cursor_1]]
-- 3 edges to [[_COMMUNITY_David Tepper]]
-- 3 edges to [[_COMMUNITY_Copilot]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 2 edges to [[_COMMUNITY_Claude]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 2 edges to [[_COMMUNITY_SpaceX_1]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements_1]]
+- 2 edges to [[_COMMUNITY_GPT-6 Astra]]
+- 2 edges to [[_COMMUNITY_AI Act_1]]
+- 2 edges to [[_COMMUNITY_AMD]]
+- 2 edges to [[_COMMUNITY_AI Act_2]]
+- 2 edges to [[_COMMUNITY_Le Monde Pixels]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
+- 2 edges to [[_COMMUNITY_China_1]]
+- 2 edges to [[_COMMUNITY_AgentMon Live_1]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 2 edges to [[_COMMUNITY_ChatGPT Wallet]]
-- 2 edges to [[_COMMUNITY_ChatGPT]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 2 edges to [[_COMMUNITY_Elon Musk]]
-- 2 edges to [[_COMMUNITY_Google_1]]
+- 2 edges to [[_COMMUNITY_SpaceX_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
 - 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
-- 1 edge to [[_COMMUNITY_Nvidia]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  IA dans la culture et les médias_1]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 
 ## Top bridge nodes
-- [[Claude Code]] - degree 50, connects to 21 communities
+- [[Claude Code]] - degree 54, connects to 26 communities
 - [[Codex]] - degree 10, connects to 5 communities
-- [[Model Context Protocol (MCP)]] - degree 8, connects to 3 communities
 - [[Agent Skills]] - degree 4, connects to 2 communities
 - [[IDrive AI Agents Backup]] - degree 6, connects to 1 community
+- [[Veille Outils & code 2026-11-19  Autres articles]] - degree 5, connects to 1 community

@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Veille États-Unis 2026-11-14 : Incident FAA et Intelligence Artificielle
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[MIT]] - code - dossiers/2026-11-21-3.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Riemann Hypothesis]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Amazon AI Trap for Hackers]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Amazon Alexa (Shopping)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Connected Glasses]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Mac AI Agents]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Box]] - concept - veilles/veille-ia-fr-2026-11-17-t1.md
+- [[Cyberattaque Crédit Mutuel Arkéa]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Cécile Pierrot]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[DORA 2025 Report]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Google Maps (Gemini integration)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Google Project Zero]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Instinct (AI Agent)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +32,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Claude]]
-- 3 edges to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 1 edge to [[_COMMUNITY_Robin Li_1]]
+- 2 edges to [[_COMMUNITY_AI Act_2]]
+- 1 edge to [[_COMMUNITY_Nvidia]]
+- 1 edge to [[_COMMUNITY_SpaceX_2]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_IBM]]
 
 ## Top bridge nodes
-- [[Levent Alpöge]] - degree 11, connects to 4 communities
-- [[Riemann Hypothesis]] - degree 10, connects to 4 communities
-- [[Lean 4]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-17]] - degree 23, connects to 9 communities
+- [[Mubadala]] - degree 3, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-08-t4.md"
 type: "concept"
-community: "AI Governance"
+community: "Andrej Karpathy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Andrej_Karpathy
 ---
 
 # HackerTube
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Andrej Karpathy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy

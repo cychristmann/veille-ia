@@ -12,6 +12,5 @@ tags:
 
 ## Connections
 - [[Project Starmind]] - `references` [EXTRACTED]
-- [[Starmind]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Project_Starmind

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Verda
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Alpamayo 2 Edge]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
-- [[DRIVE Thor]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Beijing University of Posts and Telecommunications]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
 
 ## Live Query (requires Dataview plugin)
 

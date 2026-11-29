@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille France 2026-11-24
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Sciences et Avenir"
+community: "EDITH Trial"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sciences_et_Avenir
+  - community/EDITH_Trial
 ---
 
 # EDITH Trial
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NHS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sciences_et_Avenir
+#graphify/concept #graphify/EXTRACTED #community/EDITH_Trial

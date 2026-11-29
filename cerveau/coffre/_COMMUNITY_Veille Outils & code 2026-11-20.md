@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Veille Outils & code 2026-11-20
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Agent Gateways]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[Azure]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[CSIRT Europe]] - concept - feuilletons/f-0032.md
-- [[Cognition]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Devin]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Kimi Code]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
-- [[Maia 300]] - concept - dossiers/2026-11-27-2.md
-- [[Microsoft Agent Framework]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[OpenComputer]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Perplexity Orchestrator API]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[PyPI]] - concept - feuilletons/f-0032.md
-- [[SWE-2.1]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - document - veilles/veille-ia-dev-2026-11-18-t3.md
-- [[Veille Outils & code 2026-11-20]] - document - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[Bharat Semi]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Hy4 flash]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
+- [[IA dans la santé]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[MotrixSim1.0]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
+- [[Qwen4-Max]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Veille Chine 2026-11-16  Modèles et fondations]] - document - veilles/veille-ia-cn-2026-11-16-t1.md
+- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - document - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Veille France 2026-11-28  Santé et médecine]] - document - veilles/veille-ia-fr-2026-11-28-t4.md
+- [[Vercel]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,23 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 2 edges to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Project Starmind]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-20]] - degree 11, connects to 5 communities
-- [[Perplexity Orchestrator API]] - degree 5, connects to 4 communities
-- [[Microsoft Agent Framework]] - degree 8, connects to 3 communities
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - degree 4, connects to 3 communities
-- [[Azure]] - degree 3, connects to 1 community
+- [[Qwen4-Max]] - degree 5, connects to 2 communities
+- [[Hy4 flash]] - degree 3, connects to 2 communities
+- [[Vercel]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-28  Santé et médecine]] - degree 2, connects to 1 community

@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Nvidia_1]]
+- 1 edge to [[_COMMUNITY_Nvidia]]
 
 ## Top bridge nodes
 - [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community

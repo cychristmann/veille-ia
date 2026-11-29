@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0044.md"
 type: "document"
-community: "Veille Chine 2026-11-15 : Éthique, société et relations homme‑machine"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine
+  - community/Jensen_Huang
 ---
 
 # Feuilleton: ASML augmente sa capacité de production pour soutenir l’essor de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASML Holding]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

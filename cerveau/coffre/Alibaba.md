@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
 - [[Feuilleton Alibaba Qwen4-Max]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[Nvidia]] - `shares_data_with` [INFERRED]
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Qwen4-Max]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]

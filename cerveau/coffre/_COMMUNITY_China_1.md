@@ -1,24 +1,20 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # China
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-14-t3.md
-- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[SCMP Tech]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Tencent Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
-- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +22,11 @@ members: 11
 TABLE source_file, type FROM #community/China
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 1 community
+- [[llm-gemini]] - degree 2, connects to 1 community

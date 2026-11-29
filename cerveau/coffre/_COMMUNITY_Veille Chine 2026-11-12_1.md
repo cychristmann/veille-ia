@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Chine 2026-11-12
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Vertex AI]] - concept - dossiers/2026-11-23-3.md
+- [[Oku Dating Platform]] - concept - veilles/veille-ia-dev-2026-11-16-t6.md
+- [[Veille Outils & code 2026-11-16  Autres articles]] - document - veilles/veille-ia-dev-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

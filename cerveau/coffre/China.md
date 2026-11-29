@@ -16,7 +16,6 @@ tags:
 - [[Nvidia]] - `references` [EXTRACTED]
 - [[OpenRouter]] - `references` [EXTRACTED]
 - [[Orbital AI Infrastructure]] - `conceptually_related_to` [INFERRED]
-- [[TSMC]] - `references` [EXTRACTED]
 - [[USA]] - `conceptually_related_to` [EXTRACTED]
 - [[United States]] - `conceptually_related_to` [EXTRACTED]
 - [[World AI Cooperation Organization (WAICO)]] - `implements` [EXTRACTED]

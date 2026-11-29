@@ -13,6 +13,7 @@ Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier —
 - GitHub : au moins 14 articles (Outils & code) sur les 5 prochains jours — 58 %, échéance 2026-12-01 · [[GitHub]]
 - Microsoft : au moins 12 articles (France et Outils & code) sur les 5 prochains jours — 48 %, échéance 2026-12-02 · [[Microsoft]]
 - AI Agents : au plus 22 articles (États-Unis et Outils & code) sur les 3 prochains jours — 61 %, échéance 2026-11-30 · [[AI Agents]]
+- Anthropic : au moins 25 articles (France et États-Unis) sur les 4 prochains jours — 48 %, échéance 2026-12-03 · [[Anthropic]]
 
 ## Tranchés
 

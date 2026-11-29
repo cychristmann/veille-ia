@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t5.md"
 type: "concept"
-community: "Copilot"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/AMD
 ---
 
 # Copilot
@@ -20,6 +20,7 @@ tags:
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
+- [[Raspberry Pi 5]] - `references` [INFERRED]
 - [[VS Code]] - `references` [INFERRED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14  Gestion et gouvernance du code IA]] - `references` [EXTRACTED]
@@ -30,5 +31,6 @@ tags:
 - [[Veille Outils & code 2026-11-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/AMD

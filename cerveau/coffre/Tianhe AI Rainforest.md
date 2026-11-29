@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t6.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Hugging Face"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Hugging_Face
 ---
 
 # Tianhe AI Rainforest
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-28]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-28-t3.md"
-type: "concept"
-community: "Veille Outils & code 2026-11-28 : Plateformes et services IA"
+source_file: "veilles/veille-ia-dev-2026-11-29-t1.md"
+type: "code"
+community: "DeepSeek"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-28__Plateformes_et_services_IA
+  - community/DeepSeek
 ---
 
 # Azure AI Gateway
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[MCP (Model Context Protocol)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-28__Plateformes_et_services_IA
+#graphify/code #graphify/EXTRACTED #community/DeepSeek

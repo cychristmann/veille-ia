@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
 type: "code"
-community: "Veille France 2026-11-19 : Autres articles"
+community: "China"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Autres_articles
+  - community/China
 ---
 
 # llm-gemini
@@ -14,4 +14,4 @@ tags:
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13 (T5)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles
+#graphify/code #graphify/EXTRACTED #community/China

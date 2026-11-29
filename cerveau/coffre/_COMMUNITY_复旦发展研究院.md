@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Risques et dysfonctionnements liés à l'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t6.md
-- [[Veille France 2026-11-20  Autres articles]] - document - veilles/veille-ia-fr-2026-11-20-t6.md
+- [[Deploying AI into Workplaces What Leaders Need to Know]] - document - veilles/veille-ia-us-2026-11-16-t3.md
+- [[Veille États-Unis 2026-11-16  Éducation, formation et environnement professionnel]] - document - veilles/veille-ia-us-2026-11-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

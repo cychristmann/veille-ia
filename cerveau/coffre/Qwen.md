@@ -16,6 +16,7 @@ tags:
 - [[DaisyRose-27B]] - `references` [EXTRACTED]
 - [[Laminar]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - `references` [EXTRACTED]
 - [[Unsloth Desktop]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]

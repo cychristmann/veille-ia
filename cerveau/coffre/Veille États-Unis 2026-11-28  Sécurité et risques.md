@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-12 : Sécurité et gouvernance"
+community: "Veille États-Unis 2026-11-15 : Matériel et robotique IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12__Sécurité_et_gouvernance
+  - community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
 ---
 
 # Veille États-Unis 2026-11-28 : Sécurité et risques
@@ -14,4 +14,4 @@ tags:
 - [[AI encryption breakthroughs]] - `references` [EXTRACTED]
 - [[GT13 Hackers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12__Sécurité_et_gouvernance
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA

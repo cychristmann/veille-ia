@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-12-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-11-12"
+community: "Le Monde Pixels"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12
+  - community/Le_Monde_Pixels
 ---
 
 # Veille Outils & code 2026-11-12
@@ -25,4 +25,4 @@ tags:
 - [[Viirtue MCP]] - `references` [EXTRACTED]
 - [[Zendesk Outcome AI Platform]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12
+#graphify/document #graphify/EXTRACTED #community/Le_Monde_Pixels

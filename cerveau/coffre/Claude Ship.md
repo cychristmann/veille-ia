@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
+source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "ChatGPT Wallet"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/Veille_Chine_2026-11-20
 ---
 
 # Claude Ship
@@ -19,5 +19,6 @@ tags:
 - [[Veille France 2026-11-24  Applications et produits IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-25]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

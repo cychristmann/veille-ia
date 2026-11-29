@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Régulation, géopolitique et politique"
+community: "Context Studio"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+  - community/Context_Studio
 ---
 
 # Starburst
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Context Studio]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+#graphify/concept #graphify/INFERRED #community/Context_Studio

@@ -1,17 +1,20 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Veille Outils & code 2026-11-27
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 ## Members
 - [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
 - [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
 - [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
 - [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
 - [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
 - [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 - [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
@@ -28,10 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
 - 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 4 communities
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
+- [[Mozilla]] - degree 3, connects to 1 community

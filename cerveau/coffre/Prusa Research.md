@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Claude"
+community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Claude
+  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
 ---
 
 # Prusa Research
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Prusa MCP]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Claude
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation

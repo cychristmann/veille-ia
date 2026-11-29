@@ -1,20 +1,30 @@
 ---
 type: community
-members: 7
+members: 17
 ---
 
 # Claude Code
 
-**Members:** 7 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
-- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
-- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
-- [[Hugging Face]] - concept - dossiers/2026-11-23-1.md
-- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
-- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
-- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[La Tribune]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Maddyness]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Quartz en Français]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Tidal]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,16 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Nvidia_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Dossier  IA générative  un nouveau vecteur de menaces nucléaires]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Mistral_1]]
+- 1 edge to [[_COMMUNITY_Libertify_1]]
 
 ## Top bridge nodes
-- [[Hugging Face]] - degree 9, connects to 5 communities
-- [[AI Cyberattack]] - degree 7, connects to 4 communities
-- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-27]] - degree 22, connects to 9 communities

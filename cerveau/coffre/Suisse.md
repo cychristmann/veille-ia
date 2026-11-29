@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "concept"
-community: "Suisse"
+community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suisse
+  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
 ---
 
 # Suisse
 
-#graphify/concept #graphify/EXTRACTED #community/Suisse
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences

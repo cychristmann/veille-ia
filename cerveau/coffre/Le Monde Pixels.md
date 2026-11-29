@@ -1,17 +1,16 @@
 ---
-source_file: "feuilletons/f-0051.md"
+source_file: "feuilletons/f-0027.md"
 type: "concept"
-community: "Le Monde Pixels"
+community: "Hermes Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Le_Monde_Pixels
+  - community/Hermes_Agent
 ---
 
 # Le Monde Pixels
 
 ## Connections
-- [[OpenAI]] - `cites` [EXTRACTED]
 - [[Ukraine Conflict]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Le_Monde_Pixels
+#graphify/concept #graphify/EXTRACTED #community/Hermes_Agent

@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Centre de défense IA à Rennes]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Enquête Malaisie sur filiale MegaspeedNvidia]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Mission Capgemini sur les risques cyber de l'IA]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Modèle économique IA d'Apple]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Politiques IA aux États-Unis]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Régulation IA en Australie]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Sommet inédit de l'UE sur l'IA]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Veille France 2026-11-13]] - document - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[xFusion]] - concept - veilles/veille-ia-fr-2026-11-13-t1.md
+- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Cisco]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[Digital Networks Act]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[Palo Alto Networks]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
+- [[Semgrep]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
+- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - document - veilles/veille-ia-us-2026-11-19-t4.md
+- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Nvidia_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Nvidia]]
+- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-13]] - degree 11, connects to 3 communities
+- [[Cisco]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - degree 5, connects to 2 communities

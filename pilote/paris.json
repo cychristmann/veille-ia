@@ -985,6 +985,29 @@
    "probabilite_stat": 0.7,
    "historique": "13/18",
    "methode": "melange"
+  },
+  {
+   "id": "2026-11-29-1",
+   "date": "2026-11-29",
+   "echeance": "2026-12-03",
+   "statut": "en_cours",
+   "entite": "Anthropic",
+   "sections": [
+    "fr",
+    "us"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 25,
+   "horizon": 4,
+   "probabilite": 0.48,
+   "enonce": "Anthropic : au moins 25 articles (France et États-Unis) sur les 4 prochains jours",
+   "raisonnement": "Après une hausse récente (13 articles hier) et l'annonce d'un nouveau partenariat avec le gouvernement français, on s'attend à un pic d'intérêt durable sur plusieurs jours.",
+   "phrase_ia": "Il y aura au moins 25 articles mentionnant Anthropic en France et aux États-Unis d'ici le 3 décembre 2026.",
+   "rejoue": false,
+   "probabilite_ia": 0.63,
+   "probabilite_stat": 0.43,
+   "historique": "8/19",
+   "methode": "melange"
   }
  ]
 }

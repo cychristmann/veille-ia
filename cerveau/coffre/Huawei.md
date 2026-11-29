@@ -14,6 +14,7 @@ tags:
 - [[HarmonyOS]] - `references` [EXTRACTED]
 - [[Huawei Xingmang]] - `references` [EXTRACTED]
 - [[IT之家]] - `cites` [EXTRACTED]
+- [[Nvidia]] - `conceptually_related_to` [EXTRACTED]
 - [[Nvidia]] - `conceptually_related_to` [INFERRED]
 - [[Nvidia]] - `references` [EXTRACTED]
 - [[SK Hynix]] - `conceptually_related_to` [EXTRACTED]

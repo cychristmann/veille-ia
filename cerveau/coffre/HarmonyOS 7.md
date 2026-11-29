@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "code"
-community: "Veille Outils & code 2026-11-14 : Bibliothèques, outils et releases open‑source"
+community: "Apple"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource
+  - community/Apple
 ---
 
 # HarmonyOS 7
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei Mate 90]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource
+#graphify/code #graphify/EXTRACTED #community/Apple

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "MyClaw 3.0"
+community: "Hermes Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MyClaw_30
+  - community/Hermes_Agent
 ---
 
 # Qantas
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Accenture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MyClaw_30
+#graphify/concept #graphify/EXTRACTED #community/Hermes_Agent

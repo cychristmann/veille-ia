@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0003.md"
 type: "document"
-community: "David Tepper"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/David_Tepper
+  - community/AI_Act
 ---
 
 # Feuilleton : Protestations et tensions autour d'Anthropic après son IPO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/David_Tepper
+#graphify/document #graphify/EXTRACTED #community/AI_Act

@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Qwen4-Max
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[ARTEX]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
-- [[Commission européenne]] - concept - dossiers/2026-11-27-1.md
-- [[Crystal Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[DeepSeek Flash]] - concept - dossiers/2026-11-16-1.md
-- [[European Commission]] - concept - dossiers/2026-11-21-1.md
-- [[FBI]] - concept - feuilletons/f-0028.md
-- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Nmap]] - concept - dossiers/2026-11-16-1.md
-- [[ODNI]] - concept - dossiers/2026-11-27-1.md
-- [[Onyx Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[Storm-0940]] - concept - dossiers/2026-11-21-1.md
-- [[Storm-3358]] - concept - dossiers/2026-11-16-1.md
-- [[Sysper]] - concept - dossiers/2026-11-21-1.md
-- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[curl]] - concept - dossiers/2026-11-16-1.md
+- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,17 +32,3 @@ members: 19
 TABLE source_file, type FROM #community/Qwen4-Max
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-
-## Top bridge nodes
-- [[ARTEX]] - degree 21, connects to 7 communities
-- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community

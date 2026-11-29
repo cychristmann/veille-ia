@@ -56,13 +56,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 2 edges to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_AI Act_2]]
 
 ## Top bridge nodes
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 2 communities

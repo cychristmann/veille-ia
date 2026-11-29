@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "document"
-community: "Veille Chine 2026-11-17"
+community: "Microsoft Outlook Outage"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17
+  - community/Microsoft_Outlook_Outage
 ---
 
 # Feuilleton: SID AI lance le modèle de recherche agentique SID-2
@@ -14,4 +14,4 @@ tags:
 - [[MarkTechPost]] - `cites` [EXTRACTED]
 - [[SID-2]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17
+#graphify/document #graphify/EXTRACTED #community/Microsoft_Outlook_Outage

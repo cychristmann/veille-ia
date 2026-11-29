@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-08-t1.md"
+source_file: "veilles/veille-ia-fr-2026-11-20-t2.md"
 type: "concept"
-community: "Apple"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/SpaceX
 ---
 
 # Siri AI
@@ -14,4 +14,4 @@ tags:
 - [[Apple]] - `references` [EXTRACTED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

@@ -1,0 +1,229 @@
+{
+ "date": "2026-11-29",
+ "mode": "ia",
+ "bilan": "Cette nuit, toutes les sections ont atteint le quota de 50 articles. Les pourcentages de liens directs sont stables pour la France, les États‑Unis et les Outils & code, mais restent très bas pour la Chine. Le quota Groq est sous la barre des 80 %, ce qui est satisfaisant. Les étapes de la veille se sont déroulées sans problème. Quelques médias sous‑performants ont été identifiés.",
+ "a_surveiller": [
+  "Le pourcentage de liens directs reste très faible pour la section Chine (18 %).",
+  "Le média KDnuggets ne fournit que 20 articles sur 60 attendus, ce qui réduit la couverture Outils & code.",
+  "Le quota Groq utilisé est à 70 %, proche de la limite de 80 %."
+ ],
+ "lecon": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille.",
+ "actions": [
+  {
+   "date": "2026-11-29",
+   "action": "annuler_reglage",
+   "section": "cn",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score 70.9/100 sur 3 nuits, contre 70.5 avant (+0.4)",
+   "raison": "L’annulation du réglage des candidats soumis à l’IA pour la Chine a déjà amélioré le score de 0,4 point, on le conserve.",
+   "resultat": "retour au réglage d'avant",
+   "libelle": "Expérience sans effet Chine : candidats soumis à l'IA (× 50) 1.5 → 1.8, retour arrière"
+  },
+  {
+   "date": "2026-11-29",
+   "action": "experimenter",
+   "section": "us",
+   "source": "fenêtre de collecte (heures) 24 → 36",
+   "motif": "score actuel 77.9/100",
+   "raison": "Allonger la fenêtre de collecte aux États‑Unis de 24 à 36 heures pourrait augmenter le nombre de liens directs et la nouveauté.",
+   "resultat": "essai pendant 3 nuits",
+   "libelle": "Expérience États-Unis : fenêtre de collecte (heures) 24 → 36"
+  }
+ ],
+ "refusees": [
+  {
+   "type": "reprendre",
+   "section": "dev",
+   "source": "KDnuggets",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 20 articles sur l'IA sur 60",
+   "libelle": "Reprise de KDnuggets (Outils & code)",
+   "raison": "KDnuggets ne fournit que 20 % des articles attendus, il faut l’abandonner pour ne pas gaspiller du temps."
+  }
+ ],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "KDnuggets",
+   "depuis": "2026-11-19",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-11-29 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-11-29 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "cn",
+   "source": "智东西",
+   "depuis": "2026-11-25",
+   "raison": "Site d'information technologique chinois avec 13 articles IA sur 16 publiés en 72 h (81 % du flux) et des titres clairement centrés sur l'IA, ce qui assure un apport régulier et de qualité au-delà de Google Actualités."
+  },
+  {
+   "section": "cn",
+   "source": "雷峰网",
+   "depuis": "2026-11-25",
+   "raison": "Média technologique chinois qui publie 13 articles IA sur 20 en 72 h (65 %) et propose des contenus spécialisés IA (agents, HPC, IA appliquée), garantissant un flux pertinent et fréquent."
+  },
+  {
+   "section": "dev",
+   "source": "Superpower Daily",
+   "depuis": "2026-11-27",
+   "raison": "Identique au numéro 11, forte spécialisation IA, mérite d'être ajouté."
+  },
+  {
+   "section": "us",
+   "source": "Superpower Daily",
+   "depuis": "2026-11-27",
+   "raison": "43 articles IA sur 50 (86 %) ; très fort taux de publication IA, source anglophone reconnue."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-11-17",
+   "texte": "Tester régulièrement de nouveaux médias aide à maintenir un haut pourcentage de liens directs et à diversifier les sources."
+  },
+  {
+   "date": "2026-11-20",
+   "texte": "Pour les sections où les liens directs sont très faibles, réduire la dépendance à Google Actualités et chercher davantage de sources directes améliore la qualité des références."
+  },
+  {
+   "date": "2026-11-21",
+   "texte": "Pour les sections où les liens directs sont très faibles, comme la Chine, il faut diversifier rapidement les sources et réduire la dépendance aux agrégateurs afin d'augmenter la proportion de liens directs."
+  },
+  {
+   "date": "2026-11-22",
+   "texte": "Diversifier rapidement les sources chinoises et remplacer les médias en panne permet d'augmenter le taux de liens directs, ce qui améliore la qualité globale de la veille."
+  },
+  {
+   "date": "2026-11-26",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans une section où les liens directs sont faibles peut améliorer la diversité des sources et le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-11-29",
+   "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Anthropic : au moins 25 articles (France et États-Unis) sur les 4 prochains jours",
+    "probabilite": 0.48,
+    "echeance": "2026-12-03",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Après une hausse récente (13 articles hier) et l'annonce d'un nouveau partenariat avec le gouvernement français, on s'attend à un pic d'intérêt durable sur plusieurs jours."
+   }
+  ],
+  "resolus": [],
+  "refus": [
+   "« Il y aura au plus 18 articles mentionnant Claude en France et aux États-Unis d'ici le 2 décembre 2026. » : gagné d'avance au vu des jours passés",
+   "« Il y aura au plus 20 articles mentionnant Agents IA aux États-Unis et dans les outils & code d'ici le 1 décembre 2026. » : gagné d'avance au vu des jours passés",
+   "« Nvidia : au moins 9 articles (Chine) sur les 3 prochains jours » : l'historique le donne perdant (gagné 1 fois sur 18 périodes passées)",
+   "« Il y aura au moins 16 articles mentionnant GitHub dans la section Outils & code d'ici le 4 décembre 2026. » : déjà un pari en cours sur GitHub",
+   "« Claude Code : au plus 12 articles (Outils & code) sur les 3 prochains jours » : l'historique le donne perdant (gagné 0 fois sur 16 périodes passées)"
+  ],
+  "score": {
+   "tranches": 38,
+   "gagnes": 17,
+   "reussite": 45,
+   "correction": 0.3,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.258,
+    "historique": 0.237,
+    "melange": 0.227
+   },
+   "reussite_au_moins": "8/27",
+   "reussite_au_plus": "9/11",
+   "confiance_moyenne": 66,
+   "brier": 0.292,
+   "paliers": {
+    "50-64 %": {
+     "paris": 15,
+     "reussite": 40
+    },
+    "65-79 %": {
+     "paris": 23,
+     "reussite": 48
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "fr",
+   "libelle": "fenêtre de collecte (heures) 24 → 36",
+   "depuis": "2026-11-28",
+   "base": 78.0,
+   "hypothese": "Allonger la fenêtre de collecte à 36 h en France pourrait augmenter le taux de liens directs et la nouveauté des sources."
+  },
+  {
+   "section": "us",
+   "libelle": "fenêtre de collecte (heures) 24 → 36",
+   "depuis": "2026-11-29",
+   "base": 77.9,
+   "hypothese": "Allonger la fenêtre de collecte aux États‑Unis de 24 à 36 heures pourrait augmenter le nombre de liens directs et la nouveauté."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 52,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 64,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 18,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 70,
+    "pannes": []
+   }
+  },
+  "quota_groq": 70,
+  "nuit": {
+   "statut": "ok",
+   "soucis": []
+  }
+ }
+}

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-17-t1.md"
 type: "document"
-community: "Veille France 2026-11-17"
+community: "Veille États-Unis 2026-11-14 : Incident FAA et Intelligence Artificielle"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-17
+  - community/Veille_États-Unis_2026-11-14__Incident_FAA_et_Intelligence_Artificielle
 ---
 
 # Veille France 2026-11-17
@@ -35,4 +35,4 @@ tags:
 - [[Samsung One UI 9.5]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-17
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Incident_FAA_et_Intelligence_Artificielle

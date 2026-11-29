@@ -1,18 +1,17 @@
 ---
-source_file: "feuilletons/f-0001.md"
+source_file: "veilles/veille-ia-us-2026-11-15-t7.md"
 type: "concept"
-community: "Jensen Huang"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_France_2026-11-25
 ---
 
 # SK Group
 
 ## Connections
 - [[Chey Tae-won]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

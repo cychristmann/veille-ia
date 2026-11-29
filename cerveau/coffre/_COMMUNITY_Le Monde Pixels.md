@@ -1,15 +1,23 @@
 ---
 type: community
-members: 2
+members: 10
 ---
 
 # Le Monde Pixels
 
-**Members:** 2 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Le Monde Pixels]] - concept - feuilletons/f-0051.md
-- [[Ukraine Conflict]] - concept - feuilletons/f-0027.md
+- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[CopilotKit OpenBot]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 
 ## Top bridge nodes
-- [[Le Monde Pixels]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 3 communities

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
-- [[Xi Jinping]] - concept - dossiers/2026-11-25-3.md
+- [[Crise des data-centers IA]] - concept - feuilletons/f-0024.md
+- [[Feuilleton Effondrement du boom IA et crise des data-centers]] - document - feuilletons/f-0024.md
 
 ## Live Query (requires Dataview plugin)
 

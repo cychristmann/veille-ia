@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Dossier : IA générative : un nouveau vecteur de menaces nucléaires
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[Gemma 4]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
+- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
+- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
+- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_AI Act_2]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
 
 ## Top bridge nodes
-- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities

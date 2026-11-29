@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "concept"
-community: "DeepSeek"
+community: "David Tepper"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/David_Tepper
 ---
 
 # Micron
@@ -15,4 +15,4 @@ tags:
 - [[CoreWeave]] - `shares_data_with` [INFERRED]
 - [[David Tepper]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/David_Tepper

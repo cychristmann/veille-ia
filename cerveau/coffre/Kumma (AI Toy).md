@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "AgentMon Live"
+community: "Veille France 2026-11-15 : Réflexion et éthique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentMon_Live
+  - community/Veille_France_2026-11-15__Réflexion_et_éthique
 ---
 
 # Kumma (AI Toy)
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Jouets dotés de chatbots IA]] - `references` [EXTRACTED]
 - [[GPT-4o]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentMon_Live
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-15__Réflexion_et_éthique

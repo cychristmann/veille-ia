@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - document - feuilletons/f-0023.md
+- [[Dossier  Normes IA mondiales]] - document - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 

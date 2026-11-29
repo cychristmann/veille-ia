@@ -30,19 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_SpaceX]]
 - 3 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 3 edges to [[_COMMUNITY_SpaceX]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
 - 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_DeepSeek_1]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux_2]]
 
 ## Top bridge nodes
-- [[Cursor]] - degree 18, connects to 9 communities
+- [[Cursor]] - degree 18, connects to 8 communities
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - degree 5, connects to 1 community
 - [[Fireworks AI]] - degree 3, connects to 1 community
 - [[Veille Outils & code 2026-11-15  Sécurité des outils IA]] - degree 2, connects to 1 community

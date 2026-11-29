@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t3.md"
 type: "code"
-community: "Veille Chine 2026-11-23 : Finance, marchés et investissements IA"
+community: "Palantir"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+  - community/Palantir
 ---
 
 # Anduril
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shield AI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+#graphify/code #graphify/EXTRACTED #community/Palantir

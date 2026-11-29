@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "GPT-6.1 Sol"
+community: "Veille France 2026-11-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-61_Sol
+  - community/Veille_France_2026-11-24
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-61_Sol
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24

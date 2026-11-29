@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t5.md"
 type: "document"
-community: "ChatGPT"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/SpaceX
 ---
 
 # Veille France 2026-11-28 : Médias, création et droit
@@ -15,4 +15,4 @@ tags:
 - [[IA dans les médias, création et droit]] - `conceptually_related_to` [EXTRACTED]
 - [[Prime Video]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/SpaceX

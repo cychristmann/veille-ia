@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-19-2.md"
+source_file: "veilles/veille-ia-us-2026-11-21-t1.md"
 type: "concept"
 community: "Veille France 2026-11-12"
 tags:

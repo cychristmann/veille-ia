@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  OpenAI accuse Apple de vol de secrets commerciaux et de pressions]] - document - feuilletons/f-0051.md
+- [[同花顺财经]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

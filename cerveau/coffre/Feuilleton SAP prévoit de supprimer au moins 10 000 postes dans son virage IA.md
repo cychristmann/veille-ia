@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0050.md"
 type: "document"
-community: "Veille Chine 2026-11-17"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17
+  - community/SAP
 ---
 
 # Feuilleton: SAP prévoit de supprimer au moins 10 000 postes dans son virage IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SAP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17
+#graphify/document #graphify/EXTRACTED #community/SAP

@@ -4,13 +4,14 @@ type: "concept"
 community: "China"
 tags:
   - graphify/concept
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/China
 ---
 
 # Megaspeed
 
 ## Connections
+- [[Alice Huang]] - `references` [EXTRACTED]
 - [[USA]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/China
+#graphify/concept #graphify/EXTRACTED #community/China

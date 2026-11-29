@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t1.md"
 type: "concept"
-community: "ChatGPT Wallet"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/Meta
 ---
 
 # GitHub
@@ -15,4 +15,4 @@ tags:
 - [[Claude Ship]] - `references` [EXTRACTED]
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/concept #graphify/EXTRACTED #community/Meta

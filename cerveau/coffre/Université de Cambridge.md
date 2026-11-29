@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "AgentMon Live"
+community: "Veille France 2026-11-15 : Réflexion et éthique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentMon_Live
+  - community/Veille_France_2026-11-15__Réflexion_et_éthique
 ---
 
 # Université de Cambridge
@@ -14,4 +14,4 @@ tags:
 - [[Gabbo (AI Toy)]] - `references` [EXTRACTED]
 - [[L'IA dans la petite enfance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentMon_Live
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-15__Réflexion_et_éthique
