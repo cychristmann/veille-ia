@@ -261,6 +261,15 @@ def reglages_pilote(code_region: str) -> dict:
         return {}
 
 
+def sources_a_l_essai(code_region: str) -> set[str]:
+    """Médias mis à l'essai par le pilote dans cette section."""
+    try:
+        etat = json.loads(FICHIER_PILOTE.read_text(encoding="utf-8"))
+        return set(etat.get("essais", {}).get(code_region, {}))
+    except (OSError, json.JSONDecodeError):
+        return set()
+
+
 def sources_en_pause(code_region: str) -> set[str]:
     try:
         etat = json.loads(FICHIER_PILOTE.read_text(encoding="utf-8"))
@@ -739,6 +748,24 @@ def _retrouver_vrais_liens(candidats: list[Article], region: Region) -> int:
     return retrouves
 
 
+PART_GARANTIE = 0.4  # part au plus des candidats réservée aux médias suivis
+
+
+def places_garanties(candidats: list[Article], medias: dict, essais: set[str], plafond: int) -> list[Article]:
+    """Articles soumis à l'IA quoi qu'il arrive (candidats triés du plus récent au plus ancien) :
+    d'abord tous ceux des médias à l'essai (MAX_PAR_SOURCE au plus chacun, déjà appliqué),
+    puis l'article le plus récent de chaque autre média suivi, dans la limite de `plafond`."""
+    garantis = [a for a in candidats if a.source in essais][:plafond]
+    vus = {a.source for a in garantis}
+    for a in candidats:
+        if len(garantis) >= plafond:
+            break
+        if a.source in medias and a.source not in vus:
+            garantis.append(a)
+            vus.add(a.source)
+    return garantis
+
+
 def collecter(etat: EtatVeille) -> dict:
     reglages = reglages_pilote(etat["region"])
     region = replace(REGIONS[etat["region"]],
@@ -786,18 +813,25 @@ def collecter(etat: EtatVeille) -> dict:
 
     candidats.sort(key=lambda a: a.date, reverse=True)  # du plus récent au plus ancien
     maximum = int(etat["nombre"] * reglages.get("marge", MARGE_CANDIDATS))
+    # Places garanties : sans elles, Google Actualités (des centaines d'articles très
+    # récents, surtout en Chine) remplissait la liste avant les médias suivis, et un média
+    # à l'essai était jugé sur des articles que l'IA n'avait jamais vus (constaté du 25 au
+    # 28/11 : 智东西 et 雷峰网, 1 article soumis en 4 nuits).
+    garantis = places_garanties(candidats, medias, sources_a_l_essai(region.code),
+                                int(maximum * PART_GARANTIE))
+    deja = {id(a) for a in garantis}
+    reste, places = [a for a in candidats if id(a) not in deja], maximum - len(garantis)
     if region.part_google < 1:
         # Section thématique : Google Actualités ramène beaucoup d'actualité générale ; on
         # plafonne sa part pour laisser la priorité aux sources spécialisées.
-        directs = [a for a in candidats if a.source in medias]
-        google = [a for a in candidats if a.source not in medias]
-        part = min(len(google), max(int(maximum * region.part_google), maximum - len(directs)))
-        choisis = directs[:maximum - part] + google[:part]
-        reserve = directs[maximum - part:] + google[part:]
-        candidats = sorted(choisis, key=lambda a: a.date, reverse=True)
+        directs = [a for a in reste if a.source in medias]
+        google = [a for a in reste if a.source not in medias]
+        part = min(len(google), max(int(places * region.part_google), places - len(directs)))
+        choisis = directs[:places - part] + google[:part]
+        reserve = directs[places - part:] + google[part:]
     else:
-        reserve = candidats[maximum:]
-    candidats = candidats[:maximum]
+        choisis, reserve = reste[:places], reste[places:]
+    candidats = sorted(garantis + choisis, key=lambda a: a.date, reverse=True)
     # Réserve : les plus récents d'abord, flux directs (vrais liens) en priorité.
     reserve = sorted(reserve, key=lambda a: (a.source in medias, a.date), reverse=True)[:RESERVE_MAX]
     # La sélection est faite (flux directs + Google, comme toujours) : Bing ne sert qu'à

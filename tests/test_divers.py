@@ -133,3 +133,17 @@ def test_lien_de_cause_verifie_par_le_code():
     assert briefing.etaye(vrai, SOURCES)
     assert not briefing.etaye(invente, SOURCES)  # la citation ne parle pas d'Anthropic
     assert not briefing.etaye(fausse_citation, SOURCES)  # citation absente des sources
+
+
+# ------------------------------------------------------------------ places garanties
+def test_places_garanties():
+    from datetime import datetime, timedelta, timezone
+    t0 = datetime(2026, 11, 29, tzinfo=timezone.utc)
+    art = lambda src, h: agent.Article(titre=f"{src} {h}", source=src, lien=f"https://x/{src}{h}", date=t0 - timedelta(hours=h))
+    candidats = sorted([art("Google", h) for h in range(100)] + [art("Essai", 30), art("Essai", 40),
+                       art("Media A", 50), art("Media A", 60), art("Media B", 70)],
+                       key=lambda a: a.date, reverse=True)
+    medias = {"Essai": "", "Media A": "", "Media B": ""}
+    g = agent.places_garanties(candidats, medias, {"Essai"}, plafond=10)
+    assert [a.titre for a in g] == ["Essai 30", "Essai 40", "Media A 50", "Media B 70"]
+    assert len(agent.places_garanties(candidats, medias, {"Essai"}, plafond=3)) == 3  # plafond respecté

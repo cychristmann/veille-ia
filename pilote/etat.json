@@ -313,28 +313,36 @@
  "essais": {
   "cn": {
    "智东西": {
-    "depuis": "2026-11-25",
+    "depuis": "2026-11-30",
     "domaine": "zhidx.com",
-    "raison": "Site d'information technologique chinois avec 13 articles IA sur 16 publiés en 72 h (81 % du flux) et des titres clairement centrés sur l'IA, ce qui assure un apport régulier et de qualité au-delà de Google Actualités."
+    "raison": "Site d'information technologique chinois avec 13 articles IA sur 16 publiés en 72 h (81 % du flux) et des titres clairement centrés sur l'IA, ce qui assure un apport régulier et de qualité au-delà de Google Actualités.",
+    "depuis_origine": "2026-11-25",
+    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
    },
    "雷峰网": {
-    "depuis": "2026-11-25",
+    "depuis": "2026-11-30",
     "domaine": "leiphone.com",
-    "raison": "Média technologique chinois qui publie 13 articles IA sur 20 en 72 h (65 %) et propose des contenus spécialisés IA (agents, HPC, IA appliquée), garantissant un flux pertinent et fréquent."
+    "raison": "Média technologique chinois qui publie 13 articles IA sur 20 en 72 h (65 %) et propose des contenus spécialisés IA (agents, HPC, IA appliquée), garantissant un flux pertinent et fréquent.",
+    "depuis_origine": "2026-11-25",
+    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
    }
   },
   "dev": {
    "Superpower Daily": {
-    "depuis": "2026-11-27",
+    "depuis": "2026-11-30",
     "domaine": "superpowerdaily.com",
-    "raison": "Identique au numéro 11, forte spécialisation IA, mérite d'être ajouté."
+    "raison": "Identique au numéro 11, forte spécialisation IA, mérite d'être ajouté.",
+    "depuis_origine": "2026-11-27",
+    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
    }
   },
   "us": {
    "Superpower Daily": {
-    "depuis": "2026-11-27",
+    "depuis": "2026-11-30",
     "domaine": "superpowerdaily.com",
-    "raison": "43 articles IA sur 50 (86 %) ; très fort taux de publication IA, source anglophone reconnue."
+    "raison": "43 articles IA sur 50 (86 %) ; très fort taux de publication IA, source anglophone reconnue.",
+    "depuis_origine": "2026-11-27",
+    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
    }
   }
  },
