@@ -78,23 +78,28 @@ DUREE_ESSAI = 7  # nuits d'essai avant de garder ou retirer un média
 ESSAI_MIN_RETENUS = 2  # articles retenus pendant l'essai pour garder le média
 MAX_LECONS = 10  # leçons gardées en mémoire
 PLAFONDS["experimenter"] = 1  # une nouvelle expérience par nuit au plus
-DUREE_EXPERIENCE = 3  # nuits mesurées avant de conclure
+# Expériences : 5 nuits comparées aux 5 d'avant (avec 3, un écart de 3 points se perdait
+# dans le bruit : le score varie de 3 à 4,6 points d'une nuit à l'autre). Bilan des 5
+# premières (20-29/11) : écarts de -1,6 à +0,4, ces réglages bougent peu le score.
+DUREE_EXPERIENCE = 5  # nuits mesurées avant de conclure
+DEBUT_MESURES = "2026-11-30"  # places garanties : les scores d'avant ne sont plus comparables
 PLAFONDS["ouvrir_section"] = 1
 FACTEUR_ERUPTION = 3  # un sujet « en éruption » est cité 3 fois plus que d'habitude…
 MIN_ERUPTION = 12  # … dans au moins 12 articles sur les 2 derniers jours
 DUREE_MAX_SECTION = 7  # jours au plus pour une rubrique éphémère
 RETOMBEE = 0.35  # fermeture quand le sujet tombe sous 35 % de son pic
 MEMOIRE_SECTIONS = 14  # jours avant de rouvrir une rubrique sur le même sujet
-GAIN_MIN = 3.0  # points de score gagnés (le score varie d’environ 5 points d’un jour à l’autre) pour garder un réglage (sinon retour arrière)
+GAIN_MIN = 2.0  # gain minimal (points de score) pour garder un réglage ; relevé selon le bruit (seuil_gain)
 MEMOIRE_EXPERIENCES = 14  # jours pendant lesquels on ne retente pas un réglage rejeté
 # Réglages que le pilote peut essayer, et leurs valeurs permises (bornes imposées par le code).
 VALEURS = {
     "heures_min": [24, 36, 48, 72],  # fenêtre de collecte, en heures
     "part_google": [0.35, 0.5, 0.65, 0.8, 1.0],  # part maximale de Google Actualités
     "marge": [1.5, 1.8, 2.1],  # candidats soumis à l'IA, en multiple du nombre voulu
+    "garantie": [0.2, 0.4, 0.6],  # part des candidats réservée aux médias suivis (agent.PART_GARANTIE)
 }
 NOMS_REGLAGES = {"heures_min": "fenêtre de collecte (heures)", "part_google": "part de Google Actualités",
-                 "marge": "candidats soumis à l'IA (× 50)"}
+                 "marge": "candidats soumis à l'IA (× 50)", "garantie": "places réservées aux médias suivis"}
 SECTIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code"}
 CODE_EPHEMERE = "sujet"  # même code que agent.CODE_EPHEMERE (pilote.py n'importe pas agent au chargement)
 
@@ -274,21 +279,34 @@ def _scores(code: str, jours: list[str]) -> list[float]:
     return [s for j in jours if (s := score_section(code, j)) is not None]
 
 
+def seuil_gain(code: str, jour: str) -> float:
+    """Gain minimal pour garder un réglage, selon le bruit propre à la section : l'écart
+    d'une moyenne de 5 nuits à une autre varie d'environ 0,63 fois l'écart-type quotidien."""
+    import statistics
+
+    scores = _scores(code, _jours_avant(jour, 0, 20))
+    if len(scores) < 8:
+        return GAIN_MIN
+    return round(max(GAIN_MIN, 0.63 * statistics.stdev(scores)), 1)
+
+
 def valeur_actuelle(code: str, param: str, etat: dict):
-    from agent import MARGE_CANDIDATS, REGIONS
+    from agent import MARGE_CANDIDATS, PART_GARANTIE, REGIONS
 
     if param in etat["reglages"].get(code, {}):
         return etat["reglages"][code][param]
     if param == "marge":
         return MARGE_CANDIDATS
+    if param == "garantie":
+        return PART_GARANTIE
     defaut = getattr(REGIONS[code], param)
     return max(24, defaut) if param == "heures_min" else defaut
 
 
 def _experiences_possibles(code: str, jour: str, etat: dict) -> list[dict]:
     """Les réglages voisins (un cran au-dessus ou au-dessous) non rejetés récemment."""
-    base = _scores(code, _jours_avant(jour, 0, 3))
-    if len(base) < 2:
+    base = _scores(code, [j for j in _jours_avant(jour, 0, DUREE_EXPERIENCE) if j >= DEBUT_MESURES])
+    if len(base) < DUREE_EXPERIENCE - 1:
         return []
     moyenne = round(sum(base) / len(base), 1)
     rejetes = {(x["section"], x["param"], x["apres"]) for x in etat["experiences_passees"]
@@ -299,7 +317,8 @@ def _experiences_possibles(code: str, jour: str, etat: dict) -> list[dict]:
         i = min(range(len(valeurs)), key=lambda k: abs(valeurs[k] - actuelle))
         for j in (i - 1, i + 1):
             if 0 <= j < len(valeurs) and valeurs[j] != actuelle and (code, param, valeurs[j]) not in rejetes:
-                possibles.append({"param": param, "avant": actuelle, "apres": valeurs[j], "base": moyenne})
+                possibles.append({"param": param, "avant": actuelle, "apres": valeurs[j], "base": moyenne,
+                                  "seuil": seuil_gain(code, jour)})
     return possibles
 
 
@@ -408,6 +427,10 @@ def observer(e: EtatPilote) -> dict:
                                        "motif": f"média calme, pas muet : {detail}"})
                     continue
                 p["dernier_essai"] = f"{jour} : {detail}"
+            # Une reprise refusée par l'IA attend DUREE_PAUSE jours avant d'être reproposée.
+            refus = p.get("reprise_refusee")
+            if refus and _ecart_jours(refus, jour) < DUREE_PAUSE:
+                continue
             if _ecart_jours(p["depuis"], jour) >= DUREE_PAUSE and not any(
                     c["source"] == nom and c["section"] == code for c in candidates):
                 ok, detail = _retester(code, nom)
@@ -492,12 +515,13 @@ def observer(e: EtatPilote) -> dict:
         apres = _scores(code, jours)
         if len(apres) >= DUREE_EXPERIENCE:
             moyenne = round(sum(apres) / len(apres), 1)
-            garder = moyenne >= x["base"] + GAIN_MIN
+            garder = moyenne >= x["base"] + x.get("seuil", GAIN_MIN)
             candidates.append({
                 "type": "garder_reglage" if garder else "annuler_reglage", "section": code,
                 "source": f"{NOMS_REGLAGES[x['param']]} {x['avant']} → {x['apres']}",
                 "motif": f"score {moyenne}/100 sur {len(apres)} nuits, contre {x['base']} avant "
-                         f"({'+' if moyenne >= x['base'] else ''}{round(moyenne - x['base'], 1)})",
+                         f"({'+' if moyenne >= x['base'] else ''}{round(moyenne - x['base'], 1)} ; "
+                         f"gain exigé : +{x.get('seuil', GAIN_MIN)})",
                 "imposee": True, "score_apres": moyenne})
     for code in SECTIONS:
         if code in etat["experiences"]:
@@ -720,6 +744,13 @@ def agir(e: EtatPilote) -> dict:
         if par_id[d["id"]].get("imposee") and not d["appliquer"]:
             d["appliquer"], d["raison"] = True, par_id[d["id"]].get("raison_imposee") or RAISON_IMPOSEE.get(
                 par_id[d["id"]]["type"], "Décision mesurée, appliquée d'office.")
+    # Reprise refusée par l'IA (pas simplement oubliée) : on s'en souvient, sinon la même
+    # proposition revenait chaque nuit, refusée pour la même raison (KDnuggets, 26-29/11).
+    for d in e["decisions"]:
+        c = par_id[d["id"]]
+        pause = etat["pauses"].get(c["section"], {}).get(c["source"])
+        if c["type"] == "reprendre" and not d["appliquer"] and pause and not d["raison"].startswith("Non examinée"):
+            pause["reprise_refusee"] = jour
     # Reprises et fins d'essai d'abord (elles libèrent de la place), la relance en dernier
     # (elle profite des pauses décidées juste avant).
     rang = {"reprendre": 0, "abandonner": 1, "adopter": 2, "garder_reglage": 3, "annuler_reglage": 3,
@@ -771,7 +802,7 @@ def agir(e: EtatPilote) -> dict:
                 etat["reglages"].setdefault(c["section"], {})[c["param"]] = c["apres"]
                 etat["experiences"][c["section"]] = {
                     "param": c["param"], "avant": c["avant"], "apres": c["apres"], "base": c["base"],
-                    "depuis": jour, "hypothese": d["raison"]}
+                    "seuil": c.get("seuil", GAIN_MIN), "depuis": jour, "hypothese": d["raison"]}
                 resultat = f"essai pendant {DUREE_EXPERIENCE} nuits"
             elif c["type"] in ("garder_reglage", "annuler_reglage"):
                 x = etat["experiences"].pop(c["section"], None)

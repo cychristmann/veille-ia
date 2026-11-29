@@ -147,3 +147,9 @@ def test_places_garanties():
     g = agent.places_garanties(candidats, medias, {"Essai"}, plafond=10)
     assert [a.titre for a in g] == ["Essai 30", "Essai 40", "Media A 50", "Media B 70"]
     assert len(agent.places_garanties(candidats, medias, {"Essai"}, plafond=3)) == 3  # plafond respecté
+
+
+def test_relecture_garde_les_noms_propres():
+    avant = "Le pays avance grâce à MOSS-Image-SFT, selon 21财经, avec 3 milliards."
+    apres = "Le pays avance, selon 21财经, avec 3 milliards."
+    assert briefing.noms_propres(avant) - briefing.noms_propres(apres) == {"MOSS-Image-SFT"}

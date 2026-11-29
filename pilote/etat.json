@@ -383,31 +383,14 @@
   },
   "us": {
    "part_google": 1.0,
-   "heures_min": 36
+   "heures_min": 24
   },
   "fr": {
    "part_google": 1.0,
-   "heures_min": 36
+   "heures_min": 24
   }
  },
- "experiences": {
-  "fr": {
-   "param": "heures_min",
-   "avant": 24,
-   "apres": 36,
-   "base": 78.0,
-   "depuis": "2026-11-28",
-   "hypothese": "Allonger la fenêtre de collecte à 36 h en France pourrait augmenter le taux de liens directs et la nouveauté des sources."
-  },
-  "us": {
-   "param": "heures_min",
-   "avant": 24,
-   "apres": 36,
-   "base": 77.9,
-   "depuis": "2026-11-29",
-   "hypothese": "Allonger la fenêtre de collecte aux États‑Unis de 24 à 36 heures pourrait augmenter le nombre de liens directs et la nouveauté."
-  }
- },
+ "experiences": {},
  "experiences_passees": [
   {
    "param": "part_google",
@@ -468,6 +451,32 @@
    "fin": "2026-11-29",
    "score_apres": 70.9,
    "verdict": "annule"
+  },
+  {
+   "param": "heures_min",
+   "avant": 24,
+   "apres": 36,
+   "base": 78.0,
+   "depuis": "2026-11-28",
+   "hypothese": "Allonger la fenêtre de collecte à 36 h en France pourrait augmenter le taux de liens directs et la nouveauté des sources.",
+   "section": "fr",
+   "fin": "2026-11-29",
+   "score_apres": null,
+   "verdict": "interrompue",
+   "motif_fin": "places garanties ajoutées le 30/11 : les nuits d'avant et d'après ne sont plus comparables"
+  },
+  {
+   "param": "heures_min",
+   "avant": 24,
+   "apres": 36,
+   "base": 77.9,
+   "depuis": "2026-11-29",
+   "hypothese": "Allonger la fenêtre de collecte aux États‑Unis de 24 à 36 heures pourrait augmenter le nombre de liens directs et la nouveauté.",
+   "section": "us",
+   "fin": "2026-11-29",
+   "score_apres": null,
+   "verdict": "interrompue",
+   "motif_fin": "places garanties ajoutées le 30/11 : les nuits d'avant et d'après ne sont plus comparables"
   }
  ],
  "sections_passees": [

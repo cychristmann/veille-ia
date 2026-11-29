@@ -818,7 +818,7 @@ def collecter(etat: EtatVeille) -> dict:
     # à l'essai était jugé sur des articles que l'IA n'avait jamais vus (constaté du 25 au
     # 28/11 : 智东西 et 雷峰网, 1 article soumis en 4 nuits).
     garantis = places_garanties(candidats, medias, sources_a_l_essai(region.code),
-                                int(maximum * PART_GARANTIE))
+                                int(maximum * reglages.get("garantie", PART_GARANTIE)))
     deja = {id(a) for a in garantis}
     reste, places = [a for a in candidats if id(a) not in deja], maximum - len(garantis)
     if region.part_google < 1:

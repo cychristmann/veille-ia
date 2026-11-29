@@ -74,3 +74,11 @@ def test_trop_peu_de_paris_pour_choisir():
 def test_correction_de_confiance_bornee():
     d = {"paris": [_pari(0.9, 0.5, i % 2 == 0) for i in range(12)]}
     assert paris.K_MIN <= paris.facteur_confiance(d) < 1
+
+
+def test_menu_de_paris(veilles):
+    series = [{"entite": "Nvidia", "par_section": {"us": 70}},
+              {"entite": "Artificial Intelligence", "par_section": {"us": 70}}]  # générique : écarté
+    for p in paris.menu("2026-11-24", series):
+        assert p["entite"] == "Nvidia" and p["seuil"] >= 2
+        assert paris.MENU_PROBA[0] <= p["probabilite_stat"] <= paris.MENU_PROBA[1]
