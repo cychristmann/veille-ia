@@ -14,6 +14,8 @@ N'utilise que la bibliothèque standard de Python : un petit serveur web sert la
     GET  /api/analyse?date=AAAA-MM-JJ            -> « ce qui change » : agent interprète (interprete.py)
     GET  /api/paris                              -> paris du pilote (paris.py)
     GET  /api/briefing                           -> texte du dernier briefing du matin (briefing.py)
+    GET  /api/galaxie                            -> données de la vue 3D Galaxie (galaxie.py)
+    GET  /lib/3d-force-graph.min.js              -> bibliothèque 3D de la vue Galaxie (pwa/lib)
     GET  /api/pilote                             -> journaux du pilote automatique (pilote.py)
     GET  /api/sante                              -> bilan de santé des dernières nuits (sante.py)
     GET  /api/consommation                       -> tokens Groq / Gemini consommés par jour (consommation.py)
@@ -206,6 +208,12 @@ class Gestionnaire(BaseHTTPRequestHandler):
             self._json(200, lire_dossiers(date) or {"vide": True})
         elif adresse.path == "/api/paris":
             self._json(200, paris.historique())
+        elif adresse.path == "/api/galaxie":
+            import galaxie
+            self._json(200, galaxie.construire())
+        elif adresse.path == "/lib/3d-force-graph.min.js":
+            fichier = Path(__file__).parent / "pwa" / "lib" / "3d-force-graph.min.js"
+            self._repondre(200, fichier.read_bytes(), "text/javascript; charset=utf-8")
         elif adresse.path == "/api/briefing":
             import briefing
             self._json(200, briefing.dernier_briefing() or {"vide": True})

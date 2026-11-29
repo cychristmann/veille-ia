@@ -1,0 +1,6 @@
+3d-force-graph.min.js : 3d-force-graph 1.73.4 (Vasco Asturiano, licence MIT), qui embarque
+three.js (licence MIT). https://github.com/vasturiano/3d-force-graph
+Copié depuis https://cdn.jsdelivr.net/npm/3d-force-graph@1.73.4/dist/3d-force-graph.min.js
+le 29/11/2026, empreinte SHA-256 (base64) vérifiée auprès de jsDelivr :
+Dd+5CbVR9P3ra0PMpWfnHyvIKy4urfHXzaZa+JYbLQ8=
+Servi par le site lui-même (pas de serveur extérieur : CSP stricte, lecture hors connexion).

@@ -4,7 +4,7 @@ Vue 3D du deuxième cerveau : une étoile par acteur ou produit de l'IA (taille 
 qui le citent, couleur = section principale, orange = pari ou rubrique du pilote), liens
 entre entités citées ensemble, plage de dates à deux curseurs, fiche par entité.
 
-Pas encore intégrée à l'app : c'est un prototype (données figées).
+Intégrée à l'app le 29/11 (vue « Galaxie », `galaxie.py`) : ce dossier garde le prototype d'origine.
 
 ```bash
 uv run python prototypes/galaxie/donnees_galaxie.py prototypes/galaxie 2026-11-29   # écrit galaxie.json

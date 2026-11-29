@@ -9,6 +9,7 @@ Lancement : uv run python publier.py        (puis ouvrir site/ avec un serveur w
 
 import base64
 import briefing
+import galaxie
 import hashlib
 import json
 import re
@@ -59,7 +60,7 @@ if ("serviceWorker" in navigator) {
 # titre piégé réussissait à injecter du code, le navigateur refuserait de l'exécuter.
 CSP = (
     "default-src 'none'; "
-    "script-src {empreintes}; "
+    "script-src {empreintes} 'self'; "  # 'self' : la bibliothèque 3D de la vue Galaxie (lib/)
     "style-src 'unsafe-inline'; "  # styles écrits dans la page (aucun code exécutable)
     "img-src 'self' https://i.ytimg.com https://*.mzstatic.com; "
     "media-src 'self' blob:; "  # briefing audio (lu depuis le cache, hors connexion)
@@ -119,6 +120,7 @@ def construire() -> int:
     shutil.copy(PWA / "manifest.json", SITE / "manifest.json")
     shutil.copy(PWA / "sw.js", SITE / "sw.js")
     shutil.copytree(PWA / "icones", SITE / "icones")
+    shutil.copytree(PWA / "lib", SITE / "lib")  # bibliothèque 3D (vue Galaxie), servie par le site
     (SITE / ".nojekyll").write_text("")  # GitHub Pages : servir les fichiers tels quels
 
     fichiers = _fichiers_veille()
@@ -140,6 +142,12 @@ def construire() -> int:
     _ecrire_json(SITE / "donnees" / "pilote.json", {"jours": pilote.historique()})
     _ecrire_json(SITE / "donnees" / "paris.json", paris.historique())
     _briefing_audio()
+    # Vue Galaxie (galaxie.py) : une panne ne doit pas empêcher la publication.
+    try:
+        _ecrire_json(SITE / "donnees" / "galaxie.json", galaxie.construire())
+    except Exception as erreur:
+        print(f"Galaxie impossible ({type(erreur).__name__} : {erreur}).")
+        _ecrire_json(SITE / "donnees" / "galaxie.json", {"vide": True})
     # Analyses de l'agent interprète (« Ce qui change »).
     for fichier in DOSSIER_ANALYSES.glob("analyse-*.json"):
         shutil.copy(fichier, SITE / "donnees" / fichier.name)

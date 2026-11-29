@@ -23,6 +23,7 @@ d'accueil du téléphone (PWA) et se lit hors connexion.
 | **Ce qui change** | Ce que le graphe des connaissances révèle : sujets qui montent, nouveautés, liens nouveaux. |
 | **Feuilletons** | Les histoires suivies d'un jour à l'autre. |
 | **Cette semaine** | Tendances sur 7 jours : ce qui monte, ce qui retombe. |
+| **Galaxie** | Le deuxième cerveau en 3D : une étoile par acteur ou produit de l'IA, liens entre ceux cités ensemble, période réglable à deux curseurs, fiche par étoile. |
 | **Vidéos et podcasts** | 10 vidéos YouTube et 10 épisodes choisis par l'IA. |
 | **Pilote automatique** | Ce que la veille a décidé seule cette nuit, et ses paris sur l'actualité. |
 | **Favoris** | Tes articles étoilés, et l'export de tes goûts. |
@@ -139,6 +140,7 @@ l'ancienne version du site reste en ligne.
 | `preferences/` | Ton profil de goûts. Tes exports bruts restent sur ton PC. |
 | `interface.html` | L'app, dans un seul fichier. `pwa/` contient le manifeste, les icônes et le service worker. |
 | `consommation.py`, `sante.py` | Compteur de tokens et bilan de santé de chaque nuit. |
+| `galaxie.py`, `pwa/lib/` | Données de la vue Galaxie (refaites à chaque publication) et bibliothèque 3D (3d-force-graph, servie par le site). |
 | `multimedia.py`, `sources.py`, `chat.py` | Vidéos et podcasts, découverte de médias, chat sur l'historique (local). |
 
 ## Coûts et limites
