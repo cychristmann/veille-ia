@@ -45,6 +45,7 @@ import redacteur
 import paris
 import pilote
 import sante
+import securite
 import sources
 import tendances
 from agent import CODE_EPHEMERE, DOSSIER_RAPPORTS, REGIONS, REGIONS_PERMANENTES, lancer_veilles
@@ -179,9 +180,11 @@ class Gestionnaire(BaseHTTPRequestHandler):
         port = self.server.server_address[1]
         return self.headers.get("Host") in {f"127.0.0.1:{port}", f"localhost:{port}"}
 
-    def _repondre(self, code: int, contenu: bytes, type_contenu: str) -> None:
+    def _repondre(self, code: int, contenu: bytes, type_contenu: str, entetes: dict | None = None) -> None:
         self.send_response(code)
         self.send_header("Content-Type", type_contenu)
+        for nom, valeur in (entetes or {}).items():
+            self.send_header(nom, valeur)
         self.send_header("Content-Length", str(len(contenu)))
         self.send_header("Cache-Control", "no-store")
         self.end_headers()
@@ -196,7 +199,11 @@ class Gestionnaire(BaseHTTPRequestHandler):
             return self._json(403, {"erreur": "Hôte non autorisé"})
         adresse = urlsplit(self.path)
         if adresse.path == "/":
-            self._repondre(200, PAGE.read_bytes(), "text/html; charset=utf-8")
+            # Même politique de sécurité que le site publié (securite.py), en en-tête HTTP.
+            page = PAGE.read_text(encoding="utf-8")
+            self._repondre(200, page.encode("utf-8"), "text/html; charset=utf-8",
+                           {"Content-Security-Policy": securite.entete_locale(page),
+                            "X-Content-Type-Options": "nosniff"})
         elif adresse.path == "/api/veilles":
             self._json(200, {"veilles": liste_veilles()})
         elif adresse.path == "/api/sources":

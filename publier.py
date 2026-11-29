@@ -7,12 +7,10 @@ la page une app installable (manifeste, icônes, service worker).
 Lancement : uv run python publier.py        (puis ouvrir site/ avec un serveur web)
 """
 
-import base64
 import briefing
+import securite
 import galaxie
-import hashlib
 import json
-import re
 import shutil
 from pathlib import Path
 
@@ -54,33 +52,12 @@ if ("serviceWorker" in navigator) {
 </body>"""
 
 
-# Politique de sécurité du contenu (CSP) : le navigateur refuse tout ce qui n'est pas
-# listé ici. Seuls les scripts écrits dans la page (identifiés par leur empreinte), les
-# données du site lui-même et les images de YouTube et d'Apple sont autorisés. Si un
-# titre piégé réussissait à injecter du code, le navigateur refuserait de l'exécuter.
-CSP = (
-    "default-src 'none'; "
-    "script-src {empreintes} 'self'; "  # 'self' : la bibliothèque 3D de la vue Galaxie (lib/)
-    "style-src 'unsafe-inline'; "  # styles écrits dans la page (aucun code exécutable)
-    "img-src 'self' https://i.ytimg.com https://*.mzstatic.com; "
-    "media-src 'self' blob:; "  # briefing audio (lu depuis le cache, hors connexion)
-    "connect-src 'self'; "
-    "manifest-src 'self'; "
-    "worker-src 'self'; "
-    "base-uri 'none'; "
-    "form-action 'none'"
-)
+# Politique de sécurité du contenu (CSP) : voir securite.py (commune avec l'app locale).
 
 
 def _avec_csp(page: str) -> str:
     """Ajoute la CSP en tête de page, avec l'empreinte SHA-256 de chaque script de la page."""
-    scripts = re.findall(r"<script>(.*?)</script>", page, flags=re.DOTALL)
-    assert scripts and "<script " not in page, "script inattendu : la CSP ne le couvrirait pas"
-    empreintes = " ".join(
-        f"'sha256-{base64.b64encode(hashlib.sha256(s.encode('utf-8')).digest()).decode()}'"
-        for s in scripts
-    )
-    balise = f'<meta http-equiv="Content-Security-Policy" content="{CSP.format(empreintes=empreintes)}">'
+    balise = f'<meta http-equiv="Content-Security-Policy" content="{securite.politique(page)}">'
     # Juste après <meta charset> : la CSP doit précéder tous les scripts.
     assert page.count('<meta charset="utf-8">') == 1, "interface.html inattendu"
     return page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + balise)

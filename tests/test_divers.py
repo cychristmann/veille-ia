@@ -153,3 +153,12 @@ def test_relecture_garde_les_noms_propres():
     avant = "Le pays avance grâce à MOSS-Image-SFT, selon 21财经, avec 3 milliards."
     apres = "Le pays avance, selon 21财经, avec 3 milliards."
     assert briefing.noms_propres(avant) - briefing.noms_propres(apres) == {"MOSS-Image-SFT"}
+
+
+def test_csp_app_locale():
+    """L'app locale reçoit la même politique que le site publié, plus l'interdiction des cadres."""
+    import securite
+    page = (Path(__file__).parent.parent / "interface.html").read_text(encoding="utf-8")
+    entete = securite.entete_locale(page)
+    assert entete.startswith(securite.politique(page)) and "frame-ancestors 'none'" in entete
+    assert "'unsafe-inline'" not in entete.split("script-src")[1].split(";")[0]  # pas de script en ligne non signé
