@@ -30,3 +30,11 @@ def test_construire(tmp_path, monkeypatch):
     assert {(l["source"], l["target"]) for l in d["liens"]} >= {("Anthropic", "Nvidia")}
     titre, media, lien, jour, note, section = d["articles"][0]
     assert section == "us" and jour in (0, 1) and lien.startswith("https://")
+
+
+def test_infobulle_echappee():
+    """L'infobulle de la bibliothèque 3D est du HTML : le nom d'entité doit être échappé."""
+    from pathlib import Path
+    for f in ("interface.html", "prototypes/galaxie/galaxie.html"):
+        page = (Path(__file__).parent.parent / f).read_text(encoding="utf-8")
+        assert ".nodeLabel((n) => `${echapper(n.id)}" in page and "${n.id}" not in page, f

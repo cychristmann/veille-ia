@@ -3138,6 +3138,9 @@ var galaxie = (() => {  // var : montrerVue peut l'appeler avant cette ligne
     cn: { nom: "Chine", couleur: "#f2687f" },
     dev: { nom: "Outils & code", couleur: "#5ad69e" },
   };
+  // L'infobulle de la bibliothèque 3D est écrite en HTML (innerHTML) : un nom d'entité,
+  // tiré des articles par l'IA, est échappé avant d'y entrer (jamais de HTML venu des flux).
+  const echapper = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const PILOTE = "#f5ad2c";
   const MESSAGE_3D = "La 3D n'a pas pu démarrer. Ferme l'app (ou l'onglet) puis rouvre-la : le navigateur libérera la mémoire graphique.";
   const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -3244,7 +3247,7 @@ var galaxie = (() => {  // var : montrerVue peut l'appeler avant cette ligne
       .nodeColor(couleur)
       .nodeOpacity(0.92)
       .nodeResolution(14)
-      .nodeLabel((n) => `${n.id} · ${valeur(n)} article${valeur(n) >= 2 ? "s" : ""}`)
+      .nodeLabel((n) => `${echapper(n.id)} · ${valeur(n)} article${valeur(n) >= 2 ? "s" : ""}`)  // infobulle rendue en HTML par la bibliothèque
       .nodeVisibility(visible)
       .linkVisibility((l) => allumee(l.source) && allumee(l.target))
       .linkColor((l) => choisi && (l.source === choisi || l.target === choisi) ? "#f5d38a" : "#8fa3e6")

@@ -165,6 +165,9 @@ const SECTIONS = {
   cn: { nom: "Chine", couleur: "#f2687f" },
   dev: { nom: "Outils & code", couleur: "#5ad69e" },
 };
+// L'infobulle de la bibliothèque 3D est écrite en HTML (innerHTML) : un nom d'entité,
+// tiré des articles par l'IA, est échappé avant d'y entrer (jamais de HTML venu des flux).
+const echapper = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const PILOTE = "#f5ad2c";
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, texte) => { const e = document.createElement(tag); if (cls) e.className = cls; if (texte != null) e.textContent = texte; return e; };
@@ -270,7 +273,7 @@ function creerGraphe() {
     .nodeColor(couleur)
     .nodeOpacity(0.92)
     .nodeResolution(14)
-    .nodeLabel((n) => `${n.id} · ${valeur(n)} article${valeur(n) >= 2 ? "s" : ""}`)
+    .nodeLabel((n) => `${echapper(n.id)} · ${valeur(n)} article${valeur(n) >= 2 ? "s" : ""}`)  // infobulle rendue en HTML par la bibliothèque
     .nodeVisibility(visible)
     .linkVisibility((l) => allumee(l.source) && allumee(l.target))
     .linkColor((l) => choisi && (l.source === choisi || l.target === choisi) ? "#f5d38a" : "#8fa3e6")
