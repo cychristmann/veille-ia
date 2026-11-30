@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t4.md"
 type: "document"
-community: "AI Agents"
+community: "Veille France 2026-11-12 : Marchés financiers et investissements IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Veille_France_2026-11-12__Marchés_financiers_et_investissements_IA
 ---
 
 # Veille France 2026-11-25 : Société, éthique et éducation
@@ -19,4 +19,4 @@ tags:
 - [[Impact IA sur l'information locale]] - `references` [EXTRACTED]
 - [[Protection des données personnelles avec IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Agents
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12__Marchés_financiers_et_investissements_IA

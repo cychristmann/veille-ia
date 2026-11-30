@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t6.md"
 type: "concept"
-community: "Veille France 2026-11-29 : Société, éducation et sensibilisation"
+community: "Allspring Global Investments"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
+  - community/Allspring_Global_Investments
 ---
 
 # Conférence sur l'IA et la parentalité à Lanta
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
+#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments

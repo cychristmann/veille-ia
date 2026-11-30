@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t6.md"
 type: "concept"
-community: "Nvidia"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/NVIDIA
 ---
 
 # Inception (AI Startup)
 
 ## Connections
-- [[Nvidia]] - `conceptually_related_to` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nvidia
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

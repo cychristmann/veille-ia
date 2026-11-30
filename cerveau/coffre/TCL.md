@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t5.md"
 type: "code"
-community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
+community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
 ---
 
 # TCL
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Li Dongsheng]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale

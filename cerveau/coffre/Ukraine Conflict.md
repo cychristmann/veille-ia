@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0027.md"
 type: "concept"
-community: "Hermes Agent"
+community: "Agent Investigations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hermes_Agent
+  - community/Agent_Investigations
 ---
 
 # Ukraine Conflict
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Le Monde Pixels]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hermes_Agent
+#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12"
+community: "Claude Sheets"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12
+  - community/Claude_Sheets
 ---
 
 # Deepfake Risks
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Claude_Sheets

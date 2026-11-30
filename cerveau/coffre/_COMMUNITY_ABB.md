@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # ABB
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Embodied AI (具身智能)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
-- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27  Finance et économie]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 
 ## Top bridge nodes
-- [[Robin Li]] - degree 6, connects to 1 community
+- [[ANSM]] - degree 6, connects to 4 communities
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
+- [[Mistral]] - degree 5, connects to 1 community
+- [[Open Weights Models]] - degree 2, connects to 1 community

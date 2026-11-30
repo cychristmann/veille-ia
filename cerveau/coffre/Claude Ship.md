@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-20"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20
+  - community/Veille_France_2026-11-25
 ---
 
 # Claude Ship
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude Approvals]] - `references` [EXTRACTED]
+- [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Code Review]] - `references` [EXTRACTED]
 - [[GitHub]] - `references` [EXTRACTED]
 - [[PR Steward]] - `references` [EXTRACTED]
@@ -20,5 +21,6 @@ tags:
 - [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-25]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

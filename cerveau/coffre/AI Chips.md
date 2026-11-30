@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-2.md"
 type: "concept"
-community: "ASML"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Amazon
 ---
 
 # AI Chips
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EUV Lithography]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Amazon

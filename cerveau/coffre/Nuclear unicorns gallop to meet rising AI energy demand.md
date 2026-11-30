@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t6.md"
 type: "concept"
-community: "Qwen4-Max"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Copilot
 ---
 
 # Nuclear unicorns gallop to meet rising AI energy demand
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/concept #graphify/EXTRACTED #community/Copilot

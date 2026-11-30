@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Science et vie]] - document - feuilletons/f-0047.md
-- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28]]
 
 ## Top bridge nodes
-- [[BFM]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-13]] - degree 17, connects to 7 communities

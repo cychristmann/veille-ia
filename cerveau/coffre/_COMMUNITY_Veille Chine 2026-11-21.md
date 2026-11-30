@@ -17,7 +17,7 @@ members: 15
 - [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
 - [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
 - [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t4.md
 - [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
 - [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
 - [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
@@ -33,8 +33,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
-- 1 edge to [[_COMMUNITY_AI Act_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Matériel et robotique IA]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes

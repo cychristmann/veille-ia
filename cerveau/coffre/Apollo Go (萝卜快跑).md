@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t1.md"
 type: "concept"
-community: "Veille France 2026-11-27 : Finance et économie"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Finance_et_économie
+  - community/SpaceX
 ---
 
 # Apollo Go (萝卜快跑)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Baidu]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-27__Finance_et_économie
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

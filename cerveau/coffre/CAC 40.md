@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t2.md"
 type: "concept"
-community: "Feuilleton: Centre international d’IA militaire français ouvert à Rennes"
+community: "Charta Health"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Centre_international_dIA_militaire_français_ouvert_à_Rennes
+  - community/Charta_Health
 ---
 
 # CAC 40
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Centre_international_dIA_militaire_français_ouvert_à_Rennes
+#graphify/concept #graphify/EXTRACTED #community/Charta_Health

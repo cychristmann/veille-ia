@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-22-t2.md"
+source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
 community: "Qwen"
 tags:
@@ -20,5 +20,7 @@ tags:
 - [[Unsloth Desktop]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-30  Autres articles]] - `references` [EXTRACTED]
+- [[llm.asm]] - `conceptually_related_to` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Qwen

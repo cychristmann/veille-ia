@@ -11,7 +11,7 @@ tags:
 # Projet Kessel
 
 ## Connections
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[SpaceX]] - `conceptually_related_to` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/SpaceX

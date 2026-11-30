@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "document"
-community: "Cloudflare"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cloudflare
+  - community/Gemini_4_Hydrogen
 ---
 
 # Feuilleton: Expériences d'IA désignant des civils comme cibles militaires
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cloudflare
+#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen

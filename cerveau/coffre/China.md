@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[AI Governance]] - `references` [EXTRACTED]
 - [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenRouter]] - `references` [EXTRACTED]
 - [[Orbital AI Infrastructure]] - `conceptually_related_to` [INFERRED]
 - [[USA]] - `conceptually_related_to` [EXTRACTED]

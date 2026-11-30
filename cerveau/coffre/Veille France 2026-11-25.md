@@ -21,7 +21,7 @@ tags:
 - [[IA et travail]] - `references` [EXTRACTED]
 - [[IA norvégienne]] - `references` [EXTRACTED]
 - [[International Energy Agency]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Salesforce]] - `references` [EXTRACTED]
 - [[ShellBench]] - `references` [EXTRACTED]
 - [[Tidal IA ban]] - `references` [EXTRACTED]

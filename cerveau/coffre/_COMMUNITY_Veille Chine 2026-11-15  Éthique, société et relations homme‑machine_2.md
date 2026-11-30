@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Chine 2026-11-15 : Éthique, société et relations homme‑machine
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Hackers Compromise 24 Check Point Management Servers]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Is AI destroying the arts These Tampa Bay professors are mixed]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Rome forum explores how AI can serve Catholicism]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[When AI Makes a Mistake, Who Is Held Accountable]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
+- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
+- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
+- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
+- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 

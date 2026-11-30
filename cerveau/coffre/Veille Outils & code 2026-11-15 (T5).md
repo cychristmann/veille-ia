@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t5.md"
 type: "document"
-community: "AI Impact on Finance and Markets"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Jensen_Huang
 ---
 
 # Veille Outils & code 2026-11-15 (T5)
 
 ## Connections
-- [[ARTEX]] - `references` [EXTRACTED]
+- [[Artex]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Memorilla]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

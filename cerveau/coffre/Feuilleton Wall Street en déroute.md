@@ -1,17 +1,17 @@
 ---
 source_file: "feuilletons/f-0018.md"
 type: "document"
-community: "AI Act"
+community: "Microsoft"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Microsoft
 ---
 
 # Feuilleton: Wall Street en déroute
 
 ## Connections
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Microsoft

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-1.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Jensen_Huang
 ---
 
 # curl
@@ -14,4 +14,4 @@ tags:
 - [[Storm-0940]] - `references` [EXTRACTED]
 - [[Storm-3358]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

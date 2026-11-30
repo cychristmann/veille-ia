@@ -11,7 +11,7 @@ tags:
 # Moore Threads
 
 ## Connections
-- [[Nvidia]] - `references` [INFERRED]
+- [[NVIDIA]] - `references` [INFERRED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Alibaba

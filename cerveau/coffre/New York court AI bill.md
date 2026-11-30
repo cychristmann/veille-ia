@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t1.md"
 type: "concept"
-community: "Veille France 2026-11-20 : Infrastructure, technologie et performance"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20__Infrastructure_technologie_et_performance
+  - community/Google
 ---
 
 # New York court AI bill
@@ -14,4 +14,4 @@ tags:
 - [[Michelle Hinchey]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28  Régulation et législation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__Infrastructure_technologie_et_performance
+#graphify/concept #graphify/EXTRACTED #community/Google

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Veille France 2026-11-12
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[Adyen]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
@@ -27,9 +27,8 @@ members: 38
 - [[Klarna]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
 - [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 - [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[METR]] - concept - veilles/veille-ia-us-2026-11-21-t1.md
+- [[METR]] - concept - dossiers/2026-11-19-2.md
 - [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 - [[NordLayer]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
 - [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 - [[OpenRouter]] - concept - dossiers/2026-11-28-3.md
@@ -55,24 +54,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_DeepMind]]
-- 2 edges to [[_COMMUNITY_AI Act_2]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Nvidia]]
+- 2 edges to [[_COMMUNITY_DeepMind_1]]
+- 2 edges to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
 - 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Marchés financiers et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Matériel et robotique IA]]
 
 ## Top bridge nodes
 - [[OpenRouter]] - degree 6, connects to 4 communities
+- [[Veille France 2026-11-12]] - degree 14, connects to 2 communities
 - [[Signal]] - degree 6, connects to 2 communities
 - [[Veille France 2026-11-22]] - degree 5, connects to 2 communities
 - [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - degree 5, connects to 2 communities
-- [[Veille France 2026-11-12]] - degree 14, connects to 1 community

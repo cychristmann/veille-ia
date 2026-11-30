@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Claude Data"
+community: "Corvic AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Data
+  - community/Corvic_AI
 ---
 
 # MyClaw 3.0
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Data
+#graphify/concept #graphify/EXTRACTED #community/Corvic_AI

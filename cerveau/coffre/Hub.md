@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
-type: "concept"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+source_file: "veilles/veille-ia-dev-2026-11-26-t4.md"
+type: "code"
+community: "GPT-6 Astra"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/GPT-6_Astra
 ---
 
 # Hub
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/code #graphify/EXTRACTED #community/GPT-6_Astra

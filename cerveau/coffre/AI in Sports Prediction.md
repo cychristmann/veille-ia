@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t7.md"
 type: "concept"
-community: "Entire"
+community: "Taotian Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Entire
+  - community/Taotian_Group
 ---
 
 # AI in Sports Prediction
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Entire
+#graphify/concept #graphify/EXTRACTED #community/Taotian_Group

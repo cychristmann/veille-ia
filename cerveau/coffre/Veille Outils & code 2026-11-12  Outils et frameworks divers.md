@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t6.md"
 type: "document"
-community: "China"
+community: "Veille Chine 2026-11-15 : Éthique, société et relations homme‑machine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/China
+  - community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine
 ---
 
 # Veille Outils & code 2026-11-12 : Outils et frameworks divers
@@ -14,4 +14,4 @@ tags:
 - [[Expo Cloud Simulators for AI Coding Agents]] - `references` [EXTRACTED]
 - [[LLMON]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/China
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine

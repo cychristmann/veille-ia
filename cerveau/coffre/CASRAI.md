@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-16-t5.md"
+source_file: "veilles/veille-ia-us-2026-11-18-t3.md"
 type: "concept"
 community: "CASRAI"
 tags:
@@ -11,6 +11,7 @@ tags:
 # CASRAI
 
 ## Connections
+- [[Cellular AI Models]] - `references` [EXTRACTED]
 - [[EDPB]] - `references` [EXTRACTED]
 - [[SoftBank]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-16]] - `references` [EXTRACTED]

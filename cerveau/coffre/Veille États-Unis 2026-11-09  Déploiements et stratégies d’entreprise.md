@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t2.md"
 type: "document"
-community: "AI Act"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/JPMorgan
 ---
 
 # Veille États-Unis 2026-11-09 : Déploiements et stratégies d’entreprise
 
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

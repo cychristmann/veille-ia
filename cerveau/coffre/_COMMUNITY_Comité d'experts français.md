@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Comité d'experts français
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alibaba Domestic Computing Power Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Grab AI Code Security Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Linger Project (Open Source)]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[OpenAI Chip Redesign Breakthroughs]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[SpaceX AI Chip Debt Financing Conflict]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Veille Chine 2026-11-20]] - document - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Gemma 4]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,10 @@ members: 6
 TABLE source_file, type FROM #community/Comité_dexperts_français
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+
+## Top bridge nodes
+- [[Inkling 2 Mini]] - degree 3, connects to 2 communities

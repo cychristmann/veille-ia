@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

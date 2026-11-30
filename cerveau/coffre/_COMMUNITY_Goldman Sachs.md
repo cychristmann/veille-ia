@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Goldman Sachs
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Goldman Sachs]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - document - veilles/veille-ia-cn-2026-11-10-t4.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
+- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
+- [[Data Centers]] - concept - feuilletons/f-0024.md
+- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
+- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
+- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
+- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
+- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
+- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
+- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
+- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
+- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act_2]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Nvidia]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes
-- [[Goldman Sachs]] - degree 6, connects to 4 communities
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 2 communities
-- [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - degree 2, connects to 1 community
+- [[Data Centers]] - degree 5, connects to 1 community

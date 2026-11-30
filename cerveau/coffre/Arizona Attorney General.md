@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t1.md"
 type: "concept"
-community: "AI Act"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Microsoft
 ---
 
 # Arizona Attorney General
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

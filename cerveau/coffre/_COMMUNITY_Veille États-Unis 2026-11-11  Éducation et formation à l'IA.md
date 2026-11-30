@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[S&P 500]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Veille États-Unis 2026-11-11  Éducation et formation à l'IA]] - document - veilles/veille-ia-us-2026-11-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

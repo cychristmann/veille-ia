@@ -19,5 +19,6 @@ tags:
 - [[Emmanuel Macron]] - `references` [INFERRED]
 - [[European Union]] - `references` [INFERRED]
 - [[Journaldunet]] - `references` [EXTRACTED]
+- [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/AI_Act

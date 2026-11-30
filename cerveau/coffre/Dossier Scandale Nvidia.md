@@ -17,6 +17,6 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[Le départ soudain de Jensen Huang redessine le financement des start-up IA]] - `cites` [EXTRACTED]
 - [[Les investisseurs craignent que le secteur de l'IA ne perde les largesses de Nvidia après le départ de Huang]] - `cites` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Jensen_Huang

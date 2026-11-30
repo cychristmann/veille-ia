@@ -14,6 +14,6 @@ tags:
 - [[Apple]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Apple

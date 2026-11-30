@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Qwen
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[AWS Lambda]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Cursor Claude Code Extension Incident]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[FireworksAI Hack]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Google Chubby]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[OpenCode]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Qwen]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Thinking Machines Lab]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Uber's Secure AI Framework]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Unsloth Desktop]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - document - veilles/veille-ia-dev-2026-11-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +25,19 @@ members: 6
 TABLE source_file, type FROM #community/Qwen
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Dossier  Alliance européenne pour une IA souveraine_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27  Finance et économie]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+
+## Top bridge nodes
+- [[Qwen]] - degree 11, connects to 7 communities
+- [[OpenCode]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - degree 5, connects to 1 community

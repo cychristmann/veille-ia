@@ -15,6 +15,6 @@ tags:
 - [[Giuliano da Empoli]] - `references` [EXTRACTED]
 - [[Guillaume Coqueret]] - `references` [EXTRACTED]
 - [[Jensen Huang]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Jensen_Huang

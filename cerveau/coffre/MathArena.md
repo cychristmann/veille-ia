@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Gemini 4 Carbon"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini_4_Carbon
+  - community/DeepMind
 ---
 
 # MathArena
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini 4 Carbon]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Carbon
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

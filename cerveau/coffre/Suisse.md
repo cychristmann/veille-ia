@@ -1,13 +1,16 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
+  - community/IBM
 ---
 
 # Suisse
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
+## Connections
+- [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/IBM

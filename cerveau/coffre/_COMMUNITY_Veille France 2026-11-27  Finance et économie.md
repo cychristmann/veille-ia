@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[AI Market Trends]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[Apollo Go (萝卜快跑)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Baidu]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[ChangXin Memory Technologies (长鑫科技)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[MEOMURU]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
-- [[Suno]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
-- [[University of Science and Technology of China (中国科大)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - document - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[AMI Labs]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[JEPA Architecture]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[MoEngage Merlin AI]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Model Context Protocol (MCP)]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Veille Outils & code 2026-11-27 (T5)]] - document - veilles/veille-ia-dev-2026-11-27-t5.md
+- [[Veille Outils & code 2026-11-28]] - document - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Veille Outils & code 2026-11-30  Autres articles]] - document - veilles/veille-ia-dev-2026-11-30-t6.md
+- [[datasette-mcp]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_Meta_1]]
-- 2 edges to [[_COMMUNITY_AI Act_2]]
-- 1 edge to [[_COMMUNITY_ABB]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28]]
-- 1 edge to [[_COMMUNITY_Libertify_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - degree 7, connects to 3 communities
-- [[AI Market Trends]] - degree 6, connects to 3 communities
-- [[Suno]] - degree 5, connects to 2 communities
-- [[Baidu]] - degree 5, connects to 2 communities
+- [[Model Context Protocol (MCP)]] - degree 10, connects to 5 communities
+- [[Veille Outils & code 2026-11-28]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-27 (T5)]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-30  Autres articles]] - degree 2, connects to 1 community

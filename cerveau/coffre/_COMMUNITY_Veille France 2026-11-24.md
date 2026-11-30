@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille France 2026-11-24
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-21  Plateformes et intégrations IA]] - document - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Cloudflare]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Cloudflare Search for Agents]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

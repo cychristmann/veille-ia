@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t6.md"
 type: "document"
-community: "California Lawsuit"
+community: "Veille Chine 2026-11-18 : Infrastructure et matériel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/California_Lawsuit
+  - community/Veille_Chine_2026-11-18__Infrastructure_et_matériel
 ---
 
 # Veille États-Unis 2026-11-22 : Autres articles
@@ -21,4 +21,4 @@ tags:
 - [[Samsung and SK Hynix AI memory market performance]] - `references` [EXTRACTED]
 - [[Tom Lee AI market outlook]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/California_Lawsuit
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Infrastructure_et_matériel

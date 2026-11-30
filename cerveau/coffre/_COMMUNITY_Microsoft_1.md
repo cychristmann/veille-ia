@@ -1,52 +1,29 @@
 ---
 type: community
-members: 39
+members: 16
 ---
 
 # Microsoft
 
-**Members:** 39 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
-- [[ANSSI]] - concept - dossiers/2026-11-14-1.md
-- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
-- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
-- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
-- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
-- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[DGA]] - concept - dossiers/2026-11-15-3.md
-- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
-- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Liz Santoro]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
-- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Pierre Godard]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Rennes]] - concept - dossiers/2026-11-15-3.md
-- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[This Is Unreal (Spectacle)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
-- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
-- [[lemagit.fr]] - concept - dossiers/2026-11-14-1.md
+- [[Amazon Bedrock AgentCore]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[Antigravity]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
+- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
+- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
+- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - document - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Veille Outils & code 2026-11-15 (T4)]] - document - veilles/veille-ia-dev-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,11 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 2 edges to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-15]] - degree 18, connects to 4 communities
-- [[ICAID]] - degree 13, connects to 1 community
+- [[Amazon Bedrock AgentCore]] - degree 7, connects to 2 communities
+- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - degree 6, connects to 2 communities
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 1 community
+- [[Trainium]] - degree 2, connects to 1 community
+- [[Antigravity]] - degree 2, connects to 1 community

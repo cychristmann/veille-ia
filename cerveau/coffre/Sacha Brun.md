@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Microsoft"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Microsoft
+  - community/AI_Act
 ---
 
 # Sacha Brun
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Débats à Saint-Tropez]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Microsoft
+#graphify/concept #graphify/INFERRED #community/AI_Act

@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Meijie Hezi (Media Box)]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Xiaomi]] - `references` [EXTRACTED]
 

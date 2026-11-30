@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-1.md"
 type: "concept"
-community: "AI Act"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Microsoft
 ---
 
 # Jony Ive
@@ -14,4 +14,4 @@ tags:
 - [[Donut Speaker]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

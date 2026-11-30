@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "Nvidia"
+community: "NVIDIA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/NVIDIA
 ---
 
 # Tim Teter
 
 ## Connections
-- [[Nvidia]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Nvidia
+#graphify/code #graphify/EXTRACTED #community/NVIDIA

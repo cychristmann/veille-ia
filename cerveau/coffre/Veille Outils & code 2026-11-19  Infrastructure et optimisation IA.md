@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t3.md"
 type: "document"
-community: "AgentMon Live"
+community: "Qwen4-Max"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentMon_Live
+  - community/Qwen4-Max
 ---
 
 # Veille Outils & code 2026-11-19 : Infrastructure et optimisation IA
@@ -18,4 +18,4 @@ tags:
 - [[Gemini for Mac]] - `references` [EXTRACTED]
 - [[Liquid AI d1.2]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentMon_Live
+#graphify/document #graphify/EXTRACTED #community/Qwen4-Max

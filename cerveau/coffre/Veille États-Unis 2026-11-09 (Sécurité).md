@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t5.md"
 type: "document"
-community: "Nvidia"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/NVIDIA
 ---
 
 # Veille États-Unis 2026-11-09 (Sécurité)
 
 ## Connections
 - [[IRS]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nvidia
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

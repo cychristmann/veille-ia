@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t2.md"
 type: "concept"
-community: "Huawei"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Amazon
 ---
 
 # Rebellions
@@ -14,4 +14,4 @@ tags:
 - [[SK Hynix]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Amazon

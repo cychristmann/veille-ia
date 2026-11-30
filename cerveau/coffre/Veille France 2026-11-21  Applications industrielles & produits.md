@@ -15,7 +15,7 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Apple]] - `references` [EXTRACTED]
 - [[Architect Labs]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[OVHcloud]] - `references` [EXTRACTED]
 - [[Praxis Tech]] - `references` [EXTRACTED]
 

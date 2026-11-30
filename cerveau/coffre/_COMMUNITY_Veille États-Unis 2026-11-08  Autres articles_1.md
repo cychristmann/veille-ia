@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[The Verge]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
+- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-08__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 1 community

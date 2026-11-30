@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t3.md"
 type: "concept"
-community: "Veille France 2026-11-27 : Finance et économie"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-11-27__Finance_et_économie
+  - community/SpaceX
 ---
 
 # AI Market Trends
@@ -18,4 +18,4 @@ tags:
 - [[SpaceX]] - `conceptually_related_to` [INFERRED]
 - [[Suno]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-27__Finance_et_économie
+#graphify/concept #graphify/INFERRED #community/SpaceX

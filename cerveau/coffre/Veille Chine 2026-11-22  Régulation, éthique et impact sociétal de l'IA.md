@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-10 : Autres articles"
+community: "Veille France 2026-11-16 : Régulation, sécurité et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-10__Autres_articles
+  - community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
 ---
 
 # Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Initiatives d'éducation et de recherche en IA]] - `references` [EXTRACTED]
 - [[Risques de bulle et volatilité du marché de l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance

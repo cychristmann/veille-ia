@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-18-t5.md"
+source_file: "dossiers/2026-11-30-1.md"
 type: "concept"
-community: "Google"
+community: "Dossier : Intensification des cyberattaques alimentées par l'IA"
 tags:
   - graphify/concept
-  - graphify/INFERRED
-  - community/Google
+  - graphify/EXTRACTED
+  - community/Dossier__Intensification_des_cyberattaques_alimentées_par_lIA
 ---
 
 # Threat Intelligence Group
 
 ## Connections
 - [[Google]] - `references` [INFERRED]
+- [[exploit_agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Intensification_des_cyberattaques_alimentées_par_lIA

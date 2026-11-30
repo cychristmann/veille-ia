@@ -15,7 +15,7 @@ members: 13
 - [[GLM-5.4]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
 - [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
 - [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
-- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t2.md
 - [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
 - [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
 - [[datasette-llm]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
@@ -30,14 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Carbon]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 6 communities
+- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 7 communities
 - [[datasette-llm]] - degree 3, connects to 1 community

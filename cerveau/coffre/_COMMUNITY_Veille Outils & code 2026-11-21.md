@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
-- [[Artificial Intelligence]] - concept - feuilletons/f-0021.md
-- [[Autorités chinoises]] - concept - dossiers/2026-11-14-2.md
-- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
-- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Comité de l'usage de l'intelligence artificielle (Santé)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
-- [[Federal Reserve]] - concept - dossiers/2026-11-14-2.md
-- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
-- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
-- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
-- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
-- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Veille France 2026-11-23  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
+- [[AWS Emulator]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[AWS Quick]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Agent Toolkit for AWS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Agorapulse]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Archie]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[ClawDOS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Eclipse]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Gemini Computer Use]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Mastra]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Meta Ads]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Nemotron-Labs-Sigma]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +34,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
+- 2 edges to [[_COMMUNITY_Microsoft_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-25_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Applications sectorielles_1]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
 
 ## Top bridge nodes
-- [[Federal Reserve]] - degree 6, connects to 1 community
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 8 communities
+- [[AWS Emulator]] - degree 8, connects to 4 communities
+- [[Archie]] - degree 3, connects to 1 community
+- [[AWS Quick]] - degree 3, connects to 1 community
+- [[Meta TLX]] - degree 2, connects to 1 community

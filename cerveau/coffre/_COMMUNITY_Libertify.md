@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Libertify
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AI Gigafactory Northern]] - concept - dossiers/2026-11-19-3.md
-- [[Blade]] - concept - dossiers/2026-11-19-3.md
-- [[EUSP]] - concept - feuilletons/f-0034.md
-- [[EuroHPC JU]] - concept - dossiers/2026-11-19-3.md
-- [[Feuilleton Alliance européenne pour le développement d'une IA souveraine de bout en bout]] - document - feuilletons/f-0034.md
-- [[OVHai LLM]] - concept - dossiers/2026-11-19-3.md
-- [[OVHcloud]] - concept - feuilletons/f-0034.md
-- [[Olala]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Olala mini]] - concept - veilles/veille-ia-fr-2026-11-19-t3.md
-- [[Qwant]] - concept - feuilletons/f-0034.md
-- [[Shadow]] - concept - feuilletons/f-0034.md
-- [[Staan]] - concept - dossiers/2026-11-19-3.md
-- [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-19-t3.md
+- [[Apple HomeView]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
+- [[Elior]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Libertify]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[MEOMURU]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
+- [[Motherbrain]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Nicalis]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Suno]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
+- [[The Binding of Isaac]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Ubisoft]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Vallourec]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Veille Chine 2026-11-15  Autres articles]] - document - veilles/veille-ia-cn-2026-11-15-t7.md
+- [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Worldline]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Xiaopeng G9]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]]
+- 2 edges to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[OVHcloud]] - degree 8, connects to 2 communities
-- [[Olala mini]] - degree 2, connects to 1 community
+- [[Ubisoft]] - degree 5, connects to 2 communities
+- [[Suno]] - degree 5, connects to 1 community
+- [[Libertify]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-15  Autres articles]] - degree 4, connects to 1 community

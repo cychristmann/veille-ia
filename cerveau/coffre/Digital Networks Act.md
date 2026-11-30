@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "Veille France 2026-11-20 : Régulation, souveraineté et enjeux géopolitiques"
+community: "Le Monde Pixels"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20__Régulation_souveraineté_et_enjeux_géopolitiques
+  - community/Le_Monde_Pixels
 ---
 
 # Digital Networks Act
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cisco]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-20__Régulation_souveraineté_et_enjeux_géopolitiques
+#graphify/code #graphify/EXTRACTED #community/Le_Monde_Pixels

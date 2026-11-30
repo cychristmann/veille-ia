@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
-- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
-- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[The Verge]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +20,9 @@ members: 3
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-08__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 1 community

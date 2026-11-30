@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t3.md"
 type: "document"
-community: "Agents IA"
+community: "Veille France 2026-11-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agents_IA
+  - community/Veille_France_2026-11-13
 ---
 
 # Veille France 2026-11-13
@@ -16,11 +16,11 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[Mission Capgemini sur les risques cyber de l'IA]] - `references` [EXTRACTED]
 - [[Modèle économique IA d'Apple]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Politiques IA aux États-Unis]] - `references` [EXTRACTED]
 - [[Régulation IA en Australie]] - `references` [EXTRACTED]
 - [[Sommet inédit de l'UE sur l'IA]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[xFusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agents_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-13

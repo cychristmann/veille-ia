@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # AI Agents
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Agents]] - concept - veilles/veille-ia-us-2026-11-12-t2.md
-- [[Agent Substrate]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Formal Verification]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[TensorLean]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Veille Outils & code 2026-11-22 (t5)]] - document - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
-- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
-- [[gVisor]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets_1]]
-- 1 edge to [[_COMMUNITY_ANSM]]
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
 
 ## Top bridge nodes
-- [[AI Agents]] - degree 8, connects to 3 communities
-- [[Agent Substrate]] - degree 3, connects to 1 community
-- [[gVisor]] - degree 3, connects to 1 community
-- [[TensorLean]] - degree 2, connects to 1 community
+- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community

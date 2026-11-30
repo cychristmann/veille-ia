@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[Dossier Scandale Nvidia]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

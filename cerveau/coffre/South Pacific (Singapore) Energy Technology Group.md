@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t3.md"
 type: "concept"
-community: "Canva MCP"
+community: "Muru"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Canva_MCP
+  - community/Muru
 ---
 
 # South Pacific (Singapore) Energy Technology Group
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Arvica Cloud]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Canva_MCP
+#graphify/concept #graphify/EXTRACTED #community/Muru

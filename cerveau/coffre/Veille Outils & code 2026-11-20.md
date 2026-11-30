@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-20-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-20-t2.md"
 type: "document"
-community: "AgentMon Live"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentMon_Live
+  - community/Veille_France_2026-11-25
 ---
 
 # Veille Outils & code 2026-11-20
@@ -23,4 +23,4 @@ tags:
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentMon_Live
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25

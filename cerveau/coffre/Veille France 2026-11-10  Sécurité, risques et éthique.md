@@ -13,6 +13,6 @@ tags:
 ## Connections
 - [[Apple]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mistral_AI

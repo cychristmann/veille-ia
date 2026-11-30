@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[Jensen Huang]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Jensen_Huang

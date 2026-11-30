@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

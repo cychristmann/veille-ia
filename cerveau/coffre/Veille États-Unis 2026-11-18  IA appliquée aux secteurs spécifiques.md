@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t4.md"
 type: "document"
-community: "Veille France 2026-11-27 : Société, éthique et culture"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Société_éthique_et_culture
+  - community/Hypothèse_de_Riemann
 ---
 
 # Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques
@@ -17,4 +17,4 @@ tags:
 - [[Fabrex]] - `references` [EXTRACTED]
 - [[VMFS USA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-27__Société_éthique_et_culture
+#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann

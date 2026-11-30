@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t7.md"
 type: "document"
-community: "AI Governance"
+community: "Veille États-Unis 2026-11-08 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Veille_États-Unis_2026-11-08__Autres_articles
 ---
 
 # 中国报道：AI浪潮之下，APEC拓展亚太合作新边界
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-18  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-18-t6.md"
+source_file: "veilles/veille-ia-fr-2026-11-17-t2.md"
 type: "concept"
-community: "AI Act"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Microsoft
 ---
 
 # LVMH
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

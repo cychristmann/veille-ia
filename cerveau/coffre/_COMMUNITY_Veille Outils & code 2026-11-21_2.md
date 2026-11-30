@@ -1,24 +1,19 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Brief IA]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Investing.com France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Les Echos]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Act_2]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 1 community
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 7 communities

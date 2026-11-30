@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille Chine 2026-11-12
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Oku Dating Platform]] - concept - veilles/veille-ia-dev-2026-11-16-t6.md
-- [[Veille Outils & code 2026-11-16  Autres articles]] - document - veilles/veille-ia-dev-2026-11-16-t6.md
+- [[Veille Chine 2026-11-12]] - document - veilles/veille-ia-cn-2026-11-12-t8.md
 
 ## Live Query (requires Dataview plugin)
 

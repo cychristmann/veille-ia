@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Blue J"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Blue_J
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # CSIRT européens
 
-#graphify/concept #graphify/EXTRACTED #community/Blue_J
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

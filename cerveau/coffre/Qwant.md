@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0034.md"
 type: "concept"
-community: "Libertify"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/AI_Act
 ---
 
 # Qwant
@@ -18,4 +18,4 @@ tags:
 - [[Staan]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Libertify
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

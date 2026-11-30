@@ -1,16 +1,16 @@
 ---
 source_file: "dossiers/2026-11-15-1.md"
 type: "concept"
-community: "Nvidia"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Nvidia
+  - community/NVIDIA
 ---
 
 # MetaX
 
 ## Connections
-- [[Nvidia]] - `references` [INFERRED]
+- [[NVIDIA]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Nvidia
+#graphify/concept #graphify/INFERRED #community/NVIDIA

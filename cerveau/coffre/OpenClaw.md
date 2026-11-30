@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "Wuhan University of Science and Technology"
+community: "Veille États-Unis 2026-11-26 : Éthique et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
 ---
 
 # OpenClaw
 
-#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société

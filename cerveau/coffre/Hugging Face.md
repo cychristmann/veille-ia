@@ -16,7 +16,7 @@ tags:
 - [[Inkling 2 Mini]] - `references` [EXTRACTED]
 - [[Irene Solaiman]] - `references` [EXTRACTED]
 - [[July 2026 AI Incident]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenRouter]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "code"
-community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+  - community/Veille_France_2026-11-25
 ---
 
 # Intel
@@ -19,4 +19,4 @@ tags:
 - [[Xe3P (Crescent Island)]] - `references` [EXTRACTED]
 - [[Xeon 6+ (Clearwater Forest)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-25

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Joyoung]] - concept - veilles/veille-ia-cn-2026-11-27-t6.md
-- [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - document - veilles/veille-ia-cn-2026-11-27-t6.md
+- [[Enterprise RAG Systems]] - concept - veilles/veille-ia-dev-2026-11-16-t5.md
+- [[Veille Outils & code 2026-11-16  Recherche, méthodologies et analyses d’agents IA]] - document - veilles/veille-ia-dev-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 

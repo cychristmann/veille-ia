@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0034.md"
 type: "concept"
-community: "Libertify"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/AI_Act
 ---
 
 # OVHcloud
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Applications industrielles & produits]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Libertify
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

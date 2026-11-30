@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Verda
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Beijing University of Posts and Telecommunications]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - document - feuilletons/f-0038.md
+- [[Puces photoniques]] - concept - feuilletons/f-0038.md
 
 ## Live Query (requires Dataview plugin)
 

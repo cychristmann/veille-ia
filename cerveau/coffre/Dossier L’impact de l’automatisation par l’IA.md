@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "document"
-community: "Veille Chine 2026-11-24 : Applications sectorielles"
+community: "Dossier : Alliance européenne pour une IA souveraine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-24__Applications_sectorielles
+  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 ---
 
 # Dossier: L’impact de l’automatisation par l’IA
@@ -17,4 +17,4 @@ tags:
 - [[journaldunet.com]] - `references` [EXTRACTED]
 - [[latribune.fr]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Applications_sectorielles
+#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine

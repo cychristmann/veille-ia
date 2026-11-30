@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Project Starmind"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Project_Starmind
+  - community/SpaceX
 ---
 
 # Viasat
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Project Starmind]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Project_Starmind
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

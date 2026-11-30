@@ -1,13 +1,16 @@
 ---
 source_file: "feuilletons/f-0023.md"
 type: "document"
-community: "Feuilleton: Centre international d’IA militaire français ouvert à Rennes"
+community: "Deletion Tuning"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Centre_international_dIA_militaire_français_ouvert_à_Rennes
+  - community/Deletion_Tuning
 ---
 
 # Feuilleton: Centre international d’IA militaire français ouvert à Rennes
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Centre_international_dIA_militaire_français_ouvert_à_Rennes
+## Connections
+- [[Centre international d’IA militaire (Rennes)]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Deletion_Tuning

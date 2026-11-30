@@ -1,24 +1,19 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # Elon Musk
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[ByteDance]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Kimi]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
-- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Elon Musk]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Grok (xAI)]] - concept - veilles/veille-ia-cn-2026-11-11-t5.md
+- [[Grok 4.8]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Pingtouge (T-Head)]] - concept - veilles/veille-ia-cn-2026-11-11-t5.md
+- [[Veille Chine 2026-11-11]] - document - veilles/veille-ia-cn-2026-11-11-t5.md
+- [[xAI]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +23,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Epochal]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
+- 1 edge to [[_COMMUNITY_Dario Amodei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
 
 ## Top bridge nodes
-- [[Doubao]] - degree 5, connects to 1 community
-- [[Deepal L07]] - degree 2, connects to 1 community
-- [[JD.com]] - degree 2, connects to 1 community
+- [[Elon Musk]] - degree 11, connects to 8 communities
+- [[xAI]] - degree 5, connects to 2 communities

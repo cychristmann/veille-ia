@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t5.md"
 type: "concept"
-community: "AI Act"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/JPMorgan
 ---
 
 # ETH Zurich
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

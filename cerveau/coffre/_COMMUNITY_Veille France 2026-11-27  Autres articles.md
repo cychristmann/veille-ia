@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Veille France 2026-11-27 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - document - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Veille Chine 2026-11-28  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[中国新闻网]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[华尔街见闻]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[证券之星]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +21,11 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-11-27__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - degree 5, connects to 1 community
+- [[IT之家]] - degree 2, connects to 1 community

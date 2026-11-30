@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "document"
-community: "Veille France 2026-11-24"
+community: "Veille Outils & code 2026-11-21 : Plateformes et intégrations IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA
 ---
 
 # Veille Outils & code 2026-11-21 : Plateformes et intégrations IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA

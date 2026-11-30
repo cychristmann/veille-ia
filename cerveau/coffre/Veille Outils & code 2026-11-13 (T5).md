@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
 type: "document"
-community: "China"
+community: "Veille Chine 2026-11-15 : Éthique, société et relations homme‑machine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/China
+  - community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine
 ---
 
 # Veille Outils & code 2026-11-13 (T5)
@@ -17,4 +17,4 @@ tags:
 - [[LiquidCodec]] - `references` [EXTRACTED]
 - [[llm-gemini]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/China
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine

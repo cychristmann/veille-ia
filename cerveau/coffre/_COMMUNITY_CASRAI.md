@@ -8,11 +8,11 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[CASRAI]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[CASRAI]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
+- [[Cellular AI Models]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
 - [[China Securities Regulatory Commission]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
 - [[EDPB]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
 - [[San Joaquin County]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
-- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - document - veilles/veille-ia-us-2026-11-18-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -24,13 +24,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]]
 
 ## Top bridge nodes
-- [[CASRAI]] - degree 5, connects to 2 communities
+- [[CASRAI]] - degree 6, connects to 3 communities
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - degree 5, connects to 2 communities
-- [[SoftBank]] - degree 3, connects to 2 communities

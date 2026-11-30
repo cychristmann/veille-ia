@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-19-t2.md"
+source_file: "feuilletons/f-0001.md"
 type: "concept"
 community: "Alibaba"
 tags:
@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
 - [[Feuilleton Alibaba Qwen4-Max]] - `references` [EXTRACTED]
-- [[Nvidia]] - `shares_data_with` [INFERRED]
+- [[NVIDIA]] - `shares_data_with` [INFERRED]
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Qwen4-Max]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]

@@ -1,16 +1,16 @@
 ---
 source_file: "dossiers/2026-11-29-3.md"
 type: "concept"
-community: "Nvidia"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Nvidia
+  - community/NVIDIA
 ---
 
 # Lawrence Wong
 
 ## Connections
-- [[Nvidia]] - `references` [INFERRED]
+- [[NVIDIA]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Nvidia
+#graphify/concept #graphify/INFERRED #community/NVIDIA

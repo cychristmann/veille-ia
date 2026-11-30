@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0018.md"
 type: "concept"
-community: "Nvidia"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/NVIDIA
 ---
 
 # Wall Street
 
 ## Connections
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nvidia
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

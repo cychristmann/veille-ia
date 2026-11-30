@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-11 : Éducation et formation à l'IA
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
-- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

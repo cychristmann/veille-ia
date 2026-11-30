@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t4.md"
 type: "concept"
-community: "AI Governance"
+community: "Project Starmind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Project_Starmind
 ---
 
 # Académie de Versailles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Souveraineté cognitive]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Project_Starmind

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Edelbyte"
+community: "Verda"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/Verda
 ---
 
 # LocalAI
 
-#graphify/code #graphify/EXTRACTED #community/Edelbyte
+#graphify/code #graphify/EXTRACTED #community/Verda

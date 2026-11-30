@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
-type: "concept"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
 community: "Meta"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Meta
 ---
@@ -29,6 +29,7 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-11-30  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - `references` [EXTRACTED]
@@ -40,4 +41,4 @@ tags:
 - [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/code #graphify/EXTRACTED #community/Meta

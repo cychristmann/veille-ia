@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t3.md"
 type: "code"
-community: "AI Act"
+community: "Dario Amodei"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Dario_Amodei
 ---
 
 # Appel de Paris
@@ -16,4 +16,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Act
+#graphify/code #graphify/EXTRACTED #community/Dario_Amodei

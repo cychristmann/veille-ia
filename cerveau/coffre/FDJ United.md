@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Environnement, énergie et applications physiques"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Environnement_énergie_et_applications_physiques
+  - community/Veille_France_2026-11-18
 ---
 
 # FDJ United
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Environnement_énergie_et_applications_physiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18

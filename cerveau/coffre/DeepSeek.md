@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-16-2.md"
+source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
 type: "concept"
 community: "DeepSeek"
 tags:
@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Département de la Sécurité intérieure (USA)]] - `references` [EXTRACTED]
-- [[Nvidia]] - `conceptually_related_to` [INFERRED]
+- [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[Open Weights Models]] - `conceptually_related_to` [INFERRED]
 - [[R1 Model]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-21  Infrastructure et matériel IA]] - `references` [EXTRACTED]

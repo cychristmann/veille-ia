@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Veille États-Unis 2026-11-13 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Central South University]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Veille Chine 2026-11-19  Recherche et Éthique]] - document - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Veille France 2026-11-22  Recherche et santé]] - document - veilles/veille-ia-fr-2026-11-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 

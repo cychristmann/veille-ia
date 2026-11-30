@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t1.md"
 type: "document"
-community: "Jensen Huang"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/NVIDIA
 ---
 
 # Veille France 2026-11-24 : Marché et investissements IA
@@ -15,7 +15,7 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Carmignac]] - `references` [EXTRACTED]
 - [[Hewlett-Packard Enterprise]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[PulseLife]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

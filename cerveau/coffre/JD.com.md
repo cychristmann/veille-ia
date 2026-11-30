@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
 type: "concept"
-community: "Elon Musk"
+community: "Veille États-Unis 2026-11-28"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_États-Unis_2026-11-28
 ---
 
 # JD.com
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28

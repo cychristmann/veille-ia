@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "document"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Dossier : Vers un cadre mondial de sécurité de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[France]] - `references` [EXTRACTED]
 - [[Sommet spécial de Bridgetown]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

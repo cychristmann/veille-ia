@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/Veille_France_2026-11-20
 ---
 
 # Veille France 2026-11-20 : Applications sociétales et culturelles de l’IA
@@ -16,4 +16,4 @@ tags:
 - [[UTBM]] - `references` [EXTRACTED]
 - [[École supérieure d’art de Lorraine (Metz)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20

@@ -16,7 +16,6 @@ tags:
 - [[Apple AI Agent]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Feuilleton Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `references` [EXTRACTED]
-- [[Feuilleton OpenAI poursuit Apple pour vol de secrets et pressions]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]
 - [[HomeView 27.2.1]] - `references` [EXTRACTED]
 - [[Logic Pro]] - `references` [EXTRACTED]

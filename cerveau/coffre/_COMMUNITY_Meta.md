@@ -1,20 +1,27 @@
 ---
 type: community
-members: 7
+members: 14
 ---
 
 # Meta
 
-**Members:** 7 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Azure]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[CSIRT Europe]] - concept - feuilletons/f-0032.md
-- [[GitHub]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Maia 300]] - concept - dossiers/2026-11-27-2.md
-- [[Microsoft Agent Framework]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[PyPI]] - concept - feuilletons/f-0032.md
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - document - veilles/veille-ia-dev-2026-11-18-t3.md
+- [[Alexandr Wang]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
+- [[Conductor]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[Indiana University]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
+- [[Meta]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[Muse]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Muse AI Agent]] - concept - veilles/veille-ia-us-2026-11-09-t3.md
+- [[Muse AI assistant]] - concept - veilles/veille-ia-us-2026-11-08-t4.md
+- [[Muse Agent]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
+- [[Muse Charm]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Muse Ember]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[Veille Chine 2026-11-30  Autres articles]] - document - veilles/veille-ia-cn-2026-11-30-t7.md
+- [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - document - veilles/veille-ia-fr-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-09  Nouveaux modèles et avancées technologiques]] - document - veilles/veille-ia-us-2026-11-09-t3.md
+- [[WPS Comate]] - concept - veilles/veille-ia-cn-2026-11-30-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,17 +31,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Impact on Finance and Markets_1]]
+- 3 edges to [[_COMMUNITY_David Tepper]]
+- 2 edges to [[_COMMUNITY_Apple]]
+- 2 edges to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_Microsoft Outlook Outage]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
 - 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
-- 1 edge to [[_COMMUNITY_AgentMon Live_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
+- 1 edge to [[_COMMUNITY_AMD_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[Microsoft Agent Framework]] - degree 8, connects to 3 communities
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - degree 4, connects to 3 communities
-- [[GitHub]] - degree 3, connects to 2 communities
-- [[Azure]] - degree 3, connects to 1 community
+- [[Meta]] - degree 29, connects to 12 communities
+- [[Muse]] - degree 7, connects to 4 communities

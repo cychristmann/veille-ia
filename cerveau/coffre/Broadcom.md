@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t6.md"
 type: "concept"
-community: "Veille Chine 2026-11-13 : Applications et services IA"
+community: "David Tepper"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Applications_et_services_IA
+  - community/David_Tepper
 ---
 
 # Broadcom
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-11-11  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Applications_et_services_IA
+#graphify/concept #graphify/EXTRACTED #community/David_Tepper

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-19-t5.md"
+source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "Claude Code"
+community: "Veille Chine 2026-11-24 : Applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_Chine_2026-11-24__Applications_sectorielles
 ---
 
 # Codex
@@ -22,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Applications_sectorielles

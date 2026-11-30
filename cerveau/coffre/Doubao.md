@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-23-t6.md"
+source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Elon Musk"
+community: "Doubao"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Doubao
 ---
 
 # Doubao
@@ -13,8 +13,11 @@ tags:
 ## Connections
 - [[DeepSeek]] - `references` [EXTRACTED]
 - [[Deepal L07]] - `references` [EXTRACTED]
+- [[Jianying (剪映)]] - `references` [EXTRACTED]
+- [[Jimeng (即梦)]] - `references` [EXTRACTED]
 - [[Kimi]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Doubao

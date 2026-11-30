@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t1.md"
 type: "document"
-community: "Alibaba"
+community: "David Tepper"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/David_Tepper
 ---
 
 # Veille Chine 2026-11-29: Agents et plateformes IA
@@ -14,4 +14,4 @@ tags:
 - [[Chatterfly]] - `references` [EXTRACTED]
 - [[teamai-cli]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/David_Tepper

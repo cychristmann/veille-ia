@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-14"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Veille Outils & code 2026-11-29
@@ -35,4 +35,4 @@ tags:
 - [[datasette-charts]] - `references` [EXTRACTED]
 - [[datasette-charts-pie]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

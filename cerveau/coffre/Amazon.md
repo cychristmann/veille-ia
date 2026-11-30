@@ -11,6 +11,7 @@ tags:
 # Amazon
 
 ## Connections
+- [[AWS]] - `references` [EXTRACTED]
 - [[Amazon Employees for Climate Justice]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[Comité d'experts français]] - `references` [EXTRACTED]
@@ -19,13 +20,17 @@ tags:
 - [[Feuilleton Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay]] - `references` [EXTRACTED]
 - [[Globalstar]] - `references` [EXTRACTED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
+- [[Inferentia]] - `references` [EXTRACTED]
 - [[MGM]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[Project Starmind]] - `references` [EXTRACTED]
+- [[Trainium]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 

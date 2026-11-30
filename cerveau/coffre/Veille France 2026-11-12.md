@@ -21,8 +21,8 @@ tags:
 - [[Local LLM Server]] - `references` [EXTRACTED]
 - [[MEL Conference]] - `references` [EXTRACTED]
 - [[NAS AI Server]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Naver]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
 - [[Omnii Defense]] - `references` [EXTRACTED]
 - [[United Airlines]] - `references` [EXTRACTED]
 

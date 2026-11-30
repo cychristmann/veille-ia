@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t3.md"
 type: "concept"
-community: "Veille France 2026-11-12 : Marchés financiers et investissements IA"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12__Marchés_financiers_et_investissements_IA
+  - community/Google
 ---
 
 # Cognition
@@ -14,4 +14,4 @@ tags:
 - [[Devin]] - `references` [EXTRACTED]
 - [[SWE-2.1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12__Marchés_financiers_et_investissements_IA
+#graphify/concept #graphify/EXTRACTED #community/Google

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "FDJ United"
+community: "Education Week AI Coverage"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FDJ_United
+  - community/Education_Week_AI_Coverage
 ---
 
 # RDMA over USB4
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Windows 11]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FDJ_United
+#graphify/concept #graphify/EXTRACTED #community/Education_Week_AI_Coverage

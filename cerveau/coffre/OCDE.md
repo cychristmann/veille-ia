@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-24 : Applications sectorielles"
+community: "Dossier : Alliance européenne pour une IA souveraine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-24__Applications_sectorielles
+  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 ---
 
 # OCDE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier L’impact de l’automatisation par l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine

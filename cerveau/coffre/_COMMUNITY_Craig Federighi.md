@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Craig Federighi
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[MAGI-2]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - document - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[gBench]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

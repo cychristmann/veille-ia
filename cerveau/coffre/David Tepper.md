@@ -15,7 +15,7 @@ tags:
 - [[Alphabet]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
 - [[Micron]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/David_Tepper

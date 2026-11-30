@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille France 2026-11-19 : Autres articles
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Community Impact]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Daily Herald]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Federal News Network]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Inside Global Tech]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[News 5 Cleveland WEWS]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-09-t1.md
+- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 

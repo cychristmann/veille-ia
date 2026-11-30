@@ -14,7 +14,7 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[IBM]] - `references` [EXTRACTED]
 - [[Jensen Huang]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Vincent Courboulay]] - `references` [EXTRACTED]
 - [[datasette-llm]] - `references` [EXTRACTED]
 

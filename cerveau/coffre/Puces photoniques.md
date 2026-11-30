@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "concept"
-community: "Retail VR"
+community: "Verda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Retail_VR
+  - community/Verda
 ---
 
 # Puces photoniques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Retail_VR
+#graphify/concept #graphify/EXTRACTED #community/Verda

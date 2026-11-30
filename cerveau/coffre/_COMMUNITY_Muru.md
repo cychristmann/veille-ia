@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Muru
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

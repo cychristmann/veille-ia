@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t3.md"
 type: "document"
-community: "Qwen"
+community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
@@ -17,4 +17,4 @@ tags:
 - [[程子芮：AI推动金融科技从数字化到数智化]] - `references` [EXTRACTED]
 - [[香港人工智能与生命科学伦理研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias

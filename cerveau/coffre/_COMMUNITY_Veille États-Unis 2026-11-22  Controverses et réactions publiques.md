@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-22 : Controverses et réactions publiques
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Fullmetal Alchemist Director AI Critique]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
-- [[Nicalis removes AI music from The Binding of Isaac]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
-- [[Veille États-Unis 2026-11-22  Controverses et réactions publiques]] - document - veilles/veille-ia-us-2026-11-22-t5.md
+- [[AI麦可 (AI Maike)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
+- [[Veille Chine 2026-11-16  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-16-t3.md
+- [[豆包工作 (Doubao Work)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
+- [[豆包工作台 (Doubao Workbench)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

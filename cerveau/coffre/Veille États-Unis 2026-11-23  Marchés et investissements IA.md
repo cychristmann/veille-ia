@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "document"
-community: "OpenRouter"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenRouter
+  - community/JPMorgan
 ---
 
 # Veille États-Unis 2026-11-23 : Marchés et investissements IA
@@ -16,7 +16,7 @@ tags:
 - [[JPMorgan]] - `references` [EXTRACTED]
 - [[Japan Exchange Group]] - `references` [EXTRACTED]
 - [[Kospi]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq 100]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenRouter
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

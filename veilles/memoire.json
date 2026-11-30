@@ -1,6 +1,359 @@
 {
-  "maj": "2026-11-29",
+  "maj": "2026-11-30",
   "feuilletons": [
+    {
+      "id": "f-0057",
+      "titre": "IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D",
+      "resume": "Une avancée en IA médicale offre la capacité de diagnostiquer des risques de maladie via l'analyse 3D de la morphologie corporelle, ouvrant de nouvelles perspectives cliniques.",
+      "statut": "actif",
+      "debut": "2026-11-30",
+      "derniere_activite": "2026-11-30",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-30",
+          "texte": "Un nouveau modèle d'IA permet de prédire des biomarqueurs de TDM et le risque de maladie à partir de scans corporels en 3D.",
+          "articles": [
+            {
+              "titre": "Un modèle d’IA prédit des biomarqueurs de TDM et le risque de maladie à partir de la morphologie corporelle en 3D",
+              "source": "Unite.AI",
+              "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdUZ1RHZCMlgwZ0dnc1dpTk1wSzN1UFFxaXdpU2pxUl83cVl5MFVtS2dYU0RudjZQaHZST1FMNkRyQW5BSXlTSjJGVDBhNWZFTFVManEtMDZBRGpZWGVHcFZPTmVsRWQ3ZnNJTTk1ZDZNNW5JdFpLTkpPYUNTZ3lHVnNabHN1UV9rb09sUVdHdzJpWU9ONEk4?oc=5",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0056",
+      "titre": "Anthropic prépare un centre de données IA en Corée du Sud",
+      "resume": "Le géant de l'IA Anthropic étend son infrastructure en Asie avec un futur centre de données majeur en Corée du Sud, renforçant sa capacité de calcul.",
+      "statut": "actif",
+      "debut": "2026-11-30",
+      "derniere_activite": "2026-11-30",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-30",
+          "texte": "Anthropic serait proche de finaliser un accord pour établir le plus grand centre de données IA d'Asie en Corée du Sud.",
+          "articles": [
+            {
+              "titre": "Anthropic proche d'un accord pour ancrer le plus grand centre de données IA d'Asie en Corée",
+              "source": "Dealroom",
+              "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVNYTG1hUk5sSGxmeWQwc1B3NTRpNVJsbmVDMWpIaFZXWFB3YVctN1FXbTk0QWNZeXdYeDJUNmkyb2FxYk9lV19DSG5mM0wtR1NJMDJfVWtLTE5ZblhQb3V2TXJZdUdWbWt1T25HVmhYWTZxRXlkOThsc0dsUWNpS24zT0owMVpfRkxGc0RvVnFDd0d1QzJabWgwZzA4S1dnNVpJdVl3?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0055",
+      "titre": "Amazon lance ses propres puces IA pour concurrencer Nvidia",
+      "resume": "Amazon mise sur ses puces IA, notamment le Trainium, pour challenger Nvidia, suscitant une rivalité accrue dans le secteur des accélérateurs.",
+      "statut": "actif",
+      "debut": "2026-11-30",
+      "derniere_activite": "2026-11-30",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-30",
+          "texte": "Amazon dévoile une stratégie de puces IA, visant à réduire la domination de Nvidia sur le marché des accélérateurs.",
+          "articles": [
+            {
+              "titre": "Amazon pousse ses puces IA, et la rente de Nvidia commence à trembler",
+              "source": "Servicesmobiles.fr",
+              "lien": "https://www.servicesmobiles.fr/amazon-pousse-ses-puces-ia-et-la-rente-de-nvidia-commence-a-trembler-116589",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Amazon veut défier l'empire des puces IA de Nvidia avec Trainium, mais un gros problème subsiste : les développeurs...",
+              "source": "Benzinga",
+              "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcy1JMDh5eDRLQk9IcEp6ZVYxd3FqdjhhTDRNaEpBaXB4UXFfNEIyZjRSeENrelBLXzJaZXRlMHl1ZE9ySEhtR194R2pmdjh3SDFLcGhqZk51N1A3ZkFJZEJQRmhGalp4ZHU0YkhNOUlsbkxndEZLQjhjcnZpZDJkYjhJVnNSZnhaQUE?oc=5",
+              "region": "us",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0044",
+      "titre": "ASML augmente sa capacité de production pour répondre à la demande IA",
+      "resume": "ASML poursuit l'expansion de sa capacité de production, soutenue par la demande croissante de puces IA et les incitations réglementaires.",
+      "statut": "actif",
+      "debut": "2026-11-24",
+      "derniere_activite": "2026-11-30",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-24",
+          "texte": "ASML Holding va augmenter considérablement ses capacités de production pour soutenir sa croissance à l’ère de l’IA.",
+          "articles": [
+            {
+              "titre": "ASML Holding va augmenter considérablement ses capacités de production pour soutenir sa croissance à l'ère de l'IA",
+              "source": "Investir Les Echos",
+              "lien": "https://investir.lesechos.fr/conseils-boursiers/conseils-actions/asml-holding-va-augmenter-considerablement-ses-capacites-de-production-pour-soutenir-sa-croissance-a-lere-de-lia-2264243",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "JPMorgan réitère sa note positive sur ASML, soulignant l'impact de la loi MATCH et la forte demande en puces IA.",
+          "articles": [
+            {
+              "titre": "JPMorgan réitère sa note sur l'action ASML à la lumière de l'impact de la loi MATCH et de la demande d'IA",
+              "source": "Investing.com",
+              "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1FibUY5MG5ETTlWdnlwOXVsMHBVT1N5Y1dZUjVfczF2LVgwRUx0X0tvb3ktamxHM1V4Z3Q0S3FEMV9xek02SFBpckd5ell2cUxkUzN4aDg2TU9veGd2bVpQUF9YWGVkdmctT2t4ZHZMRGpsMUEtVnpDNmNZclppdTY1Q3pLNU14cUxqVVpqU096SzFpdDJPY2h4WjJmTDgtWVBScUpVR3FnTTJ1R0dlcEh4dVhTVHhaX011VEVINXh1TkxoTmx4bVVB?oc=5",
+              "region": "us",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0030",
+      "titre": "Intensification des cyberattaques assistées par IA en Europe et Suisse",
+      "resume": "Les cyberattaques agentiques s’intensifient, ciblant des infrastructures critiques et le secteur bancaire, poussant à renforcer la sécurité IA.",
+      "statut": "actif",
+      "debut": "2026-11-18",
+      "derniere_activite": "2026-11-30",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-18",
+          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
+          "articles": [
+            {
+              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
+              "source": "Solutions-Numeriques",
+              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
+          "articles": [
+            {
+              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
+              "source": "franceinfo",
+              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
+          "articles": [
+            {
+              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
+          "articles": [
+            {
+              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
+          "articles": [
+            {
+              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
+              "source": "The Hacker News",
+              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "De nouveaux rapports confirment que des IA pirates ont percé deux infrastructures vitales en Suisse et menacent le chiffrement des banques.",
+          "articles": [
+            {
+              "titre": "\"Il faut se tenir prêt à ce que quelque chose surgisse brutalement\" : l'IA menace le chiffrement de nos banques, alertent des experts",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-faut-se-tenir-pret-a-ce-que-quelque-chose-surgisse-brutalement-l-ia-menace-le-chiffrement-de-nos-banques-alertent-des-experts-n268960.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0015",
+      "titre": "SpaceX déploie un million de satellites dédiés à l'IA en orbite",
+      "resume": "L’ambition de SpaceX d’offrir du calcul IA orbital se concrétise avec le lancement d’une constellation massive, renforçant son rôle d’infrastructure spatiale IA.",
+      "statut": "actif",
+      "debut": "2026-11-13",
+      "derniere_activite": "2026-11-30",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-13",
+          "texte": "SpaceX planifie 10 000 racks Nvidia en orbite et un vaste campus IA terrestre.",
+          "articles": [
+            {
+              "titre": "SpaceX planea 10.000 racks de Nvidia en órbita para IA con 5 GW",
+              "source": "Foro3D",
+              "lien": "https://foro3d.com/2026/noviembre/spacex-planea-10000-racks-de-nvidia-en-orbita-para-ia-con-5-gw.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "SpaceX d’Elon Musk prévoit plus de 74 milliards de dollars de campus de calcul IA au Texas et en Arizona",
+              "source": "The Times of India",
+              "lien": "https://news.google.com/rss/articles/CBMilANBVV95cUxPbjAxdG83WVI5OHZEcEhsQkJUWVRxRGlVWnhheTNhZ2xsWlFHOGYzXzZpaFh2NWNDbnBBVUI0aVk0S3d4eTVtQnlNUzFxMmsyaEdwRXZ6ODJlUldyNGFHdGlYWEVTanNJYlBXWllUTWp2ZmFPMUtFOF8zTEFtUk9GQ1FnZzlfLWhrekZhQVJKdlM0ZDJBTnZJSWJWUEI4amRDZ0pkaEl6b1FJUW9yc090ZmZWOGctd3JBU2FWb3lIc09LTTBkVGlRSklPcXZHak5Bd1FJVEVFeW5INktaMmRKNUVoV1c4TG5PQ2g4MWU2MzFYcHZyMmpPbUxwRjI4UWFNV3VQUDR0NjY3d296RG9QMk1sTDRsb1F6OExQUmxVLXZwcldvcWpYQ29XQUNzdTJEdGpRRUhYLWRuRl9WMDNqbzZHNUczLUhkQnNmdUE4MXBudkVFWF9wVXI2QVF3RU0wTjNGSkdEamd2Z2ZFYm9CbVRGTzJhRHkyYzVoc3E4cmQ2aUZqY09ZVlNNblpSQ0IwOEFyV9IBmgNBVV95cUxQU3RIR2lGRms0N1dLRGhrckx0VGh1M1hweGRraHppZXpwZnUxVGk0Z25ZYnlsN2RoNzdEanpJMFRqMFFMSnlWcm5pRExUUURnR04wZTluTG9LbTZUSWpaUUtuTExYdGdoSUVZaVRaYlY0dnJoc05fSWl4MTREdGQtWXFRUXZKT0t4QndkRVZvX21qek9USEdMMmNlLVNERzVlTHlBTVNQV1J4X2Z4UUtYVlRabE14SC02MTVRbXJaRnVNY2R2S0NhQmFJRThfbmhjZWU5WGVjR0hiYXlYMzNqS3Z3REhONzJCX2Q2MV9TdlZDS3llN29tN0FRV2hrUmlPdElLX29fdDlyb2sxcVZRUGFtWkh3VWtGRlp6WDNsckFUMktmbXZjdEpMamRIU0tFTlNNWk9EeWVnZUpWR2RnRFZPUHpwZjVYT2lnMW53SWpfbkpuREp0Qk5VN1hXTlkycHBKX0ltYW52TWZyTHZqRndTbE0xT3o0WFEtMlpKZnYtbFV1Y1ZkZ0xLUWN0ZndDaGFGVWR3YWwyQQ?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Programme « Star Compute » de Guoxing Aerospace : le groupe 03 de satellites finalisé, lancement prévu prochainement, objectif de 2 800 satellites de calcul en réseau",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/026/676.htm",
+              "region": "cn",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "texte": "SpaceX vend 32 milliards de dollars de dette de puces IA à un rendement élevé pour financer ses projets d'infrastructure.",
+          "articles": [
+            {
+              "titre": "SpaceX vend 32 Mds $ de dette de puces IA à plus de 8 % de rendement : rapport",
+              "source": "TradingView",
+              "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjlxMS1HVXBldmIyb1A5Z3lRcjRGd3hLcG1INzRZVWRUYnU1eGdiWXJqdUpFWWlrZHllMlJVd3ctQUtKODBRak93LVVCQTQySVotSFdjc3ZYOW0xZjlNZG9ydmx3R0FaVDB5SnQwNENSZVA3ZHFfbmltSGt5ZTV6Nkgyak1uV19McEI3di0zYlFyZTRJZVgtMmktQWVxQkVkM2xFV2xFVHR1a2hNVlN6UW5OSzlpcE0?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "texte": "SpaceX obtient l'approbation de la FCC pour un million de satellites d'IA, poursuivant son déploiement de racks IA en orbite.",
+          "articles": [
+            {
+              "titre": "Starmind : la FCC donne son feu vert à un million de satellites d’IA de SpaceX",
+              "source": "ZDNet",
+              "lien": "https://www.zdnet.fr/actualites/starmind-la-fcc-donne-son-feu-vert-a-un-million-de-satellites-dia-de-spacex-508656.htm#xtor=RSS-1",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Xpeng ouvre l’écosystème IA physique pour robots et voitures, dévoile l’architecture d’intelligence incarnée Turing",
+              "source": "中国经济网",
+              "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhQmtvV3FreDlNdDF1VERmXzFwelZucUNDM3pZU29SbEdGOERRS3R5UEZueTJQSzBnME1XUzlGQXJXZVNmTVIxLWtxZ1cwaW9IT1p4VHNraThkT1Q5MURLRGxaMEpFUGQydU95UFVR?oc=5",
+              "region": "cn",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "texte": "Google manifeste son intérêt pour louer davantage de puissance de calcul auprès de SpaceX.",
+          "articles": [
+            {
+              "titre": "Musk : Google aurait manifesté son intérêt à louer davantage de puissance de calcul à SpaceX",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/033/898.htm",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "texte": "SpaceX obtient le feu vert pour envoyer des serveurs IA dans l’espace.",
+          "articles": [
+            {
+              "titre": "SpaceX obtient le feu vert pour envoyer des serveurs IA dans l’espace",
+              "source": "UnSimpleClic",
+              "lien": "https://www.unsimpleclic.com/spacex-obtient-le-feu-vert-pour-envoyer-des-serveurs-ia-dans-lespace/",
+              "region": "fr",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "SpaceX annonce un projet de constellation d'un million de satellites pour fournir des capacités de calcul IA depuis l'espace.",
+          "articles": [
+            {
+              "titre": "Un million de satellites pour l'IA : ce que cela signifie",
+              "source": "SpaceX France",
+              "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1RLMHpJYXdQWmh5NDJocmZjYnNmcG45eF9VRFUxdktxUE45ZkVwcnBhbDVUVXJXY2UwRVRzUEY4UlZCLWtwNk1zT3gyZmxIVzc1MjlZVVJtVnBhMEQxOEN3YjJSYTE2WHZBLVlsS2hIcEdPaGJIc1d0ZjJ5Y0x4aGszVE8zM3JXMmc?oc=5",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0054",
       "titre": "DeepMind attribue le bond des capacités IA à l’auto‑amélioration",
@@ -143,107 +496,6 @@
               "lien": "https://cryptobriefing.com/openai-sues-apple-over-alleged-use-of-former-employees-for-trade-secrets/",
               "region": "us",
               "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0015",
-      "titre": "SpaceX obtient l’autorisation pour serveurs IA en orbite",
-      "resume": "SpaceX reçoit le feu vert de la FCC pour déployer des serveurs d'IA dans l'espace, consolidant son rôle dans les infrastructures orbitales dédiées à l'intelligence artificielle.",
-      "statut": "actif",
-      "debut": "2026-11-13",
-      "derniere_activite": "2026-11-29",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-13",
-          "texte": "SpaceX planifie 10 000 racks Nvidia en orbite et un vaste campus IA terrestre.",
-          "articles": [
-            {
-              "titre": "SpaceX planea 10.000 racks de Nvidia en órbita para IA con 5 GW",
-              "source": "Foro3D",
-              "lien": "https://foro3d.com/2026/noviembre/spacex-planea-10000-racks-de-nvidia-en-orbita-para-ia-con-5-gw.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "SpaceX d’Elon Musk prévoit plus de 74 milliards de dollars de campus de calcul IA au Texas et en Arizona",
-              "source": "The Times of India",
-              "lien": "https://news.google.com/rss/articles/CBMilANBVV95cUxPbjAxdG83WVI5OHZEcEhsQkJUWVRxRGlVWnhheTNhZ2xsWlFHOGYzXzZpaFh2NWNDbnBBVUI0aVk0S3d4eTVtQnlNUzFxMmsyaEdwRXZ6ODJlUldyNGFHdGlYWEVTanNJYlBXWllUTWp2ZmFPMUtFOF8zTEFtUk9GQ1FnZzlfLWhrekZhQVJKdlM0ZDJBTnZJSWJWUEI4amRDZ0pkaEl6b1FJUW9yc090ZmZWOGctd3JBU2FWb3lIc09LTTBkVGlRSklPcXZHak5Bd1FJVEVFeW5INktaMmRKNUVoV1c4TG5PQ2g4MWU2MzFYcHZyMmpPbUxwRjI4UWFNV3VQUDR0NjY3d296RG9QMk1sTDRsb1F6OExQUmxVLXZwcldvcWpYQ29XQUNzdTJEdGpRRUhYLWRuRl9WMDNqbzZHNUczLUhkQnNmdUE4MXBudkVFWF9wVXI2QVF3RU0wTjNGSkdEamd2Z2ZFYm9CbVRGTzJhRHkyYzVoc3E4cmQ2aUZqY09ZVlNNblpSQ0IwOEFyV9IBmgNBVV95cUxQU3RIR2lGRms0N1dLRGhrckx0VGh1M1hweGRraHppZXpwZnUxVGk0Z25ZYnlsN2RoNzdEanpJMFRqMFFMSnlWcm5pRExUUURnR04wZTluTG9LbTZUSWpaUUtuTExYdGdoSUVZaVRaYlY0dnJoc05fSWl4MTREdGQtWXFRUXZKT0t4QndkRVZvX21qek9USEdMMmNlLVNERzVlTHlBTVNQV1J4X2Z4UUtYVlRabE14SC02MTVRbXJaRnVNY2R2S0NhQmFJRThfbmhjZWU5WGVjR0hiYXlYMzNqS3Z3REhONzJCX2Q2MV9TdlZDS3llN29tN0FRV2hrUmlPdElLX29fdDlyb2sxcVZRUGFtWkh3VWtGRlp6WDNsckFUMktmbXZjdEpMamRIU0tFTlNNWk9EeWVnZUpWR2RnRFZPUHpwZjVYT2lnMW53SWpfbkpuREp0Qk5VN1hXTlkycHBKX0ltYW52TWZyTHZqRndTbE0xT3o0WFEtMlpKZnYtbFV1Y1ZkZ0xLUWN0ZndDaGFGVWR3YWwyQQ?oc=5",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Programme « Star Compute » de Guoxing Aerospace : le groupe 03 de satellites finalisé, lancement prévu prochainement, objectif de 2 800 satellites de calcul en réseau",
-              "source": "IT之家",
-              "lien": "https://www.ithome.com/1/026/676.htm",
-              "region": "cn",
-              "note": 6
-            }
-          ]
-        },
-        {
-          "date": "2026-11-20",
-          "texte": "SpaceX vend 32 milliards de dollars de dette de puces IA à un rendement élevé pour financer ses projets d'infrastructure.",
-          "articles": [
-            {
-              "titre": "SpaceX vend 32 Mds $ de dette de puces IA à plus de 8 % de rendement : rapport",
-              "source": "TradingView",
-              "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjlxMS1HVXBldmIyb1A5Z3lRcjRGd3hLcG1INzRZVWRUYnU1eGdiWXJqdUpFWWlrZHllMlJVd3ctQUtKODBRak93LVVCQTQySVotSFdjc3ZYOW0xZjlNZG9ydmx3R0FaVDB5SnQwNENSZVA3ZHFfbmltSGt5ZTV6Nkgyak1uV19McEI3di0zYlFyZTRJZVgtMmktQWVxQkVkM2xFV2xFVHR1a2hNVlN6UW5OSzlpcE0?oc=5",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "texte": "SpaceX obtient l'approbation de la FCC pour un million de satellites d'IA, poursuivant son déploiement de racks IA en orbite.",
-          "articles": [
-            {
-              "titre": "Starmind : la FCC donne son feu vert à un million de satellites d’IA de SpaceX",
-              "source": "ZDNet",
-              "lien": "https://www.zdnet.fr/actualites/starmind-la-fcc-donne-son-feu-vert-a-un-million-de-satellites-dia-de-spacex-508656.htm#xtor=RSS-1",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Xpeng ouvre l’écosystème IA physique pour robots et voitures, dévoile l’architecture d’intelligence incarnée Turing",
-              "source": "中国经济网",
-              "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhQmtvV3FreDlNdDF1VERmXzFwelZucUNDM3pZU29SbEdGOERRS3R5UEZueTJQSzBnME1XUzlGQXJXZVNmTVIxLWtxZ1cwaW9IT1p4VHNraThkT1Q5MURLRGxaMEpFUGQydU95UFVR?oc=5",
-              "region": "cn",
-              "note": 6
-            }
-          ]
-        },
-        {
-          "date": "2026-11-28",
-          "texte": "Google manifeste son intérêt pour louer davantage de puissance de calcul auprès de SpaceX.",
-          "articles": [
-            {
-              "titre": "Musk : Google aurait manifesté son intérêt à louer davantage de puissance de calcul à SpaceX",
-              "source": "IT之家",
-              "lien": "https://www.ithome.com/1/033/898.htm",
-              "region": "cn",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-29",
-          "texte": "SpaceX obtient le feu vert pour envoyer des serveurs IA dans l’espace.",
-          "articles": [
-            {
-              "titre": "SpaceX obtient le feu vert pour envoyer des serveurs IA dans l’espace",
-              "source": "UnSimpleClic",
-              "lien": "https://www.unsimpleclic.com/spacex-obtient-le-feu-vert-pour-envoyer-des-serveurs-ia-dans-lespace/",
-              "region": "fr",
-              "note": 6
             }
           ]
         }
@@ -1494,92 +1746,6 @@
       ]
     },
     {
-      "id": "f-0030",
-      "titre": "Intensification confirmée des cyberattaques assistées par IA en Europe et Suisse",
-      "resume": "Les cyberattaques utilisant l'IA se confirment en Europe, avec des incidents critiques en Suisse, renforçant les alertes sur la sécurité.",
-      "statut": "actif",
-      "debut": "2026-11-18",
-      "derniere_activite": "2026-11-27",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-18",
-          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
-          "articles": [
-            {
-              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
-              "source": "Génération NT",
-              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
-              "source": "Solutions-Numeriques",
-              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-21",
-          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
-          "articles": [
-            {
-              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
-              "source": "franceinfo",
-              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-25",
-          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
-          "articles": [
-            {
-              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
-          "articles": [
-            {
-              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
-          "articles": [
-            {
-              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
-              "source": "The Hacker News",
-              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0049",
       "titre": "Xpeng ouvre l’écosystème IA physique pour robots et voitures",
       "resume": "Xpeng étend son architecture Turing en ouvrant un écosystème IA complet, intégrant matériel, cervelet et cerveau pour les robots et les voitures.",
@@ -1924,32 +2090,6 @@
               "titre": "Associations et experts exhortent Amazon et eBay à retirer les jouets dotés de chatbots IA",
               "source": "Next",
               "lien": "https://next.ink/269533/associations-et-experts-exhortent-amazon-et-ebay-a-retirer-les-jouets-dotes-de-chatbots-ia/",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0044",
-      "titre": "ASML augmente sa capacité de production pour soutenir l’essor de l’IA",
-      "resume": "Le fabricant de lithographie ASML prévoit d’étendre significativement ses capacités afin de répondre à la demande croissante de puces IA.",
-      "statut": "actif",
-      "debut": "2026-11-24",
-      "derniere_activite": "2026-11-24",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-24",
-          "texte": "ASML Holding va augmenter considérablement ses capacités de production pour soutenir sa croissance à l’ère de l’IA.",
-          "articles": [
-            {
-              "titre": "ASML Holding va augmenter considérablement ses capacités de production pour soutenir sa croissance à l'ère de l'IA",
-              "source": "Investir Les Echos",
-              "lien": "https://investir.lesechos.fr/conseils-boursiers/conseils-actions/asml-holding-va-augmenter-considerablement-ses-capacites-de-production-pour-soutenir-sa-croissance-a-lere-de-lia-2264243",
               "region": "fr",
               "note": 7
             }
@@ -2856,7 +2996,7 @@
       "id": "f-0024",
       "titre": "Effondrement du boom IA et crise des data‑centers",
       "resume": "Les actions liées à la construction de data‑centers ont perdu 4,2 trn $, tandis que Samsung investit dans ses propres data‑centers IA. Le secteur fait face à des émissions de CO₂ record et à une remise en question de son modèle économique.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-15",
       "derniere_activite": "2026-11-15",
       "regions": [
@@ -2905,7 +3045,7 @@
       "id": "f-0023",
       "titre": "Centre international d’IA militaire français ouvert à Rennes",
       "resume": "Le gouvernement français a inauguré le centre dédié à la recherche et au développement de l’IA militaire à Rennes, renforçant la souveraineté technologique de la défense française.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-14",
       "derniere_activite": "2026-11-15",
       "regions": [
@@ -2951,7 +3091,7 @@
       "id": "f-0016",
       "titre": "SMIC anticipe une pénurie de capacité IA jusqu’en 2028",
       "resume": "SMIC confirme une demande soutenue de puces IA jusqu’en 2027‑2028, prévoyant une pénurie de capacité liée aux restrictions imposées aux puces Nvidia.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-13",
       "derniere_activite": "2026-11-15",
       "regions": [

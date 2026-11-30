@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-11-12 : Anthropic et concurrence
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[TikTok]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community
-- [[TikTok]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 3 communities

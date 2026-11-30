@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
 type: "concept"
-community: "Dossier : IA générative : un nouveau vecteur de menaces nucléaires"
+community: "Veille France 2026-11-19 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+  - community/Veille_France_2026-11-19__Autres_articles
 ---
 
 # Volcano Engine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SeedRealtime 1.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles

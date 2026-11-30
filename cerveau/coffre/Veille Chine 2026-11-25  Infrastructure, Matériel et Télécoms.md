@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Lenovo]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[PANSTONE GPC]] - `references` [EXTRACTED]
 - [[Vyoma.AI]] - `references` [EXTRACTED]
 

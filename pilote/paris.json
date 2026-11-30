@@ -850,7 +850,7 @@
    "id": "2026-11-25-1",
    "date": "2026-11-25",
    "echeance": "2026-11-30",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "OpenAI",
    "sections": [
     "fr",
@@ -867,7 +867,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.44,
    "historique": "6/14",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 16,
+   "resolu_le": "2026-11-30"
   },
   {
    "id": "2026-11-25-2",
@@ -967,7 +969,7 @@
    "id": "2026-11-27-2",
    "date": "2026-11-27",
    "echeance": "2026-11-30",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "AI Agents",
    "sections": [
     "us",
@@ -984,7 +986,9 @@
    "probabilite_ia": 0.55,
    "probabilite_stat": 0.7,
    "historique": "13/18",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 15,
+   "resolu_le": "2026-11-30"
   },
   {
    "id": "2026-11-29-1",
@@ -1007,6 +1011,78 @@
    "probabilite_ia": 0.63,
    "probabilite_stat": 0.43,
    "historique": "8/19",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-11-30-1",
+   "date": "2026-11-30",
+   "echeance": "2026-12-03",
+   "statut": "en_cours",
+   "entite": "Claude",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 40,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "Claude : au plus 40 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Le pic de couverture médiatique autour de Claude dans la section Outils & code a culminé la semaine dernière avec plusieurs annonces de mises à jour, et on observe déjà une légère baisse, rendant plausible un plafond de 40 articles.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.63,
+   "historique": "11/17",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-11-30-2",
+   "date": "2026-11-30",
+   "echeance": "2026-12-03",
+   "statut": "en_cours",
+   "entite": "Chine",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "La Chine vient de publier un plan national d'investissement IA qui va générer de nombreux articles dans les prochains jours, dépassant le seuil minimal de 12 mentions.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-11-30-3",
+   "date": "2026-11-30",
+   "echeance": "2026-12-03",
+   "statut": "en_cours",
+   "entite": "Jensen Huang",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 11,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "Jensen Huang : au plus 11 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Jensen Huang bénéficie d'une visibilité accrue avec le lancement imminent d'une nouvelle architecture GPU; toutefois, le nombre d'articles reste modéré, rendant plausible un maximum de 11 mentions.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
    "methode": "melange"
   }
  ]

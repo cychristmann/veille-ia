@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Brevis Arca AI"
+community: "Your Algorithm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brevis_Arca_AI
+  - community/Your_Algorithm
 ---
 
 # Canva MCP
 
-#graphify/concept #graphify/EXTRACTED #community/Brevis_Arca_AI
+#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm

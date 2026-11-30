@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
 type: "concept"
-community: "Mistral"
+community: "ABB"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/ABB
 ---
 
 # Cloudera
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral
+#graphify/concept #graphify/EXTRACTED #community/ABB

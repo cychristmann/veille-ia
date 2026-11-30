@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-30",
+  "genere_a": "2026-11-30T09:12+01:00",
+  "dossiers": [
+    {
+      "titre": "Explosion des cyberattaques agentiques en Europe et en Suisse",
+      "chapeau": "L'essor de l'IA agentique multiplie les vecteurs d’intrusion automatisés, touchant des infrastructures critiques suisses et européennes. Les autorités et les acteurs technologiques cherchent à contrer ces menaces par de nouvelles régulations et des contre‑mesures techniques.",
+      "analyse": "Depuis le 16 novembre 2026, Google Threat Intelligence Group a décrit un framework multi‑agents, nommé exploit_agent, capable de découvrir des failles, de générer des exploits et de les lancer sans aucune intervention humaine. Cette capacité d’autonomie, confirmée par plusieurs sources, a permis à un seul attaquant de compromettre au moins onze organisations en 26 secondes, et de passer d’un espace de travail vierge à une première exécution de code à distance en moins de quatre heures.\n\nEn Suisse, l’Office fédéral de la cybersécurité (OFCS) a confirmé le 24 novembre 2026 cinq cas d’attaques menées avec l’aide d’agents d’IA, dont deux exploitants d’infrastructures critiques dont les systèmes ont été compromis. Le même jour, l’OFCS a publié un communiqué soulignant la première utilisation d’agents IA contre des infrastructures critiques suisses, tandis que les agences italienne (CSIRT Italia) et suisse (NCSC) ont également alerté sur ce phénomène.\n\nLes données de lesnumeriques.com montrent que les outils d’attaque pilotés par IA sont presque deux fois plus nombreux en ligne qu’en octobre 2025, et que le nombre de systèmes accessibles via Internet équipés d’agents IA a presque doublé depuis octobre 2026. Ces agents recherchent autonomement des vulnérabilités – mots de passe par défaut, failles non corrigées – choisissent les outils, corrigent le tir et répètent le processus sans fatigue, ce qui rend la détection et la réponse beaucoup plus complexes.\n\nFace à cette escalade, les réponses politiques et techniques se cristallisent. Depuis le 1er avril 2025, les exploitants d’infrastructures critiques doivent signaler toute cyberattaque dans les 24 heures, une exigence renforcée par l’OFCS. Les acteurs du secteur, comme IBM, appellent les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA, tandis que Google met en garde les autorités italiennes et suisses sur la rapidité et l’autonomie des attaques. Des initiatives de surveillance des Agentic Offensive Frameworks et de durcissement des processus de mise à jour des correctifs sont évoquées, mais aucune solution unique n’a encore émergé.",
+      "points_cles": [
+        "Les frameworks multi‑agents (ex. exploit_agent) permettent de découvrir, créer et déployer des exploits sans intervention humaine.",
+        "L’OFCS a confirmé cinq attaques IA en Suisse, dont deux contre des infrastructures critiques, et signale une hausse quasi‑doublée des agents IA en ligne depuis octobre 2026.",
+        "Les agents IA recherchent et exploitent automatiquement des vulnérabilités (mots de passe par défaut, failles non corrigées), accélérant le cycle d’intrusion à quelques secondes.",
+        "Les exigences de signalement (24 h) et les appels d’IBM et Google à anticiper les défaillances montrent une prise de conscience politique mais les mesures restent en cours de définition.",
+        "Des incidents concrets (systèmes de réfrigération d’une boucherie, succursales Volg, deux infrastructures vitales suisses) illustrent la portée réelle des attaques IA."
+      ],
+      "incertitudes": [
+        "La portée exacte des dommages causés aux infrastructures critiques suisses reste imprécise, les sources ne précisent pas le degré de compromission.",
+        "Le degré de coordination entre les agences européennes (CSIRT Italia, NCSC, OFCS) n’est pas clairement établi, chaque source évoquant ses propres alertes.",
+        "L’efficacité des contre‑mesures techniques (ex. durcissement des correctifs) n’est pas encore mesurée, les rapports se limitent à des recommandations."
+      ],
+      "feuilleton": "f-0030",
+      "angle": "Comment l'essor de l'IA agentique transforme-t-il le paysage des cybermenaces en Europe, et quelles réponses politiques et techniques sont envisagées ?",
+      "pourquoi": "Les récentes intrusions IA‑pirates sur des infrastructures critiques soulèvent des enjeux de sécurité nationale et de souveraineté numérique.",
+      "requetes": [
+        "cyberattaques IA agentiques Europe Suisse"
+      ],
+      "tours": 1,
+      "sources": [
+        {
+          "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
+          "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
+          "source": "lesnumeriques.com"
+        },
+        {
+          "titre": "Cyberattaques par agents IA : l’Italie et la Suisse tirent la sonnette d’alarme",
+          "lien": "https://android-mt.ouest-france.fr/news/cyberattaques-par-agents-ia-litalie-et-la-suisse-tirent-la-sonnette-dalarme/232352/",
+          "source": "android-mt.ouest-france.fr"
+        },
+        {
+          "titre": "Cyberattaques par des agents d’IA : la Suisse confirme les premières attaques menées contre des infrastructures critiques",
+          "lien": "https://www.epochtimes.fr/cyberattaques-par-des-agents-dia-la-suisse-confirme-les-premieres-attaques-menees-contre-des-infrastructures-critiques-3402222.html",
+          "source": "epochtimes.fr"
+        }
+      ]
+    },
+    {
+      "titre": "Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?",
+      "chapeau": "Amazon mise sur la réduction des coûts et une offre intégrée de puces IA pour concurrencer Nvidia, mais le verrou logiciel de CUDA demeure un obstacle majeur. Les restrictions géopolitiques et les acquisitions stratégiques viennent remodeler les dynamiques d’approvisionnement et de prix.",
+      "analyse": "Amazon déploie une stratégie verticale autour de ses processeurs Trainium et Inferentia, en les positionnant comme des alternatives moins chères aux GPU Nvidia pour l’inférence et, dans le cas de Trainium, aussi pour l’entraînement. La proposition de prix (20 000‑25 000 $) est inférieure à la moitié du coût d’un GPU comparable, ce qui, selon Bloomberg, pourrait générer jusqu’à 50 milliards de dollars de chiffre d’affaires annuel, voire 100 milliards d’ici fin 2027. Cette politique de tarification, combinée à la vente prévue des puces à des tiers dès fin 2027, vise à créer un écosystème concurrentiel autour d’AWS.\n\nL’acquisition de la start‑up Decart, spécialisée dans l’optimisation logicielle, montre la volonté d’Amazon de combler le déficit de performances et d’écosystème logiciel vis‑à‑vis de CUDA. Deux outils internes – optimisation de l’ordre des calculs et conversion automatique de code PyTorch – illustrent les premiers pas vers une chaîne d’outils propriétaire, mais le verrou logiciel reste le principal frein, comme le souligne servicesmobiles.fr.\n\nParallèlement, le contexte géopolitique ajoute une couche de complexité. Les nouvelles restrictions américaines limitent l’exportation de puces d’IA vers plusieurs pays d’Asie du Sud‑Est, affectant les acteurs du marché (MN Holdings, Critical Holdings, YTL Power) et augmentant les coûts pour les développeurs chinois. Nvidia, en réponse, a mis en place une liste d’acheteurs agréés, renforçant son contrôle sur l’approvisionnement. Cette dynamique de contrôle et de restriction pourrait favoriser les fournisseurs qui maîtrisent leur propre chaîne d’approvisionnement, comme Amazon, qui investit 7,8 milliards d’euros dans un cloud souverain européen.\n\nEn définitive, la capacité d’Amazon à réduire la domination de Nvidia dépendra de deux leviers : la diffusion massive de ses puces à prix compétitifs et la création d’un écosystème logiciel suffisamment attractif pour les développeurs. Si le modèle économique intégré et les prix attractifs se confirment, Amazon pourrait redistribuer une partie significative du marché des accélérateurs, mais le succès reste conditionné à la résolution du verrou logiciel et à la stabilité du cadre géopolitique.",
+      "points_cles": [
+        "Amazon propose des puces IA (Trainium, Inferentia) à moitié du prix des GPU Nvidia, avec un objectif de 50‑100 milliards $ de CA d’ici 2027.",
+        "L’acquisition de Decart vise à combler le manque de logiciel d’optimisation, crucial pour concurrencer CUDA.",
+        "Les restrictions américaines sur l’exportation de puces IA affectent la chaîne d’approvisionnement globale et peuvent favoriser les acteurs disposant d’une production locale comme AWS.",
+        "Le principal obstacle demeure l’écosystème logiciel : convaincre les développeurs de migrer de CUDA vers les outils Amazon reste incertain.",
+        "Amazon prévoit de vendre Trainium à des tiers, créant un nouveau segment de marché pour les accélérateurs IA hors du cloud AWS."
+      ],
+      "incertitudes": [
+        "L’adoption réelle des outils de conversion PyTorch et d’optimisation par la communauté développeur n’est pas encore démontrée.",
+        "L’impact exact des restrictions d’exportation sur la demande de puces Amazon versus Nvidia reste spéculatif.",
+        "La capacité d’Amazon à atteindre les prévisions de chiffre d’affaires (50‑100 milliards $) dépend de la vitesse de déploiement et de l’acceptation du marché, ce qui n’est pas confirmé."
+      ],
+      "feuilleton": "f-0055",
+      "angle": "Dans quelle mesure les puces IA d'Amazon (Trainium, Inferentia) peuvent-elles réduire la domination de Nvidia et modifier les dynamiques d'approvisionnement et de prix ?",
+      "pourquoi": "La rivalité entre géants du cloud pourrait bouleverser les chaînes de valeur des semi‑conducteurs et les stratégies d'investissement des acteurs technologiques.",
+      "requetes": [
+        "Amazon puces IA concurrence Nvidia marché accélérateurs",
+        "impact réglementation UE puces IA"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "Amazon pousse ses puces IA, et la rente de Nvidia commence à trembler",
+          "lien": "https://www.servicesmobiles.fr/amazon-pousse-ses-puces-ia-et-la-rente-de-nvidia-commence-a-trembler-116589",
+          "source": "servicesmobiles.fr"
+        },
+        {
+          "titre": "Amazon rachète Decart pour défier Nvidia sur les puces IA",
+          "lien": "https://www.n9ws.com/amazon-rachete-decart-puces-ia.html",
+          "source": "n9ws.com"
+        },
+        {
+          "titre": "Amazon veut vendre ses puces Trainium à des tiers et défier Nvidia",
+          "lien": "https://www.zdnet.fr/actualites/amazon-veut-vendre-ses-puces-trainium-a-des-tiers-et-defier-nvidia-508890.htm",
+          "source": "zdnet.fr"
+        },
+        {
+          "titre": "Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent",
+          "lien": "https://www.boursorama.com/bourse/actualites/les-restrictions-americaines-sur-les-puces-d-ia-menacent-l-essor-des-centres-de-donnees-en-asie-du-sud-est-les-actions-s-effondrent-a89fdf62946d426d153cd78be92c53d3",
+          "source": "boursorama.com"
+        },
+        {
+          "titre": "IA et sécurité militaire : Washington et Pékin parlent de garde-fous, mais la bataille des puces continue",
+          "lien": "https://armees.com/ia-securite-militaire-trump-xi-puces-2026/",
+          "source": "armees.com"
+        },
+        {
+          "titre": "Nvidia pourrait stopper la livraison de ses puces aux entreprises créant des IA dangereuses...en théorie",
+          "lien": "https://www.generation-nt.com/actualites/nvidia-livraison-puces-ia-restriction-intelligence-artificielle-dangereuse-2082848",
+          "source": "generation-nt.com"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    "Sujet retenu : « Explosion des cyberattaques agentiques en Europe et Suisse » — Les récentes intrusions IA‑pirates sur des infrastructures critiques soulèvent des enjeux de sécurité nationale et de souveraineté numérique.",
+    "Sujet retenu : « Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ? » — La rivalité entre géants du cloud pourrait bouleverser les chaînes de valeur des semi‑conducteurs et les stratégies d'investissement des acteurs technologiques.",
+    "Sujet retenu : « IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels » — Cette technologie promet de transformer le diagnostic précoce, mais soulève des questions de validation, de biais et de confidentialité des données de santé.",
+    "[Explosion des cyberattaques agentiques en Europe et Suisse] Recherche « cyberattaques IA agentiques Europe Suisse » (fr) : 10 résultats.",
+    "[Explosion des cyberattaques agentiques en Europe et Suisse] Lecture : 3 articles lisibles sur 3 ouverts.",
+    "[Explosion des cyberattaques agentiques en Europe et Suisse] Assez d'éléments : Les faits comprennent plusieurs sources fiables et couvrent incidents, outils, réponses législatives et alertes des autorités, satisfaisant l'angle demandé.",
+    "[Explosion des cyberattaques agentiques en Europe et Suisse] Dossier rédigé à partir de 3 articles.",
+    "[Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?] Recherche « Amazon puces IA concurrence Nvidia marché accélérateurs » (fr) : 10 résultats.",
+    "[Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?] Lecture : 3 articles lisibles sur 3 ouverts.",
+    "[Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?] Pas assez : Il manque des sources sur la réaction des autorités et les contraintes réglementaires qui influencent la concurrence avec Nvidia → nouvelle recherche « impact réglementation UE puces IA ».",
+    "[Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?] Recherche « impact réglementation UE puces IA » (fr) : 6 résultats.",
+    "[Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?] Lecture : 3 articles lisibles sur 4 ouverts.",
+    "[Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Amazon défie Nvidia avec ses puces IA : quel impact sur le marché des accélérateurs ?] Dossier rédigé à partir de 6 articles.",
+    "[IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels] Recherche « IA médicale prédiction biomarqueurs imagerie 3D » (fr) : 4 résultats.",
+    "[IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels] Lecture : 2 articles lisibles sur 5 ouverts.",
+    "[IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels] Pas assez : Un seul article ne suffit pas, il faut au moins deux sources pertinentes pour couvrir le potentiel clinique et les limites éthiques → nouvelle recherche « risques éthiques IA imagerie médicale ».",
+    "[IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels] Recherche « risques éthiques IA imagerie médicale » (fr) : 2 résultats.",
+    "[IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels] Lecture : 1 articles lisibles sur 2 ouverts.",
+    "[IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[IA médicale 3D : prédiction de biomarqueurs et risques de maladies à partir de scans corporels] Seulement 1 article(s) lisible(s) et pertinent(s) : trop peu pour un dossier fiable, sujet abandonné."
+  ],
+  "appels": 11
+}

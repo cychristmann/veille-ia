@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
+type: "concept"
 community: "Microsoft"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Microsoft
 ---
@@ -38,7 +38,7 @@ tags:
 - [[Journal du Net]] - `cites` [EXTRACTED]
 - [[Microsoft Ignite]] - `references` [EXTRACTED]
 - [[Microsoft Outlook Outage]] - `conceptually_related_to` [EXTRACTED]
-- [[Nvidia]] - `conceptually_related_to` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[Nvidia HGX B300]] - `references` [EXTRACTED]
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

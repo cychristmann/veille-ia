@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t1.md"
 type: "document"
-community: "Mistral"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Veille_France_2026-11-25
 ---
 
 # Veille États-Unis 2026-11-11 : Financement et Bourse de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CoreWeave]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25

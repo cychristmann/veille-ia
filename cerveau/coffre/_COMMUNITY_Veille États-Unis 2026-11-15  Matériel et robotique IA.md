@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Veille États-Unis 2026-11-15 : Matériel et robotique IA
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Charles Guillemet]] - concept - dossiers/2026-11-28-2.md
-- [[Cryptographie post-quantique]] - concept - dossiers/2026-11-28-2.md
-- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - document - dossiers/2026-11-28-2.md
-- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[NIST]] - concept - dossiers/2026-11-28-2.md
-- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
-- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
-- [[hacked.com]] - concept - dossiers/2026-11-28-2.md
-- [[kucoin.com]] - concept - dossiers/2026-11-28-2.md
-- [[lemondeinformatique.fr]] - concept - dossiers/2026-11-28-2.md
-- [[note.com]] - concept - dossiers/2026-11-28-2.md
-- [[numerama.com]] - concept - dossiers/2026-11-28-2.md
+- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
+- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
+- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
+- [[Lean 4]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[MIT]] - code - dossiers/2026-11-21-3.md
+- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Riemann Hypothesis]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 4 edges to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 3 edges to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
 
 ## Top bridge nodes
-- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 1 community
+- [[Levent Alpöge]] - degree 11, connects to 5 communities
+- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
+- [[Lean 4]] - degree 6, connects to 2 communities

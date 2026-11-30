@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t3.md"
 type: "document"
-community: "ANSM"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ANSM
+  - community/Gemini
 ---
 
 # Veille IA Dev 2026-11-20 T3
@@ -17,4 +17,4 @@ tags:
 - [[Ploy AI Gateway]] - `references` [EXTRACTED]
 - [[Supermicro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ANSM
+#graphify/document #graphify/EXTRACTED #community/Gemini

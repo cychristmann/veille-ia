@@ -14,7 +14,7 @@ tags:
 - [[Amazon]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon acquiert la startup IA Decart]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Sequoia Capital]] - `references` [EXTRACTED]
 - [[Trainium3]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - `references` [EXTRACTED]

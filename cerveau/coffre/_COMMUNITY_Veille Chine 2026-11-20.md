@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Veille Chine 2026-11-20
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Claude Ship]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
-- [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Laminar]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[PR Steward]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Veille Outils & code 2026-11-25]] - document - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
-- 1 edge to [[_COMMUNITY_AI Act_2]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[Claude Ship]] - degree 9, connects to 4 communities
-- [[Laminar]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-11-25]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 4 communities

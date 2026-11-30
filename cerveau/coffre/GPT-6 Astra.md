@@ -18,6 +18,7 @@ tags:
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Shield]] - `references` [EXTRACTED]
+- [[Shield AI]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12  Coût, tokenomics et optimisation]] - `references` [EXTRACTED]

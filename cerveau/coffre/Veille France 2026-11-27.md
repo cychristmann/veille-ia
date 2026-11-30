@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "document"
-community: "Claude Code"
+community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
 ---
 
 # Veille France 2026-11-27
@@ -34,4 +34,4 @@ tags:
 - [[Tidal]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Code
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles

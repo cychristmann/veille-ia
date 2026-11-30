@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Elior]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 - [[Vallourec]] - `references` [EXTRACTED]
 - [[Worldline]] - `references` [EXTRACTED]

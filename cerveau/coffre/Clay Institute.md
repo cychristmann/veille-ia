@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "Veille États-Unis 2026-11-15 : Matériel et robotique IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
 ---
 
 # Clay Institute
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA

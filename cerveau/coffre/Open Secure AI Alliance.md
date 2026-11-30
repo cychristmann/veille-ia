@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/SpaceX

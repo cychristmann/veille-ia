@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t6.md"
 type: "document"
-community: "Jensen Huang"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_France_2026-11-10
 ---
 
 # Veille France 2026-11-10
@@ -16,8 +16,8 @@ tags:
 - [[Emploi et Licenciements]] - `references` [EXTRACTED]
 - [[IA et RH]] - `references` [EXTRACTED]
 - [[Jensen Huang]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Orange]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10

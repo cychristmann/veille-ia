@@ -1,19 +1,19 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-26-t3.md"
+source_file: "veilles/veille-ia-fr-2026-11-26-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-18 : Infrastructure et matériel"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Infrastructure_et_matériel
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille France 2026-11-26
 
 ## Connections
 - [[ANSM]] - `references` [EXTRACTED]
-- [[ARTEX]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
+- [[Artex]] - `references` [EXTRACTED]
 - [[Centres antipoison]] - `references` [EXTRACTED]
 - [[Danone]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[Spotify]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Infrastructure_et_matériel
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

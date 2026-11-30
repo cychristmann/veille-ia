@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[DeepSeek]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/DeepSeek

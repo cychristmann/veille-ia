@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "concept"
-community: "Allspring Global Investments"
+community: "Retail VR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allspring_Global_Investments
+  - community/Retail_VR
 ---
 
 # Gary Tan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allspring Global Investments]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments
+#graphify/concept #graphify/EXTRACTED #community/Retail_VR

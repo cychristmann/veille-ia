@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Robin Li
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
-- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Embodied AI (具身智能)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
+- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +21,9 @@ members: 2
 TABLE source_file, type FROM #community/Robin_Li
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+
+## Top bridge nodes
+- [[Robin Li]] - degree 6, connects to 1 community

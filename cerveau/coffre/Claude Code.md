@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
-type: "code"
-community: "Claude Code"
+source_file: "veilles/veille-ia-dev-2026-11-27-t2.md"
+type: "concept"
+community: "Veille Chine 2026-11-20 : Recherche, Modèles & Technologie"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
 ---
 
 # Claude Code
@@ -16,10 +16,13 @@ tags:
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Apiiro]] - `references` [EXTRACTED]
+- [[Astrolabe Studio]] - `references` [EXTRACTED]
 - [[CAM Software]] - `references` [EXTRACTED]
 - [[CROO Skill]] - `references` [EXTRACTED]
 - [[Chasseurs d'essaim]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
+- [[Claude Ship]] - `conceptually_related_to` [INFERRED]
+- [[De faux skills Claude Code installent sous Windows un malware]] - `references` [EXTRACTED]
 - [[Eclipse Enclave]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
@@ -63,7 +66,11 @@ tags:
 - [[Veille Outils & code 2026-11-27 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-30]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-30  Sécurité et risques liés à l’IA]] - `references` [EXTRACTED]
+- [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie

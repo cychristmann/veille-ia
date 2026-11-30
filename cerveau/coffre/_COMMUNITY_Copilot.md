@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Copilot
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Scandale de triche à l’IA en Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +32,3 @@ members: 16
 TABLE source_file, type FROM #community/Copilot
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_AI Act_2]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-
-## Top bridge nodes
-- [[Google Pixel 11]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
-- [[Anthropic millionnaires]] - degree 2, connects to 1 community

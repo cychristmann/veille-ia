@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t1.md"
 type: "concept"
-community: "Mistral"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Mistral
+  - community/Veille_France_2026-11-25
 ---
 
 # Seagate
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CoreWeave]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Mistral
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-25

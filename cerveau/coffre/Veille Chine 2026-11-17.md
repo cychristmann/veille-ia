@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t6.md"
 type: "document"
-community: "Jensen Huang"
+community: "China"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/China
 ---
 
 # Veille Chine 2026-11-17
@@ -18,9 +18,9 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[Kling AI]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[SAP]] - `references` [EXTRACTED]
 - [[苹果手机 AI 功能]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/China

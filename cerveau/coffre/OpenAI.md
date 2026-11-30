@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
-type: "code"
-community: "AI Act"
+source_file: "veilles/veille-ia-dev-2026-11-14-t2.md"
+type: "concept"
+community: "Microsoft"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Microsoft
 ---
 
 # OpenAI
@@ -47,7 +47,6 @@ tags:
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
-- [[Feuilleton OpenAI poursuit Apple pour vol de secrets et pressions]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute]] - `conceptually_related_to` [INFERRED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
@@ -116,4 +115,4 @@ tags:
 - [[Visa]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

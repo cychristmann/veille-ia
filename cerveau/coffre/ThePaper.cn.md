@@ -1,13 +1,16 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-28-t1.md"
+source_file: "veilles/veille-ia-cn-2026-11-30-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+  - community/AI_Agents
 ---
 
 # ThePaper.cn
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+## Connections
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - `cites` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

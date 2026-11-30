@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Nvidia"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/NVIDIA
 ---
 
 # US Government
 
 ## Connections
-- [[Nvidia]] - `conceptually_related_to` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nvidia
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

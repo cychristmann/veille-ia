@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Libertify"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/AI_Act
 ---
 
 # AI Gigafactory Northern
@@ -14,4 +14,4 @@ tags:
 - [[EuroHPC JU]] - `references` [EXTRACTED]
 - [[Qwant]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Libertify
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

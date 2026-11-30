@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-19-t2.md"
+source_file: "feuilletons/f-0014.md"
 type: "concept"
 community: "Tencent"
 tags:
@@ -22,6 +22,7 @@ tags:
 - [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-23]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Marché, concurrence et tendances]] - `references` [EXTRACTED]
 - [[Yuanbao AI App]] - `references` [EXTRACTED]

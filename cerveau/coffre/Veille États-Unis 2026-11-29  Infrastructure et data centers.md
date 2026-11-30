@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t3.md"
 type: "document"
-community: "ANSM"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ANSM
+  - community/Gemini
 ---
 
 # Veille États-Unis 2026-11-29 : Infrastructure et data centers
@@ -15,4 +15,4 @@ tags:
 - [[Gemini]] - `cites` [EXTRACTED]
 - [[Lian]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ANSM
+#graphify/document #graphify/EXTRACTED #community/Gemini

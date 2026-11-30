@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
 - [[Megaspeed International]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Alibaba

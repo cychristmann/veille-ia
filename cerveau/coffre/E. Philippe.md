@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "ChatGPT"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/ASML
 ---
 
 # E. Philippe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BFM]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/ASML

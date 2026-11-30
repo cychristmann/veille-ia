@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Infrastructure et matériel"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Infrastructure_et_matériel
+  - community/Veille_France_2026-11-26
 ---
 
 # MiniMax
@@ -14,4 +14,4 @@ tags:
 - [[Apple]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Infrastructure_et_matériel
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t1.md"
 type: "code"
-community: "AI Act"
+community: "JPMorgan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/JPMorgan
 ---
 
 # Anthropic
@@ -15,9 +15,11 @@ tags:
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
 - [[AI Market Volatility]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic Claude Controversy]] - `references` [EXTRACTED]
+- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - `references` [EXTRACTED]
 - [[Anthropic IPO]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic millionnaires]] - `references` [EXTRACTED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
+- [[Asia's largest AI data center]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
@@ -51,9 +53,9 @@ tags:
 - [[Mythos]] - `references` [EXTRACTED]
 - [[Mythos 5]] - `references` [EXTRACTED]
 - [[Mythos 5.2]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [INFERRED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq]] - `references` [EXTRACTED]
-- [[Nvidia]] - `conceptually_related_to` [INFERRED]
-- [[Nvidia]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
@@ -61,6 +63,7 @@ tags:
 - [[SEC]] - `references` [EXTRACTED]
 - [[Samsung]] - `conceptually_related_to` [INFERRED]
 - [[SpaceX]] - `conceptually_related_to` [EXTRACTED]
+- [[SpaceX and Anthropic listings flip the US stock supply story]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11  Marchés et investissements]] - `references` [EXTRACTED]
@@ -119,4 +122,4 @@ tags:
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Act
+#graphify/code #graphify/EXTRACTED #community/JPMorgan

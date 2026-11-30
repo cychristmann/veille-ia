@@ -13,6 +13,6 @@ tags:
 ## Connections
 - [[Agent Compute Engine]] - `references` [EXTRACTED]
 - [[Amazon]] - `references` [EXTRACTED]
-- [[Nvidia]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Amazon
