@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-12-t3.md"
-type: "code"
-community: "Veille Chine 2026-11-23 : Finance, marchés et investissements IA"
+source_file: "veilles/veille-ia-us-2026-11-11-t3.md"
+type: "concept"
+community: "Shield AI"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+  - community/Shield_AI
 ---
 
 # Helsing
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-12 (Défense)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+#graphify/concept #graphify/EXTRACTED #community/Shield_AI

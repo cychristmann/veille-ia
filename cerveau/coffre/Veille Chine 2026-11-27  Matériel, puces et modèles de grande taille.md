@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t6.md"
 type: "document"
-community: "RELEX"
+community: "Veille États-Unis 2026-11-11 : Éducation et formation à l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/RELEX
+  - community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
 ---
 
 # Veille Chine 2026-11-27 : Matériel, puces et modèles de grande taille
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Joyoung]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/RELEX
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA

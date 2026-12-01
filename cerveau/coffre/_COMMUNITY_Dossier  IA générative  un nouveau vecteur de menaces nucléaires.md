@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Hackers Compromise 24 Check Point Management Servers]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Is AI destroying the arts These Tampa Bay professors are mixed]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Rome forum explores how AI can serve Catholicism]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[When AI Makes a Mistake, Who Is Held Accountable]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[AI Impact on E-commerce]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Black Friday AI Usage]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[GTA VI AI Porting Challenges]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Google AI TV Patent]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Meta Instagram Muse]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Veille France 2026-11-25  Médias, divertissement et communication]] - document - veilles/veille-ia-fr-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

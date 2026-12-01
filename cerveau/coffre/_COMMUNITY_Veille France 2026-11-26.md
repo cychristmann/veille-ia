@@ -26,12 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ABB]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
-- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_JPMorgan_1]]
 - 1 edge to [[_COMMUNITY_Libertify]]
 
 ## Top bridge nodes

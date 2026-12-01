@@ -24,7 +24,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_China_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
 
 ## Top bridge nodes
 - [[Kling AI]] - degree 3, connects to 1 community

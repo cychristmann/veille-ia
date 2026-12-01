@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "concept"
-community: "La Corée du Sud va durcir les sanctions pour triche aux examens avec des lunettes connectées"
+community: "Feuilleton : Microsoft impulsa standards ouverts de transparence pour agents IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/La_Corée_du_Sud_va_durcir_les_sanctions_pour_triche_aux_examens_avec_des_lunettes_connectées
+  - community/Feuilleton__Microsoft_impulsa_standards_ouverts_de_transparence_pour_agents_IA
 ---
 
 # Foro3D
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Microsoft impulsa standards ouverts de transparence pour agents IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/La_Corée_du_Sud_va_durcir_les_sanctions_pour_triche_aux_examens_avec_des_lunettes_connectées
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Microsoft_impulsa_standards_ouverts_de_transparence_pour_agents_IA

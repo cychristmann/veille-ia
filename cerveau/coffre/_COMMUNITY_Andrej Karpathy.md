@@ -27,8 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
-- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Veille États-Unis 2026-11-15 : Matériel et robotique IA"
+community: "Claude Code"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
+  - community/Claude_Code
 ---
 
 # MIT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Andrew Sutherland]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier  Preuve assistée par IA de l’hypothèse de Riemann]] - document - dossiers/2026-11-22-1.md
+- [[LlamaFactory]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

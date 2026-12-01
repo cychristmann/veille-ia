@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-14  IA industrielle et infrastructure]] - document - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[天神之眼系统]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[比亚迪辅助驾驶车型保有量超 419 万辆]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[浙江算力规模超198EFLOPS]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[百度智能云战略合作]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
+- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-29
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

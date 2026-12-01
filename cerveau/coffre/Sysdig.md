@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "UK ICO"
+community: "Charta Health"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Charta_Health
 ---
 
 # Sysdig
 
-#graphify/concept #graphify/EXTRACTED #community/UK_ICO
+#graphify/concept #graphify/EXTRACTED #community/Charta_Health

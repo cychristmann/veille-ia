@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t2.md"
 type: "concept"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Microsoft
 ---
 
 # South Korean Financial Watchdog
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-19  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

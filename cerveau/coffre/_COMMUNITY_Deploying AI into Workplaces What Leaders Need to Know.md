@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Deploying AI into Workplaces: What Leaders Need to Know
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
-- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
-- [[Saxo]] - concept - dossiers/2026-11-26-2.md
+- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

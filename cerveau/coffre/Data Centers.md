@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "concept"
-community: "Goldman Sachs"
+community: "Veille Outils & code 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Goldman_Sachs
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # Data Centers
@@ -17,4 +17,4 @@ tags:
 - [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Goldman_Sachs
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

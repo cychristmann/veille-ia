@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
 - [[AI Act]] - `references` [EXTRACTED]
+- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - `cites` [EXTRACTED]
 - [[JDN]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/AI_Act

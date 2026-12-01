@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t3.md"
 type: "document"
-community: "MN Holdings"
+community: "Veille États-Unis 2026-11-10 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MN_Holdings
+  - community/Veille_États-Unis_2026-11-10__Autres_articles
 ---
 
 # Cardano founder Charles Hoskinson addresses AI cryptography rumors
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MN_Holdings
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Autres_articles

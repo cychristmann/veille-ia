@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t4.md"
 type: "code"
-community: "GPT-6 Astra"
+community: "Veille Outils & code 2026-11-26 (T4)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_Outils__code_2026-11-26_T4
 ---
 
 # Genetec Model Context Protocol Connector
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26_T4

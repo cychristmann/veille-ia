@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-19 : Infrastructure et Technologie IA"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-19__Infrastructure_et_Technologie_IA
+  - community/Jensen_Huang
 ---
 
 # Veille Outils & code 2026-11-19
@@ -15,4 +15,4 @@ tags:
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Gemini 4 Neon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Infrastructure_et_Technologie_IA
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

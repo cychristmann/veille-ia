@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Microsoft
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[Azure]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
@@ -24,6 +24,7 @@ members: 21
 - [[Maia 300]] - concept - dossiers/2026-11-27-2.md
 - [[Microsoft]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 - [[Microsoft Ignite]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[Model Risk Bench]] - concept - veilles/veille-ia-us-2026-12-01-t3.md
 - [[Salesforce in Copilot]] - concept - dossiers/2026-11-18-1.md
 - [[Veille France 2026-11-21  Autres articles]] - document - veilles/veille-ia-fr-2026-11-21-t6.md
 - [[Volatilité du marché liée à l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t6.md
@@ -38,38 +39,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_JPMorgan_1]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Ministry of Education]]
 - 2 edges to [[_COMMUNITY_IBM]]
-- 2 edges to [[_COMMUNITY_Dell]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-12]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_2]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]]
-- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets_1]]
 - 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_AI Agents_1]]
-- 1 edge to [[_COMMUNITY_ANSM]]
-- 1 edge to [[_COMMUNITY_China_2]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Risques et dysfonctionnements liés à l'IA]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Amazon_2]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Shield AI]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-30 (Part 2)]]
 - 1 edge to [[_COMMUNITY_Apple]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T1)]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T1)_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
 
 ## Top bridge nodes
-- [[Microsoft]] - degree 51, connects to 29 communities
+- [[Microsoft]] - degree 54, connects to 30 communities
 - [[Azure]] - degree 3, connects to 1 community
+- [[Model Risk Bench]] - degree 3, connects to 1 community
 - [[Veille France 2026-11-21  Autres articles]] - degree 3, connects to 1 community

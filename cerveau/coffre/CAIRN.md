@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "S&P 500"
+community: "CAIRN"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SP_500
+  - community/CAIRN
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/SP_500
+#graphify/concept #graphify/EXTRACTED #community/CAIRN

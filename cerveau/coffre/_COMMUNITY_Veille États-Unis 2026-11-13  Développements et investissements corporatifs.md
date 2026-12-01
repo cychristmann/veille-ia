@@ -23,12 +23,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Le Monde Pixels]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Microsoft_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - degree 9, connects to 7 communities

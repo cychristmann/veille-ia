@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t1.md"
 type: "document"
-community: "Google"
+community: "Entire"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google
+  - community/Entire
 ---
 
 # Veille États-Unis 2026-11-28 : Régulation et législation
@@ -14,4 +14,4 @@ tags:
 - [[Japan's draft AI law]] - `references` [EXTRACTED]
 - [[New York court AI bill]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google
+#graphify/document #graphify/EXTRACTED #community/Entire

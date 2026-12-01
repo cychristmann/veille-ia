@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Jensen Huang"
+community: "Qwen4-Max"
 tags:
   - graphify/concept
   - graphify/AMBIGUOUS
-  - community/Jensen_Huang
+  - community/Qwen4-Max
 ---
 
 # ODNI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Artex]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/Jensen_Huang
+#graphify/concept #graphify/AMBIGUOUS #community/Qwen4-Max

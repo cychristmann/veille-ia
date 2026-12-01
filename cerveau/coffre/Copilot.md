@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-14-t5.md"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
-community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+  - community/Jensen_Huang
 ---
 
 # Copilot
@@ -32,5 +32,6 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Ethics]] - concept - feuilletons/f-0047.md
-- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
+- [[Allspring Global Investments]] - concept - dossiers/2026-11-20-2.md
+- [[Gary Tan]] - concept - dossiers/2026-11-20-2.md
 
 ## Live Query (requires Dataview plugin)
 

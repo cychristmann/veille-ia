@@ -9,7 +9,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-11-30 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-01 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -20,13 +20,17 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-11-30 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-01 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée"
+   },
+   "24/7 Wall St.": {
+    "depuis": "2026-12-01",
+    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
    }
   }
  },
@@ -309,6 +313,15 @@
    "motif": "score actuel 77.9/100",
    "raison": "Allonger la fenêtre de collecte aux États‑Unis de 24 à 36 heures pourrait augmenter le nombre de liens directs et la nouveauté.",
    "resultat": "essai pendant 3 nuits"
+  },
+  {
+   "date": "2026-12-01",
+   "action": "pause",
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Le média « 24/7 Wall St. » ne fournit aucun article pertinent depuis 7 nuits, il est donc hors sujet et doit être mis en pause.",
+   "resultat": ""
   }
  ],
  "essais": {
@@ -371,6 +384,10 @@
   {
    "date": "2026-11-29",
    "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
+  },
+  {
+   "date": "2026-12-01",
+   "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
   }
  ],
  "derniere_decouverte": "2026-11-27",

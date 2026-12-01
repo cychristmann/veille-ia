@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "David Tepper"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/David_Tepper
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # AI4 Chip
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/David_Tepper
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

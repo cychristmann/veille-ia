@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "Allspring Global Investments"
+community: "ASE Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allspring_Global_Investments
+  - community/ASE_Technology
 ---
 
 # ASE Technology
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Taiwan Fore Electronics]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments
+#graphify/concept #graphify/EXTRACTED #community/ASE_Technology

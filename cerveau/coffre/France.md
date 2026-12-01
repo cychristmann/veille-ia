@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-26"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Veille_Chine_2026-11-21
 ---
 
 # France
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - `references` [EXTRACTED]
 - [[SALA (Systèmes d'armes létales autonomes)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

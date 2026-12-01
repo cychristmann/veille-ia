@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-11-14 : Bibliothèques, outils et releases open‑source"
+community: "Veille États-Unis 2026-11-27 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource
+  - community/Veille_États-Unis_2026-11-27__Régulation_et_gouvernance
 ---
 
 # Veille États-Unis 2026-11-08 : Perception publique et sociétale
@@ -15,4 +15,4 @@ tags:
 - [[tech-insider.org]] - `cites` [EXTRACTED]
 - [[vr.org]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Régulation_et_gouvernance

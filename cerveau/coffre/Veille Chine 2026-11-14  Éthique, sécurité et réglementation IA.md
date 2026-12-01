@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t4.md"
 type: "document"
-community: "Bureau of Industry and Security (BIS)"
+community: "AI Ethics, Security and Regulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bureau_of_Industry_and_Security_BIS
+  - community/AI_Ethics_Security_and_Regulation
 ---
 
 # Veille Chine 2026-11-14 : Éthique, sécurité et réglementation IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics, Security and Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bureau_of_Industry_and_Security_BIS
+#graphify/document #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation

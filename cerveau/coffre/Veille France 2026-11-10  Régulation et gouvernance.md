@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t1.md"
 type: "document"
-community: "Dario Amodei"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dario_Amodei
+  - community/AI_Act
 ---
 
 # Veille France 2026-11-10 : Régulation et gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Loi Darcos]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dario_Amodei
+#graphify/document #graphify/EXTRACTED #community/AI_Act

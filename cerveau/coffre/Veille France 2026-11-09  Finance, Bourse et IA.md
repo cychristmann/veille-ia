@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t2.md"
 type: "document"
-community: "Trust3 AI"
+community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
 ---
 
 # Veille France 2026-11-09 : Finance, Bourse et IA
 
-#graphify/document #graphify/EXTRACTED #community/Trust3_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail

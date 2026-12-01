@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Ministry of Education]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
 
 ## Top bridge nodes
-- [[Agent IA Apple]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community

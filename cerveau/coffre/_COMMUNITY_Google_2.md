@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Google
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/Google
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
+
+## Top bridge nodes
+- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community

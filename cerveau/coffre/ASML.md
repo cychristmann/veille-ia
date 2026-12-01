@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-24-2.md"
+source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "Amazon"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/ASML
 ---
 
 # ASML
@@ -21,4 +21,4 @@ tags:
 - [[Terafab]] - `references` [EXTRACTED]
 - [[Zeiss]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/ASML

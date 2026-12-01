@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Veille France 2026-11-19 : Marché, productivité et perspectives économiques
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[CopilotKit OpenBot]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
+- [[Feuilleton  Validation de la résolution de l'hypothèse de Riemann par l'IA]] - document - feuilletons/f-0036.md
+- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Lean & Mathlib]] - concept - feuilletons/f-0036.md
+- [[RSA]] - concept - dossiers/2026-11-28-2.md
+- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
+- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Applications sectorielles_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 4 communities
+- [[Hypothèse de Riemann]] - degree 10, connects to 3 communities
+- [[Lean & Mathlib]] - degree 2, connects to 1 community

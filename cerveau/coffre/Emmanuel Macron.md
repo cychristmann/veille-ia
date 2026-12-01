@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Dario Amodei"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dario_Amodei
+  - community/AI_Act
 ---
 
 # Emmanuel Macron
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-10  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dario_Amodei
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Veille Chine 2026-11-26
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Ark Invest]] - concept - veilles/veille-ia-us-2026-11-21-t1.md
+- [[Boltz]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[METR]] - concept - veilles/veille-ia-us-2026-11-21-t1.md
+- [[OpenRouter]] - concept - dossiers/2026-11-28-3.md
+- [[Signal]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Veille France 2026-11-22]] - document - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[Veille France 2026-11-23  Risques et cybersécurité]] - document - veilles/veille-ia-fr-2026-11-23-t3.md
+- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - document - veilles/veille-ia-us-2026-11-21-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +25,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27  Société, éthique et culture]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_ABB]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
-- [[Uber]] - degree 2, connects to 1 community
+- [[OpenRouter]] - degree 7, connects to 6 communities
+- [[Signal]] - degree 6, connects to 3 communities
+- [[Veille France 2026-11-22]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - degree 5, connects to 2 communities
+- [[METR]] - degree 2, connects to 1 community

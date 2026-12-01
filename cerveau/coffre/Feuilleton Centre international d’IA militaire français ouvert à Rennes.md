@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0023.md"
 type: "document"
-community: "Deletion Tuning"
+community: "Veille Chine 2026-11-25 : Recherche et Développement en IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Deletion_Tuning
+  - community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
 ---
 
 # Feuilleton: Centre international d’IA militaire français ouvert à Rennes
 
 ## Connections
-- [[Centre international d’IA militaire (Rennes)]] - `references` [EXTRACTED]
+- [[IA militaire]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Deletion_Tuning
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Foundry]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[LeftToSolve]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[StateBench]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[Torus]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - document - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
+- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - degree 4, connects to 1 community
+- [[InfoQ.cn]] - degree 2, connects to 1 community

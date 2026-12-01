@@ -22,7 +22,7 @@ members: 15
 - [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
 - [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
 - [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t1.md
+- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_JPMorgan_1]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-12]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Ministry of Education]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 - 1 edge to [[_COMMUNITY_Microsoft_2]]
 - 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_AI Act_2]]
+- 1 edge to [[_COMMUNITY_AI Act_3]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-17]] - degree 23, connects to 8 communities

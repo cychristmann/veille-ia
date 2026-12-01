@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-14-t2.md"
+source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Microsoft"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Mistral_AI
 ---
 
 # OpenAI
@@ -27,6 +27,7 @@ tags:
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Arizona Attorney General]] - `cites` [EXTRACTED]
 - [[Astra]] - `references` [EXTRACTED]
+- [[Astra (GPT-6.2)]] - `references` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[California]] - `references` [EXTRACTED]
 - [[California Attorney General]] - `references` [EXTRACTED]
@@ -37,7 +38,7 @@ tags:
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
 - [[ChatGPT Wallet]] - `references` [INFERRED]
 - [[Cisco]] - `references` [EXTRACTED]
-- [[Codex]] - `references` [INFERRED]
+- [[Codex]] - `references` [EXTRACTED]
 - [[Commerce Partner Playbook]] - `references` [EXTRACTED]
 - [[Control Room]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
@@ -47,12 +48,14 @@ tags:
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
+- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute]] - `conceptually_related_to` [INFERRED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-5.6]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `conceptually_related_to` [INFERRED]
 - [[GPT-6.2 Sol]] - `references` [EXTRACTED]
+- [[Greg Brockman]] - `conceptually_related_to` [INFERRED]
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[Jony Ive]] - `conceptually_related_to` [EXTRACTED]
 - [[July 2026 AI Incident]] - `references` [EXTRACTED]
@@ -65,6 +68,7 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Mubadala]] - `references` [EXTRACTED]
 - [[Navier-Stokes Problem]] - `references` [EXTRACTED]
+- [[Netomi]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenAI and Apple Lawsuit]] - `references` [EXTRACTED]
 - [[OpenAI vs Apple Legal Dispute]] - `references` [EXTRACTED]
@@ -73,7 +77,7 @@ tags:
 - [[Radeon Linux Driver]] - `references` [EXTRACTED]
 - [[Rob Bonta (California Attorney General)]] - `references` [EXTRACTED]
 - [[RubyGems]] - `references` [EXTRACTED]
-- [[Sam Altman]] - `references` [EXTRACTED]
+- [[Sam Altman]] - `conceptually_related_to` [INFERRED]
 - [[Saudi Government]] - `references` [EXTRACTED]
 - [[Shirudo]] - `conceptually_related_to` [EXTRACTED]
 - [[Tribunal fédéral de San Jose]] - `references` [EXTRACTED]
@@ -99,6 +103,9 @@ tags:
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28  Sécurité et abus]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-01  Industrie et entreprises]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-01  Recherche et innovation]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -106,6 +113,7 @@ tags:
 - [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
@@ -115,4 +123,4 @@ tags:
 - [[Visa]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t4.md"
 type: "document"
-community: "Libertify"
+community: "Veille Chine 2026-11-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Veille_Chine_2026-11-13
 ---
 
 # Veille France 2026-11-23 : IA dans la culture et l’éducation
@@ -14,4 +14,4 @@ tags:
 - [[Nicalis]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Libertify
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-13

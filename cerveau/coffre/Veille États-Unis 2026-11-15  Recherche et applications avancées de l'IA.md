@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "document"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "Veille États-Unis 2026-11-18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/Veille_États-Unis_2026-11-18
 ---
 
 # Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft Research]] - `references` [EXTRACTED]
 - [[NIH]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18

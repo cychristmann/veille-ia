@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t3.md"
 type: "concept"
-community: "Microsoft"
+community: "Veille France 2026-11-21 : Applications industrielles & produits"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Veille_France_2026-11-21__Applications_industrielles__produits
 ---
 
 # SWARM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits

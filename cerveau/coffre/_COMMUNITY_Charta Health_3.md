@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Top AI Tools to Learn in 2027, Ranked by Return on Your Time]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
+- [[Charta Health]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
 
 ## Live Query (requires Dataview plugin)
 

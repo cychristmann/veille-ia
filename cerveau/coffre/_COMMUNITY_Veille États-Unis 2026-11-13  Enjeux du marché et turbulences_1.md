@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Veille France 2026-11-18]] - document - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[OPPO]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

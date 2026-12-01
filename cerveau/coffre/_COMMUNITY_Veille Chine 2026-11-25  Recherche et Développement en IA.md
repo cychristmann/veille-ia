@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[MAGI-2]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - document - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[gBench]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - document - feuilletons/f-0023.md
+- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
+- [[IA militaire]] - concept - feuilletons/f-0023.md
 
 ## Live Query (requires Dataview plugin)
 

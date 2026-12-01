@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t3.md"
 type: "concept"
-community: "Centre d'IA militaire de Rennes"
+community: "Veille Outils & code 2026-11-17 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Centre_dIA_militaire_de_Rennes
+  - community/Veille_Outils__code_2026-11-17_T4
 ---
 
 # Conjecture de Riemann
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Centre_dIA_militaire_de_Rennes
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T4

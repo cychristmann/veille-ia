@@ -1,37 +1,30 @@
 ---
 type: community
-members: 24
+members: 17
 ---
 
 # Mistral
 
-**Members:** 24 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

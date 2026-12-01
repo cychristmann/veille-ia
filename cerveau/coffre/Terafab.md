@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-2.md"
 type: "concept"
-community: "Amazon"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/ASML
 ---
 
 # Terafab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASML]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/ASML

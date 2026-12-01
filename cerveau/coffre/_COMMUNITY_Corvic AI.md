@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Corvic AI
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Chine  comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs]] - document - dossiers/2026-11-12-2.md
+- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 

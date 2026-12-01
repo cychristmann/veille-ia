@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Feuilleton : Nouvelle génération de puces IA fonctionnant avec des ondes de lumière"
+community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
 ---
 
 # OPPO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ColorOS 17]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences

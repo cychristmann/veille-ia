@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Taotian Group
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[Gigabyte]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Kindo]] - concept - veilles/veille-ia-dev-2026-11-16-t4.md
-- [[Veille Outils & code 2026-11-16  Plateformes, marchés et produits IA]] - document - veilles/veille-ia-dev-2026-11-16-t4.md
+- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
 
 ## Live Query (requires Dataview plugin)
 

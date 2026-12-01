@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t5.md"
 type: "document"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "AI Agents"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/AI_Agents
 ---
 
 # Veille Outils & code 2026-11-22 (t5)
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `cites` [EXTRACTED]
 - [[Formal Verification]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/document #graphify/EXTRACTED #community/AI_Agents

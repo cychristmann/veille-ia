@@ -1,18 +1,14 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Helsing]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Rafael]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
 - [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t3.md
 - [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 - [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 - [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
@@ -28,13 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AMD_1]]
 - 1 edge to [[_COMMUNITY_Microsoft_2]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Shield AI_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
-- [[Palantir]] - degree 3, connects to 1 community
-- [[Helsing]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 2 communities

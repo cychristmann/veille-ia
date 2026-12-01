@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-15 : Matériel et robotique IA"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
+  - community/Claude_Code
 ---
 
 # Riemann Hypothesis
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Matériel_et_robotique_IA
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

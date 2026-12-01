@@ -28,15 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Nvidia_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 1 edge to [[_COMMUNITY_Amazon_2]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
 - [[Tencent]] - degree 15, connects to 8 communities

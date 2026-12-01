@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Blue J
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Vercel’s CEO thinks the next big AI speedup won’t come from smarter models]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

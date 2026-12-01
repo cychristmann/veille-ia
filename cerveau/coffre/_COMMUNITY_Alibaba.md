@@ -29,17 +29,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
 - 1 edge to [[_COMMUNITY_T-Head]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20_1]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
-- [[Alibaba]] - degree 11, connects to 7 communities
+- [[Alibaba]] - degree 12, connects to 8 communities
 - [[US Department of Commerce]] - degree 4, connects to 1 community
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - degree 4, connects to 1 community
 - [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - degree 2, connects to 1 community

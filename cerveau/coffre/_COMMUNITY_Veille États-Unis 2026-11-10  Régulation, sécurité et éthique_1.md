@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-11-25]] - document - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Artifact AI]] - concept - veilles/veille-ia-us-2026-11-10-t7.md
+- [[Veille États-Unis 2026-11-10  Autres articles]] - document - veilles/veille-ia-us-2026-11-10-t7.md
+- [[Venture Global]] - concept - veilles/veille-ia-us-2026-11-10-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +18,9 @@ members: 1
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-10  Autres articles]] - degree 3, connects to 1 community

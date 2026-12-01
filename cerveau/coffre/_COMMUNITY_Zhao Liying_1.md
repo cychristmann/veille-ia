@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Zhao Liying
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Impact sociétal de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t5.md
-- [[Veille France 2026-11-21  Société & culture]] - document - veilles/veille-ia-fr-2026-11-21-t5.md
+- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

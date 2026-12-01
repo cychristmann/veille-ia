@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/HM_Treasury
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Matériel et robotique IA]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 2 communities

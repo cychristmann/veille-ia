@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Deploying AI into Workplaces: What Leaders Need to Know"
+community: "MN Holdings"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+  - community/MN_Holdings
 ---
 
 # Counterpoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MN Holdings]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+#graphify/concept #graphify/INFERRED #community/MN_Holdings

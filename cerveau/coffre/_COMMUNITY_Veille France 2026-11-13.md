@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Veille France 2026-11-13
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Centre de défense IA à Rennes]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Enquête Malaisie sur filiale MegaspeedNvidia]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Mission Capgemini sur les risques cyber de l'IA]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Modèle économique IA d'Apple]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Politiques IA aux États-Unis]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Régulation IA en Australie]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Sommet inédit de l'UE sur l'IA]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[Veille France 2026-11-13]] - document - veilles/veille-ia-fr-2026-11-13-t3.md
-- [[xFusion]] - concept - veilles/veille-ia-fr-2026-11-13-t1.md
+- [[ThePaper.cn]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +23,3 @@ members: 9
 TABLE source_file, type FROM #community/Veille_France_2026-11-13
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-13]] - degree 11, connects to 3 communities

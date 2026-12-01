@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "Veille États-Unis 2026-11-19 : Financement et mouvements de marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché
 ---
 
 # Memorial Sloan Kettering
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Noetik]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché

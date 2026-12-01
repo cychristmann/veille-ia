@@ -1,17 +1,17 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
-type: "code"
-community: "Veille France 2026-11-15 : Réflexion et éthique"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+type: "concept"
+community: "IBM"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15__Réflexion_et_éthique
+  - community/IBM
 ---
 
 # Foundry
 
 ## Connections
 - [[Torus]] - `references` [EXTRACTED]
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-15__Réflexion_et_éthique
+#graphify/concept #graphify/EXTRACTED #community/IBM

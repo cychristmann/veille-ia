@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "concept"
-community: "Jensen Huang"
+community: "Qwen4-Max"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Qwen4-Max
 ---
 
 # Artex
@@ -18,8 +18,7 @@ tags:
 - [[Crystal Typhoon]] - `references` [EXTRACTED]
 - [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
 - [[DeepSeek Flash]] - `references` [EXTRACTED]
-- [[FBI]] - `references` [EXTRACTED]
-- [[GitHub]] - `references` [EXTRACTED]
+- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - `references` [EXTRACTED]
 - [[IA agentique]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Agent Framework]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Threat Intelligence]] - `references` [EXTRACTED]
@@ -35,4 +34,4 @@ tags:
 - [[Veille Outils & code 2026-11-15 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-Max

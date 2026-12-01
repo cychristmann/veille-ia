@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Taotian Group"
+community: "Cipher"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Taotian_Group
+  - community/Cipher
 ---
 
 # AI-Guided Drug Discovery
@@ -14,4 +14,4 @@ tags:
 - [[Enamine]] - `references` [EXTRACTED]
 - [[NamuICT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Taotian_Group
+#graphify/concept #graphify/EXTRACTED #community/Cipher

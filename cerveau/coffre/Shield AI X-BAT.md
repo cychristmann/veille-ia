@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t7.md"
 type: "concept"
-community: "AI Agents"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Google
 ---
 
 # Shield AI X-BAT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-14  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agents
+#graphify/concept #graphify/EXTRACTED #community/Google

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/AI_Governance
 ---
 
 # Li Qiang
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Governance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # AI Impact on Finance and Markets
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[LangGraph]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[OpenSearch]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Redis]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Uber Legal Redlining Agent]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[AI Impact on Finance and Markets]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[John Langford]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[Veille Chine 2026-11-14  Finance, investissement et IA]] - document - veilles/veille-ia-cn-2026-11-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/AI_Impact_on_Finance_and_Markets
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
+
+## Top bridge nodes
+- [[John Langford]] - degree 2, connects to 1 community

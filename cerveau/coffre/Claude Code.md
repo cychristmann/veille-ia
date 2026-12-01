@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Recherche, Modèles & Technologie"
+community: "Nvidia"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
+  - community/Nvidia
 ---
 
 # Claude Code
@@ -73,4 +73,4 @@ tags:
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
+#graphify/concept #graphify/EXTRACTED #community/Nvidia

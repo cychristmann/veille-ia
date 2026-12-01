@@ -27,7 +27,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
 - 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 3 communities

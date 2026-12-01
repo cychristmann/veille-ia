@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "Qwen4-Max"
+community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
 ---
 
 # ChatGPT
@@ -14,6 +14,7 @@ tags:
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[ChatGPT Wallet]] - `references` [EXTRACTED]
+- [[Minor Hotels]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/code #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière

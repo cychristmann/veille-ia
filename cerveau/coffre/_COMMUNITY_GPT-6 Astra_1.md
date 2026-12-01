@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Hub]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
+- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
+- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
+- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
+- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
+- [[ZDNet]] - concept - dossiers/2026-11-25-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
-- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
-- [[Hub]] - degree 2, connects to 1 community
+- [[Proposition de loi Darcos]] - degree 2, connects to 1 community
+- [[ZDNet]] - degree 2, connects to 1 community

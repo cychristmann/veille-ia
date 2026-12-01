@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t1.md"
 type: "code"
-community: "JPMorgan"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Veille_France_2026-11-12
 ---
 
 # Anthropic
@@ -26,6 +26,7 @@ tags:
 - [[Claude API]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `references` [EXTRACTED]
+- [[Claude Dispatch]] - `references` [EXTRACTED]
 - [[Claude Meetings]] - `references` [INFERRED]
 - [[Claude Sheet]] - `references` [EXTRACTED]
 - [[Claude Ship]] - `references` [EXTRACTED]
@@ -40,10 +41,11 @@ tags:
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
 - [[Feuilleton  Protestations et tensions autour d'Anthropic après son IPO]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust, réduit de 70 % la consommation CPU]] - `references` [EXTRACTED]
-- [[Feuilleton Anthropic réfute les accusations de sabotage de Claude]] - `references` [EXTRACTED]
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - `references` [EXTRACTED]
 - [[Goldman Sachs]] - `conceptually_related_to` [INFERRED]
 - [[IPO d'Anthropic]] - `references` [EXTRACTED]
 - [[Jacob Coxon]] - `references` [EXTRACTED]
+- [[Lattice Cryptography]] - `references` [EXTRACTED]
 - [[Leopold Aschenbrenner]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `conceptually_related_to` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
@@ -108,6 +110,8 @@ tags:
 - [[Veille France 2026-11-27  Société, éthique et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-01  Recherche et innovation]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
@@ -121,5 +125,7 @@ tags:
 - [[Veille États-Unis 2026-11-22  Applications et outils IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-01  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JPMorgan
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-12

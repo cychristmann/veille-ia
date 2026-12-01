@@ -17,6 +17,7 @@ tags:
 - [[Comité d'experts français]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon acquiert la startup IA Decart]] - `references` [EXTRACTED]
+- [[Feuilleton Amazon lève 13 milliards]] - `references` [EXTRACTED]
 - [[Feuilleton Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay]] - `references` [EXTRACTED]
 - [[Globalstar]] - `references` [EXTRACTED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
@@ -33,5 +34,6 @@ tags:
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Amazon

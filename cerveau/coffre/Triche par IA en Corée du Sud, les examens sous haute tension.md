@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "Veille États-Unis 2026-11-12 : IA dans l'éducation et la société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société
 ---
 
 # Triche par IA en Corée du Sud, les examens sous haute tension
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société

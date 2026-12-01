@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "concept"
-community: "Microsoft Outlook Outage"
+community: "Veille États-Unis 2026-11-18 (T1)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft_Outlook_Outage
+  - community/Veille_États-Unis_2026-11-18_T1
 ---
 
 # ABB
@@ -15,4 +15,4 @@ tags:
 - [[Intelleqt]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft_Outlook_Outage
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18_T1

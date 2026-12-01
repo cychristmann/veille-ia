@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Qwen4-Max
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Hy4 flash]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[MotrixSim1.0]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Qwen4-Max]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[Rubin]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Veille Chine 2026-11-16  Modèles et fondations]] - document - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Vercel]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +22,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
 
 ## Top bridge nodes
-- [[Qwen4-Max]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 2 communities
-- [[Hy4 flash]] - degree 3, connects to 2 communities
-- [[Vercel]] - degree 2, connects to 1 community
-- [[Rubin]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
+- [[DaisyRose-27B]] - degree 3, connects to 2 communities
+- [[Foundry IQ]] - degree 3, connects to 2 communities

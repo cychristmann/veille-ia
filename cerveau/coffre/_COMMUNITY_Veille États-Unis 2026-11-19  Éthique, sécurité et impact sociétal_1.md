@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
+- [[Veille Outils & code 2026-11-21  Autres articles]] - document - veilles/veille-ia-dev-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Tencent
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI证明了黎曼猜想？一份只有机器能读懂的证明，意义何在]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[AI遭遇血洗！英伟达蒸发18万亿，AI盛宴要落幕了吗？]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[All in AI，产业再造——中欧创业营15期正式启航]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Anthropic上市是AI的明斯基时刻]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[A股奇迹日！超150只个股涨停，物理AI板块全天强势]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - document - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[“AI赋能·电商助农”花都区2026年数字农业直播（短视频）技能竞赛]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[亚太市场周一全线走弱，全球AI交易继续挤泡沫]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[北汽产投刘培龙：AI热潮之下，盲目出手往往铩羽而归]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[大摩重算Meta(META.US)这本账：AI投入推高费用]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Threat Intelligence Group]] - concept - veilles/veille-ia-us-2026-11-18-t5.md
+- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +25,15 @@ members: 13
 TABLE source_file, type FROM #community/Tencent
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27  Société, éthique et culture]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+
+## Top bridge nodes
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 3 communities
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - degree 5, connects to 1 community
+- [[NCSC]] - degree 2, connects to 1 community
+- [[Threat Intelligence Group]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t4.md"
 type: "concept"
-community: "Entire"
+community: "Taotian Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Entire
+  - community/Taotian_Group
 ---
 
 # AI Market Dynamics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Entire
+#graphify/concept #graphify/EXTRACTED #community/Taotian_Group

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[GPT-6 Luna]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Veille Outils & code 2026-11-29  Autres articles]] - document - veilles/veille-ia-dev-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Affaire Thélyson Orélien]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[EPFL]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Gods Don't Give Gifts (Film)]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Jean-Paul Charpin]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Sarah El Haïry]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Veille France 2026-11-14  Société, éducation et culture]] - document - veilles/veille-ia-fr-2026-11-14-t1.md
+- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
+- [[Feuilleton f-0037]] - document - feuilletons/f-0037.md
+- [[Modèles IA Chinois]] - concept - feuilletons/f-0037.md
+- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
+- [[Russie]] - concept - dossiers/2026-11-25-1.md
+- [[États-Unis]] - concept - feuilletons/f-0037.md
 
 ## Live Query (requires Dataview plugin)
 

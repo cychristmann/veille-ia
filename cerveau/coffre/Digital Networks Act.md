@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "Le Monde Pixels"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Le_Monde_Pixels
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Digital Networks Act
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cisco]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Le_Monde_Pixels
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

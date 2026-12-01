@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t7.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/Veille_Chine_2026-11-20
 ---
 
 # Grab AI Code Security Strategy
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

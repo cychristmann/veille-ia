@@ -1,17 +1,16 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "document"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Risques financiers de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Risques_financiers_de_lIA
 ---
 
 # Feuilleton: L'IA en tête des risques pour la stabilité financière
 
 ## Connections
-- [[Federal Reserve]] - `references` [EXTRACTED]
-- [[Feng Runhuan]] - `references` [EXTRACTED]
+- [[Risques financiers de l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/document #graphify/EXTRACTED #community/Risques_financiers_de_lIA

@@ -11,6 +11,7 @@ tags:
 # Martin Cid Magazine
 
 ## Connections
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - `cites` [EXTRACTED]
 - [[GPT-6 Astra]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]

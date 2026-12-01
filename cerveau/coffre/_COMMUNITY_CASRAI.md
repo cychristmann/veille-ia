@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[CASRAI]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
-- [[Cellular AI Models]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[China Securities Regulatory Commission]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
-- [[EDPB]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[San Joaquin County]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
-- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - document - veilles/veille-ia-us-2026-11-18-t3.md
+- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +21,3 @@ members: 6
 TABLE source_file, type FROM #community/CASRAI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]]
-
-## Top bridge nodes
-- [[CASRAI]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - degree 5, connects to 2 communities

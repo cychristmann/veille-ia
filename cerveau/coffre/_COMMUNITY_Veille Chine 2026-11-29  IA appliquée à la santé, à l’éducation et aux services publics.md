@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille Chine 2026-11-29 : IA appliquée à la santé, à l’éducation et aux services publics
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
-- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
-- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
-- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
-- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
+- [[Business AM]] - document - feuilletons/f-0058.md
+- [[Clubic]] - document - feuilletons/f-0058.md
+- [[Courrier international]] - document - feuilletons/f-0058.md
+- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - document - feuilletons/f-0058.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+
+## Top bridge nodes
+- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - degree 4, connects to 1 community

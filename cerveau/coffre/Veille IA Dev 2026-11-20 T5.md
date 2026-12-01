@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t5.md"
 type: "document"
-community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # Veille IA Dev 2026-11-20 T5
@@ -15,4 +15,4 @@ tags:
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
 - [[Shoply AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

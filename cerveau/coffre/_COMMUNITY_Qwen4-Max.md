@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Qwen4-Max
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Amazon Bedrock]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
-- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Enterprise Data Controls]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Enterprise Frontier Safeguards]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[NVIDIA NeMo Switchyard]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Artex]] - concept - feuilletons/f-0030.md
+- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
+- [[Commission européenne]] - concept - dossiers/2026-11-27-1.md
+- [[Crystal Typhoon]] - concept - dossiers/2026-11-27-1.md
+- [[DeepSeek Flash]] - concept - dossiers/2026-11-16-1.md
+- [[European Commission]] - concept - dossiers/2026-11-21-1.md
+- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
+- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
+- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Nmap]] - concept - dossiers/2026-11-16-1.md
+- [[ODNI]] - concept - dossiers/2026-11-27-1.md
+- [[Onyx Sleet]] - concept - dossiers/2026-11-27-1.md
+- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
+- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
+- [[Storm-0940]] - concept - dossiers/2026-11-21-1.md
+- [[Storm-3358]] - concept - dossiers/2026-11-16-1.md
+- [[Sysper]] - concept - dossiers/2026-11-21-1.md
+- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
+- [[curl]] - concept - dossiers/2026-11-16-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,24 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 2 edges to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière_1]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
-- 1 edge to [[_COMMUNITY_JPMorgan_1]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-14  Société, éducation et culture]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Nvidia_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 4 communities
-- [[Amazon Bedrock]] - degree 8, connects to 4 communities
-- [[DaisyRose-27B]] - degree 3, connects to 2 communities
-- [[Foundry IQ]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 1 community
+- [[Artex]] - degree 22, connects to 7 communities
+- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community

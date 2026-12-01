@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-22-t5.md"
+source_file: "veilles/veille-ia-us-2026-11-12-t2.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/AI_Agents
 ---
 
 # AI Agents
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

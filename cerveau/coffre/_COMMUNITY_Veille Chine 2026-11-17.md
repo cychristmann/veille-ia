@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Chine 2026-11-17
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[AI 新业态纳税]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
+- [[Google Cloud]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
+- [[Industrial AI]] - concept - veilles/veille-ia-cn-2026-11-17-t1.md
+- [[Veille Chine 2026-11-17]] - document - veilles/veille-ia-cn-2026-11-17-t6.md
+- [[苹果手机 AI 功能]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,15 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-17
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Microsoft_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-17]] - degree 11, connects to 7 communities

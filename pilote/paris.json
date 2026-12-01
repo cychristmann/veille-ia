@@ -899,7 +899,7 @@
    "id": "2026-11-26-1",
    "date": "2026-11-26",
    "echeance": "2026-12-01",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "GitHub",
    "sections": [
     "dev"
@@ -915,7 +915,9 @@
    "probabilite_ia": 0.61,
    "probabilite_stat": 0.62,
    "historique": "7/11",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 13,
+   "resolu_le": "2026-12-01"
   },
   {
    "id": "2026-11-26-2",
@@ -1078,6 +1080,78 @@
    "probabilite": 0.61,
    "enonce": "Jensen Huang : au plus 11 articles (toutes sections) sur les 3 prochains jours",
    "raisonnement": "Jensen Huang bénéficie d'une visibilité accrue avec le lancement imminent d'une nouvelle architecture GPU; toutefois, le nombre d'articles reste modéré, rendant plausible un maximum de 11 mentions.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-01-1",
+   "date": "2026-12-01",
+   "echeance": "2026-12-04",
+   "statut": "en_cours",
+   "entite": "NVIDIA",
+   "sections": [
+    "us"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "NVIDIA : au moins 8 articles (États-Unis) sur les 3 prochains jours",
+   "raisonnement": "NVIDIA US articles ont explosé cette semaine (15,10,15) et un nouveau partenariat avec un grand constructeur américain sera annoncé demain, mais la tendance devrait se stabiliser rapidement.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-01-2",
+   "date": "2026-12-01",
+   "echeance": "2026-12-04",
+   "statut": "en_cours",
+   "entite": "ChatGPT",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.65,
+   "enonce": "ChatGPT : au plus 12 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "ChatGPT en France a déjà atteint 6 articles hier après la sortie d'une mise à jour majeure; le pic est passé et le volume devrait rester sous 7 pendant les deux prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-01-3",
+   "date": "2026-12-01",
+   "echeance": "2026-12-04",
+   "statut": "en_cours",
+   "entite": "Meta",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "Meta : au plus 8 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Meta montre une baisse constante depuis la polémique sur les publicités, et les prévisions historiques (14/20) sont déjà élevées ; aucune annonce majeure n'est prévue, donc le plafond de 8 articles est réaliste.",
    "phrase_ia": "",
    "rejoue": false,
    "probabilite_ia": 0.66,

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "ANSM"
+community: "Shield AI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ANSM
+  - community/Shield_AI
 ---
 
 # Cognizant
@@ -14,4 +14,4 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ANSM
+#graphify/code #graphify/EXTRACTED #community/Shield_AI

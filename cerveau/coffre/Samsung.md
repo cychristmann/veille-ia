@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0024.md"
+source_file: "feuilletons/f-0001.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -16,6 +16,7 @@ tags:
 - [[Data Centers]] - `references` [EXTRACTED]
 - [[Huawei]] - `conceptually_related_to` [EXTRACTED]
 - [[Humanoid Robot]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Rebellions]] - `references` [EXTRACTED]
 - [[Recompose]] - `references` [INFERRED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]

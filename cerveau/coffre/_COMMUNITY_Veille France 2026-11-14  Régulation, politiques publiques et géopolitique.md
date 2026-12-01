@@ -1,22 +1,18 @@
 ---
 type: community
-members: 9
+members: 5
 ---
 
 # Veille France 2026-11-14 : Régulation, politiques publiques et géopolitique
 
-**Members:** 9 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[CNBC]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Agent Pay]] - concept - dossiers/2026-11-17-2.md
+- [[ChatGPT Pro]] - concept - dossiers/2026-11-17-2.md
+- [[ChatGPT Wallet]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Mastercard]] - concept - feuilletons/f-0019.md
+- [[Verifiable Intent]] - concept - dossiers/2026-11-17-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
+- 2 edges to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_AI Act_2]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 1 community
-- [[Pony.ai]] - degree 2, connects to 1 community
+- [[ChatGPT Wallet]] - degree 7, connects to 4 communities
+- [[Mastercard]] - degree 4, connects to 2 communities

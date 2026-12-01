@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-29-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Éthique et société"
+community: "Veille France 2026-11-23 : Marchés financiers et économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
+  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
 ---
 
 # Geoffrey Irving
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques

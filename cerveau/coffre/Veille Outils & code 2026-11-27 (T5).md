@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t5.md"
 type: "document"
-community: "Veille France 2026-11-27 : Finance et économie"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Finance_et_économie
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # Veille Outils & code 2026-11-27 (T5)
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-27__Finance_et_économie
+#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
+type: "concept"
 community: "Jensen Huang"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Jensen_Huang
 ---
@@ -12,9 +12,7 @@ tags:
 
 ## Connections
 - [[Alice Huang]] - `references` [EXTRACTED]
-- [[Congrès américain]] - `references` [EXTRACTED]
 - [[Dossier Scandale Nvidia]] - `references` [EXTRACTED]
-- [[Feuilleton Jensen Huang auditionné par le Congrès sur l’accès chinois aux puces IA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
@@ -29,9 +27,11 @@ tags:
 - [[Veille France 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-13  Impact sociétal & Débats publics]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-15  Recherche, outils et modèles IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

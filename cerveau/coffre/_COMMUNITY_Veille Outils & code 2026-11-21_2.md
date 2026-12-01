@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[OpenAI Daybreak]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,13 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Nvidia_2]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
 - 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 7 communities
+- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 5 communities
+- [[dspy-wsp]] - degree 2, connects to 1 community

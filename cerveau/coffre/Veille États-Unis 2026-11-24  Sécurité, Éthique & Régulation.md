@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-18 : Financement et marché"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Financement_et_marché
+  - community/AI_Governance
 ---
 
 # Veille États-Unis 2026-11-24 : Sécurité, Éthique & Régulation
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

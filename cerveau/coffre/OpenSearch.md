@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Veille États-Unis 2026-11-20 : Gouvernance, sécurité et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation
 ---
 
 # OpenSearch
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Uber Legal Redlining Agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[CSIRT européens]] - concept - dossiers/2026-11-27-1.md
+- [[Stop Dirty Data Centers]] - concept - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 

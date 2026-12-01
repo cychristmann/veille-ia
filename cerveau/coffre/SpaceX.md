@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
+type: "concept"
 community: "SpaceX"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -17,9 +17,13 @@ tags:
 - [[Cursor]] - `conceptually_related_to` [INFERRED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
+- [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `references` [EXTRACTED]
 - [[Feuilleton SpaceX déploie un million de satellites dédiés à l'IA en orbite]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Grok AI]] - `references` [EXTRACTED]
+- [[Kyber Galaxy]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [INFERRED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `shares_data_with` [INFERRED]
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
@@ -41,5 +45,6 @@ tags:
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

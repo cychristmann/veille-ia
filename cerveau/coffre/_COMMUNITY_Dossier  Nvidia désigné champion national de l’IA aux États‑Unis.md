@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Dossier : Nvidia désigné champion national de l’IA aux États‑Unis
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Chine]] - concept - feuilletons/f-0001.md
-- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[TSMC]] - concept - feuilletons/f-0001.md
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,13 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles_1]]
-
-## Top bridge nodes
-- [[TSMC]] - degree 3, connects to 1 community
-- [[Schneider Electric]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 1 community

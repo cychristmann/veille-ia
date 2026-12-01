@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Veille Outils & code 2026-11-15
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
-- [[Feuilleton  Validation de la résolution de l'hypothèse de Riemann par l'IA]] - document - feuilletons/f-0036.md
-- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Lean & Mathlib]] - concept - feuilletons/f-0036.md
-- [[RSA]] - concept - dossiers/2026-11-28-2.md
-- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
-- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Claude Fable]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[CoReMem]] - concept - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[Datasette Agent]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
+- [[DuckLake]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[GLM-5.4]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[datasette-llm]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
+- [[datasette-vega]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[termix_ai]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Matériel et robotique IA]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 2 edges to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Nvidia_2]]
+- 1 edge to [[_COMMUNITY_DeepSeek_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_2]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 10, connects to 3 communities
-- [[Lean & Mathlib]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 6 communities
+- [[datasette-llm]] - degree 3, connects to 1 community

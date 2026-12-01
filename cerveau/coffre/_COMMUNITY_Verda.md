@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Verda
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[LocalAI]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

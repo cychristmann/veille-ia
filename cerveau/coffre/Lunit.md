@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "YTL Power"
+community: "Lumbra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YTL_Power
+  - community/Lumbra
 ---
 
 # Lunit
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[M42]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YTL_Power
+#graphify/concept #graphify/EXTRACTED #community/Lumbra

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0042.md"
 type: "document"
-community: "Veille France 2026-11-12"
+community: "Cortex"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12
+  - community/Cortex
 ---
 
 # Feuilleton: Snowflake lance des agents IA autonomes pour les entreprises
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Snowflake]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12
+#graphify/document #graphify/EXTRACTED #community/Cortex

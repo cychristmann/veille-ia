@@ -14,6 +14,7 @@ tags:
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - `references` [EXTRACTED]
 - [[David Tepper]] - `references` [EXTRACTED]
 - [[Li Feifei]] - `references` [EXTRACTED]
+- [[Neysa Networks]] - `references` [EXTRACTED]
 - [[Unsloth]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-11-10  AI芯片与算力]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17 (T5)]] - `references` [EXTRACTED]

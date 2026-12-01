@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Microsoft Outlook Outage
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ABB]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
-- [[HiPerGuard 34,5 kV]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Intelleqt]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
-- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - document - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Andy Burnham]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Gabriel Attal]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Veille France 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 2 communities

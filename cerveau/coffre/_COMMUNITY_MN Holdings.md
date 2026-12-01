@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # MN Holdings
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - document - veilles/veille-ia-us-2026-11-30-t3.md
-- [[Cardano founder Charles Hoskinson addresses AI cryptography rumors]] - document - veilles/veille-ia-us-2026-11-30-t3.md
-- [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - document - veilles/veille-ia-us-2026-11-30-t3.md
-- [[‘Like Being Friends With Your Drug Dealer’ Inside AA for AI]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/MN_Holdings
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_JPMorgan_1]]
-
-## Top bridge nodes
-- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - degree 2, connects to 1 community

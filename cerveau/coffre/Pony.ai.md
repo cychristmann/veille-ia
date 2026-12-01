@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t6.md"
 type: "concept"
-community: "Veille France 2026-11-14 : Régulation, politiques publiques et géopolitique"
+community: "Veille États-Unis 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-14__Régulation_politiques_publiques_et_géopolitique
+  - community/Veille_États-Unis_2026-11-18
 ---
 
 # Pony.ai
@@ -14,4 +14,4 @@ tags:
 - [[Gasgoo]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-14__Régulation_politiques_publiques_et_géopolitique
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18

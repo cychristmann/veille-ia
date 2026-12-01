@@ -41,6 +41,7 @@ tags:
 - [[TPU 8i Max]] - `references` [EXTRACTED]
 - [[TPU 8tx]] - `references` [EXTRACTED]
 - [[Threat Intelligence Group]] - `references` [INFERRED]
+- [[US Congress]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
@@ -61,5 +62,7 @@ tags:
 - [[Veille États-Unis 2026-11-22  Applications et outils IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Google

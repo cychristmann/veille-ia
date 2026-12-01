@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ripik.ai]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Geoffrey Irving]] - concept - dossiers/2026-11-29-1.md
 
 ## Live Query (requires Dataview plugin)
 

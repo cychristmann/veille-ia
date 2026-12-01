@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+community: "Dossier : Jouets dotés de chatbots IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/Dossier__Jouets_dotés_de_chatbots_IA
 ---
 
 # 托普云农发布智能（AI）虫情测报灯9.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Veille France 2026-11-27 : Finance et économie"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Finance_et_économie
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # Model Context Protocol (MCP)
@@ -22,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-11-30  Autres articles]] - `references` [EXTRACTED]
 - [[datasette-mcp]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-27__Finance_et_économie
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

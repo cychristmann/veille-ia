@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Dossier: Google TV 100% IA
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
-- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
-- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
-- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
-- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
-- [[ZDNet]] - concept - dossiers/2026-11-25-2.md
+- [[AMI Labs]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[JEPA Architecture]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[MoEngage Merlin AI]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Model Context Protocol (MCP)]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Shoply AI]] - concept - veilles/veille-ia-dev-2026-11-20-t5.md
+- [[Veille IA Dev 2026-11-20 T5]] - document - veilles/veille-ia-dev-2026-11-20-t5.md
+- [[Veille Outils & code 2026-11-27 (T5)]] - document - veilles/veille-ia-dev-2026-11-27-t5.md
+- [[Veille Outils & code 2026-11-28]] - document - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Veille Outils & code 2026-11-30  Autres articles]] - document - veilles/veille-ia-dev-2026-11-30-t6.md
+- [[datasette-mcp]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
+- 3 edges to [[_COMMUNITY_Nvidia_2]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
 
 ## Top bridge nodes
-- [[Proposition de loi Darcos]] - degree 2, connects to 1 community
-- [[ZDNet]] - degree 2, connects to 1 community
+- [[Model Context Protocol (MCP)]] - degree 10, connects to 4 communities
+- [[Veille Outils & code 2026-11-28]] - degree 3, connects to 1 community
+- [[Veille IA Dev 2026-11-20 T5]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-27 (T5)]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-30  Autres articles]] - degree 2, connects to 1 community

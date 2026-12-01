@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t4.md"
 type: "document"
-community: "SpaceX"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_France_2026-11-12
 ---
 
 # Veille France 2026-11-26 : Impact sociétal et économique
@@ -18,4 +18,4 @@ tags:
 - [[IA dans le recrutement]] - `conceptually_related_to` [EXTRACTED]
 - [[IA et Responsabilité Sociétale des Entreprises]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SpaceX
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12

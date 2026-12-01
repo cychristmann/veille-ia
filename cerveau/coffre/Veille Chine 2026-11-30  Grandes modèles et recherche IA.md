@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t6.md"
 type: "document"
-community: "Qwen"
+community: "GPT-6 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/GPT-6_Astra
 ---
 
 # Veille Chine 2026-11-30 : Grandes modèles et recherche IA
@@ -17,4 +17,4 @@ tags:
 - [[SAP]] - `references` [EXTRACTED]
 - [[Sakana AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

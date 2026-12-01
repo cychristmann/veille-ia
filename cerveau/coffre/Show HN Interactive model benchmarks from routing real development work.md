@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
 type: "document"
-community: "Google"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Show HN: Interactive model benchmarks from routing real development work
@@ -15,4 +15,4 @@ tags:
 - [[SWE-2.1]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

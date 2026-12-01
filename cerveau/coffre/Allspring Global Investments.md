@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "concept"
-community: "Retail VR"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Retail_VR
+  - community/Gemini_4_Hydrogen
 ---
 
 # Allspring Global Investments
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gary Tan]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Retail_VR
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen

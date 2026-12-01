@@ -21,6 +21,7 @@ tags:
 - [[Shield AI]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12  Coût, tokenomics et optimisation]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-18]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22 (t4)]] - `cites` [EXTRACTED]

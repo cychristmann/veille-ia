@@ -38,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-13  Applications & Outils IA]] - degree 10, connects to 1 community

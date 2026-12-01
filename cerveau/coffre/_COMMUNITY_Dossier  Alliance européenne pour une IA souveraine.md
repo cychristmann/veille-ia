@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Dossier : Alliance européenne pour une IA souveraine
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[01net.com]] - concept - dossiers/2026-11-17-3.md
-- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
-- [[Dossier L’impact de l’automatisation par l’IA]] - document - dossiers/2026-11-17-3.md
-- [[OCDE]] - concept - dossiers/2026-11-17-3.md
-- [[PwC]] - concept - dossiers/2026-11-17-3.md
-- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
-- [[latribune.fr]] - concept - dossiers/2026-11-17-3.md
-- [[rts.ch]] - document - dossiers/2026-11-28-3.md
-- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
+- [[Broadcom]] - concept - veilles/veille-ia-us-2026-11-11-t6.md
+- [[ChatPlayground AI]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Michael Burry]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Oracle]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Veille États-Unis 2026-11-11  Autres articles]] - document - veilles/veille-ia-us-2026-11-11-t6.md
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - document - veilles/veille-ia-us-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +21,17 @@ members: 9
 TABLE source_file, type FROM #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Apple]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 3 communities
+- [[Broadcom]] - degree 4, connects to 2 communities
+- [[Michael Burry]] - degree 3, connects to 2 communities
+- [[Oracle]] - degree 3, connects to 1 community

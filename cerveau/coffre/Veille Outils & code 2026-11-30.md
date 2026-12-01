@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-20 : Recherche, Modèles & Technologie"
+community: "Nvidia"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
+  - community/Nvidia
 ---
 
 # Veille Outils & code 2026-11-30
@@ -18,4 +18,4 @@ tags:
 - [[Claude Trading Skills]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
+#graphify/document #graphify/EXTRACTED #community/Nvidia

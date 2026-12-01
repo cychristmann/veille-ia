@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-24 : Applications sectorielles"
+community: "Veille Outils & code 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-24__Applications_sectorielles
+  - community/Veille_Outils__code_2026-11-20
 ---
 
 # Veille Outils & code 2026-11-19 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Cursor]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Applications_sectorielles
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20

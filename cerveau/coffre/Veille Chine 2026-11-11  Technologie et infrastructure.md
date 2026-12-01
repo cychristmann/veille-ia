@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-19 : Infrastructure et Technologie IA"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-19__Infrastructure_et_Technologie_IA
+  - community/Jensen_Huang
 ---
 
 # Veille Chine 2026-11-11 : Technologie et infrastructure
@@ -14,4 +14,4 @@ tags:
 - [[Opus 5.5]] - `references` [EXTRACTED]
 - [[Shengquan Group]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Infrastructure_et_Technologie_IA
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
