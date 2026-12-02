@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Dossier: Google TV 100% IA"
+community: "Veille Outils & code 2026-11-27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Veille_Outils__code_2026-11-27
 ---
 
 # datasette-mcp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Model Context Protocol (MCP)]] - `implements` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27

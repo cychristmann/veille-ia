@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t7.md"
 type: "document"
-community: "Zhao Liying"
+community: "AWS AI productivity tools"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Zhao_Liying
+  - community/AWS_AI_productivity_tools
 ---
 
 # Veille Chine 2026-11-26 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Bochuan Data]] - `references` [EXTRACTED]
 - [[Xinghaitu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Zhao_Liying
+#graphify/document #graphify/EXTRACTED #community/AWS_AI_productivity_tools

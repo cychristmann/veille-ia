@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Robin Li
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
-- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
-- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
-- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
-- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
+- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 

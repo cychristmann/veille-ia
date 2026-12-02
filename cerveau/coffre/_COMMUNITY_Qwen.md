@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Qwen
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AWS Lambda]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Cursor Claude Code Extension Incident]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[FireworksAI Hack]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[Google Chubby]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[OpenCode]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Qwen]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Thinking Machines Lab]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
-- [[Uber's Secure AI Framework]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[Unsloth Desktop]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
-- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - document - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[AMD]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
+- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,17 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[Qwen]] - degree 11, connects to 7 communities
-- [[OpenCode]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - degree 5, connects to 1 community
+- [[AMD]] - degree 10, connects to 5 communities
+- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/Veille_France_2026-11-20
 ---
 
 # Cairn AI Platform
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20

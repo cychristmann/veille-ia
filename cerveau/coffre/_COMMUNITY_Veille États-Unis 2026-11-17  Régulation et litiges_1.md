@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # Veille États-Unis 2026-11-17 : Régulation et litiges
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-21  Plateformes et intégrations IA]] - document - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

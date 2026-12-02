@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-30-t5.md"
+source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Veille France 2026-11-13"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-13
+  - community/DeepSeek
 ---
 
 # ThePaper.cn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-13
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

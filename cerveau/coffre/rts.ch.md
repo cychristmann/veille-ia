@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "document"
-community: "Jensen Huang"
+community: "HM Treasury"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/HM_Treasury
 ---
 
 # rts.ch
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Fracture IA entre l’Occident et la Chine]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/HM_Treasury

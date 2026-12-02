@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-11-30  IA dans l'éducation et la formation]] - document - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[French.people.cn]] - document - feuilletons/f-0048.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-18"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18
+  - community/Veille_France_2026-11-20
 ---
 
 # KAIST
@@ -14,4 +14,4 @@ tags:
 - [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20

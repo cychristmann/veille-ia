@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Equasens]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Synapse Medicine]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Veille France 2026-11-12  Applications IA en santé et société]] - document - veilles/veille-ia-fr-2026-11-12-t3.md
+- [[AI Regulation]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Character.ai]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +18,3 @@ members: 3
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-26__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-12  Applications IA en santé et société]] - degree 2, connects to 1 community

@@ -21,7 +21,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-01  Sécurité et confiance IA]] - degree 3, connects to 2 communities

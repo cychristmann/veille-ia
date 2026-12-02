@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "document"
-community: "Nvidia"
+community: "Libertify"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/Libertify
 ---
 
 # Veille Outils & code 2026-11-30
@@ -18,4 +18,4 @@ tags:
 - [[Claude Trading Skills]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nvidia
+#graphify/document #graphify/EXTRACTED #community/Libertify

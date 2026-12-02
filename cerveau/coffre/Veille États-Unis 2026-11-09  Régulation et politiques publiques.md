@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t1.md"
 type: "document"
-community: "Lenovo"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Veille_Chine_2026-11-20
 ---
 
 # Veille États-Unis 2026-11-09 : Régulation et politiques publiques
@@ -17,4 +17,4 @@ tags:
 - [[Inside Global Tech]] - `cites` [EXTRACTED]
 - [[News 5 Cleveland WEWS]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lenovo
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

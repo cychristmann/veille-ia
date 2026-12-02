@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "concept"
-community: "Microsoft"
+community: "Veille France 2026-11-23 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Veille_France_2026-11-23__Régulation_et_gouvernance
 ---
 
 # Banque Centrale Européenne (BCE)
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  IA  risque systémique pour la stabilité financière]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Régulation_et_gouvernance

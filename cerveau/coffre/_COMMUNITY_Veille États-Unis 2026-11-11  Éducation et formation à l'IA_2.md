@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-11 : Éducation et formation à l'IA
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Affaire de triche IA au baccalauréat sud‑coréen  le ministre de l’Éducation démissionne]] - document - dossiers/2026-11-22-2.md
+- [[datasette-cluster-map]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[datasette-leaflet]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 

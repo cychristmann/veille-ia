@@ -1,16 +1,17 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "document"
-community: "Risques financiers de l'IA"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Risques_financiers_de_lIA
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # Feuilleton: L'IA en tête des risques pour la stabilité financière
 
 ## Connections
-- [[Risques financiers de l'IA]] - `conceptually_related_to` [EXTRACTED]
+- [[Federal Reserve]] - `references` [EXTRACTED]
+- [[Risques financiers liés à l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Risques_financiers_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Nanjing University of Aeronautics and Astronautics
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
+- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 

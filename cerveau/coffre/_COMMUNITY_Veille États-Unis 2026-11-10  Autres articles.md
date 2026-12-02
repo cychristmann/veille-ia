@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Veille États-Unis 2026-11-10 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - document - veilles/veille-ia-us-2026-11-30-t3.md
-- [[Cardano founder Charles Hoskinson addresses AI cryptography rumors]] - document - veilles/veille-ia-us-2026-11-30-t3.md
-- [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - document - veilles/veille-ia-us-2026-11-30-t3.md
-- [[‘Like Being Friends With Your Drug Dealer’ Inside AA for AI]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - document - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Veille Chine 2026-11-28  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[中国新闻网]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[华尔街见闻]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[证券之星]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - degree 5, connects to 1 community
+- [[IT之家]] - degree 2, connects to 1 community

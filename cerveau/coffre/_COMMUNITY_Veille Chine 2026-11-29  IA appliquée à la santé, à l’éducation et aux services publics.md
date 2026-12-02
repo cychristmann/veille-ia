@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Veille Chine 2026-11-29 : IA appliquée à la santé, à l’éducation et aux services publics
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Business AM]] - document - feuilletons/f-0058.md
-- [[Clubic]] - document - feuilletons/f-0058.md
-- [[Courrier international]] - document - feuilletons/f-0058.md
-- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - document - feuilletons/f-0058.md
+- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +21,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-
-## Top bridge nodes
-- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - degree 4, connects to 1 community

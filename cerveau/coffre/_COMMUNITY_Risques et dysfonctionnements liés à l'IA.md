@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Federal Aviation Administration (FAA)]] - concept - veilles/veille-ia-us-2026-11-14-t1.md
-- [[SMART AI System]] - concept - veilles/veille-ia-us-2026-11-14-t1.md
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - document - veilles/veille-ia-us-2026-11-14-t1.md
+- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +18,3 @@ members: 3
 TABLE source_file, type FROM #community/Risques_et_dysfonctionnements_liés_à_lIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - degree 3, connects to 1 community

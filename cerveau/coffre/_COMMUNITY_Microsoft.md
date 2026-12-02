@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Microsoft
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Gemini Decisions]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[18 Jobs ‘A Recession Can’t Kill & Artificial Intelligence Can’t Take’]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[A Layman Thinks About AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[AI roadmap for ecology foundation models, Nov 2026]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Barzilay and Collins Win the 2026 Pritzker Prize for AI in Science Research Excellence]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[CEO Talks Rémy Baume on Using Customer Insights and AI to Drive Growth at Printemps]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Future of AI brain models sparks debate]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[How AI Security Models Are Redefining Banking Resilience]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Japan's Atlas raises $626K for relationship-building AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[LightSite AI Reports Gaps in Website Answers to AI Agent Requests]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Meta Expands Instagram AI Age Checks Worldwide]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Meta's AI Bot Won’t Revolutionize Your Finances]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Microsoft's $5,899 AI Laptop Is Here, and You Should Absolutely Not Buy It]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[PODCAST Anthropic heads for the ultimate AI benchmark]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[US and China are failing the same AI race, only differently]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Veille États-Unis 2026-11-12]] - document - veilles/veille-ia-us-2026-11-12-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +31,3 @@ members: 13
 TABLE source_file, type FROM #community/Microsoft
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_ABB]]
-- 1 edge to [[_COMMUNITY_Cortex]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-12]] - degree 14, connects to 4 communities
-- [[Gemini Decisions]] - degree 3, connects to 1 community

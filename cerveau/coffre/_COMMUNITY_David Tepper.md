@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Adoption IA en entreprise]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Afep-Medef]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Chine  78 normes internationales IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Google-Agent]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[IA et relation humaine]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Impact IA sur l'information locale]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Protection des données personnelles avec IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Veille France 2026-11-25  Société, éthique et éducation]] - document - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[CircleCI]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[GitHub Issue Statuses and Repository Boards]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[Google Gemini Notebook]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[Ladybird Browser]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[Netflix SDLC]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[OpenAI Dots]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[OpenAI and Cisco Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[Veille Outils & code 2026-11-24 (T4)]] - document - veilles/veille-ia-dev-2026-11-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +23,12 @@ members: 8
 TABLE source_file, type FROM #community/David_Tepper
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Meta]]
+
+## Top bridge nodes
+- [[CircleCI]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-11-24 (T4)]] - degree 8, connects to 1 community

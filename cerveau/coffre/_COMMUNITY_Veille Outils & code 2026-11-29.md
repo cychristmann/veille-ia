@@ -48,13 +48,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Nvidia_2]]
+- 2 edges to [[_COMMUNITY_Libertify]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Qwen_3]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27_1]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-29]] - degree 23, connects to 6 communities

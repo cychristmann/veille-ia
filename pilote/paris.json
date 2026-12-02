@@ -948,7 +948,7 @@
    "id": "2026-11-27-1",
    "date": "2026-11-27",
    "echeance": "2026-12-02",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Microsoft",
    "sections": [
     "fr",
@@ -965,7 +965,9 @@
    "probabilite_ia": 0.59,
    "probabilite_stat": 0.44,
    "historique": "7/16",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 10,
+   "resolu_le": "2026-12-02"
   },
   {
    "id": "2026-11-27-2",
@@ -1157,6 +1159,78 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-02-1",
+   "date": "2026-12-02",
+   "echeance": "2026-12-05",
+   "statut": "en_cours",
+   "entite": "Microsoft",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 9,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "Microsoft : au moins 9 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Microsoft a récemment annoncé une série de mises à jour majeures pour ses outils de dev, mais les articles se sont calmés après le pic initial, ce qui rend plausible un total inférieur à 9 articles dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-02-2",
+   "date": "2026-12-02",
+   "echeance": "2026-12-05",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Gemini bénéficie d'un nouveau partenariat annoncé pour intégration dans les produits Android, créant un pic d'intérêt qui devrait dépasser le seuil minimal de 4 articles dans la section Outils & code.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.72,
+   "probabilite_stat": 0.71,
+   "historique": "14/19",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-02-3",
+   "date": "2026-12-02",
+   "echeance": "2026-12-05",
+   "statut": "en_cours",
+   "entite": "AWS",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 6,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "AWS : au moins 6 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "AWS prévoit le lancement d'une zone de disponibilité supplémentaire en Europe le mois prochain, un événement programmé qui devrait limiter le nombre d'articles à au plus 6 dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
    "methode": "melange"
   }
  ]

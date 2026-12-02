@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Entire
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Florida Legislature]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korea Financial Supervisory Service (FSS)]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korean Ministry of Education]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - document - veilles/veille-ia-us-2026-11-22-t2.md
+- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 

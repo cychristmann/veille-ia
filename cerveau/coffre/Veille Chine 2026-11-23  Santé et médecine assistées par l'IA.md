@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/Veille_France_2026-11-20
 ---
 
 # Veille Chine 2026-11-23 : Santé et médecine assistées par l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Zhong Nanshan (钟南山)]] - `references` [EXTRACTED]
 - [[蚂蚁阿福]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20

@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Shield AI
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Anduril]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Feuilleton Shield AI dévoile le prototype X‑BAT et délègue la navigation à GPT‑6 Astra]] - document - feuilletons/f-0020.md
-- [[Helsing]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Rafael]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Shield AI]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Veille États-Unis 2026-11-12 (Défense)]] - document - veilles/veille-ia-us-2026-11-12-t3.md
+- [[Bay (start-up)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Feuilleton Infineon mise sur la croissance des data‑centres IA malgré la contestation]] - document - feuilletons/f-0007.md
+- [[Feuilleton Levée de fonds de 50 M$ pour la start‑up israélienne de cybersécurité IA Bay]] - document - feuilletons/f-0004.md
+- [[Infineon]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[T-Head (Alibaba)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Veille France 2026-11-10  Financement, marchés et IPO]] - document - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Veille États-Unis 2026-11-10  Infrastructure et data‑centers]] - document - veilles/veille-ia-us-2026-11-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[Palantir]] - degree 3, connects to 2 communities
-- [[Shield AI]] - degree 4, connects to 1 community
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-10  Financement, marchés et IPO]] - degree 4, connects to 1 community

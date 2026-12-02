@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Veille France 2026-11-20
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Bay (start-up)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[Feuilleton Infineon mise sur la croissance des data‑centres IA malgré la contestation]] - document - feuilletons/f-0007.md
-- [[Feuilleton Levée de fonds de 50 M$ pour la start‑up israélienne de cybersécurité IA Bay]] - document - feuilletons/f-0004.md
-- [[Infineon]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[T-Head (Alibaba)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[Veille France 2026-11-10  Financement, marchés et IPO]] - document - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[Veille États-Unis 2026-11-10  Infrastructure et data‑centers]] - document - veilles/veille-ia-us-2026-11-10-t4.md
+- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Zhong Nanshan (钟南山)]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +24,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_France_2026-11-20
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-10  Financement, marchés et IPO]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t4.md"
 type: "document"
-community: "Centre d'IA militaire de Rennes"
+community: "Veille Outils & code 2026-11-17 (T4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Centre_dIA_militaire_de_Rennes
+  - community/Veille_Outils__code_2026-11-17_T4
 ---
 
 # 「万字长文」大模型异步 RL 框架的设计与权衡：从 Staleness 控制谈起
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-18  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Centre_dIA_militaire_de_Rennes
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T4

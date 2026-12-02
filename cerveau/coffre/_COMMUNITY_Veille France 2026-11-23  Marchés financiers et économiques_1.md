@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[LocalAI]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[CAIRN]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

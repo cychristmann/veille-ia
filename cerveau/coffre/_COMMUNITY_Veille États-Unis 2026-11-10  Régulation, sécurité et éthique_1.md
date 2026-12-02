@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Artifact AI]] - concept - veilles/veille-ia-us-2026-11-10-t7.md
-- [[Veille États-Unis 2026-11-10  Autres articles]] - document - veilles/veille-ia-us-2026-11-10-t7.md
-- [[Venture Global]] - concept - veilles/veille-ia-us-2026-11-10-t7.md
+- [[Dossier  Preuve assistée par IA de l’hypothèse de Riemann]] - document - dossiers/2026-11-22-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +16,3 @@ members: 3
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-10  Autres articles]] - degree 3, connects to 1 community

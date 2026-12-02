@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Qwen4-Max"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/AMBIGUOUS
-  - community/Qwen4-Max
+  - community/Apple
 ---
 
 # ODNI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Artex]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/Qwen4-Max
+#graphify/concept #graphify/AMBIGUOUS #community/Apple

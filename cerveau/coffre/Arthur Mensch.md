@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t4.md"
+source_file: "feuilletons/f-0022.md"
 type: "concept"
-community: "AI Act"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Google
 ---
 
 # Arthur Mensch
@@ -15,4 +15,4 @@ tags:
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Google

@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-11-13 : Industrie et fabrication
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Glasses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
-- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
-- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[AI Glasses]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t4.md"
 type: "concept"
-community: "CASRAI"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Robin_Li
 ---
 
 # Stolen Claude API keys can turn Claude Code into a remote-controlled implant
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CASRAI
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

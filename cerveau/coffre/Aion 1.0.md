@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t1.md"
 type: "concept"
-community: "Bifrost"
+community: "CAIRN"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bifrost
+  - community/CAIRN
 ---
 
 # Aion 1.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Phi Silica]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bifrost
+#graphify/concept #graphify/EXTRACTED #community/CAIRN

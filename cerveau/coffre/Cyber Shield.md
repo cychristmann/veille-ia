@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Suisse"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suisse
+  - community/Veille_France_2026-11-18
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/Suisse
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18

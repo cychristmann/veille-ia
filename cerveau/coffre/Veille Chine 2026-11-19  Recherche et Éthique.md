@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "document"
-community: "Robin Li"
+community: "ASE Technology"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/ASE_Technology
 ---
 
 # Veille Chine 2026-11-19 : Recherche et Éthique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Central South University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Robin_Li
+#graphify/document #graphify/EXTRACTED #community/ASE_Technology

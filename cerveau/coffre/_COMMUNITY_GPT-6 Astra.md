@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # GPT-6 Astra
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Business Hub]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Feuilleton Anthropic supprime Claude Dispatch]] - document - feuilletons/f-0053.md
-- [[GPT-6 Astra]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[LLM Evaluation]] - concept - veilles/veille-ia-dev-2026-11-22-t4.md
-- [[Martin Cid Magazine]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Numerama]] - document - feuilletons/f-0053.md
-- [[Shield]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
-- [[Surge]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Ubuntu]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille France 2026-11-19]] - document - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille Outils & code 2026-11-12  Coût, tokenomics et optimisation]] - document - veilles/veille-ia-dev-2026-11-12-t3.md
-- [[Veille Outils & code 2026-11-22 (t4)]] - document - veilles/veille-ia-dev-2026-11-22-t4.md
-- [[Veille Outils & code 2026-11-27 (T4)]] - document - veilles/veille-ia-dev-2026-11-27-t4.md
+- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,23 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Mistral AI]]
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-12]]
-- 2 edges to [[_COMMUNITY_Jensen Huang_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 1 edge to [[_COMMUNITY_Microsoft Outlook Outage]]
-- 1 edge to [[_COMMUNITY_Shield AI_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Nvidia_2]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_3]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 
 ## Top bridge nodes
-- [[GPT-6 Astra]] - degree 15, connects to 9 communities
-- [[Veille France 2026-11-19]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-11-27 (T4)]] - degree 4, connects to 3 communities
-- [[Martin Cid Magazine]] - degree 4, connects to 2 communities
-- [[Feuilleton Anthropic supprime Claude Dispatch]] - degree 3, connects to 1 community
+- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
+- [[Dan Ives]] - degree 2, connects to 1 community
+- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
+- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community

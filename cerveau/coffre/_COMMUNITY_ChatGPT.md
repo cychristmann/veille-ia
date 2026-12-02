@@ -1,24 +1,20 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # ChatGPT
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Brief IA]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Investing.com France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Les Echos]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Amex]] - code - feuilletons/f-0019.md
+- [[ChatGPT]] - code - feuilletons/f-0019.md
+- [[Minor Hotels]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Prusa MCP]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Prusa Research]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - document - veilles/veille-ia-dev-2026-11-24-t2.md
+- [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +24,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_ANSM_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Andrej Karpathy_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Financement et dette IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 1 community
+- [[ChatGPT]] - degree 17, connects to 11 communities
+- [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - degree 3, connects to 2 communities
+- [[Prusa MCP]] - degree 3, connects to 1 community

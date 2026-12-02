@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "Verda"
+community: "Claude Sheets"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Verda
+  - community/Claude_Sheets
 ---
 
 # Claude Sheets
 
-#graphify/concept #graphify/EXTRACTED #community/Verda
+#graphify/concept #graphify/EXTRACTED #community/Claude_Sheets

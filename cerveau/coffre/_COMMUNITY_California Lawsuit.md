@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # California Lawsuit
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[California Lawsuit]] - concept - dossiers/2026-11-23-1.md
-- [[Rob Bonta]] - concept - dossiers/2026-11-23-1.md
+- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[California Lawsuit]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
+- [[My Channel]] - degree 2, connects to 1 community

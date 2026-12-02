@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t4.md"
 type: "concept"
-community: "David Tepper"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/David_Tepper
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # Protection des données personnelles avec IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-25  Société, éthique et éducation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/David_Tepper
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-11-23  Marchés financiers et économiques]] - document - veilles/veille-ia-fr-2026-11-23-t5.md
+- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-02-t4.md
 
 ## Live Query (requires Dataview plugin)
 

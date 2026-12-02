@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-26-t2.md"
+source_file: "feuilletons/f-0033.md"
 type: "concept"
 community: "Lenovo"
 tags:

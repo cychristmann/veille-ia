@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "SpaceX"
+community: "Nvidia"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Nvidia
 ---
 
 # Xpeng
@@ -21,4 +21,4 @@ tags:
 - [[VLA]] - `references` [EXTRACTED]
 - [[X-VMC 2.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Nvidia

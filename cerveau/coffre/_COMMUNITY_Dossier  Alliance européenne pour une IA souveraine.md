@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Dossier : Alliance européenne pour une IA souveraine
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Broadcom]] - concept - veilles/veille-ia-us-2026-11-11-t6.md
-- [[ChatPlayground AI]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
-- [[Michael Burry]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
-- [[Oracle]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
-- [[Veille États-Unis 2026-11-11  Autres articles]] - document - veilles/veille-ia-us-2026-11-11-t6.md
-- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - document - veilles/veille-ia-us-2026-11-27-t4.md
+- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 3 communities
-- [[Broadcom]] - degree 4, connects to 2 communities
-- [[Michael Burry]] - degree 3, connects to 2 communities
-- [[Oracle]] - degree 3, connects to 1 community
+- [[InfoQ.cn]] - degree 2, connects to 1 community

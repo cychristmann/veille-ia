@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-18 (T1)"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18_T1
+  - community/Meta
 ---
 
 # ABB
@@ -15,4 +15,4 @@ tags:
 - [[Intelleqt]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18_T1
+#graphify/concept #graphify/EXTRACTED #community/Meta

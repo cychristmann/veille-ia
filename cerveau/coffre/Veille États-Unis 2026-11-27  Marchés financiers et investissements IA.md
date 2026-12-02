@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
 type: "document"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
 ---
 
 # Veille États-Unis 2026-11-27 : Marchés financiers et investissements IA
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `cites` [EXTRACTED]
 - [[Oracle]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles

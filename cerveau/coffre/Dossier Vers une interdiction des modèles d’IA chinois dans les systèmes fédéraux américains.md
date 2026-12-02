@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-2.md"
 type: "document"
-community: "Veille France 2026-11-27 : Autres articles"
+community: "Veille Chine 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Autres_articles
+  - community/Veille_Chine_2026-11-17
 ---
 
 # Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains
@@ -16,4 +16,4 @@ tags:
 - [[aa.com.tr]] - `cites` [EXTRACTED]
 - [[coinacademy.fr]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-27__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17

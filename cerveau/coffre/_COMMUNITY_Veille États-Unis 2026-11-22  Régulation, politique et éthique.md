@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-20"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-11-20
+  - community/Cursor
 ---
 
 # IDrive AI Agents Backup
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Sécurité et défense des agents IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-20
+#graphify/concept #graphify/INFERRED #community/Cursor

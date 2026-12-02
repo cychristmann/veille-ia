@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
+type: "concept"
 community: "Meta"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Meta
 ---
@@ -16,7 +16,10 @@ tags:
 - [[Alexandr Wang]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
+- [[Blackstone]] - `references` [EXTRACTED]
+- [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Conductor]] - `references` [EXTRACTED]
+- [[Google]] - `references` [EXTRACTED]
 - [[Indiana University]] - `references` [EXTRACTED]
 - [[Michael Burry]] - `references` [EXTRACTED]
 - [[Muse]] - `conceptually_related_to` [INFERRED]
@@ -41,4 +44,4 @@ tags:
 - [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Meta

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-11-t4.md"
 type: "document"
-community: "Microduck Obstacle Avoidance"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Veille France 2026-11-11 : Régulation, éthique et risques de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Geoffrey Hinton]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

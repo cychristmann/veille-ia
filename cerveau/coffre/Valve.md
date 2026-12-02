@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Alpamayo 2 Edge"
+community: "Trust3 AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/Trust3_AI
 ---
 
 # Valve
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Steam]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/concept #graphify/EXTRACTED #community/Trust3_AI

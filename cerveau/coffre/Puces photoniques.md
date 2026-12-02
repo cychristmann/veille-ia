@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "concept"
-community: "Doubao"
+community: "Muru"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/Muru
 ---
 
 # Puces photoniques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Doubao
+#graphify/concept #graphify/EXTRACTED #community/Muru

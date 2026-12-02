@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # CAIRN
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CAIRN]] - concept - dossiers/2026-11-26-1.md
+- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

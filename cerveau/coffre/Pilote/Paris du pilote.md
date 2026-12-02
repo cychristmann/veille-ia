@@ -3,13 +3,12 @@
 > Chaque nuit, le pilote parie sur l'actualité des jours suivants ; les veilles
 > suivantes tranchent. Note réécrite chaque nuit.
 
-**18 gagnés sur 41** (44 %), pour une confiance moyenne de 66 %. Score de Brier : 0.289 (0,25 = hasard, 0 = parfait).
+**18 gagnés sur 42** (43 %), pour une confiance moyenne de 65 %. Score de Brier : 0.287 (0,25 = hasard, 0 = parfait).
 
-Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.259, historique 0.236, moyenne 0.228).
+Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.26, historique 0.235, moyenne 0.228).
 
 ## En cours
 
-- Microsoft : au moins 12 articles (France et Outils & code) sur les 5 prochains jours — 48 %, échéance 2026-12-02 · [[Microsoft]]
 - Anthropic : au moins 25 articles (France et États-Unis) sur les 4 prochains jours — 48 %, échéance 2026-12-03 · [[Anthropic]]
 - Claude : au plus 40 articles (Outils & code) sur les 3 prochains jours — 61 %, échéance 2026-12-03 · [[Claude]]
 - Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours — 58 %, échéance 2026-12-03 · [[Chine]]
@@ -17,10 +16,14 @@ Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier —
 - NVIDIA : au moins 8 articles (États-Unis) sur les 3 prochains jours — 63 %, échéance 2026-12-04 · [[NVIDIA]]
 - ChatGPT : au plus 12 articles (toutes sections) sur les 3 prochains jours — 65 %, échéance 2026-12-04 · [[ChatGPT]]
 - Meta : au plus 8 articles (toutes sections) sur les 3 prochains jours — 61 %, échéance 2026-12-04 · [[Meta]]
+- Microsoft : au moins 9 articles (toutes sections) sur les 3 prochains jours — 60 %, échéance 2026-12-05 · [[Microsoft]]
+- Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours — 64 %, échéance 2026-12-05 · [[Gemini]]
+- AWS : au moins 6 articles (toutes sections) sur les 3 prochains jours — 59 %, échéance 2026-12-05 · [[AWS]]
 
 ## Tranchés
 
 - ✅ AI Agents : au plus 22 articles (États-Unis et Outils & code) sur les 3 prochains jours (61 %) → 15 article(s) · [[AI Agents]]
+- ❌ Microsoft : au moins 12 articles (France et Outils & code) sur les 5 prochains jours (48 %) → 10 article(s) · [[Microsoft]]
 - ✅ Claude Ship : au plus 5 articles (France et Outils & code) sur les 2 prochains jours (67 %) → 0 article(s) · [[Claude Ship]]
 - ❌ GitHub : au moins 14 articles (Outils & code) sur les 5 prochains jours (58 %) → 13 article(s) · [[GitHub]]
 - ✅ AWS : au plus 5 articles (Outils & code) sur les 2 prochains jours (56 %) → 0 article(s) · [[AWS]]
@@ -49,4 +52,3 @@ Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier —
 - ❌ Claude : au moins 50 articles (Outils & code) sur les 3 prochains jours (71 %) → 20 article(s) · [[Claude]]
 - ❌ CoreWeave : au moins 5 articles (Chine) sur les 2 prochains jours (53 %) → 0 article(s) · [[CoreWeave]]
 - ❌ Nvidia : au moins 28 articles (France et États-Unis) sur les 3 prochains jours (78 %) → 24 article(s) · [[Nvidia]]
-- ✅ Microsoft : au moins 9 articles (Outils & code et États-Unis) sur les 5 prochains jours (66 %) → 17 article(s) · [[Microsoft]]

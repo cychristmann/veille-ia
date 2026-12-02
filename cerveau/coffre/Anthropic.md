@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-08-t1.md"
-type: "code"
-community: "Veille France 2026-11-12"
+source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
+type: "concept"
+community: "Mistral AI"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12
+  - community/Mistral_AI
 ---
 
 # Anthropic
@@ -21,7 +21,8 @@ tags:
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Asia's largest AI data center]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
-- [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [INFERRED]
+- [[Claude]] - `conceptually_related_to` [INFERRED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Claude API]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
@@ -112,6 +113,7 @@ tags:
 - [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-01  Recherche et innovation]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
@@ -128,4 +130,4 @@ tags:
 - [[Veille États-Unis 2026-12-01  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

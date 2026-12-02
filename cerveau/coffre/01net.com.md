@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "Jensen Huang"
+community: "HM Treasury"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/HM_Treasury
 ---
 
 # 01net.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier L’impact de l’automatisation par l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/HM_Treasury

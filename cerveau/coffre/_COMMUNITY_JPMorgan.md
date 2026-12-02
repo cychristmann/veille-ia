@@ -14,7 +14,7 @@ members: 7
 - [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
 - [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - document - veilles/veille-ia-cn-2026-11-26-t5.md
 - [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Visa]] - concept - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Visa]] - code - feuilletons/f-0019.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-18 (T4)]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T1)_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Ministry of Education]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T1)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
 
 ## Top bridge nodes
 - [[JPMorgan]] - degree 8, connects to 5 communities

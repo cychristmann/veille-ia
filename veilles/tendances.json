@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-01T17:09+01:00",
+  "genere_a": "2026-12-02T22:47+01:00",
   "periode": {
-    "du": "2026-11-25",
-    "au": "2026-12-01",
+    "du": "2026-11-26",
+    "au": "2026-12-02",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -12,19 +12,19 @@
     "fr",
     "us"
   ],
-  "synthese": "Cette semaine, l'actualité de l'intelligence artificielle est dominée par des tensions économiques et financières autour des investissements massifs, illustrées par les difficultés d'OpenAI à boucler son tour de table et les emprunts colossaux d'Amazon. Les questions de gouvernance et de régulation s'intensifient, avec notamment l'audition de Jensen Huang au Congrès américain et de nouvelles restrictions sur les puces. Sur le plan technique, les agents de codage et les outils d'automatisation progressent rapidement, tout comme les déploiements dans la robotique et la santé. Parallèlement, la sécurité des infrastructures critiques et la prévention des cyberattaques dopées à l'IA s'imposent comme des préoccupations majeures. Enfin, les débats éthiques et sociétaux se multiplient, allant de l'impact sur l'emploi à l'interdiction de certains dispositifs pour les enfants.",
+  "synthese": "Cette semaine a été marquée par une accélération des investissements et des emprunts massifs réalisés par les géants technologiques pour soutenir l'explosion des dépenses en intelligence artificielle. Les questions de gouvernance, de sécurité et de régulation ont occupé le devant de la scène, avec notamment de nouvelles lois et auditions parlementaires visant à encadrer l'accès aux puces et l'usage des agents autonomes. En Europe et en France, les initiatives politiques et industrielles se multiplient pour tenter de faire face à la domination sino-américaine. Sur le plan technique, les agents de codage et les modèles de nouvelle génération continuent de transformer le développement logiciel et les infrastructures. Enfin, le secteur de la santé et la cybersécurité font face à de nouveaux défis liés aux risques de compromission et aux exigences de conformité.",
   "montants": [
     {
-      "nom": "Dette et financement des géants de l'IA",
-      "explication": "Les investissements massifs et les dépenses en IA poussent des entreprises comme Amazon à emprunter des milliards de dollars, tandis qu'OpenAI rencontre des difficultés pour finaliser sa levée de fonds de 20 milliards de dollars. Cette situation accentue les craintes sur la rentabilité du secteur et la stabilité financière.",
+      "nom": "Financement et dépenses massives en IA",
+      "explication": "Les entreprises technologiques et les acteurs du secteur multiplient les levées de fonds, les emprunts obligataires et les investissements records pour faire face à la hausse exponentielle des coûts de calcul. Cette frénésie financière soulève toutefois des inquiétudes croissantes quant aux risques de surévaluation et de crise financière potentielle.",
       "regions": [
         "us",
         "fr"
       ]
     },
     {
-      "nom": "Régulation des puces et contrôles à l'exportation",
-      "explication": "Les autorités américaines renforcent les restrictions sur l'exportation de puces IA vers l'Asie, entraînant des suspensions d'expéditions et des auditions parlementaires de dirigeants comme Jensen Huang. Ces mesures visent à limiter l'accès de la Chine aux technologies de pointe et pèsent sur l'écosystème matériel.",
+      "nom": "Régulation des puces et tensions géopolitiques",
+      "explication": "Les restrictions américaines sur l'exportation de semi-conducteurs avancés se durcissent, entraînant des suspensions de livraisons et des auditions parlementaires pour cibler l'accès de la Chine aux technologies de pointe. Ces mesures poussent les acteurs chinois et internationaux à réévaluer leurs budgets et leurs stratégies d'approvisionnement.",
       "regions": [
         "us",
         "cn",
@@ -32,109 +32,109 @@
       ]
     },
     {
-      "nom": "Sécurité et cyberattaques agentiques",
-      "explication": "Les experts alertent sur l'utilisation croissante d'agents IA autonomes et offensifs capables de pénétrer des infrastructures critiques et des systèmes bancaires. Face à ces menaces, de nouveaux runtimes et cadres de défense open source sont déployés pour protéger les réseaux avant l'arrivée des correctifs.",
+      "nom": "Agents IA et automatisation du code",
+      "explication": "Les agents de codage et les outils de développement assistés par l'intelligence artificielle progressent rapidement, réalisant des volumes de travail considérables et s'intégrant dans les environnements professionnels. Leur autonomie accrue pose toutefois de nouveaux défis en matière de sécurité, de gestion des secrets et de contrôle des infrastructures.",
       "regions": [
-        "fr",
-        "us",
-        "dev"
+        "dev",
+        "cn",
+        "us"
       ]
     },
     {
-      "nom": "Agents de codage et automatisation du développement",
-      "explication": "Les outils et frameworks d'agents de codage, tels que Claude Code ou Claude Ship, connaissent une adoption et une couverture intenses pour automatiser la revue de code et la résolution de tâches complexes. Ces assistants transforment profondément les pratiques des développeurs et la gestion des pull-requests.",
+      "nom": "Souveraineté européenne face au duopole",
+      "explication": "Face à la domination américaine et chinoise dans le secteur de l'intelligence artificielle, les dirigeants européens et des groupements de grands industriels s'unissent pour lancer des projets communs et structurer une réponse collective. Des mesures réglementaires strictes, comme l'interdiction de certains dispositifs et le marquage des contenus, sont également mises en avant.",
       "regions": [
-        "dev",
-        "cn"
+        "fr",
+        "us"
       ]
     }
   ],
   "retombes": [
     {
-      "nom": "Puces IA chinoises et frénésie des start-ups locales",
-      "explication": "Les discussions initiales sur la flambée spéculative des fabricants de composants locaux et les contournements des restrictions américaines ont cédé la place à des enquêtes plus larges sur les chaînes d'approvisionnement et le respect des réglementations à l'exportation.",
+      "nom": "Jouets connectés pour enfants",
+      "explication": "Les interdictions et restrictions initiales visant les chatbots intégrés dans les jouets destinés aux jeunes publics ont rapidement cédé la place à des sujets plus macroéconomiques et réglementaires. Le sujet a disparu des titres principaux au profit de la sécurité des infrastructures critiques et du contrôle des puces.",
       "regions": [
-        "cn",
-        "us"
+        "us",
+        "cn"
       ]
     }
   ],
   "a_surveiller": [
-    "L'évolution des levées de fonds et des capacités d'emprunt des grands acteurs technologiques face aux doutes sur les valorisations.",
-    "La mise en œuvre concrète des nouvelles interdictions et restrictions sur les puces et les équipements IA à destination de l'Asie.",
-    "L'application des règles du nouvel AI Act européen concernant le marquage des contenus générés par IA dès le 2 décembre 2026.",
-    "La capacité des infrastructures critiques à contrer les attaques menées par des agents IA autonomes."
+    "L'application concrète des nouvelles exigences européennes de marquage des contenus générés par IA avec l'entrée en vigueur de l'AI Act.",
+    "L'évolution des capacités de financement et des levées de fonds d'OpenAI face aux difficultés rencontrées pour boucler ses tours de table.",
+    "Les répercussions des nouvelles réglementations américaines sur les budgets de calcul 2027 des géants technologiques chinois.",
+    "La réponse des autorités de régulation et des parlements face aux risques posés par les agents autonomes sur la sécurité des infrastructures critiques."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 139,
-      "mentions_precedentes": 150
-    },
-    {
-      "nom": "Nvidia",
-      "mentions": 46,
-      "mentions_precedentes": 47
+      "mentions": 130,
+      "mentions_precedentes": 161
     },
     {
       "nom": "OpenAI",
-      "mentions": 45,
-      "mentions_precedentes": 50
+      "mentions": 47,
+      "mentions_precedentes": 49
     },
     {
       "nom": "Google",
-      "mentions": 43,
+      "mentions": 47,
       "mentions_precedentes": 56
     },
     {
+      "nom": "Nvidia",
+      "mentions": 45,
+      "mentions_precedentes": 44
+    },
+    {
       "nom": "Microsoft",
-      "mentions": 22,
-      "mentions_precedentes": 51
+      "mentions": 24,
+      "mentions_precedentes": 31
     },
     {
       "nom": "Amazon",
-      "mentions": 20,
+      "mentions": 23,
       "mentions_precedentes": 34
     },
     {
       "nom": "Meta",
       "mentions": 16,
-      "mentions_precedentes": 18
+      "mentions_precedentes": 20
     },
     {
       "nom": "Apple",
       "mentions": 14,
-      "mentions_precedentes": 14
+      "mentions_precedentes": 15
     },
     {
       "nom": "Alibaba",
       "mentions": 9,
-      "mentions_precedentes": 10
+      "mentions_precedentes": 12
     },
     {
       "nom": "xAI",
-      "mentions": 8,
-      "mentions_precedentes": 11
+      "mentions": 6,
+      "mentions_precedentes": 12
     },
     {
       "nom": "DeepSeek",
-      "mentions": 7,
+      "mentions": 6,
       "mentions_precedentes": 5
     },
     {
       "nom": "ByteDance",
-      "mentions": 6,
-      "mentions_precedentes": 2
+      "mentions": 5,
+      "mentions_precedentes": 4
     },
     {
       "nom": "Mistral",
-      "mentions": 3,
-      "mentions_precedentes": 5
+      "mentions": 4,
+      "mentions_precedentes": 2
     },
     {
       "nom": "Union européenne",
-      "mentions": 3,
-      "mentions_precedentes": 3
+      "mentions": 4,
+      "mentions_precedentes": 4
     },
     {
       "nom": "Hugging Face",

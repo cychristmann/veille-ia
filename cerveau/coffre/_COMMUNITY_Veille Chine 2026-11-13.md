@@ -49,15 +49,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-12]]
+- 3 edges to [[_COMMUNITY_Mistral AI]]
 - 3 edges to [[_COMMUNITY_Meta]]
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 2 edges to [[_COMMUNITY_SpaceX_1]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Doubao]]
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Elon Musk_1]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-13]] - degree 17, connects to 6 communities

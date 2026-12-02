@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "document"
-community: "AMD"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Qwen
 ---
 
 # Veille France 2026-11-28
@@ -15,4 +15,4 @@ tags:
 - [[Huawei]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/Qwen

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Éthique et société"
+community: "S&P 500"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
+  - community/SP_500
 ---
 
 # FDJ United
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société
+#graphify/concept #graphify/EXTRACTED #community/SP_500

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
+community: "Veille France 2026-11-23 : Marchés financiers et économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
 ---
 
 # RGPD
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques

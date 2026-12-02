@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # AI Act
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
+- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
+- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
+- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
+- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
+- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +29,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Doubao]]
 
 ## Top bridge nodes
-- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
-- [[Dan Ives]] - degree 2, connects to 1 community
-- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
-- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Recherche et Développement en IA"
+community: "Veille États-Unis 2026-11-08 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
+  - community/Veille_États-Unis_2026-11-08__Autres_articles
 ---
 
 # Veille Chine 2026-11-25 : Recherche et Développement en IA
@@ -14,4 +14,4 @@ tags:
 - [[MAGI-2]] - `references` [EXTRACTED]
 - [[gBench]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles

@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Amazon
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Cadence]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
-- [[Humanoid Robot]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Rebellions]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[Recompose]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[SK Hynix]] - concept - feuilletons/f-0001.md
-- [[Samsung]] - concept - feuilletons/f-0001.md
-- [[Shanghai Universities]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[Veille Chine 2026-11-15  IA industrielle et technologique]] - document - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - document - veilles/veille-ia-us-2026-11-15-t3.md
-- [[WEIBUILD]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
+- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Fable 5.2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[datasette]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[datasette-maplibre]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,17 +29,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 3 edges to [[_COMMUNITY_Huawei]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-12]]
-- 2 edges to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_3]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_2]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Samsung]] - degree 11, connects to 6 communities
-- [[Veille Chine 2026-11-15  IA industrielle et technologique]] - degree 8, connects to 5 communities
-- [[SK Hynix]] - degree 6, connects to 4 communities
+- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 8 communities
+- [[Fable 5.2]] - degree 4, connects to 3 communities
+- [[Tokendoctor]] - degree 2, connects to 1 community
+- [[VS Code]] - degree 2, connects to 1 community

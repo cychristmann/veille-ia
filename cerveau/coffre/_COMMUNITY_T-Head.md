@@ -22,9 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
+- 2 edges to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 
 ## Top bridge nodes
-- [[T-Head]] - degree 3, connects to 1 community
+- [[T-Head]] - degree 4, connects to 1 community
 - [[Veille Chine 2026-11-10  AI芯片与算力]] - degree 3, connects to 1 community

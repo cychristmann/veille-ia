@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0001.md"
+source_file: "veilles/veille-ia-cn-2026-11-20-t1.md"
 type: "concept"
 community: "Alibaba"
 tags:
@@ -12,10 +12,11 @@ tags:
 
 ## Connections
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
-- [[Feuilleton Alibaba Qwen4-Max]] - `references` [EXTRACTED]
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Qwen4-Max]] - `references` [EXTRACTED]
+- [[T-Head]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - `references` [EXTRACTED]

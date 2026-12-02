@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Netomi"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Netomi
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Netomi
@@ -14,4 +14,4 @@ tags:
 - [[ADX Studio]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Netomi
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

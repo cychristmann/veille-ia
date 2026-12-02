@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "document"
-community: "Barracuda"
+community: "Blue J"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Barracuda
+  - community/Blue_J
 ---
 
 # Feuilleton: Snowflake lance Cortex IA générative
 
-#graphify/document #graphify/EXTRACTED #community/Barracuda
+#graphify/document #graphify/EXTRACTED #community/Blue_J

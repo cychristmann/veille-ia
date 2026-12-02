@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-25-t2.md"
+source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
 community: "Orange"
 tags:

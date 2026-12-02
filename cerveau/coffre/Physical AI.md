@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t2.md"
 type: "concept"
-community: "SpaceX"
+community: "Nvidia"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Nvidia
 ---
 
 # Physical AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[何小鹏]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Nvidia

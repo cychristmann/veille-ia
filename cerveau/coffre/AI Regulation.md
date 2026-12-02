@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t1.md"
 type: "concept"
-community: "Tencent"
+community: "Veille Chine 2026-11-26 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Veille_Chine_2026-11-26__Autres_articles
 ---
 
 # AI Regulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles

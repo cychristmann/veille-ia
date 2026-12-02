@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # HM Treasury
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[01net.com]] - concept - dossiers/2026-11-17-3.md
+- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
+- [[Dossier L’impact de l’automatisation par l’IA]] - document - dossiers/2026-11-17-3.md
+- [[OCDE]] - concept - dossiers/2026-11-17-3.md
+- [[PwC]] - concept - dossiers/2026-11-17-3.md
+- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
+- [[latribune.fr]] - concept - dossiers/2026-11-17-3.md
+- [[rts.ch]] - document - dossiers/2026-11-28-3.md
+- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 

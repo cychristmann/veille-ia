@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "AI Act"
+community: "Qwen4-Max"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Qwen4-Max
 ---
 
 # Code of Practice on Transparency of AI-Generated Content
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Qwen4-Max

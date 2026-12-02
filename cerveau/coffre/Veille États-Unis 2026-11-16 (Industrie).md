@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "document"
-community: "AI Impact on Finance and Markets"
+community: "Centre d'IA militaire de Rennes"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Centre_dIA_militaire_de_Rennes
 ---
 
 # Veille États-Unis 2026-11-16 (Industrie)
@@ -15,4 +15,4 @@ tags:
 - [[Intel]] - `references` [EXTRACTED]
 - [[SambaNova Systems]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/document #graphify/EXTRACTED #community/Centre_dIA_militaire_de_Rennes

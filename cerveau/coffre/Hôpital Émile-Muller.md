@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
+community: "Hôpital Émile-Muller"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+  - community/Hôpital_Émile-Muller
 ---
 
 # Hôpital Émile-Muller
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller

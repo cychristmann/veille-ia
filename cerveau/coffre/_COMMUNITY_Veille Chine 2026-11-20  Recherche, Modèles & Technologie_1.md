@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Veille Chine 2026-11-20 : Recherche, Modèles & Technologie
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Ant Group Lingbo Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Anthropic IPO]] - concept - dossiers/2026-11-19-1.md
-- [[Boursorama]] - concept - dossiers/2026-11-19-1.md
-- [[Cryptoast]] - concept - dossiers/2026-11-20-3.md
-- [[Dr. Hendrik Leber]] - concept - dossiers/2026-11-19-1.md
-- [[France 24]] - concept - dossiers/2026-11-20-3.md
-- [[IPO d'Anthropic]] - concept - feuilletons/f-0003.md
-- [[Lenovo AI Servers]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Moneyvox]] - concept - dossiers/2026-11-20-3.md
-- [[Nasdaq]] - concept - dossiers/2026-11-20-3.md
-- [[Qwen AI Hardware]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[RFI]] - concept - dossiers/2026-11-20-3.md
-- [[SEC]] - concept - dossiers/2026-11-19-1.md
-- [[Veille Chine 2026-11-19  Autres articles]] - document - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Wired]] - concept - dossiers/2026-11-19-1.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Bloomberg Technology]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Reuters]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Anthropic IPO]] - degree 12, connects to 2 communities
-- [[Nasdaq]] - degree 3, connects to 1 community
-- [[SEC]] - degree 2, connects to 1 community
-- [[IPO d'Anthropic]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community

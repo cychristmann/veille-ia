@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
-type: "concept"
-community: "Veille France 2026-11-14 : Régulation, politiques publiques et géopolitique"
+type: "code"
+community: "Veille Outils & code 2026-11-14 : Autres articles"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-14__Régulation_politiques_publiques_et_géopolitique
+  - community/Veille_Outils__code_2026-11-14__Autres_articles
 ---
 
 # Mastercard
@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[AI Transparency Initiative]] - `references` [EXTRACTED]
 - [[Agent Pay]] - `references` [EXTRACTED]
-- [[OpenAI]] - `references` [EXTRACTED]
+- [[ChatGPT]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-14__Régulation_politiques_publiques_et_géopolitique
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Autres_articles

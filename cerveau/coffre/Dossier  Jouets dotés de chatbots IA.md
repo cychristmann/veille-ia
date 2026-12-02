@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
+community: "Veille France 2026-11-10 : Financement, marchés et IPO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
 ---
 
 # Dossier : Jouets dotés de chatbots IA
@@ -14,4 +14,4 @@ tags:
 - [[Gabbo (AI Toy)]] - `references` [EXTRACTED]
 - [[Kumma (AI Toy)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO

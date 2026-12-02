@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t4.md"
 type: "concept"
-community: "Veille France 2026-11-12"
+community: "Financement et dette IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12
+  - community/Financement_et_dette_IA
 ---
 
 # Financement et dette IA
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-30  Marché et finance de l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Financement_et_dette_IA

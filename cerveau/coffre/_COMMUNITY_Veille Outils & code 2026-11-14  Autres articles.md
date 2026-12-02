@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Nvidia_2]]
+- 1 edge to [[_COMMUNITY_Libertify]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community

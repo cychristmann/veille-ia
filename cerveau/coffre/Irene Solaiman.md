@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t2.md"
 type: "concept"
-community: "Veille France 2026-11-27 : Société, éthique et culture"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Société_éthique_et_culture
+  - community/AI_Governance
 ---
 
 # Irene Solaiman
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-27__Société_éthique_et_culture
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

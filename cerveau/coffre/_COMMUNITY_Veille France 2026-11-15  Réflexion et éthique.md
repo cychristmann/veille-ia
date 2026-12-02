@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille France 2026-11-15 : Réflexion et éthique
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
-- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_France_2026-11-15__Réflexion_et_éthique
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[InfoQ.cn]] - degree 2, connects to 1 community

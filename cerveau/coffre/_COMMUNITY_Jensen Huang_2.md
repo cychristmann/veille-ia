@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Jensen Huang
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AA Coding Agent]] - concept - feuilletons/f-0010.md
-- [[AI HAT+ 2]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Copilot]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Darren Mowry]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[GPT-6.2 Sol]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Gemini 4 Neon]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[GitHub Code Scanning]] - concept - veilles/veille-ia-dev-2026-11-14-t5.md
-- [[GitHub Enterprise Server]] - concept - veilles/veille-ia-dev-2026-11-14-t5.md
-- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Opus 5.5]] - concept - veilles/veille-ia-cn-2026-11-11-t2.md
-- [[Raspberry Pi 5]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Shengquan Group]] - concept - veilles/veille-ia-cn-2026-11-11-t2.md
-- [[Veille Chine 2026-11-11  Technologie et infrastructure]] - document - veilles/veille-ia-cn-2026-11-11-t2.md
-- [[Veille Outils & code 2026-11-14  Gestion et gouvernance du code IA]] - document - veilles/veille-ia-dev-2026-11-14-t5.md
-- [[Veille Outils & code 2026-11-19]] - document - veilles/veille-ia-dev-2026-11-19-t2.md
+- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Scandale de triche à l’IA en Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,33 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-20]]
-- 2 edges to [[_COMMUNITY_GPT-6 Astra]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-25]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux_1]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Nvidia_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26 (T4)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Orange]]
 
 ## Top bridge nodes
-- [[Copilot]] - degree 22, connects to 14 communities
-- [[Gemini 4 Neon]] - degree 12, connects to 6 communities
-- [[Opus 5.5]] - degree 7, connects to 4 communities
-- [[GPT-6.2 Sol]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-11-19]] - degree 3, connects to 1 community
+- [[Google Pixel 11]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
+- [[Anthropic millionnaires]] - degree 2, connects to 1 community

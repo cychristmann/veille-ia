@@ -1,24 +1,19 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # Veille France 2026-11-14 : Société, éducation et culture
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[DeepSeek V4 Pro]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,16 +21,3 @@ members: 11
 TABLE source_file, type FROM #community/Veille_France_2026-11-14__Société_éducation_et_culture
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Nvidia_2]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-30]] - degree 12, connects to 5 communities
-- [[IA agentique]] - degree 2, connects to 1 community
-- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

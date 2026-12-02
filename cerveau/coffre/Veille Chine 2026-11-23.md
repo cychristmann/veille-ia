@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-23-t6.md"
+source_file: "veilles/veille-ia-cn-2026-11-23-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-23"
+community: "Veille Chine 2026-11-23 : Matériel & puissance de calcul IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23
+  - community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA
 ---
 
 # Veille Chine 2026-11-23
@@ -21,4 +21,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[WenDuoduo AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA

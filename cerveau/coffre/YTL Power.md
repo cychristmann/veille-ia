@@ -1,13 +1,16 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Nanjing University of Aeronautics and Astronautics"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nanjing_University_of_Aeronautics_and_Astronautics
+  - community/AI_Act
 ---
 
 # YTL Power
 
-#graphify/concept #graphify/EXTRACTED #community/Nanjing_University_of_Aeronautics_and_Astronautics
+## Connections
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

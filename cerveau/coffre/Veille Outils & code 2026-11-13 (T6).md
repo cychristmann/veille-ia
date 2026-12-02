@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
 type: "document"
-community: "Elon Musk"
+community: "Claude Meetings"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Claude_Meetings
 ---
 
 # Veille Outils & code 2026-11-13 (T6)
@@ -16,4 +16,4 @@ tags:
 - [[Claude Meetings]] - `references` [EXTRACTED]
 - [[Kiro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Claude_Meetings

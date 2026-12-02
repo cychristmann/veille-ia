@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-2.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/SAP
 ---
 
 # ZDNet
@@ -14,4 +14,4 @@ tags:
 - [[Google AI TV Patent Application]] - `references` [EXTRACTED]
 - [[SAP]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/SAP

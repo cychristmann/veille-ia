@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t3.md"
 type: "concept"
-community: "ABB"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ABB
+  - community/DeepMind
 ---
 
 # United Airlines
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ABB
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

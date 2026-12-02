@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Hai"
+community: "Arcade"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hai
+  - community/Arcade
 ---
 
 # Claude Haiku 4.5
 
-#graphify/concept #graphify/EXTRACTED #community/Hai
+#graphify/concept #graphify/EXTRACTED #community/Arcade

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0007.md"
 type: "document"
-community: "Veille France 2026-11-20"
+community: "Shield AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20
+  - community/Shield_AI
 ---
 
 # Feuilleton: Infineon mise sur la croissance des data‑centres IA malgré la contestation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Infineon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20
+#graphify/document #graphify/EXTRACTED #community/Shield_AI

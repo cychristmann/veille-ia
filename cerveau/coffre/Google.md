@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-28-t4.md"
+source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
 type: "concept"
 community: "Google"
 tags:
@@ -18,6 +18,7 @@ tags:
 - [[Agent Compute Engine]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Chaîne TV générée par IA]] - `references` [EXTRACTED]
+- [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
@@ -25,12 +26,14 @@ tags:
 - [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
+- [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[Gemini API]] - `references` [EXTRACTED]
 - [[Google AI Plus]] - `references` [INFERRED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[InfoQ.cn]] - `references` [INFERRED]
 - [[Mandiant]] - `references` [EXTRACTED]
+- [[Meta]] - `references` [EXTRACTED]
 - [[My Channel]] - `references` [EXTRACTED]
 - [[Orbital AI Infrastructure]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
@@ -64,5 +67,7 @@ tags:
 - [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Google

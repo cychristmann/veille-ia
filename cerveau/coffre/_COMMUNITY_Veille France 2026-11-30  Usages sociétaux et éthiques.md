@@ -1,23 +1,18 @@
 ---
 type: community
-members: 10
+members: 5
 ---
 
 # Veille France 2026-11-30 : Usages sociétaux et éthiques
 
-**Members:** 10 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
-- [[China]] - concept - dossiers/2026-11-28-3.md
-- [[Donald Trump]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - document - feuilletons/f-0048.md
-- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
-- [[Orbital AI Infrastructure]] - concept - dossiers/2026-11-13-3.md
-- [[Pékin]] - concept - dossiers/2026-11-12-1.md
-- [[USA]] - concept - dossiers/2026-11-28-3.md
-- [[United States]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
-- [[World AI Cooperation Organization (WAICO)]] - concept - dossiers/2026-11-25-3.md
+- [[Anne Josiane Kouam]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[IA agentique  de l'artisanat du code à l'industrialisation souveraine]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Lumo (Proton)]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Samsung QuickStar]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
-- [[Donald Trump]] - degree 5, connects to 4 communities
-- [[China]] - degree 8, connects to 3 communities
-- [[Orbital AI Infrastructure]] - degree 3, connects to 2 communities
-- [[Megaspeed]] - degree 3, connects to 1 community
-- [[Alice Huang]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - degree 5, connects to 1 community

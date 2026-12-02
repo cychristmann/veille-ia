@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t7.md"
 type: "concept"
-community: "Huawei"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Alipay
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alibaba Cloud]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

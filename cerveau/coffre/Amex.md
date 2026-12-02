@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0019.md"
-type: "concept"
-community: "Mistral AI"
+type: "code"
+community: "ChatGPT"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/ChatGPT
 ---
 
 # Amex
 
 ## Connections
-- [[OpenAI]] - `references` [EXTRACTED]
+- [[ChatGPT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

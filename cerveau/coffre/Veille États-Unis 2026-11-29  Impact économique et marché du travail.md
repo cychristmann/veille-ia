@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t2.md"
 type: "document"
-community: "Amazon"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/SAP
 ---
 
 # Veille États-Unis 2026-11-29 : Impact économique et marché du travail
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SAP]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/SAP

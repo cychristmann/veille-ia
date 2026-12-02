@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t1.md"
 type: "concept"
-community: "Entire"
+community: "Veille États-Unis 2026-11-28 : Régulation et législation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Entire
+  - community/Veille_États-Unis_2026-11-28__Régulation_et_législation
 ---
 
 # Michelle Hinchey
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[New York court AI bill]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Entire
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Régulation_et_législation

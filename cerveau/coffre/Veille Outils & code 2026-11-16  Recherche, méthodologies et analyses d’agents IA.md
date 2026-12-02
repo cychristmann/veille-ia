@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t5.md"
 type: "document"
-community: "AWS Budgets"
+community: "Nemotron 3 Nano"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_Budgets
+  - community/Nemotron_3_Nano
 ---
 
 # Veille Outils & code 2026-11-16 : Recherche, méthodologies et analyses d’agents IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Enterprise RAG Systems]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_Budgets
+#graphify/document #graphify/EXTRACTED #community/Nemotron_3_Nano

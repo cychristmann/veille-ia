@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
-type: "concept"
+source_file: "dossiers/2026-12-02-2.md"
+type: "code"
 community: "Apple"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Apple
 ---
@@ -14,6 +14,7 @@ tags:
 - [[Agent IA Apple]] - `references` [EXTRACTED]
 - [[Amazon]] - `conceptually_related_to` [INFERRED]
 - [[Apple AI Agent]] - `references` [EXTRACTED]
+- [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Feuilleton Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]
@@ -45,4 +46,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/code #graphify/EXTRACTED #community/Apple

@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Jensen Huang_2]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 3 communities
-- [[Grok Build]] - degree 2, connects to 1 community
+- [[Auchan teste l’IA en hypermarché]] - degree 4, connects to 1 community

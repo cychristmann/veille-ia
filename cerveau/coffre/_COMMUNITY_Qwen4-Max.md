@@ -1,32 +1,28 @@
 ---
 type: community
-members: 19
+members: 15
 ---
 
 # Qwen4-Max
 
-**Members:** 19 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Artex]] - concept - feuilletons/f-0030.md
-- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
-- [[Commission européenne]] - concept - dossiers/2026-11-27-1.md
-- [[Crystal Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[DeepSeek Flash]] - concept - dossiers/2026-11-16-1.md
-- [[European Commission]] - concept - dossiers/2026-11-21-1.md
-- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
-- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Nmap]] - concept - dossiers/2026-11-16-1.md
-- [[ODNI]] - concept - dossiers/2026-11-27-1.md
-- [[Onyx Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[Storm-0940]] - concept - dossiers/2026-11-21-1.md
-- [[Storm-3358]] - concept - dossiers/2026-11-16-1.md
-- [[Sysper]] - concept - dossiers/2026-11-21-1.md
-- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[curl]] - concept - dossiers/2026-11-16-1.md
+- [[Agent Gateways]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[Amazon Bedrock AgentCore]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Kimi Code]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
+- [[Perplexity Orchestrator API]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
+- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
+- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
+- [[Veille Outils & code 2026-11-20]] - document - veilles/veille-ia-dev-2026-11-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,15 +32,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-14  Société, éducation et culture]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Nvidia_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_Devin]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
 
 ## Top bridge nodes
-- [[Artex]] - degree 22, connects to 7 communities
-- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-20]] - degree 11, connects to 7 communities
+- [[Perplexity Orchestrator API]] - degree 5, connects to 4 communities
+- [[Amazon Bedrock AgentCore]] - degree 7, connects to 2 communities
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 1 community
+- [[Trainium]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-15"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/IBM
 ---
 
 # 汽车之家 (Autohome)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/concept #graphify/EXTRACTED #community/IBM

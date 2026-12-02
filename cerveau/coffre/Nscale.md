@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-13 : Autres articles"
+community: "Ternary Bonsai 2.5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Autres_articles
+  - community/Ternary_Bonsai_25
 ---
 
 # Nscale
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Ternary_Bonsai_25

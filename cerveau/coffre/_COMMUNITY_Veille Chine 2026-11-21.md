@@ -1,20 +1,28 @@
 ---
 type: community
-members: 7
+members: 15
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 7 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
-- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
-- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
-- [[France]] - concept - dossiers/2026-11-24-1.md
-- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
-- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
-- [[Sud global]] - concept - dossiers/2026-11-24-1.md
+- [[AI Governance and Regulation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[AI Misinformation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[Academic Integrity and AI Detection]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Alipay]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Huawei Xingmang]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +30,13 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-21
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-21]] - degree 10, connects to 3 communities
+- [[Huawei Xingmang]] - degree 2, connects to 1 community

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 20
+members: 14
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 20 nodes
+**Members:** 14 nodes
 
 ## Members
 - [[AI International Standards]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[AI Witch Hunt in Publishing]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Amazon SageMaker]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
 - [[Anthropic CEO backs AI hotline]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[China’s First Judicial Rules On AI Disputes]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[Chinese AI Chip Stocks]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
@@ -21,13 +20,8 @@ members: 20
 - [[Nvidia Export Compliance Statement]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[Nvidia Full Stack AI Strategy]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[Oxford Dictionary Word of the Year AI Spam]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Ploy AI Gateway]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
 - [[Sinochem (中国中化)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[Supermicro]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[VAST AI OS]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[VAST Data]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 - [[Veille Chine 2026-12-01]] - document - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Veille IA Dev 2026-11-20 T3]] - document - veilles/veille-ia-dev-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,13 +32,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_China]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_Veille IA Dev 2026-11-20 T3]]
 - 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Ministry of Education]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-18 (T4)]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-01]] - degree 19, connects to 5 communities
-- [[Veille IA Dev 2026-11-20 T3]] - degree 5, connects to 2 communities
+- [[Veille Chine 2026-12-01]] - degree 19, connects to 6 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t5.md"
 type: "document"
-community: "Nvidia"
+community: "Libertify"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/Libertify
 ---
 
 # Veille Outils & code 2026-11-26 (T5)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nvidia
+#graphify/document #graphify/EXTRACTED #community/Libertify

@@ -32,6 +32,7 @@ tags:
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]

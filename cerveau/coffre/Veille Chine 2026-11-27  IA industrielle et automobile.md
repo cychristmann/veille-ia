@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t2.md"
 type: "document"
-community: "SpaceX"
+community: "Nvidia"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Nvidia
 ---
 
 # Veille Chine 2026-11-27 : IA industrielle et automobile
@@ -16,4 +16,4 @@ tags:
 - [[移远通信 (Quectel)]] - `references` [EXTRACTED]
 - [[腾讯云 (Tencent Cloud)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SpaceX
+#graphify/document #graphify/EXTRACTED #community/Nvidia

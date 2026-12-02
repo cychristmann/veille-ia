@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0006.md"
 type: "document"
-community: "Veille France 2026-11-22 : Industrie et infrastructure"
+community: "How to Test LLM State Tracking With a StateBench-Style Deployment Log"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
+  - community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log
 ---
 
 # Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure
+#graphify/document #graphify/EXTRACTED #community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log

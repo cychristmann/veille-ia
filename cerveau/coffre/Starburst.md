@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Context Studio"
+community: "复旦发展研究院"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Context_Studio
+  - community/复旦发展研究院
 ---
 
 # Starburst
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Context Studio]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Context_Studio
+#graphify/concept #graphify/INFERRED #community/复旦发展研究院

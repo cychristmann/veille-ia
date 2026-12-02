@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-21"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-21
+  - community/ChatGPT
 ---
 
 # Sud global
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Appel à l’action de Bridgetown]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-21
+#graphify/concept #graphify/INFERRED #community/ChatGPT

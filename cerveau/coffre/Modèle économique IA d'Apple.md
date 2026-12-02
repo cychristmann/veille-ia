@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t3.md"
 type: "concept"
-community: "Cursor"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/AMD
 ---
 
 # Modèle économique IA d'Apple
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/AMD

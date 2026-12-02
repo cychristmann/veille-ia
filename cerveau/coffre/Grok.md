@@ -1,19 +1,20 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
-type: "concept"
-community: "Elon Musk"
+source_file: "dossiers/2026-12-02-2.md"
+type: "code"
+community: "Grok"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Grok
 ---
 
 # Grok
 
 ## Connections
+- [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[Kiro]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/code #graphify/EXTRACTED #community/Grok

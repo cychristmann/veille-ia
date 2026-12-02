@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "concept"
-community: "Robin Li"
+community: "ASE Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/ASE_Technology
 ---
 
 # Central South University
@@ -14,4 +14,4 @@ tags:
 - [[Academic Misconduct]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Recherche et Éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Robin_Li
+#graphify/concept #graphify/EXTRACTED #community/ASE_Technology

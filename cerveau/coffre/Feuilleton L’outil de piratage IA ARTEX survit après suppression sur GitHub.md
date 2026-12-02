@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0028.md"
 type: "document"
-community: "Qwen4-Max"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Apple
 ---
 
 # Feuilleton: L’outil de piratage IA ARTEX survit après suppression sur GitHub
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Artex]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/Apple

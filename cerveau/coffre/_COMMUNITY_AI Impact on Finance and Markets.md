@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # AI Impact on Finance and Markets
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
-- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
+- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/AI_Impact_on_Finance_and_Markets
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-
-## Top bridge nodes
-- [[Intel]] - degree 7, connects to 2 communities

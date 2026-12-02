@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Critea"
+community: "Veille Outils & code 2026-11-21 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Critea
+  - community/Veille_Outils__code_2026-11-21__Autres_articles
 ---
 
 # Critea
 
-#graphify/concept #graphify/EXTRACTED #community/Critea
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Autres_articles

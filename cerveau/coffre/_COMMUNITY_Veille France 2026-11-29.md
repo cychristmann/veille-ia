@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille France 2026-11-29
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[NovTek]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Seedeo MCP]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Unolabs]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - document - veilles/veille-ia-dev-2026-11-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-29]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - degree 5, connects to 2 communities

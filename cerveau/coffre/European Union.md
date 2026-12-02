@@ -1,16 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t1.md"
 type: "concept"
-community: "AI Act"
+community: "European Union"
 tags:
   - graphify/concept
-  - graphify/INFERRED
-  - community/AI_Act
+  - graphify/EXTRACTED
+  - community/European_Union
 ---
 
 # European Union
 
-## Connections
-- [[AI Act]] - `references` [INFERRED]
-
-#graphify/concept #graphify/INFERRED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/European_Union

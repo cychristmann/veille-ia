@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-27-t9.md"
+source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
 type: "concept"
 community: "NVIDIA"
 tags:
@@ -33,11 +33,13 @@ tags:
 - [[Dell]] - `calls` [EXTRACTED]
 - [[Dell]] - `conceptually_related_to` [EXTRACTED]
 - [[Donald Trump]] - `references` [EXTRACTED]
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - `references` [EXTRACTED]
 - [[Dossier Course à l'IA entre États‑Unis et Chine]] - `references` [EXTRACTED]
 - [[Dossier Scandale Nvidia]] - `references` [EXTRACTED]
+- [[Emmanuel Macron]] - `conceptually_related_to` [EXTRACTED]
 - [[Export Restrictions]] - `references` [EXTRACTED]
-- [[Feuilleton Les États‑Unis désignent Nvidia parmi les champions nationaux de l’IA]] - `references` [EXTRACTED]
+- [[Feuilleton Les États-Unis désignent Nvidia parmi les champions nationaux de l’IA]] - `references` [EXTRACTED]
 - [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute]] - `references` [EXTRACTED]
 - [[H Company]] - `references` [EXTRACTED]
@@ -146,6 +148,8 @@ tags:
 - [[Veille États-Unis 2026-11-25 (T2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Sécurité et confiance IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 - [[Wall Street]] - `references` [EXTRACTED]
+- [[États-Unis]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/NVIDIA

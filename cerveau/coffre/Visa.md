@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-18-t2.md"
-type: "concept"
+source_file: "feuilletons/f-0019.md"
+type: "code"
 community: "JPMorgan"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/JPMorgan
 ---
@@ -11,7 +11,7 @@ tags:
 # Visa
 
 ## Connections
-- [[OpenAI]] - `references` [EXTRACTED]
+- [[ChatGPT]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/code #graphify/EXTRACTED #community/JPMorgan

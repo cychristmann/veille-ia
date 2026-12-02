@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Veille Chine 2026-11-20 : Recherche, Modèles & Technologie
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Gemini 4 Argon]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Andy Burnham]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Gabriel Attal]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Union Européenne]] - concept - veilles/veille-ia-fr-2026-12-02-t4.md
+- [[Veille France 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
 
 ## Top bridge nodes
-- [[Gemini 4 Argon]] - degree 3, connects to 2 communities
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 2 communities

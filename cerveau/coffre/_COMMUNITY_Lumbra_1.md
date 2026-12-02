@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Lumbra
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Le Monde Informatique]] - document - dossiers/2026-11-20-2.md
+- [[Deletion Tuning]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
+- [[New York University]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 

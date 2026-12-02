@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t2.md"
 type: "concept"
-community: "Nvidia"
+community: "Libertify"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/Libertify
 ---
 
 # Claude Code
@@ -24,11 +24,14 @@ tags:
 - [[Claude Ship]] - `conceptually_related_to` [INFERRED]
 - [[De faux skills Claude Code installent sous Windows un malware]] - `references` [EXTRACTED]
 - [[Eclipse Enclave]] - `references` [EXTRACTED]
+- [[FileMaker]] - `references` [EXTRACTED]
+- [[Flint]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
 - [[Karpathy's Claude Code Maps 31 US Datasets]] - `references` [EXTRACTED]
 - [[L'Opinion.fr]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
+- [[Microsoft]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
 - [[Obsidian]] - `shares_data_with` [INFERRED]
 - [[Opus 5.6]] - `references` [EXTRACTED]
@@ -69,8 +72,10 @@ tags:
 - [[Veille Outils & code 2026-11-30]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30  Sécurité et risques liés à l’IA]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-02]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
+- [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nvidia
+#graphify/concept #graphify/EXTRACTED #community/Libertify

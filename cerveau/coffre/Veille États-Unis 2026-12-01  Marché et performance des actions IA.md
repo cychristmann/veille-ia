@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t6.md"
 type: "document"
-community: "Veille France 2026-11-16 : Régulation, sécurité et gouvernance"
+community: "Veille États-Unis 2026-11-08 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
+  - community/Veille_États-Unis_2026-11-08__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-01 : Marché et performance des actions IA
@@ -15,4 +15,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Société Générale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles

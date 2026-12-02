@@ -1,35 +1,24 @@
 ---
 type: community
-members: 22
+members: 11
 ---
 
 # Microsoft
 
-**Members:** 22 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Azure]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Azure Cobalt 200]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Brad Smith]] - concept - dossiers/2026-11-25-3.md
-- [[Copilot Autopilot]] - concept - dossiers/2026-11-18-1.md
-- [[Copilot Code]] - concept - dossiers/2026-11-18-1.md
-- [[Copilot Cowork]] - concept - dossiers/2026-11-18-1.md
-- [[Copilot Home]] - concept - dossiers/2026-11-18-1.md
-- [[Copilot Workspaces]] - concept - dossiers/2026-11-18-1.md
-- [[Danaher]] - code - veilles/veille-ia-us-2026-11-21-t3.md
-- [[Dynamics 365]] - concept - dossiers/2026-11-18-1.md
-- [[Enterprise AI Agent Platform]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Feuilleton Microsoft Copilot]] - document - feuilletons/f-0029.md
-- [[Journal du Net]] - document - dossiers/2026-11-18-1.md
-- [[Maia 300]] - concept - dossiers/2026-11-27-2.md
-- [[Microsoft]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Microsoft Ignite]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Model Risk Bench]] - concept - veilles/veille-ia-us-2026-12-01-t3.md
-- [[Salesforce in Copilot]] - concept - dossiers/2026-11-18-1.md
-- [[Veille France 2026-11-21  Autres articles]] - document - veilles/veille-ia-fr-2026-11-21-t6.md
-- [[Volatilité du marché liée à l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t6.md
-- [[Windows 11 Copilot]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Windows Server 2028]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[AI信贷链条先绷紧：债市信号如何传导到科技股估值]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[“AI股神”167页内部信曝光：A社之外，皆为输家]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[中青视线｜每分钟报价最低100元，警惕AI仿冒名人带货视频批量定制]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[杨光：AI元年，中国隐形冠军的必答题已经到来]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[海外AI资本开支预期下修，会不会打断大基金概念的国内传导链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓三个月后，25岁“AI股神“交出167页投资人信]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[美股AI风向变了：软件硬件？]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,42 +26,3 @@ members: 22
 TABLE source_file, type FROM #community/Microsoft
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Ministry of Education]]
-- 2 edges to [[_COMMUNITY_IBM]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-12]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Risques et dysfonctionnements liés à l'IA]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Amazon_2]]
-- 1 edge to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-30 (Part 2)]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T1)_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
-
-## Top bridge nodes
-- [[Microsoft]] - degree 54, connects to 30 communities
-- [[Azure]] - degree 3, connects to 1 community
-- [[Model Risk Bench]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-21  Autres articles]] - degree 3, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Corvic AI]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Feuilleton Jensen Huang et le scandale Nvidia]] - document - feuilletons/f-0001.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI转型与碳硅能力——“非凡2026”调研报告]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[DoorDash AI Agent]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[JioHotstar AI Coding Agent Study]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[Veille Chine 2026-11-27  Agents et applications métier]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[猎聘招聘智能体Lily]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[生成式人工智能零售业全景深化白皮书（2026）]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
+- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
+- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
+- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 

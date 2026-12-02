@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-02",
+ "analyses": [
+  {
+   "signal": "lien nouveau",
+   "titre": "Macron dénonce la dépendance européenne à Nvidia et réclame une souveraineté technologique",
+   "constat": "Dans un article des Les Numériques (2026‑12‑02), le président Emmanuel Macron reconnaît que la dépendance de l’Europe à Nvidia est « très, très élevée » et souligne l’absence de GPU européens capables d’entraîner les modèles d’IA les plus avancés. Il appelle à développer des solutions « maison » sur chaque maillon critique de la chaîne technologique.",
+   "pourquoi": "Cette prise de parole signale un virage politique vers la souveraineté numérique, un enjeu crucial pour la compétitivité industrielle et la sécurité des données en Europe. Elle pourrait déclencher de nouveaux investissements publics ou des partenariats pour créer des puces IA européennes.",
+   "a_surveiller": "Les annonces de politiques publiques ou de financements européens visant à soutenir la création de GPU ou d’autres composants IA au cours des prochains mois.",
+   "entites": [
+    "Emmanuel Macron",
+    "NVIDIA"
+   ],
+   "sources": [
+    {
+     "titre": "\"Nous sommes en retard\" : Macron l'admet, mais pourquoi l'Europe est-elle incapable de créer son propre Nvidia ?",
+     "lien": "https://www.lesnumeriques.com/intelligence-artificielle/nous-sommes-en-retard-macron-l-admet-mais-pourquoi-l-europe-est-elle-incapable-de-creer-son-propre-nvidia-n269145.html",
+     "source": "Les Numériques"
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Microsoft mentionne Codex aux côtés de Copilot et Claude Code",
+   "constat": "Le 2 décembre 2026, un article de BetaNews rapporte que Charles Lamanna, vice‑président exécutif de Microsoft chargé de Copilot, Agents et Platform, encourage les nouveaux développeurs à tester Codex, Claude Code ou GitHub Copilot pour créer une petite application (BetaNews). C’est la première fois que Microsoft et Codex sont cités conjointement dans le même article.",
+   "pourquoi": "Cette association signale un possible rapprochement ou une reconnaissance de Codex par les équipes de Microsoft, ce qui pourrait déboucher sur des intégrations ou des partenariats techniques. Elle montre également l’ouverture de Microsoft à des outils concurrents dans le domaine du codage assisté par IA.",
+   "a_surveiller": "Surveiller les annonces officielles de Microsoft concernant d’éventuelles collaborations ou intégrations de Codex dans ses produits d’ici les prochaines semaines.",
+   "entites": [
+    "Microsoft",
+    "Codex"
+   ],
+   "sources": [
+    {
+     "titre": "Microsoft Copilot chief calls line-by-line coding over, names Claude Code",
+     "lien": "https://betanews.com/article/microsoft-lamanna-natural-language-coding/",
+     "source": "BetaNews"
+    }
+   ]
+  },
+  {
+   "signal": "écart régional",
+   "titre": "OpenAI déploie les agents Dots en France et aux États‑Unis, aucune trace en Chine",
+   "constat": "Le 2 décembre 2026, OpenAI a lancé son agent IA « Dots » pour les abonnés ChatGPT Plus en France, comme le rapportent Quartz en Français, Presse‑citron et BFM (France). Le même jour, deux articles américains annoncent l’extension de Dots aux utilisateurs payants (Superpower Daily, PYMNTS.com) et l’intégration de workflows vocaux ChatGPT dans Salesforce (Superpower Daily). Aucun article provenant de médias chinois n’est présent dans la veille, indiquant une absence de couverture du signal en Chine.",
+   "pourquoi": "Cette diffusion simultanée en Europe et aux États‑Unis montre la stratégie d’OpenAI de monétiser rapidement ses agents autonomes, tandis que le manque de visibilité en Chine pourrait refléter des contraintes réglementaires ou un retard d’entrée sur ce marché clé. Le suivi de ces développements est crucial pour anticiper la concurrence et les opportunités de partenariat.",
+   "a_surveiller": "Surveiller les annonces d’OpenAI concernant une éventuelle expansion de Dots en Asie, notamment en Chine, ainsi que les réactions réglementaires et les partenariats locaux.",
+   "entites": [
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "titre": "Salesforce brings voice-driven customer workflows into ChatGPT with OpenAI",
+     "lien": "https://superpowerdaily.com/posts/salesforce-brings-voice-driven-customer-workflows-into-chatgpt-with-openai",
+     "source": "Superpower Daily"
+    },
+    {
+     "titre": "OpenAI Wants to Connect Dots AI Agent to New Users",
+     "lien": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/",
+     "source": "PYMNTS.com"
+    },
+    {
+     "titre": "OpenAI étend son agent Dots toujours actif aux abonnés de ChatGPT Plus.",
+     "lien": "https://fr.qz.com/openai-dots-ai-agent-chatgpt-plus-120226",
+     "source": "Quartz en Français"
+    },
+    {
+     "titre": "ChatGPT “Dots” est enfin disponible en France : c’est la plus grande nouveauté OpenAI de l’année",
+     "lien": "https://www.presse-citron.net/chatgpt-dots-disponible-france-openai/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "OpenAI lance ses Dots en France: mignons et autonomes, ces agents IA ne sont accessibles qu'aux utilisateurs d'au moins 18 ans (et qui paient un abonnement)",
+     "lien": "https://www.bfmtv.com/tech/intelligence-artificielle/open-ai-lance-ses-dots-en-france-mignons-et-autonomes-ces-agents-ia-ne-sont-accessibles-qu-aux-utilisateurs-d-au-moins-18-ans-et-qui-paient-un-abonnement_AV-202612020824.html",
+     "source": "BFM"
+    }
+   ]
+  },
+  {
+   "signal": "déclin",
+   "titre": "Baisse d'activité médiatique de Samsung sur l'IA ces deux derniers jours",
+   "constat": "Les quatre dernières mentions de Samsung liées à l'IA datent du 26 au 30 novembre 2026 (Bloomberg Technology, Android MT, Futura, Presse‑citron). Aucun article n'est apparu les 1er et 2 décembre 2026, ce qui correspond au signal de déclin observé. Les sujets couverts incluent le robot humanoïde prévu pour le CES, le nouvel outil Recompose de One UI 9.5, le téléviseur Neo QLED et une mise à jour de confidentialité IA.",
+   "pourquoi": "Cette absence de couverture récente peut indiquer un ralentissement de la communication ou des annonces publiques de Samsung sur l'IA, ce qui pourrait affecter la visibilité de ses initiatives face à la concurrence (Huawei, Apple). Un suivi continu est nécessaire pour vérifier si ce creux est temporaire ou le signe d'une stratégie de communication plus discrète.",
+   "a_surveiller": "Surveiller les publications des prochains jours pour détecter une reprise de l'actualité Samsung IA, notamment autour du CES en janvier.",
+   "entites": [
+    "Samsung"
+   ],
+   "sources": [
+    {
+     "titre": "Samsung Prepares First Humanoid Robot Reveal for CES in January",
+     "lien": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january",
+     "source": "Bloomberg Technology"
+    },
+    {
+     "titre": "Huawei Teases Next-Gen AI Memory Chip to Take On Samsung, Hynix",
+     "lien": "https://www.bloomberg.com/news/articles/2026-11-26/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix",
+     "source": "Bloomberg Technology"
+    },
+    {
+     "titre": "Samsung Recompose : l’IA pourrait changer l’angle d’une photo en post-production",
+     "lien": "https://android-mt.ouest-france.fr/news/samsung-recompose-lia-pourrait-changer-langle-dune-photo-en-post-production/232384/",
+     "source": "Android MT"
+    },
+    {
+     "titre": "Dalle Mini LED 65 pouces, processeur IA 4K et Motion Xcelerator : le téléviseur Samsung Neo QLED QN70H (2026) chute à 649 € chez Amazon !",
+     "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPeF9EaGdQR1htSEdRNE9YOEttejV6Q3gzLXFvVkl6dlZmZEdfUDlCa2F5TUN3TWJjdDNKS1NlR0x4ZnVQR3NQOGFCWF9GS0FLenQxcC16ai1BRUdtYmJLV2NCZEo5RGN5QmNzQ08wcjNqemNjTmpvOERfb1BYNllSa3MwX01PWWlvaklMWms3VlBBbVBSQnUxc3NMNTFIS0gwcGlRaDNBOVBjdkhkSFV1TTBIWkVMSWtMelhhRVFyVjVtaXN1Qkd6VDJveUFhdWlEWlNsczFMaThiNmNJUHU5ZDBhRU5tcXpOQ1UtV2gwWnJqNnJWSGpuUHhYQ3pWQ0JsTjR0MVhTSDhvSk1vZnJQeXhqQWxSUVYzS1E?oc=5",
+     "source": "Futura, le média qui explore le monde"
+    },
+    {
+     "titre": "On a une bonne nouvelle pour les clients de Samsung : la prochaine mise à jour de son IA devrait grandement améliorer la protection de vos données",
+     "lien": "https://www.presse-citron.net/on-a-une-bonne-nouvelle-pour-les-clients-de-samsung-la-prochaine-mise-a-jour-de-son-ia-devrait-grandement-ameliorer-la-protection-de-vos-donnees/",
+     "source": "Presse-citron"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t3.md"
 type: "document"
-community: "Gemini"
+community: "ANSM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/ANSM
 ---
 
 # Veille France 2026-11-27 : Santé et régulation
@@ -14,4 +14,4 @@ tags:
 - [[ANSM]] - `references` [EXTRACTED]
 - [[Mistral]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/ANSM

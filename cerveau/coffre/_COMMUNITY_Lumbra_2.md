@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Lumbra
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[GPT-6 Luna]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Gouvernement Canadien]] - concept - veilles/veille-ia-fr-2026-12-02-t4.md
+- [[Veille France 2026-12-02  Régulation, éthique et sécurité de l'IA]] - document - veilles/veille-ia-fr-2026-12-02-t4.md
 
 ## Live Query (requires Dataview plugin)
 

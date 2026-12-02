@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/SAP
 ---
 
 # Veille États-Unis 2026-11-30
@@ -16,4 +16,4 @@ tags:
 - [[AgentMsgr]] - `references` [EXTRACTED]
 - [[Sakana AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/document #graphify/EXTRACTED #community/SAP

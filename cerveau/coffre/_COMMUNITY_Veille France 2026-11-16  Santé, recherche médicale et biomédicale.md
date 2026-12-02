@@ -21,8 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - degree 3, connects to 1 community

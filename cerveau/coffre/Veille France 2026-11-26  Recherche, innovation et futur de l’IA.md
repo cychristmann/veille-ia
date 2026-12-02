@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t5.md"
 type: "document"
-community: "DeepMind"
+community: "California Lawsuit"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/California_Lawsuit
 ---
 
 # Veille France 2026-11-26 : Recherche, innovation et futur de l’IA
@@ -19,4 +19,4 @@ tags:
 - [[Uttar Pradesh IA Initiative]] - `references` [EXTRACTED]
 - [[WikiAgritech Enquêtes]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/California_Lawsuit

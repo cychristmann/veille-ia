@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "Veille France 2026-11-14 : Société, éducation et culture"
+community: "Veille Chine 2026-11-23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-14__Société_éducation_et_culture
+  - community/Veille_Chine_2026-11-23
 ---
 
 # Banque centrale européenne
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-14__Société_éducation_et_culture
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23

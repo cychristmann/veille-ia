@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Stop Dirty Data Centers]] - concept - dossiers/2026-11-28-3.md
+- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 

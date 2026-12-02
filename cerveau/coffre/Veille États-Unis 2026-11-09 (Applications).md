@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t4.md"
 type: "document"
-community: "Arm"
+community: "Feuilleton: Snowflake lance Cortex IA générative"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Arm
+  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
 ---
 
 # Veille États-Unis 2026-11-09 (Applications)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Elvis Presley]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Arm
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative

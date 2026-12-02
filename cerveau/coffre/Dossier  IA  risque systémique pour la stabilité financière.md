@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "document"
-community: "Microsoft"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # Dossier : IA : risque systémique pour la stabilité financière
@@ -16,4 +16,4 @@ tags:
 - [[Federal Reserve]] - `references` [EXTRACTED]
 - [[Financial Stability Board (FSB)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Microsoft
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

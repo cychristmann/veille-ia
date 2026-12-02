@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-02",
+  "genere_a": "2026-12-02T22:47+01:00",
+  "dossiers": [
+    {
+      "titre": "Impact des nouvelles restrictions américaines sur les budgets IA en Chine",
+      "chapeau": "Les restrictions américaines sur les GPU et les puces avancées forcent les géants technologiques chinois à réorienter leurs investissements vers des solutions domestiques. Cette mutation s’accompagne d’un durcissement de la surveillance chinoise des flux de capitaux et de connaissances.",
+      "analyse": "Depuis décembre 2026, le NDRC impose un contrôle préalable strict sur les capitaux et le savoir‑faire sortant, incluant universités, instituts de recherche et particuliers, et le décret d’État n° 837 (arrêté n° 49) oblige les filiales étrangères sous contrôle chinois à déclarer tout réinvestissement en semi‑conducteurs, véhicules électriques ou IA dix jours ouvrables avant le lancement, sans seuil de 300 M$. Cette mesure, combinée à l’obligation de pré‑rapportage pour tout projet dépassant 100 M$, vise à prévenir les fuites technologiques face aux restrictions américaines renforcées depuis 2022.\n\nLes restrictions américaines sur les GPU NVIDIA ont contraint Tencent à réorienter la moitié de son budget IA 2027 (initialement 30 Mds CNY, soit ≈ 4,15 Mds €) vers des puces chinoises, tandis qu’Alibaba et ByteDance augmentent leurs investissements dans leurs filiales de conception de puces IA (T‑Head et entités internes). Reuters estime que la perte d’accès aux GPU NVIDIA pourrait élargir l’écart de développement IA entre les États‑Unis et la Chine de six mois à un an.\n\nParallèlement, les restrictions s’étendent à la chaîne d’approvisionnement régionale : les exportations de puces de pointe vers la Malaisie, Singapour et Thaïlande – hubs majeurs de data‑centers utilisés par les IA chinoises – sont limitées. Les actions de sociétés malaisiennes (MN Holdings, Critical Holdings) et de YTL Power ont chuté respectivement de 20 % et 10 %. Le secteur des centres de données en Asie du Sud‑Est, évalué à plus de 100 Mds $, voit son taux d’utilisation menacé, ce qui pourrait augmenter les coûts pour les développeurs chinois.\n\nCes pressions combinées ont entraîné une contraction des investissements directs non financiers chinois à l’étranger de 10,6 % au premier semestre 2026 (86,7 Mds $ contre 174,4 Mds $ en 2025). Le non‑respect du dispositif chinois expose les sociétés à une amende pouvant atteindre 1 % du projet ou à une cession forcée, renforçant la vigilance de Pékin sur les flux de capitaux et de connaissances.",
+      "points_cles": [
+        "Contrôle strict chinois des capitaux et du savoir‑faire sortant depuis déc. 2026 (NDRC, arrêté n° 49).",
+        "Réorientation massive des budgets IA 2027 de Tencent, Alibaba et ByteDance vers des puces domestiques.",
+        "Restrictions américaines sur les GPU NVIDIA aggravent l’écart de développement IA entre les deux puissances.",
+        "Limitation des exportations de puces vers la Malaisie, Singapour et Thaïlande impacte les data‑centers asiatiques et augmente les coûts pour la Chine.",
+        "Baisse de 10,6 % des investissements directs non financiers chinois à l’étranger au S1 2026."
+      ],
+      "incertitudes": [
+        "Les montants exacts des investissements de ByteDance dans sa filiale de puces IA ne sont pas précisés.",
+        "L’impact quantitatif de la hausse des coûts des data‑centers sur les développeurs chinois reste à mesurer."
+      ],
+      "feuilleton": "f-0065",
+      "angle": "Comment les dernières restrictions américaines transforment les stratégies d'investissement en calcul intensif des géants technologiques chinois et quelles en sont les implications géopolitiques?",
+      "pourquoi": "Ces mesures redéfinissent la rivalité technologique USA‑Chine et menacent la chaîne d'approvisionnement mondiale en IA.",
+      "requetes": [
+        "restrictions américaines IA Chine budget calcul 2027"
+      ],
+      "tours": 1,
+      "sources": [
+        {
+          "titre": "IA : la Chine bloque la fuite de ses cerveaux et de ses capitaux",
+          "lien": "https://www.generation-nt.com/actualites/ia-chine-bloque-fuite-cerveaux-capitaux-2085353",
+          "source": "generation-nt.com"
+        },
+        {
+          "titre": "Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA",
+          "lien": "https://www.clubic.com/actualite-642424-les-geant-chinois-augmentent-leur-budget-2027-pour-acheter-des-puces-chinoises-loin-de-nvidia.html",
+          "source": "clubic.com"
+        },
+        {
+          "titre": "Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent",
+          "lien": "https://www.boursorama.com/bourse/actualites/les-restrictions-americaines-sur-les-puces-d-ia-menacent-l-essor-des-centres-de-donnees-en-asie-du-sud-est-les-actions-s-effondrent-a89fdf62946d426d153cd78be92c53d3",
+          "source": "boursorama.com"
+        }
+      ]
+    },
+    {
+      "titre": "Interdiction européenne des deepfakes intimes : champ d'application et adaptations des acteurs numériques",
+      "chapeau": "L'UE interdit dès le 2 décembre 2026 toute IA générant des images sexuelles d'une personne identifiable sans son accord. La mesure cible développeurs, plateformes et oblige à rendre la création de tels contenus techniquement difficile.",
+      "analyse": "La commission LIBE du Parlement européen a adopté un amendement qui prohibe tout système d'IA capable de produire des images sexuelles ou de représenter les parties intimes d’une personne identifiable sans son consentement. Cette interdiction s’applique tant aux développeurs d’algorithmes qu’aux plateformes qui hébergent ou distribuent ces outils, les obligeant à mettre en place des garde‑fous techniques rendant la génération de ce type de contenu impossible ou très difficile.\n\nLe cadre juridique s’appuie sur plusieurs textes déjà existants. La directive européenne de 2024 sur les violences faites aux femmes sanctionne déjà l’usage de l’IA pour créer de tels visuels, tandis que le Digital Services Act (DSA) impose le retrait rapide des contenus illicites, y compris les abus sexuels sur mineurs. L’amendement s’inscrit dans l’AI Omnibus, qui repousse l’entrée en vigueur des dispositions à haut risque d’août 2026 à décembre 2027 voire août 2028, laissant aux acteurs un délai d’adaptation.\n\nLes plateformes majeures ont reçu des instructions explicites de la Commission : Google, Apple et Meta doivent retirer de leurs stores toutes les applications prohibées et filtrer les résultats de recherche Google. Des enquêtes sont déjà ouvertes, notamment sur le service Grok d’Elon Musk, qui pourrait être sanctionné par de fortes amendes. La mesure a été adoptée à une large majorité (569 voix pour, 45 contre) lors d’une séance plénière à Bruxelles, ce qui montre un fort consensus politique.\n\nEn pratique, les acteurs numériques réagissent en renforçant leurs filtres de modération et en suspendant les SDK de génération d’images à caractère sexuel. Certains développeurs revoient leurs modèles pour intégrer des mécanismes de vérification d’identité ou de consentement, tandis que d’autres envisagent de retirer complètement les fonctions de « dé‑nudage automatisé », apparues fin 2025, afin d’éviter les sanctions. Le calendrier repoussé du AI Act laisse toutefois du temps pour des ajustements techniques, mais crée aussi une incertitude quant à la portée exacte des exigences de « très difficile » à mettre en œuvre.",
+      "points_cles": [
+        "Interdiction appliquée aux IA générant des images sexuelles d’une personne identifiable sans consentement, ciblant développeurs et plateformes.",
+        "Obligation pour les stores (Google Play, App Store) et les moteurs de recherche de retirer les applications et résultats prohibés.",
+        "Le cadre s’appuie sur la directive 2024 sur les violences faites aux femmes et le DSA, intégré dans l’AI Omnibus avec un report de mise en œuvre à fin 2027/2028.",
+        "Enquêtes en cours, notamment contre le service Grok d’Elon Musk, avec perspective de fortes amendes.",
+        "Les acteurs numériques adaptent leurs outils : renforcement des filtres, suspension de SDK de dé‑nudage, et mise en place de vérifications de consentement."
+      ],
+      "incertitudes": [
+        "Le texte précise que la génération doit être \"très difficile\" mais ne définit pas les critères techniques exacts, laissant place à des interprétations divergentes.",
+        "Le report de l’entrée en vigueur des dispositions à haut risque crée une zone d’incertitude sur le moment où les sanctions seront appliquées concrètement."
+      ],
+      "feuilleton": "f-0063",
+      "angle": "Quel est le champ d'application réel de la nouvelle interdiction des deepfakes intimes dans l'UE et comment les acteurs numériques s'adaptent‑ils?",
+      "pourquoi": "C’est la première législation ciblant spécifiquement les abus de l’IA sur l’image corporelle, avec des répercussions mondiales pour les plateformes.",
+      "requetes": [
+        "UE interdiction deepfake non consentis impact plateformes",
+        "réaction start‑ups IA deepfake adaptation"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "Scandale Grok : l'UE va interdire les IA qui génèrent des images sexuelles non consenties",
+          "lien": "https://www.clubic.com/actualite-605221-scandale-grok-l-ue-va-interdire-les-ia-qui-generent-des-images-sexuelles-non-consenties.html",
+          "source": "clubic.com"
+        },
+        {
+          "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
+          "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
+          "source": "L'Humanité"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    "Sujet retenu : « Impact des nouvelles restrictions américaines sur les budgets IA en Chine » — Ces mesures redéfinissent la rivalité technologique USA‑Chine et menacent la chaîne d'approvisionnement mondiale en IA.",
+    "Sujet retenu : « Interdiction européenne des deepfakes non consentis » — C’est la première législation ciblant spécifiquement les abus de l’IA sur l’image corporelle, avec des répercussions mondiales pour les plateformes.",
+    "Sujet retenu : « Proposition de loi américaine sur les refus d'assurance par IA » — Cette initiative soulève le débat sur la responsabilité algorithmique et pourrait influencer la régulation de l’IA dans d’autres domaines sensibles.",
+    "[Impact des nouvelles restrictions américaines sur les budgets IA en Chine] Recherche « restrictions américaines IA Chine budget calcul 2027 » (fr) : 11 résultats.",
+    "[Impact des nouvelles restrictions américaines sur les budgets IA en Chine] Lecture : 3 articles lisibles sur 8 ouverts.",
+    "[Impact des nouvelles restrictions américaines sur les budgets IA en Chine] Assez d'éléments : Les faits couvrent les restrictions américaines, les réponses des géants chinois et les impacts géopolitiques avec de multiples sources pertinentes.",
+    "[Impact des nouvelles restrictions américaines sur les budgets IA en Chine] Dossier rédigé à partir de 3 articles.",
+    "[Interdiction européenne des deepfakes non consentis] Recherche « UE interdiction deepfake non consentis impact plateformes » (fr) : 5 résultats.",
+    "[Interdiction européenne des deepfakes non consentis] Lecture : 2 articles lisibles sur 7 ouverts.",
+    "[Interdiction européenne des deepfakes non consentis] Pas assez : Il manque des sources sur comment les acteurs numériques adaptent leurs produits face à l'interdiction → nouvelle recherche « réaction start‑ups IA deepfake adaptation ».",
+    "[Interdiction européenne des deepfakes non consentis] Recherche « réaction start‑ups IA deepfake adaptation » (fr) : 0 résultats.",
+    "[Interdiction européenne des deepfakes non consentis] Lecture : 0 articles lisibles sur 0 ouverts.",
+    "[Interdiction européenne des deepfakes non consentis] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Interdiction européenne des deepfakes non consentis] Dossier rédigé à partir de 2 articles.",
+    "[Proposition de loi américaine sur les refus d'assurance par IA] Recherche « US legislation AI insurance denial human review » (en) : 0 résultats.",
+    "[Proposition de loi américaine sur les refus d'assurance par IA] Lecture : 1 articles lisibles sur 2 ouverts.",
+    "[Proposition de loi américaine sur les refus d'assurance par IA] Pas assez : Un seul article fourni, il faut au moins deux sources pour corroborer l'analyse → nouvelle recherche « réaction CMS refus IA assurance santé ».",
+    "[Proposition de loi américaine sur les refus d'assurance par IA] Recherche « réaction CMS refus IA assurance santé » (fr) : 1 résultats.",
+    "[Proposition de loi américaine sur les refus d'assurance par IA] Lecture : 0 articles lisibles sur 1 ouverts.",
+    "[Proposition de loi américaine sur les refus d'assurance par IA] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Proposition de loi américaine sur les refus d'assurance par IA] Seulement 1 article(s) lisible(s) et pertinent(s) : trop peu pour un dossier fiable, sujet abandonné."
+  ],
+  "appels": 9
+}

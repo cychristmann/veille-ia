@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Shield AI"
+community: "Claude"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Shield_AI
+  - community/Claude
 ---
 
 # Adobe Firefly
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Shield_AI
+#graphify/code #graphify/EXTRACTED #community/Claude

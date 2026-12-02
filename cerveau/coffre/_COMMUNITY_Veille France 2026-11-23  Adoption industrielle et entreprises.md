@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
-- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-14  Société, éducation et culture]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
 
 ## Top bridge nodes
-- [[Auchan teste l’IA en hypermarché]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities

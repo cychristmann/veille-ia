@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "Veille France 2026-11-20 : Régulation, souveraineté et enjeux géopolitiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Veille_France_2026-11-20__Régulation_souveraineté_et_enjeux_géopolitiques
 ---
 
 # AI Governance
@@ -22,4 +22,4 @@ tags:
 - [[Veille Chine 2026-11-25  Société, Sécurité et Éthique]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__Régulation_souveraineté_et_enjeux_géopolitiques

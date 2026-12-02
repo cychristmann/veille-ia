@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "concept"
-community: "Cortex"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cortex
+  - community/DeepMind
 ---
 
 # Cortex
@@ -14,4 +14,4 @@ tags:
 - [[Snowflake]] - `calls` [EXTRACTED]
 - [[Veille France 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cortex
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

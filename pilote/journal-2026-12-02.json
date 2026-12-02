@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-02",
+ "mode": "ia",
+ "bilan": "La veille a atteint les objectifs de quantité d'articles dans chaque section. Le taux de liens directs s'améliore progressivement aux États‑Unis et en France, mais reste très bas pour la Chine, ce qui diminue la qualité des références. Une source américaine est en panne, ce qui pourrait affecter la diversité des articles. Le quota Groq est largement disponible, offrant une marge de manœuvre pour renforcer les sections où les liens directs sont faibles. Globalement, la nuit a été réussie, mais des ajustements sont nécessaires pour la Chine et la source en panne.",
+ "a_surveiller": [
+  "Source américaine MarkTechPost en panne, risque de perte d'articles fiables",
+  "Pour la section Chine, le pourcentage de liens directs reste très faible (22 %)",
+  "Le quota Groq est encore sous-utilisé (62 %), il pourrait être exploité pour améliorer les sections faibles"
+ ],
+ "lecon": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections à faible taux de liens directs permet d'améliorer rapidement la qualité des références.",
+ "actions": [
+  {
+   "date": "2026-12-02",
+   "action": "pause",
+   "section": "fr",
+   "source": "Blog du Modérateur",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Blog du Modérateur ne fournit pas de contenu pertinent pour la veille France depuis 7 nuits, il faut donc le mettre en pause.",
+   "resultat": "",
+   "libelle": "Mise en pause de Blog du Modérateur (France)"
+  },
+  {
+   "date": "2026-12-02",
+   "action": "decouvrir",
+   "section": "cn",
+   "source": "médias Chine",
+   "motif": "liens directs sous 30 % depuis 3 nuits (18 %, 20 %, 22 %) : recherche ciblée",
+   "raison": "Les liens directs en Chine sont sous 30 % depuis trois nuits ; découvrir de nouveaux médias devrait augmenter ce taux.",
+   "resultat": "aucun nouveau média intéressant trouvé",
+   "libelle": "Recherche de nouveaux médias (Chine)"
+  }
+ ],
+ "refusees": [],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "KDnuggets",
+   "depuis": "2026-11-19",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-11-30"
+  },
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-02 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-02 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "fr",
+   "source": "Blog du Modérateur",
+   "depuis": "2026-12-02",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "cn",
+   "source": "智东西",
+   "depuis": "2026-11-30",
+   "raison": "Site d'information technologique chinois avec 13 articles IA sur 16 publiés en 72 h (81 % du flux) et des titres clairement centrés sur l'IA, ce qui assure un apport régulier et de qualité au-delà de Google Actualités."
+  },
+  {
+   "section": "cn",
+   "source": "雷峰网",
+   "depuis": "2026-11-30",
+   "raison": "Média technologique chinois qui publie 13 articles IA sur 20 en 72 h (65 %) et propose des contenus spécialisés IA (agents, HPC, IA appliquée), garantissant un flux pertinent et fréquent."
+  },
+  {
+   "section": "dev",
+   "source": "Superpower Daily",
+   "depuis": "2026-11-30",
+   "raison": "Identique au numéro 11, forte spécialisation IA, mérite d'être ajouté."
+  },
+  {
+   "section": "us",
+   "source": "Superpower Daily",
+   "depuis": "2026-11-30",
+   "raison": "43 articles IA sur 50 (86 %) ; très fort taux de publication IA, source anglophone reconnue."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-11-17",
+   "texte": "Tester régulièrement de nouveaux médias aide à maintenir un haut pourcentage de liens directs et à diversifier les sources."
+  },
+  {
+   "date": "2026-11-20",
+   "texte": "Pour les sections où les liens directs sont très faibles, réduire la dépendance à Google Actualités et chercher davantage de sources directes améliore la qualité des références."
+  },
+  {
+   "date": "2026-11-21",
+   "texte": "Pour les sections où les liens directs sont très faibles, comme la Chine, il faut diversifier rapidement les sources et réduire la dépendance aux agrégateurs afin d'augmenter la proportion de liens directs."
+  },
+  {
+   "date": "2026-11-22",
+   "texte": "Diversifier rapidement les sources chinoises et remplacer les médias en panne permet d'augmenter le taux de liens directs, ce qui améliore la qualité globale de la veille."
+  },
+  {
+   "date": "2026-11-26",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans une section où les liens directs sont faibles peut améliorer la diversité des sources et le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-11-29",
+   "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
+  },
+  {
+   "date": "2026-12-01",
+   "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Microsoft : au moins 9 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.6,
+    "echeance": "2026-12-05",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Microsoft a récemment annoncé une série de mises à jour majeures pour ses outils de dev, mais les articles se sont calmés après le pic initial, ce qui rend plausible un total inférieur à 9 articles dans les trois prochains jours."
+   },
+   {
+    "enonce": "Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-05",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Gemini bénéficie d'un nouveau partenariat annoncé pour intégration dans les produits Android, créant un pic d'intérêt qui devrait dépasser le seuil minimal de 4 articles dans la section Outils & code."
+   },
+   {
+    "enonce": "AWS : au moins 6 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.59,
+    "echeance": "2026-12-05",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "AWS prévoit le lancement d'une zone de disponibilité supplémentaire en Europe le mois prochain, un événement programmé qui devrait limiter le nombre d'articles à au plus 6 dans les trois prochains jours."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "Microsoft : au moins 12 articles (France et Outils & code) sur les 5 prochains jours",
+    "probabilite": 0.48,
+    "echeance": "2026-12-02",
+    "statut": "perdu",
+    "observe": 10,
+    "raisonnement": "La conférence Build 2026 (30/11) devrait générer plusieurs annonces sur les outils de développement, augmentant la couverture dev et fr."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 42,
+   "gagnes": 18,
+   "reussite": 43,
+   "correction": 0.3,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.26,
+    "historique": 0.235,
+    "melange": 0.228
+   },
+   "reussite_au_moins": "8/29",
+   "reussite_au_plus": "10/13",
+   "confiance_moyenne": 65,
+   "brier": 0.287,
+   "paliers": {
+    "50-64 %": {
+     "paris": 18,
+     "reussite": 39
+    },
+    "65-79 %": {
+     "paris": 24,
+     "reussite": 46
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 80,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 84,
+    "pannes": [
+     "MarkTechPost"
+    ]
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 22,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 82,
+    "pannes": []
+   }
+  },
+  "quota_groq": 62,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille États-Unis : 50 articles, 8 sans lien direct · 1 source(s) en panne : MarkTechPost"
+   ]
+  }
+ }
+}

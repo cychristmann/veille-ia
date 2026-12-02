@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-14-2.md"
+source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Microsoft"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # Federal Reserve
@@ -13,7 +13,11 @@ tags:
 ## Connections
 - [[AI Market Volatility]] - `conceptually_related_to` [EXTRACTED]
 - [[Dossier  IA  risque systémique pour la stabilité financière]] - `references` [EXTRACTED]
+- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - `references` [EXTRACTED]
+- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - `references` [EXTRACTED]
+- [[Risque financier lié à l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Risque systémique de l'IA]] - `conceptually_related_to` [EXTRACTED]
+- [[Risques financiers liés à l'IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

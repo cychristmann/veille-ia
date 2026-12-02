@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/Veille_France_2026-11-20
 ---
 
 # Veille Chine 2026-11-24 : Applications sectorielles
@@ -17,4 +17,4 @@ tags:
 - [[蚂蚁阿福]] - `references` [EXTRACTED]
 - [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20

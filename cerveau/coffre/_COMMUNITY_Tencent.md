@@ -14,7 +14,7 @@ members: 11
 - [[LG Energy Solution]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
 - [[Samsung SDI]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
 - [[Sanmina]] - concept - veilles/veille-ia-us-2026-11-10-t6.md
-- [[Tencent]] - concept - feuilletons/f-0014.md
+- [[Tencent]] - concept - veilles/veille-ia-cn-2026-11-20-t2.md
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t6.md
 - [[Veille Chine 2026-11-20  Finances & Investissements]] - document - veilles/veille-ia-cn-2026-11-20-t3.md
 - [[Veille États-Unis 2026-11-10  Marché, concurrence et tendances]] - document - veilles/veille-ia-us-2026-11-10-t6.md
@@ -28,16 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Libertify]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Nvidia_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
-- 1 edge to [[_COMMUNITY_Amazon_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Matériel & puissance de calcul IA]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Microsoft_3]]
 
 ## Top bridge nodes
-- [[Tencent]] - degree 15, connects to 8 communities
+- [[Tencent]] - degree 16, connects to 9 communities
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - degree 4, connects to 1 community

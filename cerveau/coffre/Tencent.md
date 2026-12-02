@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0014.md"
+source_file: "veilles/veille-ia-cn-2026-11-20-t2.md"
 type: "concept"
 community: "Tencent"
 tags:
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[DFly2]] - `references` [EXTRACTED]
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[Hunyuan AI]] - `references` [EXTRACTED]
 - [[Hy4 flash]] - `conceptually_related_to` [EXTRACTED]
 - [[IA-native Strategy]] - `references` [EXTRACTED]

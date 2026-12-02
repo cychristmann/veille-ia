@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "code"
-community: "Nvidia"
+community: "Libertify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/Libertify
 ---
 
 # claude/settings.local.json
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Nvidia
+#graphify/code #graphify/EXTRACTED #community/Libertify

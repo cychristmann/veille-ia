@@ -1,18 +1,26 @@
 ---
 type: community
-members: 5
+members: 13
 ---
 
 # Veille France 2026-11-14 : Régulation, politiques publiques et géopolitique
 
-**Members:** 5 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Agent Pay]] - concept - dossiers/2026-11-17-2.md
-- [[ChatGPT Pro]] - concept - dossiers/2026-11-17-2.md
-- [[ChatGPT Wallet]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Mastercard]] - concept - feuilletons/f-0019.md
-- [[Verifiable Intent]] - concept - dossiers/2026-11-17-2.md
+- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-14-t3.md
+- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[SCMP Tech]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
+- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,14 +28,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-14__Régulation_politiques_publiques_et_géopolitique
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_AI Act_2]]
-- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-
-## Top bridge nodes
-- [[ChatGPT Wallet]] - degree 7, connects to 4 communities
-- [[Mastercard]] - degree 4, connects to 2 communities

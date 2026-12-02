@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "document"
-community: "Lumbra"
+community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lumbra
+  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
 ---
 
 # Veille Chine 2026-11-25
 
-#graphify/document #graphify/EXTRACTED #community/Lumbra
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé

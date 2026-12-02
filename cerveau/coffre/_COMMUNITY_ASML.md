@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # ASML
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Chips]] - concept - dossiers/2026-11-24-2.md
-- [[ASML]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Alphabet]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[David Tepper]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
-- [[Export Restrictions]] - concept - feuilletons/f-0001.md
-- [[Micron]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[TSMC]] - concept - feuilletons/f-0001.md
-- [[Terafab]] - concept - dossiers/2026-11-24-2.md
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
+- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Mistral AI]] - concept - dossiers/2026-11-25-2.md
+- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
+- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
+- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +24,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Dossier  Alliance européenne pour une IA souveraine]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
-- 1 edge to [[_COMMUNITY_Microsoft_2]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_3]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Siemens]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles_1]]
 
 ## Top bridge nodes
-- [[David Tepper]] - degree 6, connects to 4 communities
-- [[ASML]] - degree 9, connects to 3 communities
-- [[Micron]] - degree 3, connects to 1 community
-- [[Schneider Electric]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 1 community
+- [[Mistral AI]] - degree 9, connects to 6 communities
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community

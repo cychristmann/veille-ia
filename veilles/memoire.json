@@ -1,6 +1,195 @@
 {
-  "maj": "2026-12-01",
+  "maj": "2026-12-02",
   "feuilletons": [
+    {
+      "id": "f-0065",
+      "titre": "Impact des nouvelles restrictions américaines sur les budgets IA en Chine",
+      "resume": "Les récentes réglementations des États-Unis poussent les géants technologiques chinois à réévaluer leurs budgets de calcul pour 2027. Pendant ce temps, les prix des serveurs Nvidia s'envolent sur le marché gris en Chine.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "cn"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "Les entreprises technologiques chinoises révisent leurs investissements en calcul face au durcissement des restrictions américaines.",
+          "articles": [
+            {
+              "titre": "Reuters : sous l’effet de la nouvelle réglementation américaine, les trois géants technologiques chinois envisagent de revoir leur budget de calcul 2027",
+              "source": "美国之音",
+              "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnBPUVctU1FLMkFneGVvTG1SQlBVNkNBSkM2cE93TmhPNDlWMzBOVUR4Y0l6eFZzcVZtZHZZRU5lRXRVOFdHRUp4VDNlcWZEMzhqRU5LYTRFNTVvVTNOeG05ald0ZG1IcHo2S0o0cGVnRGdRb25mRGV0bHlGN29JUVRNb0JUUmNZX18zSlRlVHgzY0JxU2JodXF4NzkyT3Z4Qk1hY29sb1IxdEx1OU9zYWdBdjJDVW40dmdjUWVn0gG-AUFVX3lxTE12cE9RVy1TUUsyQWd4ZW9MbVJCUFU2Q0FKQzZwT3dOaE80OVYzME5VRHhjSXp4VnNxVm1kdllFTmVFdFU4V0dFSnhUM2VxZkQzOGpFTkthNEU1NW9VM054bTlqV3RkbUhwejZLSjRwZWdEZ1FvbmZEZXRseUY3b0lRVE1vQlRSY1lfXzNKVGVUeDNjQnFTYmh1cXg3OTJPdnhCTWFjb2xvUjF0THU5T3NhZ0F2MkNVbjR2Z2NRZWc?oc=5",
+              "region": "cn",
+              "note": 9
+            },
+            {
+              "titre": "Les serveurs Nvidia atteignent 3 M $ sur le marché gris chinois alors que les États‑Unis ferment les brèches",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0064",
+      "titre": "Proposition de loi américaine sur les refus d'assurance par IA",
+      "resume": "Des députés américains introduisent un texte législatif pour imposer un examen humain obligatoire face aux refus d'assurance santé automatisés par l'intelligence artificielle.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "Des législateurs américains proposent une loi pour exiger une validation humaine des décisions de refus d'assurance prises par l'IA.",
+          "articles": [
+            {
+              "titre": "Des députés américains proposent un texte imposant un examen humain des refus d’assurance santé assistés par IA",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/house-lawmakers-introduce-bill-requiring-human-review-of-ai-assisted-health-insurance-denials",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Menendez, Chu et Landsman proposent une législation imposant un examen humain des refus d’assurance santé assistés par IA",
+              "source": "Congressman Rob Menendez (.gov)",
+              "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0063",
+      "titre": "Interdiction des applications et IA de deepfakes non consentis dans l'UE",
+      "resume": "L'Union européenne renforce sa régulation en interdisant formellement les applications et modèles d'IA capables de dénuder des personnes sans leur consentement. Cette mesure cible directement les abus liés aux deepfakes.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
+          "articles": [
+            {
+              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
+              "source": "KultureGeek",
+              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
+              "source": "L'Humanité",
+              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0062",
+      "titre": "Alliance de huit géants industriels européens pour l'IA",
+      "resume": "Huit grands groupes industriels européens s'associent pour lancer des projets ambitieux en intelligence artificielle. Cette alliance vise à renforcer l'indépendance technologique européenne face à la domination sino-américaine.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "Macron et les dirigeants européens annoncent une alliance industrielle européenne pour gagner la course à l’IA.",
+          "articles": [
+            {
+              "titre": "\"Nous pouvons gagner cette course\" : huit géants industriels européens s'engagent sur des projets liés à l'IA",
+              "source": "TF1 Info",
+              "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSkFMeTFxMUlrVWxYNkZhOHdMcktZVGpxUjA3V3dKUWNjc0YwbUFNb2VHTHc1NHAwTUhuZ3dIX2hmaERVRGp1WDZsRGNUX2pjWUVDaU5ELUlOVFYyZERRaGFZMW5LTTF5b29FTWJ5dlF2YmVOcC1ZNjhacndvc1JCSU8zTDBDQ0R3Q2UzRzZ1dzYyNUFzT1hwbmlEUUthUWpHcV8wUnhMLXY2N3R5bDM1ZGxwVkY4UnB1RmVIQXR0UTZWOTNRN0xodEw1SlR0NmdXTGYybURyNDRUZk1ENnFmRndaeGM3Zw?oc=5",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Europe. IA : huit grands industriels s'allient pour ne pas perdre la course face aux États-Unis et à la Chine",
+              "source": "Le Dauphiné Libéré",
+              "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0E1V1F3Z24wQU5LX01oM2NzSVAyalhCbEx2bUlMZnZYYUlhbml0Zm8wOXpqYjhIYnJsSnpZRFA4c3RWSFZjd1lBWlNUcHllcWg0MGJ0cVZJS3VMTTg0ZTByZl9TRWNOeXBfUFl1SDlQQlJyemNzRlJ2VGtVODdzNTRWOHlyNkNnS0xZa3pzRUpDdmVWUlBTN2J6X2NjTmxjNHAzY0hpQng3N29jSTBSRVRnWTBBMDQzWm40Mk5wSS1QeHNpU3NHeVpxQkNYTDgwcHh3UmxnX1gwZUo1dUxMU1JMaWxDTWxwNXhz?oc=5",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
+              "source": "Le Figaro",
+              "lien": "https://www.lefigaro.fr/secteur/high-tech/macron-annonce-une-alliance-de-huit-geants-industriels-europeens-autour-de-projets-pour-gagner-la-course-a-l-ia-20261202",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Huit groupes industriels européens s'engagent à coopérer sur des projets d'IA",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/huit-industriels-europeens-engagent-cooperer-projets-ia-120226",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Intelligence artificielle : huit géants européens, dont Airbus et Siemens, s’unissent pour accélérer son développement",
+              "source": "Sud Ouest",
+              "lien": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/intelligence-artificielle-huit-geants-europeens-dont-airbus-et-siemens-s-unissent-pour-accelerer-son-developpement-31759607.php",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/economie/article/2026/12/02/l-elysee-promeut-une-equipe-d-europe-de-l-ia-industrielle-face-a-la-domination-sino-americaine_6817602_3234.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Objectif 150 milliards d'euros de PIB par an : ASML, Mistral, Airbus, BMW et Siemens donnent un coup d'accélérateur à l'IA européenne",
+              "source": "Les Echos",
+              "lien": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/objectif-150-milliards-deuros-de-pib-par-an-asml-mistral-airbus-bmw-et-siemens-donnent-un-coup-daccelerateur-a-lia-europeenne-2265865",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Les dirigeants européens soutiennent des projets d’IA industrielle lors du sommet technologique de Paris",
+              "source": "Zonebourse Suisse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/les-dirigeants-europeens-soutiennent-des-projets-da-ia-industrielle-lors-du-sommet-technologique-de-ce7851dcd18bf122",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "France : les dirigeants européens veulent accélérer les investissements dans l’IA et les technologies stratégiques",
+              "source": "Anadolu Ajansı",
+              "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZ3BXbDVDV2JnNnNfc1pEOFR0MThZMEV6RHhNWFpXTmhFM3U4a2s2M3BZSVJMQjlKejQyMjRMZUxnOFVYeG5HbFoxdk96YUo4dURDRENra2d4TE1STTdQREpicXlNRUVqckZwOE5CcWxITHNpekRFUEJ1S1dUQndKMnJTYlQzSFVubXlIX01Vbll1bncxWld1QkwyeGs0TGhHMmQxMjUzS2dnQmRqNDg5aWtaOHFrNW9nWjNaUzdDSUliUVVvUGxRYjNlaEpzbGhkRkRaSUxYNFJrY0NmcVM4NkZnUm9LU3duaUJWWldaTjBPUGFoaHpQWF9VdjZtMHExSXlXblNaUzNEWWd0WFhJakswcWVFVDA?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les dirigeants européens soutiennent des projets d’IA industrielle au sommet technologique de Paris",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/news/other/european-leaders-back-industrial-ai-projects-at-paris-tech-summit/ar-AA2iJRtJ",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0061",
       "titre": "Mise à jour de l’AI Act : nouvelles exigences de marquage des contenus IA",
@@ -2792,7 +2981,7 @@
       "id": "f-0026",
       "titre": "Alibaba dévoile le modèle de base Qwen4‑Max",
       "resume": "Alibaba a publié Qwen4‑Max, un modèle de base de 2,4 téra‑paramètres avec 71 milliards de paramètres actifs et un contexte d’un million de tokens, renforçant sa position dans les LLM.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-16",
       "derniere_activite": "2026-11-17",
       "regions": [
@@ -2860,7 +3049,7 @@
       "id": "f-0022",
       "titre": "Pression européenne pour une régulation coordonnée de l'IA",
       "resume": "Les débats européens s’intensifient autour de l’AI Act, avec la publication de l’article 50 imposant des obligations d’affichage et le lancement d’une consultation sur l’évaluation des droits fondamentaux de l’IA.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-14",
       "derniere_activite": "2026-11-17",
       "regions": [
@@ -2921,7 +3110,7 @@
       "id": "f-0019",
       "titre": "OpenAI intègre les paiements IA dans ChatGPT avec Visa, Mastercard et Amex",
       "resume": "OpenAI a déployé la fonction de paiement automatisé dans ChatGPT, incluant désormais un portefeuille numérique et une carte bancaire pour les agents IA, suscitant un vif intérêt pour la sécurité des transactions.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-14",
       "derniere_activite": "2026-11-17",
       "regions": [
@@ -2967,7 +3156,7 @@
       "id": "f-0012",
       "titre": "Torus lève 500 M$ pour un produit IA de data‑centre",
       "resume": "Torus a annoncé une levée de fonds de 500 millions de dollars destinée à développer Foundry, une infrastructure IA modulaire pour répondre à la demande croissante d’inférence en data‑centre.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-11",
       "derniere_activite": "2026-11-17",
       "regions": [

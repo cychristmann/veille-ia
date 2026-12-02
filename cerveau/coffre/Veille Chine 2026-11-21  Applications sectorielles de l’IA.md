@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t3.md"
 type: "document"
-community: "Dossier : Jouets dotés de chatbots IA"
+community: "Veille France 2026-11-14 : Société, éducation et culture"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Jouets_dotés_de_chatbots_IA
+  - community/Veille_France_2026-11-14__Société_éducation_et_culture
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
@@ -17,4 +17,4 @@ tags:
 - [[程子芮：AI推动金融科技从数字化到数智化]] - `references` [EXTRACTED]
 - [[香港人工智能与生命科学伦理研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-14__Société_éducation_et_culture
