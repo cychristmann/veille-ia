@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t3.md"
 type: "document"
-community: "ANSM"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ANSM
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Veille France 2026-11-18 : Sécurité et cyber‑menaces IA
@@ -15,4 +15,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Mistral]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ANSM
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

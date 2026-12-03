@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Autres articles"
+community: "Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Autres_articles
+  - community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle
 ---
 
 # AI Safety
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle

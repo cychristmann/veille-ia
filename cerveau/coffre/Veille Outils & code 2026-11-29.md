@@ -17,6 +17,7 @@ tags:
 - [[Claude Desktop]] - `references` [EXTRACTED]
 - [[Claude Ship]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
+- [[Datasette Charts]] - `references` [EXTRACTED]
 - [[F.A.S.T. AI Coding Copilot]] - `references` [EXTRACTED]
 - [[Grok Bot]] - `references` [EXTRACTED]
 - [[LingSante-3.1-flash]] - `references` [EXTRACTED]
@@ -32,7 +33,6 @@ tags:
 - [[Storage Lens]] - `references` [EXTRACTED]
 - [[T3 Code]] - `references` [EXTRACTED]
 - [[Verified Garbage]] - `references` [EXTRACTED]
-- [[datasette-charts]] - `references` [EXTRACTED]
 - [[datasette-charts-pie]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

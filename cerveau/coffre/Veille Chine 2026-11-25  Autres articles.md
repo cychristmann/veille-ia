@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t8.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Autres articles"
+community: "Code-driven AI illustrations are more useful than images from dedicated image models"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Autres_articles
+  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
 ---
 
 # Veille Chine 2026-11-25 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models

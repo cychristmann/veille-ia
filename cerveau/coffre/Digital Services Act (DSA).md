@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-2.md"
 type: "concept"
-community: "Grok"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Grok
+  - community/Elon_Musk
 ---
 
 # Digital Services Act (DSA)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Omnibus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Grok
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

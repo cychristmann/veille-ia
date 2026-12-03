@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Blue J
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[PentAGI]] - concept - dossiers/2026-11-26-1.md
+- [[Agent Client Protocol (ACP)]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
+- [[Symposium]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

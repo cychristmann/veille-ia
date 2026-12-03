@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Zhao Liying"
+community: "CVS Health"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Zhao_Liying
+  - community/CVS_Health
 ---
 
 # ColorOS 17
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OPPO]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Zhao_Liying
+#graphify/concept #graphify/INFERRED #community/CVS_Health

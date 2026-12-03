@@ -1,13 +1,16 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-02-t4.md"
+source_file: "veilles/veille-ia-dev-2026-12-03-t3.md"
 type: "concept"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Context Studio"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Context_Studio
 ---
 
 # Sec-ACE
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+## Connections
+- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Context_Studio

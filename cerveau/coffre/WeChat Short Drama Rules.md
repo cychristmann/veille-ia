@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t5.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # WeChat Short Drama Rules
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

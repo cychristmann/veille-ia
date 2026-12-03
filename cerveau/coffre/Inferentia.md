@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-30-2.md"
 type: "concept"
-community: "Amazon"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Shirudo
 ---
 
 # Inferentia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

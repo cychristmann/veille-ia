@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "concept"
-community: "altspark Inc."
+community: "Ramp"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/altspark_Inc
+  - community/Ramp
 ---
 
 # Ramp
 
-#graphify/concept #graphify/EXTRACTED #community/altspark_Inc
+#graphify/concept #graphify/EXTRACTED #community/Ramp

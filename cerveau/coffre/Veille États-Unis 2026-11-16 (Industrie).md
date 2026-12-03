@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "document"
-community: "Centre d'IA militaire de Rennes"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Centre_dIA_militaire_de_Rennes
+  - community/Intel
 ---
 
 # Veille États-Unis 2026-11-16 (Industrie)
@@ -15,4 +15,4 @@ tags:
 - [[Intel]] - `references` [EXTRACTED]
 - [[SambaNova Systems]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Centre_dIA_militaire_de_Rennes
+#graphify/document #graphify/EXTRACTED #community/Intel

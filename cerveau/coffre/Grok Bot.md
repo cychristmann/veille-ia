@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t2.md"
 type: "concept"
-community: "ASML"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # Grok Bot
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

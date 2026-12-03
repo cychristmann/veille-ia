@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t5.md"
 type: "document"
-community: "36Kr"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/36Kr
+  - community/Alpamayo_2_Edge
 ---
 
 # Veille France 2026-11-21 : Société & culture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Impact sociétal de l'IA]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/36Kr
+#graphify/document #graphify/INFERRED #community/Alpamayo_2_Edge

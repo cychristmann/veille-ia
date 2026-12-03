@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-29"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/Qwen
 ---
 
 # Veille Outils & code 2026-11-30 (Part 3)
@@ -18,4 +18,4 @@ tags:
 - [[llm.asm]] - `references` [EXTRACTED]
 - [[pg_pinecone]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/document #graphify/EXTRACTED #community/Qwen

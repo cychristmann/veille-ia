@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "Huawei"
+community: "Cisco"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Cisco
 ---
 
 # Export Restrictions
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[TSMC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Cisco

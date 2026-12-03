@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
 type: "concept"
-community: "Amazon"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/AWS
 ---
 
 # AWS
@@ -17,5 +17,7 @@ tags:
 - [[Google]] - `conceptually_related_to` [INFERRED]
 - [[H Company]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [INFERRED]
+- [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-03]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/AWS

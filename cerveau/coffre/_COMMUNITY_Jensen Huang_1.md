@@ -1,35 +1,27 @@
 ---
 type: community
-members: 22
+members: 14
 ---
 
 # Jensen Huang
 
-**Members:** 22 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Colette Kress]] - concept - dossiers/2026-11-15-1.md
-- [[Congress Wants China Chip Limits in the Defense Bill After Nvidia’s Spy Scandal]] - document - dossiers/2026-11-15-1.md
-- [[Dossier Scandale Nvidia]] - document - dossiers/2026-11-15-1.md
-- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[Garanties financières de NVIDIA  l’entreprise aurait aidé des clients IA à payer ses GPU, Jensen Huang redoutait une « avalanche »]] - document - dossiers/2026-11-15-1.md
-- [[Gaspard de Monclin]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[Giuliano da Empoli]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[Greg Brockman]] - concept - veilles/veille-ia-us-2026-12-01-t1.md
-- [[Guillaume Coqueret]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[Jensen Huang]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Le départ soudain de Jensen Huang redessine le financement des start-up IA]] - document - dossiers/2026-11-15-1.md
-- [[Les investisseurs craignent que le secteur de l'IA ne perde les largesses de Nvidia après le départ de Huang]] - document - dossiers/2026-11-15-1.md
-- [[US Congress]] - concept - feuilletons/f-0001.md
-- [[Veille Chine 2026-11-12  Marché financier et investissements IA]] - document - veilles/veille-ia-cn-2026-11-12-t7.md
-- [[Veille France 2026-11-08]] - document - veilles/veille-ia-fr-2026-11-08-t5.md
-- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t6.md
-- [[Veille France 2026-11-13  Impact sociétal & Débats publics]] - document - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[Veille France 2026-11-15  Recherche, outils et modèles IA]] - document - veilles/veille-ia-fr-2026-11-15-t4.md
-- [[Veille France 2026-12-01  Marchés financiers et bourses]] - document - veilles/veille-ia-fr-2026-12-01-t5.md
-- [[Veille États-Unis 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-01-t1.md
-- [[Vincent Courboulay]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
+- [[AA Coding Agent]] - concept - feuilletons/f-0010.md
+- [[AI HAT+ 2]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[Copilot]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Darren Mowry]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[GPT-6.2 Sol]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Gemini 4 Neon]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[GitHub Code Scanning]] - concept - veilles/veille-ia-dev-2026-11-14-t5.md
+- [[GitHub Enterprise Server]] - concept - veilles/veille-ia-dev-2026-11-14-t5.md
+- [[Opus 5.5]] - concept - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[Raspberry Pi 5]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[Shengquan Group]] - concept - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[Veille Chine 2026-11-11  Technologie et infrastructure]] - document - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[Veille Outils & code 2026-11-14  Gestion et gouvernance du code IA]] - document - veilles/veille-ia-dev-2026-11-14-t5.md
+- [[Veille Outils & code 2026-11-19]] - document - veilles/veille-ia-dev-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,28 +31,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_NVIDIA]]
-- 4 edges to [[_COMMUNITY_Mistral AI]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17_1]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Autres articles]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-25]]
+- 2 edges to [[_COMMUNITY_CoreWeave_1]]
+- 2 edges to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_2]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-18  Infrastructure et matériel]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol (MCP)]]
+- 1 edge to [[_COMMUNITY_ASML_2]]
+- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
 
 ## Top bridge nodes
-- [[Jensen Huang]] - degree 22, connects to 10 communities
-- [[Veille France 2026-11-10]] - degree 8, connects to 5 communities
-- [[Veille France 2026-11-15  Recherche, outils et modèles IA]] - degree 6, connects to 4 communities
-- [[Veille États-Unis 2026-12-01  Régulation et politique]] - degree 5, connects to 3 communities
-- [[Veille France 2026-12-01  Marchés financiers et bourses]] - degree 4, connects to 3 communities
+- [[Copilot]] - degree 21, connects to 13 communities
+- [[Gemini 4 Neon]] - degree 12, connects to 6 communities
+- [[Opus 5.5]] - degree 7, connects to 4 communities
+- [[GPT-6.2 Sol]] - degree 6, connects to 3 communities
+- [[Veille Outils & code 2026-11-19]] - degree 3, connects to 1 community

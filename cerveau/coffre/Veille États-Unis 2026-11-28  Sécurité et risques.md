@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t3.md"
 type: "document"
-community: "AMD"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Veille États-Unis 2026-11-28 : Sécurité et risques
@@ -14,4 +14,4 @@ tags:
 - [[AI encryption breakthroughs]] - `references` [EXTRACTED]
 - [[GT13 Hackers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

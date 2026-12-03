@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "Veille France 2026-11-09 : Finance, Bourse et IA"
+community: "Veille France 2026-12-03"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Finance_Bourse_et_IA
+  - community/Veille_France_2026-12-03
 ---
 
 # Feuilleton : Microsoft impulsa standards ouverts de transparence pour agents IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Foro3D]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Finance_Bourse_et_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-03

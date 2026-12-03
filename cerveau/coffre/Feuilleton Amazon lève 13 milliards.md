@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0059.md"
 type: "document"
-community: "Amazon"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Shirudo
 ---
 
 # Feuilleton: Amazon lève 13 milliards
@@ -15,4 +15,4 @@ tags:
 - [[Barron's]] - `cites` [EXTRACTED]
 - [[GeekWire]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Shirudo

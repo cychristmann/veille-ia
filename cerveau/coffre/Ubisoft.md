@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t4.md"
 type: "concept"
-community: "Elon Musk"
+community: "Libertify"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Libertify
 ---
 
 # Ubisoft
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Libertify

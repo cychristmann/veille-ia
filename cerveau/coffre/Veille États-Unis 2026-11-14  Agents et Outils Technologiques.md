@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t3.md"
 type: "document"
-community: "Grok"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Grok
+  - community/Elon_Musk
 ---
 
 # Veille États-Unis 2026-11-14 : Agents et Outils Technologiques
@@ -16,4 +16,4 @@ tags:
 - [[Grok]] - `references` [EXTRACTED]
 - [[Perplexity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Grok
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

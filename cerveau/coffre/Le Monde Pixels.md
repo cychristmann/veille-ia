@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0022.md"
 type: "concept"
-community: "Le Monde Pixels"
+community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Le_Monde_Pixels
+  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
 ---
 
 # Le Monde Pixels
 
-#graphify/concept #graphify/EXTRACTED #community/Le_Monde_Pixels
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences

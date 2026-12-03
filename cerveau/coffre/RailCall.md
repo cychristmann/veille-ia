@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "RailCall"
+community: "Blue J"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/RailCall
+  - community/Blue_J
 ---
 
 # RailCall
 
-#graphify/concept #graphify/EXTRACTED #community/RailCall
+#graphify/concept #graphify/EXTRACTED #community/Blue_J

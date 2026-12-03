@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t2.md"
 type: "concept"
-community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+  - community/Jensen_Huang
 ---
 
 # Raspberry Pi 5
@@ -14,4 +14,4 @@ tags:
 - [[AI HAT+ 2]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

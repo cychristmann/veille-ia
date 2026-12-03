@@ -19,6 +19,7 @@ tags:
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Chaîne TV générée par IA]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
+- [[Crux]] - `references` [EXTRACTED]
 - [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
@@ -47,6 +48,7 @@ tags:
 - [[US Congress]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -69,5 +71,6 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Google

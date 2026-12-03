@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[AI Glasses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google_1]]
+
+## Top bridge nodes
+- [[AI Glasses]] - degree 2, connects to 1 community

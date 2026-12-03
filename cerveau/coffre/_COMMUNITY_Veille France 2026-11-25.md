@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
-- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
+- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Foundry]] - code - feuilletons/f-0012.md
+- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Torus]] - code - feuilletons/f-0012.md
+- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 2 edges to [[_COMMUNITY_Jensen Huang_1]]
+- 2 edges to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_IBM]]
 
 ## Top bridge nodes
-- [[Auchan teste l’IA en hypermarché]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 2 communities
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities
+- [[Grok Build]] - degree 3, connects to 1 community

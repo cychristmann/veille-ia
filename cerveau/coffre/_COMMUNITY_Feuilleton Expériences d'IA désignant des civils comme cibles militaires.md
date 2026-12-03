@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Ethics]] - concept - feuilletons/f-0047.md
-- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
+- [[EnBW Energie Baden-Württemberg AG]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[NiCE Cognigy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 

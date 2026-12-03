@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t2.md"
 type: "concept"
-community: "AI in Health and Medicine"
+community: "Zhao Liying"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Medicine
+  - community/Zhao_Liying
 ---
 
 # AI in Health and Medicine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-02 Santé et médecine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine
+#graphify/concept #graphify/EXTRACTED #community/Zhao_Liying

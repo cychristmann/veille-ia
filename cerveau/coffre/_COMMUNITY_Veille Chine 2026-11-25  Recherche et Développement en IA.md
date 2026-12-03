@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Dianli ETF Jingshun (159158)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[JinJing XinNeng (01783)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[Shengmei Semiconductor]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - document - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

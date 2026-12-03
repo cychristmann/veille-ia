@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Trust3 AI"
+community: "Solana"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Solana
 ---
 
 # Valve
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Steam]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trust3_AI
+#graphify/concept #graphify/EXTRACTED #community/Solana

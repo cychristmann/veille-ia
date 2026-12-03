@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Veille Chine 2026-11-18 : Recherche et modèles
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[ASE Technology]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
-- [[Taiwan Fore Electronics]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
+- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

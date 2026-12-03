@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Muru
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - document - feuilletons/f-0038.md
-- [[Puces photoniques]] - concept - feuilletons/f-0038.md
+- [[Medical AI Model]] - concept - feuilletons/f-0057.md
 
 ## Live Query (requires Dataview plugin)
 

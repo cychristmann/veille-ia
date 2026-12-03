@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Deepfake Risks]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[LocalAI]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

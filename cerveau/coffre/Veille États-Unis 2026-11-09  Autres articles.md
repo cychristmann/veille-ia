@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-29 : IA industrielle et robotique"
+community: "Veille France 2026-11-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
+  - community/Veille_France_2026-11-26__Autres_articles
 ---
 
 # Veille États-Unis 2026-11-09 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[NEAR AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles

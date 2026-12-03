@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
+source_file: "feuilletons/f-0067.md"
 type: "concept"
-community: "Mistral AI"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Anthropic
@@ -21,8 +21,8 @@ tags:
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Asia's largest AI data center]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
-- [[Claude]] - `conceptually_related_to` [INFERRED]
-- [[Claude]] - `conceptually_related_to` [INFERRED]
+- [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Claude API]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
@@ -40,6 +40,7 @@ tags:
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[Fable 5.2 & Mythos 5.2]] - `references` [EXTRACTED]
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
+- [[Feuilleton  NSA pousse à une cryptographie post‑quantique face aux avancées IA]] - `references` [EXTRACTED]
 - [[Feuilleton  Protestations et tensions autour d'Anthropic après son IPO]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust, réduit de 70 % la consommation CPU]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic supprime Claude Dispatch]] - `references` [EXTRACTED]
@@ -59,9 +60,11 @@ tags:
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq]] - `references` [EXTRACTED]
+- [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
+- [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 - [[SEC]] - `references` [EXTRACTED]
 - [[Samsung]] - `conceptually_related_to` [INFERRED]
@@ -114,8 +117,10 @@ tags:
 - [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-01  Recherche et innovation]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-03  Régulation et législation]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Régulation, Gouvernance et Éthique]] - `references` [EXTRACTED]
@@ -129,5 +134,7 @@ tags:
 - [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-03]] - `references` [EXTRACTED]
+- [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

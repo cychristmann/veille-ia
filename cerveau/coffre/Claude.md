@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-22-1.md"
+source_file: "dossiers/2026-12-03-1.md"
 type: "concept"
 community: "Claude"
 tags:
@@ -15,8 +15,8 @@ tags:
 - [[AWS]] - `references` [EXTRACTED]
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
 - [[Andrej Karpathy]] - `calls` [EXTRACTED]
-- [[Anthropic]] - `conceptually_related_to` [INFERRED]
-- [[Anthropic]] - `conceptually_related_to` [INFERRED]
+- [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
+- [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Opus 4.8]] - `references` [EXTRACTED]
@@ -25,21 +25,25 @@ tags:
 - [[Cognizant]] - `references` [EXTRACTED]
 - [[Danfoss]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
+- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - `references` [EXTRACTED]
 - [[Han Won-seok]] - `references` [INFERRED]
 - [[Hy4 flash]] - `conceptually_related_to` [EXTRACTED]
 - [[Hypothèse de Riemann]] - `conceptually_related_to` [EXTRACTED]
-- [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 - [[Lean & Mathlib]] - `references` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `conceptually_related_to` [INFERRED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[MCP Servers]] - `conceptually_related_to` [EXTRACTED]
+- [[NIST ML-DSA-87]] - `references` [EXTRACTED]
+- [[NIST ML-KEM-1024]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
+- [[SkatterBencher]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `references` [EXTRACTED]

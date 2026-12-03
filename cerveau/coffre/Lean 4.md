@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Riemann Hypothesis"
+community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
 ---
 
 # Lean 4
@@ -18,4 +18,4 @@ tags:
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale

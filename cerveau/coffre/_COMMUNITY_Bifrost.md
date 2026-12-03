@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Kindo]] - concept - veilles/veille-ia-dev-2026-11-16-t4.md
-- [[Veille Outils & code 2026-11-16  Plateformes, marchés et produits IA]] - document - veilles/veille-ia-dev-2026-11-16-t4.md
+- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
+- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
 
 ## Live Query (requires Dataview plugin)
 

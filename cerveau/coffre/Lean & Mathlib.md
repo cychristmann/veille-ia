@@ -1,17 +1,16 @@
 ---
-source_file: "feuilletons/f-0036.md"
+source_file: "veilles/veille-ia-dev-2026-11-28-t5.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Claude
 ---
 
 # Lean & Mathlib
 
 ## Connections
 - [[Claude]] - `references` [EXTRACTED]
-- [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Claude

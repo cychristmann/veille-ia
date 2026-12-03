@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t3.md"
 type: "document"
-community: "Veille France 2026-11-24"
+community: "Cloudflare"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/Cloudflare
 ---
 
 # Veille Chine 2026-11-10 : Régulation et gouvernance de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[复旦发展研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/document #graphify/EXTRACTED #community/Cloudflare

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0041.md"
 type: "document"
-community: "Amazon"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Shirudo
 ---
 
 # Feuilleton: Amazon acquiert la startup IA Decart
@@ -14,4 +14,4 @@ tags:
 - [[Amazon]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Shirudo

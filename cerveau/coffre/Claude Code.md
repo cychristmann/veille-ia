@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-27-t2.md"
-type: "concept"
-community: "Libertify"
+source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
+type: "code"
+community: "Claude Code"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Claude_Code
 ---
 
 # Claude Code
@@ -25,6 +25,7 @@ tags:
 - [[De faux skills Claude Code installent sous Windows un malware]] - `references` [EXTRACTED]
 - [[Eclipse Enclave]] - `references` [EXTRACTED]
 - [[FileMaker]] - `references` [EXTRACTED]
+- [[Flint]] - `conceptually_related_to` [EXTRACTED]
 - [[Flint]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
@@ -41,6 +42,7 @@ tags:
 - [[TestSprite 4.0]] - `conceptually_related_to` [EXTRACTED]
 - [[Tokendoctor]] - `references` [EXTRACTED]
 - [[Twelve Weeks]] - `references` [EXTRACTED]
+- [[Varlock]] - `conceptually_related_to` [INFERRED]
 - [[Veille Outils & code 2026-11-12]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13 (T5)]] - `references` [EXTRACTED]
@@ -73,9 +75,10 @@ tags:
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30  Sécurité et risques liés à l’IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-03]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Libertify
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

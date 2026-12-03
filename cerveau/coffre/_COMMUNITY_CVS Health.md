@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
-- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
+- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[OPPO]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # AI Impact on Finance and Markets
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
+- [[AI Impact on Finance and Markets]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[John Langford]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[Veille Chine 2026-11-14  Finance, investissement et IA]] - document - veilles/veille-ia-cn-2026-11-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +18,9 @@ members: 5
 TABLE source_file, type FROM #community/AI_Impact_on_Finance_and_Markets
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Microsoft]]
+
+## Top bridge nodes
+- [[John Langford]] - degree 2, connects to 1 community

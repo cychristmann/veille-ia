@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
-- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[AI Chips]] - concept - dossiers/2026-11-24-2.md
+- [[ASML]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
+- [[Terafab]] - concept - dossiers/2026-11-24-2.md
+- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +23,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Libertify]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 3 edges to [[_COMMUNITY_Siemens]]
+- 2 edges to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Cisco]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 5 communities
-- [[Grok Bot]] - degree 2, connects to 1 community
-- [[Claude API]] - degree 2, connects to 1 community
+- [[ASML]] - degree 13, connects to 6 communities

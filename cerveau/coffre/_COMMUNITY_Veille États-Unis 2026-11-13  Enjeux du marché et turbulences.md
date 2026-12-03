@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Recherche et santé]] - document - veilles/veille-ia-fr-2026-11-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 

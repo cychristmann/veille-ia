@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-03",
+ "analyses": [
+  {
+   "signal": "montée",
+   "titre": "Lancement de Gemini 4 Live par Google pour réduire la latence vocale",
+   "constat": "Google a officialisé le 2 décembre 2026 le lancement de ses nouveaux modèles audio en temps réel, Gemini 4 Live et Gemini 4 Live Translate. D'après Frandroid et The Decoder, la latence vocale initiale chute à 0,39 seconde, soit trois fois plus rapidement que la version précédente.",
+   "pourquoi": "Cette amélioration majeure des performances audio en temps réel renforce la réactivité des assistants vocaux et prépare l'arrivée de nouveaux produits connectés. Elle permet également d'ajuster la vitesse et la complexité des réponses selon les besoins des utilisateurs et des développeurs.",
+   "a_surveiller": "Il faut surveiller l'impact de ce déploiement sur les futures lunettes connectées de Google attendues le 10 décembre 2026.",
+   "entites": [
+    "Gemini 4 Live"
+   ],
+   "sources": [
+    {
+     "titre": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+     "lien": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+     "source": "SiliconANGLE"
+    },
+    {
+     "titre": "Fini les blancs gênants avec Gemini 4 Live : Google fait chuter la latence vocale à 0,39 seconde",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3351065_fini-les-blancs-genants-avec-gemini-live-google-fait-chuter-la-latence-vocale-a-039-seconde",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+     "lien": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+     "source": "The Decoder"
+    },
+    {
+     "titre": "Google anuncia Gemini 4 Live tras la filtración",
+     "lien": "https://www.neoteo.com/es/google-anuncia-gemini-4-live-tras-la-filtracion",
+     "source": "NeoTeo"
+    },
+    {
+     "titre": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+     "lien": "https://www.ithome.com/1/036/051.htm",
+     "source": "IT之家"
+    }
+   ]
+  },
+  {
+   "signal": "montée",
+   "titre": "Meta négocie la location de puces IA et renforce ses sanctions sur Instagram",
+   "constat": "Meta est proche d'un accord sur cinq ans pour louer des puces d'intelligence artificielle à une coentreprise Google-Blackstone, représentant environ 375 mégawatts pour des dizaines de milliards de dollars (The Information, Zonebourse Suisse). Par ailleurs, l'entreprise prévoit de sanctionner les utilisateurs ne signalant pas les contenus générés par IA sur Instagram et Facebook (KultureGeek), tandis qu'un utilisateur a économisé plus de 2 700 euros grâce à l'agent IA Muse de Meta (Les Numériques).",
+   "pourquoi": "Ces développements illustrent la stratégie de Meta pour sécuriser sa puissance de calcul en matériel IA et sa volonté de réguler les contenus générés artificiellement sur ses plateformes. Ils démontrent également l'utilisation concrète de ses agents intelligents par les consommateurs.",
+   "a_surveiller": "Il faudra surveiller la signature officielle de l'accord de location de puces IA avec la coentreprise Google-Blackstone et les modalités d'application des sanctions sur Instagram et Facebook.",
+   "entites": [
+    "Meta"
+   ],
+   "sources": [
+    {
+     "titre": "Meta Said To Be Near Deal to Lease TPUs From Google-Blackstone Venture",
+     "lien": "https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture",
+     "source": "The Information"
+    },
+    {
+     "titre": "Il confie ses factures et ses achats à l'IA de Meta, elle lui fait économiser plus de 2 700 € en deux semaines en négociant à sa place",
+     "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-confie-ses-factures-et-ses-achats-a-l-ia-de-meta-elle-lui-fait-economiser-plus-de-2-700-en-deux-semaines-en-negociant-a-sa-place-381-n268538.html",
+     "source": "Les Numériques"
+    },
+    {
+     "titre": "Meta proche d’un accord pour louer des puces d’intelligence artificielle (IA) auprès d’une société soutenue par Google et Blackstone",
+     "lien": "https://www.zonebourse.com/actualite-bourse/meta-proche-da-un-accord-pour-louer-des-puces-da-intelligence-artificielle-ia-aupres-da-une-soc-ce7851dcd189f52d",
+     "source": "Zonebourse Suisse"
+    },
+    {
+     "titre": "Instagram / Facebook : Meta va sanctionner ceux qui publient des contenus IA sans les signaler",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXFhV3NQc2ZwbWZFTUlaUTQxSnZDOVFVQ1Q5RmNMNlpXYW1iWnktSTk0cVEwbnhPb2hvVkdWZ09qbVV5LWlONUpBQ1pGZlVOQkFMVmNYWlZYYTIxaHF1bGluMW9GMUp0SGIzM2s3SFR5RlpCcG13eTk0M09YSVZzeXdPOFR4RklTUGZ0Nll6OXVyTEFoVURvT0k2S29GdGtkTzVoZ3d5Q2xnWWpBOTlUZGJUOA?oc=5",
+     "source": "KultureGeek"
+    }
+   ]
+  },
+  {
+   "signal": "nouveauté",
+   "titre": "La NSA exige une transition post-quantique immédiate suite aux découvertes de l'IA",
+   "constat": "Le 2 décembre 2026, la National Security Agency (NSA) a publié un avis exigeant une transition vers une cryptographie résistante aux quanta après des découvertes liées à l'intelligence artificielle (Planète Grandes Écoles). Anthropic a déclaré que son modèle avait trouvé des failles théoriques dans deux normes de chiffrement, bien qu'aucune menace pratique ne pèse sur les systèmes actuels (Quartz en Français).",
+   "pourquoi": "Cette annonce de la NSA marque un tournant majeur pour la sécurité informatique face aux progrès rapides de l'IA. Elle souligne la nécessité d'anticiper les menaces futures sur les normes de chiffrement actuelles.",
+   "a_surveiller": "Il faut surveiller l'évolution de la mise en œuvre de cette transition post-quantique exigée par la NSA.",
+   "entites": [
+    "National Security Agency (NSA)"
+   ],
+   "sources": [
+    {
+     "titre": "La NSA exhorte à prendre des mesures immédiates pour une cryptographie résistante aux quanta après les découvertes de l'IA.",
+     "lien": "https://fr.qz.com/nsa-urges-quantum-resistant-encryption-transition-ai-findings-120226",
+     "source": "Quartz en Français"
+    },
+    {
+     "titre": "NSA, IA et cryptographie : pourquoi l’agence américaine exige une transition post-quantique immédiate",
+     "lien": "https://www.planetegrandesecoles.com/nsa-ia-cryptographie-post-quantique",
+     "source": "Planète Grandes Écoles"
+    },
+    {
+     "titre": "[2026-12-03 · dossier/feuilleton] NSA wants an urgent move to post-quantum encryption, and it seems AI is the big scare",
+     "lien": "",
+     "source": ""
+    },
+    {
+     "titre": "[2026-12-03 · dossier/feuilleton] NSA Urges Immediate Encryption Upgrades Following ‘Discoveries’ by AI Companies",
+     "lien": "",
+     "source": ""
+    },
+    {
+     "titre": "[2026-12-03 · dossier/feuilleton] NSA urges faster post-quantum cryptography rollouts amid AI advances",
+     "lien": "",
+     "source": ""
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

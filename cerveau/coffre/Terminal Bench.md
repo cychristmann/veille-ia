@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "Deploying AI into Workplaces: What Leaders Need to Know"
+community: "Veille États-Unis 2026-11-20 : Gouvernance, sécurité et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+  - community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation
 ---
 
 # Terminal Bench
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LongCat-2.5]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation

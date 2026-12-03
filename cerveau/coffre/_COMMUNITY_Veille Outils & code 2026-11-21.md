@@ -23,7 +23,7 @@ members: 17
 - [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 - [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 - [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t2.md
 - [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
@@ -34,22 +34,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 3 edges to [[_COMMUNITY_AI Agents_1]]
-- 2 edges to [[_COMMUNITY_Qwen4-Max]]
-- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Libertify]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Qwen_3]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
-- 1 edge to [[_COMMUNITY_Grok]]
+- 4 edges to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
+- 2 edges to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 2 edges to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_2]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Codex]]
 - 1 edge to [[_COMMUNITY_Devin]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-21]] - degree 23, connects to 8 communities
-- [[AWS Emulator]] - degree 8, connects to 3 communities
+- [[AWS Emulator]] - degree 8, connects to 4 communities
 - [[Archie]] - degree 3, connects to 1 community
 - [[AWS Quick]] - degree 3, connects to 1 community
 - [[Meta TLX]] - degree 2, connects to 1 community

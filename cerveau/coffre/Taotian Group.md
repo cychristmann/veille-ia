@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t5.md"
 type: "concept"
-community: "Zhao Liying"
+community: "Qwen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zhao_Liying
+  - community/Qwen
 ---
 
 # Taotian Group
@@ -14,4 +14,4 @@ tags:
 - [[Lv Chengfei (Lv Xing)]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Éducation, recherche et société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Zhao_Liying
+#graphify/concept #graphify/EXTRACTED #community/Qwen

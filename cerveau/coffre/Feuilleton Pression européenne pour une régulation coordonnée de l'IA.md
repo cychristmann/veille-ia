@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0022.md"
 type: "document"
-community: "Qwen4-Max"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Amazon
 ---
 
 # Feuilleton: Pression européenne pour une régulation coordonnée de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/Amazon

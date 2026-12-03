@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "Apple"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Amazon
 ---
 
 # Sysper
@@ -14,4 +14,4 @@ tags:
 - [[Artex]] - `references` [EXTRACTED]
 - [[European Commission]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Amazon

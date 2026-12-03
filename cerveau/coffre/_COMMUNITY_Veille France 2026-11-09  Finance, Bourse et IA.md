@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  Microsoft impulsa standards ouverts de transparence pour agents IA]] - document - feuilletons/f-0039.md
-- [[Foro3D]] - concept - feuilletons/f-0039.md
+- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
 
 ## Live Query (requires Dataview plugin)
 

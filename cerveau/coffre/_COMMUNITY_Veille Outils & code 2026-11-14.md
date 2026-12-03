@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Veille Outils & code 2026-11-14
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
-- [[Autorités chinoises]] - concept - dossiers/2026-11-14-2.md
-- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
-- [[Federal Reserve]] - concept - feuilletons/f-0021.md
-- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
-- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
-- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
-- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
-- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
+- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
+- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Régulation et gouvernance]]
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
-- 1 edge to [[_COMMUNITY_China]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
 
 ## Top bridge nodes
-- [[Federal Reserve]] - degree 8, connects to 3 communities
-- [[Dossier  IA  risque systémique pour la stabilité financière]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 5 communities
+- [[Grok Bot]] - degree 2, connects to 1 community
+- [[Claude API]] - degree 2, connects to 1 community

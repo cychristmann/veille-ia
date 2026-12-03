@@ -11,6 +11,8 @@ tags:
 # Blackstone
 
 ## Connections
+- [[Crux]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Meta

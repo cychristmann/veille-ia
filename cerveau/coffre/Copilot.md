@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+  - community/Jensen_Huang
 ---
 
 # Copilot
@@ -16,7 +16,6 @@ tags:
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[GitHub Enterprise Server]] - `conceptually_related_to` [EXTRACTED]
-- [[Ignite 2026]] - `references` [EXTRACTED]
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
@@ -34,4 +33,4 @@ tags:
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

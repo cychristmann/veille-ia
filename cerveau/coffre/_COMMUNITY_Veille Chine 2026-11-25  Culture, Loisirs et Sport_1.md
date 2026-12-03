@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-25 : Culture, Loisirs et Sport
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

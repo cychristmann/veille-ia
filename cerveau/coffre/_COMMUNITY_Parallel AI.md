@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
-- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[Bland]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Tofu-1]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

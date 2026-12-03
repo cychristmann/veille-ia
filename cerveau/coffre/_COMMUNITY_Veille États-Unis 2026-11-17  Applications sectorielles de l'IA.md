@@ -23,8 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_Microsoft Outlook Outage]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles_1]]
+- 1 edge to [[_COMMUNITY_Dossier  IA générative  un nouveau vecteur de menaces nucléaires_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - degree 7, connects to 2 communities

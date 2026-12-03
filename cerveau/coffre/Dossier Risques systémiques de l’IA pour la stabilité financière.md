@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "document"
-community: "Gemini"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Federal_Reserve
 ---
 
 # Dossier: Risques systémiques de l’IA pour la stabilité financière
@@ -19,4 +19,4 @@ tags:
 - [[leconomistemaghrebin.com]] - `cites` [EXTRACTED]
 - [[zonebourse.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

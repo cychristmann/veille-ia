@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "concept"
-community: "Libertify"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Claude_Code
 ---
 
 # Claude Opus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Libertify
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t6.md"
 type: "concept"
-community: "Joyoung"
+community: "Corvic AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Joyoung
+  - community/Corvic_AI
 ---
 
 # Joyoung
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Joyoung
+#graphify/concept #graphify/EXTRACTED #community/Corvic_AI

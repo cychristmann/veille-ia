@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t3.md"
 type: "code"
-community: "HPE"
+community: "Veille États-Unis 2026-11-13 : Autres articles"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HPE
+  - community/Veille_États-Unis_2026-11-13__Autres_articles
 ---
 
 # Louis Perez
 
-#graphify/code #graphify/EXTRACTED #community/HPE
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles

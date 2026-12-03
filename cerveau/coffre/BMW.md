@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-02-t2.md"
-type: "code"
+source_file: "feuilletons/f-0062.md"
+type: "concept"
 community: "Siemens"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Siemens
 ---
@@ -12,5 +12,8 @@ tags:
 
 ## Connections
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
+- [[Alliance industrielle européenne d'IA]] - `references` [EXTRACTED]
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Siemens
+#graphify/concept #graphify/EXTRACTED #community/Siemens

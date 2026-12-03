@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "document"
-community: "ChatGPT"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Alibaba
 ---
 
 # Appel à l’action de Bridgetown
@@ -14,4 +14,4 @@ tags:
 - [[Sommet spécial de Bridgetown]] - `references` [EXTRACTED]
 - [[Sud global]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Alibaba

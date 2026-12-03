@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t2.md"
 type: "document"
-community: "Veille France 2026-11-18 (T4)"
+community: "California Lawsuit"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18_T4
+  - community/California_Lawsuit
 ---
 
 # Veille Chine 2026-11-25 : Économie et Marchés Financiers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dell]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-18_T4
+#graphify/document #graphify/EXTRACTED #community/California_Lawsuit

@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[António Guterres]] - concept - veilles/veille-ia-us-2026-11-24-t2.md
-- [[Feuilleton Guterres presse les États à créer un cadre mondial de sécurité de l’IA]] - document - feuilletons/f-0043.md
-- [[HPCwire]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
-- [[Israel Aerospace Industries]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
-- [[SeoulTech Researchers Develop Smarter Way to Handle Tokens in Long-Context AI]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
-- [[United Nations]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
-- [[Veille États-Unis 2026-11-24]] - document - veilles/veille-ia-us-2026-11-24-t5.md
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
+- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]]
+- 1 edge to [[_COMMUNITY_California Lawsuit]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
-- [[António Guterres]] - degree 4, connects to 1 community
-- [[Feuilleton Guterres presse les États à créer un cadre mondial de sécurité de l’IA]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community

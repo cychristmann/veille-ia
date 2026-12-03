@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "code"
-community: "Centre d'IA militaire de Rennes"
+community: "Intel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Centre_dIA_militaire_de_Rennes
+  - community/Intel
 ---
 
 # Intel
@@ -19,4 +19,4 @@ tags:
 - [[Xe3P (Crescent Island)]] - `references` [EXTRACTED]
 - [[Xeon 6+ (Clearwater Forest)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Centre_dIA_militaire_de_Rennes
+#graphify/code #graphify/EXTRACTED #community/Intel

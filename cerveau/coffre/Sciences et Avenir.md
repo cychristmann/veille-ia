@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "Wuhan University of Science and Technology"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Sciences et Avenir
 
-#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

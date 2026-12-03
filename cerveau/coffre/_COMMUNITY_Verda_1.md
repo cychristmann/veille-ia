@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Verda
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Your Algorithm]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

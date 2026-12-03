@@ -998,7 +998,7 @@
    "id": "2026-11-29-1",
    "date": "2026-11-29",
    "echeance": "2026-12-03",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Anthropic",
    "sections": [
     "fr",
@@ -1015,13 +1015,15 @@
    "probabilite_ia": 0.63,
    "probabilite_stat": 0.43,
    "historique": "8/19",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 15,
+   "resolu_le": "2026-12-03"
   },
   {
    "id": "2026-11-30-1",
    "date": "2026-11-30",
    "echeance": "2026-12-03",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Claude",
    "sections": [
     "dev"
@@ -1037,13 +1039,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.63,
    "historique": "11/17",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 25,
+   "resolu_le": "2026-12-03"
   },
   {
    "id": "2026-11-30-2",
    "date": "2026-11-30",
    "echeance": "2026-12-03",
-   "statut": "en_cours",
+   "statut": "annule",
    "entite": "Chine",
    "sections": [
     "fr",
@@ -1062,13 +1066,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "resolu_le": "2026-12-03",
+   "observe": null
   },
   {
    "id": "2026-11-30-3",
    "date": "2026-11-30",
    "echeance": "2026-12-03",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Jensen Huang",
    "sections": [
     "fr",
@@ -1087,7 +1093,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2026-12-03"
   },
   {
    "id": "2026-12-01-1",
@@ -1231,6 +1239,78 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.64,
    "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-03-1",
+   "date": "2026-12-03",
+   "echeance": "2026-12-06",
+   "statut": "en_cours",
+   "entite": "Claude",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 49,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Claude : au plus 49 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Le pic récent de Claude est en train de se résorber comme le montre la baisse des derniers jours, rendant le pari à la baisse très probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-03-2",
+   "date": "2026-12-03",
+   "echeance": "2026-12-06",
+   "statut": "en_cours",
+   "entite": "France",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.65,
+   "enonce": "France : au moins 4 articles (France) sur les 3 prochains jours",
+   "raisonnement": "La constance des citations de la France dans la section dédiée offre un ancrage solide validé par l'historique.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.72,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-03-3",
+   "date": "2026-12-03",
+   "echeance": "2026-12-06",
+   "statut": "en_cours",
+   "entite": "SpaceX",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 5,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "SpaceX : au plus 5 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "SpaceX montre une activité régulière mais contenue sur les derniers jours, ce qui favorise un plafonnement à court terme.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.65,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
    "methode": "melange"
   }
  ]

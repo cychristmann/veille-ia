@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "Veille France 2026-11-18"
+community: "George Hotz"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/George_Hotz
 ---
 
 # George Hotz
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/code #graphify/EXTRACTED #community/George_Hotz

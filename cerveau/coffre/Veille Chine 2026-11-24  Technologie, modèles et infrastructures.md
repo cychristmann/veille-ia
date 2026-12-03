@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t4.md"
 type: "document"
-community: "Alibaba"
+community: "GPT-6 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/GPT-6_Astra
 ---
 
 # Veille Chine 2026-11-24 : Technologie, modèles et infrastructures
@@ -16,4 +16,4 @@ tags:
 - [[Moore Threads]] - `references` [EXTRACTED]
 - [[Thunderobot (雷神)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

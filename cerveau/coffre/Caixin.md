@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "servicesmobiles.fr"
+community: "Charta Health"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/servicesmobilesfr
+  - community/Charta_Health
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/servicesmobilesfr
+#graphify/concept #graphify/EXTRACTED #community/Charta_Health

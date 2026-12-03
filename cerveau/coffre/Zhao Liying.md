@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t5.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Veille France 2026-11-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Veille_France_2026-11-24
 ---
 
 # Zhao Liying
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-12  Contenus et médias IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24

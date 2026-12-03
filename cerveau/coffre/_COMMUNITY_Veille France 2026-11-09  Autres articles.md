@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Veille France 2026-11-09 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[AI Agents]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Agent Substrate]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Formal Verification]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[TensorLean]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille Outils & code 2026-11-22 (t5)]] - document - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
+- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
+- [[gVisor]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 3 communities
-- [[Claude Opus 4.8]] - degree 2, connects to 1 community
+- [[AI Agents]] - degree 8, connects to 3 communities
+- [[Agent Substrate]] - degree 3, connects to 1 community
+- [[gVisor]] - degree 3, connects to 1 community
+- [[TensorLean]] - degree 2, connects to 1 community

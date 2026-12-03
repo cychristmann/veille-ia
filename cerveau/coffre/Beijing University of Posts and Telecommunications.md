@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Veille États-Unis 2026-11-26 : Éthique et société"
+community: "Graph Neural Networks"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
+  - community/Graph_Neural_Networks
 ---
 
 # Beijing University of Posts and Telecommunications
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société
+#graphify/code #graphify/EXTRACTED #community/Graph_Neural_Networks

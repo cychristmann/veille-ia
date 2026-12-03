@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t5.md"
 type: "concept"
-community: "Zhao Liying"
+community: "Qwen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zhao_Liying
+  - community/Qwen
 ---
 
 # Lv Chengfei (Lv Xing)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Taotian Group]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Zhao_Liying
+#graphify/concept #graphify/EXTRACTED #community/Qwen

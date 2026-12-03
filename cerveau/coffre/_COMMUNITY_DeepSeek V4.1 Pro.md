@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Gemini Spark]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[servicesmobiles.fr]] - document - dossiers/2026-11-30-2.md
 
 ## Live Query (requires Dataview plugin)
 

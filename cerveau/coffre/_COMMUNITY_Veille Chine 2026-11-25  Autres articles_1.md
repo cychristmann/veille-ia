@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Chine 2026-11-25 : Autres articles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-11-25  Autres articles]] - document - veilles/veille-ia-cn-2026-11-25-t8.md
+- [[Retail VR]] - concept - veilles/veille-ia-fr-2026-11-13-t5.md
+- [[Veille France 2026-11-13  Autres articles]] - document - veilles/veille-ia-fr-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

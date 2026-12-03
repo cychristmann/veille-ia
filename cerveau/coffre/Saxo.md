@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "AI Act"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AI_Act
+  - community/Elon_Musk
 ---
 
 # Saxo
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MN Holdings]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AI_Act
+#graphify/concept #graphify/INFERRED #community/Elon_Musk

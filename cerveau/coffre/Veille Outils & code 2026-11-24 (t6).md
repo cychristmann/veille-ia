@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "document"
-community: "Shirudo"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/Veille_France_2026-11-25
 ---
 
 # Veille Outils & code 2026-11-24 (t6)
@@ -16,4 +16,4 @@ tags:
 - [[STEWARD]] - `references` [EXTRACTED]
 - [[Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shirudo
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25

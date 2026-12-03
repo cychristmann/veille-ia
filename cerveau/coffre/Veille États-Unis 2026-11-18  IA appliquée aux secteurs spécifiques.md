@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t4.md"
 type: "document"
-community: "Amazon"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Shirudo
 ---
 
 # Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques
@@ -17,4 +17,4 @@ tags:
 - [[Fabrex]] - `references` [EXTRACTED]
 - [[VMFS USA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Shirudo

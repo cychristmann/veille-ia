@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[OPPO]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[AI in Health and Medicine]] - concept - veilles/veille-ia-cn-2026-12-02-t2.md
+- [[Veille Chine 2026-12-02 Santé et médecine]] - document - veilles/veille-ia-cn-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-27"
+community: "Model Context Protocol (MCP)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-27
+  - community/Model_Context_Protocol_MCP
 ---
 
 # Model Context Protocol (MCP)
@@ -22,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-11-30  Autres articles]] - `references` [EXTRACTED]
 - [[datasette-mcp]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol_MCP

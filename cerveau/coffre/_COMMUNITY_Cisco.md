@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Cisco
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Cisco]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Digital Networks Act]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Hammerspace]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Patriot SI Factory]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Vertiv]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Ayar Labs]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Export Restrictions]] - concept - feuilletons/f-0001.md
+- [[MediaTek]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[TSMC]] - concept - feuilletons/f-0001.md
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Shirudo]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
 
 ## Top bridge nodes
-- [[Cisco]] - degree 7, connects to 4 communities
-- [[Patriot SI Factory]] - degree 4, connects to 1 community
+- [[TSMC]] - degree 5, connects to 1 community
+- [[Schneider Electric]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 1 community
+- [[Export Restrictions]] - degree 2, connects to 1 community

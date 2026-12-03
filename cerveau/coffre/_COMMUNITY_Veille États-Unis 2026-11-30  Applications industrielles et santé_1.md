@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Top AI Tools to Learn in 2027, Ranked by Return on Your Time]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
+- [[Edge0-145B]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

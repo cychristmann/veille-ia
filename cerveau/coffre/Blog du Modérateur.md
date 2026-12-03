@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0061.md"
 type: "document"
-community: "Qwen4-Max"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Amazon
 ---
 
 # Blog du Modérateur
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Mise à jour de l’AI Act]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/Amazon

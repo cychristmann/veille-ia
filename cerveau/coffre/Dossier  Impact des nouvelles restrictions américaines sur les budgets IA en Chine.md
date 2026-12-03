@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "document"
-community: "AI Act"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Elon_Musk
 ---
 
 # Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine
@@ -24,4 +24,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[YTL Power]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

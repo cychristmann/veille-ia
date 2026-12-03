@@ -1,15 +1,145 @@
 {
-  "maj": "2026-12-02",
+  "maj": "2026-12-03",
   "feuilletons": [
     {
+      "id": "f-0068",
+      "titre": "OpenAI annule la coupure de Cursor grâce à un partenariat avec SpaceX",
+      "resume": "OpenAI suspend la mise hors service prévue de son outil de codage Cursor après avoir conclu un accord de partenariat avec SpaceX, ouvrant la voie à une intégration des capacités IA d’OpenAI dans les systèmes spatiaux.",
+      "statut": "actif",
+      "debut": "2026-12-03",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-03",
+          "texte": "Annulation de la coupure de Cursor suite à un nouveau partenariat avec SpaceX.",
+          "articles": [
+            {
+              "titre": "OpenAI annule la coupure prévue de Cursor grâce à un nouvel accord avec SpaceX",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/openai-reverses-planned-cursor-cutoff-with-new-spacex-agreement",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI annule la coupure de Cursor après un nouveau partenariat avec SpaceX",
+              "source": "TechCrunch",
+              "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0067",
+      "titre": "NSA pousse à une cryptographie post‑quantique face aux avancées IA",
+      "resume": "La NSA américaine lance un appel urgent à mettre à jour les systèmes de chiffrement, invoquant les menaces posées par les progrès récents en IA et en informatique quantique. Plusieurs acteurs technologiques et gouvernements réagissent à cette alerte.",
+      "statut": "actif",
+      "debut": "2026-12-03",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-03",
+          "texte": "Déclaration de la NSA et mobilisation internationale pour le passage au chiffrement résistant aux quanta.",
+          "articles": [
+            {
+              "titre": "La NSA exhorte à prendre des mesures immédiates pour une cryptographie résistante aux quanta après les découvertes de l'IA.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/nsa-urges-quantum-resistant-encryption-transition-ai-findings-120226",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "NSA, IA et cryptographie : pourquoi l’agence américaine exige une transition post-quantique immédiate",
+              "source": "Planète Grandes Écoles",
+              "lien": "https://www.planetegrandesecoles.com/nsa-ia-cryptographie-post-quantique",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "La NSA exige une mise à jour cryptographique immédiate, invoquant les avancées en IA et en quantique",
+              "source": "The Wall Street Journal (Tech)",
+              "lien": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Quelques jours après la percée cryptographique d'Anthropic, la NSA presse les systèmes de sécurité nationale à accélérer les mises à jour quantiques",
+              "source": "Fortune",
+              "lien": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "La NSA réclame des déploiements plus rapides de la cryptographie post‑quantique face aux avancées de l'IA",
+              "source": "SiliconANGLE",
+              "lien": "https://siliconangle.com/2026/12/02/nsa-urges-faster-post-quantum-cryptography-rollouts-amid-ai-advances/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Les géants de la tech et l'IA soutiennent l'initiative américaine de passage à un chiffrement résistant aux ordinateurs quantiques",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/ai-tech-giants-back-us-push-for-quantum-resistant-encryption-transition/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Alerte d'urgence rare de la NSA : les nouvelles découvertes en IA menacent les systèmes de chiffrement, mise à jour immédiate requise ! - Référence de marché",
+              "source": "金十数据",
+              "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnMEdIUnlCUlpnT0ZibktCY2NYYUtZd2xpOVhGbk5jcVdGX1Y3ZkNOcXA1REk3VEh5blpBb0Z6WHNOaEtMcW90bXZkSXUzUHc?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0066",
+      "titre": "Nvidia envisage d'acheter Hugging Face",
+      "resume": "Nvidia cible le leader français de modèles open‑source, Hugging Face, pour renforcer son offre d’infrastructure IA. L’opération, annoncée par Brief IA, suscite l’attention des régulateurs et des acteurs du marché.",
+      "statut": "actif",
+      "debut": "2026-12-03",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-03",
+          "texte": "Annonce de l’intention de Nvidia d’acquérir Hugging Face.",
+          "articles": [
+            {
+              "titre": "Nvidia veut racheter Hugging Face, acteur de l'IA locale",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-veut-racheter-hugging-face-acteur-de-l-ia-locale",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-0065",
-      "titre": "Impact des nouvelles restrictions américaines sur les budgets IA en Chine",
-      "resume": "Les récentes réglementations des États-Unis poussent les géants technologiques chinois à réévaluer leurs budgets de calcul pour 2027. Pendant ce temps, les prix des serveurs Nvidia s'envolent sur le marché gris en Chine.",
+      "titre": "Restrictions américaines sur les puces IA : blocage d’un prêt de 3,1 M$",
+      "resume": "Un prêt de 3,1 milliards de dollars destiné à financer des puces IA est bloqué par le Bureau of Industry and Security, illustrant la sévérité des contrôles export américains qui affectent aussi les serveurs IA taïwanais.",
       "statut": "actif",
       "debut": "2026-12-02",
-      "derniere_activite": "2026-12-02",
+      "derniere_activite": "2026-12-03",
       "regions": [
-        "cn"
+        "cn",
+        "us"
       ],
       "evenements": [
         {
@@ -31,69 +161,23 @@
               "note": 8
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0064",
-      "titre": "Proposition de loi américaine sur les refus d'assurance par IA",
-      "resume": "Des députés américains introduisent un texte législatif pour imposer un examen humain obligatoire face aux refus d'assurance santé automatisés par l'intelligence artificielle.",
-      "statut": "actif",
-      "debut": "2026-12-02",
-      "derniere_activite": "2026-12-02",
-      "regions": [
-        "us"
-      ],
-      "evenements": [
+        },
         {
-          "date": "2026-12-02",
-          "texte": "Des législateurs américains proposent une loi pour exiger une validation humaine des décisions de refus d'assurance prises par l'IA.",
+          "date": "2026-12-03",
+          "texte": "Le prêt de puces IA est suspendu malgré le soutien de Nvidia.",
           "articles": [
             {
-              "titre": "Des députés américains proposent un texte imposant un examen humain des refus d’assurance santé assistés par IA",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/house-lawmakers-introduce-bill-requiring-human-review-of-ai-assisted-health-insurance-denials",
+              "titre": "Le prêt de puces IA de 3,1 milliards de dollars est bloqué malgré le soutien de Nvidia",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
               "region": "us",
-              "note": 8
+              "note": 9
             },
             {
-              "titre": "Menendez, Chu et Landsman proposent une législation imposant un examen humain des refus d’assurance santé assistés par IA",
-              "source": "Congressman Rob Menendez (.gov)",
-              "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj?oc=5",
+              "titre": "Les contrôles américains sur l’exportation de puces figent les expéditions de serveurs IA taïwanais après le refus d’une période de grâce par le BIS",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
               "region": "us",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0063",
-      "titre": "Interdiction des applications et IA de deepfakes non consentis dans l'UE",
-      "resume": "L'Union européenne renforce sa régulation en interdisant formellement les applications et modèles d'IA capables de dénuder des personnes sans leur consentement. Cette mesure cible directement les abus liés aux deepfakes.",
-      "statut": "actif",
-      "debut": "2026-12-02",
-      "derniere_activite": "2026-12-02",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-02",
-          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
-          "articles": [
-            {
-              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
-              "source": "KultureGeek",
-              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
-              "source": "L'Humanité",
-              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
-              "region": "fr",
               "note": 7
             }
           ]
@@ -102,11 +186,11 @@
     },
     {
       "id": "f-0062",
-      "titre": "Alliance de huit géants industriels européens pour l'IA",
-      "resume": "Huit grands groupes industriels européens s'associent pour lancer des projets ambitieux en intelligence artificielle. Cette alliance vise à renforcer l'indépendance technologique européenne face à la domination sino-américaine.",
+      "titre": "Alliance industrielle européenne d'IA : nouveaux engagements",
+      "resume": "Huit géants industriels européens, dont Mistral, Airbus, BMW et Siemens, réaffirment leur alliance pour accélérer le développement de l’IA en Europe, soutenue par l’Élysée et le gouvernement français. L’objectif est de créer une « équipe d’Europe » capable de rivaliser avec la domination sino‑américaine.",
       "statut": "actif",
       "debut": "2026-12-02",
-      "derniere_activite": "2026-12-02",
+      "derniere_activite": "2026-12-03",
       "regions": [
         "fr",
         "us"
@@ -184,6 +268,292 @@
               "source": "Reuters",
               "lien": "https://www.msn.com/en-us/news/other/european-leaders-back-industrial-ai-projects-at-paris-tech-summit/ar-AA2iJRtJ",
               "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "texte": "Renforcement de l’alliance avec de nouveaux engagements et annonces publiques.",
+          "articles": [
+            {
+              "titre": "Huit géants industriels européens, dont Mistral, s'engagent sur des projets «pour gagner la course à l'IA»",
+              "source": "Maddyness",
+              "lien": "https://www.maddyness.com/2026/12/03/huit-geants-industriels-europeens-dont-mistral-sengagent-sur-des-projets-pour-gagner-la-course-a-lia/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/economie/article/2026/12/02/l-elysee-promeut-une-equipe-d-europe-de-l-ia-industrielle-face-a-la-domination-sino-americaine_6817602_3234.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Objectif 150 milliards d'euros de PIB par an : ASML, Mistral, Airbus, BMW et Siemens donnent un coup d'accélérateur à l'IA européenne",
+              "source": "Les Echos",
+              "lien": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/objectif-150-milliards-deuros-de-pib-par-an-asml-mistral-airbus-bmw-et-siemens-donnent-un-coup-daccelerateur-a-lia-europeenne-2265865",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "IA industrielle : huit groupes européens veulent concevoir leurs propres puces",
+              "source": "libnanews.com",
+              "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlRDR2gzZnEtTGdjanFFclMzeG1wZC1VcU4tc0NJbTEwdGVUdkdibEpIa3VWMTBkWUlFVERCVHFEams3ckJfTk1wWjJKMEdhdTlTM3RhOXY5OEgycUxpSHNMNW1wc2JCOUZ3eDRjUmJIbzk3d1pSaXM5ZS1jNG9wdGljX2xiVkpxV2o3bkpPbF9rRzgtTjRQb2VWdVBzUk5o?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Huit géants industriels européens s'engagent sur des projets \"pour gagner la course à l'IA\", annonce Emmanuel Macron",
+              "source": "franceinfo",
+              "lien": "https://www.france24.com/fr/info-en-continu/20261202-huit-g%C3%A9ants-industriels-europ%C3%A9ens-s-engagent-sur-des-projets-pour-gagner-la-course-%C3%A0-l-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "\"Nous pouvons gagner cette course\" : huit géants industriels européens s'engagent sur des projets liés à l'IA",
+              "source": "TF1 Info",
+              "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSkFMeTFxMUlrVWxYNkZhOHdMcktZVGpxUjA3V3dKUWNjc0YwbUFNb2VHTHc1NHAwTUhuZ3dIX2hmaERVRGp1WDZsRGNUX2pjWUVDaU5ELUlOVFYyZERRaGFZMW5LTTF5b29FTWJ5dlF2YmVOcC1ZNjhacndvc1JCSU8zTDBDQ0R3Q2UzRzZ1dzYyNUFzT1hwbmlEUUthUWpHcV8wUnhMLXY2N3R5bDM1ZGxwVkY4UnB1RmVIQXR0UTZWOTNRN0xodEw1SlR0NmdXTGYybURyNDRUZk1ENnFmRndaeGM3Zw?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Intelligence artificielle : huit géants européens, dont Airbus et Siemens, s’unissent pour accélérer son développement",
+              "source": "Sud Ouest",
+              "lien": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/intelligence-artificielle-huit-geants-europeens-dont-airbus-et-siemens-s-unissent-pour-accelerer-son-developpement-31759607.php",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0036",
+      "titre": "Preuve assistée par IA de la résolution de l’hypothèse de Riemann",
+      "resume": "Claude d’Anthropic publie une preuve formelle de l’hypothèse de Riemann, validée par des équipes indépendantes, confirmant l’impact croissant de l’IA dans les mathématiques de pointe.",
+      "statut": "actif",
+      "debut": "2026-11-21",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "cn",
+        "dev",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-21",
+          "texte": "Publication de plusieurs articles annonçant la résolution de l'hypothèse de Riemann avec l'aide de l'IA d'Anthropic.",
+          "articles": [
+            {
+              "titre": "L’IA pourrait avoir résolu le problème le plus célèbre des mathématiques : l’hypothèse de Riemann",
+              "source": "Courrier international",
+              "lien": "https://www.courrierinternational.com/article/sciences-l-ia-pourrait-avoir-resolu-le-probleme-le-plus-celebres-des-mathematiques-l-hypothese-de-riemann_288984",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Un mathématicien annonce la résolution d'un des plus célèbres problèmes du monde avec l'aide de l'IA",
+              "source": "France 24",
+              "lien": "https://www.france24.com/fr/info-en-continu/20261120-un-math%C3%A9maticien-annonce-la-r%C3%A9solution-d-un-des-plus-c%C3%A9l%C3%A8bres-probl%C3%A8mes-du-monde-avec-l-aide-de-l-ia",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Grâce à l’IA, un chercheur affirme avoir résolu l’un des problèmes mathématiques les plus importants du monde",
+              "source": "Libération",
+              "lien": "https://www.msn.com/fr-fr/actualite/other/gr%C3%A2ce-%C3%A0-l-ia-un-chercheur-affirme-avoir-r%C3%A9solu-l-un-des-probl%C3%A8mes-math%C3%A9matiques-les-plus-importants-du-monde/ar-AA2hSbRy",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Un mystère mathématique vieux de 167 ans enfin résolu ? L'IA Claude pourrait avoir réalisé un exploit historique",
+              "source": "RTL",
+              "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPek5BNU00aG5aY1NqUVRwSWF4eXpzNFQ4YnYzeHhKSHFXMGVPZEdtbFZCQmJZdzA5VUpWQ1J5YnJhRkF3ZHg2WTU2NENoU1JqbUZyZUZVTGZaYUlac1RfeFRnY3FPeVZWLXIyNUtwS1NIZkN4RVdxMzloOXhvRmIyZ3U0QXA4MktoZVM5NzJVRjdOWEJvQnVRWmFabWdoRWE3OW5NTVlqZXNnMmFQYVJXaDVtcnpFanp0d1Jqc0ltU1FDZzhYV2l4RTZBTUVkdjI5cnhpRkdJcWF1RzltMjFkTTQ3MGROeDZyWUtibXFuZjQ?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Un employé d'Anthropic affirme avoir résolu le Saint‑Graël des problèmes mathématiques grâce à l'IA",
+              "source": "AP News",
+              "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Chercheur d'Anthropic affirme avoir résolu le problème de Riemann avec Claude",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/articles/2026-11-21/anthropic-researcher-claims-to-solve-riemann-problem-with-claude",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "À l'aide de l'IA, un mathématicien prétend avoir résolu l'un des grands mystères des mathématiques",
+              "source": "The Washington Post",
+              "lien": "https://www.msn.com/en-us/news/other/using-ai-mathematician-claims-to-have-solved-one-of-maths-great-mysteries/ar-AA2hRSLN",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Un mathématicien d’Anthropic affirme que Claude a aidé à produire une preuve de l’hypothèse de Riemann",
+              "source": "news.lavx.hu",
+              "lien": "https://news.lavx.hu/article/anthropic-mathematician-claims-claude-helped-produce-proof-of-riemann-hypothesis",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "texte": "La preuve de l'hypothèse de Riemann assistée par l'IA reçoit une validation indépendante tandis que les mathématiciens débattent de sa portée.",
+          "articles": [
+            {
+              "titre": "Problème mathématique qui intrigue l’humanité depuis 167 ans ! L’IA aide à prouver l’hypothèse de Riemann, secouant la communauté mathématique – Shing‑Tong Yau : « une contribution majeure »",
+              "source": "驱动之家",
+              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRVlVeWxJNWFxV1NKcW10RzJ2RkhqMGFPRHdHVXphbjAzb0tXc2xRV25FSkpaZi00dGpVQUw5d2tLU0FYLVhOUFZMMlpxUFdITi1nQlQ3cTE?oc=5",
+              "region": "cn",
+              "note": 9
+            },
+            {
+              "titre": "Le soir même où Shing‑Tong Yau et d’autres mathématiciens s’expriment, la preuve IA de l’hypothèse de Riemann reçoit une validation indépendante",
+              "source": "虎嗅网",
+              "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cWtWcGFGZEQ3b3hOY19DTkxPZFVuNlU4SExmOXBhcm9nVjgzYk9oM0szdVp1UHh3VXZyal9oV3N1QXRiM202bGxwVjhXYkhkWEh2ZA?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "L’hypothèse de Riemann prouvée par l’IA ? Le problème de 167 ans passe à la vérification formelle, les mathématiciens restent sceptiques",
+              "source": "京报网",
+              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJZGhLcng0N2lHN0dHLUN6T2tGUl9kd19FRHVIVWhzMlE0d3ZQUWN2b01zNWFzNGoyTEd2RVpnWmZOVWJFWndITlZkd2ZuYzg2NUN6RC16YlZwS0NkV1E?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "L’hypothèse de Riemann, énigme mathématique de 167 ans, partiellement prouvée par l’IA ? Shing‑Tong Yau répond",
+              "source": "新京报",
+              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVTJNSGJGZU5SandQWWNaNmVqb3IwNGFUWFZISVVGU3V5YXc2UURneGV0a2t4ZXV3S0E4SFV6Vkh0S1FYaHpPeHV1U2E4cWs1eldwZnlSWlcxWHZrdTdVRnNB?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "Shing‑Tong Yau réagit à la preuve assistée par IA de l’hypothèse de Riemann",
+              "source": "手机新浪网",
+              "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWVo4c21iYXRnVUx2NEtQYW95Sno4anZqWGFuN183eFZYT3lxZGZGTnhabGFrbnU5b21OM3dKSlY5RVRkWmxjLWI3bw?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "texte": "De nouvelles publications et vérifications indépendantes confirment la preuve de l'hypothèse de Riemann assistée par l'IA d'Anthropic.",
+          "articles": [
+            {
+              "titre": "L’IA Hunyuan de Tencent vise à développer des modèles de prochaine génération plus grands sans courir après les classements de benchmarks",
+              "source": "一财全球Yicai Global",
+              "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEhmZXZITHlTTVdzR1dQQ1BZckZoUjlKRmlIZk9mU0xKRmxzNDRsRjVEQkVIN2tqYzlneVoxeXNBTzVpUGNvRnphWXVfZFQzYWwySlVnZ2ZwMEhNSjVZZUpIQXVrY0t6YUEwdFd4Y3hSRmk2OW1OVjdmQnpIV19GYS0yVmNsbzJhMGtaS3FZZ3N2bE9DbkZROWZvbWtCeHEtOGlsN3hBT2VlX2lnR2Nvczl2cmpvZHAxU2dLT1RkQlFHWVRla0xzemZoUQ?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Le mathématicien d'Anthropic Levent Alpöge affirme que Claude a aidé à prouver l'hypothèse de Riemann, vérification en cours",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/claude-riemann-hypothesis-proof-claim/",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "texte": "Lean et Mathlib valident formellement la preuve de l'hypothèse de Riemann assistée par Claude.",
+          "articles": [
+            {
+              "titre": "Lean et Mathlib valident la preuve de Riemann assistée par Claude",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/lean-y-mathlib-certifican-la-prueba-de-riemann-asistida-por-claude",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "texte": "Nouvelle validation indépendante de la preuve de Riemann assistée par IA.",
+          "articles": [
+            {
+              "titre": "[Aperçu quotidien de l'IA] Claude revendique la résolution d'un problème mathématique centenaire et publie une preuve formelle ; le ministère de l'Industrie envisage des normes obligatoires pour les robots humanoïdes, couvrant l'interaction émotionnelle et la vie privée",
+              "source": "电子工程专辑EE Times China",
+              "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84SElqUy0yaFNxWXF6a21DNlN4bVZDRjdOWHV3bE8tVnFTOURxdnEwLTNCUlhScThjYXp3WldEbGJQcjNUamxUZHR0U0NjVWtPa0tR?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0064",
+      "titre": "Proposition de loi américaine sur les refus d'assurance par IA",
+      "resume": "Des députés américains introduisent un texte législatif pour imposer un examen humain obligatoire face aux refus d'assurance santé automatisés par l'intelligence artificielle.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "Des législateurs américains proposent une loi pour exiger une validation humaine des décisions de refus d'assurance prises par l'IA.",
+          "articles": [
+            {
+              "titre": "Des députés américains proposent un texte imposant un examen humain des refus d’assurance santé assistés par IA",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/house-lawmakers-introduce-bill-requiring-human-review-of-ai-assisted-health-insurance-denials",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Menendez, Chu et Landsman proposent une législation imposant un examen humain des refus d’assurance santé assistés par IA",
+              "source": "Congressman Rob Menendez (.gov)",
+              "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0063",
+      "titre": "Interdiction des applications et IA de deepfakes non consentis dans l'UE",
+      "resume": "L'Union européenne renforce sa régulation en interdisant formellement les applications et modèles d'IA capables de dénuder des personnes sans leur consentement. Cette mesure cible directement les abus liés aux deepfakes.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
+          "articles": [
+            {
+              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
+              "source": "KultureGeek",
+              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
+              "source": "L'Humanité",
+              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
+              "region": "fr",
               "note": 7
             }
           ]
@@ -1223,158 +1593,6 @@
               "lien": "https://cryptobriefing.com/openai-sues-apple-over-alleged-use-of-former-employees-for-trade-secrets/",
               "region": "us",
               "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0036",
-      "titre": "Validation de la résolution de l'hypothèse de Riemann par l'IA",
-      "resume": "La preuve de l'hypothèse de Riemann obtenue avec l'aide de l'IA d'Anthropic reçoit de nouvelles vérifications indépendantes. Les mathématiciens confirment progressivement la validité de ces travaux à l'aide d'outils formels.",
-      "statut": "actif",
-      "debut": "2026-11-21",
-      "derniere_activite": "2026-11-28",
-      "regions": [
-        "cn",
-        "dev",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-21",
-          "texte": "Publication de plusieurs articles annonçant la résolution de l'hypothèse de Riemann avec l'aide de l'IA d'Anthropic.",
-          "articles": [
-            {
-              "titre": "L’IA pourrait avoir résolu le problème le plus célèbre des mathématiques : l’hypothèse de Riemann",
-              "source": "Courrier international",
-              "lien": "https://www.courrierinternational.com/article/sciences-l-ia-pourrait-avoir-resolu-le-probleme-le-plus-celebres-des-mathematiques-l-hypothese-de-riemann_288984",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Un mathématicien annonce la résolution d'un des plus célèbres problèmes du monde avec l'aide de l'IA",
-              "source": "France 24",
-              "lien": "https://www.france24.com/fr/info-en-continu/20261120-un-math%C3%A9maticien-annonce-la-r%C3%A9solution-d-un-des-plus-c%C3%A9l%C3%A8bres-probl%C3%A8mes-du-monde-avec-l-aide-de-l-ia",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Grâce à l’IA, un chercheur affirme avoir résolu l’un des problèmes mathématiques les plus importants du monde",
-              "source": "Libération",
-              "lien": "https://www.msn.com/fr-fr/actualite/other/gr%C3%A2ce-%C3%A0-l-ia-un-chercheur-affirme-avoir-r%C3%A9solu-l-un-des-probl%C3%A8mes-math%C3%A9matiques-les-plus-importants-du-monde/ar-AA2hSbRy",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Un mystère mathématique vieux de 167 ans enfin résolu ? L'IA Claude pourrait avoir réalisé un exploit historique",
-              "source": "RTL",
-              "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPek5BNU00aG5aY1NqUVRwSWF4eXpzNFQ4YnYzeHhKSHFXMGVPZEdtbFZCQmJZdzA5VUpWQ1J5YnJhRkF3ZHg2WTU2NENoU1JqbUZyZUZVTGZaYUlac1RfeFRnY3FPeVZWLXIyNUtwS1NIZkN4RVdxMzloOXhvRmIyZ3U0QXA4MktoZVM5NzJVRjdOWEJvQnVRWmFabWdoRWE3OW5NTVlqZXNnMmFQYVJXaDVtcnpFanp0d1Jqc0ltU1FDZzhYV2l4RTZBTUVkdjI5cnhpRkdJcWF1RzltMjFkTTQ3MGROeDZyWUtibXFuZjQ?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Un employé d'Anthropic affirme avoir résolu le Saint‑Graël des problèmes mathématiques grâce à l'IA",
-              "source": "AP News",
-              "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Chercheur d'Anthropic affirme avoir résolu le problème de Riemann avec Claude",
-              "source": "Bloomberg Technology",
-              "lien": "https://www.bloomberg.com/news/articles/2026-11-21/anthropic-researcher-claims-to-solve-riemann-problem-with-claude",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "À l'aide de l'IA, un mathématicien prétend avoir résolu l'un des grands mystères des mathématiques",
-              "source": "The Washington Post",
-              "lien": "https://www.msn.com/en-us/news/other/using-ai-mathematician-claims-to-have-solved-one-of-maths-great-mysteries/ar-AA2hRSLN",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Un mathématicien d’Anthropic affirme que Claude a aidé à produire une preuve de l’hypothèse de Riemann",
-              "source": "news.lavx.hu",
-              "lien": "https://news.lavx.hu/article/anthropic-mathematician-claims-claude-helped-produce-proof-of-riemann-hypothesis",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-22",
-          "texte": "La preuve de l'hypothèse de Riemann assistée par l'IA reçoit une validation indépendante tandis que les mathématiciens débattent de sa portée.",
-          "articles": [
-            {
-              "titre": "Problème mathématique qui intrigue l’humanité depuis 167 ans ! L’IA aide à prouver l’hypothèse de Riemann, secouant la communauté mathématique – Shing‑Tong Yau : « une contribution majeure »",
-              "source": "驱动之家",
-              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRVlVeWxJNWFxV1NKcW10RzJ2RkhqMGFPRHdHVXphbjAzb0tXc2xRV25FSkpaZi00dGpVQUw5d2tLU0FYLVhOUFZMMlpxUFdITi1nQlQ3cTE?oc=5",
-              "region": "cn",
-              "note": 9
-            },
-            {
-              "titre": "Le soir même où Shing‑Tong Yau et d’autres mathématiciens s’expriment, la preuve IA de l’hypothèse de Riemann reçoit une validation indépendante",
-              "source": "虎嗅网",
-              "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cWtWcGFGZEQ3b3hOY19DTkxPZFVuNlU4SExmOXBhcm9nVjgzYk9oM0szdVp1UHh3VXZyal9oV3N1QXRiM202bGxwVjhXYkhkWEh2ZA?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "L’hypothèse de Riemann prouvée par l’IA ? Le problème de 167 ans passe à la vérification formelle, les mathématiciens restent sceptiques",
-              "source": "京报网",
-              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJZGhLcng0N2lHN0dHLUN6T2tGUl9kd19FRHVIVWhzMlE0d3ZQUWN2b01zNWFzNGoyTEd2RVpnWmZOVWJFWndITlZkd2ZuYzg2NUN6RC16YlZwS0NkV1E?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "L’hypothèse de Riemann, énigme mathématique de 167 ans, partiellement prouvée par l’IA ? Shing‑Tong Yau répond",
-              "source": "新京报",
-              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVTJNSGJGZU5SandQWWNaNmVqb3IwNGFUWFZISVVGU3V5YXc2UURneGV0a2t4ZXV3S0E4SFV6Vkh0S1FYaHpPeHV1U2E4cWs1eldwZnlSWlcxWHZrdTdVRnNB?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "Shing‑Tong Yau réagit à la preuve assistée par IA de l’hypothèse de Riemann",
-              "source": "手机新浪网",
-              "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWVo4c21iYXRnVUx2NEtQYW95Sno4anZqWGFuN183eFZYT3lxZGZGTnhabGFrbnU5b21OM3dKSlY5RVRkWmxjLWI3bw?oc=5",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-23",
-          "texte": "De nouvelles publications et vérifications indépendantes confirment la preuve de l'hypothèse de Riemann assistée par l'IA d'Anthropic.",
-          "articles": [
-            {
-              "titre": "L’IA Hunyuan de Tencent vise à développer des modèles de prochaine génération plus grands sans courir après les classements de benchmarks",
-              "source": "一财全球Yicai Global",
-              "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEhmZXZITHlTTVdzR1dQQ1BZckZoUjlKRmlIZk9mU0xKRmxzNDRsRjVEQkVIN2tqYzlneVoxeXNBTzVpUGNvRnphWXVfZFQzYWwySlVnZ2ZwMEhNSjVZZUpIQXVrY0t6YUEwdFd4Y3hSRmk2OW1OVjdmQnpIV19GYS0yVmNsbzJhMGtaS3FZZ3N2bE9DbkZROWZvbWtCeHEtOGlsN3hBT2VlX2lnR2Nvczl2cmpvZHAxU2dLT1RkQlFHWVRla0xzemZoUQ?oc=5",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Le mathématicien d'Anthropic Levent Alpöge affirme que Claude a aidé à prouver l'hypothèse de Riemann, vérification en cours",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/claude-riemann-hypothesis-proof-claim/",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-28",
-          "texte": "Lean et Mathlib valident formellement la preuve de l'hypothèse de Riemann assistée par Claude.",
-          "articles": [
-            {
-              "titre": "Lean et Mathlib valident la preuve de Riemann assistée par Claude",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/lean-y-mathlib-certifican-la-prueba-de-riemann-asistida-por-claude",
-              "region": "dev",
-              "note": 8
             }
           ]
         }
@@ -2906,7 +3124,7 @@
       "id": "f-0031",
       "titre": "SID AI lance le modèle de recherche agentique SID‑2",
       "resume": "Le nouveau modèle SID‑2 améliore significativement la pertinence des résultats de recherche grâce à une architecture en essaim, ouvrant la voie à des applications avancées d’IA agentique.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-18",
       "derniere_activite": "2026-11-18",
       "regions": [
@@ -2940,7 +3158,7 @@
       "id": "f-0029",
       "titre": "Microsoft transforme Copilot en système d’exploitation du travail avec IA économiques",
       "resume": "Microsoft veut faire de Copilot le noyau logiciel de l’entreprise, en le couplant à de nouvelles IA plus abordables, marquant un virage stratégique vers l’intégration profonde de l’IA dans les flux de travail.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-18",
       "derniere_activite": "2026-11-18",
       "regions": [

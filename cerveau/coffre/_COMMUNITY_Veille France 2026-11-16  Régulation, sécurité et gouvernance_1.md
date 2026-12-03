@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille France 2026-11-16 : Régulation, sécurité et gouvernance
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

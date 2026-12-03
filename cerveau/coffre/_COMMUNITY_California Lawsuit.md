@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # California Lawsuit
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
+- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
+- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
-- [[My Channel]] - degree 2, connects to 1 community
+- [[Dell]] - degree 11, connects to 6 communities
+- [[Nvidia HGX B300]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Nvidia"
+community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nvidia
+  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
 ---
 
 # VLA
@@ -18,4 +18,4 @@ tags:
 - [[Xpeng]] - `references` [EXTRACTED]
 - [[何小鹏]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nvidia
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles

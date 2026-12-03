@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t3.md"
 type: "document"
-community: "Jensen Huang"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille France 2026-11-22 : Applications grand public
@@ -25,4 +25,4 @@ tags:
 - [[Retraite anticipée Kasikornbank]] - `references` [EXTRACTED]
 - [[Scandale de triche à l’IA en Corée du Sud]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

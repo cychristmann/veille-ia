@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t2.md"
 type: "document"
-community: "AI Impact on Finance and Markets"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Google
 ---
 
 # Veille États-Unis 2026-11-28 : Éducation et institutions
@@ -14,4 +14,4 @@ tags:
 - [[Clemson University]] - `references` [EXTRACTED]
 - [[LAUSD]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/document #graphify/EXTRACTED #community/Google

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-20 : Autres articles"
+community: "Trust3 AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-20__Autres_articles
+  - community/Trust3_AI
 ---
 
 # Régulation UE sur les deepfakes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Interdiction des applications et IA de deepfakes non consentis dans l'UE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Trust3_AI

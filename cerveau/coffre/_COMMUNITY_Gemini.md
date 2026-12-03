@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Gemini
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Comité de stabilité financière (FSB)]] - concept - dossiers/2026-11-16-3.md
-- [[Cyber-risques]] - concept - dossiers/2026-11-16-3.md
-- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - document - dossiers/2026-11-16-3.md
-- [[Financement des data-centers]] - concept - dossiers/2026-11-16-3.md
-- [[Fonds Monétaire International (FMI)]] - concept - dossiers/2026-11-16-3.md
-- [[National Financial Regulatory Administration (China)]] - concept - dossiers/2026-11-16-3.md
-- [[Risque financier lié à l'IA]] - concept - dossiers/2026-11-16-3.md
-- [[Règlement DORA]] - concept - dossiers/2026-11-16-3.md
-- [[fr.businessam.be]] - document - dossiers/2026-11-16-3.md
-- [[leconomistemaghrebin.com]] - document - dossiers/2026-11-16-3.md
-- [[zonebourse.com]] - document - dossiers/2026-11-16-3.md
+- [[Bernie Sanders]] - concept - veilles/veille-ia-us-2026-12-02-t4.md
+- [[Epoch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[FBI]] - concept - veilles/veille-ia-us-2026-12-02-t4.md
+- [[Gemini]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Google Traduction]] - concept - veilles/veille-ia-fr-2026-12-02-t6.md
+- [[Lian]] - concept - veilles/veille-ia-us-2026-11-29-t3.md
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - document - veilles/veille-ia-us-2026-11-29-t3.md
+- [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - document - veilles/veille-ia-us-2026-11-29-t4.md
+- [[Veille États-Unis 2026-12-02  Autres articles]] - document - veilles/veille-ia-us-2026-12-02-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +27,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_3]]
+- 3 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Amazon_2]]
 
 ## Top bridge nodes
-- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - degree 7, connects to 1 community
-- [[Risque financier lié à l'IA]] - degree 5, connects to 1 community
-- [[Cyber-risques]] - degree 3, connects to 1 community
+- [[Gemini]] - degree 10, connects to 4 communities
+- [[Veille États-Unis 2026-12-02  Autres articles]] - degree 6, connects to 3 communities
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - degree 3, connects to 1 community
+- [[Bernie Sanders]] - degree 2, connects to 1 community

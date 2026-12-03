@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "document"
-community: "HM Treasury"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/JPMorgan
 ---
 
 # Dossier: L’impact de l’automatisation par l’IA
@@ -17,4 +17,4 @@ tags:
 - [[journaldunet.com]] - `references` [EXTRACTED]
 - [[latribune.fr]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HM_Treasury
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

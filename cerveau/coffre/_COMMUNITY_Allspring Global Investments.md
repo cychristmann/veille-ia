@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Allspring Global Investments
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[Allspring Global Investments]] - concept - dossiers/2026-11-20-2.md
+- [[Gary Tan]] - concept - dossiers/2026-11-20-2.md
 
 ## Live Query (requires Dataview plugin)
 

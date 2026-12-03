@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Qwen4-Max"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Amazon
 ---
 
 # AI Act
@@ -25,4 +25,4 @@ tags:
 - [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/concept #graphify/EXTRACTED #community/Amazon

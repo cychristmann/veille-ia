@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Chine  comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs]] - document - dossiers/2026-11-12-2.md
+- [[Code-driven AI illustrations are more useful than images from dedicated image models]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

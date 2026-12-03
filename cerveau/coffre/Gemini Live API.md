@@ -11,6 +11,7 @@ tags:
 # Gemini Live API
 
 ## Connections
-- [[Gemini 4 Live]] - `references` [EXTRACTED]
+- [[Gemini 4 Live]] - `conceptually_related_to` [INFERRED]
+- [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Gemini_4_Live

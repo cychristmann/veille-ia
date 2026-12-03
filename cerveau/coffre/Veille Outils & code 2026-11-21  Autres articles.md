@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t4.md"
 type: "document"
-community: "Trust3 AI"
+community: "RailCall"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/RailCall
 ---
 
 # Veille Outils & code 2026-11-21 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Trust3_AI
+#graphify/document #graphify/EXTRACTED #community/RailCall

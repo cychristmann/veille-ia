@@ -23,10 +23,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_ANSM_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
 
 ## Top bridge nodes
 - [[Orange]] - degree 4, connects to 2 communities

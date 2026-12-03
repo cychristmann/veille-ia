@@ -1,41 +1,23 @@
 ---
 type: community
-members: 28
+members: 10
 ---
 
 # SpaceX
 
-**Members:** 28 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI computing campuses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Epochal]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[FCC]] - concept - dossiers/2026-11-26-3.md
-- [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - document - feuilletons/f-0060.md
-- [[Feuilleton SpaceX déploie un million de satellites dédiés à l'IA en orbite]] - document - feuilletons/f-0015.md
-- [[Grok AI]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
-- [[Kessel]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Kyber Galaxy]] - concept - dossiers/2026-12-01-3.md
-- [[Meijie Hezi (Media Box)]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
-- [[NVIDIA Space Computing Platform]] - concept - dossiers/2026-12-01-3.md
-- [[Nvidia Rubin GPU]] - concept - dossiers/2026-12-01-3.md
-- [[Nvidia Vera CPU]] - concept - dossiers/2026-12-01-3.md
-- [[Open Secure AI Alliance]] - concept - dossiers/2026-11-18-2.md
-- [[Project Starmind]] - concept - dossiers/2026-11-26-3.md
-- [[Projet Kessel]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[SpaceX]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[SpaceXAI]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Starmind Initiative]] - concept - dossiers/2026-12-01-3.md
-- [[Starmind Project]] - concept - veilles/veille-ia-fr-2026-11-13-t1.md
-- [[Starship]] - concept - dossiers/2026-11-13-3.md
-- [[The Verge]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Time Portal]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Veille Chine 2026-11-20  Éducation & Médias]] - document - veilles/veille-ia-cn-2026-11-20-t6.md
-- [[Veille France 2026-11-26 (T1)]] - document - veilles/veille-ia-fr-2026-11-26-t1.md
-- [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - document - veilles/veille-ia-us-2026-11-20-t1.md
-- [[Vera]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Viasat]] - concept - dossiers/2026-11-26-3.md
-- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
+- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
+- [[European Union]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
+- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
+- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
+- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hugging Face]] - concept - dossiers/2026-11-23-1.md
+- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
+- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
+- [[Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,29 +27,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_NVIDIA]]
-- 3 edges to [[_COMMUNITY_Mistral AI]]
-- 2 edges to [[_COMMUNITY_Cursor_1]]
-- 2 edges to [[_COMMUNITY_Elon Musk]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
 - 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-29]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO]]
 
 ## Top bridge nodes
-- [[SpaceX]] - degree 35, connects to 14 communities
-- [[Epochal]] - degree 4, connects to 3 communities
-- [[Project Starmind]] - degree 6, connects to 2 communities
-- [[Open Secure AI Alliance]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - degree 3, connects to 2 communities
+- [[Hugging Face]] - degree 13, connects to 5 communities
+- [[AI Cyberattack]] - degree 7, connects to 5 communities
+- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[Nvidia envisage d'acheter Hugging Face]] - degree 2, connects to 1 community

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Veille Chine 2026-11-23 : Matériel & puissance de calcul IA
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Ant Afu Client]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[ChuanYun AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Honor 700  Pro Smartphone]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[Jianying Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
+- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
+- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
+- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
+- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +20,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities

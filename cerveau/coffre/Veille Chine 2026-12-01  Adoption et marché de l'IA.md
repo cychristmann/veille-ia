@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-01-t1.md"
 type: "document"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/Lenovo
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[虎嗅网]] - `cites` [EXTRACTED]
 - [[驱动之家]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/document #graphify/EXTRACTED #community/Lenovo

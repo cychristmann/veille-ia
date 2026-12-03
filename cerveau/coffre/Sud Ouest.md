@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
+source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "concept"
-community: "SpaceX"
+community: "Veille France 2026-12-03"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_France_2026-12-03
 ---
 
 # Sud Ouest
 
 ## Connections
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-03

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
 type: "concept"
-community: "Claude Meetings"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Meetings
+  - community/Elon_Musk
 ---
 
 # x402 protocol
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Brave Search API]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Meetings
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

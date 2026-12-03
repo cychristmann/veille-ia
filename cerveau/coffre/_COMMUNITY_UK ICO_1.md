@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Microsoft’s Agent 365 tackles multicloud AI governance]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Insee]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

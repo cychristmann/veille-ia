@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-25 : Autres articles"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Autres_articles
+  - community/Alpamayo_2_Edge
 ---
 
 # William Mocaër
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Odystoria]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge

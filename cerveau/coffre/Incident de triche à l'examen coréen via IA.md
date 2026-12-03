@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "concept"
-community: "Cortex"
+community: "Veille France 2026-12-01 : Impact sociétal et culturel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cortex
+  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
 ---
 
 # Incident de triche à l'examen coréen via IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cortex
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel

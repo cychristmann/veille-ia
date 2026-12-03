@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Skeleton"
+community: "DeepL"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Skeleton
+  - community/DeepL
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/Skeleton
+#graphify/concept #graphify/EXTRACTED #community/DeepL

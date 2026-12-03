@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t2.md"
 type: "concept"
-community: "Huawei"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/ASML
 ---
 
 # Christophe Fouquet
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASML]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/ASML

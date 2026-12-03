@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-03",
+ "mode": "ia",
+ "bilan": "Cette nuit, toutes les sections ont atteint leur quota de 50 articles et le quota Groq est resté bien maîtrisé à 59 %. Les sections France, États-Unis et Outils et code affichent de bons taux de liens directs, malgré une panne passagère sur TOKENPOST. En revanche, la section Chine reste pénalisée par un très faible taux de liens directs à 12 %. Pour y remédier, nous augmentons la proportion de places réservées aux médias suivis en Chine et mettons en pause le média hors sujet 01net.",
+ "a_surveiller": [
+  "Le taux de liens directs de la section Chine qui reste insuffisant.",
+  "La source TOKENPOST pour vérifier si sa panne est persistante."
+ ],
+ "lecon": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs.",
+ "actions": [
+  {
+   "date": "2026-12-03",
+   "action": "pause",
+   "section": "fr",
+   "source": "01net",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Le média 01net est mis en pause car il est hors sujet et n'a retenu aucun article en sept nuits.",
+   "resultat": "",
+   "libelle": "Mise en pause de 01net (France)"
+  },
+  {
+   "date": "2026-12-03",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "places réservées aux médias suivis 0.4 → 0.6",
+   "motif": "score actuel 71.2/100",
+   "raison": "Augmenter la part des médias suivis en Chine permettra d'améliorer le taux très faible de liens directs en s'appuyant davantage sur des sources fiables.",
+   "resultat": "essai pendant 5 nuits",
+   "libelle": "Expérience Chine : places réservées aux médias suivis 0.4 → 0.6"
+  }
+ ],
+ "refusees": [
+  {
+   "type": "ouvrir_section",
+   "section": "sujet",
+   "source": "Gemini",
+   "motif": "15 articles en 2 jours, 3.8 fois plus que d'habitude (2.0 par jour)",
+   "libelle": "Nouvelle rubrique « Gemini »",
+   "raison": "Gemini est un produit omniprésent et ne justifie pas une rubrique éphémère."
+  }
+ ],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "KDnuggets",
+   "depuis": "2026-11-19",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-11-30"
+  },
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-03 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-03 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2026-12-03 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "fr",
+   "source": "Blog du Modérateur",
+   "depuis": "2026-12-02",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "fr",
+   "source": "01net",
+   "depuis": "2026-12-03",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "cn",
+   "source": "智东西",
+   "depuis": "2026-11-30",
+   "raison": "Site d'information technologique chinois avec 13 articles IA sur 16 publiés en 72 h (81 % du flux) et des titres clairement centrés sur l'IA, ce qui assure un apport régulier et de qualité au-delà de Google Actualités."
+  },
+  {
+   "section": "cn",
+   "source": "雷峰网",
+   "depuis": "2026-11-30",
+   "raison": "Média technologique chinois qui publie 13 articles IA sur 20 en 72 h (65 %) et propose des contenus spécialisés IA (agents, HPC, IA appliquée), garantissant un flux pertinent et fréquent."
+  },
+  {
+   "section": "dev",
+   "source": "Superpower Daily",
+   "depuis": "2026-11-30",
+   "raison": "Identique au numéro 11, forte spécialisation IA, mérite d'être ajouté."
+  },
+  {
+   "section": "us",
+   "source": "Superpower Daily",
+   "depuis": "2026-11-30",
+   "raison": "43 articles IA sur 50 (86 %) ; très fort taux de publication IA, source anglophone reconnue."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-11-17",
+   "texte": "Tester régulièrement de nouveaux médias aide à maintenir un haut pourcentage de liens directs et à diversifier les sources."
+  },
+  {
+   "date": "2026-11-20",
+   "texte": "Pour les sections où les liens directs sont très faibles, réduire la dépendance à Google Actualités et chercher davantage de sources directes améliore la qualité des références."
+  },
+  {
+   "date": "2026-11-21",
+   "texte": "Pour les sections où les liens directs sont très faibles, comme la Chine, il faut diversifier rapidement les sources et réduire la dépendance aux agrégateurs afin d'augmenter la proportion de liens directs."
+  },
+  {
+   "date": "2026-11-22",
+   "texte": "Diversifier rapidement les sources chinoises et remplacer les médias en panne permet d'augmenter le taux de liens directs, ce qui améliore la qualité globale de la veille."
+  },
+  {
+   "date": "2026-11-26",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans une section où les liens directs sont faibles peut améliorer la diversité des sources et le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-11-29",
+   "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
+  },
+  {
+   "date": "2026-12-01",
+   "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
+  },
+  {
+   "date": "2026-12-03",
+   "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Claude : au plus 49 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.62,
+    "echeance": "2026-12-06",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Le pic récent de Claude est en train de se résorber comme le montre la baisse des derniers jours, rendant le pari à la baisse très probable."
+   },
+   {
+    "enonce": "France : au moins 4 articles (France) sur les 3 prochains jours",
+    "probabilite": 0.65,
+    "echeance": "2026-12-06",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "La constance des citations de la France dans la section dédiée offre un ancrage solide validé par l'historique."
+   },
+   {
+    "enonce": "SpaceX : au plus 5 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.61,
+    "echeance": "2026-12-06",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "SpaceX montre une activité régulière mais contenue sur les derniers jours, ce qui favorise un plafonnement à court terme."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "Anthropic : au moins 25 articles (France et États-Unis) sur les 4 prochains jours",
+    "probabilite": 0.48,
+    "echeance": "2026-12-03",
+    "statut": "perdu",
+    "observe": 15,
+    "raisonnement": "Après une hausse récente (13 articles hier) et l'annonce d'un nouveau partenariat avec le gouvernement français, on s'attend à un pic d'intérêt durable sur plusieurs jours."
+   },
+   {
+    "enonce": "Claude : au plus 40 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.61,
+    "echeance": "2026-12-03",
+    "statut": "gagne",
+    "observe": 25,
+    "raisonnement": "Le pic de couverture médiatique autour de Claude dans la section Outils & code a culminé la semaine dernière avec plusieurs annonces de mises à jour, et on observe déjà une légère baisse, rendant plausible un plafond de 40 articles."
+   },
+   {
+    "enonce": "Jensen Huang : au plus 11 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.61,
+    "echeance": "2026-12-03",
+    "statut": "gagne",
+    "observe": 6,
+    "raisonnement": "Jensen Huang bénéficie d'une visibilité accrue avec le lancement imminent d'une nouvelle architecture GPU; toutefois, le nombre d'articles reste modéré, rendant plausible un maximum de 11 mentions."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 45,
+   "gagnes": 20,
+   "reussite": 44,
+   "correction": 0.3,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.257,
+    "historique": 0.229,
+    "melange": 0.225
+   },
+   "reussite_au_moins": "8/30",
+   "reussite_au_plus": "12/15",
+   "confiance_moyenne": 66,
+   "brier": 0.28,
+   "paliers": {
+    "50-64 %": {
+     "paris": 19,
+     "reussite": 37
+    },
+    "65-79 %": {
+     "paris": 26,
+     "reussite": 50
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "cn",
+   "libelle": "places réservées aux médias suivis 0.4 → 0.6",
+   "depuis": "2026-12-03",
+   "base": 71.2,
+   "hypothese": "Augmenter la part des médias suivis en Chine permettra d'améliorer le taux très faible de liens directs en s'appuyant davantage sur des sources fiables."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 74,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 80,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 12,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 78,
+    "pannes": [
+     "TOKENPOST"
+    ]
+   }
+  },
+  "quota_groq": 59,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille Outils & code : 50 articles, 11 sans lien direct · 1 source(s) en panne : TOKENPOST"
+   ]
+  }
+ }
+}

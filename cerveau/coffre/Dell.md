@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t5.md"
 type: "code"
-community: "Veille France 2026-11-18 (T4)"
+community: "California Lawsuit"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18_T4
+  - community/California_Lawsuit
 ---
 
 # Dell
@@ -23,4 +23,4 @@ tags:
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-18_T4
+#graphify/code #graphify/EXTRACTED #community/California_Lawsuit

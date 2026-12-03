@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t2.md"
 type: "concept"
-community: "Amazon"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Shirudo
 ---
 
 # Ericsson
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+  - community/Jensen_Huang
 ---
 
 # Gemini 4 Neon
@@ -24,4 +24,4 @@ tags:
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "DeepSeek V4.1 Pro"
+community: "Blue J"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek_V41_Pro
+  - community/Blue_J
 ---
 
 # Gemini Spark
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek_V41_Pro
+#graphify/concept #graphify/EXTRACTED #community/Blue_J

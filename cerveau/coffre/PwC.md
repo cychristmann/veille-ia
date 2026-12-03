@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "HM Treasury"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/JPMorgan
 ---
 
 # PwC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier L’impact de l’automatisation par l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HM_Treasury
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

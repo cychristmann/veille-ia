@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+  - community/Jensen_Huang
 ---
 
 # AA Coding Agent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini 4 Neon]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

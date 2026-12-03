@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Goldman Sachs
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[CERN]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
+- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
 - [[Goldman Sachs]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Nolej]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Siri]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Take Two]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - document - veilles/veille-ia-cn-2026-11-10-t4.md
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[iOS 27.3]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Visa]] - code - feuilletons/f-0019.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +26,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
-- 1 edge to [[_COMMUNITY_Microsoft_3]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
 - 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Goldman Sachs]] - degree 6, connects to 4 communities
-- [[Siri]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - degree 2, connects to 1 community
+- [[Goldman Sachs]] - degree 6, connects to 3 communities
+- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 2 communities
+- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 1 community
+- [[Visa]] - degree 2, connects to 1 community
+- [[Claude Opus 4.8]] - degree 2, connects to 1 community

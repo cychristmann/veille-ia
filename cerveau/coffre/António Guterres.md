@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-16"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/AI_Governance
 ---
 
 # António Guterres
@@ -16,4 +16,4 @@ tags:
 - [[United Nations]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

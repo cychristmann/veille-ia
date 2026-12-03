@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t5.md"
 type: "concept"
-community: "Microduck Obstacle Avoidance"
+community: "Qwen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Qwen
 ---
 
 # Tongji University (同济大学)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/concept #graphify/EXTRACTED #community/Qwen

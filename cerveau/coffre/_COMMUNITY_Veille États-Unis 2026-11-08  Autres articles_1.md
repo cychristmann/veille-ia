@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Data Center Financing]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Société Générale]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - document - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 2 communities

@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Microsoft Outlook Outage
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[CASRAI]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Cellular AI Models]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[China Securities Regulatory Commission]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
-- [[EDPB]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[San Joaquin County]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
-- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - document - veilles/veille-ia-us-2026-11-18-t3.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
-- [[CASRAI]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - degree 5, connects to 2 communities
+- [[KAIST]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

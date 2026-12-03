@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t5.md"
 type: "document"
-community: "Financement et dette IA"
+community: "Veille Outils & code 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Financement_et_dette_IA
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # Veille France 2026-11-14 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Financement et dette IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Financement_et_dette_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

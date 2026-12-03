@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Amazon
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Fable 5.2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[datasette]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[datasette-maplibre]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[AI Act]] - concept - dossiers/2026-11-16-3.md
+- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - document - dossiers/2026-12-01-1.md
+- [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
+- [[Article 27]] - concept - dossiers/2026-11-17-1.md
+- [[Article 50]] - concept - dossiers/2026-11-17-1.md
+- [[Blog du Modérateur]] - document - feuilletons/f-0061.md
+- [[Code of Practice on Transparency of AI-Generated Content]] - document - dossiers/2026-12-01-1.md
+- [[Consultation publique]] - concept - dossiers/2026-11-17-1.md
+- [[Digital Omnibus on AI]] - document - dossiers/2026-12-01-1.md
+- [[Feuilleton Mise à jour de l’AI Act]] - document - feuilletons/f-0061.md
+- [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - document - feuilletons/f-0022.md
+- [[JDN]] - concept - feuilletons/f-0022.md
+- [[Journaldunet]] - concept - dossiers/2026-11-17-1.md
+- [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - document - dossiers/2026-12-01-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,20 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Libertify]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_2]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_ASML]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 8 communities
-- [[Fable 5.2]] - degree 4, connects to 3 communities
-- [[Tokendoctor]] - degree 2, connects to 1 community
-- [[VS Code]] - degree 2, connects to 1 community
+- [[AI Act]] - degree 13, connects to 4 communities

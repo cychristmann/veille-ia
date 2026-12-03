@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Sciences et Avenir]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 

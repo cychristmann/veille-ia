@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "concept"
-community: "Dossier : Effondrement du boom IA et crise des data-centers"
+community: "Qwen4-Max"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+  - community/Qwen4-Max
 ---
 
 # Data Centers
@@ -17,4 +17,4 @@ tags:
 - [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-Max

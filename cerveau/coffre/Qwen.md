@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AWS Lambda]] - `references` [EXTRACTED]
 - [[Alibaba]] - `references` [EXTRACTED]
+- [[Canva]] - `references` [EXTRACTED]
 - [[DaisyRose-27B]] - `references` [EXTRACTED]
 - [[Laminar]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]

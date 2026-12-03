@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-2.md"
 type: "concept"
-community: "Centre d'IA militaire de Rennes"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Centre_dIA_militaire_de_Rennes
+  - community/Intel
 ---
 
 # Xeon 6+ (Clearwater Forest)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Centre_dIA_militaire_de_Rennes
+#graphify/concept #graphify/EXTRACTED #community/Intel

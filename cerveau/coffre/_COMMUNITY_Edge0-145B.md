@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Edge0-145B
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude BugHunter]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

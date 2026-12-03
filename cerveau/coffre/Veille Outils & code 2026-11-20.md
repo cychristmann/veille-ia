@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-20-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-20-t2.md"
 type: "document"
-community: "Qwen4-Max"
+community: "Amazon SageMaker HyperPod"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Amazon_SageMaker_HyperPod
 ---
 
 # Veille Outils & code 2026-11-20
@@ -23,4 +23,4 @@ tags:
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/Amazon_SageMaker_HyperPod

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton DeepMind présente Gemini Robotics 2.5]] - document - feuilletons/f-0010.md
+- [[Qwen-Audio-3.1-Live]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

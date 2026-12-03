@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "document"
-community: "AI Act"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Elon_Musk
 ---
 
 # Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

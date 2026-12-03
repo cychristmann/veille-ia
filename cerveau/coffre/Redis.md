@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Google"
+community: "Veille États-Unis 2026-11-28 : Régulation et législation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Veille_États-Unis_2026-11-28__Régulation_et_législation
 ---
 
 # Redis
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Uber Legal Redlining Agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Régulation_et_législation

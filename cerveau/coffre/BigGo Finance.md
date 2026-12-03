@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Hugging Face Transformers"
+community: "French.people.cn"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/Frenchpeoplecn
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/concept #graphify/EXTRACTED #community/Frenchpeoplecn

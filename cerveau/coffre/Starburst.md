@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "复旦发展研究院"
+community: "Agent Client Protocol (ACP)"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/复旦发展研究院
+  - community/Agent_Client_Protocol_ACP
 ---
 
 # Starburst
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Context Studio]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/复旦发展研究院
+#graphify/concept #graphify/INFERRED #community/Agent_Client_Protocol_ACP

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 

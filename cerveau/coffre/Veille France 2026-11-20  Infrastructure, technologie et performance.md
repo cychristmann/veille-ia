@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t5.md"
 type: "document"
-community: "Amazon"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Shirudo
 ---
 
 # Veille France 2026-11-20 : Infrastructure, technologie et performance
@@ -14,4 +14,4 @@ tags:
 - [[Infrastructure et Technique IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Surveillance et interprétabilité des modèles d'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Shirudo

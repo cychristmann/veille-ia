@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "Veille Chine 2026-11-29 : IA industrielle et robotique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
 ---
 
 # Veille États-Unis 2026-12-01 : Marché et performance des actions IA
@@ -15,4 +15,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Société Générale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique

@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Broadcom]] - concept - veilles/veille-ia-us-2026-11-11-t6.md
+- [[ChatPlayground AI]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Michael Burry]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Oracle]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Veille États-Unis 2026-11-11  Autres articles]] - document - veilles/veille-ia-us-2026-11-11-t6.md
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - document - veilles/veille-ia-us-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,17 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Apple]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 3 communities
+- [[Broadcom]] - degree 4, connects to 2 communities
+- [[Michael Burry]] - degree 3, connects to 2 communities
+- [[Oracle]] - degree 3, connects to 1 community

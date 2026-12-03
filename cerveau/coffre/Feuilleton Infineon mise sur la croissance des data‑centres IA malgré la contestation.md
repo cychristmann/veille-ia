@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0007.md"
 type: "document"
-community: "Shield AI"
+community: "China"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shield_AI
+  - community/China
 ---
 
 # Feuilleton: Infineon mise sur la croissance des data‑centres IA malgré la contestation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Infineon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shield_AI
+#graphify/document #graphify/EXTRACTED #community/China

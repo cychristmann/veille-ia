@@ -20,8 +20,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Libertify]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - degree 4, connects to 2 communities

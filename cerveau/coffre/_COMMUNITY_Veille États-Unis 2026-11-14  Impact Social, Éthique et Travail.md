@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Brevis Arca AI]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Feuilleton Jensen Huang et le scandale Nvidia]] - document - feuilletons/f-0001.md
 
 ## Live Query (requires Dataview plugin)
 

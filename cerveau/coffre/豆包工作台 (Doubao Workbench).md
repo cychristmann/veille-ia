@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-16 : Sécurité, éthique et marché financier"
+community: "MN Holdings"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-16__Sécurité_éthique_et_marché_financier
+  - community/MN_Holdings
 ---
 
 # 豆包工作台 (Doubao Workbench)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[豆包工作 (Doubao Work)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16__Sécurité_éthique_et_marché_financier
+#graphify/concept #graphify/EXTRACTED #community/MN_Holdings

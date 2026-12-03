@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # DeepSeek
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
-- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +20,9 @@ members: 8
 TABLE source_file, type FROM #community/DeepSeek
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

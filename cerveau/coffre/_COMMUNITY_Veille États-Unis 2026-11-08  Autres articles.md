@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,10 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-08__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 2 communities

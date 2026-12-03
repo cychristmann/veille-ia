@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # AI Act
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Amazon Bedrock]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Amazon Bedrock Trusted Access API]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Attentive Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Enterprise Data Controls]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Enterprise Frontier Safeguards]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[NVIDIA NeMo Switchyard]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Snowflake Marketplace]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Strands Decider v2]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Veille Outils & code 2026-11-24 (T3)]] - document - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
 
 ## Top bridge nodes
-- [[Amazon Bedrock]] - degree 8, connects to 4 communities
-- [[NVIDIA NeMo Switchyard]] - degree 3, connects to 2 communities
+- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
+- [[Dan Ives]] - degree 2, connects to 1 community
+- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
+- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community

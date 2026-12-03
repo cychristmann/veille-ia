@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "document"
-community: "Huawei Mate 90"
+community: "Veille Chine 2026-11-15 : Éducation, formation et talents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei_Mate_90
+  - community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
 ---
 
 # Veille Chine 2026-11-17 (T4)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei Mate 90]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei_Mate_90
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA

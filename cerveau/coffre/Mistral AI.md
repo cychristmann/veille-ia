@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-2.md"
 type: "concept"
-community: "ASML"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Mistral_AI
 ---
 
 # Mistral AI
@@ -20,5 +20,6 @@ tags:
 - [[Veille France 2026-11-11  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-18 (T4)]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Politique & gouvernance]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

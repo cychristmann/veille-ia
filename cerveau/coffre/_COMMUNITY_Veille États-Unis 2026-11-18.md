@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Veille États-Unis 2026-11-18
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[LinkedIn]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Salesforce ChatGPTforce]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_2]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities
+- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
+- [[Varlock]] - degree 2, connects to 1 community

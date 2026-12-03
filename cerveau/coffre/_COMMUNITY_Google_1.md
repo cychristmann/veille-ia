@@ -1,17 +1,18 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Google
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[Bouygues Telecom]] - concept - veilles/veille-ia-fr-2026-11-17-t2.md
 - [[Chaîne TV générée par IA]] - concept - feuilletons/f-0046.md
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - document - dossiers/2026-11-18-2.md
 - [[EY]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
 - [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - document - feuilletons/f-0046.md
 - [[Gemini API]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
 - [[Google]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
@@ -24,6 +25,8 @@ members: 18
 - [[TPU]] - concept - dossiers/2026-11-13-3.md
 - [[TPU 8i Max]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
 - [[TPU 8tx]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[US Congress]] - concept - feuilletons/f-0001.md
 - [[Veille États-Unis 2026-11-18  Enjeux sociétaux et perception du public]] - document - veilles/veille-ia-us-2026-11-18-t5.md
 - [[Veille États-Unis 2026-11-22  Applications et outils IA]] - document - veilles/veille-ia-us-2026-11-22-t4.md
 
@@ -35,43 +38,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_IBM_1]]
-- 3 edges to [[_COMMUNITY_Gemini_1]]
-- 2 edges to [[_COMMUNITY_Jensen Huang_1]]
-- 2 edges to [[_COMMUNITY_Amazon]]
-- 2 edges to [[_COMMUNITY_Apple_1]]
-- 2 edges to [[_COMMUNITY_DeepMind]]
+- 4 edges to [[_COMMUNITY_IBM]]
+- 3 edges to [[_COMMUNITY_Gemini]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 2 edges to [[_COMMUNITY_AWS]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-25_1]]
+- 2 edges to [[_COMMUNITY_Elon Musk]]
+- 2 edges to [[_COMMUNITY_Shirudo]]
+- 2 edges to [[_COMMUNITY_DeepMind_1]]
 - 2 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
-- 1 edge to [[_COMMUNITY_Grok]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_CoreWeave]]
 - 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-10  Régulation, sécurité et éthique]]
+- 1 edge to [[_COMMUNITY_Agents IA_1]]
+- 1 edge to [[_COMMUNITY_Amazon_2]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
 - 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_California Lawsuit]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
-- 1 edge to [[_COMMUNITY_ANSM_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
-- 1 edge to [[_COMMUNITY_Dossier  Alliance européenne pour une IA souveraine]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29  IA industrielle et robotique]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-10  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
 
 ## Top bridge nodes
-- [[Google]] - degree 58, connects to 35 communities
+- [[Google]] - degree 61, connects to 34 communities
+- [[US Congress]] - degree 4, connects to 1 community
 - [[Veille États-Unis 2026-11-22  Applications et outils IA]] - degree 4, connects to 1 community

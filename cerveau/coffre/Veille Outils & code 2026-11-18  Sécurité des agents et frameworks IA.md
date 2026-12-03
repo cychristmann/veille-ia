@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t3.md"
 type: "document"
-community: "Claude Ship"
+community: "Amazon SageMaker HyperPod"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Amazon_SageMaker_HyperPod
 ---
 
 # Veille Outils & code 2026-11-18 : Sécurité des agents et frameworks IA
@@ -16,4 +16,4 @@ tags:
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Ship
+#graphify/document #graphify/EXTRACTED #community/Amazon_SageMaker_HyperPod

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t2.md"
 type: "document"
-community: "Amazon"
+community: "ASML"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/ASML
 ---
 
 # Veille Outils & code 2026-11-16
@@ -22,4 +22,4 @@ tags:
 - [[Vibe Coding]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/ASML

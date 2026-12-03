@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
-type: "concept"
-community: "Veille Chine 2026-11-15 : Éthique, société et relations homme‑machine"
+source_file: "veilles/veille-ia-dev-2026-11-26-t4.md"
+type: "code"
+community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine
+  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
 ---
 
 # Hub
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éthique_société_et_relations_hommemachine
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles

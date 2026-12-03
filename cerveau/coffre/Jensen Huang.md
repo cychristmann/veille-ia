@@ -17,6 +17,7 @@ tags:
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
+- [[Senate Banking Committee]] - `references` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Marché financier et investissements IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
@@ -33,5 +34,6 @@ tags:
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Jensen_Huang

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "concept"
-community: "MN Holdings"
+community: "Qualified"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MN_Holdings
+  - community/Qualified
 ---
 
 # Qualified
@@ -14,4 +14,4 @@ tags:
 - [[Piper]] - `references` [EXTRACTED]
 - [[ZoomInfo]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MN_Holdings
+#graphify/concept #graphify/EXTRACTED #community/Qualified

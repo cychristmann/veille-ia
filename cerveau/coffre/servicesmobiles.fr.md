@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-30-2.md"
 type: "document"
-community: "Agence du médicament"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/DeepSeek_V41_Pro
 ---
 
 # servicesmobiles.fr
 
-#graphify/document #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro

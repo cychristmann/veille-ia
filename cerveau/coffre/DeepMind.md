@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-29-1.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
 community: "DeepMind"
 tags:

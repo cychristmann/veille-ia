@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
+source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "concept"
-community: "Justine Cassell"
+community: "Quartz en Français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Justine_Cassell
+  - community/Quartz_en_Français
 ---
 
 # Quartz en Français
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Justine Cassell]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Justine_Cassell
+#graphify/concept #graphify/EXTRACTED #community/Quartz_en_Français

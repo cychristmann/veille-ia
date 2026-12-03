@@ -11,7 +11,7 @@ tags:
 # datasette-charts-pie
 
 ## Connections
+- [[Datasette Charts]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
-- [[datasette-charts]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

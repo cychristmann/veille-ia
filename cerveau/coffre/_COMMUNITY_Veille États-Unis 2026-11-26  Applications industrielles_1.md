@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[IBOU]] - concept - dossiers/2026-11-26-3.md
+- [[Agent Investigations]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[groundcover]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-02-t1.md"
+source_file: "veilles/veille-ia-fr-2026-12-02-t3.md"
 type: "document"
-community: "Veille France 2026-12-02"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Shirudo
 ---
 
 # Veille France 2026-12-02
@@ -22,4 +22,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Prime Video]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Shirudo

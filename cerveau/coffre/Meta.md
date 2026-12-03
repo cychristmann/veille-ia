@@ -19,6 +19,7 @@ tags:
 - [[Blackstone]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Conductor]] - `references` [EXTRACTED]
+- [[Crux]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Indiana University]] - `references` [EXTRACTED]
 - [[Michael Burry]] - `references` [EXTRACTED]
@@ -43,5 +44,6 @@ tags:
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Meta

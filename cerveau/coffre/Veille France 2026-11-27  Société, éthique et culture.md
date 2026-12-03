@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t5.md"
 type: "document"
-community: "Mistral AI"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Veille France 2026-11-27 : Société, éthique et culture
@@ -15,4 +15,4 @@ tags:
 - [[NEURA Robotics]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

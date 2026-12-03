@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
+source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/AI_Act
 ---
 
 # Veille États-Unis 2026-11-28
@@ -22,4 +22,4 @@ tags:
 - [[Opera]] - `references` [EXTRACTED]
 - [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/AI_Act

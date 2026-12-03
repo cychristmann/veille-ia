@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Feuilleton Interdiction des applications et IA de deepfakes non consentis dans l'UE]] - document - feuilletons/f-0063.md
+- [[Régulation UE sur les deepfakes]] - concept - feuilletons/f-0063.md
 
 ## Live Query (requires Dataview plugin)
 

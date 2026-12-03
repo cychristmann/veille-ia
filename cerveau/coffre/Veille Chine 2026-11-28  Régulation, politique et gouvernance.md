@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t4.md"
 type: "document"
-community: "Mistral AI"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Veille Chine 2026-11-28 : Régulation, politique et gouvernance
@@ -16,4 +16,4 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

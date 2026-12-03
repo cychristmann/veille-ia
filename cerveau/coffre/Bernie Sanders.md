@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-03]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Gemini

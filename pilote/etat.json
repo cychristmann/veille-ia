@@ -9,7 +9,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-02 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-03 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -20,13 +20,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-02 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-03 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
-    "motif": "en panne 3 nuits d'affilée"
+    "motif": "en panne 3 nuits d'affilée",
+    "dernier_essai": "2026-12-03 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -36,6 +37,10 @@
   "fr": {
    "Blog du Modérateur": {
     "depuis": "2026-12-02",
+    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+   },
+   "01net": {
+    "depuis": "2026-12-03",
     "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
    }
   }
@@ -346,6 +351,24 @@
    "motif": "liens directs sous 30 % depuis 3 nuits (18 %, 20 %, 22 %) : recherche ciblée",
    "raison": "Les liens directs en Chine sont sous 30 % depuis trois nuits ; découvrir de nouveaux médias devrait augmenter ce taux.",
    "resultat": "aucun nouveau média intéressant trouvé"
+  },
+  {
+   "date": "2026-12-03",
+   "action": "pause",
+   "section": "fr",
+   "source": "01net",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Le média 01net est mis en pause car il est hors sujet et n'a retenu aucun article en sept nuits.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-03",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "places réservées aux médias suivis 0.4 → 0.6",
+   "motif": "score actuel 71.2/100",
+   "raison": "Augmenter la part des médias suivis en Chine permettra d'améliorer le taux très faible de liens directs en s'appuyant davantage sur des sources fiables.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -412,13 +435,18 @@
   {
    "date": "2026-12-01",
    "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
+  },
+  {
+   "date": "2026-12-03",
+   "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
   }
  ],
  "derniere_decouverte": "2026-11-27",
  "reglages": {
   "cn": {
    "part_google": 1.0,
-   "marge": 1.5
+   "marge": 1.5,
+   "garantie": 0.6
   },
   "dev": {
    "part_google": 0.35
@@ -432,7 +460,17 @@
    "heures_min": 24
   }
  },
- "experiences": {},
+ "experiences": {
+  "cn": {
+   "param": "garantie",
+   "avant": 0.4,
+   "apres": 0.6,
+   "base": 71.2,
+   "seuil": 2.0,
+   "depuis": "2026-12-03",
+   "hypothese": "Augmenter la part des médias suivis en Chine permettra d'améliorer le taux très faible de liens directs en s'appuyant davantage sur des sources fiables."
+  }
+ },
  "experiences_passees": [
   {
    "param": "part_google",

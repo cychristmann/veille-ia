@@ -1,13 +1,17 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-02-t4.md"
+source_file: "feuilletons/f-0067.md"
 type: "concept"
-community: "NSA"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Veille_Chine_2026-11-27
 ---
 
 # NSA
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+## Connections
+- [[Feuilleton  NSA pousse à une cryptographie post‑quantique face aux avancées IA]] - `references` [EXTRACTED]
+- [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

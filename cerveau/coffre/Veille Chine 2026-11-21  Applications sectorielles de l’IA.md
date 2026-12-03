@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t3.md"
 type: "document"
-community: "Veille France 2026-11-14 : Société, éducation et culture"
+community: "Dossier : Effondrement du boom IA et crise des data-centers"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-14__Société_éducation_et_culture
+  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
@@ -17,4 +17,4 @@ tags:
 - [[程子芮：AI推动金融科技从数字化到数智化]] - `references` [EXTRACTED]
 - [[香港人工智能与生命科学伦理研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-14__Société_éducation_et_culture
+#graphify/document #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers

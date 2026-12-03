@@ -1,31 +1,21 @@
 ---
 type: community
-members: 18
+members: 8
 ---
 
 # Cursor
 
-**Members:** 18 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Cline]] - concept - veilles/veille-ia-dev-2026-11-19-t5.md
-- [[Codex]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
-- [[Cursor]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
-- [[FileMaker]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
-- [[Fireworks]] - concept - veilles/veille-ia-dev-2026-11-18-t3.md
-- [[Fireworks AI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[IDrive AI Agents Backup]] - concept - veilles/veille-ia-dev-2026-11-19-t4.md
-- [[Kimi K2.5]] - concept - veilles/veille-ia-us-2026-11-21-t2.md
-- [[Kimi for Science Research Program]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Malicious Claude Code Extension]] - concept - veilles/veille-ia-dev-2026-11-15-t1.md
-- [[Moonshot AI]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Obsidian]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[TestSprite 4.0]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Veille Chine 2026-11-27  Culture, médias et divertissement]] - document - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Veille Outils & code 2026-11-15  Sécurité des outils IA]] - document - veilles/veille-ia-dev-2026-11-15-t1.md
-- [[Veille Outils & code 2026-11-19  Autres articles]] - document - veilles/veille-ia-dev-2026-11-19-t5.md
-- [[Veille Outils & code 2026-11-19  Sécurité et défense des agents IA]] - document - veilles/veille-ia-dev-2026-11-19-t4.md
-- [[e2e]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
+- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
+- [[Feuilleton Scandale de triche à l'IA en Corée du Sud]] - document - feuilletons/f-0040.md
+- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
+- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
+- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
+- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
+- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,30 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Libertify]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Shirudo]]
-- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 2 edges to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Grok]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_Amazon_2]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-29]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
 - 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux_1]]
 
 ## Top bridge nodes
-- [[Cursor]] - degree 20, connects to 9 communities
-- [[Codex]] - degree 13, connects to 7 communities
-- [[Obsidian]] - degree 5, connects to 4 communities
-- [[FileMaker]] - degree 4, connects to 2 communities
-- [[TestSprite 4.0]] - degree 3, connects to 2 communities
+- [[Han Won-seok]] - degree 3, connects to 1 community

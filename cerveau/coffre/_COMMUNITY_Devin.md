@@ -1,17 +1,18 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Devin
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
+- [[AWS Transform]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 - [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
 - [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
 - [[Cognition]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Devin]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Devin]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
 - [[Nano Banana]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
 - [[OpenComputer]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
 - [[SWE-2.1]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
@@ -26,9 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
 
 ## Top bridge nodes
-- [[Devin]] - degree 4, connects to 1 community
+- [[Devin]] - degree 6, connects to 2 communities
 - [[OpenComputer]] - degree 2, connects to 1 community

@@ -45,10 +45,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 - 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_SpaceX_3]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17_2]]
 
 ## Top bridge nodes
 - [[SAP]] - degree 8, connects to 2 communities

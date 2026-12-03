@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t5.md"
 type: "document"
-community: "Zhao Liying"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Zhao_Liying
+  - community/Qwen
 ---
 
 # Veille Chine 2026-11-27 : Éducation, recherche et société
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Taotian Group]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Zhao_Liying
+#graphify/document #graphify/EXTRACTED #community/Qwen

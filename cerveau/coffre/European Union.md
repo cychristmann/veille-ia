@@ -1,13 +1,16 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t1.md"
 type: "concept"
-community: "European Union"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/European_Union
+  - community/SpaceX
 ---
 
 # European Union
 
-#graphify/concept #graphify/EXTRACTED #community/European_Union
+## Connections
+- [[Hugging Face]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

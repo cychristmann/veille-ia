@@ -1,24 +1,16 @@
 ---
 type: community
-members: 11
+members: 3
 ---
 
 # Veille Chine 2026-11-17
 
-**Members:** 11 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI 新业态纳税]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[Google Cloud]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Industrial AI]] - concept - veilles/veille-ia-cn-2026-11-17-t1.md
-- [[Kinexys]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling Image 4.0]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Pedestal AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Veille Chine 2026-11-17]] - document - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[Veille Chine 2026-11-18  Financement et marché]] - document - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[苹果手机 AI 功能]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[识渊科技]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - document - feuilletons/f-0053.md
+- [[Martin Cid Magazine]] - document - feuilletons/f-0053.md
+- [[Numerama]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +20,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-17]] - degree 11, connects to 6 communities
-- [[Kinexys]] - degree 2, connects to 1 community
+- [[Martin Cid Magazine]] - degree 4, connects to 3 communities
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - degree 3, connects to 1 community
+- [[Numerama]] - degree 2, connects to 1 community
