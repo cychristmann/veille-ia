@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
 ---
 
 # Riemann Hypothesis
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux

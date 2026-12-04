@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Recherche et modèles"
+community: "Risques et dysfonctionnements liés à l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Recherche_et_modèles
+  - community/Risques_et_dysfonctionnements_liés_à_lIA
 ---
 
 # CPRIT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[UT Health San Antonio]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Recherche_et_modèles
+#graphify/concept #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA

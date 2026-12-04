@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Lenovo
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Feuilleton Lenovo affiche une forte croissance portée par les serveurs IA]] - document - feuilletons/f-0033.md
-- [[IDC]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Lenovo]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[OceanBase]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[PANSTONE GPC]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Qualcomm]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Tuya Smart]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - document - veilles/veille-ia-cn-2026-11-19-t2.md
-- [[Veille Chine 2026-11-24]] - document - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - document - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Vyoma.AI]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Xiamen University]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
+- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
+- [[NIST]] - concept - dossiers/2026-12-04-1.md
+- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
+- [[P-256]] - concept - dossiers/2026-12-04-1.md
+- [[RSA]] - concept - dossiers/2026-11-28-2.md
+- [[X25519]] - concept - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +24,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 2 edges to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_Agents IA_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities
-- [[Lenovo]] - degree 6, connects to 1 community
-- [[Veille Chine 2026-11-24]] - degree 6, connects to 1 community
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - degree 4, connects to 1 community
-- [[OceanBase]] - degree 2, connects to 1 community
+- [[P-256]] - degree 3, connects to 2 communities
+- [[ML-DSA-87]] - degree 2, connects to 1 community
+- [[ML-KEM-1024]] - degree 2, connects to 1 community
+- [[RSA]] - degree 2, connects to 1 community
+- [[NIST]] - degree 2, connects to 1 community

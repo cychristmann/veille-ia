@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Arcade]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
+- [[Le Monde Pixels]] - concept - feuilletons/f-0022.md
 
 ## Live Query (requires Dataview plugin)
 

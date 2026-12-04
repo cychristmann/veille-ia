@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "AI Automation"
+community: "ASE Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Automation
+  - community/ASE_Technology
 ---
 
 # Job Market
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Automation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Automation
+#graphify/concept #graphify/EXTRACTED #community/ASE_Technology

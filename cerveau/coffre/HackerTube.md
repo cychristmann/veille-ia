@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-08-t4.md"
 type: "concept"
-community: "Andrej Karpathy"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Microsoft
 ---
 
 # HackerTube
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Andrej Karpathy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

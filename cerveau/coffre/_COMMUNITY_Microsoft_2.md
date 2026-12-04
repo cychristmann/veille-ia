@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Barclays Research]] - concept - dossiers/2026-11-13-2.md
-- [[Chinese Robotics Industry]] - concept - dossiers/2026-11-13-2.md
-- [[Fitch Ratings (惠誉)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +25,3 @@ members: 10
 TABLE source_file, type FROM #community/Microsoft
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 1 community
-- [[Morgan Stanley]] - degree 3, connects to 1 community

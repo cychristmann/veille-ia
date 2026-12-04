@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-17 : Régulation et litiges
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Ming-Chi Kuo]] - concept - dossiers/2026-11-13-1.md
+- [[Feuilleton Interdiction des applications et IA de deepfakes non consentis dans l'UE]] - document - feuilletons/f-0063.md
+- [[Régulation UE sur les deepfakes]] - concept - feuilletons/f-0063.md
 
 ## Live Query (requires Dataview plugin)
 

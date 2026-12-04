@@ -26,15 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale_1]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
 - 1 edge to [[_COMMUNITY_Shield AI]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Google_2]]
 - 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
 - [[AMD]] - degree 10, connects to 4 communities

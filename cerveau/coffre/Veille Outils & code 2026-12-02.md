@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-02-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-18"
+community: "Claude"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18
+  - community/Claude
 ---
 
 # Veille Outils & code 2026-12-02
@@ -27,4 +27,4 @@ tags:
 - [[Salesforce ChatGPTforce]] - `references` [EXTRACTED]
 - [[Varlock]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18
+#graphify/document #graphify/EXTRACTED #community/Claude

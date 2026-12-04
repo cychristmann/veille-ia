@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "CoreWeave"
+community: "GPT-6 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/GPT-6_Astra
 ---
 
 # GPT-6 Astra
@@ -27,4 +27,4 @@ tags:
 - [[Veille Outils & code 2026-11-22 (t4)]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

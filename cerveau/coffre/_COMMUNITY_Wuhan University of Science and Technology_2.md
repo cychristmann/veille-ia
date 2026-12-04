@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-14  Impact Social, Éthique et Travail]] - document - veilles/veille-ia-us-2026-11-14-t4.md
+- [[Veille Outils & code 2026-11-29  Guides, listes et compétences IA 2027]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
 
 ## Live Query (requires Dataview plugin)
 

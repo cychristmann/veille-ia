@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
 type: "code"
-community: "Elon Musk"
+community: "Grok"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Grok
 ---
 
 # Kiro
@@ -14,4 +14,4 @@ tags:
 - [[Grok]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13 (T6)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Elon_Musk
+#graphify/code #graphify/EXTRACTED #community/Grok

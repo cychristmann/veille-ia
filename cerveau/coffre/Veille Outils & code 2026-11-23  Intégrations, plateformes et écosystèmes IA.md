@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t5.md"
 type: "document"
-community: "Cursor"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/DeepSeek
 ---
 
 # Veille Outils & code 2026-11-23 : Intégrations, plateformes et écosystèmes IA
@@ -17,4 +17,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Unolabs]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

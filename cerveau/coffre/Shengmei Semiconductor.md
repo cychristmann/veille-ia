@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t2.md"
 type: "concept"
-community: "Tencent"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Robin_Li
 ---
 
 # Shengmei Semiconductor
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

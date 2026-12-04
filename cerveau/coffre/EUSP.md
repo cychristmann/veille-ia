@@ -1,18 +1,20 @@
 ---
-source_file: "feuilletons/f-0034.md"
+source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Veille_Chine_2026-11-27
 ---
 
 # EUSP
 
 ## Connections
 - [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - `references` [EXTRACTED]
-- [[Feuilleton Alliance européenne pour le développement d'une IA souveraine de bout en bout]] - `references` [EXTRACTED]
+- [[OVHcloud]] - `conceptually_related_to` [EXTRACTED]
+- [[Qwant]] - `conceptually_related_to` [EXTRACTED]
+- [[Shadow]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

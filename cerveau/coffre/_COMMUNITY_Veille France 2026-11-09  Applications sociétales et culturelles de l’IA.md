@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Veille France 2026-11-09 : Applications sociétales et culturelles de l’IA
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[CERN]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Nolej]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Siri]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Take Two]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[iOS 27.3]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Science et vie]] - document - feuilletons/f-0047.md
+- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - degree 5, connects to 1 community
-- [[Siri]] - degree 3, connects to 1 community
+- [[BFM]] - degree 5, connects to 1 community
+- [[Ouest-France]] - degree 2, connects to 1 community
+- [[Science et vie]] - degree 2, connects to 1 community

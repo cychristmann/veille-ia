@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "document"
-community: "Amazon"
+community: "Andrej Karpathy"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Andrej_Karpathy
 ---
 
 # Veille États-Unis 2026-12-03
@@ -34,4 +34,4 @@ tags:
 - [[UNESCO]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Andrej_Karpathy

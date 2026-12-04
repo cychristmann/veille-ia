@@ -1,28 +1,34 @@
 ---
 type: community
-members: 15
+members: 21
 ---
 
 # Riemann Hypothesis
 
-**Members:** 15 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Ant Group Lingbo Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Anthropic IPO]] - concept - dossiers/2026-11-19-1.md
-- [[Boursorama]] - concept - dossiers/2026-11-19-1.md
-- [[Cryptoast]] - concept - dossiers/2026-11-20-3.md
-- [[Dr. Hendrik Leber]] - concept - dossiers/2026-11-19-1.md
-- [[France 24]] - concept - dossiers/2026-11-20-3.md
-- [[IPO d'Anthropic]] - concept - feuilletons/f-0003.md
-- [[Lenovo AI Servers]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Moneyvox]] - concept - dossiers/2026-11-20-3.md
-- [[Nasdaq]] - concept - dossiers/2026-11-20-3.md
-- [[Qwen AI Hardware]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[RFI]] - concept - dossiers/2026-11-20-3.md
-- [[SEC]] - concept - dossiers/2026-11-19-1.md
-- [[Veille Chine 2026-11-19  Autres articles]] - document - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Wired]] - concept - dossiers/2026-11-19-1.md
+- [[AEX360]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
+- [[AI4.5 Chip]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Feuilleton  Xpeng ouvre l’écosystème IA physique]] - document - feuilletons/f-0049.md
+- [[Physical AI]] - concept - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[Physical AI Ecosystem]] - concept - feuilletons/f-0049.md
+- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Tesla]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Turing Architecture]] - concept - feuilletons/f-0049.md
+- [[VLA]] - concept - feuilletons/f-0049.md
+- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Veille Chine 2026-11-27  IA industrielle et automobile]] - document - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Xpeng]] - concept - feuilletons/f-0049.md
+- [[何小鹏]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[泽景股份]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[移远通信 (Quectel)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[腾讯云 (Tencent Cloud)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA_1]]
+- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
 
 ## Top bridge nodes
-- [[Anthropic IPO]] - degree 12, connects to 2 communities
-- [[Nasdaq]] - degree 3, connects to 1 community
-- [[SEC]] - degree 2, connects to 1 community
-- [[IPO d'Anthropic]] - degree 2, connects to 1 community
+- [[Tesla]] - degree 3, connects to 1 community

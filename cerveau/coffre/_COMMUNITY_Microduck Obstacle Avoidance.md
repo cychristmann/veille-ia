@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Microduck Obstacle Avoidance
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

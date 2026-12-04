@@ -1,34 +1,27 @@
 {
-  "maj": "2026-12-03",
+  "maj": "2026-12-04",
   "feuilletons": [
     {
-      "id": "f-0068",
-      "titre": "OpenAI annule la coupure de Cursor grâce à un partenariat avec SpaceX",
-      "resume": "OpenAI suspend la mise hors service prévue de son outil de codage Cursor après avoir conclu un accord de partenariat avec SpaceX, ouvrant la voie à une intégration des capacités IA d’OpenAI dans les systèmes spatiaux.",
+      "id": "f-0069",
+      "titre": "Cognition valorisée à 78 milliards $ après une levée de 3 milliards",
+      "resume": "Cognition, jeune licorne de l'intelligence artificielle, atteint une valorisation record suite à une levée de 3 milliards de dollars, marquant une étape majeure dans le financement de l'IA en Europe.",
       "statut": "actif",
-      "debut": "2026-12-03",
-      "derniere_activite": "2026-12-03",
+      "debut": "2026-12-04",
+      "derniere_activite": "2026-12-04",
       "regions": [
-        "us"
+        "fr"
       ],
       "evenements": [
         {
-          "date": "2026-12-03",
-          "texte": "Annulation de la coupure de Cursor suite à un nouveau partenariat avec SpaceX.",
+          "date": "2026-12-04",
+          "texte": "La start‑up d'IA Cognition réalise une levée de fonds de 3 milliards, portant sa valorisation à 78 milliards de dollars.",
           "articles": [
             {
-              "titre": "OpenAI annule la coupure prévue de Cursor grâce à un nouvel accord avec SpaceX",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/openai-reverses-planned-cursor-cutoff-with-new-spacex-agreement",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "OpenAI annule la coupure de Cursor après un nouveau partenariat avec SpaceX",
-              "source": "TechCrunch",
-              "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-              "region": "us",
-              "note": 7
+              "titre": "La start-up d’intelligence artificielle (IA) Cognition valorisée à 78 milliards de dollars après une levée de fonds de 3 milliards",
+              "source": "Zonebourse Suisse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/la-start-up-da-intelligence-artificielle-ia-cognition-valorisee-a-78-milliards-de-dollars-apres-u-ce7851ddde8ff026",
+              "region": "fr",
+              "note": 9
             }
           ]
         }
@@ -36,11 +29,11 @@
     },
     {
       "id": "f-0067",
-      "titre": "NSA pousse à une cryptographie post‑quantique face aux avancées IA",
-      "resume": "La NSA américaine lance un appel urgent à mettre à jour les systèmes de chiffrement, invoquant les menaces posées par les progrès récents en IA et en informatique quantique. Plusieurs acteurs technologiques et gouvernements réagissent à cette alerte.",
+      "titre": "NSA alerte sur la menace cryptographique de l'IA et pousse à la post‑quantique",
+      "resume": "Face aux avancées de l'IA, la NSA met en garde contre la rupture du chiffrement et encourage les laboratoires d'IA et les gouvernements à migrer rapidement vers des solutions post‑quantum.",
       "statut": "actif",
       "debut": "2026-12-03",
-      "derniere_activite": "2026-12-03",
+      "derniere_activite": "2026-12-04",
       "regions": [
         "cn",
         "fr",
@@ -101,83 +94,58 @@
               "note": 8
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0066",
-      "titre": "Nvidia envisage d'acheter Hugging Face",
-      "resume": "Nvidia cible le leader français de modèles open‑source, Hugging Face, pour renforcer son offre d’infrastructure IA. L’opération, annoncée par Brief IA, suscite l’attention des régulateurs et des acteurs du marché.",
-      "statut": "actif",
-      "debut": "2026-12-03",
-      "derniere_activite": "2026-12-03",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-03",
-          "texte": "Annonce de l’intention de Nvidia d’acquérir Hugging Face.",
-          "articles": [
-            {
-              "titre": "Nvidia veut racheter Hugging Face, acteur de l'IA locale",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-veut-racheter-hugging-face-acteur-de-l-ia-locale",
-              "region": "fr",
-              "note": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0065",
-      "titre": "Restrictions américaines sur les puces IA : blocage d’un prêt de 3,1 M$",
-      "resume": "Un prêt de 3,1 milliards de dollars destiné à financer des puces IA est bloqué par le Bureau of Industry and Security, illustrant la sévérité des contrôles export américains qui affectent aussi les serveurs IA taïwanais.",
-      "statut": "actif",
-      "debut": "2026-12-02",
-      "derniere_activite": "2026-12-03",
-      "regions": [
-        "cn",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-02",
-          "texte": "Les entreprises technologiques chinoises révisent leurs investissements en calcul face au durcissement des restrictions américaines.",
-          "articles": [
-            {
-              "titre": "Reuters : sous l’effet de la nouvelle réglementation américaine, les trois géants technologiques chinois envisagent de revoir leur budget de calcul 2027",
-              "source": "美国之音",
-              "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnBPUVctU1FLMkFneGVvTG1SQlBVNkNBSkM2cE93TmhPNDlWMzBOVUR4Y0l6eFZzcVZtZHZZRU5lRXRVOFdHRUp4VDNlcWZEMzhqRU5LYTRFNTVvVTNOeG05ald0ZG1IcHo2S0o0cGVnRGdRb25mRGV0bHlGN29JUVRNb0JUUmNZX18zSlRlVHgzY0JxU2JodXF4NzkyT3Z4Qk1hY29sb1IxdEx1OU9zYWdBdjJDVW40dmdjUWVn0gG-AUFVX3lxTE12cE9RVy1TUUsyQWd4ZW9MbVJCUFU2Q0FKQzZwT3dOaE80OVYzME5VRHhjSXp4VnNxVm1kdllFTmVFdFU4V0dFSnhUM2VxZkQzOGpFTkthNEU1NW9VM054bTlqV3RkbUhwejZLSjRwZWdEZ1FvbmZEZXRseUY3b0lRVE1vQlRSY1lfXzNKVGVUeDNjQnFTYmh1cXg3OTJPdnhCTWFjb2xvUjF0THU5T3NhZ0F2MkNVbjR2Z2NRZWc?oc=5",
-              "region": "cn",
-              "note": 9
-            },
-            {
-              "titre": "Les serveurs Nvidia atteignent 3 M $ sur le marché gris chinois alors que les États‑Unis ferment les brèches",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes",
-              "region": "cn",
-              "note": 8
-            }
-          ]
         },
         {
-          "date": "2026-12-03",
-          "texte": "Le prêt de puces IA est suspendu malgré le soutien de Nvidia.",
+          "date": "2026-12-04",
+          "texte": "La NSA signale que l'IA pourrait percer le chiffrement avant les ordinateurs quantiques et appelle à une adoption accélérée de la cryptographie post‑quantique.",
           "articles": [
             {
-              "titre": "Le prêt de puces IA de 3,1 milliards de dollars est bloqué malgré le soutien de Nvidia",
-              "source": "Bloomberg Technology",
-              "lien": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+              "titre": "Alerte NSA : et si l’IA cassait notre cryptographie avant l’ordinateur quantique ?",
+              "source": "InformatiqueNews",
+              "lien": "https://www.informatiquenews.fr/anthropic-cryptographie-nsa-migration-post-quantique-252113",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "L’IA a-t-elle brisé le chiffrement bancaire ? OpenAI, Google et Microsoft tirent la sonnette d'alarme",
+              "source": "GinjFo",
+              "lien": "https://www.ginjfo.com/actualites/ia-intelligence-artificielle/lia-a-t-elle-brise-le-chiffrement-bancaire-openai-google-et-microsoft-tirent-la-sonnette-dalarme-20261204",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "NSA : les résultats indiquent que l’IA pourrait percer le chiffrement avancé plus tôt que prévu",
+              "source": "NBC News",
+              "lien": "https://www.nbcnews.com/video/nsa-findings-indicate-ai-may-be-able-to-break-into-advanced-encryption-sooner-than-expected-274625605531",
               "region": "us",
               "note": 9
             },
             {
-              "titre": "Les contrôles américains sur l’exportation de puces figent les expéditions de serveurs IA taïwanais après le refus d’une période de grâce par le BIS",
-              "source": "CASRAI",
-              "lien": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
+              "titre": "Les découvertes d’OpenAI et Anthropic déclenchent l’alarme cryptographique de la NSA, selon un rapport",
+              "source": "The Information",
+              "lien": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says",
               "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "La NSA demande aux laboratoires d’IA d’arrêter d’essayer de casser la cryptographie",
+              "source": "Gizmodo",
+              "lien": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Bulletin IA – Le robot humanoïde de XPeng coûtera plus de 300 000 € ; Amazon, Anthropic, Apple et sept autres géants technologiques signent une déclaration commune pour la transition vers la cryptographie post‑quantique",
+              "source": "Jiemian.com",
+              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RcHpTcW5KSlc2TGp2S1otT1hMQnJud1NnX3Y5c3l0Zi1RXzlteDRnREthdGtHRnAzUFZvenRldjlzcWJMellJV2hSZ3hvTnNScDZCLS0tQlk?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "La NSA américaine appelle à une mise à niveau immédiate des technologies de chiffrement, invoquant les avancées en IA et en quantique",
+              "source": "华尔街日报中文网",
+              "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSTNjZFcyUW1aZVh1MXBtb3pNeDlPMFN2TEYzeWtDdWlJbUhna1hXVFpTY3NUSGRLc3U2QW0tN0N0VmM1VmF3SkNDeFhWQmVIUDZKN0g3Q1ByckVKMmxFMnpaWTd0WjBqZmVJYlZXZTNsOUcxQ3dWTTZzQXZFSktrdGtjZ1FaanFqYmU3MkdTdFduWll2X3dRN1Z1SjE4TE5NdV9MSlNJWXFzWktFMXc?oc=5",
+              "region": "cn",
               "note": 7
             }
           ]
@@ -186,11 +154,11 @@
     },
     {
       "id": "f-0062",
-      "titre": "Alliance industrielle européenne d'IA : nouveaux engagements",
-      "resume": "Huit géants industriels européens, dont Mistral, Airbus, BMW et Siemens, réaffirment leur alliance pour accélérer le développement de l’IA en Europe, soutenue par l’Élysée et le gouvernement français. L’objectif est de créer une « équipe d’Europe » capable de rivaliser avec la domination sino‑américaine.",
+      "titre": "Alliance industrielle européenne d'IA renforcée",
+      "resume": "L'alliance industrielle européenne d'IA se consolide avec de nouveaux engagements de plusieurs leaders technologiques, soutenue par le gouvernement français et l'Élysée.",
       "statut": "actif",
       "debut": "2026-12-02",
-      "derniere_activite": "2026-12-03",
+      "derniere_activite": "2026-12-04",
       "regions": [
         "fr",
         "us"
@@ -326,235 +294,17 @@
               "note": 7
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0036",
-      "titre": "Preuve assistée par IA de la résolution de l’hypothèse de Riemann",
-      "resume": "Claude d’Anthropic publie une preuve formelle de l’hypothèse de Riemann, validée par des équipes indépendantes, confirmant l’impact croissant de l’IA dans les mathématiques de pointe.",
-      "statut": "actif",
-      "debut": "2026-11-21",
-      "derniere_activite": "2026-12-03",
-      "regions": [
-        "cn",
-        "dev",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-21",
-          "texte": "Publication de plusieurs articles annonçant la résolution de l'hypothèse de Riemann avec l'aide de l'IA d'Anthropic.",
-          "articles": [
-            {
-              "titre": "L’IA pourrait avoir résolu le problème le plus célèbre des mathématiques : l’hypothèse de Riemann",
-              "source": "Courrier international",
-              "lien": "https://www.courrierinternational.com/article/sciences-l-ia-pourrait-avoir-resolu-le-probleme-le-plus-celebres-des-mathematiques-l-hypothese-de-riemann_288984",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Un mathématicien annonce la résolution d'un des plus célèbres problèmes du monde avec l'aide de l'IA",
-              "source": "France 24",
-              "lien": "https://www.france24.com/fr/info-en-continu/20261120-un-math%C3%A9maticien-annonce-la-r%C3%A9solution-d-un-des-plus-c%C3%A9l%C3%A8bres-probl%C3%A8mes-du-monde-avec-l-aide-de-l-ia",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Grâce à l’IA, un chercheur affirme avoir résolu l’un des problèmes mathématiques les plus importants du monde",
-              "source": "Libération",
-              "lien": "https://www.msn.com/fr-fr/actualite/other/gr%C3%A2ce-%C3%A0-l-ia-un-chercheur-affirme-avoir-r%C3%A9solu-l-un-des-probl%C3%A8mes-math%C3%A9matiques-les-plus-importants-du-monde/ar-AA2hSbRy",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Un mystère mathématique vieux de 167 ans enfin résolu ? L'IA Claude pourrait avoir réalisé un exploit historique",
-              "source": "RTL",
-              "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPek5BNU00aG5aY1NqUVRwSWF4eXpzNFQ4YnYzeHhKSHFXMGVPZEdtbFZCQmJZdzA5VUpWQ1J5YnJhRkF3ZHg2WTU2NENoU1JqbUZyZUZVTGZaYUlac1RfeFRnY3FPeVZWLXIyNUtwS1NIZkN4RVdxMzloOXhvRmIyZ3U0QXA4MktoZVM5NzJVRjdOWEJvQnVRWmFabWdoRWE3OW5NTVlqZXNnMmFQYVJXaDVtcnpFanp0d1Jqc0ltU1FDZzhYV2l4RTZBTUVkdjI5cnhpRkdJcWF1RzltMjFkTTQ3MGROeDZyWUtibXFuZjQ?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Un employé d'Anthropic affirme avoir résolu le Saint‑Graël des problèmes mathématiques grâce à l'IA",
-              "source": "AP News",
-              "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Chercheur d'Anthropic affirme avoir résolu le problème de Riemann avec Claude",
-              "source": "Bloomberg Technology",
-              "lien": "https://www.bloomberg.com/news/articles/2026-11-21/anthropic-researcher-claims-to-solve-riemann-problem-with-claude",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "À l'aide de l'IA, un mathématicien prétend avoir résolu l'un des grands mystères des mathématiques",
-              "source": "The Washington Post",
-              "lien": "https://www.msn.com/en-us/news/other/using-ai-mathematician-claims-to-have-solved-one-of-maths-great-mysteries/ar-AA2hRSLN",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Un mathématicien d’Anthropic affirme que Claude a aidé à produire une preuve de l’hypothèse de Riemann",
-              "source": "news.lavx.hu",
-              "lien": "https://news.lavx.hu/article/anthropic-mathematician-claims-claude-helped-produce-proof-of-riemann-hypothesis",
-              "region": "dev",
-              "note": 8
-            }
-          ]
         },
         {
-          "date": "2026-11-22",
-          "texte": "La preuve de l'hypothèse de Riemann assistée par l'IA reçoit une validation indépendante tandis que les mathématiciens débattent de sa portée.",
+          "date": "2026-12-04",
+          "texte": "Des géants comme ASML, Mistral, Airbus et BMW réaffirment et élargissent leur alliance pour accélérer le développement de l'IA en Europe.",
           "articles": [
             {
-              "titre": "Problème mathématique qui intrigue l’humanité depuis 167 ans ! L’IA aide à prouver l’hypothèse de Riemann, secouant la communauté mathématique – Shing‑Tong Yau : « une contribution majeure »",
-              "source": "驱动之家",
-              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRVlVeWxJNWFxV1NKcW10RzJ2RkhqMGFPRHdHVXphbjAzb0tXc2xRV25FSkpaZi00dGpVQUw5d2tLU0FYLVhOUFZMMlpxUFdITi1nQlQ3cTE?oc=5",
-              "region": "cn",
-              "note": 9
-            },
-            {
-              "titre": "Le soir même où Shing‑Tong Yau et d’autres mathématiciens s’expriment, la preuve IA de l’hypothèse de Riemann reçoit une validation indépendante",
-              "source": "虎嗅网",
-              "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cWtWcGFGZEQ3b3hOY19DTkxPZFVuNlU4SExmOXBhcm9nVjgzYk9oM0szdVp1UHh3VXZyal9oV3N1QXRiM202bGxwVjhXYkhkWEh2ZA?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "L’hypothèse de Riemann prouvée par l’IA ? Le problème de 167 ans passe à la vérification formelle, les mathématiciens restent sceptiques",
-              "source": "京报网",
-              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJZGhLcng0N2lHN0dHLUN6T2tGUl9kd19FRHVIVWhzMlE0d3ZQUWN2b01zNWFzNGoyTEd2RVpnWmZOVWJFWndITlZkd2ZuYzg2NUN6RC16YlZwS0NkV1E?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "L’hypothèse de Riemann, énigme mathématique de 167 ans, partiellement prouvée par l’IA ? Shing‑Tong Yau répond",
-              "source": "新京报",
-              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVTJNSGJGZU5SandQWWNaNmVqb3IwNGFUWFZISVVGU3V5YXc2UURneGV0a2t4ZXV3S0E4SFV6Vkh0S1FYaHpPeHV1U2E4cWs1eldwZnlSWlcxWHZrdTdVRnNB?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "Shing‑Tong Yau réagit à la preuve assistée par IA de l’hypothèse de Riemann",
-              "source": "手机新浪网",
-              "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWVo4c21iYXRnVUx2NEtQYW95Sno4anZqWGFuN183eFZYT3lxZGZGTnhabGFrbnU5b21OM3dKSlY5RVRkWmxjLWI3bw?oc=5",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-23",
-          "texte": "De nouvelles publications et vérifications indépendantes confirment la preuve de l'hypothèse de Riemann assistée par l'IA d'Anthropic.",
-          "articles": [
-            {
-              "titre": "L’IA Hunyuan de Tencent vise à développer des modèles de prochaine génération plus grands sans courir après les classements de benchmarks",
-              "source": "一财全球Yicai Global",
-              "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEhmZXZITHlTTVdzR1dQQ1BZckZoUjlKRmlIZk9mU0xKRmxzNDRsRjVEQkVIN2tqYzlneVoxeXNBTzVpUGNvRnphWXVfZFQzYWwySlVnZ2ZwMEhNSjVZZUpIQXVrY0t6YUEwdFd4Y3hSRmk2OW1OVjdmQnpIV19GYS0yVmNsbzJhMGtaS3FZZ3N2bE9DbkZROWZvbWtCeHEtOGlsN3hBT2VlX2lnR2Nvczl2cmpvZHAxU2dLT1RkQlFHWVRla0xzemZoUQ?oc=5",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Le mathématicien d'Anthropic Levent Alpöge affirme que Claude a aidé à prouver l'hypothèse de Riemann, vérification en cours",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/claude-riemann-hypothesis-proof-claim/",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-28",
-          "texte": "Lean et Mathlib valident formellement la preuve de l'hypothèse de Riemann assistée par Claude.",
-          "articles": [
-            {
-              "titre": "Lean et Mathlib valident la preuve de Riemann assistée par Claude",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/lean-y-mathlib-certifican-la-prueba-de-riemann-asistida-por-claude",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-03",
-          "texte": "Nouvelle validation indépendante de la preuve de Riemann assistée par IA.",
-          "articles": [
-            {
-              "titre": "[Aperçu quotidien de l'IA] Claude revendique la résolution d'un problème mathématique centenaire et publie une preuve formelle ; le ministère de l'Industrie envisage des normes obligatoires pour les robots humanoïdes, couvrant l'interaction émotionnelle et la vie privée",
-              "source": "电子工程专辑EE Times China",
-              "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84SElqUy0yaFNxWXF6a21DNlN4bVZDRjdOWHV3bE8tVnFTOURxdnEwLTNCUlhScThjYXp3WldEbGJQcjNUamxUZHR0U0NjVWtPa0tR?oc=5",
-              "region": "cn",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0064",
-      "titre": "Proposition de loi américaine sur les refus d'assurance par IA",
-      "resume": "Des députés américains introduisent un texte législatif pour imposer un examen humain obligatoire face aux refus d'assurance santé automatisés par l'intelligence artificielle.",
-      "statut": "actif",
-      "debut": "2026-12-02",
-      "derniere_activite": "2026-12-02",
-      "regions": [
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-02",
-          "texte": "Des législateurs américains proposent une loi pour exiger une validation humaine des décisions de refus d'assurance prises par l'IA.",
-          "articles": [
-            {
-              "titre": "Des députés américains proposent un texte imposant un examen humain des refus d’assurance santé assistés par IA",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/house-lawmakers-introduce-bill-requiring-human-review-of-ai-assisted-health-insurance-denials",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Menendez, Chu et Landsman proposent une législation imposant un examen humain des refus d’assurance santé assistés par IA",
-              "source": "Congressman Rob Menendez (.gov)",
-              "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0063",
-      "titre": "Interdiction des applications et IA de deepfakes non consentis dans l'UE",
-      "resume": "L'Union européenne renforce sa régulation en interdisant formellement les applications et modèles d'IA capables de dénuder des personnes sans leur consentement. Cette mesure cible directement les abus liés aux deepfakes.",
-      "statut": "actif",
-      "debut": "2026-12-02",
-      "derniere_activite": "2026-12-02",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-02",
-          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
-          "articles": [
-            {
-              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
-              "source": "KultureGeek",
-              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
+              "titre": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
+              "source": "Le Figaro (High-Tech)",
+              "lien": "https://www.lefigaro.fr/secteur/high-tech/asml-mistral-airbus-bmw-que-vaut-la-grande-alliance-d-industriels-pour-developper-l-ia-en-europe-20261203",
               "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
-              "source": "L'Humanité",
-              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
-              "region": "fr",
-              "note": 7
+              "note": 8
             }
           ]
         }
@@ -562,13 +312,15 @@
     },
     {
       "id": "f-0061",
-      "titre": "Mise à jour de l’AI Act : nouvelles exigences de marquage des contenus IA",
-      "resume": "L’AI Act introduit des obligations de transparence pour les contenus IA, marquant une étape clé dans la régulation européenne de l’intelligence artificielle.",
+      "titre": "Mise à jour de l'AI Act : nouvelles exigences de marquage et entrées en vigueur",
+      "resume": "L'AI Act renforce les obligations de transparence avec des exigences de marquage basées sur le risque, tandis que des dispositions majeures du règlement sont désormais appliquées.",
       "statut": "actif",
       "debut": "2026-12-01",
-      "derniere_activite": "2026-12-01",
+      "derniere_activite": "2026-12-04",
       "regions": [
-        "dev"
+        "cn",
+        "dev",
+        "fr"
       ],
       "evenements": [
         {
@@ -583,62 +335,23 @@
               "note": 8
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0060",
-      "titre": "Nvidia fournit des serveurs IA pour les futurs satellites SpaceX",
-      "resume": "Nvidia s’associe à SpaceX pour équiper ses prochains satellites de capacités de calcul IA, ouvrant la voie à l’informatique orbitale.",
-      "statut": "actif",
-      "debut": "2026-12-01",
-      "derniere_activite": "2026-12-01",
-      "regions": [
-        "us"
-      ],
-      "evenements": [
+        },
         {
-          "date": "2026-12-01",
-          "texte": "Nvidia dévoile des serveurs IA destinés aux satellites SpaceX qui seront lancés l’an prochain.",
+          "date": "2026-12-04",
+          "texte": "L'UE impose des exigences selon les risques et deux dispositions clés du règlement entrent en vigueur.",
           "articles": [
             {
-              "titre": "Nvidia dévoile des serveurs IA conçus pour les satellites SpaceX qui seront lancés l'an prochain",
-              "source": "The Verge",
-              "lien": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-              "region": "us",
+              "titre": "IA : l'UE impose des exigences selon les risques",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/ia-l-ue-impose-des-exigences-selon-les-risques",
+              "region": "fr",
               "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0059",
-      "titre": "Amazon lève 13 milliards de dollars pour soutenir ses dépenses IA",
-      "resume": "Face à l’accélération des dépenses IA, Amazon recourt à un financement massif, rappelant la stratégie de levée de fonds de 1999.",
-      "statut": "actif",
-      "debut": "2026-12-01",
-      "derniere_activite": "2026-12-01",
-      "regions": [
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-01",
-          "texte": "Amazon prévoit d’émettre des obligations convertibles de 13 milliards de dollars pour financer la hausse de ses dépenses en intelligence artificielle.",
-          "articles": [
-            {
-              "titre": "Amazon prévoit d'emprunter 13 milliards de dollars face à la hausse des dépenses en IA",
-              "source": "Barron's",
-              "lien": "https://www.msn.com/en-us/money/general/amazon-plans-to-borrow-13-billion-as-ai-spending-mounts/ar-AA2iDizP",
-              "region": "us",
-              "note": 9
             },
             {
-              "titre": "Amazon emprunte comme en 1999 : une nouvelle émission d'obligations convertibles de 13 milliards de dollars intervient alors que les dépenses IA dépassent les liquidités",
-              "source": "GeekWire",
-              "lien": "https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/",
-              "region": "us",
+              "titre": "Deux dispositions clés du règlement européen sur l’IA entrent en vigueur",
+              "source": "ThePaper.cn",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qQXJqZUI4dm9JYmhtTGtmR3BLbFEzbDNxVlU5dFdXWk9kOVBHUW5ZLVdpVFVLSWhRSnJKbXZpeWxFNkFqRkpoZ1hEMEZjcWhSMXdUSlBmcExlTHRjTU9paA?oc=5",
+              "region": "cn",
               "note": 8
             }
           ]
@@ -646,77 +359,80 @@
       ]
     },
     {
-      "id": "f-0058",
-      "titre": "OpenAI en difficulté pour lever 20 milliards de dollars",
-      "resume": "OpenAI voit son objectif de financement de 20 milliards de dollars reculer en raison de doutes sur sa valorisation, ce qui menace ses projets d’expansion.",
+      "id": "f-0051",
+      "titre": "OpenAI poursuit Apple pour vol de secrets commerciaux",
+      "resume": "Le litige juridique entre OpenAI et Apple s'intensifie, OpenAI alléguant que Apple a détourné des informations confidentielles et exercé des pressions commerciales.",
       "statut": "actif",
-      "debut": "2026-12-01",
-      "derniere_activite": "2026-12-01",
+      "debut": "2026-11-28",
+      "derniere_activite": "2026-12-04",
       "regions": [
-        "fr"
+        "cn",
+        "fr",
+        "us"
       ],
       "evenements": [
         {
-          "date": "2026-12-01",
-          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
+          "date": "2026-11-28",
+          "texte": "OpenAI accuse publiquement Apple de vol de secrets commerciaux et de pressions sur ses fournisseurs.",
           "articles": [
             {
-              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
+              "titre": "OpenAI accuse Apple de lui avoir volé des secrets commerciaux",
               "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
-              "source": "Courrier international",
-              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
+              "lien": "https://www.clubic.com/actualite-641572-openai-accuse-apple-de-lui-avoir-vole-des-secrets-commerciaux.html",
               "region": "fr",
               "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0053",
-      "titre": "Anthropic supprime Claude Dispatch, son agent mobile",
-      "resume": "Après avoir démenti les accusations de sabotage, Anthropic retire Claude Dispatch, marquant une étape majeure dans la stratégie produit de l’entreprise.",
-      "statut": "actif",
-      "debut": "2026-11-29",
-      "derniere_activite": "2026-12-01",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-29",
-          "texte": "Anthropic dément que Claude sabote le travail et pointe les règles qu’il s’invente.",
-          "articles": [
+            },
             {
-              "titre": "Anthropic dément que Claude sabote le travail et pointe les règles qu’il s’invente",
-              "source": "Martin Cid Magazine",
-              "lien": "https://fr.martincid.com/technologie/anthropic-dement-que-claude-sabote-le-travail-et-pointe-les-regles-quil-sinvente/",
+              "titre": "OpenAI accuse Apple de vol de secrets et de pressions sur ses fournisseurs",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html",
               "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Jensen Huang revient, 3,5 billion $ d'investissements IA restent exposés à quatre grands risques ; OpenAI poursuit Apple pour vol de secrets commerciaux, pressant les fournisseurs ; le « vétéran en crise » de 55 ans nommé président de la BCE – Semaine économique internationale",
+              "source": "每日经济新闻",
+              "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91b3NMdXc2R3JNY3RGdVJhRmxTWFh4Sk9MTFdJcmRQTDZubmhaVlU4aUtQU3FWMzUzZml0US1ROTNSVjUtU242NFRhTDd5NTcyZFV2ZW9PaDRnVnBMdndzaW02T3dyZw?oc=5",
+              "region": "cn",
               "note": 7
             }
           ]
         },
         {
-          "date": "2026-12-01",
-          "texte": "Anthropic annonce la fin de Claude Dispatch, son assistant piloté depuis le smartphone.",
+          "date": "2026-11-29",
+          "texte": "OpenAI dépose une plainte contre Apple pour vol de secrets d’entreprise et pressions sur ses fournisseurs.",
           "articles": [
             {
-              "titre": "Anthropic tue Claude Dispatch, son agent piloté depuis le smartphone, et dégaine son remplaçant",
-              "source": "Numerama",
-              "lien": "https://www.numerama.com/tech/2388739-anthropic-tue-claude-dispatch-son-agent-pilote-depuis-le-smartphone-et-degaine-son-remplacant.html",
+              "titre": "OpenAI dépose une plainte en riposte contre Apple pour vol de secrets d’entreprise",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/openai-depose-une-plainte-en-riposte-contre-apple-pour-vol-de-secrets-dentreprise/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI accuse Apple de chercher à saboter ses efforts dans le matériel dédié à l’IA et à lui voler ses secrets",
+              "source": "Notebookcheck.fr",
+              "lien": "https://www.notebookcheck.biz/OpenAI-accuse-Apple-de-chercher-a-saboter-ses-efforts-dans-le-materiel-dedie-a-l-IA-et-a-lui-voler-ses-secrets.1462468.0.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI poursuit Apple pour usage présumé d’anciens employés afin d’obtenir des secrets commerciaux",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/openai-sues-apple-over-alleged-use-of-former-employees-for-trade-secrets/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "texte": "OpenAI dépose une plainte contre Apple, l'accusant de vol de secrets et de pressions sur ses fournisseurs.",
+          "articles": [
+            {
+              "titre": "Avant Apple contre OpenAI : les batailles de secrets commerciaux qui ont frappé les entreprises technologiques américaines",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/trade-secret-fights-us-tech-companies",
               "region": "fr",
               "note": 7
             }
@@ -727,10 +443,10 @@
     {
       "id": "f-0001",
       "titre": "Jensen Huang témoigne au Congrès sur les puces IA et les exportations",
-      "resume": "Jensen Huang continue de défendre la position de Nvidia face aux régulations américaines sur les exportations de puces IA, tout en répondant aux nouvelles préoccupations législatives.",
+      "resume": "Lors d'une audience houleuse, Jensen Huang défend la position de Nvidia face aux contrôles d'exportation et explique les implications sécuritaires des puces IA.",
       "statut": "actif",
       "debut": "2026-11-08",
-      "derniere_activite": "2026-12-01",
+      "derniere_activite": "2026-12-04",
       "regions": [
         "cn",
         "fr",
@@ -1119,6 +835,515 @@
               "lien": "https://www.msn.com/en-us/news/other/democrats-urge-probe-of-google-s-ai-policies-in-schools/ar-AA2iDmW1",
               "region": "us",
               "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "texte": "Le PDG de Nvidia, Jensen Huang, est auditionné au Sénat, où il répond aux questions sur les restrictions américaines et les usages des puces IA, y compris en Iran.",
+          "articles": [
+            {
+              "titre": "Alors que Jensen Huang témoigne, un regard sur la manière dont les restrictions américaines sur les puces IA en Chine ont été mises en place",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/how-us-ai-chip-export-curbs-on-china-timeline",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Espionnage, scandale et puces IA de contrebande : le PDG de Nvidia a subi une audition houleuse au Sénat aujourd’hui. Voici ce qu’il a admis.",
+              "source": "Facebook",
+              "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNU9DQlEtdklib3BIZlBPX1doeXhrcEhSRERRSlZ3MFYzQTh6T0VXZERyWmRSdXJFRk9ONmxpQ3ZvaU9wV3dPOFdXckRLc0pocVl6cTIwR1ozcmNhV0xidnhRZTFmc19XdlJqYnpZeWdmb2lqcTVCV3NSSHduWkxOLThRMGE5Y0V6QUhOcUwtNDBoUC14eVhNUFhpeExGNE1FaDBaRnU4cDdaZW1nZTJ3aG90eEE4Q2tsbjY2clNkUmRON3hBblFXNHl6X1B6NkJ5dTcwY2xiUWJHc1k?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Analyse des titres – Jensen Huang auditionné au Congrès : Démocrates et Républicains s’unissent pour interroger la sécurité des puces IA",
+              "source": "RFI",
+              "lien": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxNR1doYmFCUVJPMXlRaW5jb3ZGcHRXQ2I2aVF3c1pzQVoxLTFYSkd3Uk91aUNXOEFNdVNFTkp6TG9SbVctTmxyMkFLRkFNOUhYbnplRUFCYmNXeWdscE5BenpIYVR1RlJvSVV2WWlKa0RGb1JINnRhTy13WTFTZ3dMMW4tR29Ca2NfN3RfRF9rYlM3R3hMUXNuQUlIaEdtZlJzSkVwd0Z5YVJNVjdYT1RxZlhRUF9YdEk1VWdOU0JTdEo1dlVHclMzNzkxSE9OYXFoUzBaZkxsalJ2bGdzNGg1bEpIMWlWQzhRTjR5YUdDREZZNXBBRHhndWZKeS0wS2MtV0FhbF9ZeWJEdnRHZXh2cHh2UkFWMUZxSi1JeDlNbXA1UGtrRnhNS3FJdUtkTkhHME1LSTV3N2wwUE56ZnNYQUdfRV9WSjNJUG1QcnNFQ0dQR3JJcFFDSFoxOElUZks0NUNLTWplUm9NQlJheTAzSWpzT1MwcFVoMkh5OVdKX0o1ZFpETnRvLWR0TkJZWjV6cjZ6b3p6SDdSdWlERUtoOVpuM0g3Y3lhMlE5NGVKT1RldDl1S3RlU0V6Q0drTVZzVFoxYzZwWm9Pa2FoU3VKS05Db01BSFht?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0068",
+      "titre": "OpenAI annule la coupure de Cursor grâce à un partenariat avec SpaceX",
+      "resume": "OpenAI suspend la mise hors service prévue de son outil de codage Cursor après avoir conclu un accord de partenariat avec SpaceX, ouvrant la voie à une intégration des capacités IA d’OpenAI dans les systèmes spatiaux.",
+      "statut": "actif",
+      "debut": "2026-12-03",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-03",
+          "texte": "Annulation de la coupure de Cursor suite à un nouveau partenariat avec SpaceX.",
+          "articles": [
+            {
+              "titre": "OpenAI annule la coupure prévue de Cursor grâce à un nouvel accord avec SpaceX",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/openai-reverses-planned-cursor-cutoff-with-new-spacex-agreement",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI annule la coupure de Cursor après un nouveau partenariat avec SpaceX",
+              "source": "TechCrunch",
+              "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0066",
+      "titre": "Nvidia envisage d'acheter Hugging Face",
+      "resume": "Nvidia cible le leader français de modèles open‑source, Hugging Face, pour renforcer son offre d’infrastructure IA. L’opération, annoncée par Brief IA, suscite l’attention des régulateurs et des acteurs du marché.",
+      "statut": "actif",
+      "debut": "2026-12-03",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-03",
+          "texte": "Annonce de l’intention de Nvidia d’acquérir Hugging Face.",
+          "articles": [
+            {
+              "titre": "Nvidia veut racheter Hugging Face, acteur de l'IA locale",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-veut-racheter-hugging-face-acteur-de-l-ia-locale",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0065",
+      "titre": "Restrictions américaines sur les puces IA : blocage d’un prêt de 3,1 M$",
+      "resume": "Un prêt de 3,1 milliards de dollars destiné à financer des puces IA est bloqué par le Bureau of Industry and Security, illustrant la sévérité des contrôles export américains qui affectent aussi les serveurs IA taïwanais.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "Les entreprises technologiques chinoises révisent leurs investissements en calcul face au durcissement des restrictions américaines.",
+          "articles": [
+            {
+              "titre": "Reuters : sous l’effet de la nouvelle réglementation américaine, les trois géants technologiques chinois envisagent de revoir leur budget de calcul 2027",
+              "source": "美国之音",
+              "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnBPUVctU1FLMkFneGVvTG1SQlBVNkNBSkM2cE93TmhPNDlWMzBOVUR4Y0l6eFZzcVZtZHZZRU5lRXRVOFdHRUp4VDNlcWZEMzhqRU5LYTRFNTVvVTNOeG05ald0ZG1IcHo2S0o0cGVnRGdRb25mRGV0bHlGN29JUVRNb0JUUmNZX18zSlRlVHgzY0JxU2JodXF4NzkyT3Z4Qk1hY29sb1IxdEx1OU9zYWdBdjJDVW40dmdjUWVn0gG-AUFVX3lxTE12cE9RVy1TUUsyQWd4ZW9MbVJCUFU2Q0FKQzZwT3dOaE80OVYzME5VRHhjSXp4VnNxVm1kdllFTmVFdFU4V0dFSnhUM2VxZkQzOGpFTkthNEU1NW9VM054bTlqV3RkbUhwejZLSjRwZWdEZ1FvbmZEZXRseUY3b0lRVE1vQlRSY1lfXzNKVGVUeDNjQnFTYmh1cXg3OTJPdnhCTWFjb2xvUjF0THU5T3NhZ0F2MkNVbjR2Z2NRZWc?oc=5",
+              "region": "cn",
+              "note": 9
+            },
+            {
+              "titre": "Les serveurs Nvidia atteignent 3 M $ sur le marché gris chinois alors que les États‑Unis ferment les brèches",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "texte": "Le prêt de puces IA est suspendu malgré le soutien de Nvidia.",
+          "articles": [
+            {
+              "titre": "Le prêt de puces IA de 3,1 milliards de dollars est bloqué malgré le soutien de Nvidia",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Les contrôles américains sur l’exportation de puces figent les expéditions de serveurs IA taïwanais après le refus d’une période de grâce par le BIS",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0036",
+      "titre": "Preuve assistée par IA de la résolution de l’hypothèse de Riemann",
+      "resume": "Claude d’Anthropic publie une preuve formelle de l’hypothèse de Riemann, validée par des équipes indépendantes, confirmant l’impact croissant de l’IA dans les mathématiques de pointe.",
+      "statut": "actif",
+      "debut": "2026-11-21",
+      "derniere_activite": "2026-12-03",
+      "regions": [
+        "cn",
+        "dev",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-21",
+          "texte": "Publication de plusieurs articles annonçant la résolution de l'hypothèse de Riemann avec l'aide de l'IA d'Anthropic.",
+          "articles": [
+            {
+              "titre": "L’IA pourrait avoir résolu le problème le plus célèbre des mathématiques : l’hypothèse de Riemann",
+              "source": "Courrier international",
+              "lien": "https://www.courrierinternational.com/article/sciences-l-ia-pourrait-avoir-resolu-le-probleme-le-plus-celebres-des-mathematiques-l-hypothese-de-riemann_288984",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Un mathématicien annonce la résolution d'un des plus célèbres problèmes du monde avec l'aide de l'IA",
+              "source": "France 24",
+              "lien": "https://www.france24.com/fr/info-en-continu/20261120-un-math%C3%A9maticien-annonce-la-r%C3%A9solution-d-un-des-plus-c%C3%A9l%C3%A8bres-probl%C3%A8mes-du-monde-avec-l-aide-de-l-ia",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Grâce à l’IA, un chercheur affirme avoir résolu l’un des problèmes mathématiques les plus importants du monde",
+              "source": "Libération",
+              "lien": "https://www.msn.com/fr-fr/actualite/other/gr%C3%A2ce-%C3%A0-l-ia-un-chercheur-affirme-avoir-r%C3%A9solu-l-un-des-probl%C3%A8mes-math%C3%A9matiques-les-plus-importants-du-monde/ar-AA2hSbRy",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Un mystère mathématique vieux de 167 ans enfin résolu ? L'IA Claude pourrait avoir réalisé un exploit historique",
+              "source": "RTL",
+              "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPek5BNU00aG5aY1NqUVRwSWF4eXpzNFQ4YnYzeHhKSHFXMGVPZEdtbFZCQmJZdzA5VUpWQ1J5YnJhRkF3ZHg2WTU2NENoU1JqbUZyZUZVTGZaYUlac1RfeFRnY3FPeVZWLXIyNUtwS1NIZkN4RVdxMzloOXhvRmIyZ3U0QXA4MktoZVM5NzJVRjdOWEJvQnVRWmFabWdoRWE3OW5NTVlqZXNnMmFQYVJXaDVtcnpFanp0d1Jqc0ltU1FDZzhYV2l4RTZBTUVkdjI5cnhpRkdJcWF1RzltMjFkTTQ3MGROeDZyWUtibXFuZjQ?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Un employé d'Anthropic affirme avoir résolu le Saint‑Graël des problèmes mathématiques grâce à l'IA",
+              "source": "AP News",
+              "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Chercheur d'Anthropic affirme avoir résolu le problème de Riemann avec Claude",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/articles/2026-11-21/anthropic-researcher-claims-to-solve-riemann-problem-with-claude",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "À l'aide de l'IA, un mathématicien prétend avoir résolu l'un des grands mystères des mathématiques",
+              "source": "The Washington Post",
+              "lien": "https://www.msn.com/en-us/news/other/using-ai-mathematician-claims-to-have-solved-one-of-maths-great-mysteries/ar-AA2hRSLN",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Un mathématicien d’Anthropic affirme que Claude a aidé à produire une preuve de l’hypothèse de Riemann",
+              "source": "news.lavx.hu",
+              "lien": "https://news.lavx.hu/article/anthropic-mathematician-claims-claude-helped-produce-proof-of-riemann-hypothesis",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "texte": "La preuve de l'hypothèse de Riemann assistée par l'IA reçoit une validation indépendante tandis que les mathématiciens débattent de sa portée.",
+          "articles": [
+            {
+              "titre": "Problème mathématique qui intrigue l’humanité depuis 167 ans ! L’IA aide à prouver l’hypothèse de Riemann, secouant la communauté mathématique – Shing‑Tong Yau : « une contribution majeure »",
+              "source": "驱动之家",
+              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRVlVeWxJNWFxV1NKcW10RzJ2RkhqMGFPRHdHVXphbjAzb0tXc2xRV25FSkpaZi00dGpVQUw5d2tLU0FYLVhOUFZMMlpxUFdITi1nQlQ3cTE?oc=5",
+              "region": "cn",
+              "note": 9
+            },
+            {
+              "titre": "Le soir même où Shing‑Tong Yau et d’autres mathématiciens s’expriment, la preuve IA de l’hypothèse de Riemann reçoit une validation indépendante",
+              "source": "虎嗅网",
+              "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cWtWcGFGZEQ3b3hOY19DTkxPZFVuNlU4SExmOXBhcm9nVjgzYk9oM0szdVp1UHh3VXZyal9oV3N1QXRiM202bGxwVjhXYkhkWEh2ZA?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "L’hypothèse de Riemann prouvée par l’IA ? Le problème de 167 ans passe à la vérification formelle, les mathématiciens restent sceptiques",
+              "source": "京报网",
+              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJZGhLcng0N2lHN0dHLUN6T2tGUl9kd19FRHVIVWhzMlE0d3ZQUWN2b01zNWFzNGoyTEd2RVpnWmZOVWJFWndITlZkd2ZuYzg2NUN6RC16YlZwS0NkV1E?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "L’hypothèse de Riemann, énigme mathématique de 167 ans, partiellement prouvée par l’IA ? Shing‑Tong Yau répond",
+              "source": "新京报",
+              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVTJNSGJGZU5SandQWWNaNmVqb3IwNGFUWFZISVVGU3V5YXc2UURneGV0a2t4ZXV3S0E4SFV6Vkh0S1FYaHpPeHV1U2E4cWs1eldwZnlSWlcxWHZrdTdVRnNB?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "Shing‑Tong Yau réagit à la preuve assistée par IA de l’hypothèse de Riemann",
+              "source": "手机新浪网",
+              "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWVo4c21iYXRnVUx2NEtQYW95Sno4anZqWGFuN183eFZYT3lxZGZGTnhabGFrbnU5b21OM3dKSlY5RVRkWmxjLWI3bw?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "texte": "De nouvelles publications et vérifications indépendantes confirment la preuve de l'hypothèse de Riemann assistée par l'IA d'Anthropic.",
+          "articles": [
+            {
+              "titre": "L’IA Hunyuan de Tencent vise à développer des modèles de prochaine génération plus grands sans courir après les classements de benchmarks",
+              "source": "一财全球Yicai Global",
+              "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEhmZXZITHlTTVdzR1dQQ1BZckZoUjlKRmlIZk9mU0xKRmxzNDRsRjVEQkVIN2tqYzlneVoxeXNBTzVpUGNvRnphWXVfZFQzYWwySlVnZ2ZwMEhNSjVZZUpIQXVrY0t6YUEwdFd4Y3hSRmk2OW1OVjdmQnpIV19GYS0yVmNsbzJhMGtaS3FZZ3N2bE9DbkZROWZvbWtCeHEtOGlsN3hBT2VlX2lnR2Nvczl2cmpvZHAxU2dLT1RkQlFHWVRla0xzemZoUQ?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Le mathématicien d'Anthropic Levent Alpöge affirme que Claude a aidé à prouver l'hypothèse de Riemann, vérification en cours",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/claude-riemann-hypothesis-proof-claim/",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "texte": "Lean et Mathlib valident formellement la preuve de l'hypothèse de Riemann assistée par Claude.",
+          "articles": [
+            {
+              "titre": "Lean et Mathlib valident la preuve de Riemann assistée par Claude",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/lean-y-mathlib-certifican-la-prueba-de-riemann-asistida-por-claude",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "texte": "Nouvelle validation indépendante de la preuve de Riemann assistée par IA.",
+          "articles": [
+            {
+              "titre": "[Aperçu quotidien de l'IA] Claude revendique la résolution d'un problème mathématique centenaire et publie une preuve formelle ; le ministère de l'Industrie envisage des normes obligatoires pour les robots humanoïdes, couvrant l'interaction émotionnelle et la vie privée",
+              "source": "电子工程专辑EE Times China",
+              "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84SElqUy0yaFNxWXF6a21DNlN4bVZDRjdOWHV3bE8tVnFTOURxdnEwLTNCUlhScThjYXp3WldEbGJQcjNUamxUZHR0U0NjVWtPa0tR?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0064",
+      "titre": "Proposition de loi américaine sur les refus d'assurance par IA",
+      "resume": "Des députés américains introduisent un texte législatif pour imposer un examen humain obligatoire face aux refus d'assurance santé automatisés par l'intelligence artificielle.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "Des législateurs américains proposent une loi pour exiger une validation humaine des décisions de refus d'assurance prises par l'IA.",
+          "articles": [
+            {
+              "titre": "Des députés américains proposent un texte imposant un examen humain des refus d’assurance santé assistés par IA",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/house-lawmakers-introduce-bill-requiring-human-review-of-ai-assisted-health-insurance-denials",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Menendez, Chu et Landsman proposent une législation imposant un examen humain des refus d’assurance santé assistés par IA",
+              "source": "Congressman Rob Menendez (.gov)",
+              "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0063",
+      "titre": "Interdiction des applications et IA de deepfakes non consentis dans l'UE",
+      "resume": "L'Union européenne renforce sa régulation en interdisant formellement les applications et modèles d'IA capables de dénuder des personnes sans leur consentement. Cette mesure cible directement les abus liés aux deepfakes.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-02",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
+          "articles": [
+            {
+              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
+              "source": "KultureGeek",
+              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
+              "source": "L'Humanité",
+              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0060",
+      "titre": "Nvidia fournit des serveurs IA pour les futurs satellites SpaceX",
+      "resume": "Nvidia s’associe à SpaceX pour équiper ses prochains satellites de capacités de calcul IA, ouvrant la voie à l’informatique orbitale.",
+      "statut": "actif",
+      "debut": "2026-12-01",
+      "derniere_activite": "2026-12-01",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-01",
+          "texte": "Nvidia dévoile des serveurs IA destinés aux satellites SpaceX qui seront lancés l’an prochain.",
+          "articles": [
+            {
+              "titre": "Nvidia dévoile des serveurs IA conçus pour les satellites SpaceX qui seront lancés l'an prochain",
+              "source": "The Verge",
+              "lien": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0059",
+      "titre": "Amazon lève 13 milliards de dollars pour soutenir ses dépenses IA",
+      "resume": "Face à l’accélération des dépenses IA, Amazon recourt à un financement massif, rappelant la stratégie de levée de fonds de 1999.",
+      "statut": "actif",
+      "debut": "2026-12-01",
+      "derniere_activite": "2026-12-01",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-01",
+          "texte": "Amazon prévoit d’émettre des obligations convertibles de 13 milliards de dollars pour financer la hausse de ses dépenses en intelligence artificielle.",
+          "articles": [
+            {
+              "titre": "Amazon prévoit d'emprunter 13 milliards de dollars face à la hausse des dépenses en IA",
+              "source": "Barron's",
+              "lien": "https://www.msn.com/en-us/money/general/amazon-plans-to-borrow-13-billion-as-ai-spending-mounts/ar-AA2iDizP",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Amazon emprunte comme en 1999 : une nouvelle émission d'obligations convertibles de 13 milliards de dollars intervient alors que les dépenses IA dépassent les liquidités",
+              "source": "GeekWire",
+              "lien": "https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0058",
+      "titre": "OpenAI en difficulté pour lever 20 milliards de dollars",
+      "resume": "OpenAI voit son objectif de financement de 20 milliards de dollars reculer en raison de doutes sur sa valorisation, ce qui menace ses projets d’expansion.",
+      "statut": "actif",
+      "debut": "2026-12-01",
+      "derniere_activite": "2026-12-01",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-01",
+          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
+          "articles": [
+            {
+              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
+              "source": "Courrier international",
+              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0053",
+      "titre": "Anthropic supprime Claude Dispatch, son agent mobile",
+      "resume": "Après avoir démenti les accusations de sabotage, Anthropic retire Claude Dispatch, marquant une étape majeure dans la stratégie produit de l’entreprise.",
+      "statut": "actif",
+      "debut": "2026-11-29",
+      "derniere_activite": "2026-12-01",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-29",
+          "texte": "Anthropic dément que Claude sabote le travail et pointe les règles qu’il s’invente.",
+          "articles": [
+            {
+              "titre": "Anthropic dément que Claude sabote le travail et pointe les règles qu’il s’invente",
+              "source": "Martin Cid Magazine",
+              "lien": "https://fr.martincid.com/technologie/anthropic-dement-que-claude-sabote-le-travail-et-pointe-les-regles-quil-sinvente/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "texte": "Anthropic annonce la fin de Claude Dispatch, son assistant piloté depuis le smartphone.",
+          "articles": [
+            {
+              "titre": "Anthropic tue Claude Dispatch, son agent piloté depuis le smartphone, et dégaine son remplaçant",
+              "source": "Numerama",
+              "lien": "https://www.numerama.com/tech/2388739-anthropic-tue-claude-dispatch-son-agent-pilote-depuis-le-smartphone-et-degaine-son-remplacant.html",
+              "region": "fr",
+              "note": 7
             }
           ]
         }
@@ -1524,75 +1749,6 @@
               "lien": "https://www.briefia.fr/article/anthropic-migre-son-api-en-rust-et-annonce-70-de-cpu-en-moins",
               "region": "fr",
               "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0051",
-      "titre": "OpenAI poursuit Apple pour vol de secrets et pressions",
-      "resume": "OpenAI engage une action judiciaire contre Apple, l'accusant de vol de secrets commerciaux et de pressions sur ses fournisseurs, intensifiant ainsi la bataille juridique entre les deux géants.",
-      "statut": "actif",
-      "debut": "2026-11-28",
-      "derniere_activite": "2026-11-29",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-28",
-          "texte": "OpenAI accuse publiquement Apple de vol de secrets commerciaux et de pressions sur ses fournisseurs.",
-          "articles": [
-            {
-              "titre": "OpenAI accuse Apple de lui avoir volé des secrets commerciaux",
-              "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-641572-openai-accuse-apple-de-lui-avoir-vole-des-secrets-commerciaux.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI accuse Apple de vol de secrets et de pressions sur ses fournisseurs",
-              "source": "Le Monde Pixels",
-              "lien": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Jensen Huang revient, 3,5 billion $ d'investissements IA restent exposés à quatre grands risques ; OpenAI poursuit Apple pour vol de secrets commerciaux, pressant les fournisseurs ; le « vétéran en crise » de 55 ans nommé président de la BCE – Semaine économique internationale",
-              "source": "每日经济新闻",
-              "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91b3NMdXc2R3JNY3RGdVJhRmxTWFh4Sk9MTFdJcmRQTDZubmhaVlU4aUtQU3FWMzUzZml0US1ROTNSVjUtU242NFRhTDd5NTcyZFV2ZW9PaDRnVnBMdndzaW02T3dyZw?oc=5",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-29",
-          "texte": "OpenAI dépose une plainte contre Apple pour vol de secrets d’entreprise et pressions sur ses fournisseurs.",
-          "articles": [
-            {
-              "titre": "OpenAI dépose une plainte en riposte contre Apple pour vol de secrets d’entreprise",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/openai-depose-une-plainte-en-riposte-contre-apple-pour-vol-de-secrets-dentreprise/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "OpenAI accuse Apple de chercher à saboter ses efforts dans le matériel dédié à l’IA et à lui voler ses secrets",
-              "source": "Notebookcheck.fr",
-              "lien": "https://www.notebookcheck.biz/OpenAI-accuse-Apple-de-chercher-a-saboter-ses-efforts-dans-le-materiel-dedie-a-l-IA-et-a-lui-voler-ses-secrets.1462468.0.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "OpenAI poursuit Apple pour usage présumé d’anciens employés afin d’obtenir des secrets commerciaux",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/openai-sues-apple-over-alleged-use-of-former-employees-for-trade-secrets/",
-              "region": "us",
-              "note": 7
             }
           ]
         }
@@ -3050,7 +3206,7 @@
       "id": "f-0034",
       "titre": "Alliance européenne pour le développement d'une IA souveraine de bout en bout",
       "resume": "Plusieurs acteurs technologiques européens unissent leurs forces pour structurer une filière d'intelligence artificielle indépendante et souveraine couvrant l'ensemble de la chaîne technique.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-19",
       "derniere_activite": "2026-11-19",
       "regions": [
@@ -3076,7 +3232,7 @@
       "id": "f-0033",
       "titre": "Lenovo affiche une forte croissance portée par les serveurs IA",
       "resume": "Lenovo enregistre des résultats financiers record portés par l'explosion de la demande en serveurs et infrastructures liés à l'intelligence artificielle, malgré un ralentissement sur le marché traditionnel des PC.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-19",
       "derniere_activite": "2026-11-19",
       "regions": [

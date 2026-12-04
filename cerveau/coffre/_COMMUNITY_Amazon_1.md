@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[AI Act]] - concept - dossiers/2026-11-16-3.md
-- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - document - dossiers/2026-12-01-1.md
-- [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
-- [[Article 27]] - concept - dossiers/2026-11-17-1.md
-- [[Article 50]] - concept - dossiers/2026-11-17-1.md
-- [[Blog du Modérateur]] - document - feuilletons/f-0061.md
-- [[Code of Practice on Transparency of AI-Generated Content]] - document - dossiers/2026-12-01-1.md
-- [[Consultation publique]] - concept - dossiers/2026-11-17-1.md
-- [[Digital Omnibus on AI]] - document - dossiers/2026-12-01-1.md
-- [[Feuilleton Mise à jour de l’AI Act]] - document - feuilletons/f-0061.md
-- [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - document - feuilletons/f-0022.md
-- [[JDN]] - concept - feuilletons/f-0022.md
-- [[Journaldunet]] - concept - dossiers/2026-11-17-1.md
-- [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - document - dossiers/2026-12-01-1.md
+- [[Agent Compute Engine]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Amazon]] - concept - dossiers/2026-11-24-3.md
+- [[Amazon Employees for Climate Justice]] - concept - veilles/veille-ia-us-2026-11-22-t1.md
+- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
+- [[Globalstar]] - concept - dossiers/2026-11-23-3.md
+- [[Inferentia]] - concept - dossiers/2026-11-30-2.md
+- [[MGM]] - concept - dossiers/2026-11-23-3.md
+- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
+- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
+- [[Trump Administration]] - concept - veilles/veille-ia-us-2026-11-16-t1.md
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
+- [[Veille États-Unis 2026-11-16 (Gouvernance)]] - document - veilles/veille-ia-us-2026-11-16-t1.md
+- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-11-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +31,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_ASML]]
+- 4 edges to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_Comité d'experts français]]
+- 2 edges to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Google_3]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  IA industrielle et automobile]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]]
 
 ## Top bridge nodes
-- [[AI Act]] - degree 13, connects to 4 communities
+- [[Amazon]] - degree 27, connects to 16 communities
+- [[Trump Administration]] - degree 6, connects to 4 communities
+- [[Decart]] - degree 7, connects to 2 communities
+- [[Agent Compute Engine]] - degree 3, connects to 2 communities
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 1 community

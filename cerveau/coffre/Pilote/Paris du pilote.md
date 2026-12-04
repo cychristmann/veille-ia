@@ -3,24 +3,27 @@
 > Chaque nuit, le pilote parie sur l'actualité des jours suivants ; les veilles
 > suivantes tranchent. Note réécrite chaque nuit.
 
-**20 gagnés sur 45** (44 %), pour une confiance moyenne de 66 %. Score de Brier : 0.28 (0,25 = hasard, 0 = parfait).
+**22 gagnés sur 48** (46 %), pour une confiance moyenne de 66 %. Score de Brier : 0.277 (0,25 = hasard, 0 = parfait).
 
-Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.257, historique 0.229, moyenne 0.225).
+Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.255, historique 0.23, moyenne 0.225).
 
 ## En cours
 
-- NVIDIA : au moins 8 articles (États-Unis) sur les 3 prochains jours — 63 %, échéance 2026-12-04 · [[NVIDIA]]
-- ChatGPT : au plus 12 articles (toutes sections) sur les 3 prochains jours — 65 %, échéance 2026-12-04 · [[ChatGPT]]
-- Meta : au plus 8 articles (toutes sections) sur les 3 prochains jours — 61 %, échéance 2026-12-04 · [[Meta]]
 - Microsoft : au moins 9 articles (toutes sections) sur les 3 prochains jours — 60 %, échéance 2026-12-05 · [[Microsoft]]
 - Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours — 64 %, échéance 2026-12-05 · [[Gemini]]
 - AWS : au moins 6 articles (toutes sections) sur les 3 prochains jours — 59 %, échéance 2026-12-05 · [[AWS]]
 - Claude : au plus 49 articles (toutes sections) sur les 3 prochains jours — 62 %, échéance 2026-12-06 · [[Claude]]
 - France : au moins 4 articles (France) sur les 3 prochains jours — 65 %, échéance 2026-12-06 · [[France]]
 - SpaceX : au plus 5 articles (toutes sections) sur les 3 prochains jours — 61 %, échéance 2026-12-06 · [[SpaceX]]
+- NVIDIA : au plus 10 articles (États-Unis) sur les 3 prochains jours — 62 %, échéance 2026-12-07 · [[NVIDIA]]
+- ChatGPT : au moins 7 articles (France) sur les 3 prochains jours — 58 %, échéance 2026-12-07 · [[ChatGPT]]
+- Codex : au plus 8 articles (toutes sections) sur les 3 prochains jours — 63 %, échéance 2026-12-07 · [[Codex]]
 
 ## Tranchés
 
+- ✅ Meta : au plus 8 articles (toutes sections) sur les 3 prochains jours (61 %) → 7 article(s) · [[Meta]]
+- ❌ ChatGPT : au plus 12 articles (toutes sections) sur les 3 prochains jours (65 %) → 15 article(s) · [[ChatGPT]]
+- ✅ NVIDIA : au moins 8 articles (États-Unis) sur les 3 prochains jours (63 %) → 9 article(s) · [[NVIDIA]]
 - ✅ Jensen Huang : au plus 11 articles (toutes sections) sur les 3 prochains jours (61 %) → 6 article(s) · [[Jensen Huang]]
 - ✅ Claude : au plus 40 articles (Outils & code) sur les 3 prochains jours (61 %) → 25 article(s) · [[Claude]]
 - ❌ Anthropic : au moins 25 articles (France et États-Unis) sur les 4 prochains jours (48 %) → 15 article(s) · [[Anthropic]]
@@ -48,6 +51,3 @@ Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier —
 - ❌ Claude : au moins 30 articles (Outils & code) sur les 3 prochains jours (71 %) → 23 article(s) · [[Claude]]
 - ❌ GitHub : au moins 20 articles (Outils & code) sur les 5 prochains jours (66 %) → 11 article(s) · [[GitHub]]
 - ❌ Agents IA : au moins 12 articles (Chine) sur les 3 prochains jours (62 %) → 3 article(s) · [[Agents IA]]
-- ❌ Google : au moins 4 articles (Chine) sur les 3 prochains jours (66 %) → 3 article(s) · [[Google]]
-- ❌ Nvidia : au moins 40 articles (France et États-Unis) sur les 4 prochains jours (72 %) → 17 article(s) · [[Nvidia]]
-- ✅ Anthropic : au moins 25 articles (France et États-Unis) sur les 4 prochains jours (73 %) → 50 article(s) · [[Anthropic]]

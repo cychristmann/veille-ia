@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-25 : Autres articles"
+community: "Veille France 2026-11-22 : Recherche et santé"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Autres_articles
+  - community/Veille_France_2026-11-22__Recherche_et_santé
 ---
 
 # Stop Dirty Data Centers
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Recherche_et_santé

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "document"
-community: "Elon Musk"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine
@@ -24,4 +24,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[YTL Power]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

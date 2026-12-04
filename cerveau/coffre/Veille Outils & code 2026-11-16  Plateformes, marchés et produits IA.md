@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t4.md"
 type: "document"
-community: "Arvica Cloud"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Arvica_Cloud
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Veille Outils & code 2026-11-16 : Plateformes, marchés et produits IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Kindo]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Arvica_Cloud
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

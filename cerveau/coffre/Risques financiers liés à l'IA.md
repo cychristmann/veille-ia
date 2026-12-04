@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Risques financiers liés à l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Feng Runhuan]] - `references` [EXTRACTED]
 - [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

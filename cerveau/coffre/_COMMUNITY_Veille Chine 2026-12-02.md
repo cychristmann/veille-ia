@@ -1,24 +1,30 @@
 ---
 type: community
-members: 11
+members: 17
 ---
 
 # Veille Chine 2026-12-02
 
-**Members:** 11 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[EU AI Act]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Gemini 4 Live Translate]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[NVIDIA GTC]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[PICO Space Pro]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[Qoder]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Quick BI]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[Veille Chine 2026-12-02]] - document - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[中旗股份]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[深圳华强]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[瀚海学堂]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[雅砻江公司]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +32,3 @@ members: 11
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-02
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Live_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-02]] - degree 14, connects to 4 communities

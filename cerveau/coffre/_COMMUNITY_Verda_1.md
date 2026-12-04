@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Verda
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
-- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Microsoft’s Agent 365 tackles multicloud AI governance]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

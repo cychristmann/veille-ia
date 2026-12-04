@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Microsoft Outlook Outage
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
-- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
-- [[KAIST]] - degree 2, connects to 1 community
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community
+- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community

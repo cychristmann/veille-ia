@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Chine 2026-11-17
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[AI Impact on E-commerce]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Black Friday AI Usage]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[GTA VI AI Porting Challenges]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Google AI TV Patent]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Meta Instagram Muse]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Veille France 2026-11-25  Médias, divertissement et communication]] - document - veilles/veille-ia-fr-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-17
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 2 communities

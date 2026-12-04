@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t5.md"
 type: "document"
-community: "Critea"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Critea
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille États-Unis 2026-11-15 : Régulation, sécurité et éthique de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI Foundation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Critea
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

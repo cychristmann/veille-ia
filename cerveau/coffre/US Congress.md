@@ -1,19 +1,18 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "Google"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Jensen_Huang
 ---
 
 # US Congress
 
 ## Connections
 - [[FIS]] - `references` [EXTRACTED]
-- [[Google]] - `references` [EXTRACTED]
-- [[Jensen Huang]] - `references` [EXTRACTED]
+- [[Jensen Huang]] - `conceptually_related_to` [EXTRACTED]
 - [[Terence Tao]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille France 2026-12-01 : Impact sociétal et culturel
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Control Room]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Geoffrey Hinton]] - concept - veilles/veille-ia-fr-2026-11-11-t4.md
-- [[Veille France 2026-11-11  Régulation, éthique et risques de l'IA]] - document - veilles/veille-ia-fr-2026-11-11-t4.md
+- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,10 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-11  Régulation, éthique et risques de l'IA]] - degree 3, connects to 1 community
-- [[Control Room]] - degree 2, connects to 1 community

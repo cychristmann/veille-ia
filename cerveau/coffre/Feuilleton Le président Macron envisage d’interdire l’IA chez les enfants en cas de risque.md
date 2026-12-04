@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0006.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
+community: "Veille France 2026-11-23 : Marchés financiers et économiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
 ---
 
 # Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques

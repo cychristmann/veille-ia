@@ -15,6 +15,7 @@ tags:
 - [[Epoch]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Google Traduction]] - `references` [EXTRACTED]
+- [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - `references` [EXTRACTED]

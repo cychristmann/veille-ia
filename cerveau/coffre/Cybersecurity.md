@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "AI Ethics, Security and Regulation"
+community: "CVE-2025-3248"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Ethics_Security_and_Regulation
+  - community/CVE-2025-3248
 ---
 
 # Cybersecurity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anglo-Eastern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation
+#graphify/concept #graphify/EXTRACTED #community/CVE-2025-3248

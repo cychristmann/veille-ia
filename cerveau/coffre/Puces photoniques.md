@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "concept"
-community: "Feuilleton : Nouvelle génération de puces IA fonctionnant avec des ondes de lumière"
+community: "LLM 0.37.3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+  - community/LLM_0373
 ---
 
 # Puces photoniques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+#graphify/concept #graphify/EXTRACTED #community/LLM_0373

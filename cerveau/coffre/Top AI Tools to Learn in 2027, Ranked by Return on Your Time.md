@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t5.md"
 type: "document"
-community: "Veille France 2026-12-01 : Autres articles"
+community: "Veille États-Unis 2026-11-14 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Autres_articles
+  - community/Veille_États-Unis_2026-11-14__Autres_articles
 ---
 
 # Top AI Tools to Learn in 2027, Ranked by Return on Your Time
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles

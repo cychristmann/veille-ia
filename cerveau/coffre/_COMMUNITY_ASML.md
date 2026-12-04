@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # ASML
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
-- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[AI Chips]] - concept - feuilletons/f-0001.md
+- [[ASML]] - concept - feuilletons/f-0062.md
+- [[Ayar Labs]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
+- [[MediaTek]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[TSMC]] - concept - feuilletons/f-0001.md
+- [[Terafab]] - concept - dossiers/2026-11-24-2.md
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +29,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Siemens]]
+- 2 edges to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
 
 ## Top bridge nodes
-- [[Emmanuel Macron]] - degree 9, connects to 6 communities
+- [[ASML]] - degree 14, connects to 7 communities
+- [[AI Chips]] - degree 4, connects to 2 communities
+- [[Schneider Electric]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 1 community

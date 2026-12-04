@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Caixin]] - concept - feuilletons/f-0021.md
+- [[Charta Health]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Edge0-145B
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Education Week AI Coverage]] - concept - veilles/veille-ia-us-2026-11-16-t3.md
+- [[Alpamayo 2 Edge]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[DRIVE Thor]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 

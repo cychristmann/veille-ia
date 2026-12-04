@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Lumbra"
+community: "Bay Security"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lumbra
+  - community/Bay_Security
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/Lumbra
+#graphify/concept #graphify/EXTRACTED #community/Bay_Security

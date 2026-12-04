@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Wuhan University of Science and Technology
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[PRISM Benchmark]] - concept - veilles/veille-ia-dev-2026-12-04-t5.md
+- [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - document - veilles/veille-ia-dev-2026-12-04-t5.md
 
 ## Live Query (requires Dataview plugin)
 

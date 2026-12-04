@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "document"
-community: "Qwen4-Max"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/ChatGPT
 ---
 
 # Feuilleton: Effondrement du boom IA et crise des data‑centers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Data Centers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

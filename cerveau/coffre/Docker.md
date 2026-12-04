@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t5.md"
 type: "concept"
-community: "CoreWeave"
+community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
 ---
 
 # Docker
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0022.md"
 type: "document"
-community: "Amazon"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/AI_Act
 ---
 
 # Feuilleton: Pression européenne pour une régulation coordonnée de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/AI_Act

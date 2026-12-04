@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Qwen
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[IBM Z Atlas]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
-- [[Sanofi]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
-- [[Soitec]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
-- [[Veille France 2026-11-19  Applications sectorielles de l'IA]] - document - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 

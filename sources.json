@@ -12,7 +12,8 @@
       "BlogNT": "https://www.blog-nouvelles-technologies.fr/feed/",
       "Business AM": "https://fr.businessam.be/feed/",
       "Le Revenu": "https://www.lerevenu.com/rss.xml",
-      "Quartz en Français": "https://fr.qz.com/feed"
+      "Quartz en Français": "https://fr.qz.com/feed",
+      "NeoTeo": "https://www.neoteo.com/es/feed"
     },
     "us": {
       "The Information": "https://www.theinformation.com/feed",
@@ -36,7 +37,8 @@
       "GeekWire": "https://www.geekwire.com/feed/",
       "TechTarget": "https://www.techtarget.com/feeds/news/",
       "Crypto Briefing": "https://cryptobriefing.com/feed/",
-      "Superpower Daily": "https://superpowerdaily.com/rss.xml"
+      "Superpower Daily": "https://superpowerdaily.com/rss.xml",
+      "PPC Land": "https://ppc.land/rss/"
     },
     "cn": {
       "InfoQ.cn": "https://www.infoq.cn/feed",
@@ -132,24 +134,6 @@
     },
     {
       "region": "fr",
-      "nom": "NeoTeo",
-      "site": "https://www.neoteo.com",
-      "domaine": "neoteo.com",
-      "apparitions": 3,
-      "flux": "https://www.neoteo.com/es/feed",
-      "articles_72h": 50,
-      "articles_ia_72h": 12,
-      "exemples": [
-        "IA oculta en hospitales: qué revela el informe de Liberties",
-        "Oracle afirma haber asegurado la financiación de su contrato con OpenAI",
-        "Anthropic Siren y los agentes de IA: qué miden sus cifras"
-      ],
-      "categorie": "blog/newsletter",
-      "raison": "12 articles IA sur 50 (24 %) avec des titres clairement centrés IA, média francophone sérieux et spécialisé.",
-      "trouvee_le": "2026-11-27T09:33+01:00"
-    },
-    {
-      "region": "fr",
       "nom": "Meteora Web",
       "site": "https://meteoraweb.com",
       "domaine": "meteoraweb.com",
@@ -164,24 +148,6 @@
       ],
       "categorie": "blog/newsletter",
       "raison": "7 articles IA sur 30 (≈23 %) et des titres très orientés IA, source fiable et régulière.",
-      "trouvee_le": "2026-11-27T09:33+01:00"
-    },
-    {
-      "region": "us",
-      "nom": "PPC Land",
-      "site": "https://ppc.land",
-      "domaine": "ppc.land",
-      "apparitions": 4,
-      "flux": "https://ppc.land/rss/",
-      "articles_72h": 79,
-      "articles_ia_72h": 24,
-      "exemples": [
-        "Cloudflare opens a search box for AI agents as IAB Europe maps the agentic web",
-        "Cloudflare lets websites switch on a search box built for AI agents",
-        "WebMD Ignite runs ChatGPT ads for hospitals, but OpenAI decides who gets in"
-      ],
-      "categorie": "blog/newsletter",
-      "raison": "24 articles IA sur 79 (≈30 %) avec un focus clair sur l'IA appliquée au marketing/tech, source fiable.",
       "trouvee_le": "2026-11-27T09:33+01:00"
     },
     {
@@ -237,6 +203,96 @@
       "categorie": "média tech",
       "raison": "3 articles IA sur 20 (15 %) mais le média est reconnu pour sa couverture tech de qualité et les articles IA sont pertinents.",
       "trouvee_le": "2026-11-27T09:33+01:00"
+    },
+    {
+      "region": "fr",
+      "nom": "Génération NT",
+      "site": "https://www.generation-nt.com",
+      "domaine": "generation-nt.com",
+      "apparitions": 5,
+      "flux": "https://www.generation-nt.com/export/rss.xml",
+      "articles_72h": 20,
+      "articles_ia_72h": 5,
+      "exemples": [
+        "Vers des bulles flottantes pour les réponses de Gemini sur Android",
+        "Les créateurs de ChatGPT et Claude veulent-ils brider la superintelligence ?",
+        "Perplexity a repoussé un agent IA pirate"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "Génération NT publie régulièrement des articles sur l'IA (5 sur 20) et est un média francophone reconnu.",
+      "trouvee_le": "2026-12-04T02:14+01:00"
+    },
+    {
+      "region": "fr",
+      "nom": "The Media Leader",
+      "site": "https://fr.themedialeader.com",
+      "domaine": "themedialeader.com",
+      "apparitions": 3,
+      "flux": "https://fr.themedialeader.com/feed/",
+      "articles_72h": 20,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "Innov’Audio Paris 2026 : les 5 choses à retenir",
+        "OpenAI devance Meta et Google en Europe avec Dots",
+        "OpenAI lance Dots en France, un assistant proactif dans ChatGPT"
+      ],
+      "categorie": "média tech",
+      "raison": "The Media Leader propose 3 articles IA sur 20 (15 %) et couvre régulièrement les nouveautés IA en Europe.",
+      "trouvee_le": "2026-12-04T02:14+01:00"
+    },
+    {
+      "region": "us",
+      "nom": "NBC News",
+      "site": "https://www.nbcnews.com",
+      "domaine": "nbcnews.com",
+      "apparitions": 4,
+      "flux": "https://www.nbcnews.com/feed",
+      "articles_72h": 21,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "Crypto prices plunge over concerns that AI could undermine digital security",
+        "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+        "Crypto prices plunge over concerns that AI could undermine digital security"
+      ],
+      "categorie": "média économique",
+      "raison": "NBC News, média américain sérieux, publie 3 articles IA sur 21, apportant des perspectives économiques et politiques.",
+      "trouvee_le": "2026-12-04T02:14+01:00"
+    },
+    {
+      "region": "us",
+      "nom": "Nieman Journalism Lab",
+      "site": "https://www.niemanlab.org",
+      "domaine": "niemanlab.org",
+      "apparitions": 3,
+      "flux": "https://www.niemanlab.org/feed/",
+      "articles_72h": 26,
+      "articles_ia_72h": 10,
+      "exemples": [
+        "Amid the AI slop, newsrooms will embrace the weird and authentically local",
+        "Journalism escapes the AI subsidy trap",
+        "Own the immaculate bit"
+      ],
+      "categorie": "blog/newsletter",
+      "raison": "Nieman Journalism Lab est une référence académique en journalisme, avec 10 articles IA sur 26, très pertinent pour la veille.",
+      "trouvee_le": "2026-12-04T02:14+01:00"
+    },
+    {
+      "region": "dev",
+      "nom": "Tekedia",
+      "site": "https://www.tekedia.com",
+      "domaine": "tekedia.com",
+      "apparitions": 4,
+      "flux": "https://www.tekedia.com/feed/",
+      "articles_72h": 10,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "Billionaires Increase Bets on AI Infrastructure and Equities Despite Bubble Fears, UBS Survey Finds",
+        "OpenAI Reverses Exit Plan, Renews Model Deal With SpaceX’s Grok Build",
+        "“Do not ignore this”: Amazon, Google, Microsoft and OpenAI Urge Transition to Post-quantum Cryptography"
+      ],
+      "categorie": "blog/newsletter",
+      "raison": "Tekedia, site d'outils et code, propose 3 articles IA sur 10, couvrant des sujets d'infrastructure et de recherche IA.",
+      "trouvee_le": "2026-12-04T02:14+01:00"
     }
   ],
   "refusees": [

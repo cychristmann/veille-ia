@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Elon Musk"
+community: "Veille Chine 2026-11-27 : IA industrielle et automobile"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
 ---
 
 # Topo Solutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bureau Veritas]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile

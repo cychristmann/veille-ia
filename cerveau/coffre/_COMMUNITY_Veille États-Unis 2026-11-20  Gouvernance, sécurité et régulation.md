@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Huawei Ascend]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[LongCat-2.5]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Terminal Bench]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[Cardano founder Charles Hoskinson addresses AI cryptography rumors]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[‘Like Being Friends With Your Drug Dealer’ Inside AA for AI]] - document - veilles/veille-ia-us-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Shirudo]]
+
+## Top bridge nodes
+- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - degree 2, connects to 1 community

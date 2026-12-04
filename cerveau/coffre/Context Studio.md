@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Agent Client Protocol (ACP)"
+community: "Context Studio"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Agent_Client_Protocol_ACP
+  - community/Context_Studio
 ---
 
 # Context Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Starburst]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Agent_Client_Protocol_ACP
+#graphify/concept #graphify/INFERRED #community/Context_Studio

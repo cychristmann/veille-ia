@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t4.md"
 type: "document"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Gemini_4_Hydrogen
 ---
 
 # Veille Outils & code 2026-11-15 (T4)
@@ -14,4 +14,4 @@ tags:
 - [[AWS Emulator]] - `references` [EXTRACTED]
 - [[Amazon SageMaker Canvas]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen

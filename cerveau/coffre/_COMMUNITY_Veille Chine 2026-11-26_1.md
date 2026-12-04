@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-11-26
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
-- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[Infrastructure IA]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
+- [[Moore Threads]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
+- [[Thunderobot (雷神)]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
+- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - document - veilles/veille-ia-cn-2026-11-20-t1.md
+- [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - document - veilles/veille-ia-cn-2026-11-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,15 +22,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
-- 1 edge to [[_COMMUNITY_Siemens]]
-- 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
 
 ## Top bridge nodes
-- [[Mistral]] - degree 7, connects to 4 communities
-- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
-- [[Open Weights Models]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - degree 2, connects to 1 community
+- [[Moore Threads]] - degree 2, connects to 1 community

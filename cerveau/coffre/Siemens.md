@@ -12,7 +12,6 @@ tags:
 
 ## Connections
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
-- [[Alliance industrielle européenne d'IA]] - `references` [EXTRACTED]
 - [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - `references` [EXTRACTED]
 - [[InterContinental Energy]] - `shares_data_with` [EXTRACTED]
 - [[Mescada]] - `shares_data_with` [EXTRACTED]

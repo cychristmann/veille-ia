@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "Skeleton"
+community: "Keyrus"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Skeleton
+  - community/Keyrus
 ---
 
 # Sysdig
 
-#graphify/concept #graphify/EXTRACTED #community/Skeleton
+#graphify/concept #graphify/EXTRACTED #community/Keyrus

@@ -1,16 +1,19 @@
 ---
-source_file: "dossiers/2026-11-28-2.md"
+source_file: "veilles/veille-ia-fr-2026-12-04-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-21"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Cryptographie post-quantique
 
 ## Connections
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `references` [EXTRACTED]
+- [[NSA]] - `conceptually_related_to` [INFERRED]
+- [[RSA 2048 bits]] - `conceptually_related_to` [INFERRED]
+- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

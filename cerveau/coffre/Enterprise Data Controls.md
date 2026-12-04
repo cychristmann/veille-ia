@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Qwen4-Max"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # Enterprise Data Controls
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon Bedrock]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

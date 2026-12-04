@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[ERIS2]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Novo Nordisk Autonomous AI Lab]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Veille États-Unis 2026-12-03  Applications sectorielles et santé]] - document - veilles/veille-ia-us-2026-12-03-t4.md
+- [[Character.AI Chat Auction Opens Tuesday]] - document - veilles/veille-ia-us-2026-11-30-t4.md
+- [[SpaceX and Anthropic listings flip the US stock supply story]] - document - veilles/veille-ia-us-2026-11-30-t4.md
+- [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - document - veilles/veille-ia-us-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +18,9 @@ members: 3
 TABLE source_file, type FROM #community/Zhao_Liying
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Shirudo]]
+
+## Top bridge nodes
+- [[SpaceX and Anthropic listings flip the US stock supply story]] - degree 2, connects to 1 community

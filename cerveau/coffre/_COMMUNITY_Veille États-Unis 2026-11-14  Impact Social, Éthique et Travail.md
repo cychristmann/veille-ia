@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Jensen Huang et le scandale Nvidia]] - document - feuilletons/f-0001.md
+- [[Genesis Molecular AI]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Gilead Sciences]] - code - veilles/veille-ia-us-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

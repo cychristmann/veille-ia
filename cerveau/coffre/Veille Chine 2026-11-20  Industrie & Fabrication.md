@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t1.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Veille Chine 2026-11-20 : Industrie & Fabrication
@@ -14,4 +14,4 @@ tags:
 - [[Alibaba]] - `references` [EXTRACTED]
 - [[Infrastructure IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-13-t3.md"
+source_file: "veilles/veille-ia-fr-2026-11-13-t1.md"
 type: "document"
-community: "Gemini 4 Live"
+community: "Veille France 2026-11-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Live
+  - community/Veille_France_2026-11-13
 ---
 
 # Veille France 2026-11-13
@@ -23,4 +23,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[xFusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Live
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-13

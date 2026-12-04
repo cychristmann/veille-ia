@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "concept"
-community: "DeepMind"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/SpaceX
 ---
 
 # r/LocalLLM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Local LLM Server]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

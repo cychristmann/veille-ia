@@ -26,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
+- 2 edges to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 2 communities

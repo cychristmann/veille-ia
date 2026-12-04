@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
 type: "concept"
-community: "Agents IA"
+community: "CoreWeave"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agents_IA
+  - community/CoreWeave
 ---
 
 # CEPD (Comité européen de la protection des données)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agents_IA
+#graphify/concept #graphify/EXTRACTED #community/CoreWeave

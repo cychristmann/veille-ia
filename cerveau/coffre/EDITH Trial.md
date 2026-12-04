@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "248 Ventures"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/248_Ventures
 ---
 
 # EDITH Trial
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NHS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/concept #graphify/EXTRACTED #community/248_Ventures

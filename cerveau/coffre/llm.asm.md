@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-30-t3.md"
+source_file: "veilles/veille-ia-dev-2026-11-30-t6.md"
 type: "concept"
-community: "Qwen"
+community: "Veille Outils & code 2026-11-30 (Part 3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_Outils__code_2026-11-30_Part_3
 ---
 
 # llm.asm
@@ -14,4 +14,4 @@ tags:
 - [[Qwen]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-30_Part_3

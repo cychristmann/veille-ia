@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Amazon"
+community: "Artex"
 tags:
   - graphify/concept
   - graphify/AMBIGUOUS
-  - community/Amazon
+  - community/Artex
 ---
 
 # ODNI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Artex]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/Amazon
+#graphify/concept #graphify/AMBIGUOUS #community/Artex

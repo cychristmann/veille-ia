@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[DeepSeek V4 Pro]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,16 +26,3 @@ members: 11
 TABLE source_file, type FROM #community/Veille_France_2026-11-30
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-30]] - degree 12, connects to 5 communities
-- [[IA agentique]] - degree 2, connects to 1 community
-- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

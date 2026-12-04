@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[IBM Z Atlas]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Sanofi]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Soitec]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Veille France 2026-11-19  Applications sectorielles de l'IA]] - document - veilles/veille-ia-fr-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon_2]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - degree 2, connects to 1 community

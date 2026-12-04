@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 34
 ---
 
 # AI Governance
 
-**Members:** 29 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[AI Governance]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
@@ -17,6 +17,8 @@ members: 29
 - [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
 - [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
 - [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
 - [[Deepfake and Fraud]] - concept - veilles/veille-ia-cn-2026-11-25-t6.md
 - [[Feuilleton Guterres presse les États à créer un cadre mondial de sécurité de l’IA]] - document - feuilletons/f-0043.md
 - [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
@@ -26,11 +28,14 @@ members: 29
 - [[Li Qiang]] - concept - dossiers/2026-11-25-3.md
 - [[ONU]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
 - [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
 - [[SeoulTech Researchers Develop Smarter Way to Handle Tokens in Long-Context AI]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
 - [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
 - [[United Nations]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
 - [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
 - [[Veille Chine 2026-11-25  Société, Sécurité et Éthique]] - document - veilles/veille-ia-cn-2026-11-25-t6.md
+- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
 - [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
 - [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
 - [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-11-23-t3.md
@@ -46,12 +51,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_AMD]]
 - 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_China_1]]
 
 ## Top bridge nodes
-- [[AI Governance]] - degree 10, connects to 4 communities
+- [[AI Governance]] - degree 10, connects to 3 communities
+- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
 - [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities

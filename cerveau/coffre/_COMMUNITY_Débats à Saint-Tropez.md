@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
+- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
+- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
+- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Agents IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
 
 ## Top bridge nodes
-- [[Débats à Saint-Tropez]] - degree 5, connects to 1 community
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities

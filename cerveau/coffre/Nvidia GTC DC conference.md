@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t5.md"
 type: "code"
-community: "California Lawsuit"
+community: "Dell"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/California_Lawsuit
+  - community/Dell
 ---
 
 # Nvidia GTC DC conference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dell]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/California_Lawsuit
+#graphify/code #graphify/EXTRACTED #community/Dell

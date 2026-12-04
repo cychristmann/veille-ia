@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0001.md"
+source_file: "veilles/veille-ia-cn-2026-11-20-t1.md"
 type: "concept"
 community: "Alibaba"
 tags:
@@ -11,9 +11,10 @@ tags:
 # Alibaba
 
 ## Connections
+- [[AI Chips]] - `references` [EXTRACTED]
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
-- [[NVIDIA]] - `references` [EXTRACTED]
+- [[OPPO]] - `conceptually_related_to` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Qwen4-Max]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]
@@ -23,6 +24,7 @@ tags:
 - [[Veille Chine 2026-11-20  Industrie & Fabrication]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-01]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Alibaba

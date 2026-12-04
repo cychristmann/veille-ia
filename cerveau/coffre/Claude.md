@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-12-03-1.md"
+source_file: "dossiers/2026-11-22-1.md"
 type: "concept"
 community: "Claude"
 tags:
@@ -16,8 +16,9 @@ tags:
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
 - [[Andrej Karpathy]] - `calls` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
-- [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
+- [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
+- [[Apple Watch]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Opus 4.8]] - `references` [EXTRACTED]
 - [[Claude Skills to Master in 2027 The 8 That Pay Off]] - `references` [EXTRACTED]
@@ -34,13 +35,14 @@ tags:
 - [[Levent Alpöge]] - `conceptually_related_to` [INFERRED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[MCP Servers]] - `conceptually_related_to` [EXTRACTED]
-- [[NIST ML-DSA-87]] - `references` [EXTRACTED]
-- [[NIST ML-KEM-1024]] - `references` [EXTRACTED]
+- [[ML-DSA-87]] - `references` [EXTRACTED]
+- [[ML-KEM-1024]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 - [[SkatterBencher]] - `references` [EXTRACTED]
+- [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
@@ -49,6 +51,7 @@ tags:
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T4]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [INFERRED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]

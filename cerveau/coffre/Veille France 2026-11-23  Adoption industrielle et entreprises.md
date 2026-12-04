@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
 type: "document"
-community: "Elon Musk"
+community: "Veille Chine 2026-11-27 : IA industrielle et automobile"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
 ---
 
 # Veille France 2026-11-23 : Adoption industrielle et entreprises
@@ -22,4 +22,4 @@ tags:
 - [[Seco]] - `references` [EXTRACTED]
 - [[SoftBank]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile

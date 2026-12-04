@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t2.md"
 type: "concept"
-community: "European Union"
+community: "Hôpital Émile-Muller"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/European_Union
+  - community/Hôpital_Émile-Muller
 ---
 
 # Hôpital Émile-Muller
 
-#graphify/concept #graphify/EXTRACTED #community/European_Union
+#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller

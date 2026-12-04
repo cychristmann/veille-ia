@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # WAIC 2026
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Federal Aviation Administration (FAA)]] - concept - veilles/veille-ia-us-2026-11-14-t1.md
-- [[SMART AI System]] - concept - veilles/veille-ia-us-2026-11-14-t1.md
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - document - veilles/veille-ia-us-2026-11-14-t1.md
+- [[AWS AI productivity tools]] - concept - veilles/veille-ia-dev-2026-12-01-t3.md
+- [[Veille Outils & code 2026-12-01  Infrastructure et plateformes cloud IA]] - document - veilles/veille-ia-dev-2026-12-01-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/WAIC_2026
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - degree 3, connects to 1 community

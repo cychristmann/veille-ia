@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome
 ---
 
 # SeedRealtime 1.0
@@ -16,4 +16,4 @@ tags:
 - [[Volcano Engine]] - `references` [EXTRACTED]
 - [[ZTE]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome

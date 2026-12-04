@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t1.md"
 type: "document"
-community: "How to Test LLM State Tracking With a StateBench-Style Deployment Log"
+community: "Veille États-Unis 2026-11-13 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log
+  - community/Veille_États-Unis_2026-11-13__Autres_articles
 ---
 
 # Veille Chine 2026-11-28 : Infrastructure et calcul
 
-#graphify/document #graphify/EXTRACTED #community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles

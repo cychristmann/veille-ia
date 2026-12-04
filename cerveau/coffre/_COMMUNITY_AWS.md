@@ -23,19 +23,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 5 edges to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 2 edges to [[_COMMUNITY_Google]]
 - 2 edges to [[_COMMUNITY_Claude_1]]
-- 2 edges to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Claude_2]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_AI Act]]
 - 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
 
 ## Top bridge nodes
-- [[AWS]] - degree 8, connects to 5 communities
+- [[AWS]] - degree 9, connects to 6 communities
 - [[ChatGPT Enterprise]] - degree 6, connects to 3 communities
 - [[Veille Chine 2026-12-03]] - degree 5, connects to 3 communities
 - [[LVMH]] - degree 3, connects to 2 communities

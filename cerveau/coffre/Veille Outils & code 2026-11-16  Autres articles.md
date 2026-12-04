@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t6.md"
 type: "document"
-community: "LLM 0.37.3"
+community: "Nscale"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Nscale
 ---
 
 # Veille Outils & code 2026-11-16 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Oku Dating Platform]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LLM_0373
+#graphify/document #graphify/EXTRACTED #community/Nscale

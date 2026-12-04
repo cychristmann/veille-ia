@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Devin
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AWS Transform]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
-- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Cognition]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Devin]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Nano Banana]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[OpenComputer]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[SWE-2.1]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Show HN Interactive model benchmarks from routing real development work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[AI Didn’t Take Our Jobs. It Turned Them Into Checking]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Commentary Joe Brewer The wisdom AI can’t replace]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Dario Amodei Pledges Human Control of AI at Anthropic’s $83 IPO]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[From Film Sets to Animated Dramas How AI Is Reshaping Film Production]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Raleigh woman says company's AI agent confused her over rent. Now she's evicted.]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Veille États-Unis 2026-11-20  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[You tell AI everything. But who else is listening]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Devin
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-
-## Top bridge nodes
-- [[Devin]] - degree 6, connects to 2 communities
-- [[OpenComputer]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
+source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "Alibaba"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # France
@@ -15,4 +15,4 @@ tags:
 - [[SALA (Systèmes d'armes létales autonomes)]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

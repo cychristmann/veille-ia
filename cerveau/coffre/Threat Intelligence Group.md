@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-30-1.md"
+source_file: "veilles/veille-ia-us-2026-11-18-t5.md"
 type: "concept"
-community: "IBM"
+community: "Veille France 2026-11-24 : Marché et investissements IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Veille_France_2026-11-24__Marché_et_investissements_IA
 ---
 
 # Threat Intelligence Group
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [INFERRED]
 - [[exploit_agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24__Marché_et_investissements_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Olala
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OVHcloud]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

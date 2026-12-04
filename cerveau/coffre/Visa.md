@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "Goldman Sachs"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goldman_Sachs
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Visa
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goldman_Sachs
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

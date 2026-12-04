@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t5.md"
 type: "document"
-community: "Veille France 2026-11-24"
+community: "Netomi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/Netomi
 ---
 
 # Veille Chine 2026-11-12 : Contenus et médias IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Zhao Liying]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/document #graphify/EXTRACTED #community/Netomi

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-21"
+community: "Agents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Agents_IA
 ---
 
 # Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA
@@ -22,4 +22,4 @@ tags:
 - [[note.com]] - `cites` [EXTRACTED]
 - [[numerama.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Agents_IA

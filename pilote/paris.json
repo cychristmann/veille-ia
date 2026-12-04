@@ -1101,7 +1101,7 @@
    "id": "2026-12-01-1",
    "date": "2026-12-01",
    "echeance": "2026-12-04",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "NVIDIA",
    "sections": [
     "us"
@@ -1117,13 +1117,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 9,
+   "resolu_le": "2026-12-04"
   },
   {
    "id": "2026-12-01-2",
    "date": "2026-12-01",
    "echeance": "2026-12-04",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "ChatGPT",
    "sections": [
     "fr",
@@ -1142,13 +1144,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 15,
+   "resolu_le": "2026-12-04"
   },
   {
    "id": "2026-12-01-3",
    "date": "2026-12-01",
    "echeance": "2026-12-04",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Meta",
    "sections": [
     "fr",
@@ -1167,7 +1171,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 7,
+   "resolu_le": "2026-12-04"
   },
   {
    "id": "2026-12-02-1",
@@ -1309,6 +1315,75 @@
    "phrase_ia": "",
    "rejoue": false,
    "probabilite_ia": 0.65,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-04-1",
+   "date": "2026-12-04",
+   "echeance": "2026-12-07",
+   "statut": "en_cours",
+   "entite": "NVIDIA",
+   "sections": [
+    "us"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 10,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "NVIDIA : au plus 10 articles (États-Unis) sur les 3 prochains jours",
+   "raisonnement": "NVIDIA aux États‑Unis montre déjà une hausse récente (9 articles hier) qui devrait rester sous le plafond de 10, donc le pari \"au plus 10\" est favorable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-04-2",
+   "date": "2026-12-04",
+   "echeance": "2026-12-07",
+   "statut": "en_cours",
+   "entite": "ChatGPT",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 7,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "ChatGPT : au moins 7 articles (France) sur les 3 prochains jours",
+   "raisonnement": "ChatGPT en France a atteint 10 articles hier après un pic lié à la sortie d'une mise à jour majeure; la tendance devrait rester sous 8, rendant le pari \"au plus 8\" plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-04-3",
+   "date": "2026-12-04",
+   "echeance": "2026-12-07",
+   "statut": "en_cours",
+   "entite": "Codex",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Codex : au plus 8 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Codex globalement a déjà 6 articles aujourd'hui et le projet de version stable prévue la semaine prochaine devrait pousser le total à au moins 7, soutenant le pari \"au plus 8\".",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.74,
    "probabilite_stat": 0.68,
    "historique": "14/20",
    "methode": "melange"

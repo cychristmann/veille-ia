@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-3.md"
 type: "concept"
-community: "Riemann Hypothesis"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Shirudo
 ---
 
 # Nasdaq
@@ -15,4 +15,4 @@ tags:
 - [[Anthropic IPO]] - `references` [EXTRACTED]
 - [[IPO d'Anthropic]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

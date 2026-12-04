@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t4.md"
 type: "concept"
-community: "Cisco"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/ASML
 ---
 
 # Motivair
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Schneider Electric]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cisco
+#graphify/concept #graphify/EXTRACTED #community/ASML

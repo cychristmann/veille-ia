@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
-type: "concept"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
 community: "SpaceX"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -46,8 +46,9 @@ tags:
 - [[Veille France 2026-11-27  Finance et économie]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/code #graphify/EXTRACTED #community/SpaceX

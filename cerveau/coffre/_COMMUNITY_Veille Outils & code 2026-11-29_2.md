@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI can help moms. It can’t replace the village]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Asia’s stock markets dive as doubts swirl over AI boom]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Bond investors see junk-grade risk in Anthropic]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Crypto talent will return ‘when AI implodes,’ Arthur Hayes says]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[How Will AI Shake Up Your Growth Strategy]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Is an ‘A.I. Agent’ Coming for Our Sourdough Starter]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Opinion  America Hits the Brakes on AI]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Rural Nebraska’s AI boom comes with side of skepticism]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Students Say They Don’t Use AI in ‘Harmful’ Ways]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[The Morning Risk Report China’s AI Firms Are Hooked on Nvidia Chips]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[The downside of AI for investment analysis]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Veille États-Unis 2026-11-25  Autres articles]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Will We Learn to Trust AI Agents]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
+- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
+- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
+- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
+- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
+- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +26,12 @@ members: 13
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-29
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+
+## Top bridge nodes
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities

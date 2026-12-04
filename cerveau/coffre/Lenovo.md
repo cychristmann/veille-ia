@@ -11,7 +11,7 @@ tags:
 # Lenovo
 
 ## Connections
-- [[Feuilleton Lenovo affiche une forte croissance portée par les serveurs IA]] - `references` [EXTRACTED]
+- [[Reuters]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-24]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - `references` [EXTRACTED]

@@ -1,16 +1,18 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-27-t3.md"
+source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "concept"
-community: "Lumbra"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lumbra
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Cloudflare
 
 ## Connections
 - [[Cloudflare Search for Agents]] - `references` [EXTRACTED]
+- [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lumbra
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

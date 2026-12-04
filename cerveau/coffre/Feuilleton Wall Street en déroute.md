@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0018.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
 ---
 
 # Feuilleton: Wall Street en déroute
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA

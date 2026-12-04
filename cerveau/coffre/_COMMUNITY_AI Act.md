@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # AI Act
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
+- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Feuilleton  Microsoft impulsa standards ouverts de transparence pour agents IA]] - document - feuilletons/f-0039.md
+- [[Foro3D]] - concept - feuilletons/f-0039.md
+- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02  Économie, marché et compétitivité IA]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Quartz en Français_1]]
+- 1 edge to [[_COMMUNITY_ASML_2]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
 
 ## Top bridge nodes
-- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
-- [[Dan Ives]] - degree 2, connects to 1 community
-- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
-- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-03]] - degree 16, connects to 7 communities
+- [[Foro3D]] - degree 3, connects to 1 community

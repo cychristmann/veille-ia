@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Shirudo"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/Amazon
 ---
 
 # Amazon
@@ -16,6 +16,7 @@ tags:
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[Comité d'experts français]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
+- [[Ergo]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon acquiert la startup IA Decart]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon lève 13 milliards]] - `references` [EXTRACTED]
 - [[Feuilleton Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay]] - `references` [EXTRACTED]
@@ -36,5 +37,6 @@ tags:
 - [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shirudo
+#graphify/concept #graphify/EXTRACTED #community/Amazon

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Industrie et infrastructure"
+community: "Agence du médicament"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
+  - community/Agence_du_médicament
 ---
 
 # Situational Awareness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Citadel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament

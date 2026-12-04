@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-15-1.md"
+source_file: "veilles/veille-ia-cn-2026-11-24-t4.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Moore Threads
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA]] - `references` [INFERRED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

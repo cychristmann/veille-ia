@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-1.md"
 type: "concept"
-community: "Alibaba"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # SALA (Systèmes d'armes létales autonomes)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[France]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

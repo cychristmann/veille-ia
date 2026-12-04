@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Meta
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-14-t3.md
-- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[SCMP Tech]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
-- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
-- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
-- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[ChatGPT Ads]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Elasticsearch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Google AI Mode]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Java4Shell]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Linux]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
+- [[STEWARD]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Veille Outils & code 2026-11-24 (t6)]] - document - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - document - veilles/veille-ia-dev-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +24,13 @@ members: 13
 TABLE source_file, type FROM #community/Meta
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 2 edges to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+
+## Top bridge nodes
+- [[Shirudo]] - degree 10, connects to 4 communities
+- [[ChatGPT Ads]] - degree 2, connects to 1 community

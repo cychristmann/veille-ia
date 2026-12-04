@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t3.md"
 type: "document"
-community: "Huawei"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Google
 ---
 
 # Veille États-Unis 2026-11-15 : Matériel et robotique IA
@@ -15,4 +15,4 @@ tags:
 - [[Samsung]] - `references` [EXTRACTED]
 - [[WEIBUILD]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei
+#graphify/document #graphify/EXTRACTED #community/Google

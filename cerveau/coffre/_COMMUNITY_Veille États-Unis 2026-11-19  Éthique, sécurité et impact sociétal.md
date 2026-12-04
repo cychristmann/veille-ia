@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-19 : Éthique, sécurité et impact sociétal
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[ConnectWise]] - concept - dossiers/2026-11-16-1.md
+- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

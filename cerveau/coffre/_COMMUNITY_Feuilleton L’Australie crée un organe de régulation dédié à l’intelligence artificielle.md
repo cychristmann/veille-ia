@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI Safety]] - concept - dossiers/2026-11-25-3.md
+- [[BigGo Finance]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

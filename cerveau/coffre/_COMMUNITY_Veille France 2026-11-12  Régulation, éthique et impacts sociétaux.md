@@ -1,30 +1,26 @@
 ---
 type: community
-members: 17
+members: 13
 ---
 
 # Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux
 
-**Members:** 17 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
+- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
+- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
+- [[Lean 4]] - code - dossiers/2026-11-21-3.md
+- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[MIT]] - code - dossiers/2026-11-21-3.md
+- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
+- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod_1]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO]]
+- 4 edges to [[_COMMUNITY_Claude_1]]
+- 3 edges to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 7 communities
-- [[DGX Spark]] - degree 2, connects to 1 community
+- [[Levent Alpöge]] - degree 11, connects to 5 communities
+- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
+- [[Lean 4]] - degree 6, connects to 2 communities

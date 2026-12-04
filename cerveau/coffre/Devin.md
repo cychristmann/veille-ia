@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
-type: "code"
-community: "Devin"
+source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
+type: "concept"
+community: "Veille États-Unis 2026-12-04"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Devin
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Devin
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

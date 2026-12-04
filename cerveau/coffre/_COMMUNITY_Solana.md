@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

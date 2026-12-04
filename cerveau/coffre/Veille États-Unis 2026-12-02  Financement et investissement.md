@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t3.md"
 type: "document"
-community: "Shirudo"
+community: "Veille France 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/Veille_France_2026-12-02
 ---
 
 # Veille États-Unis 2026-12-02 : Financement et investissement
@@ -15,4 +15,4 @@ tags:
 - [[Discovery Loop]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shirudo
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02

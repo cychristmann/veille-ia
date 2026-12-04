@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Bay Security"
+community: "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
 ---
 
 # Astra 6.2
 
-#graphify/concept #graphify/EXTRACTED #community/Bay_Security
+#graphify/concept #graphify/EXTRACTED #community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models

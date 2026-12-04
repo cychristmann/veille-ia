@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "document"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/Qwen
 ---
 
 # Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Initiatives d'éducation et de recherche en IA]] - `references` [EXTRACTED]
 - [[Risques de bulle et volatilité du marché de l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Qwen

@@ -11,6 +11,7 @@ tags:
 # Claude Code
 
 ## Connections
+- [[AWS Aurora PostgreSQL]] - `conceptually_related_to` [INFERRED]
 - [[Agent Skills]] - `conceptually_related_to` [INFERRED]
 - [[Amap]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
@@ -34,9 +35,11 @@ tags:
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
+- [[Nemotron]] - `conceptually_related_to` [INFERRED]
 - [[Obsidian]] - `shares_data_with` [INFERRED]
 - [[Opus 5.6]] - `references` [EXTRACTED]
 - [[Preliminary Claude Code benchmark reports a bad bargain longer sessions, fewer GPU wins]] - `references` [EXTRACTED]
+- [[SEOpen]] - `references` [EXTRACTED]
 - [[T3 Code]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 - [[TestSprite 4.0]] - `conceptually_related_to` [EXTRACTED]
@@ -76,6 +79,8 @@ tags:
 - [[Veille Outils & code 2026-11-30  Sécurité et risques liés à l’IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
+- [[Vercel]] - `calls` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]

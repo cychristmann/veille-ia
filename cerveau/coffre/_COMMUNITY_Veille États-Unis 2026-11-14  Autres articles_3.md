@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Barracuda]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Veille Chine 2026-11-30  IA dans l'éducation et la formation]] - document - veilles/veille-ia-cn-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,24 +1,20 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # Veille Outils & code 2026-11-14
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Pollution]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Appel de Paris]] - code - veilles/veille-ia-fr-2026-11-09-t3.md
-- [[Arthur Mensch]] - concept - feuilletons/f-0022.md
-- [[Dario Amodei]] - concept - dossiers/2026-11-20-3.md
-- [[Google AI Overviews]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[IA militaires]] - concept - dossiers/2026-11-25-1.md
-- [[Nvidia Chips]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Sam Altman]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Stellar Blade AI Controversy]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - document - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[WeChat Short Drama Rules]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
+- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
+- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
+- [[France]] - concept - dossiers/2026-11-24-1.md
+- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
+- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
+- [[Sud global]] - concept - dossiers/2026-11-24-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_ASML_2]]
 
 ## Top bridge nodes
-- [[Dario Amodei]] - degree 5, connects to 3 communities
-- [[Sam Altman]] - degree 5, connects to 2 communities
-- [[Arthur Mensch]] - degree 3, connects to 2 communities
-- [[Appel de Paris]] - degree 4, connects to 1 community
-- [[IA militaires]] - degree 3, connects to 1 community
+- [[France]] - degree 3, connects to 1 community

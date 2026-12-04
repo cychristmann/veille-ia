@@ -25,8 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Doubao_1]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Doubao]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27_1]]
 
 ## Top bridge nodes

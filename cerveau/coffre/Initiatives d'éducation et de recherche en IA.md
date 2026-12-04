@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "Qwen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/Qwen
 ---
 
 # Initiatives d'éducation et de recherche en IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/concept #graphify/EXTRACTED #community/Qwen

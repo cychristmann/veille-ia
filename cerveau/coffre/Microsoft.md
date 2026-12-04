@@ -65,6 +65,7 @@ tags:
 - [[Veille États-Unis 2026-11-18 (T1)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Sécurité et confiance IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - `references` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 

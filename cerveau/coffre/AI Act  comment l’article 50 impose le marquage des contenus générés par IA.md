@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "Amazon"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/AI_Act
 ---
 
 # AI Act : comment l’article 50 impose le marquage des contenus générés par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Article 50]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/AI_Act

@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # IA dans l'enseignement supérieur
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI-Guided Drug Discovery]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Enamine]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[NamuICT]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Quartz en Français
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Quartz en Français]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[AI Transparency Initiative]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Charte municipale sur l'utilisation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Dinan (Municipality)]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Veille France 2026-11-21  Politique & gouvernance]] - document - veilles/veille-ia-fr-2026-11-21-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,8 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[Quartz en Français]] - degree 3, connects to 2 communities
+- [[AI Transparency Initiative]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-21  Politique & gouvernance]] - degree 3, connects to 1 community

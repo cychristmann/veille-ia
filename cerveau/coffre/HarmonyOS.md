@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t7.md"
 type: "concept"
-community: "Huawei"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Google
 ---
 
 # HarmonyOS
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Google

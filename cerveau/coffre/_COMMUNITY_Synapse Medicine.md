@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-12  Applications IA en santé et société]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t1.md"
 type: "concept"
-community: "CASRAI"
+community: "Veille Chine 2026-11-24 : Applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Veille_Chine_2026-11-24__Applications_sectorielles
 ---
 
 # Federal News Network
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CASRAI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Applications_sectorielles

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Allspring Global Investments]] - concept - dossiers/2026-11-20-2.md
-- [[Gary Tan]] - concept - dossiers/2026-11-20-2.md
+- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t4.md"
 type: "document"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "Central South University"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/Central_South_University
 ---
 
 # Veille France 2026-12-01 : Impact sociétal et culturel
@@ -14,4 +14,4 @@ tags:
 - [[Festival IA Pau]] - `references` [EXTRACTED]
 - [[Pangram]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Central_South_University

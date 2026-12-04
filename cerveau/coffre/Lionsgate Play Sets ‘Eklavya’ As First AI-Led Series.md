@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+community: "Veille États-Unis 2026-11-10 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/Veille_États-Unis_2026-11-10__Autres_articles
 ---
 
 # Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Autres_articles

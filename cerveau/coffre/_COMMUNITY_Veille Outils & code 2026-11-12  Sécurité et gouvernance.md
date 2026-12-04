@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
+- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
+- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
+- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 

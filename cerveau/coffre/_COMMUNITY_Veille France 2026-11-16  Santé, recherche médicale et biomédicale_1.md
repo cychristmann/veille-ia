@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Veille France 2026-11-16 : Santé, recherche médicale et biomédicale
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - code - dossiers/2026-11-21-3.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[MIT]] - code - dossiers/2026-11-21-3.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
+- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
+- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
+- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude_1]]
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-14  Société, éducation et culture_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
 
 ## Top bridge nodes
-- [[Levent Alpöge]] - degree 11, connects to 5 communities
-- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
-- [[Lean 4]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-10]] - degree 8, connects to 5 communities
+- [[Orange]] - degree 4, connects to 1 community
+- [[Nokia]] - degree 4, connects to 1 community
+- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
+- [[Neysa Networks]] - degree 2, connects to 1 community

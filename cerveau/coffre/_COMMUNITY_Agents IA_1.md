@@ -1,17 +1,26 @@
 ---
 type: community
-members: 4
+members: 13
 ---
 
 # Agents IA
 
-**Members:** 4 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Agents IA]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
-- [[Commonwealth Bank of Australia]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
-- [[Cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-18-t3.md
-- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - document - veilles/veille-ia-fr-2026-11-18-t2.md
+- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
+- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
+- [[Charles Guillemet]] - concept - dossiers/2026-11-28-2.md
+- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - document - dossiers/2026-11-28-2.md
+- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
+- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
+- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
+- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
+- [[hacked.com]] - concept - dossiers/2026-11-28-2.md
+- [[kucoin.com]] - concept - dossiers/2026-11-28-2.md
+- [[lemondeinformatique.fr]] - concept - dossiers/2026-11-28-2.md
+- [[note.com]] - concept - dossiers/2026-11-28-2.md
+- [[numerama.com]] - concept - dossiers/2026-11-28-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
 
 ## Top bridge nodes
-- [[Agents IA]] - degree 4, connects to 2 communities
-- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - degree 3, connects to 2 communities
-- [[Cybersécurité]] - degree 2, connects to 1 community
+- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 3 communities

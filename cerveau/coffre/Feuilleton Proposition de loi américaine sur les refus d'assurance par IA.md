@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "document"
-community: "Feuilleton: Proposition de loi américaine sur les refus d'assurance par IA"
+community: "Veille Chine 2026-11-18 : Recherche et modèles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Proposition_de_loi_américaine_sur_les_refus_dassurance_par_IA
+  - community/Veille_Chine_2026-11-18__Recherche_et_modèles
 ---
 
 # Feuilleton: Proposition de loi américaine sur les refus d'assurance par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislation on AI Insurance Refusals]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Proposition_de_loi_américaine_sur_les_refus_dassurance_par_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Recherche_et_modèles

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Orange"
+community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Orange
+  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
 ---
 
 # Neysa Networks
@@ -14,4 +14,4 @@ tags:
 - [[AMD]] - `references` [EXTRACTED]
 - [[Nokia]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Orange
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Trust3 AI
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[InvestAI]] - concept - dossiers/2026-11-19-3.md
+- [[Gouvernement Canadien]] - concept - veilles/veille-ia-fr-2026-12-02-t4.md
+- [[Veille France 2026-12-02  Régulation, éthique et sécurité de l'IA]] - document - veilles/veille-ia-fr-2026-12-02-t4.md
 
 ## Live Query (requires Dataview plugin)
 

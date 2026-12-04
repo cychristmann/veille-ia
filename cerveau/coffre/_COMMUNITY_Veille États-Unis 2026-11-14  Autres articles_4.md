@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-14  Autres articles]] - document - veilles/veille-ia-us-2026-11-14-t7.md
+- [[Top AI Tools to Learn in 2027, Ranked by Return on Your Time]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
 
 ## Live Query (requires Dataview plugin)
 

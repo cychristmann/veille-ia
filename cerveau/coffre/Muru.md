@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "Verda"
+community: "Blue J"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Verda
+  - community/Blue_J
 ---
 
 # Muru
 
-#graphify/concept #graphify/EXTRACTED #community/Verda
+#graphify/concept #graphify/EXTRACTED #community/Blue_J

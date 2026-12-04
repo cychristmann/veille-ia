@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "document"
-community: "Veille France 2026-11-30"
+community: "États-Unis"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30
+  - community/États-Unis
 ---
 
 # Veille France 2026-11-30
@@ -24,4 +24,4 @@ tags:
 - [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-30
+#graphify/document #graphify/EXTRACTED #community/États-Unis

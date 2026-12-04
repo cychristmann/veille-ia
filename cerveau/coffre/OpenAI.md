@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0019.md"
-type: "code"
-community: "Veille Outils & code 2026-11-22"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+type: "concept"
+community: "Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
 ---
 
 # OpenAI
@@ -43,6 +43,7 @@ tags:
 - [[Commerce Partner Playbook]] - `references` [EXTRACTED]
 - [[Control Room]] - `references` [EXTRACTED]
 - [[Cowboy Labs]] - `references` [EXTRACTED]
+- [[Cryptography]] - `conceptually_related_to` [INFERRED]
 - [[Cursor]] - `conceptually_related_to` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Dario Amodei]] - `references` [EXTRACTED]
@@ -74,10 +75,12 @@ tags:
 - [[Mubadala]] - `references` [EXTRACTED]
 - [[Navier-Stokes Problem]] - `references` [EXTRACTED]
 - [[Netomi]] - `references` [EXTRACTED]
+- [[NightFalcon]] - `conceptually_related_to` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenAI and Apple Lawsuit]] - `references` [EXTRACTED]
 - [[OpenAI vs Apple Legal Dispute]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
+- [[P-256]] - `references` [INFERRED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Radeon Linux Driver]] - `references` [EXTRACTED]
 - [[Rob Bonta (California Attorney General)]] - `references` [EXTRACTED]
@@ -115,6 +118,7 @@ tags:
 - [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-01  Recherche et innovation]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -123,12 +127,14 @@ tags:
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
+- [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA

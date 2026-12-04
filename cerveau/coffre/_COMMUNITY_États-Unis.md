@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # États-Unis
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Feuilleton f-0037]] - document - feuilletons/f-0037.md
-- [[Modèles IA Chinois]] - concept - feuilletons/f-0037.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[DeepSeek V4 Pro]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Artex]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
-- [[États-Unis]] - degree 5, connects to 1 community
+- [[Veille France 2026-11-30]] - degree 12, connects to 5 communities
+- [[IA agentique]] - degree 2, connects to 1 community
+- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

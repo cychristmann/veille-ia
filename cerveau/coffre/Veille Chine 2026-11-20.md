@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t7.md"
 type: "document"
-community: "Andrej Karpathy"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Jensen_Huang
 ---
 
 # Veille Chine 2026-11-20
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI Chip Redesign Breakthroughs]] - `references` [EXTRACTED]
 - [[SpaceX AI Chip Debt Financing Conflict]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

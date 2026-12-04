@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t3.md"
 type: "document"
-community: "MN Holdings"
+community: "Veille Chine 2026-11-23 : Matériel & puissance de calcul IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MN_Holdings
+  - community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA
 ---
 
 # Veille Chine 2026-11-16 : Applications sectorielles
@@ -14,4 +14,4 @@ tags:
 - [[AI麦可 (AI Maike)]] - `references` [EXTRACTED]
 - [[豆包工作 (Doubao Work)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MN_Holdings
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA

@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Veille France 2026-11-24 : Marché et investissements IA
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ASML Holding]] - concept - feuilletons/f-0044.md
-- [[Carmignac]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[Hewlett-Packard Enterprise]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[PulseLife]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[Sunway]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[Veille France 2026-11-24  Marché et investissements IA]] - document - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Threat Intelligence Group]] - concept - veilles/veille-ia-us-2026-11-18-t5.md
+- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 3 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Dario Amodei]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Marché et investissements IA]] - degree 6, connects to 2 communities
-- [[Hewlett-Packard Enterprise]] - degree 3, connects to 1 community
-- [[ASML Holding]] - degree 2, connects to 1 community
-- [[Sunway]] - degree 2, connects to 1 community
+- [[AI Cyberattack]] - degree 7, connects to 5 communities
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 3 communities
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - degree 5, connects to 1 community
+- [[Threat Intelligence Group]] - degree 2, connects to 1 community

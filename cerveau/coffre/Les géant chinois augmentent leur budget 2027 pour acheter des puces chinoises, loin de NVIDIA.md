@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "document"
-community: "Elon Musk"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t4.md"
 type: "document"
-community: "Qwen4-Max"
+community: "Veille Chine 2026-11-23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Veille_Chine_2026-11-23
 ---
 
 # Veille France 2026-11-28 : Santé et médecine
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[IA dans la santé]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23

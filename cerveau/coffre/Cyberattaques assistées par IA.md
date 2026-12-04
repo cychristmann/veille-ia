@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "concept"
-community: "IBM"
+community: "Artex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Artex
 ---
 
 # Cyberattaques assistées par IA
@@ -17,4 +17,4 @@ tags:
 - [[IBM]] - `references` [EXTRACTED]
 - [[Suisse]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/Artex

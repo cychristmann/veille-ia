@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0067.md"
+source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-27"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27
+  - community/Shirudo
 ---
 
 # Anthropic
@@ -22,7 +22,7 @@ tags:
 - [[Asia's largest AI data center]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
-- [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [INFERRED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Claude API]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
@@ -32,6 +32,7 @@ tags:
 - [[Claude Sheet]] - `references` [EXTRACTED]
 - [[Claude Ship]] - `references` [EXTRACTED]
 - [[Claude Whiteboards]] - `references` [EXTRACTED]
+- [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
 - [[Dario Amodei]] - `conceptually_related_to` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 - [[Donald Trump]] - `references` [EXTRACTED]
@@ -40,7 +41,6 @@ tags:
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[Fable 5.2 & Mythos 5.2]] - `references` [EXTRACTED]
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
-- [[Feuilleton  NSA pousse à une cryptographie post‑quantique face aux avancées IA]] - `references` [EXTRACTED]
 - [[Feuilleton  Protestations et tensions autour d'Anthropic après son IPO]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust, réduit de 70 % la consommation CPU]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic supprime Claude Dispatch]] - `references` [EXTRACTED]
@@ -63,6 +63,7 @@ tags:
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]
+- [[P-256]] - `references` [INFERRED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
@@ -135,6 +136,7 @@ tags:
 - [[Veille États-Unis 2026-12-01  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0026.md"
 type: "document"
-community: "Qwen4-Max"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Federal_Reserve
 ---
 
 # Feuilleton: Alibaba dévoile le modèle de base Qwen4-Max
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Qwen4-Max]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

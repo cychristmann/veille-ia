@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-2.md"
 type: "concept"
-community: "Elon Musk"
+community: "Grok"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Grok
 ---
 
 # AI Omnibus
@@ -15,4 +15,4 @@ tags:
 - [[Digital Services Act (DSA)]] - `references` [EXTRACTED]
 - [[Directive européenne de 2024 sur les violences faites aux femmes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Grok

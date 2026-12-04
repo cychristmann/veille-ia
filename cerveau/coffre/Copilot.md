@@ -1,16 +1,18 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
-community: "Jensen Huang"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Copilot
 ---
 
 # Copilot
 
 ## Connections
+- [[Azure DevOps]] - `references` [EXTRACTED]
+- [[Cypress]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
@@ -19,7 +21,10 @@ tags:
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
+- [[Model Context Protocol (MCP) Server]] - `references` [EXTRACTED]
 - [[Raspberry Pi 5]] - `references` [INFERRED]
+- [[Technical Marking]] - `conceptually_related_to` [INFERRED]
+- [[Trello]] - `references` [EXTRACTED]
 - [[VS Code]] - `references` [INFERRED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14  Gestion et gouvernance du code IA]] - `references` [EXTRACTED]
@@ -32,5 +37,6 @@ tags:
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
+- [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/Copilot

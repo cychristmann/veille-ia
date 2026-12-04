@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # SpaceX and Anthropic listings flip the US stock supply story
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Character.AI Chat Auction Opens Tuesday]] - document - veilles/veille-ia-us-2026-11-30-t4.md
-- [[SpaceX and Anthropic listings flip the US stock supply story]] - document - veilles/veille-ia-us-2026-11-30-t4.md
-- [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - document - veilles/veille-ia-us-2026-11-30-t4.md
+- [[Veille Chine 2026-11-29  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-29-t2.md
+- [[优必选 Walker S3 工业人形机器人]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
+- [[芯海科技 K7 系列车规 ASIL-D MCU]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
+- [[银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
-
-## Top bridge nodes
-- [[SpaceX and Anthropic listings flip the US stock supply story]] - degree 2, connects to 1 community

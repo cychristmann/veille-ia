@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Qwen
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[MaxText]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[OCRia-nano-1]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[AWS Lambda]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Canva]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[OpenCode]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Qwen]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Thinking Machines Lab]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Unsloth Desktop]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +23,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-30 (Part 3)]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Régulation et politique]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol (MCP)]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
-- [[LingSante-3.1-flash]] - degree 2, connects to 1 community
-- [[MaxText]] - degree 2, connects to 1 community
-- [[OCRia-nano-1]] - degree 2, connects to 1 community
-- [[llm.asm]] - degree 2, connects to 1 community
+- [[Qwen]] - degree 12, connects to 8 communities
+- [[OpenCode]] - degree 3, connects to 2 communities
+- [[Canva]] - degree 2, connects to 1 community

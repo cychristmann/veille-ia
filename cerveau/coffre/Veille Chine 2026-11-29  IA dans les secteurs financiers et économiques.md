@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-15 : Autres articles"
+community: "Veille Chine 2026-11-21 : Modèles, agents et logiciels IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-15__Autres_articles
+  - community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA
 ---
 
 # Veille Chine 2026-11-29 : IA dans les secteurs financiers et économiques
@@ -22,4 +22,4 @@ tags:
 - [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - `cites` [EXTRACTED]
 - [[美股AI风向变了：软件硬件？]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA

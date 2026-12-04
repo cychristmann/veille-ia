@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Feuilleton: Expériences d'IA désignant des civils comme cibles militaires"
+community: "Veille Chine 2026-11-25 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Expériences_dIA_désignant_des_civils_comme_cibles_militaires
+  - community/Veille_Chine_2026-11-25__Autres_articles
 ---
 
 # EnBW Energie Baden-Württemberg AG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE Cognigy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Expériences_dIA_désignant_des_civils_comme_cibles_militaires
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles

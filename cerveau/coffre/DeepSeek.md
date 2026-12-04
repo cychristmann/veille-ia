@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
+source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
 type: "concept"
 community: "DeepSeek"
 tags:
@@ -18,6 +18,7 @@ tags:
 - [[R1 Model]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-21  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Sécurité, cybersécurité et infrastructure IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-25]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Économie, Marchés et Investissements]] - `references` [EXTRACTED]

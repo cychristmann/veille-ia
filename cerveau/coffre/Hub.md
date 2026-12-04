@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-26-t4.md"
-type: "code"
-community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
+source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
+type: "concept"
+community: "Veille Outils & code 2026-11-26 (T4)"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+  - community/Veille_Outils__code_2026-11-26_T4
 ---
 
 # Hub
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26_T4

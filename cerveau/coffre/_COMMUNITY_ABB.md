@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[ABB]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
-- [[HiPerGuard 34,5 kV]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Intelleqt]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
-- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - document - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Business AM]] - document - feuilletons/f-0058.md
+- [[Clubic]] - document - feuilletons/f-0058.md
+- [[Courrier international]] - document - feuilletons/f-0058.md
+- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - document - feuilletons/f-0058.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - degree 2, connects to 1 community
+- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - degree 4, connects to 1 community

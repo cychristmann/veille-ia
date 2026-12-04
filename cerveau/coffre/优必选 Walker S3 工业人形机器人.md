@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t2.md"
 type: "concept"
-community: "AI Agents"
+community: "SpaceX and Anthropic listings flip the US stock supply story"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
 ---
 
 # 优必选 Walker S3 工业人形机器人
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-29  IA industrielle et robotique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agents
+#graphify/concept #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story

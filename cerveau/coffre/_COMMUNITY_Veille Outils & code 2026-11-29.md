@@ -33,14 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Qwen]]
-- 3 edges to [[_COMMUNITY_Claude Code_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-30 (Part 3)]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Live_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-28  Plateformes et services IA]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol (MCP)]]
 
 ## Top bridge nodes

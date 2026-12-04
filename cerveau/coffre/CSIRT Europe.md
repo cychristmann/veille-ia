@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "concept"
-community: "Amazon SageMaker HyperPod"
+community: "Veille Outils & code 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_SageMaker_HyperPod
+  - community/Veille_Outils__code_2026-11-20
 ---
 
 # CSIRT Europe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_SageMaker_HyperPod
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20

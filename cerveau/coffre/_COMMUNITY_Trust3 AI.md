@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Trust3 AI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Interdiction des applications et IA de deepfakes non consentis dans l'UE]] - document - feuilletons/f-0063.md
-- [[Régulation UE sur les deepfakes]] - concept - feuilletons/f-0063.md
+- [[LocalAI]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

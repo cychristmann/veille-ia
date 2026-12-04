@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Claude
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[CNBC]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
+- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Salesforce ChatGPTforce]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
-- 1 edge to [[_COMMUNITY_Dossier  IA générative  un nouveau vecteur de menaces nucléaires_1]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 1 community
-- [[Pony.ai]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
+- [[Varlock]] - degree 2, connects to 1 community

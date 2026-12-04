@@ -1,16 +1,17 @@
 ---
-source_file: "dossiers/2026-11-16-1.md"
+source_file: "veilles/veille-ia-dev-2026-12-04-t3.md"
 type: "concept"
-community: "Amazon"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # DeepSeek Flash
 
 ## Connections
 - [[Artex]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

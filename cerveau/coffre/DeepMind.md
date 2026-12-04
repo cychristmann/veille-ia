@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0010.md"
+source_file: "dossiers/2026-11-29-1.md"
 type: "concept"
-community: "DeepMind"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_France_2026-11-25
 ---
 
 # DeepMind
@@ -29,4 +29,4 @@ tags:
 - [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-25 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

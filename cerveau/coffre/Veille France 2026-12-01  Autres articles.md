@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t6.md"
 type: "document"
-community: "DERM"
+community: "Veille France 2026-12-01 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DERM
+  - community/Veille_France_2026-12-01__Autres_articles
 ---
 
 # Veille France 2026-12-01 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/DERM
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Autres_articles

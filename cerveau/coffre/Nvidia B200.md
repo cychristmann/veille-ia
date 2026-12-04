@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-16 : Sécurité, éthique et marché financier"
+community: "KT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-16__Sécurité_éthique_et_marché_financier
+  - community/KT
 ---
 
 # Nvidia B200
@@ -14,4 +14,4 @@ tags:
 - [[Gigabyte]] - `references` [EXTRACTED]
 - [[KT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16__Sécurité_éthique_et_marché_financier
+#graphify/concept #graphify/EXTRACTED #community/KT

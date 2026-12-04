@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
+source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
 type: "concept"
 community: "NVIDIA"
 tags:
@@ -11,9 +11,9 @@ tags:
 # NVIDIA
 
 ## Connections
+- [[AI Chips]] - `references` [EXTRACTED]
 - [[AI Market Volatility]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Overwatch Act]] - `references` [EXTRACTED]
-- [[Alibaba]] - `references` [EXTRACTED]
 - [[Amazon]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
@@ -41,7 +41,6 @@ tags:
 - [[Dossier Course à l'IA entre États‑Unis et Chine]] - `references` [EXTRACTED]
 - [[Dossier Scandale Nvidia]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `conceptually_related_to` [EXTRACTED]
-- [[Export Restrictions]] - `references` [EXTRACTED]
 - [[Feuilleton Les États-Unis désignent Nvidia parmi les champions nationaux de l’IA]] - `references` [EXTRACTED]
 - [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute]] - `references` [EXTRACTED]
@@ -73,6 +72,7 @@ tags:
 - [[MetaX]] - `references` [INFERRED]
 - [[Michael Burry]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
+- [[Mistral AI]] - `references` [EXTRACTED]
 - [[Model Risk Bench]] - `references` [EXTRACTED]
 - [[Model Risk Bench]] - `references` [EXTRACTED]
 - [[Moore Threads]] - `references` [INFERRED]
@@ -80,17 +80,15 @@ tags:
 - [[Nemotron]] - `references` [EXTRACTED]
 - [[Nokia]] - `references` [EXTRACTED]
 - [[Nokia]] - `shares_data_with` [EXTRACTED]
-- [[Nvidia AI Chip Scandal]] - `conceptually_related_to` [INFERRED]
 - [[Nvidia envisage d'acheter Hugging Face]] - `references` [EXTRACTED]
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
 - [[Patriot SI Factory]] - `references` [EXTRACTED]
 - [[Project Starmind]] - `references` [EXTRACTED]
 - [[Projet Kessel]] - `references` [EXTRACTED]
+- [[RTX Spark]] - `references` [EXTRACTED]
 - [[Restrictions américaines sur les puces IA]] - `references` [EXTRACTED]
 - [[Rubin]] - `references` [EXTRACTED]
-- [[SK Hynix]] - `references` [EXTRACTED]
 - [[SMIC]] - `conceptually_related_to` [INFERRED]
-- [[Samsung]] - `references` [EXTRACTED]
 - [[SpaceX]] - `conceptually_related_to` [INFERRED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
@@ -139,6 +137,7 @@ tags:
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09 (Sécurité)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Autres articles]] - `references` [EXTRACTED]
@@ -161,6 +160,7 @@ tags:
 - [[Veille États-Unis 2026-12-01  Sécurité et confiance IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Wall Street]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 

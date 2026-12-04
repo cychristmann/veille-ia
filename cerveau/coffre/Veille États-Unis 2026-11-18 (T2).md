@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t2.md"
 type: "document"
-community: "Goldman Sachs"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Goldman_Sachs
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Veille États-Unis 2026-11-18 (T2)
@@ -16,4 +16,4 @@ tags:
 - [[JPMorgan]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Goldman_Sachs
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

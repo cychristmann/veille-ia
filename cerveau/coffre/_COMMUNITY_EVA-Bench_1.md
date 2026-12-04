@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[EVA-Bench]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[FileMaker Pro]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

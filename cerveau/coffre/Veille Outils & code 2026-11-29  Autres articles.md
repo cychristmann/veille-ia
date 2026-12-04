@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t6.md"
 type: "document"
-community: "NSA"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Veille Outils & code 2026-11-29 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

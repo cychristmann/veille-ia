@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Veille Chine 2026-11-18 : Recherche et modèles
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - document - feuilletons/f-0064.md
+- [[US Legislation on AI Insurance Refusals]] - concept - feuilletons/f-0064.md
 
 ## Live Query (requires Dataview plugin)
 

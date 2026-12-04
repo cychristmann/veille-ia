@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Edelbyte]] - code - veilles/veille-ia-us-2026-11-11-t4.md
+- [[Crypto Briefing]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

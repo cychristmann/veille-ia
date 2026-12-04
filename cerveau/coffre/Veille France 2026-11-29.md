@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "document"
-community: "DeepSeek"
+community: "Veille États-Unis 2026-11-22 : Régulation, politique et éthique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
 ---
 
 # Veille France 2026-11-29
@@ -17,4 +17,4 @@ tags:
 - [[Universidad Federal de los Urales]] - `references` [EXTRACTED]
 - [[Yona Rouach]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique

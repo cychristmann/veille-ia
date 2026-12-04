@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t5.md"
 type: "concept"
-community: "Dossier : IA générative : un nouveau vecteur de menaces nucléaires"
+community: "Veille États-Unis 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+  - community/Veille_États-Unis_2026-11-18
 ---
 
 # EDPB
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CASRAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18

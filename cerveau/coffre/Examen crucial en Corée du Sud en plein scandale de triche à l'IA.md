@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "LlamaFactory"
+community: "Blue J"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LlamaFactory
+  - community/Blue_J
 ---
 
 # Examen crucial en Corée du Sud en plein scandale de triche à l'IA
 
-#graphify/document #graphify/EXTRACTED #community/LlamaFactory
+#graphify/document #graphify/EXTRACTED #community/Blue_J

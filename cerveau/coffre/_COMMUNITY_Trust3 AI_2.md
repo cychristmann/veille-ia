@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Trust3 AI
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Agent Effectiveness]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[DX]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
 
 ## Live Query (requires Dataview plugin)
 

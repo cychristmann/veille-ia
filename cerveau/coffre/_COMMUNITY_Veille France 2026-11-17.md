@@ -33,18 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
+- 2 edges to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_California Lawsuit]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
-- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-17]] - degree 23, connects to 8 communities
+- [[Veille France 2026-11-17]] - degree 23, connects to 7 communities
 - [[Mubadala]] - degree 3, connects to 2 communities
 - [[Olala mini]] - degree 2, connects to 1 community

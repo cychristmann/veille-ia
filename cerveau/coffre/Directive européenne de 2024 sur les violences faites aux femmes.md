@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-2.md"
 type: "concept"
-community: "Elon Musk"
+community: "Grok"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Grok
 ---
 
 # Directive européenne de 2024 sur les violences faites aux femmes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Omnibus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Grok

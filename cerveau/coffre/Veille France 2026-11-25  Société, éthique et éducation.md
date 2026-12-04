@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-11-20 : Impact sociétal et culturel"
+community: "Veille France 2026-11-25 : Société, éthique et éducation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+  - community/Veille_France_2026-11-25__Société_éthique_et_éducation
 ---
 
 # Veille France 2026-11-25 : Société, éthique et éducation
@@ -19,4 +19,4 @@ tags:
 - [[Impact IA sur l'information locale]] - `references` [EXTRACTED]
 - [[Protection des données personnelles avec IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25__Société_éthique_et_éducation

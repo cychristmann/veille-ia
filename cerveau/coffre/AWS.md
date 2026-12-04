@@ -19,5 +19,6 @@ tags:
 - [[Microsoft]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/AWS

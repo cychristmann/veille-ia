@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-03T04:54+01:00",
+  "genere_a": "2026-12-04T02:10+01:00",
   "periode": {
-    "du": "2026-11-27",
-    "au": "2026-12-03",
+    "du": "2026-11-28",
+    "au": "2026-12-04",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -12,109 +12,131 @@
     "fr",
     "us"
   ],
-  "synthese": "La semaine a été marquée par une accélération de la course à l'intelligence artificielle et de vifs débats autour de la régulation et de la sécurité des infrastructures. Aux États-Unis et en Chine, la pression monte sur la gestion des puces, des centres de données et sur les menaces potentielles de l'IA envers les systèmes de chiffrement. En Europe, huit grands groupes industriels et technologiques se sont unis pour tenter de rivaliser avec la domination sino-américaine. Parallèlement, les outils de développement et les agents de codage progressent à un rythme soutenu, transformant les pratiques des ingénieurs. Les questions financières et les levées de fonds colossales continuent également d'animer le secteur malgré des doutes sur certaines valorisations.",
+  "synthese": "Cette semaine a été marquée par une accélération majeure des questions de sécurité et de cryptographie, avec des alertes de la NSA concernant les menaces potentielles de l'IA sur le chiffrement. En Europe, l'entrée en vigueur de dispositions clés de l'AI Act s'est combinée à la formation d'une alliance de huit géants industriels pour tenter de rivaliser avec les États-Unis et la Chine. Sur le plan économique et financier, les investissements et les levées de fonds se poursuivent à un rythme soutenu, à l'instar de la valorisation record de la startup Cognition. Parallèlement, l'écosystème technique voit l'essor rapide des agents de codage et des assistants logiciels comme Claude Code. Enfin, les tensions géopolitiques et réglementaires se sont intensifiées, notamment autour des auditions de Jensen Huang au Congrès américain et des contrôles sur les puces.",
   "montants": [
     {
-      "nom": "Sécurité du chiffrement et alertes de la NSA",
-      "explication": "La NSA a publié une alerte d'urgence pour exiger des mises à jour cryptographiques immédiates face aux menaces des avancées de l'IA sur la sécurité. Ce sujet prend de l'ampleur avec des inquiétudes sur la vulnérabilité des infrastructures vitales et bancaires.",
+      "nom": "Alerte de la NSA sur la cryptographie",
+      "explication": "La NSA a lancé des alertes pressantes face aux avancées de l'IA susceptibles de menacer les systèmes de chiffrement actuels. Cette situation pousse les laboratoires et les autorités à exiger des mises à niveau vers la cryptographie post-quantique.",
       "regions": [
         "us",
-        "fr",
-        "cn"
-      ]
-    },
-    {
-      "nom": "Alliance industrielle européenne",
-      "explication": "Huit géants industriels et technologiques européens, dont Airbus, Siemens et Mistral, se sont alliés pour lancer des projets communs afin de gagner la course à l'IA. Cette initiative vise à réduire la dépendance de l'Europe face aux géants des États-Unis et de la Chine.",
-      "regions": [
+        "cn",
         "fr"
       ]
     },
     {
-      "nom": "Agents de codage et automatisation",
-      "explication": "Les outils de développement assisté et les agents logiciels comme Claude Code s'imposent massivement dans les flux de travail des développeurs. Leur capacité à générer de grandes quantités de code et à résoudre des problèmes complexes suscite autant l'enthousiasme que des questions de sécurité.",
+      "nom": "Alliance industrielle européenne",
+      "explication": "Huit grands groupes industriels européens se sont unis pour créer une équipe commune et accélérer le développement de l'IA sur le continent. Cette initiative vise à réduire la dépendance face aux géants sino-américains.",
+      "regions": [
+        "fr",
+        "cn",
+        "us"
+      ]
+    },
+    {
+      "nom": "Essor des agents de codage",
+      "explication": "Les outils de développement et les agents de programmation comme Claude Code connaissent une adoption massive et un important déploiement. Ils transforment les pratiques des développeurs en automatisant la correction et la gestion du code.",
       "regions": [
         "dev",
+        "us",
         "cn"
+      ]
+    },
+    {
+      "nom": "Auditions de Jensen Huang",
+      "explication": "Le PDG de Nvidia a fait l'objet d'auditions houleuses au Congrès américain concernant l'accès de la Chine aux puces d'intelligence artificielle. Ces discussions s'accompagnent de débats sur le marché gris et les contrôles à l'exportation.",
+      "regions": [
+        "us",
+        "cn",
+        "fr"
       ]
     }
   ],
-  "retombes": [],
+  "retombes": [
+    {
+      "nom": "Litiges d'Apple et OpenAI",
+      "explication": "Les accusations mutuelles de vol de secrets commerciaux et de pressions entre OpenAI et Apple étaient très présentes au début de la période. Ces tensions juridiques ont ensuite cédé la place à d'autres actualités macroéconomiques et de sécurité.",
+      "regions": [
+        "us",
+        "fr"
+      ]
+    }
+  ],
   "a_surveiller": [
-    "La mise en application des nouvelles mesures de l'AI Act concernant le marquage des contenus générés par IA dès le 2 décembre 2026.",
-    "L'évolution des levées de fonds et des difficultés de bouclage de tours de table financiers pour les acteurs majeurs comme OpenAI.",
-    "Les répercussions géopolitiques et réglementaires des contrôles stricts sur l'accès aux puces et infrastructures entre les États-Unis et la Chine."
+    "La mise en œuvre concrète des exigences de l'AI Act en Europe suite à l'entrée en vigueur de ses dispositions clés.",
+    "L'évolution des levées de fonds et des valorisations des géants de l'IA, notamment après les difficultés rencontrées par OpenAI.",
+    "Les suites données aux alertes de la NSA concernant la transition vers la cryptographie post-quantique.",
+    "L'impact des nouvelles alliances industrielles européennes sur la souveraineté technologique face aux modèles sino-américains."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 124,
-      "mentions_precedentes": 150
+      "mentions": 120,
+      "mentions_precedentes": 127
     },
     {
       "nom": "OpenAI",
-      "mentions": 56,
-      "mentions_precedentes": 46
-    },
-    {
-      "nom": "Google",
-      "mentions": 52,
-      "mentions_precedentes": 46
+      "mentions": 60,
+      "mentions_precedentes": 43
     },
     {
       "nom": "Nvidia",
-      "mentions": 45,
-      "mentions_precedentes": 49
+      "mentions": 59,
+      "mentions_precedentes": 47
+    },
+    {
+      "nom": "Google",
+      "mentions": 54,
+      "mentions_precedentes": 45
     },
     {
       "nom": "Amazon",
-      "mentions": 28,
-      "mentions_precedentes": 31
+      "mentions": 38,
+      "mentions_precedentes": 26
     },
     {
       "nom": "Microsoft",
-      "mentions": 21,
-      "mentions_precedentes": 27
+      "mentions": 24,
+      "mentions_precedentes": 20
     },
     {
       "nom": "Meta",
-      "mentions": 18,
-      "mentions_precedentes": 19
+      "mentions": 15,
+      "mentions_precedentes": 20
     },
     {
       "nom": "Apple",
-      "mentions": 11,
-      "mentions_precedentes": 18
-    },
-    {
-      "nom": "xAI",
-      "mentions": 8,
+      "mentions": 13,
       "mentions_precedentes": 12
     },
     {
-      "nom": "Mistral",
-      "mentions": 7,
-      "mentions_precedentes": 2
+      "nom": "xAI",
+      "mentions": 9,
+      "mentions_precedentes": 11
     },
     {
       "nom": "DeepSeek",
-      "mentions": 6,
+      "mentions": 8,
       "mentions_precedentes": 5
     },
     {
       "nom": "Alibaba",
-      "mentions": 6,
-      "mentions_precedentes": 14
+      "mentions": 8,
+      "mentions_precedentes": 9
     },
     {
-      "nom": "Union européenne",
-      "mentions": 4,
+      "nom": "Mistral",
+      "mentions": 6,
       "mentions_precedentes": 4
     },
     {
       "nom": "ByteDance",
-      "mentions": 3,
+      "mentions": 4,
       "mentions_precedentes": 5
+    },
+    {
+      "nom": "Union européenne",
+      "mentions": 4,
+      "mentions_precedentes": 3
     },
     {
       "nom": "Hugging Face",

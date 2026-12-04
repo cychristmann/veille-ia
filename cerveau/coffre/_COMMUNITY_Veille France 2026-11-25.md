@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Foundry]] - code - feuilletons/f-0012.md
-- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Torus]] - code - feuilletons/f-0012.md
-- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Cyberattaques dopées à l’IA]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA au Stade Brestois]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA autonome et cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA dans les élections espagnoles]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA et travail]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA norvégienne]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[International Energy Agency]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[ShellBench]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Tidal IA ban]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Veille France 2026-11-25]] - document - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Jensen Huang_1]]
-- 2 edges to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Salesforce]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 2 communities
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities
-- [[Grok Build]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-25]] - degree 14, connects to 5 communities

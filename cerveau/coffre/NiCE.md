@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "Edge0-145B"
+community: "S&P 500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge0-145B
+  - community/SP_500
 ---
 
 # NiCE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EnBW]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge0-145B
+#graphify/code #graphify/EXTRACTED #community/SP_500

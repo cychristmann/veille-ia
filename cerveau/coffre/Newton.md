@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "AWS AI productivity tools"
+community: "Microduck Obstacle Avoidance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AI_productivity_tools
+  - community/Microduck_Obstacle_Avoidance
 ---
 
 # Newton
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microduck Obstacle Avoidance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AI_productivity_tools
+#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "EVA-Bench"
+community: "Kong"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EVA-Bench
+  - community/Kong
 ---
 
 # Kong
 
-#graphify/concept #graphify/EXTRACTED #community/EVA-Bench
+#graphify/concept #graphify/EXTRACTED #community/Kong

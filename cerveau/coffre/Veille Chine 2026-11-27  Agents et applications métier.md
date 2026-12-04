@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-29 : IA appliquée à la santé, à l’éducation et aux services publics"
+community: "Veille Chine 2026-11-27 : Agents et applications métier"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics
+  - community/Veille_Chine_2026-11-27__Agents_et_applications_métier
 ---
 
 # Veille Chine 2026-11-27 : Agents et applications métier
@@ -17,4 +17,4 @@ tags:
 - [[猎聘招聘智能体Lily]] - `references` [EXTRACTED]
 - [[生成式人工智能零售业全景深化白皮书（2026）]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Agents_et_applications_métier

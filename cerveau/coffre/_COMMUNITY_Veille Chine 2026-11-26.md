@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille Chine 2026-11-26
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Hyundai Card]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
+- [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
+- [[SID-2]] - concept - feuilletons/f-0031.md
+- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
+- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Visa]] - code - feuilletons/f-0019.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +26,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  IA dans la culture et les médias]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-18]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
-- [[Uber]] - degree 2, connects to 1 community
+- [[JPMorgan]] - degree 8, connects to 5 communities
+- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 2 communities
+- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 1 community
+- [[Visa]] - degree 2, connects to 1 community
+- [[SID-2 Agentic Search Model]] - degree 2, connects to 1 community

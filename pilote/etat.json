@@ -9,25 +9,26 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-03 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-04 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
-    "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits"
+    "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+    "reprise_refusee": "2026-12-04"
    }
   },
   "cn": {
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-03 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-04 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-03 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-04 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -369,6 +370,15 @@
    "motif": "score actuel 71.2/100",
    "raison": "Augmenter la part des médias suivis en Chine permettra d'améliorer le taux très faible de liens directs en s'appuyant davantage sur des sources fiables.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-04",
+   "action": "decouvrir",
+   "section": "toutes",
+   "source": "nouveaux médias",
+   "motif": "dernière recherche il y a 7 jours",
+   "raison": "Découvrir de nouveaux médias permet de diversifier les sources, surtout pour la Chine où les liens directs sont très faibles.",
+   "resultat": "mis à l'essai : PPC Land (États-Unis), NeoTeo (France)"
   }
  ],
  "essais": {
@@ -404,6 +414,18 @@
     "raison": "43 articles IA sur 50 (86 %) ; très fort taux de publication IA, source anglophone reconnue.",
     "depuis_origine": "2026-11-27",
     "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
+   },
+   "PPC Land": {
+    "depuis": "2026-12-04",
+    "domaine": "ppc.land",
+    "raison": "24 articles IA sur 79 (≈30 %) avec un focus clair sur l'IA appliquée au marketing/tech, source fiable."
+   }
+  },
+  "fr": {
+   "NeoTeo": {
+    "depuis": "2026-12-04",
+    "domaine": "neoteo.com",
+    "raison": "12 articles IA sur 50 (24 %) avec des titres clairement centrés IA, média francophone sérieux et spécialisé."
    }
   }
  },
@@ -439,9 +461,13 @@
   {
    "date": "2026-12-03",
    "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
+  },
+  {
+   "date": "2026-12-04",
+   "texte": "Augmenter rapidement le nombre de nouveaux médias découverts dans une section où les liens directs sont très faibles améliore le taux de références directes dès les premières nuits."
   }
  ],
- "derniere_decouverte": "2026-11-27",
+ "derniere_decouverte": "2026-12-04",
  "reglages": {
   "cn": {
    "part_google": 1.0,

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
+source_file: "veilles/veille-ia-fr-2026-12-03-t4.md"
 type: "document"
-community: "Veille France 2026-12-03"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-03
+  - community/AI_Act
 ---
 
 # Veille France 2026-12-03
@@ -28,4 +28,4 @@ tags:
 - [[Zonebourse]] - `cites` [EXTRACTED]
 - [[tmgm.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-03
+#graphify/document #graphify/EXTRACTED #community/AI_Act

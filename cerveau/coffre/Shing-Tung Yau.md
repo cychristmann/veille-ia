@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-27 : Sécurité et cybermenaces"
+community: "SID AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
+  - community/SID_AI
 ---
 
 # Shing-Tung Yau
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
+#graphify/concept #graphify/EXTRACTED #community/SID_AI

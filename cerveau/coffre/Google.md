@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
+source_file: "veilles/veille-ia-us-2026-11-27-t3.md"
 type: "concept"
 community: "Google"
 tags:
@@ -45,7 +45,6 @@ tags:
 - [[TPU 8i Max]] - `references` [EXTRACTED]
 - [[TPU 8tx]] - `references` [EXTRACTED]
 - [[Threat Intelligence Group]] - `references` [INFERRED]
-- [[US Congress]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]

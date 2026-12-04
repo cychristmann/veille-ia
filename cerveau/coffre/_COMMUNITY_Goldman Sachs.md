@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Goldman Sachs]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - document - veilles/veille-ia-cn-2026-11-10-t4.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Visa]] - code - feuilletons/f-0019.md
+- [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
+- [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
+- [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +26,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]]
+- 1 edge to [[_COMMUNITY_Q.ANT]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
 
 ## Top bridge nodes
-- [[Goldman Sachs]] - degree 6, connects to 3 communities
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 2 communities
-- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 1 community
-- [[Visa]] - degree 2, connects to 1 community
-- [[Claude Opus 4.8]] - degree 2, connects to 1 community
+- [[CoreWeave]] - degree 10, connects to 6 communities
+- [[Veille Chine 2026-11-11  Marchés et investissements]] - degree 6, connects to 1 community
+- [[Sandisk]] - degree 2, connects to 1 community

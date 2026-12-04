@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # SID AI
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Feuilleton  SID AI lance le modèle de recherche agentique SID‑2]] - document - feuilletons/f-0031.md
-- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[SID-2]] - concept - feuilletons/f-0031.md
-- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
+- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,13 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/SID_AI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Infrastructure et matériel]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 3 communities
-- [[SID-2 Agentic Search Model]] - degree 2, connects to 1 community
