@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Agents et applications métier"
+community: "Veille Chine 2026-11-23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Agents_et_applications_métier
+  - community/Veille_Chine_2026-11-23
 ---
 
 # 猎聘招聘智能体Lily
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-27  Agents et applications métier]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Agents_et_applications_métier
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23

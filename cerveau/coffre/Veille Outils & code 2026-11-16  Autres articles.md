@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t6.md"
 type: "document"
-community: "Nscale"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nscale
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Veille Outils & code 2026-11-16 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Oku Dating Platform]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nscale
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

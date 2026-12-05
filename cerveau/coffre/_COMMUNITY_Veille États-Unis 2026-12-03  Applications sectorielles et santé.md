@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[ERIS2]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Novo Nordisk Autonomous AI Lab]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Veille États-Unis 2026-12-03  Applications sectorielles et santé]] - document - veilles/veille-ia-us-2026-12-03-t4.md
+- [[AI Regulation]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Character.ai]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "États-Unis"
+community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/États-Unis
+  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
 ---
 
 # Concordia AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepSeek V4 Pro]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/États-Unis
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux

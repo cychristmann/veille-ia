@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t5.md"
 type: "document"
-community: "Veille France 2026-11-29 : Société, éducation et sensibilisation"
+community: "Taotian Group"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
+  - community/Taotian_Group
 ---
 
 # Veille Chine 2026-11-27 : Éducation, recherche et société
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Taotian Group]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
+#graphify/document #graphify/EXTRACTED #community/Taotian_Group

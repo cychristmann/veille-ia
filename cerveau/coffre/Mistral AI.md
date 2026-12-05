@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Mistral AI"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Comité_dexperts_français
 ---
 
 # Mistral AI
@@ -28,4 +28,4 @@ tags:
 - [[Veille France 2026-11-21  Politique & gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

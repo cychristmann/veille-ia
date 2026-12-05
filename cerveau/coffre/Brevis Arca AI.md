@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "concept"
-community: "HPE"
+community: "Veille Chine 2026-11-24 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HPE
+  - community/Veille_Chine_2026-11-24__Autres_articles
 ---
 
 # Brevis Arca AI
 
-#graphify/concept #graphify/EXTRACTED #community/HPE
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Autres_articles

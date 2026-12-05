@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
+community: "Bay Security"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
+  - community/Bay_Security
 ---
 
 # Arm
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
+#graphify/concept #graphify/EXTRACTED #community/Bay_Security

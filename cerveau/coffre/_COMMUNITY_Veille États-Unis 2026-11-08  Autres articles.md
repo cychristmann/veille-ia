@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +20,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-08__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

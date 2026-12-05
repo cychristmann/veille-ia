@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-11-12  Contenus et médias IA]] - document - veilles/veille-ia-cn-2026-11-12-t5.md
-- [[Zhao Liying]] - concept - veilles/veille-ia-cn-2026-11-12-t5.md
+- [[CVE-2025-3248]] - concept - dossiers/2026-11-21-1.md
+- [[JadePuffer]] - concept - dossiers/2026-11-21-1.md
 
 ## Live Query (requires Dataview plugin)
 

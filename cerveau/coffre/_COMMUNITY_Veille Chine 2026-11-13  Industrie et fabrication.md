@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Veille Chine 2026-11-13 : Industrie et fabrication
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[TikTok]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_China_1]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community
-- [[TikTok]] - degree 2, connects to 1 community
+- [[KAIST]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

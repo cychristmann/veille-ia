@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Recherche et modèles"
+community: "Agent Client Protocol (ACP)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Recherche_et_modèles
+  - community/Agent_Client_Protocol_ACP
 ---
 
 # US Legislation on AI Insurance Refusals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Recherche_et_modèles
+#graphify/concept #graphify/EXTRACTED #community/Agent_Client_Protocol_ACP

@@ -13,7 +13,7 @@ members: 14
 - [[Black Myth Wukong]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
 - [[Peking University]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[Zhang Chaoyang]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[“一带一路”能源合作伙伴关系]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
@@ -31,9 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Claude_2]]
 - 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes

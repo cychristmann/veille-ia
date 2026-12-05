@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux"
+community: "Riemann Hypothesis"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+  - community/Riemann_Hypothesis
 ---
 
 # Lean 4
@@ -18,4 +18,4 @@ tags:
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
+#graphify/code #graphify/EXTRACTED #community/Riemann_Hypothesis

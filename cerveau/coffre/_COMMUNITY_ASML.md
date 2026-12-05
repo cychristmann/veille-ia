@@ -30,16 +30,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Siemens]]
-- 2 edges to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 2 edges to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-16]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
 
 ## Top bridge nodes
 - [[ASML]] - degree 14, connects to 7 communities

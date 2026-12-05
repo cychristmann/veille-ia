@@ -9,7 +9,7 @@ members: 7
 
 ## Members
 - [[Jacek Rozenek]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Notion]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Notion]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
 - [[Notion AI]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
 - [[ORONI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
 - [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - document - veilles/veille-ia-fr-2026-11-10-t4.md
@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
 - 1 edge to [[_COMMUNITY_Cursor]]
 

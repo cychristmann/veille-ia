@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Lenovo
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
-- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
-- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
-- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
-- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
-- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[ONU]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  IA dans la culture et les médias]]
 
 ## Top bridge nodes
-- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community
+- [[ONU]] - degree 3, connects to 2 communities

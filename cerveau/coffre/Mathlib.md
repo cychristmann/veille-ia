@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Veille France 2026-11-30 : Usages sociétaux et éthiques"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+  - community/Google
 ---
 
 # Mathlib
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+#graphify/concept #graphify/EXTRACTED #community/Google

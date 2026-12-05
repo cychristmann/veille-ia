@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Amazon SageMaker HyperPod
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Palo Alto Networks]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Semgrep]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - document - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - degree 5, connects to 3 communities
+- [[Amazon SageMaker HyperPod]] - degree 3, connects to 1 community

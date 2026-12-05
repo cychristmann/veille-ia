@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-14-t3.md"
+source_file: "veilles/veille-ia-cn-2026-11-15-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-11 : Marchés et investissements"
+community: "Quartz en Français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
+  - community/Quartz_en_Français
 ---
 
 # AI Short Dramas
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements
+#graphify/concept #graphify/EXTRACTED #community/Quartz_en_Français

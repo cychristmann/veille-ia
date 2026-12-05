@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "document"
-community: "AI Automation"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Automation
+  - community/Qwen
 ---
 
 # Veille Outils & code 2026-12-03 : Modèles et performances des LLM
@@ -15,4 +15,4 @@ tags:
 - [[StepFun Step 5]] - `references` [EXTRACTED]
 - [[Ultralytics VLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Automation
+#graphify/document #graphify/EXTRACTED #community/Qwen

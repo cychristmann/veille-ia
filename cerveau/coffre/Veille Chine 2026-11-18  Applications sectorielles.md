@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t3.md"
 type: "document"
-community: "Google"
+community: "Huawei"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google
+  - community/Huawei
 ---
 
 # Veille Chine 2026-11-18 : Applications sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[Robo.ai]] - `references` [EXTRACTED]
 - [[中能拾贝]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google
+#graphify/document #graphify/EXTRACTED #community/Huawei

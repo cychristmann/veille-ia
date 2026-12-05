@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Meta
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ChatGPT Ads]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Elasticsearch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Google AI Mode]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Java4Shell]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Linux]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
-- [[STEWARD]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Veille Outils & code 2026-11-24 (t6)]] - document - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - document - veilles/veille-ia-dev-2026-11-25-t3.md
+- [[AI Pollution]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Appel de Paris]] - code - veilles/veille-ia-fr-2026-11-09-t3.md
+- [[Arthur Mensch]] - concept - feuilletons/f-0022.md
+- [[Dario Amodei]] - concept - dossiers/2026-11-20-3.md
+- [[Google AI Overviews]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[IA militaires]] - concept - dossiers/2026-11-25-1.md
+- [[Nvidia Chips]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Sam Altman]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Stellar Blade AI Controversy]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Sénat australien]] - concept - dossiers/2026-12-05-1.md
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - document - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[WeChat Short Drama Rules]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 2 edges to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Meta_2]]
 
 ## Top bridge nodes
-- [[Shirudo]] - degree 10, connects to 4 communities
-- [[ChatGPT Ads]] - degree 2, connects to 1 community
+- [[Dario Amodei]] - degree 6, connects to 3 communities
+- [[Sam Altman]] - degree 6, connects to 2 communities
+- [[Arthur Mensch]] - degree 3, connects to 2 communities
+- [[Appel de Paris]] - degree 4, connects to 1 community
+- [[IA militaires]] - degree 3, connects to 1 community

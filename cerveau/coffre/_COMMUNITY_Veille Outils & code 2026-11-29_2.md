@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
-- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
-- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
-- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
-- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
-- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
-- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
-- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
-- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
-- [[Saxo]] - concept - dossiers/2026-11-26-2.md
-- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
+- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities
+- [[Veille France 2026-11-23]] - degree 13, connects to 1 community

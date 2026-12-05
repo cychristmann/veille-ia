@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "ASE Technology"
+community: "Veille France 2026-11-29 : Société, éducation et sensibilisation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASE_Technology
+  - community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
 ---
 
 # Policy Responses
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Automation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASE_Technology
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation

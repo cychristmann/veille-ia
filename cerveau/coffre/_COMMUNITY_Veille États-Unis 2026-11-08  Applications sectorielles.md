@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Veille États-Unis 2026-11-08 : Applications sectorielles
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Bioengineer.org]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
+- [[Elvis Presley Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Eminem Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Engadget]] - concept - feuilletons/f-0002.md
+- [[Feuilleton  Suno AI poursuivi de nouveau pour violation de droits d’auteur]] - document - feuilletons/f-0002.md
+- [[Jalopnik]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
+- [[Oncodaily]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
+- [[Suno AI]] - concept - feuilletons/f-0002.md
+- [[Veille États-Unis 2026-11-08  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community
+- [[Engadget]] - degree 3, connects to 1 community
+- [[Bioengineer.org]] - degree 2, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

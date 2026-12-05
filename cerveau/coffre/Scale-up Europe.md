@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Mistral AI"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Comité_dexperts_français
 ---
 
 # Scale-up Europe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

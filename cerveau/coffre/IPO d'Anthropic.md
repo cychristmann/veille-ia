@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0003.md"
 type: "concept"
-community: "Shirudo"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/ICAID
 ---
 
 # IPO d'Anthropic
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Nasdaq]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shirudo
+#graphify/concept #graphify/EXTRACTED #community/ICAID

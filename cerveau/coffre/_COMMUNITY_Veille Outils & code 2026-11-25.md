@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Veille Outils & code 2026-11-25
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Laminar]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Veille Outils & code 2026-11-25]] - document - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Franklin Templeton]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[JPMorgan Chase]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[United Airlines]] - concept - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - document - veilles/veille-ia-us-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-25]] - degree 4, connects to 2 communities
-- [[Laminar]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - degree 5, connects to 2 communities
+- [[United Airlines]] - degree 3, connects to 1 community

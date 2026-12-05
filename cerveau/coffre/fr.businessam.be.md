@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
 ---
 
 # fr.businessam.be
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière

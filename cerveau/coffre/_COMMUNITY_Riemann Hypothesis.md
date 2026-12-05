@@ -1,34 +1,26 @@
 ---
 type: community
-members: 21
+members: 13
 ---
 
 # Riemann Hypothesis
 
-**Members:** 21 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AEX360]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
-- [[AI4.5 Chip]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Feuilleton  Xpeng ouvre l’écosystème IA physique]] - document - feuilletons/f-0049.md
-- [[Physical AI]] - concept - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[Physical AI Ecosystem]] - concept - feuilletons/f-0049.md
-- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Tesla]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
-- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Turing Architecture]] - concept - feuilletons/f-0049.md
-- [[VLA]] - concept - feuilletons/f-0049.md
-- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Veille Chine 2026-11-27  IA industrielle et automobile]] - document - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Xpeng]] - concept - feuilletons/f-0049.md
-- [[何小鹏]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[泽景股份]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[移远通信 (Quectel)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[腾讯云 (Tencent Cloud)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
+- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
+- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
+- [[Lean 4]] - code - dossiers/2026-11-21-3.md
+- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[MIT]] - code - dossiers/2026-11-21-3.md
+- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
+- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
+- 4 edges to [[_COMMUNITY_Claude_2]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Siemens_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
 
 ## Top bridge nodes
-- [[Tesla]] - degree 3, connects to 1 community
+- [[Levent Alpöge]] - degree 11, connects to 5 communities
+- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
+- [[Lean 4]] - degree 6, connects to 2 communities

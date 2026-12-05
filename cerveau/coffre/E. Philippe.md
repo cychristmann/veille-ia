@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Veille France 2026-11-09 : Applications sociétales et culturelles de l’IA"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
+  - community/Microsoft
 ---
 
 # E. Philippe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BFM]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

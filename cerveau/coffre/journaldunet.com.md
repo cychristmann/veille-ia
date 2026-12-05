@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # journaldunet.com
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Fracture IA entre l’Occident et la Chine]] - `cites` [EXTRACTED]
 - [[Dossier L’impact de l’automatisation par l’IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

@@ -11,8 +11,8 @@ tags:
 # Veille Outils & code 2026-11-29
 
 ## Connections
+- [[AI Gateway]] - `references` [EXTRACTED]
 - [[AWS Nitro Sandboxes]] - `references` [EXTRACTED]
-- [[Azure AI Gateway]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Desktop]] - `references` [EXTRACTED]
 - [[Claude Ship]] - `references` [EXTRACTED]

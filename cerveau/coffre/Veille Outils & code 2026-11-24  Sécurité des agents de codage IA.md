@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t2.md"
 type: "document"
-community: "ChatGPT"
+community: "Gemini 4 Live"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Gemini_4_Live
 ---
 
 # Veille Outils & code 2026-11-24 : Sécurité des agents de codage IA
@@ -15,4 +15,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Gemini_4_Live

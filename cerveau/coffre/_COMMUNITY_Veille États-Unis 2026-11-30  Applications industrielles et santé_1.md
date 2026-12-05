@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Keyrus]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Medical AI Model]] - concept - feuilletons/f-0057.md
 
 ## Live Query (requires Dataview plugin)
 

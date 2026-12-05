@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t2.md"
 type: "document"
-community: "Claude"
+community: "Veille France 2026-11-21 : Applications industrielles & produits"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_France_2026-11-21__Applications_industrielles__produits
 ---
 
 # Veille France 2026-12-03 : Régulation et législation
@@ -15,4 +15,4 @@ tags:
 - [[Interdiction UE des deepfakes sexuels]] - `references` [EXTRACTED]
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits

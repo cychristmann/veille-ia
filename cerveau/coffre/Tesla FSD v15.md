@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-11 : Marchés et investissements"
+community: "Quartz en Français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
+  - community/Quartz_en_Français
 ---
 
 # Tesla FSD v15
@@ -15,4 +15,4 @@ tags:
 - [[Tesla Reality View]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements
+#graphify/concept #graphify/EXTRACTED #community/Quartz_en_Français

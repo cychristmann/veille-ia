@@ -31,12 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
 - 2 edges to [[_COMMUNITY_ASML]]
-- 2 edges to [[_COMMUNITY_Mistral AI]]
+- 2 edges to [[_COMMUNITY_Comité d'experts français]]
 - 2 edges to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude_2]]
 
 ## Top bridge nodes
 - [[Siemens]] - degree 8, connects to 2 communities

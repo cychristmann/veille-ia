@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille Outils & code 2026-11-21 : Autres articles
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Lunit]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[M42]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Veille Chine 2026-11-25  Autres articles]] - document - veilles/veille-ia-cn-2026-11-25-t8.md
 
 ## Live Query (requires Dataview plugin)
 

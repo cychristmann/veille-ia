@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-20-3.md"
+source_file: "feuilletons/f-0003.md"
 type: "concept"
-community: "Shirudo"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/ICAID
 ---
 
 # Nasdaq
@@ -14,5 +14,7 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Anthropic IPO]] - `references` [EXTRACTED]
 - [[IPO d'Anthropic]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shirudo
+#graphify/concept #graphify/EXTRACTED #community/ICAID

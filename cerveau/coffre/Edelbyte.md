@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "Edelbyte"
+community: "UK ICO"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/UK_ICO
 ---
 
 # Edelbyte
 
-#graphify/code #graphify/EXTRACTED #community/Edelbyte
+#graphify/code #graphify/EXTRACTED #community/UK_ICO

@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
-- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[MiniMax]] - concept - veilles/veille-ia-us-2026-11-26-t4.md
-- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Samsara]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
-- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
+- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
+- [[Data Centers]] - concept - feuilletons/f-0024.md
+- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
+- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
+- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
+- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
+- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
+- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
+- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
+- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
+- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,19 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Artex]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26]] - degree 13, connects to 5 communities
-- [[ANSM]] - degree 6, connects to 3 communities
-- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community
-- [[MiniMax]] - degree 2, connects to 1 community
+- [[Data Centers]] - degree 5, connects to 1 community

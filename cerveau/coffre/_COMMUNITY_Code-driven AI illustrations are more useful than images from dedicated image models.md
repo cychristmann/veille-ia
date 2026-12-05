@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Code-driven AI illustrations are more useful than images from dedicated image models
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Beijing University of Posts and Telecommunications]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

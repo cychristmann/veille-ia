@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Chine 2026-11-12 : Anthropic et concurrence
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
-- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
-- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
-- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
-- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
+- [[2026 Damo Award]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[5th AI & Future Media Innovation Competition]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[AI + Natural Resources]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[No. 1 Department Store]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Southern Finance Forum]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Veille Chine 2026-12-05  IA dans les médias]] - document - veilles/veille-ia-cn-2026-12-05-t5.md
 
 ## Live Query (requires Dataview plugin)
 

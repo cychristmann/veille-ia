@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Trust3 AI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Craig Federighi]] - concept - dossiers/2026-11-20-1.md
-- [[John Ternus]] - concept - dossiers/2026-11-20-1.md
+- [[Sysdig]] - concept - dossiers/2026-11-21-1.md
 
 ## Live Query (requires Dataview plugin)
 

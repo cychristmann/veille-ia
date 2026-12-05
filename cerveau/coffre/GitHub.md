@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-24-t1.md"
+source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-20"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-20
+  - community/Veille_France_2026-12-05
 ---
 
 # GitHub
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Claude Ship]] - `references` [EXTRACTED]
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

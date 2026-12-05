@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0053.md"
-type: "code"
-community: "Shirudo"
+source_file: "veilles/veille-ia-fr-2026-12-01-t3.md"
+type: "concept"
+community: "ICAID"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/ICAID
 ---
 
 # Claude Dispatch
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Shirudo
+#graphify/concept #graphify/EXTRACTED #community/ICAID

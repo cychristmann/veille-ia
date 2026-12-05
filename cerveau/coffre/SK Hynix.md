@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
+source_file: "veilles/veille-ia-us-2026-11-26-t5.md"
 type: "concept"
-community: "Google"
+community: "Huawei"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Huawei
 ---
 
 # SK Hynix
@@ -17,4 +17,4 @@ tags:
 - [[SoftBank]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Huawei

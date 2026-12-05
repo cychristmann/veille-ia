@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "concept"
-community: "Agents IA"
+community: "Veille France 2026-11-13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agents_IA
+  - community/Veille_France_2026-11-13
 ---
 
 # Charles Guillemet
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agents_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-13

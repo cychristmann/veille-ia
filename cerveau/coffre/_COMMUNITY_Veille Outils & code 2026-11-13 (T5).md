@@ -24,8 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Codex]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Cursor]]
 - 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 
 ## Top bridge nodes

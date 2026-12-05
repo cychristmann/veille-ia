@@ -1,36 +1,24 @@
 ---
 type: community
-members: 23
+members: 11
 ---
 
 # Veille Outils & code 2026-11-14
 
-**Members:** 23 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Amazon Bedrock]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Amazon Bedrock Trusted Access API]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Attentive Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
-- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Enterprise Data Controls]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Enterprise Frontier Safeguards]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[NVIDIA NeMo Switchyard]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[OpenBot 1.0]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
-- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Snowflake Marketplace]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Strands Decider v2]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Veille Outils & code 2026-11-13]] - document - veilles/veille-ia-dev-2026-11-13-t1.md
-- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Veille Outils & code 2026-11-24 (T3)]] - document - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[os.neu]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
+- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
+- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
+- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,26 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 2 edges to [[_COMMUNITY_NVIDIA_1]]
+- 2 edges to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 4 communities
-- [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
-- [[Amazon Bedrock]] - degree 8, connects to 2 communities
-- [[DaisyRose-27B]] - degree 3, connects to 2 communities
-- [[Foundry IQ]] - degree 3, connects to 2 communities
+- [[Dell]] - degree 12, connects to 7 communities
+- [[Nvidia HGX B300]] - degree 2, connects to 1 community

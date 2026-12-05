@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # China
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CISA Warning on Agentic Offensive Frameworks]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[EU AI Act Nudification Ban]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Microsoft CyberStrikeAI ISP Breach]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[NSA Post-Quantum Cryptography Advisory]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Patients Before Algorithms Act]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Veille États-Unis 2026-12-02  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-02-t1.md
+- [[China]] - concept - dossiers/2026-11-28-3.md
+- [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - document - feuilletons/f-0048.md
+- [[Orbital AI Infrastructure]] - concept - dossiers/2026-11-13-3.md
+- [[United States]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
+- [[World AI Cooperation Organization (WAICO)]] - concept - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,15 @@ members: 6
 TABLE source_file, type FROM #community/China
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+
+## Top bridge nodes
+- [[China]] - degree 8, connects to 4 communities
+- [[Orbital AI Infrastructure]] - degree 3, connects to 2 communities

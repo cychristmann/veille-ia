@@ -31,12 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_China_1]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
-- 1 edge to [[_COMMUNITY_Lenovo_2]]
-- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_Veille IA Dev 2026-11-20 T3]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-01]] - degree 19, connects to 6 communities

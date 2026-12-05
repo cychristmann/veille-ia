@@ -20,6 +20,7 @@ tags:
 - [[Cyber-risques]] - `conceptually_related_to` [EXTRACTED]
 - [[Digital Omnibus on AI]] - `references` [INFERRED]
 - [[Emmanuel Macron]] - `references` [INFERRED]
+- [[Feuilleton Mise à jour de l'AI Act]] - `references` [EXTRACTED]
 - [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - `references` [EXTRACTED]
 - [[Journaldunet]] - `references` [EXTRACTED]
 - [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - `cites` [EXTRACTED]

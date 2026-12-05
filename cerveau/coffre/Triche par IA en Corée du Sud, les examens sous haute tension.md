@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "Triche par IA en Corée du Sud, les examens sous haute tension"
+community: "Veille États-Unis 2026-11-13 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension
+  - community/Veille_États-Unis_2026-11-13__Autres_articles
 ---
 
 # Triche par IA en Corée du Sud, les examens sous haute tension
 
-#graphify/document #graphify/EXTRACTED #community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles

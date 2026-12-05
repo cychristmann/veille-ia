@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Hackers Compromise 24 Check Point Management Servers]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Is AI destroying the arts These Tampa Bay professors are mixed]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Rome forum explores how AI can serve Catholicism]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[When AI Makes a Mistake, Who Is Held Accountable]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Hub]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,11 @@ members: 6
 TABLE source_file, type FROM #community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
+- [[Hub]] - degree 2, connects to 1 community

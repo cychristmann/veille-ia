@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t7.md"
 type: "concept"
-community: "ASML"
+community: "OpenRouter"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/OpenRouter
 ---
 
 # Boltz
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/OpenRouter

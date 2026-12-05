@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0027.md"
 type: "concept"
-community: "Doubao"
+community: "AWS Budgets"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/AWS_Budgets
 ---
 
 # IA dans le conflit ukrainien
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Doubao
+#graphify/concept #graphify/EXTRACTED #community/AWS_Budgets

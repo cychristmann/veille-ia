@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t7.md"
 type: "concept"
-community: "Microsoft Outlook Outage"
+community: "AI Automation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft_Outlook_Outage
+  - community/AI_Automation
 ---
 
 # Shield AI X-BAT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-14  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft_Outlook_Outage
+#graphify/concept #graphify/EXTRACTED #community/AI_Automation

@@ -1,16 +1,19 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-02-t4.md"
+source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "Gemini"
+community: "Cyberattaque IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Cyberattaque_IA
 ---
 
 # FBI
 
 ## Connections
+- [[Artex (IA Tool)]] - `conceptually_related_to` [EXTRACTED]
+- [[Cyberattaque IA]] - `references` [EXTRACTED]
+- [[National Crime Information Center]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/Cyberattaque_IA

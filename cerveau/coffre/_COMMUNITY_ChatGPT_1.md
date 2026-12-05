@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
-- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
-- [[Data Centers]] - concept - feuilletons/f-0024.md
-- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
-- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
-- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
-- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
-- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
-- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
-- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
-- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
-- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
+- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[datasette-graphql]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_2]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-20  Impact sociétal et culturel]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[Data Centers]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 5 communities
+- [[NightFalcon]] - degree 3, connects to 1 community

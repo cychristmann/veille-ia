@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t6.md"
 type: "concept"
-community: "Riemann Hypothesis"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Jensen_Huang
 ---
 
 # AI4.5 Chip
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tesla]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

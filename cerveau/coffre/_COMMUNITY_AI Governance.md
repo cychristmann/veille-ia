@@ -1,47 +1,24 @@
 ---
 type: community
-members: 34
+members: 11
 ---
 
 # AI Governance
 
-**Members:** 34 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Governance]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[AI Security and Risks]] - concept - veilles/veille-ia-us-2026-11-23-t4.md
-- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[António Guterres]] - concept - veilles/veille-ia-us-2026-11-24-t2.md
-- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Deepfake and Fraud]] - concept - veilles/veille-ia-cn-2026-11-25-t6.md
-- [[Feuilleton Guterres presse les États à créer un cadre mondial de sécurité de l’IA]] - document - feuilletons/f-0043.md
-- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
-- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[HPCwire]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
-- [[Israel Aerospace Industries]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
-- [[Li Qiang]] - concept - dossiers/2026-11-25-3.md
-- [[ONU]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[SeoulTech Researchers Develop Smarter Way to Handle Tokens in Long-Context AI]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
-- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[United Nations]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
-- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
-- [[Veille Chine 2026-11-25  Société, Sécurité et Éthique]] - document - veilles/veille-ia-cn-2026-11-25-t6.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-23  Sécurité et risques liés à l’IA]] - document - veilles/veille-ia-us-2026-11-23-t4.md
-- [[Veille États-Unis 2026-11-24]] - document - veilles/veille-ia-us-2026-11-24-t5.md
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
+- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
+- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
+- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
+- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
+- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,13 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_China_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
 
 ## Top bridge nodes
-- [[AI Governance]] - degree 10, connects to 3 communities
-- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities

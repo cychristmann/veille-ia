@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Qwen
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
-- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
-- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Retail IA Agents]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[Risks of IA Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[SpaceX Satellite IA Project]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[Veille France 2026-11-26  Autres articles]] - document - veilles/veille-ia-fr-2026-11-26-t6.md
 
 ## Live Query (requires Dataview plugin)
 

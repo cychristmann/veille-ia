@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
+community: "T-Head"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+  - community/T-Head
 ---
 
 # AI degree programs
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Clemson University]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+#graphify/concept #graphify/EXTRACTED #community/T-Head

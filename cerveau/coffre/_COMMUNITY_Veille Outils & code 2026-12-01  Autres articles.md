@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Outils & code 2026-12-01 : Autres articles
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +23,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-01__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dell]]
-
-## Top bridge nodes
-- [[AI Data Platform]] - degree 2, connects to 1 community

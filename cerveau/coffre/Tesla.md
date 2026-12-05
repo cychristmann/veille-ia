@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "concept"
-community: "Riemann Hypothesis"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Jensen_Huang
 ---
 
 # Tesla
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-12-03]] - `references` [EXTRACTED]
 - [[Xpeng]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-02 : Régulation et politique"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-02__Régulation_et_politique
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # AWS Emulator
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

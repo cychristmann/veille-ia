@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Microsoft
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Science et vie]] - document - feuilletons/f-0047.md
+- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
+- 2 edges to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
-- [[Andrej Karpathy]] - degree 5, connects to 1 community
+- [[BFM]] - degree 5, connects to 1 community
+- [[Ouest-France]] - degree 2, connects to 1 community
+- [[Science et vie]] - degree 2, connects to 1 community

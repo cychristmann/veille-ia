@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Riemann Hypothesis"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Jensen_Huang
 ---
 
 # Xpeng
@@ -21,4 +21,4 @@ tags:
 - [[VLA]] - `references` [EXTRACTED]
 - [[X-VMC 2.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

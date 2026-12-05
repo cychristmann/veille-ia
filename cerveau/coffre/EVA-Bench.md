@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "EVA-Bench"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EVA-Bench
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # EVA-Bench
 
-#graphify/concept #graphify/EXTRACTED #community/EVA-Bench
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

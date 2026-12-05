@@ -23,7 +23,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Salesforce]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
 
 ## Top bridge nodes
 - [[Q.ANT]] - degree 3, connects to 1 community

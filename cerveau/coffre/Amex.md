@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "ChatGPT"
+community: "Gemini 4 Live"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Gemini_4_Live
 ---
 
 # Amex
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/Gemini_4_Live

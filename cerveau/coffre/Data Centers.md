@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "concept"
-community: "ChatGPT"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_France_2026-11-26
 ---
 
 # Data Centers
@@ -17,4 +17,4 @@ tags:
 - [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

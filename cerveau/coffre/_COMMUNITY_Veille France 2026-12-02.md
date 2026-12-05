@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Veille France 2026-12-02
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Diaa Elyaacoubi]] - concept - veilles/veille-ia-fr-2026-12-02-t1.md
+- [[Emmanuel Grégoire]] - concept - veilles/veille-ia-fr-2026-12-02-t6.md
+- [[Facebook Dating]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[GaiaSuite]] - concept - veilles/veille-ia-fr-2026-12-02-t1.md
+- [[IA dans les médias, création et droit]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Prime Video]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Veille France 2026-11-28  Médias, création et droit]] - document - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Veille France 2026-12-02]] - document - veilles/veille-ia-fr-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Meta_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 3 communities
-- [[Claude Opus 4.8]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-02]] - degree 10, connects to 6 communities
+- [[Veille France 2026-11-28  Médias, création et droit]] - degree 3, connects to 1 community

@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-23 : Matériel & puissance de calcul IA
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI麦可 (AI Maike)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[Veille Chine 2026-11-16  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[豆包工作 (Doubao Work)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[豆包工作台 (Doubao Workbench)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
+- [[Barron's]] - document - feuilletons/f-0059.md
+- [[Feuilleton Amazon lève 13 milliards]] - document - feuilletons/f-0059.md
+- [[GeekWire]] - document - feuilletons/f-0059.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+
+## Top bridge nodes
+- [[Feuilleton Amazon lève 13 milliards]] - degree 3, connects to 1 community

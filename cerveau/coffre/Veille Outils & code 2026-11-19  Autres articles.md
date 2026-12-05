@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t5.md"
 type: "document"
-community: "Cursor"
+community: "Codex"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Codex
 ---
 
 # Veille Outils & code 2026-11-19 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Cursor]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/Codex

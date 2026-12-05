@@ -1,16 +1,22 @@
 ---
 type: community
-members: 3
+members: 9
 ---
 
 # AI Agents
 
-**Members:** 3 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Brave]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[NEAR AI]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[Veille États-Unis 2026-11-09  Autres articles]] - document - veilles/veille-ia-us-2026-11-09-t6.md
+- [[AI Agents]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Agent Substrate]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Formal Verification]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[TensorLean]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille Outils & code 2026-11-22 (t5)]] - document - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
+- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
+- [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - document - veilles/veille-ia-us-2026-11-20-t4.md
+- [[gVisor]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-09  Autres articles]] - degree 3, connects to 1 community
+- [[AI Agents]] - degree 8, connects to 2 communities
+- [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - degree 3, connects to 2 communities
+- [[Agent Substrate]] - degree 3, connects to 1 community
+- [[gVisor]] - degree 3, connects to 1 community
+- [[TensorLean]] - degree 2, connects to 1 community

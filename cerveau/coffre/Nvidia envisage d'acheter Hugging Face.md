@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0066.md"
 type: "document"
-community: "Jensen Huang"
+community: "Hugging Face"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Hugging_Face
 ---
 
 # Nvidia envisage d'acheter Hugging Face
@@ -14,4 +14,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Hugging_Face

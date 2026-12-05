@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Salesforce ChatGPTforce]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Tencent_1]]
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27_1]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 3 communities
+- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
+- [[Varlock]] - degree 2, connects to 1 community

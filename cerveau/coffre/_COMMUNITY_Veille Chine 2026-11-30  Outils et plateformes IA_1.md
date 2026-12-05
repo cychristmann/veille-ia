@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Colette Kress]] - concept - dossiers/2026-11-15-1.md
-- [[Congress Wants China Chip Limits in the Defense Bill After Nvidia’s Spy Scandal]] - document - dossiers/2026-11-15-1.md
-- [[Dossier Scandale Nvidia]] - document - dossiers/2026-11-15-1.md
-- [[Garanties financières de NVIDIA  l’entreprise aurait aidé des clients IA à payer ses GPU, Jensen Huang redoutait une « avalanche »]] - document - dossiers/2026-11-15-1.md
-- [[Le départ soudain de Jensen Huang redessine le financement des start-up IA]] - document - dossiers/2026-11-15-1.md
-- [[Les investisseurs craignent que le secteur de l'IA ne perde les largesses de Nvidia après le départ de Huang]] - document - dossiers/2026-11-15-1.md
+- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Brief IA]] - concept - feuilletons/f-0071.md
+- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Feuilleton  Débat européen sur la rémunération des créateurs face aux contenus IA]] - document - feuilletons/f-0071.md
+- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Les Echos]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[RFI]] - concept - dossiers/2026-11-20-3.md
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Zonebourse]] - concept - feuilletons/f-0021.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code_2]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[Dossier Scandale Nvidia]] - degree 7, connects to 2 communities
-- [[Colette Kress]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 2 communities
+- [[RFI]] - degree 2, connects to 1 community
+- [[Zonebourse]] - degree 2, connects to 1 community

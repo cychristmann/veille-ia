@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "document"
-community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+  - community/NVIDIA
 ---
 
 # Veille France 2026-11-13 : Applications & Outils IA
@@ -22,4 +22,4 @@ tags:
 - [[Ogilvy]] - `references` [EXTRACTED]
 - [[Palo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

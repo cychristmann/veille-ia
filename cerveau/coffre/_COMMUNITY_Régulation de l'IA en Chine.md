@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Régulation de l'IA en Chine
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Régulation de l'IA en Chine]] - concept - veilles/veille-ia-cn-2026-12-03-t3.md
-- [[Veille Chine 2026-12-03  Autres articles]] - document - veilles/veille-ia-cn-2026-12-03-t6.md
-- [[Veille Chine 2026-12-03  Politiques, régulation et standards]] - document - veilles/veille-ia-cn-2026-12-03-t3.md
+- [[AI Glasses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +19,9 @@ members: 3
 TABLE source_file, type FROM #community/Régulation_de_lIA_en_Chine
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google_2]]
+
+## Top bridge nodes
+- [[AI Glasses]] - degree 2, connects to 1 community

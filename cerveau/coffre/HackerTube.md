@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-08-t4.md"
 type: "concept"
-community: "Microsoft"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Federal_Reserve
 ---
 
 # HackerTube
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Andrej Karpathy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

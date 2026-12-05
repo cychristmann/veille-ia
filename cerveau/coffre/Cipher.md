@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t1.md"
 type: "concept"
-community: "Cipher"
+community: "Veille États-Unis 2026-11-11 : Éducation et formation à l'IA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Cipher
+  - community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
 ---
 
 # Cipher
@@ -14,4 +14,4 @@ tags:
 - [[IREN]] - `conceptually_related_to` [INFERRED]
 - [[TeraWulf]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Cipher
+#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA

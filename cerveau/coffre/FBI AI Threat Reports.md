@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t4.md"
 type: "concept"
-community: "Synapse Medicine"
+community: "Central South University"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Synapse_Medicine
+  - community/Central_South_University
 ---
 
 # FBI AI Threat Reports
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16  Sécurité, éthique et marché financier]] - `cites` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Synapse_Medicine
+#graphify/concept #graphify/INFERRED #community/Central_South_University

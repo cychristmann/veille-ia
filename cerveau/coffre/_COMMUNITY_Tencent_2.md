@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-11-18  Régulation et gouvernance]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
-- [[「万字长文」大模型异步 RL 框架的设计与权衡：从 Staleness 控制谈起]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
-- [[惠誉：AI基础设施投资仍在扩大 商业化与投资回报待验证]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
-- [[证监会澄清监管要求基金公司上报全部产品AI敞口传闻]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
+- [[Qoder (Aliyun)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Talkie]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Turing Embodied AI Architecture (Xiaopeng)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-cn-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Tencent
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Apple]]
+
+## Top bridge nodes
+- [[Talkie]] - degree 2, connects to 1 community

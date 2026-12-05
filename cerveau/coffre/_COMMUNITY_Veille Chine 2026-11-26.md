@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Hyundai Card]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[SID-2]] - concept - feuilletons/f-0031.md
-- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
-- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Visa]] - code - feuilletons/f-0019.md
+- [[Elior]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Libertify]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Motherbrain]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Nicalis]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[The Binding of Isaac]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Ubisoft]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Vallourec]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Worldline]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,20 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  IA dans la culture et les médias]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
 
 ## Top bridge nodes
-- [[JPMorgan]] - degree 8, connects to 5 communities
-- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 1 community
-- [[Visa]] - degree 2, connects to 1 community
-- [[SID-2 Agentic Search Model]] - degree 2, connects to 1 community
+- [[Ubisoft]] - degree 5, connects to 2 communities
+- [[Libertify]] - degree 5, connects to 1 community
+- [[The Binding of Isaac]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Leboncoin
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ChatGPT Dots]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Claude
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Dossier Pression de la NSA pour la cryptographie post-quantique]] - document - dossiers/2026-12-03-1.md
-- [[Interdiction UE des deepfakes sexuels]] - concept - veilles/veille-ia-fr-2026-12-03-t2.md
-- [[National Cyber Security Centre (NCSC)]] - concept - dossiers/2026-12-03-1.md
-- [[National Security Agency (NSA)]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
-- [[Office of the National Cyber Director]] - concept - dossiers/2026-12-03-1.md
-- [[Veille France 2026-12-03  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-03-t2.md
+- [[AI Governance]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[AI Security and Risks]] - concept - veilles/veille-ia-us-2026-11-23-t4.md
+- [[Deepfake and Fraud]] - concept - veilles/veille-ia-cn-2026-11-25-t6.md
+- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Li Qiang]] - concept - dossiers/2026-11-25-3.md
+- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Veille Chine 2026-11-25  Société, Sécurité et Éthique]] - document - veilles/veille-ia-cn-2026-11-25-t6.md
+- [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-11-23-t3.md
+- [[Veille États-Unis 2026-11-23  Sécurité et risques liés à l’IA]] - document - veilles/veille-ia-us-2026-11-23-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_China]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26_2]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
-- [[National Security Agency (NSA)]] - degree 8, connects to 4 communities
-- [[Veille France 2026-12-03  Régulation et législation]] - degree 3, connects to 1 community
+- [[AI Governance]] - degree 10, connects to 5 communities

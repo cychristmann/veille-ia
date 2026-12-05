@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t7.md"
 type: "concept"
-community: "Shirudo"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/ICAID
 ---
 
 # Lattice Cryptography
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shirudo
+#graphify/concept #graphify/EXTRACTED #community/ICAID

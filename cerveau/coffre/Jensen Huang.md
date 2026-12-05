@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
-type: "concept"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
 community: "Jensen Huang"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Jensen_Huang
 ---
@@ -37,4 +37,4 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/code #graphify/EXTRACTED #community/Jensen_Huang

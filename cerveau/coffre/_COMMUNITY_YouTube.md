@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Nanjing University of Aeronautics and Astronautics]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[French.people.cn]] - document - feuilletons/f-0048.md
 
 ## Live Query (requires Dataview plugin)
 

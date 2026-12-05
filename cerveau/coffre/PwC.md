@@ -1,16 +1,17 @@
 ---
-source_file: "dossiers/2026-11-17-3.md"
+source_file: "veilles/veille-ia-us-2026-12-05-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # PwC
 
 ## Connections
 - [[Dossier L’impact de l’automatisation par l’IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

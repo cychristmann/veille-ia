@@ -23,10 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
 
 ## Top bridge nodes
 - [[Doubao]] - degree 8, connects to 3 communities

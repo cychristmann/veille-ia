@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # California Lawsuit
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Rob Bonta]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

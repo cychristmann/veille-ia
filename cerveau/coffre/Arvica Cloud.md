@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t3.md"
 type: "concept"
-community: "Edelbyte"
+community: "Arvica Cloud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/Arvica_Cloud
 ---
 
 # Arvica Cloud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[South Pacific (Singapore) Energy Technology Group]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Edelbyte
+#graphify/concept #graphify/EXTRACTED #community/Arvica_Cloud

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Applications industrielles"
+community: "INRIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
+  - community/INRIA
 ---
 
 # INRIA
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles
+#graphify/concept #graphify/EXTRACTED #community/INRIA

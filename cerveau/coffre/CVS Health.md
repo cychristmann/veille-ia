@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "code"
-community: "Oku Dating Platform"
+community: "Solana"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Oku_Dating_Platform
+  - community/Solana
 ---
 
 # CVS Health
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Oku_Dating_Platform
+#graphify/code #graphify/EXTRACTED #community/Solana

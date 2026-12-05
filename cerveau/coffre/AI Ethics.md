@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "concept"
-community: "Feuilleton: Expériences d'IA désignant des civils comme cibles militaires"
+community: "Nscale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Expériences_dIA_désignant_des_civils_comme_cibles_militaires
+  - community/Nscale
 ---
 
 # AI Ethics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Expériences_dIA_désignant_des_civils_comme_cibles_militaires
+#graphify/concept #graphify/EXTRACTED #community/Nscale

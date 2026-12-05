@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille États-Unis 2026-11-25 : IA dans la culture et les médias
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
+- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community

@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Veille Chine 2026-11-27
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI Gigafactory Northern]] - concept - dossiers/2026-11-19-3.md
-- [[Blade]] - concept - dossiers/2026-11-19-3.md
-- [[Chips Act européen]] - concept - dossiers/2026-12-03-3.md
-- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - document - dossiers/2026-12-03-3.md
-- [[EUSP]] - concept - dossiers/2026-12-03-3.md
-- [[EuroHPC JU]] - concept - dossiers/2026-11-19-3.md
-- [[Industrial Accelerator Act (IAA)]] - concept - dossiers/2026-12-03-3.md
-- [[OVHai LLM]] - concept - dossiers/2026-11-19-3.md
-- [[OVHcloud]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[Olala]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Qwant]] - concept - dossiers/2026-12-03-3.md
-- [[Shadow]] - concept - dossiers/2026-11-19-3.md
-- [[Staan]] - concept - dossiers/2026-11-19-3.md
-- [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-19-t3.md
+- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Scandale de triche à l’IA en Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Siemens]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
 
 ## Top bridge nodes
-- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - degree 10, connects to 2 communities
-- [[OVHcloud]] - degree 9, connects to 2 communities
-- [[Qwant]] - degree 7, connects to 1 community
+- [[Google Pixel 11]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
+- [[Anthropic millionnaires]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t5.md"
 type: "concept"
-community: "Google"
+community: "Huawei"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Huawei
 ---
 
 # Agent Name Service
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Linux Foundation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Huawei

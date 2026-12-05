@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[ReLeak]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

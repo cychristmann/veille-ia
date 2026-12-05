@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-27-t3.md"
-type: "concept"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
 community: "Google"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Google
 ---
@@ -20,10 +20,11 @@ tags:
 - [[Chaîne TV générée par IA]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
-- [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
+- [[Cyberattaque IA]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
+- [[Feuilleton  Intensification des cyberattaques IA]] - `references` [EXTRACTED]
 - [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
@@ -72,4 +73,4 @@ tags:
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/code #graphify/EXTRACTED #community/Google

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-2.md"
 type: "concept"
-community: "ChatGPT"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_France_2026-11-26
 ---
 
 # Empreinte environnementale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Data Centers]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Caixin"
+community: "Veille États-Unis 2026-11-14 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Caixin
+  - community/Veille_États-Unis_2026-11-14__Autres_articles
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/Caixin
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles

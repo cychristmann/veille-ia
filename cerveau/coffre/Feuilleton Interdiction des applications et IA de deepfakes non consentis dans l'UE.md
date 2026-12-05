@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
+community: "Feuilleton: Interdiction des applications et IA de deepfakes non consentis dans l'UE"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+  - community/Feuilleton_Interdiction_des_applications_et_IA_de_deepfakes_non_consentis_dans_lUE
 ---
 
 # Feuilleton: Interdiction des applications et IA de deepfakes non consentis dans l'UE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Régulation UE sur les deepfakes]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Interdiction_des_applications_et_IA_de_deepfakes_non_consentis_dans_lUE

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t2.md"
 type: "concept"
-community: "Claude Code"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Gemini_4_Hydrogen
 ---
 
 # Trainium
@@ -14,4 +14,4 @@ tags:
 - [[Amazon]] - `references` [EXTRACTED]
 - [[SGLang-Neuron]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen

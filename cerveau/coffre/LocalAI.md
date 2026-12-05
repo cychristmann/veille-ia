@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Trust3 AI"
+community: "UK ICO"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/UK_ICO
 ---
 
 # LocalAI
 
-#graphify/code #graphify/EXTRACTED #community/Trust3_AI
+#graphify/code #graphify/EXTRACTED #community/UK_ICO

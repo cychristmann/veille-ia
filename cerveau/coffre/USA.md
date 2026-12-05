@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "China"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/China
+  - community/Veille_France_2026-11-25
 ---
 
 # USA
@@ -15,4 +15,4 @@ tags:
 - [[Donald Trump]] - `references` [INFERRED]
 - [[Megaspeed]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/China
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-25

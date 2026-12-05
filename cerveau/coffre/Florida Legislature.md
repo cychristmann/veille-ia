@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique"
+community: "SpaceX and Anthropic listings flip the US stock supply story"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
+  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
 ---
 
 # Florida Legislature
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
+#graphify/concept #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story

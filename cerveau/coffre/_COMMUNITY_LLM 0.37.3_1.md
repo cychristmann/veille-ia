@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - document - feuilletons/f-0038.md
-- [[Puces photoniques]] - concept - feuilletons/f-0038.md
+- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
 
 ## Live Query (requires Dataview plugin)
 

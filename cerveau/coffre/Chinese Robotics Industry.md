@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-13-2.md"
 type: "concept"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "Veille Outils & code 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Veille_Outils__code_2026-11-20
 ---
 
 # Chinese Robotics Industry
@@ -14,4 +14,4 @@ tags:
 - [[Barclays Research]] - `cites` [EXTRACTED]
 - [[Morgan Stanley]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20

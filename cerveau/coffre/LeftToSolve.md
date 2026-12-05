@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-30 (Part 2)"
+community: "Veille France 2026-12-01 : Impact sociétal et culturel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-30_Part_2
+  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
 ---
 
 # LeftToSolve
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-30_Part_2
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel

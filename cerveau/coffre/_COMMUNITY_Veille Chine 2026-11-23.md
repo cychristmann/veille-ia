@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Veille Chine 2026-11-23
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Bharat Semi]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[IA dans la santé]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - document - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[Veille France 2026-11-28  Santé et médecine]] - document - veilles/veille-ia-fr-2026-11-28-t4.md
+- [[Ant Afu Client]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[ChuanYun AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Honor 700  Pro Smartphone]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Jianying Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Doubao]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-28  Santé et médecine]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Agentic Commerce Measurement"
+community: "Veille États-Unis 2026-11-26 : Éthique et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agentic_Commerce_Measurement
+  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
 ---
 
 # Agentic Commerce Measurement
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NIQ and Similarweb]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société

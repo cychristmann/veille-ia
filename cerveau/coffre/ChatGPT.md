@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "ChatGPT"
+community: "Gemini 4 Live"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Gemini_4_Live
 ---
 
 # ChatGPT
@@ -31,4 +31,4 @@ tags:
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/Gemini_4_Live

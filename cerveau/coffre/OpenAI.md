@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # OpenAI
@@ -53,8 +53,12 @@ tags:
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Dots (OpenAI Agent)]] - `references` [EXTRACTED]
+- [[Enquête de l'UE sur les agents IA]] - `references` [EXTRACTED]
+- [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
+- [[FTC (États-Unis)]] - `references` [EXTRACTED]
+- [[Feuilleton  OpenAI Financial Status]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI annule la coupure de Cursor grâce à un partenariat avec SpaceX]] - `references` [EXTRACTED]
-- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - `references` [EXTRACTED]
+- [[Feuilleton NSA et Europe accélèrent le passage au chiffrement post‑quantique]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute]] - `conceptually_related_to` [INFERRED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
@@ -70,6 +74,7 @@ tags:
 - [[Leopold Aschenbrenner]] - `references` [EXTRACTED]
 - [[METR]] - `references` [EXTRACTED]
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
+- [[Medicare (Australie)]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Mubadala]] - `references` [EXTRACTED]
@@ -93,6 +98,7 @@ tags:
 - [[Tribunal fédéral de San Jose]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[US Criminal Investigation]] - `references` [EXTRACTED]
+- [[Union européenne]] - `calls` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
@@ -100,6 +106,7 @@ tags:
 - [[Veille Chine 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-28  Régulation, politique et gouvernance]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-05  Gouvernance, sécurité et éthique de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -119,6 +126,8 @@ tags:
 - [[Veille France 2026-12-01  Recherche et innovation]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -128,6 +137,7 @@ tags:
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
@@ -135,6 +145,7 @@ tags:
 - [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -1,16 +1,13 @@
 ---
-source_file: "feuilletons/f-0058.md"
-type: "document"
-community: "ABB"
+source_file: "feuilletons/f-0034.md"
+type: "concept"
+community: "Code-driven AI illustrations are more useful than images from dedicated image models"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/ABB
+  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
 ---
 
 # Clubic
 
-## Connections
-- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - `cites` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/ABB
+#graphify/concept #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models

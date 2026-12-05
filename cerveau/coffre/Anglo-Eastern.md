@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "CVE-2025-3248"
+community: "Anglo-Eastern"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CVE-2025-3248
+  - community/Anglo-Eastern
 ---
 
 # Anglo-Eastern
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cybersecurity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVE-2025-3248
+#graphify/concept #graphify/EXTRACTED #community/Anglo-Eastern

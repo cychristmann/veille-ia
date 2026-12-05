@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
 type: "code"
-community: "Veille Outils & code 2026-12-04"
+community: "Veille États-Unis 2026-11-20 : Impact sociétal et culturel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
 ---
 
 # Citi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-17  Marchés et finance]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel

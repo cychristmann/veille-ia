@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "AI Impact on Finance and Markets"
+community: "Régulation de l'IA en Chine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Régulation_de_lIA_en_Chine
 ---
 
 # AI Glasses
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/code #graphify/EXTRACTED #community/Régulation_de_lIA_en_Chine

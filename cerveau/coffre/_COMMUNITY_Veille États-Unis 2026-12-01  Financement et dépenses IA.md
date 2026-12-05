@@ -14,7 +14,7 @@ members: 9
 - [[Hut 8]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
 - [[Lilly]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
 - [[Nuvacore]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t7.md
 - [[Veille États-Unis 2026-12-01  Autres articles]] - document - veilles/veille-ia-us-2026-12-01-t7.md
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - document - veilles/veille-ia-us-2026-12-01-t2.md
 
@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15  Recherche, outils et modèles IA]]
 - 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes

@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Outils & code 2026-11-14
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
-- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
-- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
-- [[France]] - concept - dossiers/2026-11-24-1.md
-- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
-- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
-- [[Sud global]] - concept - dossiers/2026-11-24-1.md
+- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
+- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ASML_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Claude_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
 
 ## Top bridge nodes
-- [[France]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 5 communities
+- [[Grok Bot]] - degree 2, connects to 1 community
+- [[Claude API]] - degree 2, connects to 1 community

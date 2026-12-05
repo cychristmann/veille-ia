@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Recherche, Modèles & Technologie"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
+  - community/Claude_Code
 ---
 
 # Anthropic IPO
@@ -24,4 +24,4 @@ tags:
 - [[Veille Chine 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 - [[Wired]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

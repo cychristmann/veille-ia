@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Keyrus"
+community: "Veille États-Unis 2026-11-26 : Éthique et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Keyrus
+  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/Keyrus
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société

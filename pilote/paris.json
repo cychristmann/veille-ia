@@ -1179,7 +1179,7 @@
    "id": "2026-12-02-1",
    "date": "2026-12-02",
    "echeance": "2026-12-05",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Microsoft",
    "sections": [
     "fr",
@@ -1198,13 +1198,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2026-12-05"
   },
   {
    "id": "2026-12-02-2",
    "date": "2026-12-02",
    "echeance": "2026-12-05",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Gemini",
    "sections": [
     "dev"
@@ -1220,13 +1222,15 @@
    "probabilite_ia": 0.72,
    "probabilite_stat": 0.71,
    "historique": "14/19",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 5,
+   "resolu_le": "2026-12-05"
   },
   {
    "id": "2026-12-02-3",
    "date": "2026-12-02",
    "echeance": "2026-12-05",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "AWS",
    "sections": [
     "fr",
@@ -1245,7 +1249,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 11,
+   "resolu_le": "2026-12-05"
   },
   {
    "id": "2026-12-03-1",
@@ -1386,6 +1392,78 @@
    "probabilite_ia": 0.74,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-05-1",
+   "date": "2026-12-05",
+   "echeance": "2026-12-08",
+   "statut": "en_cours",
+   "entite": "Google",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 10,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Google : au plus 10 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Google « au plus 10 articles (Outils & code) » : les dernières semaines montrent une baisse après le pic de lancement de Gemini, ce qui rend le plafond plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-05-2",
+   "date": "2026-12-05",
+   "echeance": "2026-12-08",
+   "statut": "en_cours",
+   "entite": "Chine",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Chine « au moins 12 articles (toutes sections) » : les tensions géopolitiques et le nouveau plan IA du gouvernement chinois assurent un regain d'articles dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.73,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-05-3",
+   "date": "2026-12-05",
+   "echeance": "2026-12-08",
+   "statut": "en_cours",
+   "entite": "Amazon",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 10,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "Amazon : au moins 10 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Amazon « au moins 10 articles (toutes sections) » : l'annonce imminente d'une mise à jour majeure d'AWS et la promotion de nouveaux services génèrent un pic attendu.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
    "methode": "melange"
   }
  ]

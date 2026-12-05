@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-26 (T4)"
+community: "Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26_T4
+  - community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
 ---
 
 # Veille Outils & code 2026-11-26 (T4)
@@ -18,4 +18,4 @@ tags:
 - [[NEXUS]] - `references` [EXTRACTED]
 - [[Superframes]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26_T4
+#graphify/document #graphify/EXTRACTED #community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains

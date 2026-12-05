@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t4.md"
 type: "document"
-community: "无界进化 (INFevo)"
+community: "Veille France 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/无界进化_INFevo
+  - community/Veille_France_2026-12-02
 ---
 
 # Veille États-Unis 2026-11-10 : Infrastructure et data‑centers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Infineon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/无界进化_INFevo
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02

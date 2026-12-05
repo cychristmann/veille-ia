@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "RailCall"
+community: "Hôpital Émile-Muller"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/RailCall
+  - community/Hôpital_Émile-Muller
 ---
 
 # OpenClaw
 
-#graphify/concept #graphify/EXTRACTED #community/RailCall
+#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller

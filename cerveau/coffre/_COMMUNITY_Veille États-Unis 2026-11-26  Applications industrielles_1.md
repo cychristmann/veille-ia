@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Kindo]] - concept - veilles/veille-ia-dev-2026-11-16-t4.md
-- [[Veille Outils & code 2026-11-16  Plateformes, marchés et produits IA]] - document - veilles/veille-ia-dev-2026-11-16-t4.md
+- [[Notebookcheck.fr]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

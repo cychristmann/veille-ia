@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-11-27 : Sécurité et cybermenaces"
+community: "Veille Chine 2026-11-25 : Culture, Loisirs et Sport"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
+  - community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
 ---
 
 # Veille Chine 2026-11-25 : Culture, Loisirs et Sport
@@ -14,4 +14,4 @@ tags:
 - [[AI in Creative Arts]] - `conceptually_related_to` [EXTRACTED]
 - [[AI in Sports Prediction]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport

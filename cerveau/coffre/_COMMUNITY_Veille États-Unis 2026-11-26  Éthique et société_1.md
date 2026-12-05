@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-26 : Éthique et société
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Education Week AI Coverage]] - concept - veilles/veille-ia-us-2026-11-16-t3.md
+- [[Agentic Commerce Measurement]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[NIQ and Similarweb]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
 
 ## Live Query (requires Dataview plugin)
 

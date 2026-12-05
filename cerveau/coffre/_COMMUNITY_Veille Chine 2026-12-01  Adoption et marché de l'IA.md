@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_2]]
 
 ## Top bridge nodes
 - [[InfoQ.cn]] - degree 2, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
+community: "Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+  - community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle
 ---
 
 # CSIRT européens
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle

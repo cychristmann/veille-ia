@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t4.md"
 type: "document"
-community: "Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains"
+community: "无界进化 (INFevo)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
+  - community/无界进化_INFevo
 ---
 
 # Vorys’ Legal AI Advancements Featured on 60 Minutes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
+#graphify/document #graphify/EXTRACTED #community/无界进化_INFevo

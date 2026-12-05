@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-2.md"
 type: "concept"
-community: "AI Act"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AI_Act
+  - community/Technical_Marking
 ---
 
 # Midjourney
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AI_Act
+#graphify/concept #graphify/INFERRED #community/Technical_Marking

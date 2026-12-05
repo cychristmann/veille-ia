@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-18"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-18
+  - community/Claude_Code
 ---
 
 # Agentic AI Foundation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

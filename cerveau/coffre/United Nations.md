@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t6.md"
 type: "concept"
-community: "AI Governance"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/ChatGPT
 ---
 
 # United Nations
@@ -14,4 +14,4 @@ tags:
 - [[António Guterres]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

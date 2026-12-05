@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # DeepSeek
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[NovTek]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
-- [[Seedeo MCP]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
-- [[Unolabs]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
-- [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - document - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
+- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
+- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
+- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
+- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,10 +20,3 @@ members: 4
 TABLE source_file, type FROM #community/DeepSeek
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - degree 5, connects to 2 communities

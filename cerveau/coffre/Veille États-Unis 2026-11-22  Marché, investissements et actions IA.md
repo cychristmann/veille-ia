@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "document"
-community: "David Tepper"
+community: "AI Impact on Finance and Markets"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/David_Tepper
+  - community/AI_Impact_on_Finance_and_Markets
 ---
 
 # Veille États-Unis 2026-11-22 : Marché, investissements et actions IA
@@ -18,4 +18,4 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/David_Tepper
+#graphify/document #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets

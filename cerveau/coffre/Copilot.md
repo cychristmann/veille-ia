@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Azure DevOps]] - `references` [EXTRACTED]
+- [[Copilot usage metrics API]] - `references` [INFERRED]
 - [[Cypress]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
@@ -38,5 +39,6 @@ tags:
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

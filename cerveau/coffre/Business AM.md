@@ -1,16 +1,13 @@
 ---
-source_file: "feuilletons/f-0058.md"
-type: "document"
-community: "ABB"
+source_file: "feuilletons/f-0051.md"
+type: "concept"
+community: "DERM"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/ABB
+  - community/DERM
 ---
 
 # Business AM
 
-## Connections
-- [[Feuilleton OpenAI en difficulté pour lever 20 milliards]] - `cites` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/ABB
+#graphify/concept #graphify/EXTRACTED #community/DERM

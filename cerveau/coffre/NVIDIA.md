@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
+source_file: "veilles/veille-ia-us-2026-11-09-t2.md"
 type: "concept"
 community: "NVIDIA"
 tags:
@@ -77,6 +77,7 @@ tags:
 - [[Model Risk Bench]] - `references` [EXTRACTED]
 - [[Moore Threads]] - `references` [INFERRED]
 - [[NDAA]] - `references` [EXTRACTED]
+- [[Nasdaq]] - `conceptually_related_to` [EXTRACTED]
 - [[Nemotron]] - `references` [EXTRACTED]
 - [[Nokia]] - `references` [EXTRACTED]
 - [[Nokia]] - `shares_data_with` [EXTRACTED]
@@ -138,7 +139,9 @@ tags:
 - [[Veille France 2026-12-01  Marchés financiers et bourses]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09 (Sécurité)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
@@ -161,6 +164,8 @@ tags:
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 - [[Wall Street]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 

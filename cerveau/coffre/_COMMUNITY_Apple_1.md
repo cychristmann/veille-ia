@@ -1,38 +1,20 @@
 ---
 type: community
-members: 25
+members: 7
 ---
 
 # Apple
 
-**Members:** 25 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Apple]] - concept - veilles/veille-ia-fr-2026-11-15-t1.md
-- [[Apple AI Agent]] - concept - dossiers/2026-11-20-1.md
-- [[Dossier OpenAI vs Apple]] - document - dossiers/2026-11-28-1.md
-- [[Emi]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[Feuilleton Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
-- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
-- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Google Assistant]] - concept - dossiers/2026-11-20-1.md
-- [[Harbor]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[HomeView 27.2.1]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Logic Pro]] - code - veilles/veille-ia-fr-2026-11-09-t2.md
-- [[Nature Climate Change]] - concept - veilles/veille-ia-us-2026-11-29-t5.md
-- [[OpenAI vs Apple Legal Dispute]] - concept - dossiers/2026-11-29-2.md
-- [[Sharif University of Technology]] - concept - veilles/veille-ia-us-2026-11-29-t5.md
-- [[Siri AI]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - document - veilles/veille-ia-cn-2026-11-27-t4.md
-- [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - document - veilles/veille-ia-fr-2026-11-08-t1.md
-- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[Veille France 2026-11-20]] - document - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - document - veilles/veille-ia-us-2026-11-20-t4.md
-- [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-29-t5.md
-- [[Zevra]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[macOS]] - concept - dossiers/2026-11-20-1.md
-- [[世纪证券]] - code - veilles/veille-ia-cn-2026-11-27-t4.md
-- [[金融壹账通]] - code - veilles/veille-ia-cn-2026-11-27-t4.md
+- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
+- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
+- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
+- [[France]] - concept - dossiers/2026-11-24-1.md
+- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
+- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
+- [[Sud global]] - concept - dossiers/2026-11-24-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,38 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 3 edges to [[_COMMUNITY_Google]]
-- 3 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 2 edges to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28]]
-- 1 edge to [[_COMMUNITY_Grok]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Régulation, sécurité et gouvernance]]
-- 1 edge to [[_COMMUNITY_SAP_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  IA industrielle et automobile]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13  Industrie et fabrication]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA_1]]
 
 ## Top bridge nodes
-- [[Apple]] - degree 34, connects to 19 communities
-- [[Veille France 2026-11-20]] - degree 9, connects to 6 communities
-- [[Veille France 2026-11-11]] - degree 7, connects to 5 communities
-- [[Apple AI Agent]] - degree 9, connects to 4 communities
-- [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - degree 4, connects to 3 communities
+- [[France]] - degree 3, connects to 1 community

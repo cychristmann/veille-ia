@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "document"
-community: "Andrej Karpathy"
+community: "Veille Chine 2026-11-20 : Recherche, Modèles & Technologie"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie
 ---
 
 # Veille États-Unis 2026-12-03
@@ -34,4 +34,4 @@ tags:
 - [[UNESCO]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Recherche_Modèles__Technologie

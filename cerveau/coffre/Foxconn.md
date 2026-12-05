@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "code"
-community: "Tencent"
+community: "Veille Chine 2026-11-16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Veille_Chine_2026-11-16
 ---
 
 # Foxconn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16 (Industrie)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tencent
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-16

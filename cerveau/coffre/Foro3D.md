@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "concept"
-community: "AI Act"
+community: "Amazon SageMaker HyperPod"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Amazon_SageMaker_HyperPod
 ---
 
 # Foro3D
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Amazon_SageMaker_HyperPod

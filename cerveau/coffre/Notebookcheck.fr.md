@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "George Hotz"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/George_Hotz
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Notebookcheck.fr
 
-#graphify/concept #graphify/EXTRACTED #community/George_Hotz
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

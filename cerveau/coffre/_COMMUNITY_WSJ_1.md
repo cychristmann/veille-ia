@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Insee]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[WSJ]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-1.md"
 type: "concept"
-community: "Lenovo"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/NSA_National_Security_Agency
 ---
 
 # ML-DSA-87
@@ -14,4 +14,4 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[NSA (National Security Agency)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

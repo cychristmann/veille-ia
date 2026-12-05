@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t4.md"
 type: "document"
-community: "Qwen4-Max"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen4-Max
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Veille Outils & code 2026-11-24 (T4)
@@ -20,4 +20,4 @@ tags:
 - [[OpenAI Dots]] - `references` [EXTRACTED]
 - [[OpenAI and Cisco Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen4-Max
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

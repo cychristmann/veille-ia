@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Federal Reserve
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Feuilleton Alibaba dévoile le modèle de base Qwen4-Max]] - document - feuilletons/f-0026.md
-- [[Hy4 flash]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[MotrixSim1.0]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Qwen4-Max]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[Rubin]] - concept - dossiers/2026-11-20-2.md
-- [[Veille Chine 2026-11-16  Modèles et fondations]] - document - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Vercel]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Federal Reserve]] - concept - feuilletons/f-0021.md
+- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
+- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
+- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
+- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Tencent_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 2 edges to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05  IA industrielle et économique]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
 
 ## Top bridge nodes
-- [[Qwen4-Max]] - degree 6, connects to 2 communities
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 2 communities
-- [[Vercel]] - degree 3, connects to 2 communities
-- [[Hy4 flash]] - degree 3, connects to 2 communities
-- [[Rubin]] - degree 2, connects to 1 community
+- [[Federal Reserve]] - degree 8, connects to 3 communities
+- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 1 community

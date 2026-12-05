@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "S&P 500"
+community: "Caixin"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SP_500
+  - community/Caixin
 ---
 
 # EnBW
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SP_500
+#graphify/code #graphify/EXTRACTED #community/Caixin

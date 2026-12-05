@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Ternary Bonsai 2.5"
+community: "EVA-Bench"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ternary_Bonsai_25
+  - community/EVA-Bench
 ---
 
 # Skeleton
 
-#graphify/concept #graphify/EXTRACTED #community/Ternary_Bonsai_25
+#graphify/concept #graphify/EXTRACTED #community/EVA-Bench

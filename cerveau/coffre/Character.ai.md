@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17 (T4)"
+community: "Veille États-Unis 2026-12-03 : Applications sectorielles et santé"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T4
+  - community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
 ---
 
 # Character.ai
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T4
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé

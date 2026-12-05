@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Trust3 AI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Agent Effectiveness]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[DX]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Exploitation Agent]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

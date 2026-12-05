@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Context Studio"
+community: "Veille Chine 2026-11-25 : Autres articles"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Context_Studio
+  - community/Veille_Chine_2026-11-25__Autres_articles
 ---
 
 # Context Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Starburst]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Context_Studio
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-25__Autres_articles

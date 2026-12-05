@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t5.md"
 type: "document"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "Siemens"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/Siemens
 ---
 
 # Veille France 2026-11-22 : Marchés et finance
@@ -18,4 +18,4 @@ tags:
 - [[Nifty 50]] - `references` [EXTRACTED]
 - [[Ravi Vakil]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/document #graphify/EXTRACTED #community/Siemens

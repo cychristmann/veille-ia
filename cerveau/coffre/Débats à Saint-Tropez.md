@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "DeepSeek"
+community: "Veille France 2026-11-15"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/DeepSeek
+  - community/Veille_France_2026-11-15
 ---
 
 # Débats à Saint-Tropez
@@ -17,4 +17,4 @@ tags:
 - [[Sacha Brun]] - `references` [INFERRED]
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/DeepSeek
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-15

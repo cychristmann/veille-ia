@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AlphaFold]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[BlueForge Marketing]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Democrat and Chronicle]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[EdTech Innovation Hub]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Kottke.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Kurzgesagt]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Medical Xpress]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[OpenAI Foundation]] - concept - veilles/veille-ia-us-2026-11-15-t5.md
-- [[Phys.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Times Higher Education]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Veille États-Unis 2026-11-15  Régulation, sécurité et éthique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t5.md
-- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - document - veilles/veille-ia-us-2026-12-04-t4.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-05-t2.md
+- [[MiniMax M4.1]] - concept - veilles/veille-ia-cn-2026-12-05-t2.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Claude_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community
+- [[Veille France 2026-11-26]] - degree 13, connects to 5 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[MiniMax]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community

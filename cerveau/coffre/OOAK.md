@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-01-t2.md"
+source_file: "veilles/veille-ia-us-2026-12-01-t7.md"
 type: "concept"
 community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
 tags:

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 

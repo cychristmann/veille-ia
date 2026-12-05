@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Veille France 2026-11-30
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Discovery Loop]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +19,11 @@ members: 11
 TABLE source_file, type FROM #community/Veille_France_2026-11-30
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+
+## Top bridge nodes
+- [[Discovery Loop]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community

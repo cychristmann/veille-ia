@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Veille France 2026-11-24"
+community: "Lumbra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/Lumbra
 ---
 
 # Telia
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/concept #graphify/EXTRACTED #community/Lumbra

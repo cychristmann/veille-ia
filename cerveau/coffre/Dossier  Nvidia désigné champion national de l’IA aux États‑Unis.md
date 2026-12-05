@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-2.md"
 type: "document"
-community: "SAP"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/JPMorgan
 ---
 
 # Dossier : Nvidia désigné champion national de l’IA aux États‑Unis
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nvidia en pleine épreuve  la concurrence de DeepSeek menace sa domination dans l'IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

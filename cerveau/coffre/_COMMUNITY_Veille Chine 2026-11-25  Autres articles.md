@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EnBW Energie Baden-Württemberg AG]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[NiCE Cognigy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Context Studio]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Starburst]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

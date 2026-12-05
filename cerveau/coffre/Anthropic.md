@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Shirudo"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/ICAID
 ---
 
 # Anthropic
@@ -38,12 +38,16 @@ tags:
 - [[Donald Trump]] - `references` [EXTRACTED]
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
 - [[ETH Zurich]] - `conceptually_related_to` [EXTRACTED]
+- [[Enquête de l'UE sur les agents IA]] - `references` [EXTRACTED]
+- [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
+- [[FTC (États-Unis)]] - `references` [EXTRACTED]
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[Fable 5.2 & Mythos 5.2]] - `references` [EXTRACTED]
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
 - [[Feuilleton  Protestations et tensions autour d'Anthropic après son IPO]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust, réduit de 70 % la consommation CPU]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic supprime Claude Dispatch]] - `references` [EXTRACTED]
+- [[Feuilleton NSA et Europe accélèrent le passage au chiffrement post‑quantique]] - `references` [EXTRACTED]
 - [[Goldman Sachs]] - `conceptually_related_to` [INFERRED]
 - [[IPO d'Anthropic]] - `references` [EXTRACTED]
 - [[Jacob Coxon]] - `references` [EXTRACTED]
@@ -72,6 +76,7 @@ tags:
 - [[SpaceX]] - `conceptually_related_to` [EXTRACTED]
 - [[SpaceX and Anthropic listings flip the US stock supply story]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
+- [[Union européenne]] - `calls` [EXTRACTED]
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11  Marchés et investissements]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Anthropic et concurrence]] - `references` [EXTRACTED]
@@ -84,6 +89,7 @@ tags:
 - [[Veille Chine 2026-11-21]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-28  Régulation, politique et gouvernance]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-05  Gouvernance, sécurité et éthique de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Environnement et empreinte carbone de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
@@ -119,9 +125,13 @@ tags:
 - [[Veille France 2026-12-01  Recherche et innovation]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Régulation et législation]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Régulation, Gouvernance et Éthique]] - `references` [EXTRACTED]
@@ -137,6 +147,7 @@ tags:
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shirudo
+#graphify/concept #graphify/EXTRACTED #community/ICAID

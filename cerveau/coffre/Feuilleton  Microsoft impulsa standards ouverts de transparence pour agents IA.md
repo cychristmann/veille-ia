@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "AI Act"
+community: "Amazon SageMaker HyperPod"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Amazon_SageMaker_HyperPod
 ---
 
 # Feuilleton : Microsoft impulsa standards ouverts de transparence pour agents IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Foro3D]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Amazon_SageMaker_HyperPod

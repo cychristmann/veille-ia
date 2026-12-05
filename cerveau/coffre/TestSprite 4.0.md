@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t1.md"
 type: "concept"
-community: "Cursor"
+community: "Codex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Codex
 ---
 
 # TestSprite 4.0
@@ -15,4 +15,4 @@ tags:
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Codex

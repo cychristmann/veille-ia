@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-1.md"
 type: "concept"
-community: "Lenovo"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/NSA_National_Security_Agency
 ---
 
 # NSA (National Security Agency)
@@ -18,4 +18,4 @@ tags:
 - [[RSA]] - `references` [EXTRACTED]
 - [[X25519]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

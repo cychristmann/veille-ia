@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "document"
-community: "Veille IA US 2026-12-03 T1"
+community: "Veille France 2026-11-22 : Industrie et infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T1
+  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
 ---
 
 # Veille France 2026-11-22 : Industrie et infrastructure
 
-#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure

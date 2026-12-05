@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-2.md"
 type: "concept"
-community: "ChatGPT"
+community: "Gemini 4 Live"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Gemini_4_Live
 ---
 
 # Verifiable Intent
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT Wallet]] - `conceptually_related_to` [INFERRED]
 - [[Mastercard]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Live

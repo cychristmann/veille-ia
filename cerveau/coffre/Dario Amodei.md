@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-3.md"
 type: "concept"
-community: "Dario Amodei"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dario_Amodei
+  - community/Meta
 ---
 
 # Dario Amodei
@@ -16,5 +16,6 @@ tags:
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `references` [EXTRACTED]
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Sénat australien]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dario_Amodei
+#graphify/concept #graphify/EXTRACTED #community/Meta

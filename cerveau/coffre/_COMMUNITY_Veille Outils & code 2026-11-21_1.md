@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[DeepSeek AI Risk Management Policy]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[DeepSeek Flash]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Ergo]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[MedGemma 2]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Nemotron]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Veille Chine 2026-12-04  Recherche, modèles et technologies avancées]] - document - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - document - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[openJiuwen]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
+- [[Feuilleton f-0037]] - document - feuilletons/f-0037.md
+- [[Modèles IA Chinois]] - concept - feuilletons/f-0037.md
+- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
+- [[Russie]] - concept - dossiers/2026-11-25-1.md
+- [[États-Unis]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Artex]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_Cyberattaque IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
 
 ## Top bridge nodes
-- [[Nemotron]] - degree 3, connects to 2 communities
-- [[MedGemma 2]] - degree 3, connects to 1 community
-- [[DeepSeek Flash]] - degree 2, connects to 1 community
-- [[Ergo]] - degree 2, connects to 1 community
+- [[États-Unis]] - degree 6, connects to 2 communities

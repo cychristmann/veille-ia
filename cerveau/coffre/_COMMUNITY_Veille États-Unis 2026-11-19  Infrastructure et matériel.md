@@ -1,29 +1,26 @@
 ---
 type: community
-members: 16
+members: 13
 ---
 
 # Veille États-Unis 2026-11-19 : Infrastructure et matériel
 
-**Members:** 16 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Scandale de triche à l’IA en Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[La Tribune]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Maddyness]] - concept - feuilletons/f-0022.md
+- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Tidal]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,12 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Microsoft_3]]
 
 ## Top bridge nodes
-- [[Google Pixel 11]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
-- [[Anthropic millionnaires]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-27]] - degree 22, connects to 11 communities

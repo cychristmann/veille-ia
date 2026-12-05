@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-28-2.md"
+source_file: "dossiers/2026-12-04-1.md"
 type: "concept"
-community: "Lenovo"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/NSA_National_Security_Agency
 ---
 
 # RSA
@@ -14,4 +14,4 @@ tags:
 - [[Hypothèse de Riemann]] - `conceptually_related_to` [INFERRED]
 - [[NSA (National Security Agency)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

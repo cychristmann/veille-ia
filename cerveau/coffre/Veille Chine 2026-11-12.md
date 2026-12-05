@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t8.md"
 type: "document"
-community: "Edelbyte"
+community: "DERM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/DERM
 ---
 
 # Veille Chine 2026-11-12
 
-#graphify/document #graphify/EXTRACTED #community/Edelbyte
+#graphify/document #graphify/EXTRACTED #community/DERM

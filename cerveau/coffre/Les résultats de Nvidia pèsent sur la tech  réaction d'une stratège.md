@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-2.md"
 type: "document"
-community: "SAP"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/JPMorgan
 ---
 
 # Les résultats de Nvidia pèsent sur la tech : réaction d'une stratège
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

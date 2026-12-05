@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[AI 新业态纳税]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[Gaspard de Monclin]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[Giuliano da Empoli]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[Google Cloud]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Guillaume Coqueret]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[Industrial AI]] - concept - veilles/veille-ia-cn-2026-11-17-t1.md
-- [[Jensen Huang]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[US Congress]] - concept - feuilletons/f-0001.md
-- [[Veille Chine 2026-11-12  Marché financier et investissements IA]] - document - veilles/veille-ia-cn-2026-11-12-t7.md
-- [[Veille Chine 2026-11-17]] - document - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[Veille Chine 2026-12-04]] - document - veilles/veille-ia-cn-2026-12-04-t6.md
-- [[Veille France 2026-11-08]] - document - veilles/veille-ia-fr-2026-11-08-t5.md
-- [[Veille France 2026-11-13  Impact sociétal & Débats publics]] - document - veilles/veille-ia-fr-2026-11-13-t4.md
-- [[Veille France 2026-12-01  Marchés financiers et bourses]] - document - veilles/veille-ia-fr-2026-12-01-t5.md
-- [[苹果手机 AI 功能]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
+- [[AEX360]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
+- [[AI4.5 Chip]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Feuilleton  Xpeng ouvre l’écosystème IA physique]] - document - feuilletons/f-0049.md
+- [[Physical AI]] - concept - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[Physical AI Ecosystem]] - concept - feuilletons/f-0049.md
+- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Tesla]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Turing Architecture]] - concept - feuilletons/f-0049.md
+- [[VLA]] - concept - feuilletons/f-0049.md
+- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Xpeng]] - concept - feuilletons/f-0049.md
+- [[何小鹏]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,28 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_NVIDIA]]
-- 3 edges to [[_COMMUNITY_Shirudo]]
-- 2 edges to [[_COMMUNITY_Andrej Karpathy]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15  Recherche, outils et modèles IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA_1]]
-- 1 edge to [[_COMMUNITY_China_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Autres articles]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-24  Marchés financiers & Investissements]]
-- 1 edge to [[_COMMUNITY_Dario Amodei]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  IA industrielle et automobile]]
 
 ## Top bridge nodes
-- [[Jensen Huang]] - degree 25, connects to 14 communities
-- [[Veille Chine 2026-11-17]] - degree 11, connects to 6 communities
-- [[Veille France 2026-12-01  Marchés financiers et bourses]] - degree 4, connects to 3 communities
-- [[Veille France 2026-11-13  Impact sociétal & Débats publics]] - degree 5, connects to 1 community
-- [[Veille Chine 2026-11-12  Marché financier et investissements IA]] - degree 2, connects to 1 community
+- [[何小鹏]] - degree 4, connects to 1 community
+- [[Tesla]] - degree 3, connects to 1 community

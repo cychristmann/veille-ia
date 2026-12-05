@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-1.md"
 type: "concept"
-community: "Trust3 AI"
+community: "Craig Federighi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Craig_Federighi
 ---
 
 # Craig Federighi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[John Ternus]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trust3_AI
+#graphify/concept #graphify/EXTRACTED #community/Craig_Federighi

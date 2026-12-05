@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t1.md"
 type: "document"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "Veille Outils & code 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Veille_Outils__code_2026-11-20
 ---
 
 # Veille France 2026-11-12 : Marchés financiers et investissements IA
@@ -18,4 +18,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[UBS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20

@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0067.md"
+source_file: "veilles/veille-ia-us-2026-12-03-t1.md"
 type: "concept"
 community: "Veille États-Unis 2026-12-04"
 tags:
@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[NSA]] - `conceptually_related_to` [EXTRACTED]
+- [[NSA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

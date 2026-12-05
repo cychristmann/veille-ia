@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Critea"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Critea
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Critea
 
-#graphify/concept #graphify/EXTRACTED #community/Critea
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

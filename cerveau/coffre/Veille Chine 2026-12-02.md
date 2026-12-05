@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-02"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Veille Chine 2026-12-02
@@ -26,4 +26,4 @@ tags:
 - [[瀚海学堂]] - `references` [EXTRACTED]
 - [[雅砻江公司]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t4.md"
 type: "document"
-community: "Shirudo"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/ICAID
 ---
 
 # Veille Chine 2026-11-28 : Régulation, politique et gouvernance
@@ -16,4 +16,4 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shirudo
+#graphify/document #graphify/EXTRACTED #community/ICAID

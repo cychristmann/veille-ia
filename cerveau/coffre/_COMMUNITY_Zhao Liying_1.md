@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Zhao Liying
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Bochuan Data]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Veille Chine 2026-11-26  Autres articles]] - document - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Xinghaitu]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Veille Chine 2026-11-12  Contenus et médias IA]] - document - veilles/veille-ia-cn-2026-11-12-t5.md
+- [[Zhao Liying]] - concept - veilles/veille-ia-cn-2026-11-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 

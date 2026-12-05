@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "DeepL"
+community: "Feuilleton: DeepMind présente Gemini Robotics 2.5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepL
+  - community/Feuilleton_DeepMind_présente_Gemini_Robotics_25
 ---
 
 # Claude BugHunter
 
-#graphify/concept #graphify/EXTRACTED #community/DeepL
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_DeepMind_présente_Gemini_Robotics_25

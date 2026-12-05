@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Caixin
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Caixin]] - concept - feuilletons/f-0021.md
+- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

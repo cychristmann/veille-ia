@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-14-t3.md"
+source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
 community: "Gemini 4 Hydrogen"
 tags:

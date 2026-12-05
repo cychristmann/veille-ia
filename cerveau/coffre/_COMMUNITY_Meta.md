@@ -11,8 +11,8 @@ members: 14
 - [[Alexandr Wang]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
 - [[Conductor]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
 - [[Indiana University]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
-- [[Meta]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Muse]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Meta]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Muse]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
 - [[Muse AI Agent]] - concept - veilles/veille-ia-us-2026-11-09-t3.md
 - [[Muse AI assistant]] - concept - veilles/veille-ia-us-2026-11-08-t4.md
 - [[Muse Agent]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
@@ -31,25 +31,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 3 edges to [[_COMMUNITY_David Tepper]]
-- 3 edges to [[_COMMUNITY_Andrej Karpathy]]
-- 3 edges to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Grok]]
+- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-20  Recherche, Modèles & Technologie]]
+- 2 edges to [[_COMMUNITY_AWS]]
+- 2 edges to [[_COMMUNITY_Apple]]
+- 2 edges to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français_1]]
+- 1 edge to [[_COMMUNITY_ABB]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
 
 ## Top bridge nodes
-- [[Meta]] - degree 34, connects to 13 communities
+- [[Meta]] - degree 34, connects to 15 communities
 - [[Muse]] - degree 8, connects to 5 communities

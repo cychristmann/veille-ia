@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "KT"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/KT
+  - community/Robin_Li
 ---
 
 # Nvidia B200
@@ -14,4 +14,4 @@ tags:
 - [[Gigabyte]] - `references` [EXTRACTED]
 - [[KT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/KT
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

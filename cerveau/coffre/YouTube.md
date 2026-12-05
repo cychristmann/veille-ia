@@ -1,13 +1,19 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
-type: "code"
-community: "YouTube"
+source_file: "feuilletons/f-0071.md"
+type: "concept"
+community: "Veille France 2026-12-02"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Veille_France_2026-12-02
 ---
 
 # YouTube
 
-#graphify/code #graphify/EXTRACTED #community/YouTube
+## Connections
+- [[IA]] - `calls` [EXTRACTED]
+- [[Veille France 2026-12-05]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - `references` [EXTRACTED]
+- [[Waleed Diab]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-1.md"
 type: "concept"
-community: "États-Unis"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/États-Unis
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Russie
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Convention sur certaines armes classiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/États-Unis
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

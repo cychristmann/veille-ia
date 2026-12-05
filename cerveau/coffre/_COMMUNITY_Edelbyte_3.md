@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Edelbyte
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
-- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[Arcade]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 

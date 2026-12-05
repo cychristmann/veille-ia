@@ -1,27 +1,67 @@
 {
-  "maj": "2026-12-04",
+  "maj": "2026-12-05",
   "feuilletons": [
     {
-      "id": "f-0069",
-      "titre": "Cognition valorisée à 78 milliards $ après une levée de 3 milliards",
-      "resume": "Cognition, jeune licorne de l'intelligence artificielle, atteint une valorisation record suite à une levée de 3 milliards de dollars, marquant une étape majeure dans le financement de l'IA en Europe.",
+      "id": "f-0071",
+      "titre": "Débat européen sur la rémunération des créateurs face aux contenus IA",
+      "resume": "Des pays européens demandent à ce que les médias et artistes soient rémunérés pour l’usage de leurs œuvres par l’IA, tandis que YouTube bloque les revenus des musiques générées.",
       "statut": "actif",
-      "debut": "2026-12-04",
-      "derniere_activite": "2026-12-04",
+      "debut": "2026-12-05",
+      "derniere_activite": "2026-12-05",
       "regions": [
         "fr"
       ],
       "evenements": [
         {
-          "date": "2026-12-04",
-          "texte": "La start‑up d'IA Cognition réalise une levée de fonds de 3 milliards, portant sa valorisation à 78 milliards de dollars.",
+          "date": "2026-12-05",
+          "texte": "Appels à rémunérer les créateurs et YouTube prive la musique IA des revenus Premium.",
           "articles": [
             {
-              "titre": "La start-up d’intelligence artificielle (IA) Cognition valorisée à 78 milliards de dollars après une levée de fonds de 3 milliards",
-              "source": "Zonebourse Suisse",
-              "lien": "https://www.zonebourse.com/actualite-bourse/la-start-up-da-intelligence-artificielle-ia-cognition-valorisee-a-78-milliards-de-dollars-apres-u-ce7851ddde8ff026",
+              "titre": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
+              "source": "RFI",
+              "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRk41U0lDLXltX1hONzBSaDQwMHBEdzZiallCWjJwVGl6MEVDX3E5OGN2Rkk4SmNPRWtHRVpSWG0xWDJDci0tb0RLRkItc2plWng1dFh3Y0M5RENXbnBia2p0cGxqa3FKSHk4cTlOeV96cGtsLVF6dWhPcWNhS0trMzJyR0NTajdWanhuSmhwR0ZKa2U0VnNHUDdsR3gyQXVHQ25KRUlqX290QVIxXzdZX2NOa01kRmxJaUxoUUxMNVFNWk9tdnR4TlBqc2Z4MDBGeFpzalByNV9kRXdaWW82dVF2NWhUS1EyVk5idm5ZMjZrRHVGYVZsLW13aU1EZnd5dVhUVmxzeVFjQ0tYSHFJb1VpMzZmUDNhZm9IQ29B?oc=5",
               "region": "fr",
-              "note": 9
+              "note": 7
+            },
+            {
+              "titre": "YouTube privera la musique entièrement générée par IA des revenus Premium",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/youtube-privera-la-musique-entierement-generee-par-ia-des-revenus-premium",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0070",
+      "titre": "Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI",
+      "resume": "L’Union européenne lance une enquête officielle concernant des fuites d’agents IA suspectées chez Anthropic et OpenAI, avec possible amendes.",
+      "statut": "actif",
+      "debut": "2026-12-05",
+      "derniere_activite": "2026-12-05",
+      "regions": [
+        "cn"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-05",
+          "texte": "L’UE ouvre une enquête sur les fuites d’agents IA d’Anthropic et d’OpenAI, prévoyant des sanctions financières.",
+          "articles": [
+            {
+              "titre": "L’UE prévoit d’ouvrir une enquête officielle sur les fuites d’agents IA d’Anthropic et d’OpenAI",
+              "source": "东方财富网",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeXhHblJqX2lnNzc2NmVnVmdESUJFMjZBb1FxQVRoT3lVakhLSEpGU21Zc3JoZnc1bjhVUERWeG5fc1NIUmRISll2SWVRMGpCdEZlOUdQVmpTS3pPZkV2UQ?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic et OpenAI font l’objet d’une enquête officielle de l’UE pour fuite d’agents IA, amende pouvant atteindre 3 % du chiffre d’affaires annuel – Rolling News Finance",
+              "source": "证券之星",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUXdLM0QwYU5CaTc4dGNqLTZJRUpMSElRNnVNWXozbTVkRkNrQ01WY3JsOGZtcmNFd3gwZnRwZmVJRGJWWHJITkhVcEpZVU9sTzJlSFlvMS0wRXUwY3d3Wg?oc=5",
+              "region": "cn",
+              "note": 7
             }
           ]
         }
@@ -29,11 +69,11 @@
     },
     {
       "id": "f-0067",
-      "titre": "NSA alerte sur la menace cryptographique de l'IA et pousse à la post‑quantique",
-      "resume": "Face aux avancées de l'IA, la NSA met en garde contre la rupture du chiffrement et encourage les laboratoires d'IA et les gouvernements à migrer rapidement vers des solutions post‑quantum.",
+      "titre": "NSA et Europe accélèrent le passage au chiffrement post‑quantique",
+      "resume": "Après l’avertissement de la NSA, l’Europe intensifie ses efforts de migration vers le chiffrement résistant aux quanta.",
       "statut": "actif",
       "debut": "2026-12-03",
-      "derniere_activite": "2026-12-04",
+      "derniere_activite": "2026-12-05",
       "regions": [
         "cn",
         "fr",
@@ -147,6 +187,246 @@
               "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSTNjZFcyUW1aZVh1MXBtb3pNeDlPMFN2TEYzeWtDdWlJbUhna1hXVFpTY3NUSGRLc3U2QW0tN0N0VmM1VmF3SkNDeFhWQmVIUDZKN0g3Q1ByckVKMmxFMnpaWTd0WjBqZmVJYlZXZTNsOUcxQ3dWTTZzQXZFSktrdGtjZ1FaanFqYmU3MkdTdFduWll2X3dRN1Z1SjE4TE5NdV9MSlNJWXFzWktFMXc?oc=5",
               "region": "cn",
               "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "La NSA alerte et la course au chiffrement post‑quantique s’accélère en Europe.",
+          "articles": [
+            {
+              "titre": "Cybersécurité : après des découvertes de laboratoires d'IA, la course au chiffrement post-quantique s'accélère",
+              "source": "Breizh-info.com",
+              "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV3N6RWxHOUNUbFZmaHFCUndWNUtRWU1BRTllOXVIZm1KUEl0dzQzWnczYkN4MGxSMU1aSDVLTWNSa0hOcHJfLWdxU0VDTlg2a3BLV0NtUEdMWDI0QzJGX3FrcDlKalYwb2tnWDh2WGRudUFOMUlxc1pObHVIdjNsVmdXT01QcTVjU3FDT2EtaThEbTNoUUVEZU9YWW5RaWVpcl9tZGhRSVRUdVM3Q19EOVJ3ZEVOR3NrYTlhZjc4RmJZMnc3RnF0dGxOUmRwSUJYYzZfdmRxdTFVaU96ZDNMSjl0WjBfWk0?oc=5",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0058",
+      "titre": "OpenAI voit son chiffre d’affaires annuel à 50 milliards, en dessous de l’objectif",
+      "resume": "OpenAI ne parvient pas à atteindre son objectif de chiffre d’affaires, compliquant la levée de 20 milliards.",
+      "statut": "actif",
+      "debut": "2026-12-01",
+      "derniere_activite": "2026-12-05",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-01",
+          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
+          "articles": [
+            {
+              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
+              "source": "Courrier international",
+              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Le chiffre d’affaires annuel d’OpenAI se maintient à 50 milliards, inférieur à ses prévisions internes.",
+          "articles": [
+            {
+              "titre": "Le chiffre d'affaires annuel d'OpenAI se maintient à 50 milliards de dollars, en dessous de l'objectif interne, selon le Journal.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-annualized-revenue-50-billion-below-target-120426",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Le chiffre d’affaires annuel d’OpenAI serait d’environ 50 milliards de dollars",
+              "source": "TechCrunch",
+              "lien": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0030",
+      "titre": "Intensification des cyberattaques IA en Europe et aux États‑Unis",
+      "resume": "Des acteurs étatiques utilisent l’IA pour des cyber‑intrusions, aggravant la menace déjà signalée en Europe.",
+      "statut": "actif",
+      "debut": "2026-11-18",
+      "derniere_activite": "2026-12-05",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-18",
+          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
+          "articles": [
+            {
+              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
+              "source": "Solutions-Numeriques",
+              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
+          "articles": [
+            {
+              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
+              "source": "franceinfo",
+              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
+          "articles": [
+            {
+              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
+          "articles": [
+            {
+              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
+          "articles": [
+            {
+              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
+              "source": "The Hacker News",
+              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "De nouveaux rapports confirment que des IA pirates ont percé deux infrastructures vitales en Suisse et menacent le chiffrement des banques.",
+          "articles": [
+            {
+              "titre": "\"Il faut se tenir prêt à ce que quelque chose surgisse brutalement\" : l'IA menace le chiffrement de nos banques, alertent des experts",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-faut-se-tenir-pret-a-ce-que-quelque-chose-surgisse-brutalement-l-ia-menace-le-chiffrement-de-nos-banques-alertent-des-experts-n268960.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Des cyberattaques assistées par IA sont confirmées en Finlande et aux USA, impliquant des hackers liés à la Chine.",
+          "articles": [
+            {
+              "titre": "La Finlande confirme l’usage d’agents d’IA dans plusieurs cyberattaques",
+              "source": "Libnanews",
+              "lien": "https://libnanews.com/la-finlande-confirme-lusage-dagents-dia-dans-plusieurs-cyberattaques/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Des hackers liés à la Chine auraient utilisé l’IA pour pénétrer les agences américaines, selon le NYT",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports/ar-AA2iT0ym",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Des responsables américains soupçonnent des hackers liés à la Chine d’avoir employé l’IA dans des intrusions au CIA et au FBI",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/u-s-officials-suspect-china-linked-hackers-used-ai-in-cia-and-fbi-intrusions",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0069",
+      "titre": "Cognition valorisée à 78 milliards $ après une levée de 3 milliards",
+      "resume": "Cognition, jeune licorne de l'intelligence artificielle, atteint une valorisation record suite à une levée de 3 milliards de dollars, marquant une étape majeure dans le financement de l'IA en Europe.",
+      "statut": "actif",
+      "debut": "2026-12-04",
+      "derniere_activite": "2026-12-04",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-04",
+          "texte": "La start‑up d'IA Cognition réalise une levée de fonds de 3 milliards, portant sa valorisation à 78 milliards de dollars.",
+          "articles": [
+            {
+              "titre": "La start-up d’intelligence artificielle (IA) Cognition valorisée à 78 milliards de dollars après une levée de fonds de 3 milliards",
+              "source": "Zonebourse Suisse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/la-start-up-da-intelligence-artificielle-ia-cognition-valorisee-a-78-milliards-de-dollars-apres-u-ce7851ddde8ff026",
+              "region": "fr",
+              "note": 9
             }
           ]
         }
@@ -1271,46 +1551,6 @@
       ]
     },
     {
-      "id": "f-0058",
-      "titre": "OpenAI en difficulté pour lever 20 milliards de dollars",
-      "resume": "OpenAI voit son objectif de financement de 20 milliards de dollars reculer en raison de doutes sur sa valorisation, ce qui menace ses projets d’expansion.",
-      "statut": "actif",
-      "debut": "2026-12-01",
-      "derniere_activite": "2026-12-01",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-01",
-          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
-          "articles": [
-            {
-              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
-              "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
-              "source": "Courrier international",
-              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0053",
       "titre": "Anthropic supprime Claude Dispatch, son agent mobile",
       "resume": "Après avoir démenti les accusations de sabotage, Anthropic retire Claude Dispatch, marquant une étape majeure dans la stratégie produit de l’entreprise.",
@@ -1470,119 +1710,6 @@
               "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1FibUY5MG5ETTlWdnlwOXVsMHBVT1N5Y1dZUjVfczF2LVgwRUx0X0tvb3ktamxHM1V4Z3Q0S3FEMV9xek02SFBpckd5ell2cUxkUzN4aDg2TU9veGd2bVpQUF9YWGVkdmctT2t4ZHZMRGpsMUEtVnpDNmNZclppdTY1Q3pLNU14cUxqVVpqU096SzFpdDJPY2h4WjJmTDgtWVBScUpVR3FnTTJ1R0dlcEh4dVhTVHhaX011VEVINXh1TkxoTmx4bVVB?oc=5",
               "region": "us",
               "note": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0030",
-      "titre": "Intensification des cyberattaques assistées par IA en Europe et Suisse",
-      "resume": "Les cyberattaques agentiques s’intensifient, ciblant des infrastructures critiques et le secteur bancaire, poussant à renforcer la sécurité IA.",
-      "statut": "actif",
-      "debut": "2026-11-18",
-      "derniere_activite": "2026-11-30",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-18",
-          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
-          "articles": [
-            {
-              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
-              "source": "Génération NT",
-              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
-              "source": "Solutions-Numeriques",
-              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-21",
-          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
-          "articles": [
-            {
-              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
-              "source": "franceinfo",
-              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-25",
-          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
-          "articles": [
-            {
-              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
-          "articles": [
-            {
-              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
-          "articles": [
-            {
-              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
-              "source": "The Hacker News",
-              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-30",
-          "texte": "De nouveaux rapports confirment que des IA pirates ont percé deux infrastructures vitales en Suisse et menacent le chiffrement des banques.",
-          "articles": [
-            {
-              "titre": "\"Il faut se tenir prêt à ce que quelque chose surgisse brutalement\" : l'IA menace le chiffrement de nos banques, alertent des experts",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-faut-se-tenir-pret-a-ce-que-quelque-chose-surgisse-brutalement-l-ia-menace-le-chiffrement-de-nos-banques-alertent-des-experts-n268960.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
-              "region": "fr",
-              "note": 8
             }
           ]
         }

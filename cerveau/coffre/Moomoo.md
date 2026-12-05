@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-13 : Applications et services IA"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Applications_et_services_IA
+  - community/Alibaba
 ---
 
 # Moomoo
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Applications_et_services_IA
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

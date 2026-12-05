@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-10  Autres articles]] - degree 3, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-12-2.md"
 type: "document"
-community: "DeepSeek V4.1 Pro"
+community: "Nanjing University of Aeronautics and Astronautics"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek_V41_Pro
+  - community/Nanjing_University_of_Aeronautics_and_Astronautics
 ---
 
 # Chine : comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro
+#graphify/document #graphify/EXTRACTED #community/Nanjing_University_of_Aeronautics_and_Astronautics

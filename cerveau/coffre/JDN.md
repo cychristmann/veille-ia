@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-17-1.md"
+source_file: "feuilletons/f-0022.md"
 type: "concept"
-community: "AI Act"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Technical_Marking
 ---
 
 # JDN
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Article 50]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

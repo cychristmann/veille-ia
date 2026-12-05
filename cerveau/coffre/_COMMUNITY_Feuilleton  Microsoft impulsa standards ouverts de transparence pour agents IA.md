@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Feuilleton : Microsoft impulsa standards ouverts de transparence pour agents IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Cortex]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Feuilleton Snowflake lance des agents IA autonomes pour les entreprises]] - document - feuilletons/f-0042.md
-- [[Snowflake]] - concept - feuilletons/f-0013.md
+- [[Incident de triche à l'examen coréen via IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Initiatives d'éducation et de recherche en IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Risques de bulle et volatilité du marché de l'IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/Feuilleton__Microsoft_impulsa_standards_ouverts_de_transparence_pour_agents_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-
-## Top bridge nodes
-- [[Snowflake]] - degree 3, connects to 1 community
-- [[Cortex]] - degree 2, connects to 1 community

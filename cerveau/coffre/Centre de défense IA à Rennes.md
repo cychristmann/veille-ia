@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t3.md"
 type: "concept"
-community: "Veille France 2026-11-13"
+community: "Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-13
+  - community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques
 ---
 
 # Centre de défense IA à Rennes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-13
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques

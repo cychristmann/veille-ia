@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Claude Code"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_France_2026-12-05
 ---
 
 # Claude Ship
@@ -18,9 +18,10 @@ tags:
 - [[GitHub]] - `references` [EXTRACTED]
 - [[PR Steward]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Applications et produits IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-25]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

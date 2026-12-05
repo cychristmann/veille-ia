@@ -23,8 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-12  Anthropic et concurrence]] - degree 5, connects to 1 community

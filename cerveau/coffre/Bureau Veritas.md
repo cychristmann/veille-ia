@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : IA industrielle et automobile"
+community: "Veille France 2026-11-09 : Applications sociétales et culturelles de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
+  - community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
 ---
 
 # Bureau Veritas
@@ -14,4 +14,4 @@ tags:
 - [[Topo Solutions]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
