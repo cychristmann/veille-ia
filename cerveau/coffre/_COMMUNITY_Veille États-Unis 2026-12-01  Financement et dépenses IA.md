@@ -27,8 +27,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15  Recherche, outils et modèles IA]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 2 communities

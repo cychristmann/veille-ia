@@ -1257,7 +1257,7 @@
    "id": "2026-12-03-1",
    "date": "2026-12-03",
    "echeance": "2026-12-06",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Claude",
    "sections": [
     "fr",
@@ -1276,13 +1276,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 31,
+   "resolu_le": "2026-12-06"
   },
   {
    "id": "2026-12-03-2",
    "date": "2026-12-03",
    "echeance": "2026-12-06",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "France",
    "sections": [
     "fr"
@@ -1298,13 +1300,15 @@
    "probabilite_ia": 0.72,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 3,
+   "resolu_le": "2026-12-06"
   },
   {
    "id": "2026-12-03-3",
    "date": "2026-12-03",
    "echeance": "2026-12-06",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "SpaceX",
    "sections": [
     "fr",
@@ -1323,7 +1327,9 @@
    "probabilite_ia": 0.65,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 1,
+   "resolu_le": "2026-12-06"
   },
   {
    "id": "2026-12-04-1",
@@ -1462,6 +1468,75 @@
    "phrase_ia": "",
    "rejoue": false,
    "probabilite_ia": 0.71,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-06-1",
+   "date": "2026-12-06",
+   "echeance": "2026-12-09",
+   "statut": "en_cours",
+   "entite": "Anthropic",
+   "sections": [
+    "us"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 7,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Anthropic : au plus 7 articles (États-Unis) sur les 3 prochains jours",
+   "raisonnement": "Anthropic aux États‑Unis montre une forte dynamique avec 8 articles hier, puis un léger repli ; le pic récent suggère que la limite supérieure de 7 articles sera probablement dépassée.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-06-2",
+   "date": "2026-12-06",
+   "echeance": "2026-12-09",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Gemini dans Outils & code a connu une hausse continue ces deux dernières semaines, et le prochain lancement de Gemini 1.5 devrait générer au moins 4 articles.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.74,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-06-3",
+   "date": "2026-12-06",
+   "echeance": "2026-12-09",
+   "statut": "en_cours",
+   "entite": "Copilot",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 5,
+   "horizon": 3,
+   "probabilite": 0.56,
+   "enonce": "Copilot : au moins 5 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Copilot a récemment vu un ralentissement après la mise à jour majeure de fin novembre ; le seuil « au moins 5 articles » sur toutes sections reste plausible mais moins certain, d'où une probabilité modérée.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.62,
    "probabilite_stat": 0.59,
    "historique": "12/20",
    "methode": "melange"

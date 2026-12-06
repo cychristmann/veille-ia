@@ -1,23 +1,21 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Claude Code
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[AWS Aurora PostgreSQL]] - code - veilles/veille-ia-dev-2026-12-04-t1.md
 - [[Amap]] - concept - dossiers/2026-11-12-2.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
 - [[Apiiro]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
 - [[Astrolabe Studio]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 - [[CAM Software]] - code - veilles/veille-ia-dev-2026-11-26-t5.md
 - [[CROO Skill]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
 - [[Chasseurs d'essaim]] - concept - dossiers/2026-11-12-2.md
-- [[Claude Code]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Claude Code]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[Claude Opus]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 - [[Claude Trading Skills]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 - [[Eclipse Enclave]] - concept - veilles/veille-ia-dev-2026-11-19-t2.md
@@ -29,7 +27,6 @@ members: 30
 - [[SEOpen]] - code - veilles/veille-ia-dev-2026-12-04-t1.md
 - [[TrojanPony Malware]] - concept - veilles/veille-ia-dev-2026-11-30-t4.md
 - [[Twelve Weeks]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
 - [[Veille Outils & code 2026-11-18  Analyse de performance, coûts et gouvernance]] - document - veilles/veille-ia-dev-2026-11-18-t4.md
 - [[Veille Outils & code 2026-11-26 (T5)]] - document - veilles/veille-ia-dev-2026-11-26-t5.md
 - [[Veille Outils & code 2026-11-30]] - document - veilles/veille-ia-dev-2026-11-30-t1.md
@@ -47,48 +44,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Codex]]
-- 6 edges to [[_COMMUNITY_Veille France 2026-12-05]]
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
-- 3 edges to [[_COMMUNITY_Cursor]]
+- 6 edges to [[_COMMUNITY_Veille Outils & code 2026-11-14_2]]
+- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 4 edges to [[_COMMUNITY_Cursor]]
+- 4 edges to [[_COMMUNITY_CoreWeave]]
 - 2 edges to [[_COMMUNITY_ICAID]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 2 edges to [[_COMMUNITY_Gemini 4 Live]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 2 edges to [[_COMMUNITY_Artex]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-20_1]]
+- 2 edges to [[_COMMUNITY_AI Market Volatility]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Q.ANT]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  IA dans la culture et les médias]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
 - 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Impact sociétal et culturel]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]]
-- 1 edge to [[_COMMUNITY_Claude_2]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-30 (Part 2)]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t3)]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
 
 ## Top bridge nodes
-- [[Claude Code]] - degree 80, connects to 37 communities
+- [[Claude Code]] - degree 80, connects to 36 communities
 - [[Veille Outils & code 2026-12-03]] - degree 4, connects to 2 communities
 - [[Veille Outils & code 2026-11-30]] - degree 6, connects to 1 community
 - [[Veille Outils & code 2026-11-18  Analyse de performance, coûts et gouvernance]] - degree 2, connects to 1 community

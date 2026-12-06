@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t6.md"
 type: "concept"
-community: "AWS"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Meta
 ---
 
 # Broadcom
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-11-11  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/Meta

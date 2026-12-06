@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Veille États-Unis 2026-11-12 : IA en santé et sciences de la vie
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

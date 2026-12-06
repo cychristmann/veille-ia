@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 ---
 
 # Veille États-Unis 2026-12-04 : Recherche, santé et éducation
@@ -20,4 +20,4 @@ tags:
 - [[Phys.org]] - `references` [EXTRACTED]
 - [[Times Higher Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises

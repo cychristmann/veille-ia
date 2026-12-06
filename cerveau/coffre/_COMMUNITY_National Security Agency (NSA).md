@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Adoption IA en entreprise]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Afep-Medef]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Chine  78 normes internationales IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Google-Agent]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[IA et relation humaine]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Impact IA sur l'information locale]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Protection des données personnelles avec IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Veille France 2026-11-25  Société, éthique et éducation]] - document - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[CISA]] - concept - dossiers/2026-12-03-1.md
+- [[CNSA 2.0]] - concept - dossiers/2026-12-06-1.md
+- [[Dossier Pression de la NSA pour la cryptographie post-quantique]] - document - dossiers/2026-12-03-1.md
+- [[Interdiction UE des deepfakes sexuels]] - concept - veilles/veille-ia-fr-2026-12-03-t2.md
+- [[National Cyber Security Centre (NCSC)]] - concept - dossiers/2026-12-03-1.md
+- [[National Security Agency (NSA)]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
+- [[Office of the National Cyber Director]] - concept - dossiers/2026-12-03-1.md
+- [[Veille France 2026-12-03  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +23,16 @@ members: 8
 TABLE source_file, type FROM #community/National_Security_Agency_NSA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+
+## Top bridge nodes
+- [[National Security Agency (NSA)]] - degree 8, connects to 3 communities
+- [[CISA]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-03  Régulation et législation]] - degree 3, connects to 1 community
+- [[CNSA 2.0]] - degree 2, connects to 1 community

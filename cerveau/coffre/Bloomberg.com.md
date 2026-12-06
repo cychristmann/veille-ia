@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # Bloomberg.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

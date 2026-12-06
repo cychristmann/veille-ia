@@ -1,48 +1,24 @@
 ---
 type: community
-members: 35
+members: 11
 ---
 
 # Veille États-Unis 2026-11-13 : Développements et investissements corporatifs
 
-**Members:** 35 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Bloomberg Technology]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[IDC]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Lenovo]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[OceanBase]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[PANSTONE GPC]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Qualcomm]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Reuters]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Tuya Smart]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - document - veilles/veille-ia-cn-2026-11-19-t2.md
-- [[Veille Chine 2026-11-24]] - document - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - document - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Vyoma.AI]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Xiamen University]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
+- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
+- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
+- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
+- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
+- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,17 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_NVIDIA_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Doubao]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 2 communities
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
-- [[Veille Chine 2026-11-24]] - degree 6, connects to 1 community
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - degree 4, connects to 1 community
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities

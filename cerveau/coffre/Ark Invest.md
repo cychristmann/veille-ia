@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t1.md"
 type: "concept"
-community: "OpenRouter"
+community: "Veille États-Unis 2026-11-21 : Anthropic & Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenRouter
+  - community/Veille_États-Unis_2026-11-21__Anthropic__Riemann
 ---
 
 # Ark Invest
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenRouter
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-21__Anthropic__Riemann

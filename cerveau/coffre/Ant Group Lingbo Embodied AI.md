@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t6.md"
 type: "concept"
-community: "Claude Code"
+community: "Anthropic IPO"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Anthropic_IPO
 ---
 
 # Ant Group Lingbo Embodied AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Anthropic_IPO

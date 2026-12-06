@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t4.md"
 type: "document"
-community: "Amazon SageMaker Canvas"
+community: "Mistral AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon_SageMaker_Canvas
+  - community/Mistral_AI
 ---
 
 # Veille Outils & code 2026-11-15 (T4)
@@ -14,4 +14,4 @@ tags:
 - [[AWS Emulator]] - `references` [EXTRACTED]
 - [[Amazon SageMaker Canvas]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon_SageMaker_Canvas
+#graphify/document #graphify/EXTRACTED #community/Mistral_AI

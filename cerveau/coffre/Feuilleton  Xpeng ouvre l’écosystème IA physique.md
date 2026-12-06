@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "document"
-community: "Jensen Huang"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/SAP
 ---
 
 # Feuilleton : Xpeng ouvre l’écosystème IA physique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Xpeng]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/SAP

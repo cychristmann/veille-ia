@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[AI Governance and Regulation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[AI Misinformation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[Academic Integrity and AI Detection]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Alipay]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Huawei Xingmang]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +23,16 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-21
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-21]] - degree 10, connects to 4 communities
+- [[Huawei Xingmang]] - degree 2, connects to 1 community
+- [[Alipay]] - degree 2, connects to 1 community

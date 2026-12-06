@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0059.md"
 type: "document"
-community: "Veille Chine 2026-11-23 : Matériel & puissance de calcul IA"
+community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA
+  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
 ---
 
 # Barron's
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Amazon lève 13 milliards]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA
+#graphify/document #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière

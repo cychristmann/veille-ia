@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Pretxt]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
+- [[Barracuda]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

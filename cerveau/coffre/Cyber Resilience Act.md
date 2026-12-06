@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Bay Security"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/Veille_France_2026-11-18
 ---
 
 # Cyber Resilience Act
 
-#graphify/concept #graphify/EXTRACTED #community/Bay_Security
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18

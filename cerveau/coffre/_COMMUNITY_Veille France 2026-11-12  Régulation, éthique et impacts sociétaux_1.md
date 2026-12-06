@@ -1,20 +1,28 @@
 ---
 type: community
-members: 7
+members: 15
 ---
 
 # Veille France 2026-11-12 : Régulation, éthique et impacts sociétaux
 
-**Members:** 7 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Jacek Rozenek]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Notion]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[Notion AI]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[ORONI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - document - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - document - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Yann Le Cun]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +30,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_France_2026-11-12__Régulation_éthique_et_impacts_sociétaux
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - degree 5, connects to 1 community
-- [[Notion]] - degree 4, connects to 1 community
-- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - degree 2, connects to 1 community

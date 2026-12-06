@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t4.md"
 type: "document"
-community: "Central South University"
+community: "Veille Outils & code 2026-11-17 (T4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Central_South_University
+  - community/Veille_Outils__code_2026-11-17_T4
 ---
 
 # Veille États-Unis 2026-11-16 : Sécurité, éthique et marché financier
@@ -14,4 +14,4 @@ tags:
 - [[ARTEX AI Hacking Tool]] - `cites` [EXTRACTED]
 - [[FBI AI Threat Reports]] - `cites` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Central_South_University
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T4

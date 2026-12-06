@@ -24,9 +24,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_AI Act_1]]
 - 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Claude_2]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
 - [[Technical Marking]] - degree 6, connects to 4 communities

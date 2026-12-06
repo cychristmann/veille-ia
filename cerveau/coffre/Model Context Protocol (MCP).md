@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-28-t3.md"
 type: "concept"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Model Context Protocol (MCP)
 
 ## Connections
+- [[A2a-gateway]] - `references` [EXTRACTED]
 - [[AI Gateway]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
@@ -23,5 +24,6 @@ tags:
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30  Autres articles]] - `references` [EXTRACTED]
 - [[datasette-mcp]] - `implements` [EXTRACTED]
+- [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

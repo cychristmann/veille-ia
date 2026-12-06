@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-20-3.md"
+source_file: "feuilletons/f-0071.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : Outils et plateformes IA"
+community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
+  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
 ---
 
 # RFI
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic IPO]] - `references` [EXTRACTED]
 - [[Feuilleton  Débat européen sur la rémunération des créateurs face aux contenus IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA

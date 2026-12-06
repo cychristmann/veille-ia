@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Jensen Huang"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/SAP
 ---
 
 # Physical AI Ecosystem
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Xpeng]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/SAP

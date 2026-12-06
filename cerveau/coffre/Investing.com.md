@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Sciences et Avenir"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sciences_et_Avenir
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Investing.com
 
-#graphify/concept #graphify/EXTRACTED #community/Sciences_et_Avenir
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

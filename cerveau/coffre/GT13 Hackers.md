@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t3.md"
 type: "concept"
-community: "Veille France 2026-11-13"
+community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-13
+  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
 ---
 
 # GT13 Hackers
@@ -14,4 +14,4 @@ tags:
 - [[Agentic AI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-13
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA

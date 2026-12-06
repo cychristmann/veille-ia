@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
 - [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
@@ -13,13 +13,11 @@ members: 13
 - [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
 - [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
 - [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-05-t2.md
-- [[MiniMax M4.1]] - concept - veilles/veille-ia-cn-2026-12-05-t2.md
 - [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
 - [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
 - [[Samsara]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
 - [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
-- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
 - [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -31,18 +29,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Claude_2]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Artex]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26]] - degree 13, connects to 5 communities
+- [[Veille France 2026-11-26]] - degree 13, connects to 6 communities
 - [[ANSM]] - degree 6, connects to 3 communities
-- [[MiniMax]] - degree 3, connects to 1 community
 - [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community

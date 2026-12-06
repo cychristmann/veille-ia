@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "Cyberattaque IA"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cyberattaque_IA
+  - community/FBI
 ---
 
 # Artex (IA Tool)
@@ -17,4 +17,4 @@ tags:
 - [[FBI]] - `conceptually_related_to` [EXTRACTED]
 - [[National Crime Information Center]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cyberattaque_IA
+#graphify/concept #graphify/EXTRACTED #community/FBI

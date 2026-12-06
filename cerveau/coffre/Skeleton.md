@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "EVA-Bench"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EVA-Bench
+  - community/Technical_Marking
 ---
 
 # Skeleton
 
-#graphify/concept #graphify/EXTRACTED #community/EVA-Bench
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

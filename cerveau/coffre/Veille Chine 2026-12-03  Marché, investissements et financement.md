@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "WSJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/WSJ
 ---
 
 # Veille Chine 2026-12-03 : Marché, investissements et financement
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/document #graphify/EXTRACTED #community/WSJ

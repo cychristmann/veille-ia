@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t4.md"
 type: "document"
-community: "无界进化 (INFevo)"
+community: "GPT-6 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/无界进化_INFevo
+  - community/GPT-6_Astra
 ---
 
 # Is AI destroying the arts? These Tampa Bay professors are mixed
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/无界进化_INFevo
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

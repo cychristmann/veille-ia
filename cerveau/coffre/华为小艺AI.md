@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
+community: "Siemens"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+  - community/Siemens
 ---
 
 # 华为小艺AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+#graphify/concept #graphify/EXTRACTED #community/Siemens

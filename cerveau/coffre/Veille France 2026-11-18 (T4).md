@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t4.md"
 type: "document"
-community: "Comité d'experts français"
+community: "Mistral AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Mistral_AI
 ---
 
 # Veille France 2026-11-18 (T4)
@@ -15,4 +15,4 @@ tags:
 - [[Mistral AI]] - `references` [EXTRACTED]
 - [[Rejouis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/Mistral_AI

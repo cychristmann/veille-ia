@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
+source_file: "veilles/veille-ia-fr-2026-11-15-t4.md"
 type: "concept"
-community: "CoreWeave"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/IBM
 ---
 
 # IBM
@@ -22,4 +22,4 @@ tags:
 - [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Marchés et finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/IBM

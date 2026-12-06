@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-12-01  Autres articles]] - document - veilles/veille-ia-fr-2026-12-01-t6.md
+- [[Trust3 AI]] - code - veilles/veille-ia-us-2026-11-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

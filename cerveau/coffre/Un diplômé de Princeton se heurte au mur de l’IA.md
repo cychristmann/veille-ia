@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t1.md"
 type: "concept"
-community: "Ministry of Education"
+community: "Tencent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ministry_of_Education
+  - community/Tencent
 ---
 
 # Un diplômé de Princeton se heurte au mur de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-28  Société et politique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ministry_of_Education
+#graphify/concept #graphify/EXTRACTED #community/Tencent

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t1.md"
 type: "document"
-community: "Veille France 2026-12-05 : IA industrielle et économique"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05__IA_industrielle_et_économique
+  - community/Federal_Reserve
 ---
 
 # Veille France 2026-11-23 : Régulation et gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - `references` [EXTRACTED]
 - [[Comité de l'usage de l'intelligence artificielle (Santé)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05__IA_industrielle_et_économique
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

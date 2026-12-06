@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-2.md"
 type: "document"
-community: "JPMorgan"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # Les résultats de Nvidia pèsent sur la tech : réaction d'une stratège
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/JPMorgan
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

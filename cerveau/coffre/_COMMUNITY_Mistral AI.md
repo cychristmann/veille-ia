@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Mistral AI
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Quartz en Français]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
+- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Mistral AI]] - concept - feuilletons/f-0062.md
+- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
+- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
+- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
+- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Siemens]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
-- 1 edge to [[_COMMUNITY_Meta_2]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-03]] - degree 16, connects to 6 communities
-- [[Quartz en Français]] - degree 3, connects to 1 community
+- [[Mistral AI]] - degree 16, connects to 9 communities
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community

@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # CoreWeave
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
-- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
-- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
+- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,19 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Q.ANT]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
 
 ## Top bridge nodes
-- [[CoreWeave]] - degree 10, connects to 6 communities
-- [[Veille France 2026-11-11]] - degree 7, connects to 5 communities
-- [[Sandisk]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community

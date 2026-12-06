@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-13 : Industrie et fabrication"
+community: "Dossier : Jouets dotés de chatbots IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+  - community/Dossier__Jouets_dotés_de_chatbots_IA
 ---
 
 # NIH
@@ -15,4 +15,4 @@ tags:
 - [[Llama]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA

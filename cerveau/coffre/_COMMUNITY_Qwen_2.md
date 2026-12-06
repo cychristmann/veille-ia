@@ -1,17 +1,25 @@
 ---
 type: community
-members: 4
+members: 12
 ---
 
 # Qwen
 
-**Members:** 4 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Retail IA Agents]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[Risks of IA Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[SpaceX Satellite IA Project]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[Veille France 2026-11-26  Autres articles]] - document - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +27,15 @@ members: 4
 TABLE source_file, type FROM #community/Qwen
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-13]] - degree 17, connects to 7 communities

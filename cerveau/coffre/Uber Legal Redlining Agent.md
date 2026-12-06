@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-13 : Industrie et fabrication"
+community: "Uber Legal Redlining Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+  - community/Uber_Legal_Redlining_Agent
 ---
 
 # Uber Legal Redlining Agent
@@ -15,4 +15,4 @@ tags:
 - [[OpenSearch]] - `references` [EXTRACTED]
 - [[Redis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+#graphify/concept #graphify/EXTRACTED #community/Uber_Legal_Redlining_Agent

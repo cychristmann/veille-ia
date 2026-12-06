@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "NSA"
+community: "Verda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Verda
 ---
 
 # Ripik.ai
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Verda

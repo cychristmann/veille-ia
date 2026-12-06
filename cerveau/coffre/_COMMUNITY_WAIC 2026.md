@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # WAIC 2026
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
+- [[Xi Jinping]] - concept - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 

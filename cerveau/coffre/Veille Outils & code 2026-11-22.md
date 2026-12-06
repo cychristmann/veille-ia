@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t2.md"
 type: "document"
-community: "Claude"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/NVIDIA
 ---
 
 # Veille Outils & code 2026-11-22
@@ -37,4 +37,4 @@ tags:
 - [[WaitFeed]] - `references` [EXTRACTED]
 - [[gitroots]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

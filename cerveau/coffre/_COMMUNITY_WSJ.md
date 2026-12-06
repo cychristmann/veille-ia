@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[altspark Inc.]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[Veille Chine 2026-12-03  Marché, investissements et financement]] - document - veilles/veille-ia-cn-2026-12-03-t4.md
 
 ## Live Query (requires Dataview plugin)
 

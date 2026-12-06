@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "Cyberattaque IA"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cyberattaque_IA
+  - community/FBI
 ---
 
 # CIA
@@ -16,4 +16,4 @@ tags:
 - [[Cyberattaque IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cyberattaque_IA
+#graphify/concept #graphify/EXTRACTED #community/FBI

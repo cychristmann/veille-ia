@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[AI Hallucination Challenges]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
-- [[Baidu AI Models]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
-- [[Cisco AI Revenue Performance]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
-- [[DAI 2026“物理世界AI前沿安全”研讨会]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
-- [[Veille Chine 2026-11-13  Régulation, compétition et marché]] - document - veilles/veille-ia-cn-2026-11-13-t4.md
-- [[Veille Chine 2026-11-14  Stratégie, gouvernance et recherche IA]] - document - veilles/veille-ia-cn-2026-11-14-t1.md
-- [[上海市科学数据管理办法]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
-- [[吴清：深化人工智能与资本市场双向赋能研究]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
-- [[李彦宏：人工智能的下一幕是智能组织]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
-- [[第七届中国人工智能大赛]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
-- [[腾讯闭门会比喻被误读为裁员50%]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
-- [[让人工智能技术潜力更好转化为生产率增长]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[Apple]] - concept - veilles/veille-ia-fr-2026-11-15-t1.md
+- [[Apple AI Agent]] - concept - dossiers/2026-11-20-1.md
+- [[Dossier OpenAI vs Apple]] - document - dossiers/2026-11-28-1.md
+- [[Feuilleton Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
+- [[Google Assistant]] - concept - dossiers/2026-11-20-1.md
+- [[Harbor]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[HomeView 27.2.1]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Logic Pro]] - code - veilles/veille-ia-fr-2026-11-09-t2.md
+- [[OpenAI vs Apple Legal Dispute]] - concept - dossiers/2026-11-29-2.md
+- [[Siri AI]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - document - veilles/veille-ia-fr-2026-11-08-t1.md
+- [[macOS]] - concept - dossiers/2026-11-20-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +27,39 @@ members: 12
 TABLE source_file, type FROM #community/Apple
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Grok]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-29  Applications sectorielles de l’IA_1]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
+- 1 edge to [[_COMMUNITY_Gemini_2]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+
+## Top bridge nodes
+- [[Apple]] - degree 34, connects to 22 communities
+- [[Apple AI Agent]] - degree 9, connects to 5 communities
+- [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - degree 4, connects to 3 communities
+- [[OpenAI vs Apple Legal Dispute]] - degree 2, connects to 1 community
+- [[Dossier OpenAI vs Apple]] - degree 2, connects to 1 community

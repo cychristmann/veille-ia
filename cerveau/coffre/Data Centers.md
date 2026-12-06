@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0024.md"
+source_file: "veilles/veille-ia-us-2026-12-06-t3.md"
 type: "concept"
-community: "Veille France 2026-11-26"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Google
 ---
 
 # Data Centers
@@ -16,5 +16,6 @@ tags:
 - [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - `references` [EXTRACTED]
 - [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Google

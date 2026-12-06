@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0066.md"
 type: "document"
-community: "Hugging Face"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Veille_Chine_2026-11-29
 ---
 
 # Nvidia envisage d'acheter Hugging Face
@@ -14,4 +14,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

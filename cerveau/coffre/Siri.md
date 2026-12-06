@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA"
+community: "Veille France 2026-11-09 : Applications sociétales et culturelles de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+  - community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
 ---
 
 # Siri
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - `references` [EXTRACTED]
 - [[iOS 27.3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA

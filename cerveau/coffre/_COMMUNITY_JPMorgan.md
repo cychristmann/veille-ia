@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # JPMorgan
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Canto-2]] - concept - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Hyundai Card]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[SID-2]] - concept - feuilletons/f-0031.md
-- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - document - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
+- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - document - feuilletons/f-0036.md
+- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Lean]] - concept - feuilletons/f-0036.md
+- [[Mathlib]] - concept - feuilletons/f-0036.md
+- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
+- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
+- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
 
 ## Top bridge nodes
-- [[JPMorgan]] - degree 8, connects to 4 communities
-- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 1 community
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - degree 3, connects to 1 community
-- [[SID-2 Agentic Search Model]] - degree 2, connects to 1 community
+- [[Hypothèse de Riemann]] - degree 11, connects to 4 communities
+- [[Isabelle Gallagher]] - degree 2, connects to 1 community
+- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - degree 2, connects to 1 community

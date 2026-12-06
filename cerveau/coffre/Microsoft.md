@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
+type: "concept"
 community: "Microsoft"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Microsoft
 ---
@@ -32,6 +32,7 @@ tags:
 - [[Dynamics 365]] - `references` [EXTRACTED]
 - [[Enterprise AI Agent Platform]] - `references` [EXTRACTED]
 - [[Feuilleton  Microsoft transforme Copilot en système d’exploitation du travail]] - `references` [EXTRACTED]
+- [[Feuilleton Microsoft impulsa standards ouverts]] - `conceptually_related_to` [EXTRACTED]
 - [[Foundry IQ]] - `references` [EXTRACTED]
 - [[IBM]] - `conceptually_related_to` [EXTRACTED]
 - [[John Langford]] - `references` [EXTRACTED]
@@ -67,9 +68,10 @@ tags:
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Sécurité et confiance IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Windows 11]] - `implements` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

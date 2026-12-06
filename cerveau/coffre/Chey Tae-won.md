@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t7.md"
 type: "concept"
-community: "Veille Chine 2026-11-23"
+community: "Veille France 2026-11-25 : Médias, divertissement et communication"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23
+  - community/Veille_France_2026-11-25__Médias_divertissement_et_communication
 ---
 
 # Chey Tae-won
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SK Group]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Médias_divertissement_et_communication

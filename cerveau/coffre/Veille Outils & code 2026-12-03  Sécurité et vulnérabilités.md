@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t3.md"
 type: "document"
-community: "Parallel AI"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Parallel_AI
+  - community/Qwen
 ---
 
 # Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités
@@ -14,4 +14,4 @@ tags:
 - [[GitHub AI Security Scans]] - `references` [EXTRACTED]
 - [[Sec-ACE]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Parallel_AI
+#graphify/document #graphify/EXTRACTED #community/Qwen

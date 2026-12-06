@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
-- [[Donald Trump]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
-- [[Pékin]] - concept - dossiers/2026-11-12-1.md
-- [[USA]] - concept - dossiers/2026-11-28-3.md
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,16 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
 
 ## Top bridge nodes
-- [[Donald Trump]] - degree 5, connects to 4 communities
-- [[Megaspeed]] - degree 3, connects to 1 community
-- [[USA]] - degree 3, connects to 1 community
-- [[Alice Huang]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 2 communities

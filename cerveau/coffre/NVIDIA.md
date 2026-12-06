@@ -166,6 +166,7 @@ tags:
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Wall Street]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 

@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # KT
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Data Center Financing]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Société Générale]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - document - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Huawei Ascend]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[LongCat-2.5]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Terminal Bench]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/KT
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_2]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - degree 3, connects to 1 community

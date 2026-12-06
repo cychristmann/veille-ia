@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Qwen-Audio-3.1-Live"
+community: "Veille France 2026-11-23 : Marchés financiers et économiques"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qwen-Audio-31-Live
+  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
 ---
 
 # LlamaFactory
 
-#graphify/code #graphify/EXTRACTED #community/Qwen-Audio-31-Live
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques

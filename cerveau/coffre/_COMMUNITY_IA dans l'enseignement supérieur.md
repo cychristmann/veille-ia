@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI in Education]] - concept - veilles/veille-ia-cn-2026-12-04-t5.md
-- [[Veille Chine 2026-12-04  Société, éducation et talents]] - document - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[IA dans l'enseignement supérieur]] - concept - veilles/veille-ia-cn-2026-11-13-t1.md
+- [[Veille Chine 2026-11-13  Éducation et formation]] - document - veilles/veille-ia-cn-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 

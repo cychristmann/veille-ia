@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
 type: "document"
-community: "ASML"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Qwen
 ---
 
 # Veille Chine 2026-11-13
@@ -29,4 +29,4 @@ tags:
 - [[Unisound]] - `references` [EXTRACTED]
 - [[Zhipu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ASML
+#graphify/document #graphify/EXTRACTED #community/Qwen

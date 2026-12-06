@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t5.md"
 type: "concept"
-community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
+community: "AWS Quick"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+  - community/AWS_Quick
 ---
 
 # Datasette Agent
@@ -15,4 +15,4 @@ tags:
 - [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - `references` [EXTRACTED]
 - [[datasette-llm]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+#graphify/concept #graphify/EXTRACTED #community/AWS_Quick

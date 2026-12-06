@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "Bigger coding-agent patches don’t prove over-editing, study finds"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
 ---
 
 # RailCall
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/concept #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds

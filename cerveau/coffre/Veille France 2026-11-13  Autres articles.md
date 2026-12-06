@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t5.md"
 type: "document"
-community: "Solana"
+community: "Nscale"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Solana
+  - community/Nscale
 ---
 
 # Veille France 2026-11-13 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Retail VR]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Solana
+#graphify/document #graphify/EXTRACTED #community/Nscale

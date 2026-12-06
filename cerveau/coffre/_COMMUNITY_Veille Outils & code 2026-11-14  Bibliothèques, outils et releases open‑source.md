@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Outils & code 2026-11-14 : Bibliothèques, outils et releases open‑source
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI麦可 (AI Maike)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[Veille Chine 2026-11-16  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[豆包工作 (Doubao Work)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[豆包工作台 (Doubao Workbench)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
+- [[Veille Outils & code 2026-11-14  Bibliothèques, outils et releases open‑source]] - document - veilles/veille-ia-dev-2026-11-14-t4.md
+- [[XYBench]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
+- [[agent-desktop]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

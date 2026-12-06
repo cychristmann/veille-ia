@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Claude"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/AI_Governance
 ---
 
 # Li Qiang
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Governance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

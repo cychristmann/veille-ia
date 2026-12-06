@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS credsd daemon]] - concept - veilles/veille-ia-dev-2026-12-05-t6.md
-- [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - document - veilles/veille-ia-dev-2026-12-05-t6.md
+- [[Context Studio]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Starburst]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

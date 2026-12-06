@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
 ---
 
 # Raphaël Gaillard
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Comité d'experts français]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière

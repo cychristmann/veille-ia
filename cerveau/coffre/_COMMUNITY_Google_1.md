@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Google
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
-- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - document - feuilletons/f-0036.md
-- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Lean]] - concept - feuilletons/f-0036.md
-- [[Mathlib]] - concept - feuilletons/f-0036.md
-- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
-- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
+- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Intel]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
+- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-13]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 11, connects to 4 communities
-- [[Isabelle Gallagher]] - degree 2, connects to 1 community
-- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - degree 2, connects to 1 community
+- [[Intel]] - degree 7, connects to 2 communities

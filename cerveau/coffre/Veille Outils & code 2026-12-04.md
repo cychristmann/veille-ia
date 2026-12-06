@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "document"
-community: "ChatGPT"
+community: "HM Treasury"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/HM_Treasury
 ---
 
 # Veille Outils & code 2026-12-04
@@ -27,4 +27,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[datasette-graphql]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/HM_Treasury

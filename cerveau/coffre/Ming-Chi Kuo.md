@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "Ming-Chi Kuo"
+community: "CAC 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ming-Chi_Kuo
+  - community/CAC_40
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/Ming-Chi_Kuo
+#graphify/concept #graphify/EXTRACTED #community/CAC_40

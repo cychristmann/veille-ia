@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t2.md"
 type: "concept"
-community: "Veille France 2026-11-30 : Infrastructure et performances techniques"
+community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
+  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
 ---
 
 # Ericsson
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière

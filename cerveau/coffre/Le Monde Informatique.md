@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Le Monde Informatique
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

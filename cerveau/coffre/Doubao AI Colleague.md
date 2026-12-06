@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29"
+community: "Q.ANT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/QANT
 ---
 
 # Doubao AI Colleague
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-05  Applications de l'IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/QANT

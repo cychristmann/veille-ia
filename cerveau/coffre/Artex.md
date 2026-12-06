@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "Veille États-Unis 2026-11-18"
+community: "Artex"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18
+  - community/Artex
 ---
 
 # Artex
@@ -32,7 +32,8 @@ tags:
 - [[Sysper]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18
+#graphify/code #graphify/EXTRACTED #community/Artex

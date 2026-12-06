@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Trust3 AI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Hugging Face Transformers]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

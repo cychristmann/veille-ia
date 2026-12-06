@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t1.md"
 type: "document"
-community: "HM Treasury"
+community: "Veille États-Unis 2026-12-03"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/Veille_États-Unis_2026-12-03
 ---
 
 # Veille États-Unis 2026-11-29 : Régulation et politiques publiques
@@ -14,4 +14,4 @@ tags:
 - [[HM Treasury]] - `cites` [EXTRACTED]
 - [[UNESCO]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HM_Treasury
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille Chine 2026-11-15 : Éthique, société et relations homme‑machine
@@ -16,4 +16,4 @@ tags:
 - [[汽车之家 (Autohome)]] - `references` [EXTRACTED]
 - [[网易新闻 (NetEase News)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

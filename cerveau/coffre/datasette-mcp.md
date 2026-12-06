@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # datasette-mcp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Model Context Protocol (MCP)]] - `implements` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

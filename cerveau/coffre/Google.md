@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
+type: "concept"
 community: "Google"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Google
 ---
@@ -21,6 +21,7 @@ tags:
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
 - [[Cyberattaque IA]] - `references` [EXTRACTED]
+- [[DeepMind]] - `references` [INFERRED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
@@ -72,5 +73,6 @@ tags:
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Google

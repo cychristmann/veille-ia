@@ -11,6 +11,7 @@ tags:
 # IA
 
 ## Connections
+- [[Discovery Loop]] - `references` [EXTRACTED]
 - [[YouTube]] - `calls` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02

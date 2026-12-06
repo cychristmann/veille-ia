@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Microsoft
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[18 Jobs ‘A Recession Can’t Kill & Artificial Intelligence Can’t Take’]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[A Layman Thinks About AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[AI roadmap for ecology foundation models, Nov 2026]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Barzilay and Collins Win the 2026 Pritzker Prize for AI in Science Research Excellence]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[CEO Talks Rémy Baume on Using Customer Insights and AI to Drive Growth at Printemps]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Future of AI brain models sparks debate]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[How AI Security Models Are Redefining Banking Resilience]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Japan's Atlas raises $626K for relationship-building AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[LightSite AI Reports Gaps in Website Answers to AI Agent Requests]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta Expands Instagram AI Age Checks Worldwide]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta's AI Bot Won’t Revolutionize Your Finances]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Microsoft's $5,899 AI Laptop Is Here, and You Should Absolutely Not Buy It]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[PODCAST Anthropic heads for the ultimate AI benchmark]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[US and China are failing the same AI race, only differently]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Veille États-Unis 2026-11-12]] - document - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Adobe MAX 2026]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Bioreactors]] - concept - feuilletons/f-0017.md
+- [[CAA]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[CLARA]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Daft Punk]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[DeepL Aure]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[ECHO]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[GTA VI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Google DeepMind Hurricane Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Japanese Bias in AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Kick]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Krea]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[LEGO]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[MiniMax Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Mozart AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Ogilvy]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[Palo]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Project Screen Test]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Project Sight Span]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Veille Chine 2026-11-11  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Veille France 2026-11-13  Applications & Outils IA]] - document - veilles/veille-ia-fr-2026-11-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +36,9 @@ members: 16
 TABLE source_file, type FROM #community/Microsoft
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-13  Applications & Outils IA]] - degree 10, connects to 1 community

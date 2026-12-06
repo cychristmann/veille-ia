@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Outils & code 2026-11-12 : Sécurité et gouvernance
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Urban Governance Initiative]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[NSA Warning on AI and Encryption]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Netskope Skylight AI]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[PBOC AI Policy Evaluation]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Project Solas]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Stripe AI Acquisition]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Veille Chine 2026-12-03  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 

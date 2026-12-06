@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille France 2026-11-23 : Marchés financiers et économiques
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Geoffrey Irving]] - concept - dossiers/2026-11-29-1.md
+- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 

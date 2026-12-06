@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CERN]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Nolej]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Siri]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Take Two]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[iOS 27.3]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[DeepSeek Flash]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Ergo]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Nemotron]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - document - veilles/veille-ia-dev-2026-12-04-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +22,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Artex]]
+- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - degree 5, connects to 1 community
-- [[Siri]] - degree 3, connects to 1 community
+- [[Ergo]] - degree 3, connects to 2 communities
+- [[Nemotron]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - degree 5, connects to 1 community
+- [[DeepSeek Flash]] - degree 2, connects to 1 community

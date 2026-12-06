@@ -1,18 +1,20 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-22-t1.md"
-type: "concept"
-community: "AWS Quick"
+source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
+type: "code"
+community: "Grok"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/AWS_Quick
+  - community/Grok
 ---
 
 # AWS Quick
 
 ## Connections
+- [[Grok]] - `references` [EXTRACTED]
 - [[Meta Ads]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille Outils & code 2026-11-13 (T6)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_Quick
+#graphify/code #graphify/EXTRACTED #community/Grok

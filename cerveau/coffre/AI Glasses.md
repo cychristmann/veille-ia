@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "Régulation de l'IA en Chine"
+community: "SpaceX and Anthropic listings flip the US stock supply story"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Régulation_de_lIA_en_Chine
+  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
 ---
 
 # AI Glasses
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Régulation_de_lIA_en_Chine
+#graphify/code #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story

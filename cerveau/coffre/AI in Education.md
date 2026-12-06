@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t5.md"
 type: "concept"
-community: "IA dans l'enseignement supérieur"
+community: "Parallel AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_dans_lenseignement_supérieur
+  - community/Parallel_AI
 ---
 
 # AI in Education
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-04  Société, éducation et talents]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur
+#graphify/concept #graphify/EXTRACTED #community/Parallel_AI

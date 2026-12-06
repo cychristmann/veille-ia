@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-29-1.md"
+source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
 community: "DeepMind"
 tags:
@@ -20,6 +20,7 @@ tags:
 - [[Gemini Decisions]] - `references` [EXTRACTED]
 - [[Gemini Robotics 2.5]] - `references` [EXTRACTED]
 - [[Google]] - `references` [INFERRED]
+- [[Google]] - `references` [INFERRED]
 - [[Neel Nanda]] - `references` [EXTRACTED]
 - [[Shane Legg]] - `references` [EXTRACTED]
 - [[Signal]] - `references` [EXTRACTED]
@@ -28,5 +29,6 @@ tags:
 - [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-25 (T3)]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/DeepMind

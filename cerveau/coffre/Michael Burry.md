@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
 type: "concept"
-community: "AWS"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Meta
 ---
 
 # Michael Burry
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/Meta

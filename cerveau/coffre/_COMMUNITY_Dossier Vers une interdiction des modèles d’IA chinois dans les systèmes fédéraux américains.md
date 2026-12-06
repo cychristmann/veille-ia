@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Hub]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Dario Amodei (Anthropic)]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Entire Git Forge：面向编码智能体重构 Git 协作方式]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - document - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[智能体 AI 架构：当前挑战与未来机遇]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
-- [[Hub]] - degree 2, connects to 1 community
+- [[Dario Amodei (Anthropic)]] - degree 2, connects to 1 community

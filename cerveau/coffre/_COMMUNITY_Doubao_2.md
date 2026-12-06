@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[L&T Technology Services]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[SDVault.ai]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
 
 ## Live Query (requires Dataview plugin)
 

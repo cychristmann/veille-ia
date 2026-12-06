@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "Traficom (Finland)"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Traficom_Finland
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Traficom (Finland)
 
-#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-2.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Grok"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Grok
 ---
 
 # Directive européenne de 2024 sur les violences faites aux femmes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Omnibus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/EXTRACTED #community/Grok

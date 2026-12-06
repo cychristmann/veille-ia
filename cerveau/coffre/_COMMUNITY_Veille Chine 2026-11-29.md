@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Veille Chine 2026-11-29
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[2027款深蓝L07 AI激光版]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[AIGC Detection Systems]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Black Myth Wukong]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
-- [[Peking University]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Zhang Chaoyang]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[“一带一路”能源合作伙伴关系]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[中文在线]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[常州工程职院]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[搜狐]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[李德仁]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[李政道研究所]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[European Union]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
+- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
+- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hugging Face]] - concept - dossiers/2026-11-23-1.md
+- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
+- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
+- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
+- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Claude_2]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-29]] - degree 15, connects to 4 communities
+- [[Hugging Face]] - degree 13, connects to 5 communities
+- [[Inkling 2 Mini]] - degree 3, connects to 1 community
+- [[Nimble]] - degree 2, connects to 1 community
+- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[Nvidia envisage d'acheter Hugging Face]] - degree 2, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Enterprise RAG Systems]] - concept - veilles/veille-ia-dev-2026-11-16-t5.md
-- [[Veille Outils & code 2026-11-16  Recherche, méthodologies et analyses d’agents IA]] - document - veilles/veille-ia-dev-2026-11-16-t5.md
+- [[Feuilleton Interdiction des applications et IA de deepfakes non consentis dans l'UE]] - document - feuilletons/f-0063.md
+- [[Régulation UE sur les deepfakes]] - concept - feuilletons/f-0063.md
 
 ## Live Query (requires Dataview plugin)
 

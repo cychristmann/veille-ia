@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "Bifrost"
+community: "ASE Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bifrost
+  - community/ASE_Technology
 ---
 
 # Taiwan Fore Electronics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASE Technology]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bifrost
+#graphify/concept #graphify/EXTRACTED #community/ASE_Technology

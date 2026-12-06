@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-23-3.md"
 type: "concept"
-community: "Corvic AI"
+community: "Ming-Chi Kuo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Corvic_AI
+  - community/Ming-Chi_Kuo
 ---
 
 # Vertex AI
 
-#graphify/concept #graphify/EXTRACTED #community/Corvic_AI
+#graphify/concept #graphify/EXTRACTED #community/Ming-Chi_Kuo

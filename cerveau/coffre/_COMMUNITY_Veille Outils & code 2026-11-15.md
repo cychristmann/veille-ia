@@ -1,20 +1,28 @@
 ---
 type: community
-members: 7
+members: 15
 ---
 
 # Veille Outils & code 2026-11-15
 
-**Members:** 7 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Bulle spéculative de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Dollar IA (ROI)]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Déploiement de l'IA à l'échelle]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Gains de productivité de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Recrutement en IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Startups IA azuréennes]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - document - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Claude Fable]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[CoReMem]] - concept - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[DuckLake]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[GoDaddy]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[OpenAI Daybreak]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[datasette-vega]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +30,18 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-15
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_AWS Quick]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_2]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 6 communities
+- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 5 communities

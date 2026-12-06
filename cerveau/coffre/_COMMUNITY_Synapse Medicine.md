@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Synapse Medicine
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-11-29  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[优必选 Walker S3 工业人形机器人]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[芯海科技 K7 系列车规 ASIL-D MCU]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
+- [[Equasens]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Synapse Medicine]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Veille France 2026-11-12  Applications IA en santé et société]] - document - veilles/veille-ia-fr-2026-11-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/Synapse_Medicine
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-12  Applications IA en santé et société]] - degree 2, connects to 1 community

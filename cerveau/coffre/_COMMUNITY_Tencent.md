@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Tencent
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[DFly2]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Hunyuan AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[IA-native Strategy]] - concept - dossiers/2026-11-12-2.md
-- [[LG Energy Solution]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[Samsung SDI]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[Sanmina]] - concept - veilles/veille-ia-us-2026-11-10-t6.md
-- [[Tencent]] - concept - veilles/veille-ia-cn-2026-11-20-t2.md
-- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[Veille Chine 2026-11-20  Finances & Investissements]] - document - veilles/veille-ia-cn-2026-11-20-t3.md
-- [[Veille États-Unis 2026-11-10  Marché, concurrence et tendances]] - document - veilles/veille-ia-us-2026-11-10-t6.md
-- [[Yuanbao AI App]] - concept - veilles/veille-ia-cn-2026-11-19-t2.md
+- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Un diplômé de Princeton se heurte au mur de l’IA]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +23,3 @@ members: 11
 TABLE source_file, type FROM #community/Tencent
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-
-## Top bridge nodes
-- [[Tencent]] - degree 16, connects to 9 communities
-- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - degree 4, connects to 1 community

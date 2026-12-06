@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t7.md"
 type: "document"
-community: "Veille France 2026-12-02"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Elon_Musk
 ---
 
 # Veille Outils & code 2026-12-03 T7
@@ -16,4 +16,4 @@ tags:
 - [[Leave a Nest]] - `references` [EXTRACTED]
 - [[PlusAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

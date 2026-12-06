@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "Gemini 4 Live"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Gemini_4_Live
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Mastercard
@@ -16,4 +16,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Gemini_4_Live
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

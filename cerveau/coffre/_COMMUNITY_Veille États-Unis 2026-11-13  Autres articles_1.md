@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Triche par IA en Corée du Sud, les examens sous haute tension]] - document - dossiers/2026-11-22-2.md
+- [[Veille Chine 2026-11-28  Infrastructure et calcul]] - document - veilles/veille-ia-cn-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

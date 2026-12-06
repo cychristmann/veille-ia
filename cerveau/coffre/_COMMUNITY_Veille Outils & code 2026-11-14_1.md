@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Veille Outils & code 2026-11-14
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
-- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Threat Intelligence Group]] - concept - veilles/veille-ia-us-2026-11-18-t5.md
+- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_IBM]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Claude_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 5 communities
-- [[Grok Bot]] - degree 2, connects to 1 community
-- [[Claude API]] - degree 2, connects to 1 community
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 3 communities
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - degree 5, connects to 1 community
+- [[NCSC]] - degree 2, connects to 1 community
+- [[Threat Intelligence Group]] - degree 2, connects to 1 community

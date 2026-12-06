@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-13 : Industrie et fabrication
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[LangGraph]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[OpenSearch]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Redis]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Uber Legal Redlining Agent]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

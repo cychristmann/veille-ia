@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t2.md"
 type: "document"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "National Security Agency (NSA)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/National_Security_Agency_NSA
 ---
 
 # Veille France 2026-12-03 : Régulation et législation
@@ -15,4 +15,4 @@ tags:
 - [[Interdiction UE des deepfakes sexuels]] - `references` [EXTRACTED]
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/document #graphify/EXTRACTED #community/National_Security_Agency_NSA

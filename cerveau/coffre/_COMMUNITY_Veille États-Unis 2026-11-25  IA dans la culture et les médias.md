@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille États-Unis 2026-11-25 : IA dans la culture et les médias
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_2]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities
+- [[llm-gemini]] - degree 2, connects to 1 community

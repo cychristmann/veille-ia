@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-20-t2.md"
+source_file: "feuilletons/f-0014.md"
 type: "concept"
 community: "Tencent"
 tags:

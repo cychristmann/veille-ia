@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "concept"
-community: "AWS"
+community: "Veille Outils & code 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Veille_Outils__code_2026-11-25
 ---
 
 # David Tepper
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-25

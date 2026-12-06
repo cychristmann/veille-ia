@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille Chine 2026-11-24 : Applications sectorielles"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-24__Applications_sectorielles
+  - community/Gemini_4_Hydrogen
 ---
 
 # GPT-6.1 Sol
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen

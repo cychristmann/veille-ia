@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-3.md"
 type: "concept"
-community: "Amazon"
+community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
 ---
 
 # Sequoia Capital
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Decart]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière

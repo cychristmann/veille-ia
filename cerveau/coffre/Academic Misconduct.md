@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Incident FAA et Intelligence Artificielle"
+community: "Veille États-Unis 2026-12-03 : Applications sectorielles et santé"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Incident_FAA_et_Intelligence_Artificielle
+  - community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
 ---
 
 # Academic Misconduct
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Central South University]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Incident_FAA_et_Intelligence_Artificielle
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé

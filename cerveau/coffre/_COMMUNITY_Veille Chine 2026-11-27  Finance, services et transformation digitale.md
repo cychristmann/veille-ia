@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - degree 3, connects to 1 community

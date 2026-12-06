@@ -1,30 +1,23 @@
 ---
 type: community
-members: 17
+members: 10
 ---
 
 # CoreWeave
 
-**Members:** 17 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
-- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
-- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
-- [[ElevenLabs]] - code - veilles/veille-ia-us-2026-11-17-t3.md
-- [[Feuilleton  Intensification des cyberattaques IA]] - document - feuilletons/f-0030.md
-- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
-- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
-- [[NCSC]] - concept - dossiers/2026-11-18-2.md
-- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
-- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
-- [[Threat Intelligence Group]] - concept - dossiers/2026-11-30-1.md
-- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
-- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - document - veilles/veille-ia-us-2026-11-17-t3.md
-- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
-- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
+- [[CSIRT Europe]] - concept - feuilletons/f-0032.md
+- [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[Claude Ship]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[GitHub]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Microsoft Agent Framework]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[PR Steward]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[PyPI]] - concept - feuilletons/f-0032.md
+- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - document - veilles/veille-ia-dev-2026-11-18-t3.md
+- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,24 +27,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Google_2]]
-- 2 edges to [[_COMMUNITY_Microsoft_1]]
+- 4 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Cyberattaque IA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-20  Impact sociétal et culturel]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Artex]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[IBM]] - degree 10, connects to 5 communities
-- [[AI Cyberattack]] - degree 7, connects to 5 communities
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 2 communities
-- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - degree 4, connects to 2 communities
-- [[Feuilleton  Intensification des cyberattaques IA]] - degree 3, connects to 2 communities
+- [[Claude Ship]] - degree 12, connects to 6 communities
+- [[Microsoft Agent Framework]] - degree 8, connects to 4 communities
+- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - degree 4, connects to 3 communities
+- [[GitHub]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Veille Outils & code 2026-11-20
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
 - [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
@@ -15,11 +15,9 @@ members: 12
 - [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
 - [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
 - [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
 - [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
 - [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
 - [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +28,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
 - [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 1 community
-- [[Naver]] - degree 2, connects to 1 community
+- [[Morgan Stanley]] - degree 3, connects to 1 community

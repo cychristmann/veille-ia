@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Microsoft"
+community: "Veille France 2026-11-25 : Santé, médecine et recherche"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Veille_France_2026-11-25__Santé_médecine_et_recherche
 ---
 
 # E. Philippe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BFM]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Santé_médecine_et_recherche

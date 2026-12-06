@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Code-driven AI illustrations are more useful than images from dedicated image models
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[BigGo Finance]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t3.md"
 type: "concept"
-community: "Amazon SageMaker Canvas"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_SageMaker_Canvas
+  - community/Mistral_AI
 ---
 
 # Amazon SageMaker Canvas
@@ -15,4 +15,4 @@ tags:
 - [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_SageMaker_Canvas
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

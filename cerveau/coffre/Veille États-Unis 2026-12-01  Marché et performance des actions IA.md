@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t6.md"
 type: "document"
-community: "KT"
+community: "Veille États-Unis 2026-12-01 : Marché et performance des actions IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/KT
+  - community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
 ---
 
 # Veille États-Unis 2026-12-01 : Marché et performance des actions IA
@@ -15,4 +15,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Société Générale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/KT
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA

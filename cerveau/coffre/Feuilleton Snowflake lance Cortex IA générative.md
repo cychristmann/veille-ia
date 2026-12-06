@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "document"
-community: "Feuilleton: Snowflake lance Cortex IA générative"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+  - community/DeepSeek_V41_Pro
 ---
 
 # Feuilleton: Snowflake lance Cortex IA générative
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro

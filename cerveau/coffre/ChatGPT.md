@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "Gemini 4 Live"
+community: "ChatGPT"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Gemini_4_Live
+  - community/ChatGPT
 ---
 
 # ChatGPT
@@ -16,6 +16,7 @@ tags:
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[ChatGPT Wallet]] - `references` [EXTRACTED]
+- [[Dossier L’IA comme solution à la pénurie de compétences]] - `conceptually_related_to` [EXTRACTED]
 - [[Mastercard]] - `references` [EXTRACTED]
 - [[Minor Hotels]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
@@ -31,4 +32,4 @@ tags:
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Gemini_4_Live
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

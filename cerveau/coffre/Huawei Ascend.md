@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "LongCat-2.5"
+community: "KT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LongCat-25
+  - community/KT
 ---
 
 # Huawei Ascend
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LongCat-2.5]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LongCat-25
+#graphify/concept #graphify/EXTRACTED #community/KT

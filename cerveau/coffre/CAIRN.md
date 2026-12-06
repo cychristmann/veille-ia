@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
+community: "How to Test LLM State Tracking With a StateBench-Style Deployment Log"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+  - community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+#graphify/concept #graphify/EXTRACTED #community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log

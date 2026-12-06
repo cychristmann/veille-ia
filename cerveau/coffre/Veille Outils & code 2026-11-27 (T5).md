@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t5.md"
 type: "document"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Veille Outils & code 2026-11-27 (T5)
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

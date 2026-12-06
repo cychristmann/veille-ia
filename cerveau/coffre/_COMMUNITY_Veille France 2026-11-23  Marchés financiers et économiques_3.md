@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-26  Applications industrielles]] - document - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Veille IA US 2026-12-03 T1]] - document - veilles/veille-ia-us-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

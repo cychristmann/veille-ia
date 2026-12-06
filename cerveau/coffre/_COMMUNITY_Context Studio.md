@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[GNAT Foundry AI Safety Code]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[OpenAI dot]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[Veille Outils & code 2026-12-05  Autres articles]] - document - veilles/veille-ia-dev-2026-12-05-t7.md
 
 ## Live Query (requires Dataview plugin)
 

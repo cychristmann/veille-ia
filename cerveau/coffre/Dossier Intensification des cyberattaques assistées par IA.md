@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "document"
-community: "Cyberattaque IA"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cyberattaque_IA
+  - community/FBI
 ---
 
 # Dossier: Intensification des cyberattaques assistées par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Artex (IA Tool)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cyberattaque_IA
+#graphify/document #graphify/EXTRACTED #community/FBI

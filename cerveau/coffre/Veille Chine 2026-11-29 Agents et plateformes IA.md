@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t1.md"
 type: "document"
-community: "Quartz en Français"
+community: "Veille Chine 2026-11-27 : IA industrielle et automobile"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quartz_en_Français
+  - community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
 ---
 
 # Veille Chine 2026-11-29: Agents et plateformes IA
@@ -14,4 +14,4 @@ tags:
 - [[Chatterfly]] - `references` [EXTRACTED]
 - [[teamai-cli]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quartz_en_Français
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile

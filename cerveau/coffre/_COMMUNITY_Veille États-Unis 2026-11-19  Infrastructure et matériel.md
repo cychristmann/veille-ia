@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Veille États-Unis 2026-11-19 : Infrastructure et matériel
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[La Tribune]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Maddyness]] - concept - feuilletons/f-0022.md
-- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Tidal]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Ash]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Chronos-3]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Crashtral]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[DualEntry Accounting AI Benchmark]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[FLUX 3.1 Image]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Google DeepMind AI Safety Paper]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Gradio]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[HilbNets]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Hugging Face ZeroGPU]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Qwen 4]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Qwen4-35B-A3B]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Veille Outils & code 2026-12-05]] - document - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Veille Outils & code 2026-12-06]] - document - veilles/veille-ia-dev-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +31,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 3 edges to [[_COMMUNITY_ChatGPT_1]]
+- 2 edges to [[_COMMUNITY_Qwen]]
+- 2 edges to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
-- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Microsoft_3]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-27]] - degree 22, connects to 11 communities
+- [[Veille Outils & code 2026-12-05]] - degree 17, connects to 8 communities
+- [[MiniMax]] - degree 6, connects to 3 communities
+- [[Veille Outils & code 2026-12-06]] - degree 8, connects to 2 communities
+- [[Qwen4-35B-A3B]] - degree 5, connects to 2 communities

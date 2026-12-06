@@ -1,24 +1,16 @@
 ---
 type: community
-members: 11
+members: 3
 ---
 
 # Veille Outils & code 2026-11-14
 
-**Members:** 11 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
-- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
-- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - document - dossiers/2026-11-16-2.md
+- [[Les résultats de Nvidia pèsent sur la tech  réaction d'une stratège]] - document - dossiers/2026-11-16-2.md
+- [[Nvidia en pleine épreuve  la concurrence de DeepSeek menace sa domination dans l'IA]] - document - dossiers/2026-11-16-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA_1]]
-- 2 edges to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Dell]] - degree 12, connects to 7 communities
-- [[Nvidia HGX B300]] - degree 2, connects to 1 community
+- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - degree 3, connects to 1 community

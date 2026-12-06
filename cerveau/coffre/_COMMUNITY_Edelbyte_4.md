@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[HPE]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[Bay Security]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 

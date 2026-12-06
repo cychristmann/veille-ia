@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-24 : Recherche académique et collaborations
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Dianli ETF Jingshun (159158)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[JinJing XinNeng (01783)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[Shengmei Semiconductor]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - document - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[Régulation de l'IA en Chine]] - concept - veilles/veille-ia-cn-2026-12-03-t3.md
+- [[Veille Chine 2026-12-03  Autres articles]] - document - veilles/veille-ia-cn-2026-12-03-t6.md
+- [[Veille Chine 2026-12-03  Politiques, régulation et standards]] - document - veilles/veille-ia-cn-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

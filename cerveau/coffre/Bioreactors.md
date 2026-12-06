@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0017.md"
 type: "concept"
-community: "NVIDIA"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Microsoft
 ---
 
 # Bioreactors
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CLARA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Siemens
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 2 communities

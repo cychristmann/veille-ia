@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "document"
-community: "Hugging Face"
+community: "MedGemma 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/MedGemma_2
 ---
 
 # Veille Chine 2026-12-04 : Recherche, modèles et technologies avancées
@@ -15,4 +15,4 @@ tags:
 - [[MedGemma 2]] - `references` [EXTRACTED]
 - [[openJiuwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/MedGemma_2

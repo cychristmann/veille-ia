@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t7.md"
 type: "concept"
-community: "Veille Chine 2026-11-26 : Autres articles"
+community: "Veille États-Unis 2026-11-27 : Sécurité et cybermenaces"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Autres_articles
+  - community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
 ---
 
 # Xinghaitu
@@ -14,4 +14,4 @@ tags:
 - [[Bochuan Data]] - `shares_data_with` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces

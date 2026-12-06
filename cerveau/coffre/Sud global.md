@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "Apple"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Apple
+  - community/AMD
 ---
 
 # Sud global
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Appel à l’action de Bridgetown]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Apple
+#graphify/concept #graphify/INFERRED #community/AMD

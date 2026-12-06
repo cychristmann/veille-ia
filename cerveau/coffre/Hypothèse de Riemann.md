@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t3.md"
 type: "concept"
-community: "Google"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/JPMorgan
 ---
 
 # Hypothèse de Riemann
@@ -23,4 +23,4 @@ tags:
 - [[Shing-Tong Yau]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

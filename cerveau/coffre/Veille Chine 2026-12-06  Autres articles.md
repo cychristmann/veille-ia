@@ -1,0 +1,17 @@
+---
+source_file: "veilles/veille-ia-cn-2026-12-06-t6.md"
+type: "document"
+community: "AI Agents"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/AI_Agents
+---
+
+# Veille Chine 2026-12-06 : Autres articles
+
+## Connections
+- [[Géopolitique de l'IA]] - `conceptually_related_to` [EXTRACTED]
+- [[Événements et compétitions IA]] - `conceptually_related_to` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/AI_Agents

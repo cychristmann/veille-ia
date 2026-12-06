@@ -1,0 +1,28 @@
+---
+type: community
+members: 3
+---
+
+# Veille France 2026-11-19 : Autres articles
+
+**Members:** 3 nodes
+
+## Members
+- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Veille_France_2026-11-19__Autres_articles
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Agents_1]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 3 communities

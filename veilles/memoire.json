@@ -1,67 +1,53 @@
 {
-  "maj": "2026-12-05",
+  "maj": "2026-12-06",
   "feuilletons": [
     {
-      "id": "f-0071",
-      "titre": "Débat européen sur la rémunération des créateurs face aux contenus IA",
-      "resume": "Des pays européens demandent à ce que les médias et artistes soient rémunérés pour l’usage de leurs œuvres par l’IA, tandis que YouTube bloque les revenus des musiques générées.",
+      "id": "f-0073",
+      "titre": "OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse",
+      "resume": "OpenAI annonce que son intelligence artificielle a réussi à réfuter la conjecture de Poincaré 4D lisse, une avancée majeure en mathématiques.",
       "statut": "actif",
-      "debut": "2026-12-05",
-      "derniere_activite": "2026-12-05",
+      "debut": "2026-12-06",
+      "derniere_activite": "2026-12-06",
       "regions": [
-        "fr"
+        "us"
       ],
       "evenements": [
         {
-          "date": "2026-12-05",
-          "texte": "Appels à rémunérer les créateurs et YouTube prive la musique IA des revenus Premium.",
+          "date": "2026-12-06",
+          "texte": "OpenAI affirme que son IA a réfuté la conjecture de Poincaré 4D lisse sans vérification indépendante immédiate.",
           "articles": [
             {
-              "titre": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
-              "source": "RFI",
-              "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRk41U0lDLXltX1hONzBSaDQwMHBEdzZiallCWjJwVGl6MEVDX3E5OGN2Rkk4SmNPRWtHRVpSWG0xWDJDci0tb0RLRkItc2plWng1dFh3Y0M5RENXbnBia2p0cGxqa3FKSHk4cTlOeV96cGtsLVF6dWhPcWNhS0trMzJyR0NTajdWanhuSmhwR0ZKa2U0VnNHUDdsR3gyQXVHQ25KRUlqX290QVIxXzdZX2NOa01kRmxJaUxoUUxMNVFNWk9tdnR4TlBqc2Z4MDBGeFpzalByNV9kRXdaWW82dVF2NWhUS1EyVk5idm5ZMjZrRHVGYVZsLW13aU1EZnd5dVhUVmxzeVFjQ0tYSHFJb1VpMzZmUDNhZm9IQ29B?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "YouTube privera la musique entièrement générée par IA des revenus Premium",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/youtube-privera-la-musique-entierement-generee-par-ia-des-revenus-premium",
-              "region": "fr",
-              "note": 7
+              "titre": "OpenAI affirme que son IA a réfuté la conjecture de Poincaré 4D lisse, et personne ne l’a vérifiée",
+              "source": "Startup Fortune",
+              "lien": "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/",
+              "region": "us",
+              "note": 8
             }
           ]
         }
       ]
     },
     {
-      "id": "f-0070",
-      "titre": "Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI",
-      "resume": "L’Union européenne lance une enquête officielle concernant des fuites d’agents IA suspectées chez Anthropic et OpenAI, avec possible amendes.",
+      "id": "f-0072",
+      "titre": "Discovery Loop lève 1,2 milliard de dollars pour la science par l'IA",
+      "resume": "La start-up Discovery Loop lève 1,2 milliard de dollars pour accélérer les découvertes scientifiques grâce à l'intelligence artificielle.",
       "statut": "actif",
-      "debut": "2026-12-05",
-      "derniere_activite": "2026-12-05",
+      "debut": "2026-12-06",
+      "derniere_activite": "2026-12-06",
       "regions": [
-        "cn"
+        "fr"
       ],
       "evenements": [
         {
-          "date": "2026-12-05",
-          "texte": "L’UE ouvre une enquête sur les fuites d’agents IA d’Anthropic et d’OpenAI, prévoyant des sanctions financières.",
+          "date": "2026-12-06",
+          "texte": "Discovery Loop réalise une levée de fonds massive de 1,2 milliard de dollars pour décupler le rythme des découvertes scientifiques par l'IA.",
           "articles": [
             {
-              "titre": "L’UE prévoit d’ouvrir une enquête officielle sur les fuites d’agents IA d’Anthropic et d’OpenAI",
-              "source": "东方财富网",
-              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeXhHblJqX2lnNzc2NmVnVmdESUJFMjZBb1FxQVRoT3lVakhLSEpGU21Zc3JoZnc1bjhVUERWeG5fc1NIUmRISll2SWVRMGpCdEZlOUdQVmpTS3pPZkV2UQ?oc=5",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Anthropic et OpenAI font l’objet d’une enquête officielle de l’UE pour fuite d’agents IA, amende pouvant atteindre 3 % du chiffre d’affaires annuel – Rolling News Finance",
-              "source": "证券之星",
-              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUXdLM0QwYU5CaTc4dGNqLTZJRUpMSElRNnVNWXozbTVkRkNrQ01WY3JsOGZtcmNFd3gwZnRwZmVJRGJWWHJITkhVcEpZVU9sTzJlSFlvMS0wRXUwY3d3Wg?oc=5",
-              "region": "cn",
-              "note": 7
+              "titre": "Discovery Loop lève 1,2 milliard de dollars pour décupler le rythme des découvertes scientifiques grâce à l’intelligence artificielle",
+              "source": "L'Usine Digitale",
+              "lien": "https://www.usine-digitale.fr/intelligence-artificielle/ia-generative/discovery-loop-leve-12-milliard-de-dollars-pour-decupler-le-rythme-des-decouvertes-scientifiques-grace-a-lintelligence-artificielle.VB5WX3GWRFGRFH3ZWN4FPF4F7A.html",
+              "region": "fr",
+              "note": 8
             }
           ]
         }
@@ -69,11 +55,11 @@
     },
     {
       "id": "f-0067",
-      "titre": "NSA et Europe accélèrent le passage au chiffrement post‑quantique",
-      "resume": "Après l’avertissement de la NSA, l’Europe intensifie ses efforts de migration vers le chiffrement résistant aux quanta.",
+      "titre": "Failles de chiffrement et urgence du chiffrement post-quantique",
+      "resume": "OpenAI et Anthropic identifient des faiblesses dans la cryptographie, tandis que la NSA et les agences internationales alertent sur les risques liés au chiffrement et accélèrent la transition vers des solutions post-quantiques.",
       "statut": "actif",
       "debut": "2026-12-03",
-      "derniere_activite": "2026-12-05",
+      "derniere_activite": "2026-12-06",
       "regions": [
         "cn",
         "fr",
@@ -199,6 +185,120 @@
               "source": "Breizh-info.com",
               "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV3N6RWxHOUNUbFZmaHFCUndWNUtRWU1BRTllOXVIZm1KUEl0dzQzWnczYkN4MGxSMU1aSDVLTWNSa0hOcHJfLWdxU0VDTlg2a3BLV0NtUEdMWDI0QzJGX3FrcDlKalYwb2tnWDh2WGRudUFOMUlxc1pObHVIdjNsVmdXT01QcTVjU3FDT2EtaThEbTNoUUVEZU9YWW5RaWVpcl9tZGhRSVRUdVM3Q19EOVJ3ZEVOR3NrYTlhZjc4RmJZMnc3RnF0dGxOUmRwSUJYYzZfdmRxdTFVaU96ZDNMSjl0WjBfWk0?oc=5",
               "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "texte": "OpenAI et Anthropic confirment que des chiffrements protégeant internet ont des faiblesses, provoquant des avertissements des autorités.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic taisent les failles de chiffrement trouvées par leurs IA inédites",
+              "source": "Martin Cid Magazine",
+              "lien": "https://fr.martincid.com/technologie/openai-et-anthropic-taisent-les-failles-de-chiffrement-trouvees-par-leurs-ia-inedites/",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI et Anthropic disent avoir identifié des «faiblesses» dans la cryptographie, sans «menace immédiate»",
+              "source": "Le Temps",
+              "lien": "https://www.letemps.ch/cyber/intelligence-artificielle/openai-et-anthropic-disent-avoir-identifie-des-faiblesses-dans-la-cryptographie-sans-menace-immediate",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Messageries, sites internet, banques : l’IA menace-t-elle le chiffrement qui protège nos données",
+              "source": "RTBF",
+              "lien": "https://www.rtbf.be/article/messageries-sites-internet-banques-l-ia-menace-t-elle-le-chiffrement-qui-protege-nos-donnees-11825214",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic et OpenAI confirment : des chiffrements qui protègent internet ont des faiblesses, mais pas au point de nous faire paniquer tout de suite",
+              "source": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/2026/12/05/anthropic-openai-confirment-chiffrements-internet-affaiblis/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des hackers IA déclenchent une nouvelle alerte du FBI sur des failles de chiffrement",
+              "source": "NewsNation",
+              "lien": "https://www.msn.com/en-us/news/other/ai-hackers-trigger-new-fbi-alarm-over-encryption-flaws/ar-AA2iXkC2",
+              "region": "us",
+              "note": 6
+            },
+            {
+              "titre": "OpenAI et Anthropic annoncent que leurs recherches ont conduit les États‑Unis à publier un avertissement sur la cryptographie",
+              "source": "BBC",
+              "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43akFGZzB1OTBwdzVBbWVHVFkzSzZhSTludFcwZ0Rsd0MtaEJuN1lGNHNQOFQ1VDROTVZSMFhtVUVkWHd6ZzZIWGZHSkFvclZkbElyRGxWcWlERGYyMHdpeGMtQ054SE9wc19oS9IBbEFVX3lxTE43akFGZzB1OTBwdzVBbWVHVFkzSzZhSTludFcwZ0Rsd0MtaEJuN1lGNHNQOFQ1VDROTVZSMFhtVUVkWHd6ZzZIWGZHSkFvclZkbElyRGxWcWlERGYyMHdpeGMtQ054SE9wc19oSw?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0071",
+      "titre": "Débat européen sur la rémunération des créateurs face aux contenus IA",
+      "resume": "Des pays européens demandent à ce que les médias et artistes soient rémunérés pour l’usage de leurs œuvres par l’IA, tandis que YouTube bloque les revenus des musiques générées.",
+      "statut": "actif",
+      "debut": "2026-12-05",
+      "derniere_activite": "2026-12-05",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-05",
+          "texte": "Appels à rémunérer les créateurs et YouTube prive la musique IA des revenus Premium.",
+          "articles": [
+            {
+              "titre": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
+              "source": "RFI",
+              "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRk41U0lDLXltX1hONzBSaDQwMHBEdzZiallCWjJwVGl6MEVDX3E5OGN2Rkk4SmNPRWtHRVpSWG0xWDJDci0tb0RLRkItc2plWng1dFh3Y0M5RENXbnBia2p0cGxqa3FKSHk4cTlOeV96cGtsLVF6dWhPcWNhS0trMzJyR0NTajdWanhuSmhwR0ZKa2U0VnNHUDdsR3gyQXVHQ25KRUlqX290QVIxXzdZX2NOa01kRmxJaUxoUUxMNVFNWk9tdnR4TlBqc2Z4MDBGeFpzalByNV9kRXdaWW82dVF2NWhUS1EyVk5idm5ZMjZrRHVGYVZsLW13aU1EZnd5dVhUVmxzeVFjQ0tYSHFJb1VpMzZmUDNhZm9IQ29B?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "YouTube privera la musique entièrement générée par IA des revenus Premium",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/youtube-privera-la-musique-entierement-generee-par-ia-des-revenus-premium",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0070",
+      "titre": "Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI",
+      "resume": "L’Union européenne lance une enquête officielle concernant des fuites d’agents IA suspectées chez Anthropic et OpenAI, avec possible amendes.",
+      "statut": "actif",
+      "debut": "2026-12-05",
+      "derniere_activite": "2026-12-05",
+      "regions": [
+        "cn"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-05",
+          "texte": "L’UE ouvre une enquête sur les fuites d’agents IA d’Anthropic et d’OpenAI, prévoyant des sanctions financières.",
+          "articles": [
+            {
+              "titre": "L’UE prévoit d’ouvrir une enquête officielle sur les fuites d’agents IA d’Anthropic et d’OpenAI",
+              "source": "东方财富网",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeXhHblJqX2lnNzc2NmVnVmdESUJFMjZBb1FxQVRoT3lVakhLSEpGU21Zc3JoZnc1bjhVUERWeG5fc1NIUmRISll2SWVRMGpCdEZlOUdQVmpTS3pPZkV2UQ?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic et OpenAI font l’objet d’une enquête officielle de l’UE pour fuite d’agents IA, amende pouvant atteindre 3 % du chiffre d’affaires annuel – Rolling News Finance",
+              "source": "证券之星",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUXdLM0QwYU5CaTc4dGNqLTZJRUpMSElRNnVNWXozbTVkRkNrQ01WY3JsOGZtcmNFd3gwZnRwZmVJRGJWWHJITkhVcEpZVU9sTzJlSFlvMS0wRXUwY3d3Wg?oc=5",
+              "region": "cn",
               "note": 7
             }
           ]
@@ -3273,7 +3373,7 @@
       "id": "f-0039",
       "titre": "Microsoft impulsa standards ouverts de transparence pour agents IA",
       "resume": "Microsoft lance une initiative visant à établir des standards ouverts de transparence afin de rendre les comportements des agents IA plus explicables et auditables, encourageant l'adoption de pratiques responsables dans l'industrie.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-21",
       "derniere_activite": "2026-11-21",
       "regions": [
@@ -3299,7 +3399,7 @@
       "id": "f-0037",
       "titre": "Appel à interdire les modèles d'IA chinois dans les systèmes fédéraux américains",
       "resume": "Des législateurs américains demandent une interdiction des modèles d'intelligence artificielle développés en Chine au sein des systèmes fédéraux, invoquant des risques de sécurité nationale. La proposition alimente le débat sur la souveraineté technologique.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-21",
       "derniere_activite": "2026-11-21",
       "regions": [

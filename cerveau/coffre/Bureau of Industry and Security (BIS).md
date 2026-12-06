@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-29-3.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Doubao"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Doubao
 ---
 
 # Bureau of Industry and Security (BIS)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Jeffrey Kessler]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Doubao

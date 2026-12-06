@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t5.md"
 type: "document"
-community: "ChatGPT"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/AI_Governance
 ---
 
 # Veille États-Unis 2026-11-24
@@ -15,4 +15,4 @@ tags:
 - [[SeoulTech Researchers Develop Smarter Way to Handle Tokens in Long-Context AI]] - `references` [EXTRACTED]
 - [[United Nations]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

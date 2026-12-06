@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille Chine 2026-11-25 : Autres articles
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Context Studio]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Starburst]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Exploitation Agent]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "concept"
-community: "Agent Investigations"
+community: "Genesis Molecular AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Investigations
+  - community/Genesis_Molecular_AI
 ---
 
 # Agent Investigations
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[groundcover]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations
+#graphify/concept #graphify/EXTRACTED #community/Genesis_Molecular_AI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "document"
-community: "Robin Li"
+community: "KT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/KT
 ---
 
 # Veille États-Unis 2026-11-30 : Infrastructure & Hardware
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KT]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Robin_Li
+#graphify/document #graphify/EXTRACTED #community/KT

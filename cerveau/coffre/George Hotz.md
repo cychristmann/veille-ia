@@ -1,13 +1,16 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "Veille États-Unis 2026-11-14 : Autres articles"
+community: "ChatGPT"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Autres_articles
+  - community/ChatGPT
 ---
 
 # George Hotz
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles
+## Connections
+- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

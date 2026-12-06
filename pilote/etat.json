@@ -9,7 +9,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-05 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-06 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -21,14 +21,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-05 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-06 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-05 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-06 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -388,6 +388,15 @@
    "motif": "score actuel 81.9/100",
    "raison": "Augmenter les candidats soumis à l'IA (× 50) aux États‑Unis devrait fournir plus de sources directes et relever le taux de liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-06",
+   "action": "experimenter",
+   "section": "fr",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score actuel 78.3/100",
+   "raison": "Augmenter le nombre de candidats soumis à l'IA en France devrait améliorer la diversité des sources et le taux de liens directs.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -493,7 +502,8 @@
   },
   "fr": {
    "part_google": 1.0,
-   "heures_min": 24
+   "heures_min": 24,
+   "marge": 1.8
   }
  },
  "experiences": {
@@ -514,6 +524,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-05",
    "hypothese": "Augmenter les candidats soumis à l'IA (× 50) aux États‑Unis devrait fournir plus de sources directes et relever le taux de liens directs."
+  },
+  "fr": {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 78.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-06",
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en France devrait améliorer la diversité des sources et le taux de liens directs."
   }
  },
  "experiences_passees": [

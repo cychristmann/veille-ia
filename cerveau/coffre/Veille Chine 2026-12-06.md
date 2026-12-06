@@ -1,0 +1,20 @@
+---
+source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
+type: "document"
+community: "ASML"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/ASML
+---
+
+# Veille Chine 2026-12-06
+
+## Connections
+- [[AReno]] - `references` [EXTRACTED]
+- [[Antigravity]] - `references` [EXTRACTED]
+- [[Gemini Robotics 2.5]] - `references` [EXTRACTED]
+- [[MiniMax]] - `references` [EXTRACTED]
+- [[Xing4.1-Preview]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/ASML

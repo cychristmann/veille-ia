@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Cortex]] - concept - feuilletons/f-0013.md
-- [[Feuilleton Snowflake lance des agents IA autonomes pour les entreprises]] - document - feuilletons/f-0042.md
-- [[Snowflake]] - concept - feuilletons/f-0013.md
+- [[Lv Chengfei (Lv Xing)]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Taotian Group]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Veille Chine 2026-11-27  Éducation, recherche et société]] - document - veilles/veille-ia-cn-2026-11-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +18,3 @@ members: 3
 TABLE source_file, type FROM #community/Snowflake
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-
-## Top bridge nodes
-- [[Snowflake]] - degree 3, connects to 1 community
-- [[Cortex]] - degree 2, connects to 1 community

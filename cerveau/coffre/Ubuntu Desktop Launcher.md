@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t9.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-04"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-04
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Ubuntu Desktop Launcher
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Canonical]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "concept"
-community: "Cyberattaque IA"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cyberattaque_IA
+  - community/FBI
 ---
 
 # Cyberattaque IA
@@ -21,4 +21,4 @@ tags:
 - [[Suisse]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cyberattaque_IA
+#graphify/concept #graphify/EXTRACTED #community/FBI

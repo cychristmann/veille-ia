@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-05T08:44+01:00",
+  "genere_a": "2026-12-06T08:32+01:00",
   "periode": {
-    "du": "2026-11-29",
-    "au": "2026-12-05",
+    "du": "2026-11-30",
+    "au": "2026-12-06",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -12,119 +12,122 @@
     "fr",
     "us"
   ],
-  "synthese": "La semaine a été marquée par une accélération des investissements et des tensions géopolitiques autour des infrastructures et de la sécurité de l'intelligence artificielle. Les États-Unis ont vu des auditions parlementaires de Jensen Huang et des alertes de la NSA concernant les risques de l'IA sur la cryptographie. En Europe, huit géants industriels se sont alliés pour lancer des projets communs et renforcer leur souveraineté, tandis que les premières dispositions clés de l'AI Act sont entrées en vigueur. Les développeurs ont bénéficié de nombreux outils d'agents de codage et de nouveaux modèles ouverts plus performants. Enfin, l'adoption de l'IA s'est généralisée dans des secteurs variés comme la santé, la finance et le cinéma.",
+  "synthese": "La semaine écoulée a été marquée par de fortes tensions autour de la cybersécurité et de la cryptographie, suite à des découvertes d'OpenAI et Anthropic signalant des failles potentielles qui ont poussé la NSA et d'autres autorités à réclamer des mises à jour urgentes. Sur le plan économique, le marché de l'IA fait face à des ajustements de financement, illustrés par les difficultés d'OpenAI à boucler sa levée de fonds et par les investissements massifs d'Amazon et de l'Allemagne. En Europe, l'alliance de huit grands groupes industriels vise à renforcer la souveraineté numérique face à la domination sino-américaine. Parallèlement, l'adoption des agents autonomes et des assistants de codage progresse rapidement dans le développement logiciel et les services industriels. Enfin, la régulation s'intensifie avec l'entrée en vigueur de dispositions de l'AI Act européen et des débats politiques accrus aux États-Unis.",
   "montants": [
     {
-      "nom": "Alerte de la NSA sur la cryptographie et l'IA",
-      "explication": "La NSA a multiplié les avertissements concernant la menace que font peser les avancées en IA sur les systèmes de chiffrement actuels, poussant à une migration urgente vers la cryptographie post-quantique. Cette préoccupation majeure a fait l'objet de rapports et de déclarations conjointes impliquant plusieurs grands acteurs technologiques.",
+      "nom": "Alerte sur la cryptographie et l'IA",
+      "explication": "Les avancées des modèles d'Anthropic et d'OpenAI ont mis en lumière des failles dans les systèmes de chiffrement actuels. Cela a provoqué des alertes urgentes de la NSA et des appels pressants à accélérer la migration vers la cryptographie post-quantique.",
       "regions": [
         "us",
-        "cn",
-        "fr"
+        "fr",
+        "cn"
       ]
     },
     {
-      "nom": "Alliance industrielle européenne",
-      "explication": "Huit grands groupes industriels européens, incluant Airbus, Siemens, ASML et Mistral, se sont unis pour lancer des projets d'intelligence artificielle afin de réduire la dépendance envers les géants sino-américains. Cette initiative est soutenue par les gouvernements pour dynamiser l'écosystème technologique local.",
+      "nom": "Souveraineté industrielle européenne",
+      "explication": "Face à la domination américaine et chinoise, huit grands groupes industriels européens, incluant Airbus, Siemens et Mistral, se sont unis pour lancer des projets majeurs. L'objectif est d'accélérer le développement de l'IA en Europe et de préserver l'indépendance numérique.",
       "regions": [
         "fr"
       ]
     },
     {
-      "nom": "Auditions de Jensen Huang au Congrès",
-      "explication": "Le PDG de Nvidia a été auditionné par le Congrès et le Sénat américains sur l'accès de la Chine aux puces d'intelligence artificielle et sur le contrôle des exportations. Ces interventions interviennent alors que les marchés surveillent de près la valorisation et les dépenses colossales en infrastructures.",
-      "regions": [
-        "us",
-        "cn",
-        "fr"
-      ]
-    },
-    {
-      "nom": "Progrès des agents de codage",
-      "explication": "Les outils d'assistance au développement et les agents de codage, tels que Claude Code et GitHub Copilot, ont gagné en maturité et en popularité auprès des développeurs. De nombreuses entreprises rapportent des gains de productivité significatifs et une automatisation accrue de la gestion des pull requests.",
+      "nom": "Agents de codage et automatisation",
+      "explication": "Les outils d'assistance au développement et les agents de codage progressent fortement, permettant de fusionner des centaines de pull requests et de transformer les pratiques d'ingénierie logicielle. Leur usage soulève toutefois de nouvelles questions de sécurité face aux vulnérabilités du code généré.",
       "regions": [
         "dev",
-        "cn",
-        "us"
+        "us",
+        "cn"
+      ]
+    },
+    {
+      "nom": "Investissements et tensions financières",
+      "explication": "Le secteur continue d'attirer des capitaux records malgré des difficultés de financement pour certains acteurs majeurs, comme OpenAI qui a dû abaisser ses objectifs. En parallèle, les dépenses massives en infrastructures poussent des entreprises comme Amazon à recourir à d'importants emprunts.",
+      "regions": [
+        "us",
+        "fr"
       ]
     }
   ],
   "retombes": [
     {
-      "nom": "Poursuites judiciaires initiales entre OpenAI et Apple",
-      "explication": "Les tensions juridiques entre OpenAI et Apple concernant des accusations de vol de secrets commerciaux et de sabotage ont dominé l'actualité au début de la période avant d'être éclipsées par des questions macroéconomiques et sécuritaires.",
+      "nom": "Régulation des jouets et deepfakes",
+      "explication": "Abordés en début de période notamment en France avec des volontés d'interdiction avant Noël, ces sujets spécifiques se sont estompés au profit d'enjeux géopolitiques et cryptographiques plus larges.",
       "regions": [
-        "us",
         "fr"
       ]
     }
   ],
   "a_surveiller": [
-    "L'application concrète des mesures de transition vers la cryptographie post-quantique suite aux alertes de la NSA.",
-    "L'évolution des projets menés par l'alliance des huit industriels européens pour le développement de l'IA.",
-    "La suite des levées de fonds et des ajustements de valorisation pour les entreprises du secteur comme OpenAI.",
-    "L'impact du déploiement massif des nouveaux modèles open-source et des agents autonomes sur la sécurité des infrastructures."
+    "Les suites données par la NSA et les gouvernements concernant la migration vers la cryptographie post-quantique.",
+    "L'évolution des enquêtes et des réglementations de l'Union européenne, notamment sur les agents IA et l'AI Act.",
+    "La concrétisation des projets de l'alliance industrielle européenne pour rattraper le retard face aux États-Unis et à la Chine.",
+    "La santé financière des géants de l'IA et l'impact des dépenses massives en data-centers sur les marchés."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 118,
-      "mentions_precedentes": 127
+      "mentions": 109,
+      "mentions_precedentes": 142
     },
     {
       "nom": "OpenAI",
-      "mentions": 67,
-      "mentions_precedentes": 46
+      "mentions": 75,
+      "mentions_precedentes": 48
     },
     {
       "nom": "Nvidia",
-      "mentions": 66,
-      "mentions_precedentes": 40
+      "mentions": 65,
+      "mentions_precedentes": 38
     },
     {
       "nom": "Google",
-      "mentions": 54,
-      "mentions_precedentes": 47
+      "mentions": 53,
+      "mentions_precedentes": 46
     },
     {
       "nom": "Amazon",
-      "mentions": 38,
-      "mentions_precedentes": 22
+      "mentions": 45,
+      "mentions_precedentes": 16
     },
     {
       "nom": "Microsoft",
-      "mentions": 29,
-      "mentions_precedentes": 15
-    },
-    {
-      "nom": "Meta",
-      "mentions": 12,
-      "mentions_precedentes": 20
+      "mentions": 32,
+      "mentions_precedentes": 18
     },
     {
       "nom": "Alibaba",
-      "mentions": 12,
-      "mentions_precedentes": 9
-    },
-    {
-      "nom": "Apple",
-      "mentions": 10,
-      "mentions_precedentes": 15
-    },
-    {
-      "nom": "xAI",
-      "mentions": 8,
-      "mentions_precedentes": 9
-    },
-    {
-      "nom": "DeepSeek",
-      "mentions": 7,
+      "mentions": 16,
       "mentions_precedentes": 6
     },
     {
+      "nom": "Meta",
+      "mentions": 10,
+      "mentions_precedentes": 16
+    },
+    {
       "nom": "Mistral",
+      "mentions": 9,
+      "mentions_precedentes": 3
+    },
+    {
+      "nom": "DeepSeek",
+      "mentions": 9,
+      "mentions_precedentes": 6
+    },
+    {
+      "nom": "xAI",
+      "mentions": 7,
+      "mentions_precedentes": 8
+    },
+    {
+      "nom": "Apple",
       "mentions": 6,
-      "mentions_precedentes": 4
+      "mentions_precedentes": 17
+    },
+    {
+      "nom": "Hugging Face",
+      "mentions": 6,
+      "mentions_precedentes": 0
     },
     {
       "nom": "ByteDance",
@@ -132,14 +135,9 @@
       "mentions_precedentes": 6
     },
     {
-      "nom": "Hugging Face",
-      "mentions": 5,
-      "mentions_precedentes": 0
-    },
-    {
       "nom": "Union européenne",
-      "mentions": 4,
-      "mentions_precedentes": 2
+      "mentions": 5,
+      "mentions_precedentes": 1
     }
   ]
 }

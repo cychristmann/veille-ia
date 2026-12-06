@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA"
+community: "SID AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+  - community/SID_AI
 ---
 
 # Culture Numérique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/SID_AI
