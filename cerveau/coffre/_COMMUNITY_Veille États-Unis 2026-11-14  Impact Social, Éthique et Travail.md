@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LLM 0.37.3]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[SQLite]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Sciences et Avenir]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 

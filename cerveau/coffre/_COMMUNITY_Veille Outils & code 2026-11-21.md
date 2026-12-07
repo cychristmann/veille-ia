@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[AWS Emulator]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
@@ -16,11 +16,12 @@ members: 14
 - [[Eclipse]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
 - [[Gemini Computer Use]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 - [[Mastra]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
 - [[Nemotron-Labs-Sigma]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 - [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 - [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 - [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t1.md
 - [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
@@ -31,21 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA_1]]
-- 3 edges to [[_COMMUNITY_AI Agents]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-20_1]]
-- 2 edges to [[_COMMUNITY_Grok]]
-- 2 edges to [[_COMMUNITY_Mistral AI_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Artex]]
+- 3 edges to [[_COMMUNITY_Mistral AI_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 2 edges to [[_COMMUNITY_Claude_1]]
+- 2 edges to [[_COMMUNITY_AI Market Volatility]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-22  Marché, investissements et actions IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
 - 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_SeedRealtime 1.0]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_2]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_Devin]]
+- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 9 communities
+- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 8 communities
 - [[AWS Emulator]] - degree 8, connects to 4 communities
 - [[Archie]] - degree 3, connects to 1 community
+- [[Meta TLX]] - degree 2, connects to 1 community
 - [[Picsart Platform]] - degree 2, connects to 1 community

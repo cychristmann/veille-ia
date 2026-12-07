@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Veille France 2026-11-19 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_France_2026-11-19__Autres_articles
 ---
 
 # Risque systémique de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Autorités chinoises]] - `conceptually_related_to` [EXTRACTED]
 - [[Federal Reserve]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles

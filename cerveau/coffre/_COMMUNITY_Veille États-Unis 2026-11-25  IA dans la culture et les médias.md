@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille États-Unis 2026-11-25 : IA dans la culture et les médias
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
-- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
-- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +21,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_2]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities
-- [[llm-gemini]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "concept"
-community: "Dossier : Jouets dotés de chatbots IA"
+community: "Veille Chine 2026-11-13 : Industrie et fabrication"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Jouets_dotés_de_chatbots_IA
+  - community/Veille_Chine_2026-11-13__Industrie_et_fabrication
 ---
 
 # Microsoft Research
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Industrie_et_fabrication

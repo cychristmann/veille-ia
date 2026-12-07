@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "JPMorgan"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Hypothèse_de_Riemann
 ---
 
 # Mathlib
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

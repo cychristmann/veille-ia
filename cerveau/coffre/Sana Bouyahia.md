@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-2.md"
 type: "concept"
-community: "Qwen"
+community: "AdvanceGxP"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Qwen
+  - community/AdvanceGxP
 ---
 
 # Sana Bouyahia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AdvanceGxP]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Qwen
+#graphify/concept #graphify/INFERRED #community/AdvanceGxP

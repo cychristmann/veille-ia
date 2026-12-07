@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0006.md"
 type: "document"
-community: "Veille Chine 2026-11-30 : IA industrielle & infrastructure"
+community: "Louis Perez"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
+  - community/Louis_Perez
 ---
 
 # Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
+#graphify/document #graphify/EXTRACTED #community/Louis_Perez

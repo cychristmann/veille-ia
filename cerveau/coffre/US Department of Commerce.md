@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Alibaba"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Copilot
 ---
 
 # US Department of Commerce
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Copilot

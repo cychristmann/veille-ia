@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-13  Autres articles]] - document - veilles/veille-ia-us-2026-11-13-t5.md
+- [[Veille France 2026-11-18]] - document - veilles/veille-ia-fr-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -31,8 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_ASML_1]]
+- 3 edges to [[_COMMUNITY_NVIDIA_1]]
+- 2 edges to [[_COMMUNITY_ASML]]
 - 2 edges to [[_COMMUNITY_Mistral AI]]
 - 2 edges to [[_COMMUNITY_Veille France 2026-12-04]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]

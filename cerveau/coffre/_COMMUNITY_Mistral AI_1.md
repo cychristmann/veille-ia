@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Mistral AI
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Amazon Bedrock AgentCore]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
-- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - document - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Veille Outils & code 2026-11-15 (T4)]] - document - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Marché, investissements et actions IA]]
+- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
 
 ## Top bridge nodes
-- [[Amazon Bedrock AgentCore]] - degree 7, connects to 2 communities
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - degree 6, connects to 2 communities
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 1 community
-- [[Trainium]] - degree 2, connects to 1 community
-- [[Duco]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 8 communities
+- [[DGX Spark]] - degree 2, connects to 1 community

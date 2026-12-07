@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+  - community/Jensen_Huang
 ---
 
 # US Congress
@@ -15,4 +15,4 @@ tags:
 - [[Jensen Huang]] - `conceptually_related_to` [EXTRACTED]
 - [[Terence Tao]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

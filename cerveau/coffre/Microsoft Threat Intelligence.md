@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t2.md"
 type: "concept"
-community: "Artex"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Artex
+  - community/SAP
 ---
 
 # Microsoft Threat Intelligence
 
 ## Connections
-- [[Artex]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Artex
+#graphify/concept #graphify/EXTRACTED #community/SAP

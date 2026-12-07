@@ -1,18 +1,24 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Veille France 2026-11-30 : Usages sociétaux et éthiques
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Anne Josiane Kouam]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[IA agentique  de l'artisanat du code à l'industrialisation souveraine]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Lumo (Proton)]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Samsung QuickStar]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
+- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
+- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
+- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
+- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
+- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - degree 5, connects to 1 community
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities

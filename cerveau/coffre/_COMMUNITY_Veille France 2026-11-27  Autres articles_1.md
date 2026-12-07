@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[HarmonyOS 7]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
-- [[Huawei Mate 90]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
-- [[OSTA O1 Pro]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
-- [[Veille Chine 2026-11-17 (T4)]] - document - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

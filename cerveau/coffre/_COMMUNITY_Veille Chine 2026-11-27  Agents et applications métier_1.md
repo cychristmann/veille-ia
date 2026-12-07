@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[2026 Damo Award]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[5th AI & Future Media Innovation Competition]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[AI + Natural Resources]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[No. 1 Department Store]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Southern Finance Forum]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Veille Chine 2026-12-05  IA dans les médias]] - document - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

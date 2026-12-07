@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0018.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/NVIDIA
 ---
 
 # Feuilleton: Wall Street en déroute
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t7.md"
 type: "document"
-community: "Gemini 4 Hydrogen"
+community: "National Security Agency (NSA)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/National_Security_Agency_NSA
 ---
 
 # Veille Outils & code 2026-11-12
@@ -25,4 +25,4 @@ tags:
 - [[Viirtue MCP]] - `references` [EXTRACTED]
 - [[Zendesk Outcome AI Platform]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/document #graphify/EXTRACTED #community/National_Security_Agency_NSA

@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Veille Chine 2026-12-02 : Économie, marché et compétitivité IA
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[2026人工智能与产业数字化创新论坛在博鳌举行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[META接近与Crux AI达成数十亿美元芯片租赁协议]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Nvidia servers hit US$3m in China’s grey market as US closes loopholes]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - document - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[人工智能赋能中小企业全国行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
+- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
+- [[Data Centers]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
+- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
+- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
+- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
+- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
+- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
+- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
+- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
+- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +27,10 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+
+## Top bridge nodes
+- [[Data Centers]] - degree 6, connects to 2 communities

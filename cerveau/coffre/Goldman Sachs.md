@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t4.md"
 type: "concept"
-community: "ICAID"
+community: "Goldman Sachs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Goldman_Sachs
 ---
 
 # Goldman Sachs
@@ -19,4 +19,4 @@ tags:
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Goldman_Sachs

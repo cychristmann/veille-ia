@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Granite Docling V2]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[UK ICO]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
 
 ## Live Query (requires Dataview plugin)
 

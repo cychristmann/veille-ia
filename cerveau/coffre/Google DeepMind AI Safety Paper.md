@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-19 : Infrastructure et matériel"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-19__Infrastructure_et_matériel
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Google DeepMind AI Safety Paper
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Infrastructure_et_matériel
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

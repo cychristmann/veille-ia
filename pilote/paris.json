@@ -1335,7 +1335,7 @@
    "id": "2026-12-04-1",
    "date": "2026-12-04",
    "echeance": "2026-12-07",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "NVIDIA",
    "sections": [
     "us"
@@ -1351,13 +1351,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 9,
+   "resolu_le": "2026-12-07"
   },
   {
    "id": "2026-12-04-2",
    "date": "2026-12-04",
    "echeance": "2026-12-07",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "ChatGPT",
    "sections": [
     "fr"
@@ -1373,13 +1375,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 2,
+   "resolu_le": "2026-12-07"
   },
   {
    "id": "2026-12-04-3",
    "date": "2026-12-04",
    "echeance": "2026-12-07",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Codex",
    "sections": [
     "fr",
@@ -1398,7 +1402,9 @@
    "probabilite_ia": 0.74,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 3,
+   "resolu_le": "2026-12-07"
   },
   {
    "id": "2026-12-05-1",
@@ -1537,6 +1543,75 @@
    "phrase_ia": "",
    "rejoue": false,
    "probabilite_ia": 0.62,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-07-1",
+   "date": "2026-12-07",
+   "echeance": "2026-12-10",
+   "statut": "en_cours",
+   "entite": "NVIDIA",
+   "sections": [
+    "us"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 10,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "NVIDIA : au plus 10 articles (États-Unis) sur les 3 prochains jours",
+   "raisonnement": "NVIDIA a récemment annoncé une collaboration avec plusieurs startups américaines, ce qui devrait maintenir le nombre d'articles US autour du seuil supérieur de 10, mais le pic post‑annonce devrait déjà retomber, rendant le pari \"au plus 10\" plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-07-2",
+   "date": "2026-12-07",
+   "echeance": "2026-12-10",
+   "statut": "en_cours",
+   "entite": "Crypto Briefing",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 9,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "Crypto Briefing : au moins 9 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Le marché des cryptomonnaies connaît une reprise après la récente régulation européenne, et les publications Crypto Briefing ont déjà montré une hausse de mentions, ce qui rend probable d'atteindre au moins 9 articles toutes sections.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-07-3",
+   "date": "2026-12-07",
+   "echeance": "2026-12-10",
+   "statut": "en_cours",
+   "entite": "AWS",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 6,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "AWS : au moins 6 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "AWS prépare le lancement d'un nouveau service IA en Europe; les annonces techniques et les revues d'outils dans la section Outils & code devraient pousser le nombre d'articles au moins à 6, dépassant la moyenne historique.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.73,
    "probabilite_stat": 0.59,
    "historique": "12/20",
    "methode": "melange"

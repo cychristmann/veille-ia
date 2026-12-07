@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Alibaba"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Alibaba
+  - community/Copilot
 ---
 
 # ColorOS 17
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OPPO]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Alibaba
+#graphify/concept #graphify/INFERRED #community/Copilot

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "RDMA over USB4"
+community: "EDITH Trial"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/RDMA_over_USB4
+  - community/EDITH_Trial
 ---
 
 # DRIVE Thor
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alpamayo 2 Edge]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/RDMA_over_USB4
+#graphify/concept #graphify/EXTRACTED #community/EDITH_Trial

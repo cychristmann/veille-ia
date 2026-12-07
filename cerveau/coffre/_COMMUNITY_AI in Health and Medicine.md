@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AI in Health and Medicine
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI in Health and Medicine]] - concept - veilles/veille-ia-cn-2026-12-02-t2.md
-- [[Veille Chine 2026-12-02 Santé et médecine]] - document - veilles/veille-ia-cn-2026-12-02-t2.md
+- [[Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Central South University]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Veille Chine 2026-11-19  Recherche et Éthique]] - document - veilles/veille-ia-cn-2026-11-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 

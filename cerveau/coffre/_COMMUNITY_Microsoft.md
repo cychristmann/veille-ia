@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Microsoft
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Adobe MAX 2026]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Bioreactors]] - concept - feuilletons/f-0017.md
-- [[CAA]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[CLARA]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Daft Punk]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[DeepL Aure]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[ECHO]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[GTA VI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Google DeepMind Hurricane Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Japanese Bias in AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Kick]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Krea]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[LEGO]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[MiniMax Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Mozart AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Ogilvy]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[Palo]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Project Screen Test]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Project Sight Span]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Veille Chine 2026-11-11  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Veille France 2026-11-13  Applications & Outils IA]] - document - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Azure]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Azure Cobalt 200]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Brad Smith]] - concept - dossiers/2026-11-25-3.md
+- [[Copilot Autopilot]] - concept - dossiers/2026-11-18-1.md
+- [[Copilot Code]] - concept - dossiers/2026-11-18-1.md
+- [[Copilot Cowork]] - concept - dossiers/2026-11-18-1.md
+- [[Copilot Home]] - concept - dossiers/2026-11-18-1.md
+- [[Copilot Workspaces]] - concept - dossiers/2026-11-18-1.md
+- [[Danaher]] - code - veilles/veille-ia-us-2026-11-21-t3.md
+- [[Dynamics 365]] - concept - dossiers/2026-11-18-1.md
+- [[Enterprise AI Agent Platform]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[Feuilleton  Microsoft transforme Copilot en système d’exploitation du travail]] - document - feuilletons/f-0029.md
+- [[Journal du Net]] - document - dossiers/2026-11-18-1.md
+- [[Maia 300]] - concept - dossiers/2026-11-27-2.md
+- [[Microsoft]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Microsoft Ignite]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[Model Risk Bench]] - concept - veilles/veille-ia-us-2026-12-01-t3.md
+- [[RDMA over USB4]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Salesforce in Copilot]] - concept - dossiers/2026-11-18-1.md
+- [[Veille France 2026-11-21  Autres articles]] - document - veilles/veille-ia-fr-2026-11-21-t6.md
+- [[Volatilité du marché liée à l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t6.md
+- [[Windows 11]] - concept - veilles/veille-ia-cn-2026-12-05-t2.md
+- [[Windows 11 Copilot]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Windows Server 2028]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +41,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 2 edges to [[_COMMUNITY_IBM]]
+- 2 edges to [[_COMMUNITY_Dell]]
+- 2 edges to [[_COMMUNITY_Elon Musk]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Grok]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06  Impact sociétal et emploi]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]]
+- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-30 (Part 2)]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_Propriété intellectuelle et IA]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-13  Applications & Outils IA]] - degree 10, connects to 1 community
+- [[Microsoft]] - degree 62, connects to 37 communities
+- [[Azure]] - degree 3, connects to 1 community
+- [[Model Risk Bench]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-21  Autres articles]] - degree 3, connects to 1 community

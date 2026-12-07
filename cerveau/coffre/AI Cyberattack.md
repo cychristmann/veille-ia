@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "ICAID"
+community: "AWS Quick"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/AWS_Quick
 ---
 
 # AI Cyberattack
@@ -19,4 +19,4 @@ tags:
 - [[NCSC]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/AWS_Quick

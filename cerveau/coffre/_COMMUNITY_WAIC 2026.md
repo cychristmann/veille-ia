@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
-- [[Xi Jinping]] - concept - dossiers/2026-11-25-3.md
+- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 

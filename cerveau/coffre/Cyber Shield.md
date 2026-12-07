@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Cyber Shield"
+community: "Keyrus"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cyber_Shield
+  - community/Keyrus
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/Cyber_Shield
+#graphify/concept #graphify/EXTRACTED #community/Keyrus

@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-06-1.md"
+source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
 type: "concept"
-community: "Veille France 2026-11-15"
+community: "Q.ANT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15
+  - community/QANT
 ---
 
 # NSA
@@ -14,11 +14,11 @@ tags:
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[CNSA 2.0]] - `references` [EXTRACTED]
 - [[Cryptographie post-quantique]] - `conceptually_related_to` [INFERRED]
-- [[Cryptographie post-quantique]] - `references` [EXTRACTED]
-- [[Feuilleton  Failles de chiffrement et urgence du chiffrement post-quantique]] - `references` [EXTRACTED]
+- [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-15
+#graphify/concept #graphify/EXTRACTED #community/QANT

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Impact sociétal de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t5.md
-- [[Veille France 2026-11-21  Société & culture]] - document - veilles/veille-ia-fr-2026-11-21-t5.md
+- [[AI in Education]] - concept - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[Veille Chine 2026-12-04  Société, éducation et talents]] - document - veilles/veille-ia-cn-2026-12-04-t5.md
 
 ## Live Query (requires Dataview plugin)
 

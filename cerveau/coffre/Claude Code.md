@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Claude Code"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_Chine_2026-12-02
 ---
 
 # Claude Code
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AWS Aurora PostgreSQL]] - `conceptually_related_to` [INFERRED]
 - [[Agent Skills]] - `conceptually_related_to` [INFERRED]
+- [[Agents Office]] - `references` [EXTRACTED]
 - [[Amap]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
@@ -33,13 +34,14 @@ tags:
 - [[Karpathy's Claude Code Maps 31 US Datasets]] - `references` [EXTRACTED]
 - [[L'Opinion.fr]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
+- [[MCP]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
-- [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
 - [[Nemotron]] - `conceptually_related_to` [INFERRED]
 - [[Obsidian]] - `shares_data_with` [INFERRED]
 - [[Opus 5.6]] - `references` [EXTRACTED]
 - [[Preliminary Claude Code benchmark reports a bad bargain longer sessions, fewer GPU wins]] - `references` [EXTRACTED]
 - [[SEOpen]] - `references` [EXTRACTED]
+- [[Scion]] - `conceptually_related_to` [INFERRED]
 - [[SkatterBencher]] - `references` [INFERRED]
 - [[T3 Code]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
@@ -86,10 +88,12 @@ tags:
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-07  Sécurité et coûts d’usage]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

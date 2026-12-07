@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Comité d'experts français
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Appel de Paris]] - code - veilles/veille-ia-fr-2026-11-09-t3.md
-- [[Arthur Mensch]] - concept - feuilletons/f-0022.md
-- [[Dario Amodei]] - concept - dossiers/2026-11-20-3.md
-- [[IA militaires]] - concept - dossiers/2026-11-25-1.md
-- [[Sam Altman]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Sénat australien]] - concept - dossiers/2026-12-05-1.md
+- [[Amine Benyamina]] - concept - dossiers/2026-11-24-3.md
+- [[Comité d'experts français]] - concept - dossiers/2026-11-24-3.md
+- [[Feuilleton Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay]] - document - feuilletons/f-0045.md
+- [[Raphaël Gaillard]] - concept - dossiers/2026-11-24-3.md
+- [[Shiptify]] - concept - veilles/veille-ia-fr-2026-11-24-t4.md
+- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - document - veilles/veille-ia-fr-2026-11-24-t4.md
+- [[eBay]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,19 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
+- 3 edges to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Sam Altman]] - degree 6, connects to 3 communities
-- [[Dario Amodei]] - degree 6, connects to 3 communities
-- [[Arthur Mensch]] - degree 3, connects to 2 communities
-- [[Appel de Paris]] - degree 4, connects to 1 community
-- [[IA militaires]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - degree 4, connects to 2 communities
+- [[Comité d'experts français]] - degree 4, connects to 1 community
+- [[Feuilleton Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay]] - degree 2, connects to 1 community

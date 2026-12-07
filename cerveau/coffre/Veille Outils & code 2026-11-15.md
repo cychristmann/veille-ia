@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-15-t2.md"
+source_file: "veilles/veille-ia-dev-2026-11-15-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-15"
+community: "Agents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/Agents_IA
 ---
 
 # Veille Outils & code 2026-11-15
@@ -15,6 +15,7 @@ tags:
 - [[Claude Fable]] - `references` [EXTRACTED]
 - [[CoReMem]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
+- [[Datasette]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 - [[DuckLake]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
@@ -23,8 +24,7 @@ tags:
 - [[OpenFold3]] - `references` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]
 - [[Vercel UI SDK]] - `references` [EXTRACTED]
-- [[datasette-llm]] - `references` [EXTRACTED]
 - [[datasette-vega]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/document #graphify/EXTRACTED #community/Agents_IA

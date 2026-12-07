@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[CAIRN]] - concept - dossiers/2026-11-26-1.md
+- [[Traficom (Finland)]] - concept - dossiers/2026-12-05-2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
-- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[AI Ethics]] - concept - feuilletons/f-0047.md
+- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
 
 ## Live Query (requires Dataview plugin)
 

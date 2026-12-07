@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Agents IA
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI信贷链条先绷紧：债市信号如何传导到科技股估值]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[“AI股神”167页内部信曝光：A社之外，皆为输家]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[中青视线｜每分钟报价最低100元，警惕AI仿冒名人带货视频批量定制]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[杨光：AI元年，中国隐形冠军的必答题已经到来]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[海外AI资本开支预期下修，会不会打断大基金概念的国内传导链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[爆仓三个月后，25岁“AI股神“交出167页投资人信]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[美股AI风向变了：软件硬件？]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[Claude Fable]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[CoReMem]] - concept - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[DuckLake]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[GoDaddy]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[OpenAI Daybreak]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[datasette-vega]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +30,18 @@ members: 11
 TABLE source_file, type FROM #community/Agents_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Copilot_2]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Siemens_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA_1]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 6 communities
+- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 5 communities

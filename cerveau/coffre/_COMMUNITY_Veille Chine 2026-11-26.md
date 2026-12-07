@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Veille Chine 2026-11-26
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[A2UI]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[AI Context Flow]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Agents Office]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Copilot Fusion]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Freehand]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Kibo]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[LiteLLM]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[MIRACL Vision]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Nemotron 3.5 Embed 8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[OPA Rego]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Podium 0.4]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Qwen3-VL-Embedding-8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Veille Outils & code 2026-12-07]] - document - veilles/veille-ia-dev-2026-12-07-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_2]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Mistral AI_1]]
+- 3 edges to [[_COMMUNITY_AWS]]
+- 2 edges to [[_COMMUNITY_Copilot_2]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-30 (Part 2)]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_MCP]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 9 communities
-- [[VS Code]] - degree 3, connects to 2 communities
-- [[Tokendoctor]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-07]] - degree 26, connects to 12 communities
+- [[Agents Office]] - degree 2, connects to 1 community

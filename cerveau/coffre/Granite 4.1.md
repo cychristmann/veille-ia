@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
 type: "code"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+community: "Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
 ---
 
 # Granite 4.1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LLMON]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/code #graphify/EXTRACTED #community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains

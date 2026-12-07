@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-11-29"
+community: "MCP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/MCP
 ---
 
 # Veille Outils & code 2026-11-27 (T5)
 
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
-- [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
+- [[MCP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/document #graphify/EXTRACTED #community/MCP

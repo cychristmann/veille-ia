@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "concept"
-community: "WAIC 2026"
+community: "Agentic Commerce Measurement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WAIC_2026
+  - community/Agentic_Commerce_Measurement
 ---
 
 # Puces photoniques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/WAIC_2026
+#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement

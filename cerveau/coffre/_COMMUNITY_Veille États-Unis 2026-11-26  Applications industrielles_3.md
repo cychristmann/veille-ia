@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Qwen-Audio-3.1-Live]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[Astra 6.2]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -11,6 +11,8 @@ tags:
 # Feuilleton: Enquête de l’UE sur les fuites d’agents IA
 
 ## Connections
-- [[Enquête de l'UE sur les agents IA]] - `references` [EXTRACTED]
+- [[Anthropic]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
+- [[Union européenne]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ICAID

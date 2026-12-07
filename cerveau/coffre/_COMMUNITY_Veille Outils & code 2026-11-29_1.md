@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Transparency Initiative]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Agent Pay]] - concept - dossiers/2026-11-17-2.md
-- [[Charte municipale sur l'utilisation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[ChatGPT Pro]] - concept - dossiers/2026-11-17-2.md
-- [[ChatGPT Wallet]] - code - feuilletons/f-0019.md
-- [[Dinan (Municipality)]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Mastercard]] - code - feuilletons/f-0019.md
-- [[Veille France 2026-11-21  Politique & gouvernance]] - document - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Verifiable Intent]] - concept - dossiers/2026-11-17-2.md
+- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
-- [[ChatGPT Wallet]] - degree 8, connects to 4 communities
-- [[Mastercard]] - degree 4, connects to 1 community
-- [[AI Transparency Initiative]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-21  Politique & gouvernance]] - degree 3, connects to 1 community
+- [[Auchan teste l’IA en hypermarché]] - degree 4, connects to 1 community

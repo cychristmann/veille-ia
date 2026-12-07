@@ -1,25 +1,14 @@
 ---
 type: community
-members: 12
+members: 1
 ---
 
 # Veille France 2026-11-25 : Santé, médecine et recherche
 
-**Members:** 12 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Science et vie]] - document - feuilletons/f-0047.md
-- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Dossier L'IA menace la cryptographie]] - document - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +16,3 @@ members: 12
 TABLE source_file, type FROM #community/Veille_France_2026-11-25__Santé_médecine_et_recherche
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
-
-## Top bridge nodes
-- [[BFM]] - degree 5, connects to 1 community
-- [[Ouest-France]] - degree 2, connects to 1 community
-- [[Science et vie]] - degree 2, connects to 1 community

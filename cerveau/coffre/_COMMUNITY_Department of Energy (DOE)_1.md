@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Genesis Molecular AI]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Gilead Sciences]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

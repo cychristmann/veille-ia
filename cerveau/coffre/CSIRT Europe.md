@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "concept"
-community: "CoreWeave"
+community: "AI Market Volatility"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/AI_Market_Volatility
 ---
 
 # CSIRT Europe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility

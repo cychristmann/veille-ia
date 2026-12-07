@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t2.md"
 type: "concept"
-community: "SpaceX"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/NVIDIA
 ---
 
 # OVHcloud
@@ -21,4 +21,4 @@ tags:
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Applications industrielles & produits]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille France 2026-11-23 : Marchés financiers et économiques
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
-- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Triche par IA en Corée du Sud, les examens sous haute tension]] - document - dossiers/2026-11-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -31,13 +31,13 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Siemens]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
 - [[Mistral AI]] - degree 16, connects to 9 communities

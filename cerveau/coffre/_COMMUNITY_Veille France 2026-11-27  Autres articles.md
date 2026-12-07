@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille France 2026-11-27 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 

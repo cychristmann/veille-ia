@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille Outils & code 2026-11-20
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Barclays Research]] - concept - dossiers/2026-11-13-2.md
-- [[Chinese Robotics Industry]] - concept - dossiers/2026-11-13-2.md
-- [[Fitch Ratings (惠誉)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Chiffrement post-quantique]] - concept - feuilletons/f-0067.md
+- [[Feuilleton  Failles de chiffrement et urgence du chiffrement post‑quantique]] - document - feuilletons/f-0067.md
+- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
+- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
+- [[NSA (National Security Agency)]] - concept - feuilletons/f-0067.md
+- [[P-256]] - concept - dossiers/2026-12-04-1.md
+- [[RSA]] - concept - dossiers/2026-12-04-1.md
+- [[X25519]] - concept - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 1 community
-- [[Morgan Stanley]] - degree 3, connects to 1 community
+- [[Chiffrement post-quantique]] - degree 4, connects to 2 communities
+- [[P-256]] - degree 3, connects to 2 communities
+- [[NSA (National Security Agency)]] - degree 8, connects to 1 community
+- [[ML-DSA-87]] - degree 2, connects to 1 community
+- [[ML-KEM-1024]] - degree 2, connects to 1 community

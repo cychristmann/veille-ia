@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t6.md"
 type: "concept"
-community: "HM Treasury"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/JPMorgan
 ---
 
 # AI SDK
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HM_Treasury
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

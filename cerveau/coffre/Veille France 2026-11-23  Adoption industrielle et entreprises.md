@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
 type: "document"
-community: "Gemini"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Elon_Musk
 ---
 
 # Veille France 2026-11-23 : Adoption industrielle et entreprises
@@ -22,4 +22,4 @@ tags:
 - [[Seco]] - `references` [EXTRACTED]
 - [[SoftBank]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

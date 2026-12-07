@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
 type: "document"
-community: "Meta"
+community: "Veille Outils & code 2026-11-25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_Outils__code_2026-11-25
 ---
 
 # Veille États-Unis 2026-11-27 : Marchés financiers et investissements IA
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `cites` [EXTRACTED]
 - [[Oracle]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-25

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-3.md"
 type: "concept"
-community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+  - community/Amazon
 ---
 
 # Globalstar
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+#graphify/concept #graphify/EXTRACTED #community/Amazon

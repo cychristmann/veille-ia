@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t2.md"
 type: "concept"
-community: "Claude Code"
+community: "Veille France 2026-11-21 : Applications industrielles & produits"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_France_2026-11-21__Applications_industrielles__produits
 ---
 
 # Ursula von der Leyen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Sommet Tech Creators]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits

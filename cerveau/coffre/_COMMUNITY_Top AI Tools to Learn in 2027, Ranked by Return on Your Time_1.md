@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Glifa]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
+- [[Veille Chine 2026-11-30  IA industrielle & infrastructure]] - document - veilles/veille-ia-cn-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 

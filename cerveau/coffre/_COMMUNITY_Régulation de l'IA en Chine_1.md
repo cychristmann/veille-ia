@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[HPE AI Governance Tools]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
-- [[ScyllaDB]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
-- [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - document - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

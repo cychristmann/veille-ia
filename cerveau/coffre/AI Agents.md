@@ -1,23 +1,25 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-22-t5.md"
+source_file: "veilles/veille-ia-us-2026-11-12-t2.md"
 type: "concept"
-community: "AI Agents"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # AI Agents
 
 ## Connections
+- [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[Agent Substrate]] - `conceptually_related_to` [EXTRACTED]
-- [[Artex]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22 (t5)]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agents
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

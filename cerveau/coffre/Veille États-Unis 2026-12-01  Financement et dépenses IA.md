@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
+community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
 ---
 
 # Veille États-Unis 2026-12-01 : Financement et dépenses IA
@@ -20,4 +20,4 @@ tags:
 - [[Nuvacore]] - `references` [EXTRACTED]
 - [[OOAK]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation

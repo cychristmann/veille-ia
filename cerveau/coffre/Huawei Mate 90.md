@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "code"
-community: "Veille France 2026-11-27 : Autres articles"
+community: "LongCat-2.5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Autres_articles
+  - community/LongCat-25
 ---
 
 # Huawei Mate 90
@@ -15,4 +15,4 @@ tags:
 - [[OSTA O1 Pro]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17 (T4)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-27__Autres_articles
+#graphify/code #graphify/EXTRACTED #community/LongCat-25

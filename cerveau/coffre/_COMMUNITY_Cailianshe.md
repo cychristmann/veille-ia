@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cailianshe]] - concept - feuilletons/f-0021.md
+- [[Geoffrey Irving]] - concept - dossiers/2026-11-29-1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t1.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Veille France 2026-11-19 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_France_2026-11-19__Autres_articles
 ---
 
 # Comité de l'usage de l'intelligence artificielle (Santé)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-23  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles

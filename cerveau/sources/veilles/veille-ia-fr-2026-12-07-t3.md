@@ -1,0 +1,19 @@
+# Veille France 2026-12-07 : Applications sectorielles
+
+Région : France · Date : 2026-12-07
+
+L’IA se déploie dans l’éducation, les collectivités locales, la santé et les services publics, avec des projets visant à réduire le gaspillage, optimiser les marchés publics ou assister les étudiants et les usagers.
+
+- **Centres antipoison saturés : les conseils de l'IA affolent les lignes** (Génération NT, note 6/10)
+  Les huit centres antipoison français subissent une hausse massive des appels depuis l'été 2026, alimentée par les réponses anxiogènes de Google et des agents conversationnels. Les toxicologues, qui ré ...
+- **«Aujourd’hui, mes étudiants apprennent aux robots 300 mouvements en 10 minutes» : l’IA menace-t-elle aussi les métiers manuels ?** (Le Figaro, note 6/10)
+  ENQUÊTE - Longtemps méprisés, les emplois manuels bénéficient d’un regain d’attractivité ces dernières années, portés par leur statut de refuges face à l’intelligence artificielle. Les progrès de la r ...
+- **IA à l'université : face aux usages des étudiants, l'Afrique centrale pose ses premières règles** (AGENCE ECOFIN, note 5/10)
+- **"Il faut faire avec" : à Avignon, les jeunes s'interrogent sur leur futur métier face à l'intelligence artificielle** (ici.fr, note 4/10)
+  À l'approche de l'ouverture de Parcoursup, l'intelligence artificielle soulève des interrogations chez les futurs étudiants. Au salon Studyrama d'Avignon, ce samedi 5 décembre, les jeunes s'inquiètent ...
+- **En scannant les plateaux-repas des élèves de collège grâce à l’IA, le Département du Var vise à réduire le gaspillage de 20 %** (Nice-Matin, note 3/10)
+  Dans le cadre de sa stratégie pour la restauration scolaire (2024-2028), le Département du Var a lancé l’an dernier une expérimentation inédite au collège André-Cabasse de Roquebrune-sur-Argens afin ...
+- **Comment la Métropole toulonnaise déploie l’IA pour gérer les marchés publics et optimiser les outils de bureautique** (Nice-Matin, note 3/10)
+  Demain, la collectivité pourrait étendre l’IA à d’autres usages : « Pour la gestion des ports de la Métropole ou l’associer aux caméras touristiques, celle du Faron par exemple, pour détecter les ...
+- **Gaspillage à la cantine des collèges, détection des nids-de-poule, marchés publics… Comment les collectivités varoises utilisent l’IA** (Nice-Matin, note 3/10)
+  Concrètement, l’IA a déjà été déployée dans certaines collectivités françaises. À Saint-Savin (Isère), elle sert à détecter des fuites d’eau ; à Dijon, un centre de pilotage centralise le trafic, ...

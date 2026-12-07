@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t1.md"
 type: "concept"
-community: "CoreWeave"
+community: "AI Market Volatility"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/AI_Market_Volatility
 ---
 
 # Microsoft Agent Framework
 
 ## Connections
-- [[Artex]] - `conceptually_related_to` [EXTRACTED]
+- [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[Azure]] - `references` [EXTRACTED]
 - [[CSIRT Europe]] - `references` [EXTRACTED]
 - [[GitHub]] - `references` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility

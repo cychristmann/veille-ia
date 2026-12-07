@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0041.md"
 type: "document"
-community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+  - community/Amazon
 ---
 
 # Feuilleton: Amazon acquiert la startup IA Decart
@@ -14,4 +14,4 @@ tags:
 - [[Amazon]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+#graphify/document #graphify/EXTRACTED #community/Amazon

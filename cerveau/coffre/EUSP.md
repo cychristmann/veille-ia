@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "SpaceX"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/NVIDIA
 ---
 
 # EUSP
@@ -17,4 +17,4 @@ tags:
 - [[Shadow]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

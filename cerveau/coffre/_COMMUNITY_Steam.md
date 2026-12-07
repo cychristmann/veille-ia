@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Veille Chine 2026-11-12  Contenus et médias IA]] - document - veilles/veille-ia-cn-2026-11-12-t5.md
+- [[Zhao Liying]] - concept - veilles/veille-ia-cn-2026-11-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 

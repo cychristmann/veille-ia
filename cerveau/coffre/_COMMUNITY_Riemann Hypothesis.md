@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - code - dossiers/2026-11-21-3.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[MIT]] - code - dossiers/2026-11-21-3.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[ByteDance]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Jianying (剪映)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Kimi]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
+- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude]]
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-21  Anthropic & Riemann]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_1]]
 
 ## Top bridge nodes
-- [[Levent Alpöge]] - degree 11, connects to 5 communities
-- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
-- [[Lean 4]] - degree 6, connects to 2 communities
+- [[Doubao]] - degree 8, connects to 2 communities
+- [[Deepal L07]] - degree 2, connects to 1 community
+- [[JD.com]] - degree 2, connects to 1 community
+- [[ByteDance]] - degree 2, connects to 1 community

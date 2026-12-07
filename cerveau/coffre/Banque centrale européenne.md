@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "Artex"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Artex
+  - community/ChatGPT
 ---
 
 # Banque centrale européenne
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Artex
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Hub]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,11 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
+- [[Hub]] - degree 2, connects to 1 community

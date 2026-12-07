@@ -34,6 +34,7 @@ tags:
 - [[Veille Outils & code 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Régulation & Géopolitique]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Cursor

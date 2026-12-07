@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "YouTube"
+community: "Edelbyte"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Edelbyte
 ---
 
 # Nanjing University of Aeronautics and Astronautics
 
-#graphify/code #graphify/EXTRACTED #community/YouTube
+#graphify/code #graphify/EXTRACTED #community/Edelbyte

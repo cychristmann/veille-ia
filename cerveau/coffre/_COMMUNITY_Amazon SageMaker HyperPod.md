@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI_1]]
 
 ## Top bridge nodes
 - [[Amazon SageMaker HyperPod]] - degree 3, connects to 1 community

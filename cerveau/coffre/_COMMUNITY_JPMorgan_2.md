@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # JPMorgan
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Ericsson]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Infrastructure et Technique IA]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
+- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
+- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - document - veilles/veille-ia-fr-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +20,10 @@ members: 7
 TABLE source_file, type FROM #community/JPMorgan
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - degree 4, connects to 2 communities

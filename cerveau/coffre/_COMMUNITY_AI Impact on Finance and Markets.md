@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
 - [[John Langford]] - degree 2, connects to 1 community

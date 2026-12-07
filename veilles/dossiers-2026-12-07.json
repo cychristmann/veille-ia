@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07",
+  "genere_a": "2026-12-07T09:05+01:00",
+  "dossiers": [
+    {
+      "titre": "La NSA envisage des restrictions sur le travail cryptographique alimenté par l'IA",
+      "chapeau": "La NSA envisage de restreindre l'usage de l'IA dans la cryptographie suite à la découverte de faiblesses dans les protocoles actuels. Cette situation accélère la transition mondiale vers le chiffrement post-quantique.",
+      "analyse": "Début décembre 2026, la NSA, la CISA et la Maison-Blanche ont multiplié les alertes concernant la sécurité des protocoles de chiffrement actuels. Des entreprises américaines d'IA, dont OpenAI et Anthropic, ont révélé que l'intelligence artificielle pouvait potentiellement percer le chiffrement plus rapidement que prévu, remettant ainsi en question la difficulté de certains problèmes mathématiques sur lesquels repose la sécurité numérique.\n\nFace à ces découvertes, un avis technique a été publié pour recommander une transition immédiate vers la cryptographie post-quantique afin d'anticiper les menaces. Si les autorités jugent ces découvertes non immédiatement menaçantes, elles soulignent la rapidité d'évolution de l'IA. Par ailleurs, des travaux sur des algorithmes post-quantiques ont été publiés pour résister aux futurs ordinateurs quantiques attendus après 2035.\n\nDans ce contexte tendu, des tensions sont apparues concernant la liberté de recherche. Selon le New York Times rapporté par Le Temps, la NSA aurait demandé à OpenAI et Anthropic de suspendre leurs recherches sur la cryptographie, une information que les entreprises semblent nuancer en indiquant qu'elles continuent leurs tests malgré cette demande.\n\nCette situation met en lumière un paradoxe où l'IA, tout en menaçant les fondements de la sécurité actuelle, stimule en même temps l'urgence de la mise à jour des infrastructures numériques face aux risques combinés de l'intelligence artificielle et de l'informatique quantique.",
+      "points_cles": [
+        "La NSA envisage des restrictions sur le travail cryptographique mené par les entreprises d'IA.",
+        "OpenAI et Anthropic ont identifié des faiblesses dans les protocoles de cryptographie actuels.",
+        "Appel coordonné de la Maison-Blanche, de la NSA et de la CISA pour une transition urgente vers le chiffrement post-quantique.",
+        "Les autorités estiment que ces découvertes menacent les algorithmes actuels, combinant les risques de l'IA et du quantique."
+      ],
+      "incertitudes": [
+        "La réalité et la portée exacte de la demande de suspension des recherches formulée par la NSA auprès d'OpenAI et Anthropic, rapportée par le New York Times mais non confirmée directement par un communiqué officiel de l'agence.",
+        "Le niveau exact de menace immédiate que font peser les découvertes des entreprises d'IA sur les systèmes de chiffrement en service."
+      ],
+      "feuilleton": "f-0067",
+      "angle": "Quelles sont les raisons derrière la décision de la NSA de restreindre l’usage de l’IA dans le chiffrement et comment cela affectera‑t‑il la transition vers le chiffrement post‑quantique ?",
+      "pourquoi": "Cette mesure pourrait ralentir l’innovation cryptographique mondiale et influencer les politiques de cybersécurité nationales.",
+      "requetes": [
+        "NSA restrictions IA chiffrement post‑quantique",
+        "impact IA post‑quantique législation"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "OpenAI et Anthropic disent avoir identifié des «faiblesses» dans la cryptographie, sans «menace immédiate»",
+          "lien": "https://www.letemps.ch/cyber/intelligence-artificielle/openai-et-anthropic-disent-avoir-identifie-des-faiblesses-dans-la-cryptographie-sans-menace-immediate",
+          "source": "Le Temps"
+        },
+        {
+          "titre": "Messageries, sites internet, banques : l’IA menace-t-elle le chiffrement qui protège nos données",
+          "lien": "https://www.rtbf.be/article/messageries-sites-internet-banques-l-ia-menace-t-elle-le-chiffrement-qui-protege-nos-donnees-11825214",
+          "source": "RTBF"
+        },
+        {
+          "titre": "NSA, IA et cryptographie : pourquoi l’agence américaine exige une transition post-quantique immédiate",
+          "lien": "https://www.planetegrandesecoles.com/nsa-ia-cryptographie-post-quantique",
+          "source": "planetegrandesecoles.com"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    "Sujet retenu : « Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI » — Cette enquête pourrait aboutir à des sanctions majeures et façonner le cadre juridique européen sur les agents IA.",
+    "Sujet retenu : « La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA » — Cette mesure pourrait ralentir l’innovation cryptographique mondiale et influencer les politiques de cybersécurité nationales.",
+    "Sujet retenu : « F5 rachète Zenity, spécialiste de la sécurité de l’IA » — Le deal de 700 M$ montre l’essor du marché de la sécurité IA et soulève des questions de concentration et de souveraineté technologique.",
+    "[Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI] Recherche « enquête UE fuites agents IA Anthropic OpenAI » (fr) : 11 résultats.",
+    "[Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI] Lecture : 3 articles lisibles sur 5 ouverts.",
+    "[Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI] Pas assez : Les sources proviennent toutes d'un même site et ne couvrent pas la réponse officielle ou les mesures concrètes de l'UE → nouvelle recherche « réaction commission européenne IA ».",
+    "[Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI] Recherche « réaction commission européenne IA » (fr) : 7 résultats.",
+    "[Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI] Lecture : 3 articles lisibles sur 5 ouverts.",
+    "[Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI] Seulement 1 article(s) lisible(s) et pertinent(s) : trop peu pour un dossier fiable, sujet abandonné.",
+    "[La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA] Recherche « NSA restrictions IA chiffrement post‑quantique » (en) : 3 résultats.",
+    "[La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA] Lecture : 3 articles lisibles sur 7 ouverts.",
+    "[La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA] Pas assez : Il manque des sources détaillant comment les restrictions influenceront la transition vers le chiffrement post‑quantique → nouvelle recherche « impact IA post‑quantique législation ».",
+    "[La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA] Recherche « impact IA post‑quantique législation » (fr) : 1 résultats.",
+    "[La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA] Lecture : 1 articles lisibles sur 1 ouverts.",
+    "[La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA] Dossier rédigé à partir de 3 articles.",
+    "[F5 rachète Zenity, spécialiste de la sécurité de l’IA] Recherche « F5 acquisition Zenity sécurité IA impact » (fr) : 4 résultats.",
+    "[F5 rachète Zenity, spécialiste de la sécurité de l’IA] Lecture : 2 articles lisibles sur 5 ouverts.",
+    "[F5 rachète Zenity, spécialiste de la sécurité de l’IA] Pas assez : Un seul article source, il faut au moins deux sources pour couvrir l'angle demandé → nouvelle recherche « réaction UE acquisition IA ».",
+    "[F5 rachète Zenity, spécialiste de la sécurité de l’IA] Recherche « réaction UE acquisition IA » (fr) : 2 résultats.",
+    "[F5 rachète Zenity, spécialiste de la sécurité de l’IA] Lecture : 1 articles lisibles sur 2 ouverts.",
+    "[F5 rachète Zenity, spécialiste de la sécurité de l’IA] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[F5 rachète Zenity, spécialiste de la sécurité de l’IA] Seulement 1 article(s) lisible(s) et pertinent(s) : trop peu pour un dossier fiable, sujet abandonné."
+  ],
+  "appels": 11
+}

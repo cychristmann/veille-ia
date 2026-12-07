@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # How to Test LLM State Tracking With a StateBench-Style Deployment Log
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[HexStrike]] - concept - dossiers/2026-11-26-1.md
+- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

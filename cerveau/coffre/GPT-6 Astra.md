@@ -27,5 +27,6 @@ tags:
 - [[Veille Outils & code 2026-11-22 (t4)]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

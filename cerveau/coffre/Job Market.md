@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "AI Automation"
+community: "AI-Guided Drug Discovery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Automation
+  - community/AI-Guided_Drug_Discovery
 ---
 
 # Job Market
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Automation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Automation
+#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery

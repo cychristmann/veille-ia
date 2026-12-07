@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[IBOU]] - concept - dossiers/2026-11-26-3.md
+- [[RGPD]] - concept - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 

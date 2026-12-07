@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "code"
-community: "Google"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Google
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # Foxconn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16 (Industrie)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Google
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

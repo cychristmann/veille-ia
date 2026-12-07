@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t3.md"
 type: "document"
-community: "SeedRealtime 1.0"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/Qwen
 ---
 
 # Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome
@@ -17,4 +17,4 @@ tags:
 - [[Qwen]] - `cites` [EXTRACTED]
 - [[Uber's Secure AI Framework]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/document #graphify/EXTRACTED #community/Qwen

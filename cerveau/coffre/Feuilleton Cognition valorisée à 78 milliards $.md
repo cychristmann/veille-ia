@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0069.md"
 type: "document"
-community: "Veille Outils & code 2026-11-20"
+community: "Devin"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-20
+  - community/Devin
 ---
 
 # Feuilleton: Cognition valorisée à 78 milliards $
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cognition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20
+#graphify/document #graphify/EXTRACTED #community/Devin

@@ -1,21 +1,25 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t5.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Sam_Altman
 ---
 
 # Sam Altman
 
 ## Connections
+- [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[Sénat australien]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

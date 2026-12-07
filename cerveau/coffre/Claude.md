@@ -27,6 +27,7 @@ tags:
 - [[Danfoss]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - `references` [EXTRACTED]
+- [[Gist LLM Defects]] - `references` [EXTRACTED]
 - [[Han Won-seok]] - `references` [INFERRED]
 - [[Hy4 flash]] - `conceptually_related_to` [EXTRACTED]
 - [[Hypothèse de Riemann]] - `conceptually_related_to` [EXTRACTED]

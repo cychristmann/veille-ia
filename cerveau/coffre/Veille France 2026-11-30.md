@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "document"
-community: "Artex"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Artex
+  - community/ChatGPT
 ---
 
 # Veille France 2026-11-30
 
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
-- [[Artex]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Auchan teste l’IA en hypermarché]] - `references` [EXTRACTED]
 - [[Banque centrale européenne]] - `references` [EXTRACTED]
 - [[Conjecture de Poincaré]] - `references` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Artex
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # AI Governance
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[LinkedIn]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[AI证明了黎曼猜想？一份只有机器能读懂的证明，意义何在]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[AI遭遇血洗！英伟达蒸发18万亿，AI盛宴要落幕了吗？]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[All in AI，产业再造——中欧创业营15期正式启航]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Anthropic上市是AI的明斯基时刻]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[A股奇迹日！超150只个股涨停，物理AI板块全天强势]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - document - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[“AI赋能·电商助农”花都区2026年数字农业直播（短视频）技能竞赛]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[亚太市场周一全线走弱，全球AI交易继续挤泡沫]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[北汽产投刘培龙：AI热潮之下，盲目出手往往铩羽而归]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[大摩重算Meta(META.US)这本账：AI投入推高费用]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +28,3 @@ members: 10
 TABLE source_file, type FROM #community/AI_Governance
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Dossier  Jouets dotés de chatbots IA_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities

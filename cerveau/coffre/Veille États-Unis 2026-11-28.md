@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
 type: "document"
-community: "Hugging Face"
+community: "Grok"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Grok
 ---
 
 # Veille États-Unis 2026-11-28
@@ -22,4 +22,4 @@ tags:
 - [[Opera]] - `references` [EXTRACTED]
 - [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/Grok

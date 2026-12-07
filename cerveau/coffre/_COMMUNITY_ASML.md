@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # ASML
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Gemini Robotics 2.5]] - concept - veilles/veille-ia-dev-2026-11-26-t1.md
-- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[AI Chips]] - concept - feuilletons/f-0001.md
+- [[ASML]] - concept - feuilletons/f-0062.md
+- [[Ayar Labs]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
+- [[MediaTek]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[TSMC]] - concept - feuilletons/f-0001.md
+- [[Terafab]] - concept - dossiers/2026-11-24-2.md
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +29,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 2 edges to [[_COMMUNITY_Siemens]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
-- [[Veille Chine 2026-12-06]] - degree 5, connects to 2 communities
-- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
-- [[China Telecom]] - degree 3, connects to 1 community
-- [[Xing4.1-Preview]] - degree 3, connects to 1 community
+- [[ASML]] - degree 14, connects to 7 communities
+- [[AI Chips]] - degree 4, connects to 2 communities
+- [[Schneider Electric]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 1 community

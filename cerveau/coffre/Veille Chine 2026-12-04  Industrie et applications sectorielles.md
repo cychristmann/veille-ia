@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t3.md"
 type: "document"
-community: "Alibaba"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Copilot
 ---
 
 # Veille Chine 2026-12-04 : Industrie et applications sectorielles
@@ -19,4 +19,4 @@ tags:
 - [[Southern Power Grid]] - `references` [EXTRACTED]
 - [[Wuxi AI Industry]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Copilot

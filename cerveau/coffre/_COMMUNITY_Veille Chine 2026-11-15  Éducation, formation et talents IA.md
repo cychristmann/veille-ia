@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Festival IA Pau]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Pangram]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Veille France 2026-12-01  Impact sociétal et culturel]] - document - veilles/veille-ia-fr-2026-12-01-t4.md
+- [[Equasens]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Synapse Medicine]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Veille France 2026-11-12  Applications IA en santé et société]] - document - veilles/veille-ia-fr-2026-11-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +18,9 @@ members: 3
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-12  Applications IA en santé et société]] - degree 2, connects to 1 community

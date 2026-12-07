@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t3.md"
 type: "concept"
-community: "Qwen"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Apple
 ---
 
 # Star-Compute Project
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Guoxing Aerospace]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/Apple

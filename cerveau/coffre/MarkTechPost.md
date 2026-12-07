@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "DORA"
+community: "RailCall"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DORA
+  - community/RailCall
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/DORA
+#graphify/concept #graphify/EXTRACTED #community/RailCall

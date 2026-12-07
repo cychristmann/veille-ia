@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "Beijing University of Posts and Telecommunications"
+community: "Dossier: L'IA menace la cryptographie"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_University_of_Posts_and_Telecommunications
+  - community/Dossier_LIA_menace_la_cryptographie
 ---
 
 # Arm
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications
+#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie

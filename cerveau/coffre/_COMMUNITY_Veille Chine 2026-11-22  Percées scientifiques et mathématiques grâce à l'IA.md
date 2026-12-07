@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
-- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
-- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Incident de triche à l'examen coréen via IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Initiatives d'éducation et de recherche en IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Risques de bulle et volatilité du marché de l'IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

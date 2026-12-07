@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Veille Outils & code 2026-11-15
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Claude Fable]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[CoReMem]] - concept - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[DuckLake]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
-- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[GoDaddy]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
-- [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[OpenAI Daybreak]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
-- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t2.md
-- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[datasette-vega]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Anadolu Ajansı]] - document - feuilletons/f-0037.md
+- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - document - feuilletons/f-0053.md
+- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
+- [[Martin Cid Magazine]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Numerama]] - document - feuilletons/f-0053.md
+- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_AWS Quick]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_2]]
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+- 2 edges to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-13]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 6 communities
-- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 5 communities
+- [[Veille France 2026-12-03]] - degree 16, connects to 6 communities
+- [[Martin Cid Magazine]] - degree 4, connects to 3 communities
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - degree 3, connects to 1 community

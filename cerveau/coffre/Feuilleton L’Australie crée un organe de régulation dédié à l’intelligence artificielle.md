@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0005.md"
 type: "document"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
 ---
 
 # Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA

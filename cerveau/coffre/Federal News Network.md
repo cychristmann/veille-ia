@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-09 : Régulation et politiques publiques"
+community: "Veille Chine 2026-11-27 : Agents et applications métier"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques
+  - community/Veille_Chine_2026-11-27__Agents_et_applications_métier
 ---
 
 # Federal News Network
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Agents_et_applications_métier

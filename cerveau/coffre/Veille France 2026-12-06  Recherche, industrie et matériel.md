@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t4.md"
 type: "document"
-community: "ChatGPT"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Qwen4-35B-A3B
 ---
 
 # Veille France 2026-12-06 : Recherche, industrie et matériel
@@ -17,4 +17,4 @@ tags:
 - [[Qualcomm Firewheel]] - `references` [EXTRACTED]
 - [[Qwen4-35B-A3B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Qwen4-35B-A3B

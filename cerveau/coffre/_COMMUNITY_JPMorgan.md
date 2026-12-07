@@ -1,21 +1,32 @@
 ---
 type: community
-members: 8
+members: 19
 ---
 
 # JPMorgan
 
-**Members:** 8 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
-- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - document - feuilletons/f-0036.md
-- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Lean]] - concept - feuilletons/f-0036.md
-- [[Mathlib]] - concept - feuilletons/f-0036.md
-- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
-- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[datasette-graphql]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Copilot_2]]
+- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 11, connects to 4 communities
-- [[Isabelle Gallagher]] - degree 2, connects to 1 community
-- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 4 communities
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 3 communities
+- [[Grok Build]] - degree 4, connects to 1 community
+- [[NightFalcon]] - degree 3, connects to 1 community

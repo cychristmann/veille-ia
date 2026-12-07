@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "document"
-community: "LLM 0.37.3"
+community: "Department of Energy (DOE)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Department_of_Energy_DOE
 ---
 
 # Feuilleton: Expériences d'IA désignant des civils comme cibles militaires
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LLM_0373
+#graphify/document #graphify/EXTRACTED #community/Department_of_Energy_DOE

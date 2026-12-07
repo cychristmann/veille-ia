@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille Chine 2026-11-23
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Impact on E-commerce]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Black Friday AI Usage]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[GTA VI AI Porting Challenges]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Google AI TV Patent]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Meta Instagram Muse]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Veille France 2026-11-25  Médias, divertissement et communication]] - document - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Ant Afu Client]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[ChuanYun AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Honor 700  Pro Smartphone]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Jianying Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +23,10 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-23
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities

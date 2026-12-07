@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-11-27 : Sécurité et cybermenaces"
+community: "AI in Urban Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
+  - community/AI_in_Urban_Governance
 ---
 
 # Veille Chine 2026-11-26 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Bochuan Data]] - `references` [EXTRACTED]
 - [[Xinghaitu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
+#graphify/document #graphify/EXTRACTED #community/AI_in_Urban_Governance

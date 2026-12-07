@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # AI Agents
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Agents]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Agent Substrate]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Formal Verification]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Infrastructure IA]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Moore Threads]] - concept - dossiers/2026-11-15-1.md
-- [[TensorLean]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Thunderobot (雷神)]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - document - veilles/veille-ia-cn-2026-11-20-t1.md
-- [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - document - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Veille Outils & code 2026-11-22 (t5)]] - document - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
-- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
-- [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - document - veilles/veille-ia-us-2026-11-20-t4.md
-- [[gVisor]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Hassan KOHEN]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Legal 500]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Libération]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[TF1 Info]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Veille France 2026-12-04  Recherche, santé et société]] - document - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ici.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ina.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[l-express.ca]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Artex]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 2 edges to [[_COMMUNITY_Amazon SageMaker Canvas]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - degree 3, connects to 2 communities
-- [[AI Agents]] - degree 8, connects to 1 community
-- [[Agent Substrate]] - degree 3, connects to 1 community
-- [[gVisor]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 2 communities
+- [[Sud Ouest]] - degree 3, connects to 2 communities
+- [[Foro3D]] - degree 3, connects to 1 community
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

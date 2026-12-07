@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-12 : IA dans le commerce et le divertissement"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+  - community/JPMorgan
 ---
 
 # Veille Outils & code 2026-12-01
@@ -22,4 +22,4 @@ tags:
 - [[Red Hat AI]] - `cites` [EXTRACTED]
 - [[Zscaler AI Guard]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

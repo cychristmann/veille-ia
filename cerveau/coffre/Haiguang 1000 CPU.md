@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-15 : Éducation, formation et talents IA"
+community: "Anglo-Eastern"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+  - community/Anglo-Eastern
 ---
 
 # Haiguang 1000 CPU
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[E310 Starcore Pro AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+#graphify/concept #graphify/EXTRACTED #community/Anglo-Eastern

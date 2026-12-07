@@ -20,8 +20,8 @@ tags:
 - [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[GitHub Enterprise Server]] - `conceptually_related_to` [EXTRACTED]
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
+- [[MCP]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
-- [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP) Server]] - `references` [EXTRACTED]
 - [[Raspberry Pi 5]] - `references` [INFERRED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
@@ -40,5 +40,6 @@ tags:
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

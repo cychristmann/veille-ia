@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "document"
-community: "AI Market Volatility"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Market_Volatility
+  - community/SAP
 ---
 
 # Veille Outils & code 2026-12-02
@@ -27,4 +27,4 @@ tags:
 - [[Salesforce ChatGPTforce]] - `references` [EXTRACTED]
 - [[Varlock]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Market_Volatility
+#graphify/document #graphify/EXTRACTED #community/SAP

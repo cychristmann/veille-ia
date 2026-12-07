@@ -17,7 +17,7 @@ tags:
 - [[Ladybird Browser]] - `references` [EXTRACTED]
 - [[Muse]] - `references` [EXTRACTED]
 - [[Netflix SDLC]] - `references` [EXTRACTED]
-- [[OpenAI Dots]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI and Cisco Shirudo]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

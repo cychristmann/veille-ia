@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Veille France 2026-11-26"
+community: "Siemens"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Siemens
 ---
 
 # Enterprise Frontier Safeguards
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon Bedrock]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Siemens

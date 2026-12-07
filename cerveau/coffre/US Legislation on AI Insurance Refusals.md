@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Feuilleton: Proposition de loi américaine sur les refus d'assurance par IA"
+community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Proposition_de_loi_américaine_sur_les_refus_dassurance_par_IA
+  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
 ---
 
 # US Legislation on AI Insurance Refusals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Proposition_de_loi_américaine_sur_les_refus_dassurance_par_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail

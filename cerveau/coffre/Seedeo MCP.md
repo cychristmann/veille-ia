@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t5.md"
 type: "concept"
-community: "CASRAI"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Cursor
 ---
 
 # Seedeo MCP
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CASRAI
+#graphify/concept #graphify/EXTRACTED #community/Cursor

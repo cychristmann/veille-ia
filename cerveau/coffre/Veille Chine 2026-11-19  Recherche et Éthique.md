@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-03 : Applications sectorielles et santé"
+community: "AI in Health and Medicine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+  - community/AI_in_Health_and_Medicine
 ---
 
 # Veille Chine 2026-11-19 : Recherche et Éthique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Central South University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+#graphify/document #graphify/EXTRACTED #community/AI_in_Health_and_Medicine

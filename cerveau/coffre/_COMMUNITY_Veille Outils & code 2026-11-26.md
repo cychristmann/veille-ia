@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # Veille Outils & code 2026-11-26
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
@@ -30,7 +30,6 @@ members: 37
 - [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
 - [[Nemotron 3.5]] - concept - veilles/veille-ia-dev-2026-11-26-t2.md
 - [[Netflix SDLC]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[OpenAI Dots]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
 - [[OpenAI and Cisco Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
 - [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
 - [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
@@ -54,24 +53,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Microsoft_1]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Qwen]]
 - 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14_2]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-26]] - degree 18, connects to 5 communities
 - [[Veille Outils & code 2026-11-27]] - degree 14, connects to 2 communities
+- [[Veille Outils & code 2026-11-24 (T4)]] - degree 8, connects to 2 communities
 - [[Veille Outils & code 2026-11-25]] - degree 4, connects to 2 communities
-- [[Veille Outils & code 2026-11-24 (T4)]] - degree 8, connects to 1 community
 - [[CircleCI]] - degree 4, connects to 1 community

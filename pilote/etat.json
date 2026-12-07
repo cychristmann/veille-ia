@@ -9,7 +9,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-06 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-07 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -21,14 +21,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-06 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-07 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-06 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-07 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -397,42 +397,55 @@
    "motif": "score actuel 78.3/100",
    "raison": "Augmenter le nombre de candidats soumis à l'IA en France devrait améliorer la diversité des sources et le taux de liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-07",
+   "action": "adopter",
+   "section": "cn",
+   "source": "智东西",
+   "motif": "3 article(s) retenu(s) en 7 nuits d'essai, 1 écarté(s), 0 panne(s)",
+   "raison": "Adopter « 智东西 » augmente rapidement le nombre de sources directes chinoises, ce qui devrait lever le taux de liens directs très bas.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-07",
+   "action": "adopter",
+   "section": "cn",
+   "source": "雷峰网",
+   "motif": "3 article(s) retenu(s) en 7 nuits d'essai, 1 écarté(s), 0 panne(s)",
+   "raison": "Adopter « 雷峰网 » complète la diversification des médias chinois et renforce la couverture de la section.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-07",
+   "action": "adopter",
+   "section": "dev",
+   "source": "Superpower Daily",
+   "motif": "15 article(s) retenu(s) en 7 nuits d'essai, 13 écarté(s), 0 panne(s)",
+   "raison": "Verdict mesuré de l'essai, appliqué d'office.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-07",
+   "action": "adopter",
+   "section": "us",
+   "source": "Superpower Daily",
+   "motif": "22 article(s) retenu(s) en 7 nuits d'essai, 0 écarté(s), 0 panne(s)",
+   "raison": "Verdict mesuré de l'essai, appliqué d'office.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-07",
+   "action": "experimenter",
+   "section": "dev",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score actuel 77.9/100",
+   "raison": "Expérimenter une hausse du facteur de candidats soumis à l'IA (×1.5 → ×1.8) dans Outils & code exploite le quota Groq disponible et devrait améliorer le score global, notamment les liens directs.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
-  "cn": {
-   "智东西": {
-    "depuis": "2026-11-30",
-    "domaine": "zhidx.com",
-    "raison": "Site d'information technologique chinois avec 13 articles IA sur 16 publiés en 72 h (81 % du flux) et des titres clairement centrés sur l'IA, ce qui assure un apport régulier et de qualité au-delà de Google Actualités.",
-    "depuis_origine": "2026-11-25",
-    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
-   },
-   "雷峰网": {
-    "depuis": "2026-11-30",
-    "domaine": "leiphone.com",
-    "raison": "Média technologique chinois qui publie 13 articles IA sur 20 en 72 h (65 %) et propose des contenus spécialisés IA (agents, HPC, IA appliquée), garantissant un flux pertinent et fréquent.",
-    "depuis_origine": "2026-11-25",
-    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
-   }
-  },
-  "dev": {
-   "Superpower Daily": {
-    "depuis": "2026-11-30",
-    "domaine": "superpowerdaily.com",
-    "raison": "Identique au numéro 11, forte spécialisation IA, mérite d'être ajouté.",
-    "depuis_origine": "2026-11-27",
-    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
-   }
-  },
   "us": {
-   "Superpower Daily": {
-    "depuis": "2026-11-30",
-    "domaine": "superpowerdaily.com",
-    "raison": "43 articles IA sur 50 (86 %) ; très fort taux de publication IA, source anglophone reconnue.",
-    "depuis_origine": "2026-11-27",
-    "relance": "essai repris le 30/11 : ses articles n'étaient pas soumis à l'IA avant la correction des places garanties"
-   },
    "PPC Land": {
     "depuis": "2026-12-04",
     "domaine": "ppc.land",
@@ -493,7 +506,8 @@
    "garantie": 0.6
   },
   "dev": {
-   "part_google": 0.35
+   "part_google": 0.35,
+   "marge": 1.8
   },
   "us": {
    "part_google": 1.0,
@@ -533,6 +547,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-06",
    "hypothese": "Augmenter le nombre de candidats soumis à l'IA en France devrait améliorer la diversité des sources et le taux de liens directs."
+  },
+  "dev": {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 77.9,
+   "seuil": 2.0,
+   "depuis": "2026-12-07",
+   "hypothese": "Expérimenter une hausse du facteur de candidats soumis à l'IA (×1.5 → ×1.8) dans Outils & code exploite le quota Groq disponible et devrait améliorer le score global, notamment les liens directs."
   }
  },
  "experiences_passees": [

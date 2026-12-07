@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Dario Amodei (Anthropic)]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Entire Git Forge：面向编码智能体重构 Git 协作方式]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - document - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[智能体 AI 架构：当前挑战与未来机遇]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
 
 ## Top bridge nodes
-- [[Dario Amodei (Anthropic)]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities
+- [[llm-gemini]] - degree 2, connects to 1 community

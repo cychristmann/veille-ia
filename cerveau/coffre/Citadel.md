@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-09 (Applications)"
+community: "AI Cheating Scandal"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-09_Applications
+  - community/AI_Cheating_Scandal
 ---
 
 # Citadel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Situational Awareness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09_Applications
+#graphify/concept #graphify/EXTRACTED #community/AI_Cheating_Scandal

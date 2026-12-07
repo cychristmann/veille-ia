@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Critea]] - concept - dossiers/2026-11-26-3.md
+- [[Claude Duet]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 

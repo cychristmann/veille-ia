@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[ConnectWise]] - concept - dossiers/2026-11-16-1.md
+- [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - document - feuilletons/f-0064.md
+- [[US Legislation on AI Insurance Refusals]] - concept - feuilletons/f-0064.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -11,7 +11,7 @@ tags:
 # Conjecture de Poincaré 4D lisse
 
 ## Connections
-- [[Feuilleton  OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse]] - `references` [EXTRACTED]
-- [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
+- [[Feuilleton OpenAI affirme avoir réfuté la conjecture de Poincaré 4D]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0059.md"
 type: "document"
-community: "Dossier: Risques systémiques de l’IA pour la stabilité financière"
+community: "Feuilleton: Amazon lève 13 milliards"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+  - community/Feuilleton_Amazon_lève_13_milliards
 ---
 
 # Feuilleton: Amazon lève 13 milliards
@@ -15,4 +15,4 @@ tags:
 - [[Barron's]] - `cites` [EXTRACTED]
 - [[GeekWire]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Risques_systémiques_de_lIA_pour_la_stabilité_financière
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards

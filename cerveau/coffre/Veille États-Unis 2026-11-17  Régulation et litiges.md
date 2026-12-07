@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t1.md"
 type: "document"
-community: "UK ICO"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Veille États-Unis 2026-11-17 : Régulation et litiges
 
-#graphify/document #graphify/EXTRACTED #community/UK_ICO
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
+source_file: "veilles/veille-ia-us-2026-11-27-t3.md"
 type: "concept"
 community: "Google"
 tags:
@@ -20,12 +20,10 @@ tags:
 - [[Chaîne TV générée par IA]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
-- [[Cyberattaque IA]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
-- [[Feuilleton  Intensification des cyberattaques IA]] - `references` [EXTRACTED]
 - [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]

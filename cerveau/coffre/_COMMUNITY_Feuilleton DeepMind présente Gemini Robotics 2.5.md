@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Feuilleton: DeepMind présente Gemini Robotics 2.5
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Sysdig]] - concept - dossiers/2026-11-21-1.md
+- [[AI算力需求驱动高端覆铜板扩产潮]] - concept - veilles/veille-ia-cn-2026-12-07-t4.md
+- [[Veille Chine 2026-12-07  Infrastructure et puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-17-t3.md"
-type: "code"
+source_file: "veilles/veille-ia-fr-2026-11-17-t3.md"
+type: "concept"
 community: "IBM"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/IBM
 ---
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/IBM

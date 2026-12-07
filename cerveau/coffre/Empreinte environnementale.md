@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-2.md"
 type: "concept"
-community: "Google"
+community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
 ---
 
 # Empreinte environnementale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Data Centers]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA

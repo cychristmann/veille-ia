@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Nemotron 3 Nano
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

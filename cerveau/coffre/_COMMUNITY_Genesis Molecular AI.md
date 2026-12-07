@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agent Investigations]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[groundcover]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Genesis Molecular AI]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Gilead Sciences]] - code - veilles/veille-ia-us-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

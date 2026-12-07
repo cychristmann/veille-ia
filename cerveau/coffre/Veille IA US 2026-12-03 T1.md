@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t1.md"
 type: "document"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Veille IA US 2026-12-03 T1
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

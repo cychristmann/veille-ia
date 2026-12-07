@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Elvis Presley Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Eminem Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Engadget]] - concept - feuilletons/f-0002.md
+- [[Feuilleton  Suno AI poursuivi de nouveau pour violation de droits d’auteur]] - document - feuilletons/f-0002.md
+- [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Suno AI]] - concept - feuilletons/f-0002.md
+- [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 1 community
+- [[Engadget]] - degree 3, connects to 1 community

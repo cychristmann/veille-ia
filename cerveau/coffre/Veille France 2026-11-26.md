@@ -12,8 +12,8 @@ tags:
 
 ## Connections
 - [[ANSM]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Artex]] - `references` [EXTRACTED]
 - [[Centres antipoison]] - `references` [EXTRACTED]
 - [[Danone]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]

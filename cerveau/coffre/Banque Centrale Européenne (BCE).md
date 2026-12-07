@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Veille France 2026-11-19 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_France_2026-11-19__Autres_articles
 ---
 
 # Banque Centrale Européenne (BCE)
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  IA  risque systémique pour la stabilité financière]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles

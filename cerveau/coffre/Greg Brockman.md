@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+  - community/Jensen_Huang
 ---
 
 # Greg Brockman
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

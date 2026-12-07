@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t3.md"
 type: "code"
-community: "Comité d'experts français"
+community: "Sam Altman"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Sam_Altman
 ---
 
 # Appel de Paris
@@ -16,4 +16,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/code #graphify/EXTRACTED #community/Sam_Altman

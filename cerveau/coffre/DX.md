@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Feuilleton: Interdiction des applications et IA de deepfakes non consentis dans l'UE"
+community: "RDMA over USB4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Interdiction_des_applications_et_IA_de_deepfakes_non_consentis_dans_lUE
+  - community/RDMA_over_USB4
 ---
 
 # DX
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agent Effectiveness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Interdiction_des_applications_et_IA_de_deepfakes_non_consentis_dans_lUE
+#graphify/concept #graphify/EXTRACTED #community/RDMA_over_USB4

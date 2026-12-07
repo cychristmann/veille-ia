@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-3.md"
 type: "concept"
-community: "SpaceX"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/AMD
 ---
 
 # Kyber Galaxy
@@ -19,4 +19,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Starmind Initiative]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/AMD

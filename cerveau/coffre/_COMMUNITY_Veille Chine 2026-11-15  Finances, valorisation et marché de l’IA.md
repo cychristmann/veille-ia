@@ -1,14 +1,13 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Chine 2026-11-15 : Finances, valorisation et marché de l’IA
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
 - [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
 - [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
 - [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
@@ -24,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
 
 ## Top bridge nodes
-- [[Moomoo]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - degree 6, connects to 1 community

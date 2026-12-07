@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-2.md"
 type: "concept"
-community: "Qwen"
+community: "AdvanceGxP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/AdvanceGxP
 ---
 
 # MHRA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AdvanceGxP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/AdvanceGxP

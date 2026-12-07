@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[HarmonyOS 7]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[Huawei Mate 90]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[OSTA O1 Pro]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[Veille Chine 2026-11-17 (T4)]] - document - veilles/veille-ia-cn-2026-11-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

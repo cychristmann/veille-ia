@@ -27,16 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Microsoft_1]]
-- 2 edges to [[_COMMUNITY_CoreWeave]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
+- 2 edges to [[_COMMUNITY_AI Market Volatility]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-05]] - degree 19, connects to 9 communities

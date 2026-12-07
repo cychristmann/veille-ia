@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # HM Treasury
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
-- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[datasette-graphql]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[Amazon AI Trap for Hackers]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Amazon Alexa (Shopping)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Connected Glasses]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Mac AI Agents]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Box]] - concept - veilles/veille-ia-fr-2026-11-17-t1.md
+- [[Cyberattaque Crédit Mutuel Arkéa]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Cécile Pierrot]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[DORA 2025 Report]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Google Maps (Gemini integration)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Google Project Zero]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Instinct (AI Agent)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Olala mini]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +33,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_NVIDIA_1]]
+- 1 edge to [[_COMMUNITY_IBM]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 5 communities
-- [[NightFalcon]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-17]] - degree 23, connects to 8 communities
+- [[Mubadala]] - degree 3, connects to 2 communities
+- [[Olala mini]] - degree 2, connects to 1 community

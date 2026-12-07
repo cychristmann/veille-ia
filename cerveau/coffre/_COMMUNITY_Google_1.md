@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Google
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
-- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
+- [[Florida Court]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[SRN News]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[TrustedSec]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[Veille États-Unis 2026-12-04  Autres articles]] - document - veilles/veille-ia-us-2026-12-04-t5.md
+- [[WKYC]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Google
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
-
-## Top bridge nodes
-- [[Intel]] - degree 7, connects to 2 communities

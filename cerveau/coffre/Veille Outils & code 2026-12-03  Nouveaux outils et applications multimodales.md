@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-30 : Outils et plateformes IA"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Veille Outils & code 2026-12-03 : Nouveaux outils et applications multimodales
@@ -16,4 +16,4 @@ tags:
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini Live API]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

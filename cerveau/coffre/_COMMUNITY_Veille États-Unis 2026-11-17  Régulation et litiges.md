@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-17 : Régulation et litiges
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[S&P 500]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 

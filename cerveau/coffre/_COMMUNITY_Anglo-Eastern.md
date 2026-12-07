@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Anglo-Eastern
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[E310 Starcore Pro AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Haiguang 1000 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Tiansi Wisdom (SKYSI)]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

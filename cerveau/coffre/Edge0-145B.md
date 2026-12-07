@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t2.md"
 type: "concept"
-community: "DERM"
+community: "Bigger coding-agent patches don’t prove over-editing, study finds"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DERM
+  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
 ---
 
 # Edge0-145B
 
-#graphify/concept #graphify/EXTRACTED #community/DERM
+#graphify/concept #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds

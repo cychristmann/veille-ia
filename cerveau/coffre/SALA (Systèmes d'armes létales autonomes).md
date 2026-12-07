@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-1.md"
 type: "concept"
-community: "AMD"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Meta
 ---
 
 # SALA (Systèmes d'armes létales autonomes)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[France]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AMD
+#graphify/concept #graphify/EXTRACTED #community/Meta

@@ -1,17 +1,17 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "FBI"
+community: "Veille Chine 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-12-06
 ---
 
 # Chine
 
 ## Connections
 - [[Artex (IA Tool)]] - `conceptually_related_to` [INFERRED]
-- [[Cyberattaque IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-06

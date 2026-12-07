@@ -11,6 +11,6 @@ tags:
 # Leboncoin
 
 ## Connections
-- [[ChatGPT Dots]] - `references` [EXTRACTED]
+- [[dots]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

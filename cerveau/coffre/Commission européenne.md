@@ -1,16 +1,19 @@
 ---
-source_file: "dossiers/2026-11-27-1.md"
+source_file: "veilles/veille-ia-fr-2026-12-07-t1.md"
 type: "concept"
-community: "Artex"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Artex
+  - community/SAP
 ---
 
 # Commission européenne
 
 ## Connections
-- [[Artex]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
+- [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
+- [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille France 2026-12-07  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Artex
+#graphify/concept #graphify/EXTRACTED #community/SAP

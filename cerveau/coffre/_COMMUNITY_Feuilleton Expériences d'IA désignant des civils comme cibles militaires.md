@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Interdiction des applications et IA de deepfakes non consentis dans l'UE]] - document - feuilletons/f-0063.md
-- [[Régulation UE sur les deepfakes]] - concept - feuilletons/f-0063.md
+- [[Allspring Global Investments]] - concept - dossiers/2026-11-20-2.md
+- [[Gary Tan]] - concept - dossiers/2026-11-20-2.md
 
 ## Live Query (requires Dataview plugin)
 

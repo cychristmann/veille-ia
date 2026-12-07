@@ -1,25 +1,20 @@
 ---
-source_file: "feuilletons/f-0067.md"
+source_file: "veilles/veille-ia-fr-2026-12-04-t2.md"
 type: "concept"
-community: "Veille France 2026-11-15"
+community: "Veille France 2026-12-04 : Sécurité et cyber‑menaces"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15
+  - community/Veille_France_2026-12-04__Sécurité_et_cybermenaces
 ---
 
 # Cryptographie post-quantique
 
 ## Connections
-- [[Anthropic]] - `references` [EXTRACTED]
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `references` [EXTRACTED]
-- [[FBI]] - `references` [EXTRACTED]
-- [[Feuilleton  Failles de chiffrement et urgence du chiffrement post-quantique]] - `references` [EXTRACTED]
 - [[IA et Cybersécurité]] - `conceptually_related_to` [EXTRACTED]
 - [[NSA]] - `conceptually_related_to` [INFERRED]
-- [[NSA]] - `references` [EXTRACTED]
-- [[OpenAI]] - `references` [EXTRACTED]
 - [[RSA 2048 bits]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-15
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04__Sécurité_et_cybermenaces

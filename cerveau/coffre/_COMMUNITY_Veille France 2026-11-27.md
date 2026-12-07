@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Veille France 2026-11-27
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[La Tribune]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Maddyness]] - concept - feuilletons/f-0022.md
-- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Tidal]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Copilot_2]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25  Santé, médecine et recherche]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Grok]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_AWS Quick]]
+- 1 edge to [[_COMMUNITY_Siemens_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-27]] - degree 22, connects to 11 communities
+- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 9 communities
+- [[VS Code]] - degree 3, connects to 2 communities
+- [[Tokendoctor]] - degree 2, connects to 1 community

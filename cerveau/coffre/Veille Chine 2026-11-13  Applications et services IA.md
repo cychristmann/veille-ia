@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-13 : Applications et services IA"
+community: "Veille Chine 2026-11-27 : Agents et applications métier"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Applications_et_services_IA
+  - community/Veille_Chine_2026-11-27__Agents_et_applications_métier
 ---
 
 # Veille Chine 2026-11-13 : Applications et services IA
@@ -17,4 +17,4 @@ tags:
 - [[Orphan AI Agents Management]] - `references` [EXTRACTED]
 - [[PPIO OpenDesign]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Applications_et_services_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Agents_et_applications_métier

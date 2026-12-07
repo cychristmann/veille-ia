@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t5.md"
 type: "document"
-community: "Artex"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Artex
+  - community/SAP
 ---
 
 # Veille Outils & code 2026-11-15 (T5)
 
 ## Connections
-- [[Artex]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Memorilla]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Artex
+#graphify/document #graphify/EXTRACTED #community/SAP

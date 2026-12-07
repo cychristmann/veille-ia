@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "concept"
-community: "Synapse Medicine"
+community: "Veille Chine 2026-11-25 : Culture, Loisirs et Sport"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Synapse_Medicine
+  - community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
 ---
 
 # astuce-aide-informatique.info
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Failles de chiffrement révélées par les IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Synapse_Medicine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport

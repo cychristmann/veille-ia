@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t1.md"
 type: "concept"
-community: "Veille France 2026-12-02"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/YouTube
 ---
 
 # Gabriel Attal
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - `references` [EXTRACTED]
 - [[Élection présidentielle 2027]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/YouTube

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
-type: "concept"
-community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
+community: "Jensen Huang"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+  - community/Jensen_Huang
 ---
 
 # Jensen Huang
@@ -37,4 +37,4 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+#graphify/code #graphify/EXTRACTED #community/Jensen_Huang

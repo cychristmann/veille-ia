@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0053.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # Feuilleton: Anthropic supprime Claude Dispatch
@@ -15,4 +15,4 @@ tags:
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
 - [[Numerama]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

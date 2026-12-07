@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "code"
-community: "CVS Health"
+community: "LLM 0.37.3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CVS_Health
+  - community/LLM_0373
 ---
 
 # CVS Health
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CVS_Health
+#graphify/code #graphify/EXTRACTED #community/LLM_0373

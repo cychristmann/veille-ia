@@ -1,19 +1,26 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Riemann Hypothesis
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Elon Musk]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Grok (xAI)]] - concept - veilles/veille-ia-cn-2026-11-11-t5.md
-- [[Grok 4.8]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Pingtouge (T-Head)]] - concept - veilles/veille-ia-cn-2026-11-11-t5.md
-- [[Veille Chine 2026-11-11]] - document - veilles/veille-ia-cn-2026-11-11-t5.md
-- [[xAI]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
+- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
+- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
+- [[Lean 4]] - code - dossiers/2026-11-21-3.md
+- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[MIT]] - code - dossiers/2026-11-21-3.md
+- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
+- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,16 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Grok]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25  Médias, divertissement et communication]]
-- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Gemini_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20_1]]
+- 4 edges to [[_COMMUNITY_Claude]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
 
 ## Top bridge nodes
-- [[Elon Musk]] - degree 11, connects to 8 communities
-- [[xAI]] - degree 5, connects to 2 communities
+- [[Levent Alpöge]] - degree 11, connects to 5 communities
+- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
+- [[Lean 4]] - degree 6, connects to 2 communities

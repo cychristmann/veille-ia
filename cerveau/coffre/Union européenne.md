@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/ICAID
 ---
 
 # Union européenne
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Anthropic]] - `calls` [EXTRACTED]
 - [[Deepfakes]] - `references` [EXTRACTED]
+- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/ICAID

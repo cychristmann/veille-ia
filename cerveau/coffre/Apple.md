@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Agent IA Apple]] - `references` [EXTRACTED]
+- [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon]] - `conceptually_related_to` [INFERRED]
 - [[Apple AI Agent]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]

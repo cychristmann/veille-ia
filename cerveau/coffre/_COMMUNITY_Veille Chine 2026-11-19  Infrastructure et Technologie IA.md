@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Anthropic IPO]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
 - [[Tencent Hy4 Flash Model]] - degree 2, connects to 1 community

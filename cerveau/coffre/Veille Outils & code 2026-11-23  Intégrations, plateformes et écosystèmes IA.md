@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t5.md"
 type: "document"
-community: "CASRAI"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Cursor
 ---
 
 # Veille Outils & code 2026-11-23 : Intégrations, plateformes et écosystèmes IA
@@ -17,4 +17,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Unolabs]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CASRAI
+#graphify/document #graphify/EXTRACTED #community/Cursor

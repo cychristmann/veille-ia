@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0001.md"
+source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
 type: "concept"
-community: "Alibaba"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Copilot
 ---
 
 # Alibaba
@@ -27,4 +27,4 @@ tags:
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Copilot

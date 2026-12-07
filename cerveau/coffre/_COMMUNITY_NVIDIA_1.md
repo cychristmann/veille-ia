@@ -1,31 +1,26 @@
 ---
 type: community
-members: 18
+members: 13
 ---
 
 # NVIDIA
 
-**Members:** 18 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[AI Gigafactory Northern]] - concept - dossiers/2026-11-19-3.md
+- [[Blade]] - concept - dossiers/2026-11-19-3.md
+- [[Chips Act européen]] - concept - dossiers/2026-12-03-3.md
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - document - dossiers/2026-12-03-3.md
+- [[EUSP]] - concept - dossiers/2026-12-03-3.md
+- [[EuroHPC JU]] - concept - dossiers/2026-11-19-3.md
+- [[Industrial Accelerator Act (IAA)]] - concept - dossiers/2026-12-03-3.md
+- [[OVHai LLM]] - concept - dossiers/2026-11-19-3.md
+- [[OVHcloud]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Qwant]] - concept - dossiers/2026-12-03-3.md
+- [[Shadow]] - concept - dossiers/2026-11-19-3.md
+- [[Staan]] - concept - dossiers/2026-11-19-3.md
+- [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
-- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
-- 1 edge to [[_COMMUNITY_Grok]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
+- 3 edges to [[_COMMUNITY_Siemens]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 8 communities
-- [[Meta TLX]] - degree 2, connects to 1 community
-- [[DGX Spark]] - degree 2, connects to 1 community
+- [[OVHcloud]] - degree 9, connects to 3 communities
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - degree 10, connects to 2 communities
+- [[Qwant]] - degree 7, connects to 1 community

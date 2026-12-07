@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Astra 6.2
 
-#graphify/concept #graphify/EXTRACTED #community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

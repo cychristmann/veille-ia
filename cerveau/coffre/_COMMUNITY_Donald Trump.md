@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
 - [[Donald Trump]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
+- [[Pékin]] - concept - dossiers/2026-11-12-1.md
+- [[USA]] - concept - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +24,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_China]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes
 - [[Donald Trump]] - degree 5, connects to 4 communities
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 1 community
+- [[Megaspeed]] - degree 3, connects to 1 community
+- [[USA]] - degree 3, connects to 1 community
+- [[Alice Huang]] - degree 3, connects to 1 community

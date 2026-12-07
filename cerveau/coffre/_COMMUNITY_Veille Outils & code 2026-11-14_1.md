@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille Outils & code 2026-11-14
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
-- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
-- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
-- [[NCSC]] - concept - dossiers/2026-11-18-2.md
-- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
-- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
-- [[Threat Intelligence Group]] - concept - veilles/veille-ia-us-2026-11-18-t5.md
-- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
-- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
+- [[Adoption IA en entreprise]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Afep-Medef]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Chine  78 normes internationales IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Google-Agent]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[IA et relation humaine]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Impact IA sur l'information locale]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Protection des données personnelles avec IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Veille France 2026-11-25  Société, éthique et éducation]] - document - veilles/veille-ia-fr-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-14
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
-
-## Top bridge nodes
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 3 communities
-- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - degree 5, connects to 1 community
-- [[NCSC]] - degree 2, connects to 1 community
-- [[Threat Intelligence Group]] - degree 2, connects to 1 community

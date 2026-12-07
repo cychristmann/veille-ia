@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t3.md"
 type: "concept"
-community: "Doubao"
+community: "Hetzner"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/Hetzner
 ---
 
 # IAM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AWS Budgets]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Doubao
+#graphify/concept #graphify/EXTRACTED #community/Hetzner

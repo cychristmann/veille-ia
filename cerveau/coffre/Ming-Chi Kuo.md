@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "CAC 40"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CAC_40
+  - community/Veille_France_2026-11-18
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/CAC_40
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18

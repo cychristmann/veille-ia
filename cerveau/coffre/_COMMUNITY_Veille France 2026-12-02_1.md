@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille France 2026-12-02
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +23,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_France_2026-12-02
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
-- [[My Channel]] - degree 2, connects to 1 community

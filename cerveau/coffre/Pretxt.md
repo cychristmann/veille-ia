@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-21 : Autres articles"
+community: "Pretxt"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21__Autres_articles
+  - community/Pretxt
 ---
 
 # Pretxt
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Pretxt

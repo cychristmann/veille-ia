@@ -1,17 +1,18 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-03-t1.md"
+source_file: "dossiers/2026-12-07-1.md"
 type: "concept"
-community: "Veille France 2026-11-15"
+community: "Q.ANT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15
+  - community/QANT
 ---
 
 # Post-Quantum Cryptography
 
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
+- [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[NSA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-15
+#graphify/concept #graphify/EXTRACTED #community/QANT

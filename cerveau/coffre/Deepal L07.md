@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t6.md"
 type: "concept"
-community: "Doubao"
+community: "Riemann Hypothesis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/Riemann_Hypothesis
 ---
 
 # Deepal L07
@@ -14,4 +14,4 @@ tags:
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Doubao
+#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis

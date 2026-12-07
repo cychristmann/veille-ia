@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-03  Marché, investissements et financement]] - document - veilles/veille-ia-cn-2026-12-03-t4.md
+- [[Veille États-Unis 2026-11-10  Régulation, sécurité et éthique]] - document - veilles/veille-ia-us-2026-11-10-t5.md
 
 ## Live Query (requires Dataview plugin)
 

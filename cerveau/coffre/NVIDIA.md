@@ -140,6 +140,7 @@ tags:
 - [[Veille France 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09 (Sécurité)]] - `references` [EXTRACTED]
@@ -167,6 +168,7 @@ tags:
 - [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Wall Street]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 

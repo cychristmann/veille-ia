@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[NCCN]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Le Monde Pixels]] - concept - feuilletons/f-0022.md
 
 ## Live Query (requires Dataview plugin)
 

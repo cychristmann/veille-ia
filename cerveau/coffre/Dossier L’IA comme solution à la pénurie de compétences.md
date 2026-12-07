@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-05"
+community: "Dossier: L’IA comme solution à la pénurie de compétences"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
 ---
 
 # Dossier: L’IA comme solution à la pénurie de compétences
@@ -18,4 +18,4 @@ tags:
 - [[hr.economictimes.indiatimes.com]] - `references` [EXTRACTED]
 - [[lemondeinformatique.fr]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences

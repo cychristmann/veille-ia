@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t6.md"
 type: "concept"
-community: "Hetzner"
+community: "CSIRT européens"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hetzner
+  - community/CSIRT_européens
 ---
 
 # AI: ‘Handoverism’. Who Wants to Hand AI the Keys? AI-RTZ #1276
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-20  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hetzner
+#graphify/concept #graphify/EXTRACTED #community/CSIRT_européens

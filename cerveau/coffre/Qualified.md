@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "concept"
-community: "LongCat-2.5"
+community: "Qualified"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LongCat-25
+  - community/Qualified
 ---
 
 # Qualified
@@ -14,4 +14,4 @@ tags:
 - [[Piper]] - `references` [EXTRACTED]
 - [[ZoomInfo]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LongCat-25
+#graphify/concept #graphify/EXTRACTED #community/Qualified

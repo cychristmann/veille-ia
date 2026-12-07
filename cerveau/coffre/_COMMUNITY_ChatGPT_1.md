@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # ChatGPT
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AWS Quick and Kiro]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Akamai Inference Distribution]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Azure HorizonDB]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Copilot usage metrics API]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[George Hotz]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Google Cloud deferred Gemini tier]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Microsoft Foundry Local]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[PostgreSQL]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - document - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - document - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Amex]] - code - feuilletons/f-0019.md
+- [[ChatGPT]] - code - feuilletons/f-0019.md
+- [[Minor Hotels]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Obsidian]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[Prusa MCP]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Prusa Research]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - document - veilles/veille-ia-dev-2026-11-24-t2.md
+- [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +25,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-11-19  Infrastructure et matériel]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - degree 5, connects to 2 communities
-- [[Copilot usage metrics API]] - degree 3, connects to 2 communities
-- [[Azure HorizonDB]] - degree 3, connects to 1 community
+- [[ChatGPT]] - degree 20, connects to 13 communities
+- [[Obsidian]] - degree 5, connects to 4 communities
+- [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - degree 3, connects to 2 communities
+- [[Prusa MCP]] - degree 3, connects to 1 community

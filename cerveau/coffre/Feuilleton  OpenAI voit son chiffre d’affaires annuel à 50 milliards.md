@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "document"
-community: "Feuilleton : OpenAI voit son chiffre d’affaires annuel à 50 milliards"
+community: "Veille France 2026-11-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__OpenAI_voit_son_chiffre_daffaires_annuel_à_50_milliards
+  - community/Veille_France_2026-11-13
 ---
 
 # Feuilleton : OpenAI voit son chiffre d’affaires annuel à 50 milliards
@@ -18,4 +18,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[TechCrunch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__OpenAI_voit_son_chiffre_daffaires_annuel_à_50_milliards
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-13

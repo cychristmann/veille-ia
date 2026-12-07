@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t4.md"
 type: "document"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Veille Outils & code 2026-11-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Veille_Outils__code_2026-11-14
 ---
 
 # Veille France 2026-11-28 : Santé et médecine
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[IA dans la santé]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14

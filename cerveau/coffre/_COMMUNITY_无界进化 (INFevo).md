@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[IONOS]] - concept - dossiers/2026-11-27-2.md
-- [[Marvell]] - concept - dossiers/2026-11-27-2.md
-- [[Puces photoniques IA]] - concept - dossiers/2026-11-27-2.md
-- [[Q.ANT]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Tower Semiconductor]] - concept - dossiers/2026-11-27-2.md
+- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/无界进化_INFevo
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Salesforce]]
-- 1 edge to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
-
-## Top bridge nodes
-- [[Marvell]] - degree 3, connects to 2 communities
-- [[Q.ANT]] - degree 3, connects to 1 community

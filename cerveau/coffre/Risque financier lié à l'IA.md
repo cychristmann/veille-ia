@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Hugging Face"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Hugging_Face
 ---
 
 # Risque financier lié à l'IA
@@ -17,4 +17,4 @@ tags:
 - [[Fonds Monétaire International (FMI)]] - `conceptually_related_to` [EXTRACTED]
 - [[National Financial Regulatory Administration (China)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face

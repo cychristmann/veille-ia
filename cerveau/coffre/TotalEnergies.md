@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Sécurité et risques de l'IA"
+community: "L&T Technology Services"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/LT_Technology_Services
 ---
 
 # TotalEnergies
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Saft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/LT_Technology_Services

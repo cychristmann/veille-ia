@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 48
 ---
 
 # NVIDIA
 
-**Members:** 49 nodes
+**Members:** 48 nodes
 
 ## Members
 - [[AI Overwatch Act]] - concept - dossiers/2026-11-15-1.md
@@ -16,9 +16,9 @@ members: 49
 - [[Cambricon]] - concept - dossiers/2026-11-15-1.md
 - [[Chip Security Act]] - concept - dossiers/2026-11-15-1.md
 - [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
-- [[DOJ]] - concept - dossiers/2026-12-03-2.md
 - [[Feuilleton Les États-Unis désignent Nvidia parmi les champions nationaux de l’IA]] - document - feuilletons/f-0025.md
 - [[Feuilleton SMIC anticipe une pénurie de capacité IA jusqu’en 2028]] - document - feuilletons/f-0016.md
+- [[Feuilleton Wall Street en déroute]] - document - feuilletons/f-0018.md
 - [[Generation-NT]] - concept - dossiers/2026-12-03-2.md
 - [[Gizmodo]] - concept - dossiers/2026-12-03-2.md
 - [[Harvey C. Jones]] - concept - dossiers/2026-11-12-1.md
@@ -45,7 +45,6 @@ members: 49
 - [[Trump's AI task force]] - code - veilles/veille-ia-us-2026-11-13-t2.md
 - [[US AI Chip Export Controls]] - concept - veilles/veille-ia-us-2026-11-26-t1.md
 - [[US Restrictions on AI Chips]] - concept - dossiers/2026-11-13-2.md
-- [[Veille France 2026-11-08  Environnement et empreinte carbone de l'IA]] - document - veilles/veille-ia-fr-2026-11-08-t2.md
 - [[Veille France 2026-11-15  Industrie & matériel]] - document - veilles/veille-ia-fr-2026-11-15-t1.md
 - [[Veille France 2026-11-16  Économie, marchés et financements]] - document - veilles/veille-ia-fr-2026-11-16-t2.md
 - [[Veille États-Unis 2026-11-09 (Sécurité)]] - document - veilles/veille-ia-us-2026-11-09-t5.md
@@ -66,71 +65,76 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_SpaceX_1]]
-- 11 edges to [[_COMMUNITY_ICAID]]
-- 10 edges to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-- 4 edges to [[_COMMUNITY_Huawei_1]]
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
-- 4 edges to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
+- 14 edges to [[_COMMUNITY_SpaceX]]
+- 10 edges to [[_COMMUNITY_Jensen Huang]]
+- 9 edges to [[_COMMUNITY_ICAID]]
+- 4 edges to [[_COMMUNITY_Amazon]]
 - 3 edges to [[_COMMUNITY_DeepSeek]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
-- 3 edges to [[_COMMUNITY_Microsoft_1]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA_1]]
+- 3 edges to [[_COMMUNITY_Huawei_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
+- 3 edges to [[_COMMUNITY_Microsoft]]
 - 3 edges to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 2 edges to [[_COMMUNITY_Qwen_2]]
-- 2 edges to [[_COMMUNITY_Dell]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 2 edges to [[_COMMUNITY_Orange]]
-- 2 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Alibaba]]
-- 2 edges to [[_COMMUNITY_Mistral AI]]
+- 3 edges to [[_COMMUNITY_Apple_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_Apple_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_États-Unis]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
-- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t3)]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 2 edges to [[_COMMUNITY_Dell]]
+- 2 edges to [[_COMMUNITY_AWS Quick]]
+- 2 edges to [[_COMMUNITY_Orange]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-07]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
+- 2 edges to [[_COMMUNITY_AMD_1]]
+- 2 edges to [[_COMMUNITY_Mistral AI]]
+- 2 edges to [[_COMMUNITY_Lenovo]]
+- 2 edges to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Grok]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06  Impact sociétal et emploi]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-10  Autres articles]]
+- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28  Éducation et institutions]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_JPMorgan_2]]
 - 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-09  Autres articles]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Mistral AI_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
 - 1 edge to [[_COMMUNITY_JPMorgan_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA_1]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-13_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Technologie, modèles et infrastructures]]
 
 ## Top bridge nodes
-- [[NVIDIA]] - degree 158, connects to 62 communities
+- [[NVIDIA]] - degree 160, connects to 66 communities
 - [[Veille France 2026-11-15  Industrie & matériel]] - degree 4, connects to 2 communities
 - [[Leopold Aschenbrenner]] - degree 3, connects to 2 communities
 - [[SMIC]] - degree 5, connects to 1 community

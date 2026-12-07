@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t1.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/YouTube
 ---
 
 # Deepfakes
@@ -14,4 +14,4 @@ tags:
 - [[Equity (Syndicat)]] - `conceptually_related_to` [INFERRED]
 - [[Union européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/YouTube

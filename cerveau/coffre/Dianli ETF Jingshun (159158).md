@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-16"
+community: "Régulation de l'IA en Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-16
+  - community/Régulation_de_lIA_en_Chine
 ---
 
 # Dianli ETF Jingshun (159158)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-16
+#graphify/concept #graphify/EXTRACTED #community/Régulation_de_lIA_en_Chine

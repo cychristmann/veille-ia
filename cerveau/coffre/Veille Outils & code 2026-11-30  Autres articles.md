@@ -11,7 +11,7 @@ tags:
 # Veille Outils & code 2026-11-30 : Autres articles
 
 ## Connections
-- [[Model Context Protocol (MCP)]] - `references` [EXTRACTED]
+- [[MCP]] - `references` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Qwen

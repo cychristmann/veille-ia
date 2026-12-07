@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Veille France 2026-11-18"
+community: "Gemini Spark"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/Gemini_Spark
 ---
 
 # Cyber Resilience Act
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Gemini_Spark

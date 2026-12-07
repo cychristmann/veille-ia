@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Veille Chine 2026-11-12 : IA dans le commerce et le divertissement
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Foundry]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Torus]] - code - feuilletons/f-0012.md
-- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Cursor]]
-- 2 edges to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 2 communities
-- [[Grok Build]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
+- [[Géopolitique de l'IA]] - degree 3, connects to 1 community

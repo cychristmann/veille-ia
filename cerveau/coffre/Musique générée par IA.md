@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-06-t3.md"
+source_file: "feuilletons/f-0071.md"
 type: "concept"
-community: "Veille France 2026-12-02"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/YouTube
 ---
 
 # Musique générée par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YouTube]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/YouTube

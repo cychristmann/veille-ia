@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "SpaceX and Anthropic listings flip the US stock supply story"
+community: "Veille Chine 2026-11-13 : Industrie et fabrication"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
+  - community/Veille_Chine_2026-11-13__Industrie_et_fabrication
 ---
 
 # AI Glasses
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Industrie_et_fabrication

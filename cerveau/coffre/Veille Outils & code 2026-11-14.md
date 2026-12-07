@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t2.md"
 type: "document"
-community: "Veille France 2026-11-26"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Comité_dexperts_français
 ---
 
 # Veille Outils & code 2026-11-14
@@ -22,4 +22,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Perplexity Decider v1.3]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
