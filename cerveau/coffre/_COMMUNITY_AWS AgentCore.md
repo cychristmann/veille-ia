@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
-- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
-- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 

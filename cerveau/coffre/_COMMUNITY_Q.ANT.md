@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Q.ANT
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[CISA]] - concept - dossiers/2026-12-03-1.md
-- [[CNSA 2.0]] - concept - dossiers/2026-12-06-1.md
-- [[Dossier NSA restrictions on AI-powered cryptography]] - document - dossiers/2026-12-07-1.md
-- [[Dossier Pression de la NSA pour la cryptographie post-quantique]] - document - dossiers/2026-12-03-1.md
-- [[Interdiction UE des deepfakes sexuels]] - concept - veilles/veille-ia-fr-2026-12-03-t2.md
-- [[NSA]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
-- [[National Cyber Security Centre (NCSC)]] - concept - dossiers/2026-12-03-1.md
-- [[National Security Agency (NSA)]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
-- [[Office of the National Cyber Director]] - concept - dossiers/2026-12-03-1.md
-- [[Post-Quantum Cryptography]] - concept - dossiers/2026-12-07-1.md
-- [[Veille France 2026-12-03  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-03-t2.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[LinkedIn]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-04  Sécurité et cyber‑menaces]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Cryptography]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_Grok]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[NSA]] - degree 9, connects to 5 communities
-- [[National Security Agency (NSA)]] - degree 8, connects to 3 communities
-- [[Dossier NSA restrictions on AI-powered cryptography]] - degree 4, connects to 2 communities
-- [[CISA]] - degree 3, connects to 1 community
-- [[Post-Quantum Cryptography]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities

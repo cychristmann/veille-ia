@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t1.md"
 type: "concept"
-community: "DeepMind"
+community: "Gemma 4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemma_4
 ---
 
 # UNESCO
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Gemma_4

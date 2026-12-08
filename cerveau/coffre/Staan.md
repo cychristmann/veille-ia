@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "NVIDIA"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Claude
 ---
 
 # Staan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Qwant]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/Claude

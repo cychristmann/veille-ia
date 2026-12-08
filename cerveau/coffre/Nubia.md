@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Éthique et société"
+community: "Aion 1.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
+  - community/Aion_10
 ---
 
 # Nubia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-12  Produits grand public et IA générative]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société
+#graphify/concept #graphify/EXTRACTED #community/Aion_10

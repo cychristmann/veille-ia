@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29"
+community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
 ---
 
 # Qantas
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Accenture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation

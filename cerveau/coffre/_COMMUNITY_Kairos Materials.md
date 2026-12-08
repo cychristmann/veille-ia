@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Kairos Materials]] - concept - veilles/veille-ia-fr-2026-12-07-t2.md
+- [[DORA]] - concept - dossiers/2026-12-04-3.md
 
 ## Live Query (requires Dataview plugin)
 

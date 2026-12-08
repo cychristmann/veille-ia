@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t2.md"
 type: "concept"
-community: "Bigger coding-agent patches don’t prove over-editing, study finds"
+community: "Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+  - community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
 ---
 
 # Edge0-145B
 
-#graphify/concept #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique

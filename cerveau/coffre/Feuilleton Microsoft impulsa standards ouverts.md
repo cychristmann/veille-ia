@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "AI Agents"
+community: "Orange"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Orange
 ---
 
 # Feuilleton: Microsoft impulsa standards ouverts
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Agents
+#graphify/document #graphify/EXTRACTED #community/Orange

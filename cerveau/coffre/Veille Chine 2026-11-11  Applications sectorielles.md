@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t3.md"
 type: "document"
-community: "Adobe MAX 2026"
+community: "MedGemma 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/MedGemma_2
 ---
 
 # Veille Chine 2026-11-11 : Applications sectorielles
@@ -16,4 +16,4 @@ tags:
 - [[Google DeepMind Hurricane Model]] - `references` [EXTRACTED]
 - [[MiniMax Model]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/document #graphify/EXTRACTED #community/MedGemma_2

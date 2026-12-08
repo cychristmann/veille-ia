@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-05 : IA dans les médias"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
+  - community/Jensen_Huang
 ---
 
 # Veille Chine 2026-12-05 : IA dans les médias
@@ -17,4 +17,4 @@ tags:
 - [[No. 1 Department Store]] - `references` [EXTRACTED]
 - [[Southern Finance Forum]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

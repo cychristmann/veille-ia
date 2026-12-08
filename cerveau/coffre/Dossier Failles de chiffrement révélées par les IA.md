@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Culture, Loisirs et Sport"
+community: "Dossier: Failles de chiffrement révélées par les IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
+  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
 ---
 
 # Dossier: Failles de chiffrement révélées par les IA
@@ -14,4 +14,4 @@ tags:
 - [[astuce-aide-informatique.info]] - `cites` [EXTRACTED]
 - [[kingofgeek.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
+#graphify/document #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "AWS Quick"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_Quick
+  - community/Veille_Chine_2026-12-01
 ---
 
 # Harness Adapters
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_Quick
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

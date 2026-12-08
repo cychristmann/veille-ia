@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-22-t1.md"
+source_file: "veilles/veille-ia-us-2026-11-22-t1.md"
 type: "concept"
-community: "Amazon"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Agent Compute Engine
@@ -15,4 +15,4 @@ tags:
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

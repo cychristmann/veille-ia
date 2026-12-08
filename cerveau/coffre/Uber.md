@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "Veille France 2026-11-30 : Usages sociétaux et éthiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
 ---
 
 # Uber
@@ -14,4 +14,4 @@ tags:
 - [[AI Governance]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques

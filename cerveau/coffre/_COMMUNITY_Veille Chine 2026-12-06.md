@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Veille Chine 2026-12-06
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Chine]] - concept - dossiers/2026-12-05-2.md
-- [[Gemini Robotics 2.5]] - concept - veilles/veille-ia-dev-2026-11-26-t1.md
-- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_ASML]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-06]] - degree 6, connects to 2 communities
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
-- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
-- [[China Telecom]] - degree 3, connects to 1 community
-- [[Xing4.1-Preview]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 7 communities

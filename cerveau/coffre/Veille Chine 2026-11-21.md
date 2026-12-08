@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t5.md"
 type: "document"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "Veille France 2026-11-10 : Financement, marchés et IPO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
 ---
 
 # Veille Chine 2026-11-21
@@ -22,4 +22,4 @@ tags:
 - [[Moomoo]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO

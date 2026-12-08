@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "document"
-community: "SAP"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Copilot
 ---
 
 # Veille Outils & code 2026-12-02
@@ -18,13 +18,13 @@ tags:
 - [[Basking Advisor]] - `references` [EXTRACTED]
 - [[Celonis Enterprise AI]] - `references` [EXTRACTED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
+- [[ChatGPTforce]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Cloudflare Kitesurf]] - `references` [EXTRACTED]
 - [[ElizaOS]] - `references` [EXTRACTED]
 - [[FileMaker]] - `references` [EXTRACTED]
 - [[KERNEL]] - `references` [EXTRACTED]
 - [[MolmoWeb 2]] - `references` [EXTRACTED]
-- [[Salesforce ChatGPTforce]] - `references` [EXTRACTED]
 - [[Varlock]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Copilot

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[同花顺财经]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
 
 ## Live Query (requires Dataview plugin)
 

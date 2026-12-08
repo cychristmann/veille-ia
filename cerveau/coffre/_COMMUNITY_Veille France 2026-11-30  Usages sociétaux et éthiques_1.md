@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - degree 5, connects to 1 community

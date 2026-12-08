@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0048.md"
 type: "document"
-community: "French.people.cn"
+community: "Inspect"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Frenchpeoplecn
+  - community/Inspect
 ---
 
 # French.people.cn
 
-#graphify/document #graphify/EXTRACTED #community/Frenchpeoplecn
+#graphify/document #graphify/EXTRACTED #community/Inspect

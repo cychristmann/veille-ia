@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Siemens"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Roland Busch (博乐仁)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Siemens
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

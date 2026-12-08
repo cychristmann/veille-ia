@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-12-03 : Applications sectorielles et santé
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ERIS2]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Novo Nordisk Autonomous AI Lab]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Veille États-Unis 2026-12-03  Applications sectorielles et santé]] - document - veilles/veille-ia-us-2026-12-03-t4.md
+- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t5.md"
 type: "concept"
-community: "Feuilleton : Nouvelle génération de puces IA fonctionnant avec des ondes de lumière"
+community: "Nemotron 3 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+  - community/Nemotron_3_Nano
 ---
 
 # Enterprise RAG Systems
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-16  Recherche, méthodologies et analyses d’agents IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+#graphify/concept #graphify/EXTRACTED #community/Nemotron_3_Nano

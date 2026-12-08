@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t2.md"
 type: "concept"
-community: "Feuilleton : Nouvelle génération de puces IA fonctionnant avec des ondes de lumière"
+community: "AI in Health and Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+  - community/AI_in_Health_and_Medicine
 ---
 
 # AI in Health and Medicine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-02 Santé et médecine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine

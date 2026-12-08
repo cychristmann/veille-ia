@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
-community: "JPMorgan"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Grok Build
@@ -13,7 +13,9 @@ tags:
 ## Connections
 - [[Cursor]] - `conceptually_related_to` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
+- [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

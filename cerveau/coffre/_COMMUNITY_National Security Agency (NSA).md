@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # National Security Agency (NSA)
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[CopilotKit OpenBot]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[CISA]] - concept - dossiers/2026-12-03-1.md
+- [[CNSA 2.0]] - concept - dossiers/2026-12-06-1.md
+- [[Dossier Pression de la NSA pour la cryptographie post-quantique]] - document - dossiers/2026-12-03-1.md
+- [[Interdiction UE des deepfakes sexuels]] - concept - veilles/veille-ia-fr-2026-12-03-t2.md
+- [[National Cyber Security Centre (NCSC)]] - concept - dossiers/2026-12-03-1.md
+- [[National Security Agency (NSA)]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
+- [[Office of the National Cyber Director]] - concept - dossiers/2026-12-03-1.md
+- [[Veille France 2026-12-03  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 3 communities
+- [[National Security Agency (NSA)]] - degree 8, connects to 3 communities
+- [[CISA]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-03  Régulation et législation]] - degree 3, connects to 1 community
+- [[CNSA 2.0]] - degree 2, connects to 1 community

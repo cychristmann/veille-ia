@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t5.md"
 type: "document"
-community: "Bay Security"
+community: "Trust3 AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/Trust3_AI
 ---
 
 # Top AI Tools to Learn in 2027, Ranked by Return on Your Time
 
-#graphify/document #graphify/EXTRACTED #community/Bay_Security
+#graphify/document #graphify/EXTRACTED #community/Trust3_AI

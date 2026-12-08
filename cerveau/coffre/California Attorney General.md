@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
+source_file: "feuilletons/f-0009.md"
 type: "concept"
 community: "Veille Outils & code 2026-11-22"
 tags:

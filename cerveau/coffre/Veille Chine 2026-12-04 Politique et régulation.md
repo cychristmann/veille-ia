@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-15 : Éducation, formation et talents IA"
+community: "Feuilleton : Nouvelle génération de puces IA fonctionnant avec des ondes de lumière"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+  - community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
 ---
 
 # Veille Chine 2026-12-04: Politique et régulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[People's Bank of China (PBOC)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+#graphify/document #graphify/EXTRACTED #community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière

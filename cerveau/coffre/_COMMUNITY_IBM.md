@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # IBM
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[ElevenLabs]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Foundry]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
-- [[Torus]] - code - feuilletons/f-0012.md
-- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
-- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - document - veilles/veille-ia-us-2026-11-17-t3.md
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,21 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/IBM
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 2 edges to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-
-## Top bridge nodes
-- [[IBM]] - degree 8, connects to 4 communities
-- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 1 community
-- [[Foundry]] - degree 2, connects to 1 community
-- [[ElevenLabs]] - degree 2, connects to 1 community

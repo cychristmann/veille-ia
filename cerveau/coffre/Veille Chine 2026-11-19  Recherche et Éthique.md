@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "document"
-community: "AI in Health and Medicine"
+community: "AWS credsd daemon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Medicine
+  - community/AWS_credsd_daemon
 ---
 
 # Veille Chine 2026-11-19 : Recherche et Éthique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Central South University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_in_Health_and_Medicine
+#graphify/document #graphify/EXTRACTED #community/AWS_credsd_daemon

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "document"
-community: "Veille France 2026-11-13"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-13
+  - community/Google
 ---
 
 # Feuilleton : OpenAI voit son chiffre d’affaires annuel à 50 milliards
@@ -18,4 +18,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[TechCrunch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-13
+#graphify/document #graphify/EXTRACTED #community/Google

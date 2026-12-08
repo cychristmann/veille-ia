@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[AWS Transform]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
-- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Cognition]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Devin]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Feuilleton Cognition valorisée à 78 milliards $]] - document - feuilletons/f-0069.md
-- [[Nano Banana]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[OpenComputer]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[SWE-2.1]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Show HN Interactive model benchmarks from routing real development work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
+- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
+- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_AWS_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique_1]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
 
 ## Top bridge nodes
-- [[Devin]] - degree 6, connects to 2 communities
-- [[Cognition]] - degree 5, connects to 2 communities
-- [[OpenComputer]] - degree 2, connects to 1 community
+- [[Dell]] - degree 12, connects to 7 communities
+- [[Nvidia HGX B300]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "concept"
-community: "何小鹏"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/Claude_Code
 ---
 
 # Codex
@@ -15,6 +15,7 @@ tags:
 - [[ChatGPT Ads]] - `references` [EXTRACTED]
 - [[FileMaker]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
+- [[GitHits]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/何小鹏
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

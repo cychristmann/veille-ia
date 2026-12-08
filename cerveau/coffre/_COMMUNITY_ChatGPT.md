@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # ChatGPT
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[DeepSeek V4 Pro]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Amex]] - code - feuilletons/f-0019.md
+- [[ChatGPT]] - code - feuilletons/f-0019.md
+- [[Minor Hotels]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Obsidian]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[Prusa MCP]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Prusa Research]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - document - veilles/veille-ia-dev-2026-11-24-t2.md
+- [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +25,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_SAP_2]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Technical Marking_1]]
+- 1 edge to [[_COMMUNITY_Cursor_2]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-30]] - degree 12, connects to 4 communities
-- [[IA agentique]] - degree 2, connects to 1 community
-- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community
+- [[ChatGPT]] - degree 20, connects to 13 communities
+- [[Obsidian]] - degree 5, connects to 4 communities
+- [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - degree 3, connects to 2 communities
+- [[Prusa MCP]] - degree 3, connects to 1 community

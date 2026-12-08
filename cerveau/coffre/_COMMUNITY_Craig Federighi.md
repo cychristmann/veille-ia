@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Craig Federighi
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Cipher]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
+- [[IREN]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
+- [[TeraWulf]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 

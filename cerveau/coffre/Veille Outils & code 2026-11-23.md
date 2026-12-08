@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
+community: "Huawei"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+  - community/Huawei
 ---
 
 # Veille Outils & code 2026-11-23
@@ -16,4 +16,4 @@ tags:
 - [[Perplexity Monitor API]] - `references` [EXTRACTED]
 - [[Unreal Engine 6]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+#graphify/document #graphify/EXTRACTED #community/Huawei

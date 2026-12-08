@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Adobe MAX 2026
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Adobe MAX 2026]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[DeepL Aure]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Google DeepMind Hurricane Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[MiniMax Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Project Screen Test]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Project Sight Span]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Veille Chine 2026-11-11  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Brief IA]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Les Echos]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Zonebourse]] - concept - feuilletons/f-0021.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-13  Applications & Outils IA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Dossier  Vers un cadre mondial de sécurité de l’IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
 
 ## Top bridge nodes
-- [[Adobe MAX 2026]] - degree 4, connects to 1 community
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 2 communities
+- [[Zonebourse]] - degree 2, connects to 1 community

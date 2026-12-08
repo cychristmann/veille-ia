@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[CERN]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Goldman Sachs]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Nolej]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Siri]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Take Two]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - document - veilles/veille-ia-cn-2026-11-10-t4.md
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[iOS 27.3]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[ChatPlayground AI]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[DOJ]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Michael Burry]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Oracle]] - code - veilles/veille-ia-us-2026-11-21-t3.md
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - document - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-- 1 edge to [[_COMMUNITY_JPMorgan_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
 
 ## Top bridge nodes
-- [[Goldman Sachs]] - degree 7, connects to 5 communities
-- [[Siri]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
+- [[Michael Burry]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 1 community
+- [[Oracle]] - degree 4, connects to 1 community
+- [[DOJ]] - degree 2, connects to 1 community

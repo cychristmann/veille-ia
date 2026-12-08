@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Inspect"
+community: "Veille Outils & code 2026-11-29 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Inspect
+  - community/Veille_Outils__code_2026-11-29__Autres_articles
 ---
 
 # Inspect
 
-#graphify/concept #graphify/EXTRACTED #community/Inspect
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Autres_articles

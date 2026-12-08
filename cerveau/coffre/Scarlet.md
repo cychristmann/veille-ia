@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Granite Docling V2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Granite_Docling_V2
 ---
 
 # Scarlet
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/concept #graphify/EXTRACTED #community/Granite_Docling_V2

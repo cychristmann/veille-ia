@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Veille France 2026-11-13"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-13
+  - community/Google
 ---
 
 # Clubic
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-13
+#graphify/concept #graphify/EXTRACTED #community/Google

@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
+- [[Microsoft]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Microsoft

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agentic Commerce Measurement]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[NIQ and Similarweb]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Saft]] - concept - dossiers/2026-12-03-3.md
+- [[TotalEnergies]] - concept - dossiers/2026-12-03-3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -14,7 +14,6 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[Dario Amodei (Anthropic)]] - `conceptually_related_to` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]
-- [[Grok 4.8]] - `references` [EXTRACTED]
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[John Mulaney]] - `references` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Veille France 2026-12-04"
+community: "Veille Outils & code 2026-11-14 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Veille_Outils__code_2026-11-14__Autres_articles
 ---
 
 # AI Act
@@ -19,6 +19,7 @@ tags:
 - [[Code of Practice on Transparency of AI-Generated Content]] - `references` [EXTRACTED]
 - [[Cyber-risques]] - `conceptually_related_to` [EXTRACTED]
 - [[Digital Omnibus on AI]] - `references` [INFERRED]
+- [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `references` [INFERRED]
 - [[Feuilleton Mise à jour de l'AI Act]] - `references` [EXTRACTED]
 - [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - `references` [EXTRACTED]
@@ -27,4 +28,4 @@ tags:
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Autres_articles

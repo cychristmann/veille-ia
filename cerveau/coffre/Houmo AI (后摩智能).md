@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "Veille Outils & code 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/Veille_Outils__code_2026-11-20
 ---
 
 # Houmo AI (后摩智能)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[openKylin]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20

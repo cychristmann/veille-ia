@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Amazon SageMaker Canvas"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_SageMaker_Canvas
+  - community/Veille_France_2026-12-04
 ---
 
 # E. Philippe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BFM]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_SageMaker_Canvas
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04

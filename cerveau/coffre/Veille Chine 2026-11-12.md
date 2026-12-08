@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t8.md"
 type: "document"
-community: "Veille France 2026-11-28 : Autres articles"
+community: "Edelbyte"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Autres_articles
+  - community/Edelbyte
 ---
 
 # Veille Chine 2026-11-12
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Edelbyte

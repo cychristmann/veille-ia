@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AWS Quick]]
-- 1 edge to [[_COMMUNITY_Mistral AI_1]]
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_MedGemma 2_1]]
 
 ## Top bridge nodes
 - [[Inkling 2 Mini]] - degree 3, connects to 2 communities

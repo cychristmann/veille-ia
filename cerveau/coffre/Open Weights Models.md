@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t2.md"
 type: "concept"
-community: "Veille France 2026-12-07"
+community: "Veille France 2026-12-02"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-12-07
+  - community/Veille_France_2026-12-02
 ---
 
 # Open Weights Models
@@ -14,4 +14,4 @@ tags:
 - [[DeepSeek]] - `conceptually_related_to` [INFERRED]
 - [[Mistral]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-07
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-02

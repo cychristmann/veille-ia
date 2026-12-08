@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Chine 2026-11-30 : IA industrielle & infrastructure
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Corée du Sud  démission du ministre de l'Education après un scandale de triche à l'IA]] - document - dossiers/2026-11-22-2.md
+- [[AI算力需求驱动高端覆铜板扩产潮]] - concept - veilles/veille-ia-cn-2026-12-07-t4.md
+- [[Veille Chine 2026-12-07  Infrastructure et puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 

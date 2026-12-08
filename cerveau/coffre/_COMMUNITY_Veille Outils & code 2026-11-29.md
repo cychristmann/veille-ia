@@ -41,14 +41,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_MCP]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-29]] - degree 23, connects to 6 communities

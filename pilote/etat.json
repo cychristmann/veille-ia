@@ -1,15 +1,10 @@
 {
  "pauses": {
   "dev": {
-   "KDnuggets": {
-    "depuis": "2026-11-19",
-    "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-11-30"
-   },
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-07 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-08 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -21,18 +16,19 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-07 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-08 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-07 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-08 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
-    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+    "reprise_refusee": "2026-12-08"
    }
   },
   "fr": {
@@ -42,6 +38,14 @@
    },
    "01net": {
     "depuis": "2026-12-03",
+    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+   },
+   "Mac4Ever": {
+    "depuis": "2026-12-08",
+    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+   },
+   "Le Revenu": {
+    "depuis": "2026-12-08",
     "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
    }
   }
@@ -442,6 +446,51 @@
    "motif": "score actuel 77.9/100",
    "raison": "Expérimenter une hausse du facteur de candidats soumis à l'IA (×1.5 → ×1.8) dans Outils & code exploite le quota Groq disponible et devrait améliorer le score global, notamment les liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-08",
+   "action": "reprendre",
+   "section": "dev",
+   "source": "KDnuggets",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 16 articles sur l'IA sur 60",
+   "raison": "KDnuggets fournit régulièrement des articles pertinents (16 sur 60) et renforce la diversité des sources Outils & code.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-08",
+   "action": "annuler_reglage",
+   "section": "cn",
+   "source": "places réservées aux médias suivis 0.4 → 0.6",
+   "motif": "score 70.2/100 sur 5 nuits, contre 71.2 avant (-1.0 ; gain exigé : +2.0)",
+   "raison": "Le réglage augmenté a fait baisser le score de la Chine ; l'annuler permet de revenir au paramètre plus performant.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-08",
+   "action": "pause",
+   "section": "fr",
+   "source": "Mac4Ever",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Mac4Ever ne fournit aucun article pertinent depuis 7 nuits, il faut donc le mettre en pause.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-08",
+   "action": "pause",
+   "section": "fr",
+   "source": "Le Revenu",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Le Revenu est hors sujet depuis longtemps et n'apporte aucun contenu utile.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-08",
+   "action": "ouvrir_section",
+   "section": "sujet",
+   "source": "LLM",
+   "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
+   "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle.",
+   "resultat": "rubrique ouverte : 25 articles dès cette nuit"
   }
  ],
  "essais": {
@@ -496,6 +545,10 @@
   {
    "date": "2026-12-04",
    "texte": "Augmenter rapidement le nombre de nouveaux médias découverts dans une section où les liens directs sont très faibles améliore le taux de références directes dès les premières nuits."
+  },
+  {
+   "date": "2026-12-08",
+   "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
   }
  ],
  "derniere_decouverte": "2026-12-04",
@@ -503,7 +556,7 @@
   "cn": {
    "part_google": 1.0,
    "marge": 1.5,
-   "garantie": 0.6
+   "garantie": 0.4
   },
   "dev": {
    "part_google": 0.35,
@@ -521,15 +574,6 @@
   }
  },
  "experiences": {
-  "cn": {
-   "param": "garantie",
-   "avant": 0.4,
-   "apres": 0.6,
-   "base": 71.2,
-   "seuil": 2.0,
-   "depuis": "2026-12-03",
-   "hypothese": "Augmenter la part des médias suivis en Chine permettra d'améliorer le taux très faible de liens directs en s'appuyant davantage sur des sources fiables."
-  },
   "us": {
    "param": "marge",
    "avant": 1.5,
@@ -644,6 +688,19 @@
    "score_apres": null,
    "verdict": "interrompue",
    "motif_fin": "places garanties ajoutées le 30/11 : les nuits d'avant et d'après ne sont plus comparables"
+  },
+  {
+   "param": "garantie",
+   "avant": 0.4,
+   "apres": 0.6,
+   "base": 71.2,
+   "seuil": 2.0,
+   "depuis": "2026-12-03",
+   "hypothese": "Augmenter la part des médias suivis en Chine permettra d'améliorer le taux très faible de liens directs en s'appuyant davantage sur des sources fiables.",
+   "section": "cn",
+   "fin": "2026-12-08",
+   "score_apres": 70.2,
+   "verdict": "annule"
   }
  ],
  "sections_passees": [
@@ -663,5 +720,15 @@
  ],
  "decouvertes_ciblees": {
   "cn": "2026-12-02"
+ },
+ "section_ephemere": {
+  "entite": "LLM",
+  "termes": [
+   "LLM"
+  ],
+  "depuis": "2026-12-08",
+  "pic": 12,
+  "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
+  "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle."
  }
 }

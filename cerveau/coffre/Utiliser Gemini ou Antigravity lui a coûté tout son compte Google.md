@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t6.md"
 type: "concept"
-community: "Google"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Gemini
 ---
 
 # Utiliser Gemini ou Antigravity lui a coûté tout son compte Google
@@ -15,4 +15,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Gemini

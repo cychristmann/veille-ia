@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
 type: "concept"
-community: "Dossier : Preuve assistée par IA de l’hypothèse de Riemann"
+community: "Veille France 2026-11-25 : Santé, médecine et recherche"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+  - community/Veille_France_2026-11-25__Santé_médecine_et_recherche
 ---
 
 # Claude Duet
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Santé_médecine_et_recherche

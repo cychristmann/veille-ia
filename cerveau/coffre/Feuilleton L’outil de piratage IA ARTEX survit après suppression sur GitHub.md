@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0028.md"
 type: "document"
-community: "SAP"
+community: "Riemann Hypothesis"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Riemann_Hypothesis
 ---
 
 # Feuilleton: L’outil de piratage IA ARTEX survit après suppression sur GitHub
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Riemann_Hypothesis

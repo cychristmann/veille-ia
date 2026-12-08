@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-2.md"
 type: "document"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/Meta
 ---
 
 # coinacademy.fr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/document #graphify/EXTRACTED #community/Meta

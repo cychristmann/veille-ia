@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-25"
+community: "Goldman Sachs"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-25
+  - community/Goldman_Sachs
 ---
 
 # Veille États-Unis 2026-11-27 : Marchés financiers et investissements IA
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `cites` [EXTRACTED]
 - [[Oracle]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-25
+#graphify/document #graphify/EXTRACTED #community/Goldman_Sachs

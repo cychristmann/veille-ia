@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Veille France 2026-11-20 : Applications sociétales et culturelles de l’IA
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[TikTok]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Palo Alto Networks]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
+- [[Semgrep]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
+- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - document - veilles/veille-ia-us-2026-11-19-t4.md
+- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Cisco]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community
-- [[TikTok]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - degree 5, connects to 3 communities

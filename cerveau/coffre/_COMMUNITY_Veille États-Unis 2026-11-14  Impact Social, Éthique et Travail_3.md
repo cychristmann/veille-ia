@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Chine  comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs]] - document - dossiers/2026-11-12-2.md
+- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
 
 ## Live Query (requires Dataview plugin)
 

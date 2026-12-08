@@ -12,7 +12,7 @@ members: 10
 - [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
 - [[GPTZero]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[RTX 3050]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[RTX 3050]] - concept - veilles/veille-ia-cn-2026-12-03-t1.md
 - [[San José State University]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[SkatterBencher]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
@@ -27,18 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
 - 2 edges to [[_COMMUNITY_Microsoft]]
-- 2 edges to [[_COMMUNITY_AI Market Volatility]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Cursor_2]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
 - 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_YouTube_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-05]] - degree 19, connects to 9 communities
+- [[Veille France 2026-12-05]] - degree 19, connects to 10 communities
 - [[SkatterBencher]] - degree 4, connects to 2 communities
 - [[daa International]] - degree 3, connects to 1 community

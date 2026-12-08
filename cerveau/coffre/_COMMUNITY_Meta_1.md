@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
-- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
-- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
-- [[France]] - concept - dossiers/2026-11-24-1.md
-- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
-- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
-- [[Sud global]] - concept - dossiers/2026-11-24-1.md
+- [[Agents IA]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
+- [[Commonwealth Bank of Australia]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
+- [[Cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
+- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
+- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t3.md
+- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - document - veilles/veille-ia-fr-2026-11-18-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[France]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-10]] - degree 8, connects to 5 communities
+- [[Agents IA]] - degree 7, connects to 5 communities
+- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - degree 3, connects to 2 communities

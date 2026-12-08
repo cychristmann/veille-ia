@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "AWS Quick"
+community: "AI Market Volatility"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_Quick
+  - community/AI_Market_Volatility
 ---
 
 # NCSC
@@ -14,4 +14,4 @@ tags:
 - [[AI Cyberattack]] - `conceptually_related_to` [EXTRACTED]
 - [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_Quick
+#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility

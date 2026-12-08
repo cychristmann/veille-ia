@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Veille Chine 2026-11-15 : Finances, valorisation et marché de l’IA
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Artificial Analysis Coding Agent Index]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Copilot Fusion]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Devin_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - degree 6, connects to 1 community
+- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 4 communities
+- [[Amazon SageMaker HyperPod]] - degree 4, connects to 1 community
+- [[Copilot Fusion]] - degree 3, connects to 1 community
+- [[Emergent]] - degree 2, connects to 1 community

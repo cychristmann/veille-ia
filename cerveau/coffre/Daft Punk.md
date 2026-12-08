@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "concept"
-community: "Ogilvy"
+community: "MedGemma 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ogilvy
+  - community/MedGemma_2
 ---
 
 # Daft Punk
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LEGO]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ogilvy
+#graphify/concept #graphify/EXTRACTED #community/MedGemma_2

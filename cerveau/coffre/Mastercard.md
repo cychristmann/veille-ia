@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "ChatGPT Wallet"
+community: "Dossier: L’IA comme solution à la pénurie de compétences"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
 ---
 
 # Mastercard
@@ -16,4 +16,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/code #graphify/EXTRACTED #community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences

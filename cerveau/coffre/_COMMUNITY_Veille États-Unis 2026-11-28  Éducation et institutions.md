@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille États-Unis 2026-11-28 : Éducation et institutions
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Ghostty]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Mitchell Hashimoto]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Rex]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Veille Outils & code 2026-12-05 (t3)]] - document - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
+- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
+- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
+- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t3)]] - degree 5, connects to 3 communities
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities

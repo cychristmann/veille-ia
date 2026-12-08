@@ -9,7 +9,7 @@ members: 6
 
 ## Members
 - [[DualEntry Accounting AI Benchmark]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[George Hotz]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[George Hotz]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
 - [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
 - [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
 - [[Qwen4-35B-A3B]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
@@ -24,10 +24,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 1 edge to [[_COMMUNITY_Discovery Loop]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
 - 1 edge to [[_COMMUNITY_AWS]]
 
 ## Top bridge nodes

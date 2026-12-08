@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-12-01  Autres articles]] - document - veilles/veille-ia-fr-2026-12-01-t6.md
+- [[Feuilleton DeepMind présente Gemini Robotics 2.5]] - document - feuilletons/f-0010.md
 
 ## Live Query (requires Dataview plugin)
 

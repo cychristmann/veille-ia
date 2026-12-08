@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t5.md"
 type: "code"
-community: "ChatGPT"
+community: "AMD"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/AMD
 ---
 
 # TCL
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Li Dongsheng]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/AMD

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-02"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Claude_Code
 ---
 
 # Claude Code
@@ -29,6 +29,8 @@ tags:
 - [[FileMaker]] - `references` [EXTRACTED]
 - [[Flint]] - `conceptually_related_to` [EXTRACTED]
 - [[Flint]] - `references` [EXTRACTED]
+- [[GitHits]] - `references` [EXTRACTED]
+- [[Haiku 5.5]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
 - [[Karpathy's Claude Code Maps 31 US Datasets]] - `references` [EXTRACTED]
@@ -90,10 +92,11 @@ tags:
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07  Sécurité et coûts d’usage]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

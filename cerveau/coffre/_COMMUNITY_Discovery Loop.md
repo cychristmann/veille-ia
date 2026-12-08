@@ -27,10 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
 - 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_2]]
 
 ## Top bridge nodes
 - [[Discovery Loop]] - degree 8, connects to 2 communities

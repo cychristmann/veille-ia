@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
 type: "concept"
-community: "Veille France 2026-11-17"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-17
+  - community/ASML
 ---
 
 # SK Hynix
@@ -16,5 +16,6 @@ tags:
 - [[Rebellions]] - `references` [EXTRACTED]
 - [[SoftBank]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-08  Industrie & Infrastructure]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-17
+#graphify/concept #graphify/EXTRACTED #community/ASML

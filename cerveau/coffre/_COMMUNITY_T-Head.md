@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # T-Head
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Feuilleton T‑Head d’Alibaba prépare son introduction en bourse à Hong Kong]] - document - feuilletons/f-0008.md
-- [[JL280NJL380NJL681N]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[T-Head]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[Veille Chine 2026-11-10  AI芯片与算力]] - document - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[杰理科技 (Jieli Technology)]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
+- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
+- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
+- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
+- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
+- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
+- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
+- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 2 edges to [[_COMMUNITY_Souveraineté numérique et IA]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
 
 ## Top bridge nodes
-- [[T-Head]] - degree 4, connects to 1 community
-- [[Veille Chine 2026-11-10  AI芯片与算力]] - degree 3, connects to 1 community
+- [[ICAID]] - degree 13, connects to 4 communities
+- [[OTAN]] - degree 2, connects to 1 community

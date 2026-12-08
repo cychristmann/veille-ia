@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-15"
+community: "Veille Chine 2026-11-18 : Financement et marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/Veille_Chine_2026-11-18__Financement_et_marché
 ---
 
 # Veille France 2026-12-03
@@ -28,4 +28,4 @@ tags:
 - [[Zonebourse]] - `cites` [EXTRACTED]
 - [[tmgm.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché

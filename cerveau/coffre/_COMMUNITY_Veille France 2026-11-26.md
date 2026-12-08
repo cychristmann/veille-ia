@@ -33,15 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
 - 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_SAP_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_2]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-26]] - degree 13, connects to 6 communities

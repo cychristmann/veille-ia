@@ -149,8 +149,14 @@
       "input_tokens": 45743,
       "output_tokens": 42943,
       "files": 811
+    },
+    {
+      "date": "2026-12-08T11:07:26.002576+00:00",
+      "input_tokens": 51520,
+      "output_tokens": 50783,
+      "files": 840
     }
   ],
-  "total_input_tokens": 1370710,
-  "total_output_tokens": 1353665
+  "total_input_tokens": 1422230,
+  "total_output_tokens": 1404448
 }

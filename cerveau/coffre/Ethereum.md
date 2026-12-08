@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-25"
+community: "Goldman Sachs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-25
+  - community/Goldman_Sachs
 ---
 
 # Ethereum
@@ -14,4 +14,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 - [[Vitalik Buterin]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-25
+#graphify/concept #graphify/EXTRACTED #community/Goldman_Sachs

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA"
+community: "AI-Guided Drug Discovery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+  - community/AI-Guided_Drug_Discovery
 ---
 
 # Incident de triche à l'examen coréen via IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery

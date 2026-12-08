@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Elon Musk]] - `conceptually_related_to` [INFERRED]
 - [[Epochal]] - `references` [EXTRACTED]
-- [[Grok (xAI)]] - `conceptually_related_to` [INFERRED]
+- [[Grok]] - `conceptually_related_to` [INFERRED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 

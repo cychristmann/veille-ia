@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t2.md"
 type: "document"
-community: "Agents IA"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agents_IA
+  - community/Apple
 ---
 
 # Veille Outils & code 2026-11-16
@@ -22,4 +22,4 @@ tags:
 - [[Vibe Coding]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agents_IA
+#graphify/document #graphify/EXTRACTED #community/Apple

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t1.md"
 type: "document"
-community: "Propriété intellectuelle et IA"
+community: "Impact sociétal de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/Impact_sociétal_de_lIA
 ---
 
 # Veille États-Unis 2026-11-14 : Incident FAA et Intelligence Artificielle
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[SMART AI System]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/document #graphify/EXTRACTED #community/Impact_sociétal_de_lIA

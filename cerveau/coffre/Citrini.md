@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t3.md"
 type: "concept"
-community: "Qwen-Audio-3.1-Live"
+community: "Citrini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen-Audio-31-Live
+  - community/Citrini
 ---
 
 # Citrini
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen-Audio-31-Live
+#graphify/concept #graphify/EXTRACTED #community/Citrini

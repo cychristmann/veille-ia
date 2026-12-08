@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-04-t3.md"
+source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Copilot"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Alibaba
 ---
 
 # OPPO
@@ -16,4 +16,4 @@ tags:
 - [[ColorOS 17]] - `references` [INFERRED]
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

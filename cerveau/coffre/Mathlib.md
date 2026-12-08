@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Technical_Marking
 ---
 
 # Mathlib
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

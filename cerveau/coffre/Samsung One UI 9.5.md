@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-17-t3.md"
 type: "concept"
-community: "HM Treasury"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/AWS
 ---
 
 # Samsung One UI 9.5
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HM_Treasury
+#graphify/concept #graphify/EXTRACTED #community/AWS

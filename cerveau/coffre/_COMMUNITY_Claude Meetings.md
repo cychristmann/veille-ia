@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Claude Meetings]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Marché, investissements et actions IA]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
+- 1 edge to [[_COMMUNITY_António Guterres]]
 
 ## Top bridge nodes
-- [[Claude Meetings]] - degree 4, connects to 3 communities
-- [[Veille Outils & code 2026-11-13 (T6)]] - degree 4, connects to 1 community
-- [[Amplitude Wave]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - degree 3, connects to 1 community

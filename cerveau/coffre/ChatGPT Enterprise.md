@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[AWS]] - `references` [EXTRACTED]
-- [[Amazon Bedrock]] - `references` [EXTRACTED]
+- [[Amazon]] - `references` [EXTRACTED]
 - [[LVMH]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]

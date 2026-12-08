@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # KT
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Data Center Financing]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Société Générale]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - document - veilles/veille-ia-us-2026-12-01-t6.md
+- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +20,3 @@ members: 3
 TABLE source_file, type FROM #community/KT
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - degree 3, connects to 1 community

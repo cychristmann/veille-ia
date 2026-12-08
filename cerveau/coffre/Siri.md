@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t4.md"
 type: "concept"
-community: "Goldman Sachs"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Goldman_Sachs
+  - community/Elon_Musk
 ---
 
 # Siri
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - `references` [EXTRACTED]
 - [[iOS 27.3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Goldman_Sachs
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

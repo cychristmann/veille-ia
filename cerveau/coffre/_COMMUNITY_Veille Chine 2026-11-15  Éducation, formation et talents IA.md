@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-15 : Éducation, formation et talents IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Equasens]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Synapse Medicine]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Veille France 2026-11-12  Applications IA en santé et société]] - document - veilles/veille-ia-fr-2026-11-12-t3.md
+- [[Retail IA Agents]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[Risks of IA Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[SpaceX Satellite IA Project]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[Veille France 2026-11-26  Autres articles]] - document - veilles/veille-ia-fr-2026-11-26-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-12  Applications IA en santé et société]] - degree 2, connects to 1 community

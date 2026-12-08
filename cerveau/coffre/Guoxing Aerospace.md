@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t3.md"
 type: "concept"
-community: "Apple"
+community: "Veille France 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_France_2026-12-06
 ---
 
 # Guoxing Aerospace
@@ -14,4 +14,4 @@ tags:
 - [[Star-Compute Project]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06

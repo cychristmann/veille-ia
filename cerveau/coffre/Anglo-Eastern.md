@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "CVS Health"
+community: "WAIC 2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CVS_Health
+  - community/WAIC_2026
 ---
 
 # Anglo-Eastern
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cybersecurity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVS_Health
+#graphify/concept #graphify/EXTRACTED #community/WAIC_2026

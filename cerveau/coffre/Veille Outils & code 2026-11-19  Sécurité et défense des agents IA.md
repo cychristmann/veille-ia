@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t4.md"
 type: "document"
-community: "何小鹏"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/Claude_Code
 ---
 
 # Veille Outils & code 2026-11-19 : Sécurité et défense des agents IA
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/何小鹏
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

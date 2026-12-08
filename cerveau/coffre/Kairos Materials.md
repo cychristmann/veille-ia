@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "concept"
-community: "Kairos Materials"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kairos_Materials
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Kairos Materials
 
-#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

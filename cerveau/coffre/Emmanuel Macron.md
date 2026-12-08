@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Veille France 2026-11-19 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Veille_France_2026-11-19__Autres_articles
 ---
 
 # Emmanuel Macron
@@ -21,4 +21,4 @@ tags:
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles

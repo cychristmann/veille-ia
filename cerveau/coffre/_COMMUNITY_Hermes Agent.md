@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Hermes Agent
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Caixin]] - concept - feuilletons/f-0021.md
+- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 

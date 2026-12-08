@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Mistral AI
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
-- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Mistral AI]] - concept - feuilletons/f-0062.md
-- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
-- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
-- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
-- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
-- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[AI Security and Ethics Concerns]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[DeepMind]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Dossier L'auto-amélioration chez DeepMind]] - document - dossiers/2026-11-29-1.md
+- [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - document - feuilletons/f-0054.md
+- [[Gemini 4 Argon]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
+- [[Neel Nanda]] - concept - dossiers/2026-11-29-1.md
+- [[Recursive Self-Improvement (RSI)]] - concept - dossiers/2026-11-29-1.md
+- [[Shane Legg]] - concept - dossiers/2026-11-29-1.md
+- [[USC]] - concept - veilles/veille-ia-us-2026-11-25-t3.md
+- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Veille États-Unis 2026-11-11]] - document - veilles/veille-ia-us-2026-11-11-t4.md
+- [[Veille États-Unis 2026-11-25 (T3)]] - document - veilles/veille-ia-us-2026-11-25-t3.md
+- [[Veille États-Unis 2026-12-06  Autres articles]] - document - veilles/veille-ia-us-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,19 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Siemens]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
+- 2 edges to [[_COMMUNITY_Google_2]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Shield AI_1]]
+- 1 edge to [[_COMMUNITY_无界进化 (INFevo)]]
 
 ## Top bridge nodes
-- [[Mistral AI]] - degree 16, connects to 9 communities
-- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community
+- [[DeepMind]] - degree 19, connects to 9 communities
+- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community
+- [[Gemini 4 Argon]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-11]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Marché et performance des actions IA"
+community: "China"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
+  - community/China
 ---
 
 # Veille Chine 2026-11-14 : IA industrielle et infrastructure
@@ -15,4 +15,4 @@ tags:
 - [[浙江算力规模超198EFLOPS]] - `references` [EXTRACTED]
 - [[百度智能云战略合作]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
+#graphify/document #graphify/EXTRACTED #community/China

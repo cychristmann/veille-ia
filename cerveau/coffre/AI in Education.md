@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t5.md"
 type: "concept"
-community: "Sécurité et risques de l'IA"
+community: "AI in Education"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/AI_in_Education
 ---
 
 # AI in Education
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-04  Société, éducation et talents]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/AI_in_Education

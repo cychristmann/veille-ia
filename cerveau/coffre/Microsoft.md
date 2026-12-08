@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
-type: "concept"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
 community: "Microsoft"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Microsoft
 ---
@@ -24,6 +24,7 @@ tags:
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Copilot Autopilot]] - `conceptually_related_to` [EXTRACTED]
 - [[Copilot Code]] - `conceptually_related_to` [EXTRACTED]
+- [[Copilot Code]] - `references` [EXTRACTED]
 - [[Copilot Cowork]] - `conceptually_related_to` [EXTRACTED]
 - [[Copilot Home]] - `conceptually_related_to` [EXTRACTED]
 - [[Copilot Workspaces]] - `references` [EXTRACTED]
@@ -52,6 +53,7 @@ tags:
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-18  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
@@ -74,4 +76,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/code #graphify/EXTRACTED #community/Microsoft

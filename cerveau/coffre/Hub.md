@@ -1,17 +1,18 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
+source_file: "veilles/veille-ia-cn-2026-11-23-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+community: "Veille Chine 2026-11-23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/Veille_Chine_2026-11-23
 ---
 
 # Hub
 
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-11-23]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23

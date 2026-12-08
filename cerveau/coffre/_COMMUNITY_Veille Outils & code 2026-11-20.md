@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Chiffrement post-quantique]] - concept - feuilletons/f-0067.md
-- [[Feuilleton  Failles de chiffrement et urgence du chiffrement post‑quantique]] - document - feuilletons/f-0067.md
-- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
-- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
-- [[NSA (National Security Agency)]] - concept - feuilletons/f-0067.md
-- [[P-256]] - concept - dossiers/2026-12-04-1.md
-- [[RSA]] - concept - dossiers/2026-12-04-1.md
-- [[X25519]] - concept - dossiers/2026-12-04-1.md
+- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA_1]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Tencent]]
 
 ## Top bridge nodes
-- [[Chiffrement post-quantique]] - degree 4, connects to 2 communities
-- [[P-256]] - degree 3, connects to 2 communities
-- [[NSA (National Security Agency)]] - degree 8, connects to 1 community
-- [[ML-DSA-87]] - degree 2, connects to 1 community
-- [[ML-KEM-1024]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 3 communities

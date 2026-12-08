@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Agentic AI
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
-- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
-- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Agentic_AI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
-
-## Top bridge nodes
-- [[Scott Aaronson]] - degree 2, connects to 1 community

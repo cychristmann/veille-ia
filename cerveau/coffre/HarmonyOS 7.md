@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "code"
-community: "LongCat-2.5"
+community: "Tencent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LongCat-25
+  - community/Tencent
 ---
 
 # HarmonyOS 7
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei Mate 90]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LongCat-25
+#graphify/code #graphify/EXTRACTED #community/Tencent

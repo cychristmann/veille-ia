@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # SpaceX
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 1 community
+- [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community

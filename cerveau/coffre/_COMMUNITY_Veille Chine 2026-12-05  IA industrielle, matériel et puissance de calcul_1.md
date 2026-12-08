@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-05  IA industrielle, matériel et puissance de calcul]] - document - veilles/veille-ia-cn-2026-12-05-t2.md
+- [[Veille France 2026-12-01  Autres articles]] - document - veilles/veille-ia-fr-2026-12-01-t6.md
 
 ## Live Query (requires Dataview plugin)
 

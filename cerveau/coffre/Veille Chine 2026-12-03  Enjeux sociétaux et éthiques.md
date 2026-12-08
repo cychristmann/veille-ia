@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "document"
-community: "Propriété intellectuelle et IA"
+community: "Agentic Commerce Measurement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/Agentic_Commerce_Measurement
 ---
 
 # Veille Chine 2026-12-03 : Enjeux sociétaux et éthiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Propriété intellectuelle et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/document #graphify/EXTRACTED #community/Agentic_Commerce_Measurement

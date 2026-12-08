@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "concept"
-community: "Feuilleton: Expériences d'IA désignant des civils comme cibles militaires"
+community: "Veille États-Unis 2026-11-26 : Éthique et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Expériences_dIA_désignant_des_civils_comme_cibles_militaires
+  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
 ---
 
 # Gary Tan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allspring Global Investments]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Expériences_dIA_désignant_des_civils_comme_cibles_militaires
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société

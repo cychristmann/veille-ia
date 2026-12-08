@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Gemini
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Brief IA]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Les Echos]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - feuilletons/f-0021.md
+- [[Bernie Sanders]] - concept - veilles/veille-ia-us-2026-12-02-t4.md
+- [[Epoch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Gemini]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Google Traduction]] - concept - veilles/veille-ia-fr-2026-12-02-t6.md
+- [[Lian]] - concept - veilles/veille-ia-us-2026-11-29-t3.md
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - document - veilles/veille-ia-us-2026-11-29-t3.md
+- [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - document - veilles/veille-ia-us-2026-11-29-t4.md
+- [[Veille États-Unis 2026-12-02  Autres articles]] - document - veilles/veille-ia-us-2026-12-02-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +26,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Agents et applications métier]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13  Industrie et fabrication]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Technical Marking_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
+- 1 edge to [[_COMMUNITY_Gemma 4_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 2 communities
-- [[Zonebourse]] - degree 2, connects to 1 community
+- [[Gemini]] - degree 11, connects to 5 communities
+- [[Veille États-Unis 2026-12-02  Autres articles]] - degree 6, connects to 4 communities
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - degree 3, connects to 1 community
+- [[Bernie Sanders]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-1.md"
 type: "concept"
-community: "Q.ANT"
+community: "National Security Agency (NSA)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/QANT
+  - community/National_Security_Agency_NSA
 ---
 
 # CISA
@@ -15,4 +15,4 @@ tags:
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/QANT
+#graphify/concept #graphify/EXTRACTED #community/National_Security_Agency_NSA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t1.md"
 type: "document"
-community: "SAP"
+community: "Commission européenne"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Commission_européenne
 ---
 
 # Veille France 2026-12-07 : Régulation et politique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Commission européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Commission_européenne

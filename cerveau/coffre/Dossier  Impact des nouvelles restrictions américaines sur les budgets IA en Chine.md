@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "document"
-community: "Veille France 2026-11-30 : Usages sociétaux et éthiques"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+  - community/Veille_Chine_2026-12-02
 ---
 
 # Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine
@@ -24,4 +24,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[YTL Power]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

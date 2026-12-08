@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-13 : Autres articles"
+community: "Deepfake Risks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Autres_articles
+  - community/Deepfake_Risks
 ---
 
 # Deepfake Risks
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Deepfake_Risks

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Cailianshe"
+community: "Corvic AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cailianshe
+  - community/Corvic_AI
 ---
 
 # Cailianshe
 
-#graphify/concept #graphify/EXTRACTED #community/Cailianshe
+#graphify/concept #graphify/EXTRACTED #community/Corvic_AI

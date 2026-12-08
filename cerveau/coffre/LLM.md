@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-07-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "HM Treasury"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/HM_Treasury
 ---
 
 # LLM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Datasette]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/concept #graphify/EXTRACTED #community/HM_Treasury

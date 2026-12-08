@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "AI Ethics, Security and Regulation"
+community: "Context Studio"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Ethics_Security_and_Regulation
+  - community/Context_Studio
 ---
 
 # UT Health San Antonio
@@ -14,4 +14,4 @@ tags:
 - [[CPRIT]] - `references` [EXTRACTED]
 - [[Dr. K. Ian White]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation
+#graphify/concept #graphify/EXTRACTED #community/Context_Studio

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "concept"
-community: "Cryptography"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cryptography
+  - community/ASML
 ---
 
 # Cloudflare
@@ -15,4 +15,4 @@ tags:
 - [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cryptography
+#graphify/concept #graphify/EXTRACTED #community/ASML

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
-- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 

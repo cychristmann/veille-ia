@@ -13,7 +13,6 @@ tags:
 ## Connections
 - [[Amazon]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Feuilleton Amazon acquiert la startup IA Decart]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Sequoia Capital]] - `references` [EXTRACTED]
 - [[Trainium3]] - `references` [EXTRACTED]

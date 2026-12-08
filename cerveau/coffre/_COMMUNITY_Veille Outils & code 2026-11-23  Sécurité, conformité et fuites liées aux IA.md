@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Adyen]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Ark Invest]] - concept - veilles/veille-ia-us-2026-11-21-t1.md
-- [[Bitdefender]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Boltz]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Dragos]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Klarna]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[METR]] - concept - dossiers/2026-11-19-2.md
-- [[NordLayer]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[OpenRouter]] - concept - dossiers/2026-11-28-3.md
-- [[RunPod]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Signal]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Together AI]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Veille France 2026-11-22]] - document - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Veille France 2026-11-23  Risques et cybersécurité]] - document - veilles/veille-ia-fr-2026-11-23-t3.md
-- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - document - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - document - veilles/veille-ia-us-2026-11-21-t1.md
+- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Feuilleton  Scandale de triche à l'IA en Corée du Sud]] - document - feuilletons/f-0040.md
+- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Scandale de triche à l'IA en Corée du Sud]] - concept - feuilletons/f-0040.md
+- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,23 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_AWS Quick]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Orange]]
 
 ## Top bridge nodes
-- [[OpenRouter]] - degree 7, connects to 5 communities
-- [[Signal]] - degree 6, connects to 3 communities
-- [[Veille France 2026-11-22]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - degree 9, connects to 1 community
+- [[Google Pixel 11]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
+- [[Anthropic millionnaires]] - degree 2, connects to 1 community

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[MAGI-2]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - document - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[gBench]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[Veille Outils & code 2026-11-14  Bibliothèques, outils et releases open‑source]] - document - veilles/veille-ia-dev-2026-11-14-t4.md
+- [[XYBench]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
+- [[agent-desktop]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

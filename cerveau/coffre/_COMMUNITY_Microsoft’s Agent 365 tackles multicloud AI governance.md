@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-11-25  Autres articles]] - document - veilles/veille-ia-cn-2026-11-25-t8.md
+- [[Investing.com]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

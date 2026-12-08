@@ -15,7 +15,7 @@ tags:
 - [[ChuanYun AI]] - `references` [EXTRACTED]
 - [[Deepal L07]] - `references` [EXTRACTED]
 - [[Honor 700  Pro Smartphone]] - `references` [EXTRACTED]
-- [[Jianying Hub]] - `references` [EXTRACTED]
+- [[Hub]] - `references` [EXTRACTED]
 - [[Samsung AI Smart Glasses]] - `references` [EXTRACTED]
 - [[Sunmi Technology]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "concept"
-community: "Amazon SageMaker HyperPod"
+community: "Veille Chine 2026-11-15 : Finances, valorisation et marché de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_SageMaker_HyperPod
+  - community/Veille_Chine_2026-11-15__Finances_valorisation_et_marché_de_lIA
 ---
 
 # Slurm
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon SageMaker HyperPod]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_SageMaker_HyperPod
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Finances_valorisation_et_marché_de_lIA

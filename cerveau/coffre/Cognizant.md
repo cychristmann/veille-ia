@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Claude]] - `references` [EXTRACTED]
+- [[Travelport]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Claude

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t4.md"
 type: "document"
-community: "Bigger coding-agent patches don’t prove over-editing, study finds"
+community: "Veille France 2026-11-28 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+  - community/Veille_France_2026-11-28__Autres_articles
 ---
 
 # Bigger coding-agent patches don’t prove over-editing, study finds
 
-#graphify/document #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles

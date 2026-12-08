@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-21-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-15-t5.md"
 type: "concept"
-community: "SAP"
+community: "Riemann Hypothesis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Riemann_Hypothesis
 ---
 
 # ARTEX
@@ -18,7 +18,7 @@ tags:
 - [[Crystal Typhoon]] - `references` [EXTRACTED]
 - [[DeepSeek Flash]] - `references` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
-- [[Feuilleton Intensification of AI cyberattacks]] - `references` [EXTRACTED]
+- [[Feuilleton Intensification des cyberattaques IA en Europe et aux États‑Unis]] - `references` [EXTRACTED]
 - [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - `references` [EXTRACTED]
 - [[IA agentique]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Agent Framework]] - `conceptually_related_to` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[Veille Outils & code 2026-11-15 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis

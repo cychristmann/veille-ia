@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t5.md"
 type: "document"
-community: "WAIC 2026"
+community: "Parallel AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/WAIC_2026
+  - community/Parallel_AI
 ---
 
 # Veille Outils & code 2026-11-30 : Lancements de produits IA orientés marché
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Parallel AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/WAIC_2026
+#graphify/document #graphify/EXTRACTED #community/Parallel_AI

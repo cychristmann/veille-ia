@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t7.md"
 type: "document"
-community: "National Security Agency (NSA)"
+community: "Veille Outils & code 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/National_Security_Agency_NSA
+  - community/Veille_Outils__code_2026-11-12
 ---
 
 # Veille Outils & code 2026-11-12
@@ -25,4 +25,4 @@ tags:
 - [[Viirtue MCP]] - `references` [EXTRACTED]
 - [[Zendesk Outcome AI Platform]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/National_Security_Agency_NSA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12

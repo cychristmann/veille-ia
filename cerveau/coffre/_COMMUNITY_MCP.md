@@ -35,15 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 
 ## Top bridge nodes
 - [[MCP]] - degree 15, connects to 7 communities

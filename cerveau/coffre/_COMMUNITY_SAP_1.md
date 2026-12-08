@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # SAP
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Salesforce ChatGPTforce]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t2.md
+- [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
+- [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
+- [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +26,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_何小鹏]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Marchés financiers et investissements IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-11]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles_2]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
-- [[Varlock]] - degree 2, connects to 1 community
+- [[CoreWeave]] - degree 10, connects to 6 communities
+- [[Veille Chine 2026-11-11  Marchés et investissements]] - degree 6, connects to 1 community
+- [[Sandisk]] - degree 2, connects to 1 community

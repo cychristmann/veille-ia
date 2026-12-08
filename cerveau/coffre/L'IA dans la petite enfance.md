@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "document"
-community: "IBM"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Comité_dexperts_français
 ---
 
 # L'IA dans la petite enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Université de Cambridge]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français

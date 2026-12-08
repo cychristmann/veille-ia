@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "concept"
-community: "AI in Health and Medicine"
+community: "AWS credsd daemon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Medicine
+  - community/AWS_credsd_daemon
 ---
 
 # Academic Misconduct
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Central South University]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine
+#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon

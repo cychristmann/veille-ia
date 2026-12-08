@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-12 : IA dans le commerce et le divertissement"
+community: "Veille France 2026-11-26 : Impact sociétal et économique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
 ---
 
 # Veille Chine 2026-12-06 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Géopolitique de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Événements et compétitions IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique

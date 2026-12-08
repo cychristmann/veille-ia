@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Elon Musk]] - `references` [EXTRACTED]
-- [[Grok (xAI)]] - `references` [EXTRACTED]
+- [[Grok]] - `references` [EXTRACTED]
 - [[Pingtouge (T-Head)]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 

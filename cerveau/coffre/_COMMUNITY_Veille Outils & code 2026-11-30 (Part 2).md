@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Outils & code 2026-11-30 (Part 2)
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Lean]] - concept - feuilletons/f-0036.md
-- [[LeftToSolve]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[StateBench]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - document - veilles/veille-ia-dev-2026-11-30-t2.md
+- [[Acer Aspire 14 AI]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Architect Labs]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Frostbite]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Praxis Tech]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - document - veilles/veille-ia-fr-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - degree 4, connects to 2 communities
-- [[Lean]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - degree 7, connects to 4 communities

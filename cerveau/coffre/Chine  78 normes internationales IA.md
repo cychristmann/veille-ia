@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-14"
+community: "Veille Outils & code 2026-12-01 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14
+  - community/Veille_Outils__code_2026-12-01__Autres_articles
 ---
 
 # Chine : 78 normes internationales IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-25  Société, éthique et éducation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-01__Autres_articles

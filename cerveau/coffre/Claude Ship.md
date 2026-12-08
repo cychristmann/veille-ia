@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "AI Market Volatility"
+community: "Claude Ship"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Market_Volatility
+  - community/Claude_Ship
 ---
 
 # Claude Ship
@@ -24,4 +24,4 @@ tags:
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility
+#graphify/concept #graphify/EXTRACTED #community/Claude_Ship

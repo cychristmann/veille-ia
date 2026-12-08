@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # LlamaFactory
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[PRISM Benchmark]] - concept - veilles/veille-ia-dev-2026-12-04-t5.md
-- [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - document - veilles/veille-ia-dev-2026-12-04-t5.md
+- [[LlamaFactory]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

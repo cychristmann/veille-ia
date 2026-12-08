@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
-- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[AI Didn’t Take Our Jobs. It Turned Them Into Checking]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Commentary Joe Brewer The wisdom AI can’t replace]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Dario Amodei Pledges Human Control of AI at Anthropic’s $83 IPO]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[From Film Sets to Animated Dramas How AI Is Reshaping Film Production]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Raleigh woman says company's AI agent confused her over rent. Now she's evicted.]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Veille États-Unis 2026-11-20  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[You tell AI everything. But who else is listening]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +23,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[InfoQ.cn]] - degree 2, connects to 1 community

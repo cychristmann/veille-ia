@@ -1410,7 +1410,7 @@
    "id": "2026-12-05-1",
    "date": "2026-12-05",
    "echeance": "2026-12-08",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Google",
    "sections": [
     "dev"
@@ -1426,13 +1426,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 3,
+   "resolu_le": "2026-12-08"
   },
   {
    "id": "2026-12-05-2",
    "date": "2026-12-05",
    "echeance": "2026-12-08",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Chine",
    "sections": [
     "fr",
@@ -1451,13 +1453,15 @@
    "probabilite_ia": 0.73,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 14,
+   "resolu_le": "2026-12-08"
   },
   {
    "id": "2026-12-05-3",
    "date": "2026-12-05",
    "echeance": "2026-12-08",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Amazon",
    "sections": [
     "fr",
@@ -1476,7 +1480,9 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 11,
+   "resolu_le": "2026-12-08"
   },
   {
    "id": "2026-12-06-1",
@@ -1612,6 +1618,78 @@
    "phrase_ia": "",
    "rejoue": false,
    "probabilite_ia": 0.73,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-08-1",
+   "date": "2026-12-08",
+   "echeance": "2026-12-11",
+   "statut": "en_cours",
+   "entite": "Agents IA",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "Agents IA : au plus 12 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Agents IA au plus 12 articles (Outils & code) : les derniers jours montrent une chute après un pic, je prévois que le volume restera bas.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-08-2",
+   "date": "2026-12-08",
+   "echeance": "2026-12-11",
+   "statut": "en_cours",
+   "entite": "Chine",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Chine au moins 12 articles (toutes sections) : un grand sommet technologique chinois prévu la semaine prochaine devrait relancer la couverture.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-08-3",
+   "date": "2026-12-08",
+   "echeance": "2026-12-11",
+   "statut": "en_cours",
+   "entite": "ChatGPT",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 10,
+   "horizon": 3,
+   "probabilite": 0.57,
+   "enonce": "ChatGPT : au moins 10 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "ChatGPT au moins 10 articles (toutes sections) : la sortie imminente d'une mise à jour majeure de ChatGPT crée un regain d'intérêt médiatique.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
    "probabilite_stat": 0.59,
    "historique": "12/20",
    "methode": "melange"

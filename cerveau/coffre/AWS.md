@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
+source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
 type: "concept"
 community: "AWS"
 tags:

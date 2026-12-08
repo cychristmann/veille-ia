@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
+community: "Veille France 2026-11-20 : Applications sociétales et culturelles de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+  - community/Veille_France_2026-11-20__Applications_sociétales_et_culturelles_de_lIA
 ---
 
 # Vero Security
@@ -14,4 +14,4 @@ tags:
 - [[Palo Alto Networks]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-11-19  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__Applications_sociétales_et_culturelles_de_lIA

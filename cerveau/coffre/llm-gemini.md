@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
 type: "code"
-community: "Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # llm-gemini
@@ -14,4 +14,4 @@ tags:
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13 (T5)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

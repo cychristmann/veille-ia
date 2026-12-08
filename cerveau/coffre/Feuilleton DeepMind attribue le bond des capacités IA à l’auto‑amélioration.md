@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0054.md"
 type: "document"
-community: "DeepMind"
+community: "Mistral AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Mistral_AI
 ---
 
 # Feuilleton: DeepMind attribue le bond des capacités IA à l’auto‑amélioration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepMind]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/Mistral_AI

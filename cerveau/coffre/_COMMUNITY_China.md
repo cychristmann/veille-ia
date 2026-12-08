@@ -22,13 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Google_2]]
 
 ## Top bridge nodes
-- [[China]] - degree 8, connects to 4 communities
+- [[China]] - degree 8, connects to 3 communities
 - [[Orbital AI Infrastructure]] - degree 3, connects to 2 communities

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Claude Sheets]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Feuilleton Nouvelles régulations européennes sur les deepfakes]] - document - feuilletons/f-0063.md
 
 ## Live Query (requires Dataview plugin)
 

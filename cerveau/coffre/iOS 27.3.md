@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t4.md"
 type: "concept"
-community: "Goldman Sachs"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Goldman_Sachs
+  - community/Elon_Musk
 ---
 
 # iOS 27.3
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Siri]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Goldman_Sachs
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

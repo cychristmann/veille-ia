@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "L&T Technology Services"
+community: "Agentic Commerce Measurement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LT_Technology_Services
+  - community/Agentic_Commerce_Measurement
 ---
 
 # TotalEnergies
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Saft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LT_Technology_Services
+#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement

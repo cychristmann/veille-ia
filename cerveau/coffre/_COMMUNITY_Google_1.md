@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Florida Court]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
-- [[SRN News]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
-- [[TrustedSec]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
-- [[Veille États-Unis 2026-12-04  Autres articles]] - document - veilles/veille-ia-us-2026-12-04-t5.md
-- [[WKYC]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

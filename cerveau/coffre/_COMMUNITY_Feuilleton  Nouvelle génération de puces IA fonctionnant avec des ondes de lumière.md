@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Feuilleton : Nouvelle génération de puces IA fonctionnant avec des ondes de lumière
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI in Health and Medicine]] - concept - veilles/veille-ia-cn-2026-12-02-t2.md
-- [[Veille Chine 2026-12-02 Santé et médecine]] - document - veilles/veille-ia-cn-2026-12-02-t2.md
+- [[Pan Gongsheng]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[People's Bank of China (PBOC)]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[Veille Chine 2026-12-04 Politique et régulation]] - document - veilles/veille-ia-cn-2026-12-04-t1.md
 
 ## Live Query (requires Dataview plugin)
 

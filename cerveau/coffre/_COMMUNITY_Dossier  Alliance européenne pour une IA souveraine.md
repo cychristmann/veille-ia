@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Dossier : Alliance européenne pour une IA souveraine
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
-- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
-- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
-- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
-- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
+- [[AI Xiangban]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Changcheng Life]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[CrowdStrike AI Attack Report]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Hong Kong AI Hub Strategy]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Japan AI Adoption Targets]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[NATO Encryption Risk]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[OPC Entrepreneurship Model]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[US vs China AI Ecosystem Comparison]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Veille Chine 2026-12-08]] - document - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Zhike]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,10 @@ members: 5
 TABLE source_file, type FROM #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-08]] - degree 10, connects to 2 communities

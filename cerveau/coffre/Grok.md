@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-02-2.md"
-type: "code"
-community: "Veille États-Unis 2026-11-22 : Marché, investissements et actions IA"
+source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
+type: "concept"
+community: "Elon Musk"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-22__Marché_investissements_et_actions_IA
+  - community/Elon_Musk
 ---
 
 # Grok
@@ -14,7 +14,11 @@ tags:
 - [[AWS Quick]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
+- [[DPC Ireland]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
+- [[SpaceX]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
+- [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Marché_investissements_et_actions_IA
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t5.md"
 type: "concept"
-community: "CoreWeave"
+community: "AI Market Volatility"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/AI_Market_Volatility
 ---
 
 # Threat Intelligence Group
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [INFERRED]
 - [[exploit_agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility

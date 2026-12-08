@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "European Union"
+community: "Graph Neural Networks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/European_Union
+  - community/Graph_Neural_Networks
 ---
 
 # Stop Dirty Data Centers
 
-#graphify/concept #graphify/EXTRACTED #community/European_Union
+#graphify/concept #graphify/EXTRACTED #community/Graph_Neural_Networks

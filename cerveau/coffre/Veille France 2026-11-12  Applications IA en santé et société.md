@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-15 : Éducation, formation et talents IA"
+community: "Synapse Medicine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+  - community/Synapse_Medicine
 ---
 
 # Veille France 2026-11-12 : Applications IA en santé et société
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Synapse Medicine]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+#graphify/document #graphify/EXTRACTED #community/Synapse_Medicine

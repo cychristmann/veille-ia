@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t5.md"
 type: "document"
-community: "AI Governance"
+community: "CoreWeave"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/CoreWeave
 ---
 
 # Veille Chine 2026-11-23 : Politiques, tendances et perspectives sectorielles IA
@@ -24,4 +24,4 @@ tags:
 - [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - `references` [EXTRACTED]
 - [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/CoreWeave

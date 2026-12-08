@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : IA dans le commerce et le divertissement"
+community: "Veille France 2026-11-26 : Impact sociétal et économique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
 ---
 
 # Applications sectorielles de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-06  Applications sectorielles IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique

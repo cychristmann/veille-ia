@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t2.md"
 type: "document"
-community: "Veille France 2026-11-27"
+community: "HM Treasury"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27
+  - community/HM_Treasury
 ---
 
 # Veille Outils & code 2026-11-17
 
 ## Connections
-- [[Amazon Bedrock]] - `references` [EXTRACTED]
+- [[Amazon]] - `references` [EXTRACTED]
 - [[ByteVoice]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Cuttlefish]] - `references` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Vercel]] - `references` [EXTRACTED]
 - [[datasette-maplibre]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-27
+#graphify/document #graphify/EXTRACTED #community/HM_Treasury

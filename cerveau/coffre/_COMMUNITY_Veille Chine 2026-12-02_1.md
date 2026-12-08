@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[EU AI Act]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Gemini 4 Live Translate]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[NVIDIA GTC]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[PICO Space Pro]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[Qoder]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Quick BI]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[Veille Chine 2026-12-02]] - document - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[中旗股份]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[深圳华强]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[瀚海学堂]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[雅砻江公司]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
+- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
+- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
+- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
+- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
+- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
+- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
+- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
+- [[Saxo]] - concept - dossiers/2026-11-26-2.md
+- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-02]] - degree 14, connects to 4 communities
+- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities

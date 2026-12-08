@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "document"
-community: "Veille Chine 2026-12-02"
+community: "Claude Ship"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Claude_Ship
 ---
 
 # Veille Outils & code 2026-11-30
@@ -18,4 +18,4 @@ tags:
 - [[Claude Trading Skills]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Claude_Ship

@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0071.md"
+source_file: "veilles/veille-ia-fr-2026-12-06-t3.md"
 type: "concept"
 community: "YouTube"
 tags:

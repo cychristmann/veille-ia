@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t4.md"
 type: "document"
-community: "AI Agents"
+community: "Orange"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Orange
 ---
 
 # Veille France 2026-12-04 : Recherche, santé et société
@@ -24,4 +24,4 @@ tags:
 - [[ina.fr]] - `cites` [EXTRACTED]
 - [[l-express.ca]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Agents
+#graphify/document #graphify/EXTRACTED #community/Orange

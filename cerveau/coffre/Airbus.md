@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Siemens"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Airbus
@@ -18,4 +18,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[WPP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Siemens
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

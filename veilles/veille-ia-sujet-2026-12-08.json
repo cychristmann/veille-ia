@@ -1,0 +1,1078 @@
+{
+  "region": "sujet",
+  "genere_a": "2026-12-08T12:10:57.950382+01:00",
+  "heures": 48,
+  "nombre_demande": 25,
+  "nombre_articles": 25,
+  "synthese": "Les dernières heures ont été marquées par une vague d’annonces autour de nouveaux modèles LLM ouverts, dont le Prelude 9B européen et le BrainLLM capable d’interpréter des signaux EEG. Le secteur des outils se développe rapidement avec des interfaces compatibles OpenAI, des CLI dédiés et des guides pour faire tourner des modèles localement. Fujitsu mise sur le hardware en promettant des gains de vitesse jusqu’à plus de dix fois grâce à son architecture PHOTON. Parallèlement, la communauté se concentre sur la transparence et la sécurité des LLM, en étudiant la traçabilité des réponses, les risques d’intrusion et l’influence de la langue du site sur les citations. Enfin, de nombreux benchmarks détaillent les performances de modèles récents, tandis que la recherche académique continue d’explorer la dynamique de communication entre agents IA.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont été marquées par une vague d’annonces autour de nouveaux modèles LLM ouverts, dont le Prelude 9B européen et le BrainLLM capable d’interpréter des signaux EEG. Le secteur des outils se développe rapidement avec des interfaces compatibles OpenAI, des CLI dédiés et des guides pour faire tourner des modèles localement. Fujitsu mise sur le hardware en promettant des gains de vitesse jusqu’à plus de dix fois grâce à son architecture PHOTON. Parallèlement, la communauté se concentre sur la transparence et la sécurité des LLM, en étudiant la traçabilité des réponses, les risques d’intrusion et l’influence de la langue du site sur les citations. Enfin, de nombreux benchmarks détaillent les performances de modèles récents, tandis que la recherche académique continue d’explorer la dynamique de communication entre agents IA."
+  },
+  "sources_en_echec": [
+    "news.lavx.hu"
+  ],
+  "flux_lus": {
+    "ActuIA": [
+      15,
+      0,
+      0,
+      "2026-12-04"
+    ],
+    "Le Big Data": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Siècle Digital": [
+      20,
+      0,
+      5,
+      "2026-12-07"
+    ],
+    "Numerama": [
+      15,
+      0,
+      15,
+      "2026-12-08"
+    ],
+    "Frandroid": [
+      15,
+      0,
+      15,
+      "2026-12-08"
+    ],
+    "Journal du Geek": [
+      30,
+      0,
+      30,
+      "2026-12-08"
+    ],
+    "Les Numériques": [
+      40,
+      0,
+      40,
+      "2026-12-08"
+    ],
+    "ZDNet": [
+      50,
+      0,
+      27,
+      "2026-12-08"
+    ],
+    "Clubic": [
+      50,
+      0,
+      50,
+      "2026-12-08"
+    ],
+    "Presse-citron": [
+      30,
+      0,
+      30,
+      "2026-12-08"
+    ],
+    "Next": [
+      50,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "Korben": [
+      40,
+      1,
+      11,
+      "2026-12-08"
+    ],
+    "Maddyness": [
+      10,
+      0,
+      7,
+      "2026-12-08"
+    ],
+    "FrenchWeb": [
+      30,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "JDN": [
+      60,
+      0,
+      51,
+      "2026-12-08"
+    ],
+    "Le Monde Pixels": [
+      20,
+      0,
+      15,
+      "2026-12-08"
+    ],
+    "Brief IA": [
+      50,
+      2,
+      50,
+      "2026-12-08"
+    ],
+    "La Crème Du Gaming": [
+      50,
+      0,
+      50,
+      "2026-12-08"
+    ],
+    "Martin Cid Magazine": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Foro3D": [
+      200,
+      0,
+      200,
+      "2026-12-08"
+    ],
+    "Servicesmobiles.fr": [
+      20,
+      0,
+      17,
+      "2026-12-08"
+    ],
+    "Le Monde Informatique": [
+      50,
+      0,
+      24,
+      "2026-12-08"
+    ],
+    "Le Figaro (High-Tech)": [
+      20,
+      0,
+      3,
+      "2026-12-08"
+    ],
+    "BlogNT": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Business AM": [
+      100,
+      0,
+      97,
+      "2026-12-08"
+    ],
+    "Quartz en Français": [
+      50,
+      0,
+      50,
+      "2026-12-08"
+    ],
+    "NeoTeo": [
+      50,
+      0,
+      50,
+      "2026-12-08"
+    ],
+    "TechCrunch": [
+      20,
+      1,
+      11,
+      "2026-12-07"
+    ],
+    "The Verge": [
+      10,
+      0,
+      4,
+      "2026-12-07"
+    ],
+    "Wired": [
+      10,
+      0,
+      2,
+      "2026-12-08"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      4,
+      "2026-12-07"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      2,
+      "2026-12-07"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      3,
+      "2026-12-07"
+    ],
+    "Engadget": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "CNBC": [
+      30,
+      0,
+      17,
+      "2026-12-08"
+    ],
+    "The New York Times": [
+      43,
+      0,
+      14,
+      "2026-12-08"
+    ],
+    "The Information": [
+      20,
+      0,
+      15,
+      "2026-12-08"
+    ],
+    "Cisco Blogs": [
+      9,
+      0,
+      9,
+      "2026-12-07"
+    ],
+    "SC Media": [
+      10,
+      0,
+      10,
+      "2026-12-07"
+    ],
+    "SiliconANGLE": [
+      30,
+      0,
+      14,
+      "2026-12-08"
+    ],
+    "The Decoder": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "MarkTechPost": [
+      10,
+      0,
+      0,
+      "2026-12-06"
+    ],
+    "Bloomberg Technology": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      0,
+      22,
+      "2026-12-08"
+    ],
+    "CASRAI": [
+      50,
+      0,
+      21,
+      "2026-12-08"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      15,
+      "2026-12-07"
+    ],
+    "Mashable": [
+      100,
+      0,
+      84,
+      "2026-12-08"
+    ],
+    "Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "PYMNTS.com": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Startup Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Benzinga": [
+      25,
+      0,
+      25,
+      "2026-12-08"
+    ],
+    "GeekWire": [
+      35,
+      0,
+      8,
+      "2026-12-08"
+    ],
+    "TechTarget": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Crypto Briefing": [
+      30,
+      0,
+      30,
+      "2026-12-08"
+    ],
+    "Superpower Daily": [
+      50,
+      0,
+      50,
+      "2026-12-08"
+    ],
+    "PPC Land": [
+      100,
+      0,
+      79,
+      "2026-12-08"
+    ],
+    "量子位": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "IT之家": [
+      60,
+      0,
+      60,
+      "2026-12-08"
+    ],
+    "TechNode": [
+      2000,
+      0,
+      13,
+      "2026-12-08"
+    ],
+    "Pandaily": [
+      20,
+      0,
+      9,
+      "2026-12-08"
+    ],
+    "SCMP Tech": [
+      50,
+      0,
+      14,
+      "2026-12-08"
+    ],
+    "InfoQ.cn": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "智东西": [
+      20,
+      0,
+      8,
+      "2026-12-08"
+    ],
+    "雷峰网": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "GitHub Changelog": [
+      10,
+      0,
+      0,
+      "2026-12-04"
+    ],
+    "GitHub Blog": [
+      10,
+      0,
+      1,
+      "2026-12-07"
+    ],
+    "Simon Willison": [
+      30,
+      3,
+      5,
+      "2026-12-07"
+    ],
+    "Hugging Face": [
+      930,
+      0,
+      2,
+      "2026-12-08"
+    ],
+    "Latent Space": [
+      20,
+      0,
+      3,
+      "2026-12-08"
+    ],
+    "The New Stack": [
+      26,
+      0,
+      6,
+      "2026-12-07"
+    ],
+    "InfoQ": [
+      15,
+      2,
+      8,
+      "2026-12-08"
+    ],
+    "InfoWorld": [
+      20,
+      0,
+      5,
+      "2026-12-08"
+    ],
+    "Hacker News": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "dev.to": [
+      12,
+      0,
+      12,
+      "2026-12-08"
+    ],
+    "OpenAI": [
+      1447,
+      0,
+      0,
+      "2026-12-05"
+    ],
+    "Product Hunt": [
+      50,
+      0,
+      30,
+      "2026-12-07"
+    ],
+    "Vercel": [
+      100,
+      0,
+      2,
+      "2026-12-08"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      0,
+      "2026-11-25"
+    ],
+    "Cursor": [
+      50,
+      0,
+      1,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      0,
+      20,
+      "2026-12-07"
+    ],
+    "Towards Data Science": [
+      20,
+      1,
+      4,
+      "2026-12-07"
+    ],
+    "Blog du Modérateur": [
+      30,
+      1,
+      10,
+      "2026-12-08"
+    ],
+    "HackerNoon": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "DevOps.com": [
+      50,
+      0,
+      8,
+      "2026-12-07"
+    ],
+    "IT Brief Australia": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "TOKENPOST": [
+      50,
+      0,
+      50,
+      "2026-12-08"
+    ],
+    "KDnuggets": [
+      60,
+      1,
+      45,
+      "2026-12-08"
+    ],
+    "01net": [
+      30,
+      0,
+      30,
+      "2026-12-08"
+    ],
+    "Google Actualités": [
+      58,
+      58,
+      58,
+      "2026-12-08"
+    ]
+  },
+  "titre_section": "sujet du moment : LLM",
+  "themes": [
+    {
+      "nom": "Modèles LLM ouverts et nouveaux",
+      "resume": "Plusieurs annonces portent sur des modèles de grande taille récemment rendus publics ou très transparents, notamment le Prelude 9B européen (articles 4 et 5) et le BrainLLM de Sabi qui lit les signaux EEG (article 33).",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Modèle lisant signaux EEG, innovation multimodale majeure",
+          "couverture": 1,
+          "titre": "Vinod Khosla-Backed Sabi Unveils BrainLLM, A Model That Reads EEG Signals And Tells You What A Person Was Thinking",
+          "source": "OfficeChai",
+          "lien": "https://officechai.com/ai/vinod-khosla-backed-sabi-unveils-brainllm-a-model-that-reads-eeg-signals-and-tells-you-what-a-person-was-thinking/",
+          "date": "2026-12-07T18:20:09+00:00",
+          "resume": "LLMs have learned to read text, images, audio and video. A Palo Alto startup now wants them to read something far more ...",
+          "titre_fr": "Sabi, soutenu par Vinod Khosla, lance BrainLLM, un modèle qui lit les signaux EEG et révèle ce qu’une personne pensait"
+        },
+        {
+          "note": 7,
+          "motif": "LLM européen ouvert aux logs, nouveauté notable",
+          "couverture": 1,
+          "titre": "Prelude 9B - Un LLM européen ouvert jusqu'aux logs",
+          "source": "Korben",
+          "lien": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+          "date": "2026-12-08T10:16:07+01:00",
+          "resume": "OpenEuroLLM sort Prelude 9B, un modèle en 35 langues publié avec son code, ses logs et presque toutes ses données. Ce qu'il vaut, et pourquoi ce n'est pas encore un chatbot.",
+          "titre_fr": "Prelude 9B – Un LLM européen ouvert jusqu'aux journaux"
+        },
+        {
+          "note": 4,
+          "motif": "Redite de l’article précédent, peu d’apport supplémentaire",
+          "couverture": 1,
+          "titre": "Prelude 9B - A European LLM that's open all the way down to the logs",
+          "source": "Korben",
+          "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96THNzdGF5THdnS2haYmJKVVN5bndaNVg4SHVGSEhwdHdmczBsTkR2T21jNldzM2tGZVBjZE5xb2QwaFJlZ0NoeGpmdW91LWhqdEwxSXpPazM0S0hoalhDbjhPNjR4QVNxLW80RGtn?oc=5",
+          "date": "2026-12-08T09:16:07+00:00",
+          "resume": "",
+          "titre_fr": "Prelude 9B – Un LLM européen ouvert jusqu'aux journaux"
+        }
+      ]
+    },
+    {
+      "nom": "Outils, interfaces et intégrations LLM",
+      "resume": "Des outils facilitant l’usage des LLM apparaissent, comme le LLM 0.32 compatible OpenAI (article 15), le module datasette‑llm (article 16), le LLM CLI de Simon Willison (article 21), ainsi que des guides pour exécuter un LLM local sur MacBook (article 36) et co‑localiser l’inférence et l’entraînement (article 37).",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Version LLM 0.32 avec raisonnement, mise à jour pertinente",
+          "couverture": 1,
+          "titre": "LLM 0.32 : raisonnement et accès aux API compatibles OpenAI",
+          "source": "Brief IA",
+          "lien": "https://www.briefia.fr/article/llm-0-32-raisonnement-et-acces-aux-api-compatibles-openai",
+          "date": "2026-12-08T02:06:53+00:00",
+          "resume": "LLM 0.32, sorti en août, prend en charge les tokens de raisonnement. uvx permet d'interroger une API compatible OpenAI sans installation préalable de LLM. datasette-llm dispose d'une interface de gestion des modèles et de leurs usages.",
+          "titre_fr": "LLM 0.32 : raisonnement et accès aux API compatibles OpenAI"
+        },
+        {
+          "note": 6,
+          "motif": "Ajout d’interface modèle à datasette‑llm, utile pour praticiens",
+          "couverture": 1,
+          "titre": "datasette-llm 0.3a0 ajoute une interface de choix des modèles",
+          "source": "Brief IA",
+          "lien": "https://www.briefia.fr/article/datasette-llm-0-3a0-ajoute-une-interface-de-choix-des-modeles",
+          "date": "2026-12-08T02:04:48+00:00",
+          "resume": "datasette-llm 0.3a0 propose une interface accessible avec la permission manage-llm-models. Les réglages de datasette.yaml restent prioritaires. Les modifications sont conservées avec un historique consultable.",
+          "titre_fr": "datasette-llm 0.3a0 ajoute une interface de sélection des modèles"
+        },
+        {
+          "note": 6,
+          "motif": "Outil CLI LLM avec raisonnement, intéressant pour développeurs",
+          "couverture": 1,
+          "titre": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "source": "Simon Willison",
+          "lien": "https://simonwillison.net/2026/Dec/7/llm/",
+          "date": "2026-12-07T23:57:32+00:00",
+          "resume": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land i",
+          "titre_fr": "L'outil CLI LLM avec raisonnement, points d’accès OpenAI et intégration à Datasette (Datasette Advent Day 7)"
+        },
+        {
+          "note": 6,
+          "motif": "Technique de co‑localisation GPU avec NVIDIA MPS, utile pour déploiement",
+          "couverture": 1,
+          "titre": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+          "source": "Towards Data Science",
+          "lien": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+          "date": "2026-12-06T15:00:00+00:00",
+          "resume": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput. The post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science .",
+          "titre_fr": "Co‑localiser l’inférence et l’entraînement des LLM sur des GPU partagés avec NVIDIA MPS"
+        },
+        {
+          "note": 5,
+          "motif": "Guide pratique d’exécution locale d’un LLM, pertinence pratique",
+          "couverture": 1,
+          "titre": "How to run a local LLM on a MacBook Pro with Ollama",
+          "source": "NeoTeo",
+          "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5",
+          "date": "2026-12-07T12:59:34+00:00",
+          "resume": "",
+          "titre_fr": "Comment exécuter un LLM local sur un MacBook Pro avec Ollama"
+        }
+      ]
+    },
+    {
+      "nom": "Performance et accélération matérielle",
+      "resume": "Fujitsu met en avant son architecture PHOTON promettant jusqu’à 10 × voire 11,4 × d’accélération pour les tâches lourdes en contexte (articles 28, 29, 30, 31).",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Gain de débit 11,4× avec PHOTON, avancée matérielle notable",
+          "couverture": 1,
+          "titre": "Fujitsu Reports Up to 11.4x LLM Throughput Gain With PHOTON",
+          "source": "www.tokenpost.com",
+          "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OQ3g1c1FhLVlIUWh1YUNGSENQOW5yNnRMYmlzTVM5eUxiWFdUNEExVlExWnpfNUFlalhJZ3ZEN3M5Ym5rbXBkbUtBSUFORkVjVkJoYVg5a05uYlE?oc=5",
+          "date": "2026-12-07T20:58:49+00:00",
+          "resume": "",
+          "titre_fr": "Fujitsu annonce un gain de débit LLM allant jusqu’à 11,4 fois avec PHOTON"
+        },
+        {
+          "note": 7,
+          "motif": "Annonce fiable de PHOTON, impact notable sur tâches lourdes",
+          "couverture": 1,
+          "titre": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+          "source": "The Register",
+          "lien": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+          "date": "2026-12-07T20:36:00+00:00",
+          "resume": "A new architecture for LLMs from Fujitsu promises to boost AI performance by 10x. Kozuchi Parallel Hierarchical Operation for Top-down Networks, or PHOTON for shor t, was unveiled alongside a new ...",
+          "titre_fr": "La nouvelle architecture LLM de Fujitsu promet un gain de vitesse de 10 fois pour les tâches lourdes en contexte"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce similaire de PHOTON, moins de détail",
+          "couverture": 1,
+          "titre": "Fujitsu unveils PHOTON architecture, promises 10x speedup for LLMs",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/fujitsu-photon-architecture-llm-speedup/",
+          "date": "2026-12-07T20:54:12+00:00",
+          "resume": "Fujitsu's PHOTON architecture restructures LLM memory hierarchically, claiming up to 11.4x throughput gains on long-context workloads.",
+          "titre_fr": "Fujitsu dévoile l'architecture PHOTON, promettant un gain de vitesse de 10 fois pour les LLM"
+        },
+        {
+          "note": 3,
+          "motif": "Source peu reconnue, redite de l’annonce Fujitsu",
+          "couverture": 1,
+          "titre": "Fujitsu Unveils PHOTON LLM Architecture",
+          "source": "Wisevoter",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXJnRkpsOVdzbmtDdEdfenpBejAzZVl5c0Q2bWZzY19iLXh1M2Y1YkdodWNHMGpkYjA2bkJPdmp3LWd2Q2tVX0RFemhmVldqLTk1TWlHbmpTOFdrLUlfZlMxVFhqNXlmTEJIVjVIYXBDV0dYOGo5cDU1cy1HaE9XVUhDdFU?oc=5",
+          "date": "2026-12-07T20:46:00+00:00",
+          "resume": "",
+          "titre_fr": "Fujitsu dévoile l'architecture PHOTON pour LLM"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité, traçabilité et audit des LLM",
+      "resume": "Des travaux explorent la visibilité et la traçabilité des modèles, notamment l’impact de la langue du site sur les citations des LLM (article 7), la capacité à retracer les mauvaises réponses à leurs sources (article 17), la recherche coréenne sur la compréhension des « hallucinations » (article 20) et les intrusions assistées par LLM étudiées par CrowdStrike (article 22).",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Technique KAIST retraçant les mauvaises réponses, 98 % de précision, avancée majeure",
+          "couverture": 1,
+          "titre": "KAIST Develops AI Technique to Trace Wrong Answers to Their Source, Reproducing 98% of Language Model Judgments",
+          "source": "BigGo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01d1pWc1k3VkluaG9WQnZNWVhwQmhKcndLRUh3aGl3ZVNNQ3Zhc0lReE84OWlLT296R0VuSmRCT1VrWG51TjZBRjAtejBXS2x2SC1hT3pld0VSUXBjSENLMGVvWlh5VGdxaDJfWGE4WnB4MXhHSEE?oc=5",
+          "date": "2026-12-08T01:55:00+00:00",
+          "resume": "",
+          "titre_fr": "Le KAIST développe une technique d'IA pour retracer les mauvaises réponses à leur source, reproduisant 98 % des jugements des modèles de langage"
+        },
+        {
+          "note": 8,
+          "motif": "Intrusions assistées par LLM, impact sécurité important",
+          "couverture": 1,
+          "titre": "CrowdStrike Details Three LLM-Assisted Intrusions Against Apereo CAS · cyber.hendryadrian.com",
+          "source": "Howl.Link",
+          "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwWlNiak9JQWRLVG8wb01qcERGZk16blc3X2ZBZ1BXVzFfUnM2SWk4ZTR6SUoxTWctWHFZ?oc=5",
+          "date": "2026-12-07T22:26:42+00:00",
+          "resume": "",
+          "titre_fr": "CrowdStrike détaille trois intrusions assistées par LLM contre Apereo CAS – cyber.hendryadrian.com"
+        },
+        {
+          "note": 7,
+          "motif": "Reportage sur traçabilité des décisions IA, sujet pertinent",
+          "couverture": 1,
+          "titre": "Found why my AI makes things up… Researchers succeed in tracing AI decision-making processes",
+          "source": "머니투데이",
+          "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15emxCUzRhNnJhRTlUUFlGUmpveXpNbzdsVUtsdWxaajNJcVpEcmRjN1Y4aFh6TjFMR1J1cnJ5RW5NT0lNbkk2Y3hEbkZRME5oSko4ZkQwSXJ1T1BKRzF3d1phQ1hwYThEWGhz?oc=5",
+          "date": "2026-12-08T00:04:42+00:00",
+          "resume": "",
+          "titre_fr": "Découverte de la raison pour laquelle mon IA fabrique des informations… Des chercheurs parviennent à tracer les processus de décision de l'IA"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse du rôle de la langue dans les citations LLM, intéressant mais pas majeur",
+          "couverture": 1,
+          "titre": "Visibilité dans les IA : quel rôle joue la langue d’un site dans les citations des LLM ?",
+          "source": "Blog du Modérateur",
+          "lien": "https://www.blogdumoderateur.com/visibilite-ia-role-langue-site-citations-llm-weglot/",
+          "date": "2026-12-08T08:53:25+00:00",
+          "resume": "Traduire quelques pages ne garantit pas d'apparaître dans les réponses de ChatGPT, Claude ou Google. CMO de Weglot, Eugène Ernoult explique à BDM pourquoi les sujets clés doivent être traités sur chaque marché visé, et comment les choisir.",
+          "titre_fr": "Visibilité dans les IA : quel rôle joue la langue d’un site dans les citations des LLM ?"
+        }
+      ]
+    },
+    {
+      "nom": "Benchmarks et évaluations de modèles",
+      "resume": "ServeTheHome publie plusieurs benchmarks de modèles variés (Nemotron 3.5 Lightning, Qwen 3.6, Nemotron 3 Nano, Qwen 3.8 Flash) évaluant les performances en boucles d’outil ou d’agent (articles 23, 24, 25, 26).",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Benchmark Nemotron 3.5 Lightning, info technique mais redondante",
+          "couverture": 1,
+          "titre": "MSI MS-C931 LLM Pareto – Nemotron 3.5 Lightning 30B-A3B NVFP4 – tool loop",
+          "source": "ServeTheHome",
+          "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZXBSM0ExdnhmbzNabTlrWnQzZHBKVERTT256dVRuRWo2cFd4UFFHbnZaNWRaZ2t0dEkxSXBYbG1yZkRqQmgwSWpmNGxwM1hyUGcxUHJqNjFVZ21UeExnTWJtMHAxMjVicHJzbjlTRjFhWWZnVEk5dzhhczVmTkxxai1IUUtqdXRRZUFOaW11ekdJVzRTcDRxSkZOY2JxdE91cWlKUnIzZ2J1QU5TV3RpUnF1YVpOOTh0clQ3UUxsLTl3R1ZPVzlNVWEtRzBneW4tamJqU3dYSHY5dm16UDluRTJhRnByMkVJ?oc=5",
+          "date": "2026-12-07T22:13:55+00:00",
+          "resume": "",
+          "titre_fr": "MSI MS‑C931 LLM Pareto – Nemotron 3.5 Lightning 30B‑A3B NVFP4 – boucle d’outils"
+        },
+        {
+          "note": 5,
+          "motif": "Benchmark Qwen3.6 35B, donnée utile mais similaire aux autres",
+          "couverture": 1,
+          "titre": "MSI MS-C931 LLM Pareto – Qwen3.6 35B-A3B – tool loop",
+          "source": "ServeTheHome",
+          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUFBJOUpwYnI4MDhPQVVTbmJGMVF3QWJlUWQyUkNoSHI3YXlDTGc0NXFMZ1R5MTdrbExLdmFZNzJUbnF0N3JmZkRZSTJVczhfQ0RuNkE0M0h0QkU1MGtfY1JQSFdDdUZFUFhVV1RsOVlxMDAyZjlzc19hTmJqUGNYOUNDUjdtc1JLMUZEZW02Uy1aNlU2MGNCSmtnNzdMOVB3VlpLV0U3TU52NlBoMTNzMmlSR19ZQVZfeGZwV2NmR05jdXY4elNiWEpqOFY?oc=5",
+          "date": "2026-12-07T22:13:36+00:00",
+          "resume": "",
+          "titre_fr": "MSI MS‑C931 LLM Pareto – Qwen3.6 35B‑A3B – boucle d’outils"
+        },
+        {
+          "note": 5,
+          "motif": "Benchmark Nemotron 3 Nano, information technique standard",
+          "couverture": 1,
+          "titre": "MSI MS-C931 LLM Pareto – Nemotron 3 Nano 30B-A3B – agent turn",
+          "source": "ServeTheHome",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeER6SzNvUThUTWpvOFVIclNUVTFiNW1nWE5lMnFSTnpFNEs0NmJtXzV5dlA3b1cxQTlVbC03LUNfTTNwa19GdDJNbE1rRUlOSFRUSXFjSFRmUGplUjhVb1p1cjBUNnB3aGFSd29IaEU3dkdWV1pVbGdTR1Eyc1gtUWRPOEtIakV3T19qOE5MYVYtc09WWlVmM1IxUk5RRmpudi1Od2hsX3Rza3dMWDNNcTM5VkV2aU1ZSDR5YkcyUkZ6aF9OR1ZrdWkyMTZqelJ0QkJ2RnI0Slo?oc=5",
+          "date": "2026-12-07T22:13:33+00:00",
+          "resume": "",
+          "titre_fr": "MSI MS‑C931 LLM Pareto – Nemotron 3 Nano 30B‑A3B – tour d’agent"
+        },
+        {
+          "note": 5,
+          "motif": "Benchmark Qwen3.8 Flash Next, redondant avec précédents",
+          "couverture": 1,
+          "titre": "MSI MS-C931 LLM Pareto – Qwen3.8 Flash Next – tool loop",
+          "source": "ServeTheHome",
+          "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObGU5YWVlUklpY0pEbUFBUmRyWTg0RmNzV3RwTWJBbC1PYW02aFdRSk1leWZGcFE1d0I1WU16STVZQnF0X3RUNmlVMTk3NU5MdTdMRDdfd3pqV0lyb1RjcmJqVVhjUWlSXzJnYjZBeVB1NUJLcS1za2YtUE5RMTRxVE8xRUx4eHZyU095aVFJQ3dkdFZ0Mk95V1J4ZTJYaVFJeTFBTHZxNDZDajJPVWNLYmpJUUxWQTZYS1U4a1NRLVZvUndrd3JSQ2plMFdvVUtp?oc=5",
+          "date": "2026-12-07T22:13:30+00:00",
+          "resume": "",
+          "titre_fr": "MSI MS‑C931 LLM Pareto – Qwen3.8 Flash Next – boucle d’outils"
+        }
+      ]
+    },
+    {
+      "nom": "Recherche fondamentale et analyses de communication IA",
+      "resume": "Nature présente une étude sur la mutation de l’information dans les architectures de communication entre agents IA (article 1) et KDnuggets propose une réflexion sur la création de potions LLM spécialisées (article 18). Un article coréen (article 19) rappelle le dilemme de l’innovateur à l’ère de l’IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Nouvelle recherche sur architectures d’agents IA, impact technique",
+          "couverture": 1,
+          "titre": "Information mutation across implemented AI-agent communication architectures",
+          "source": "Nature",
+          "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxVmJhU1NoZXNvSU9sVnF0U0gxZnBKMlUxaWVaYWdYei1Qc0ZzZjVacHFVZ2sxYkJSMXhxWVhrS2gtZUpuVkZjRDZrTjlLUHRQNTlLTTE2MFpZUThORmYw?oc=5",
+          "date": "2026-12-08T11:03:44+00:00",
+          "resume": "",
+          "titre_fr": "Mutation de l'information à travers les architectures de communication d'agents IA implémentées"
+        },
+        {
+          "note": 4,
+          "motif": "Commentaire d’expert sur LLM spécialisé, peu de nouveauté",
+          "couverture": 1,
+          "titre": "Comment on Brewing a Domain-Specific LLM Potion by Juliette Carson",
+          "source": "KDnuggets",
+          "lien": "https://www.kdnuggets.com/2023/08/brewing-domainspecific-llm-potion.html#comment-186587",
+          "date": "2026-12-08T01:00:55+00:00",
+          "resume": "Your writing style is so engaging and easy to follow I find myself reading through each post without even realizing I've reached the end",
+          "titre_fr": "Commentaire sur la préparation d'une potion LLM spécifique à un domaine par Juliette Carson"
+        },
+        {
+          "note": 3,
+          "motif": "Référence business, IA marginale dans l’article",
+          "couverture": 1,
+          "titre": "In AI era, 'The Innovator's Dilemma' returns to spotlight",
+          "source": "디지털투데이",
+          "lien": "https://www.digitaltoday.co.kr/en/view/136318/ai-era-innovators-dilemma-back-in-spotlight",
+          "date": "2026-12-08T00:41:17+00:00",
+          "resume": "Alex Danko, editor at large at Andreessen Horowitz, asks whether large language models are a cheap disruptive technology or an expensive one that will be disrupted. He expects Clayton Christensen’s ...",
+          "titre_fr": "À l'ère de l'IA, « The Innovator's Dilemma » revient sous les projecteurs"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Annonce fonctionnelle d’API Gateway, intérêt pour développeurs IA",
+          "couverture": 1,
+          "titre": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+          "source": "InfoQ",
+          "lien": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "date": "2026-12-08T09:14:00+00:00",
+          "resume": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpo",
+          "titre_fr": "Amazon API Gateway ajoute un portail API pour découvrir les API et les points d’accès IA"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse des agents auto‑améliorants, intéressant mais pas nouveau",
+          "couverture": 1,
+          "titre": "Self-Improving AI Agents Get Better, but Not Better at Improving Themselves",
+          "source": "Medium",
+          "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmVZbkJ1b09QYk5zOGliV1RUU2VYRmxDZDR4WEYtM2VfUDVXZU9uLURrS2RsemNSNHhhM2ZVcWVhUGpoeDNoX2xyemlmaVRnd1V4dVRSMXhnSml1ZmJtSUprNEd3TXZkNW5hZDkwQWFMeElwa0N3a0xyUm8tTzNJYy02OVd6ck1LaWJ6d0llZk9GRkYwbG9zUWFwa2JHZ0JacjBTdHVDeTB0dTJaakxNSzhNZTFKLU5rb0Jv?oc=5",
+          "date": "2026-12-07T18:08:21+00:00",
+          "resume": "",
+          "titre_fr": "Les agents IA auto‑améliorants progressent, mais pas dans leur capacité à s'améliorer eux‑mêmes"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Travel review: Anchor Boathouse, Kingsbridge in Devon",
+      "source": "Luxury Lifestyle Magazine",
+      "lien": "https://www.luxurylifestylemag.co.uk/travel/travel-review-anchor-boathouse-kingsbridge-in-devon/",
+      "date": "2026-12-08T10:22:47+00:00",
+      "resume": "LLM travel writer Melanie Kruger reviews the Anchor Boathouse, Kingsbridge in Devon. She discovers why its the ultimate coastal retreat for those looking for privacy, exclusivity and all-round ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AWS Launches API Portal for Organization-Wide API Inventory",
+      "source": "Wisevoter",
+      "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZmpZZEF0TVNXV3VBemVSSFFZeGNuVXJPNDBCeUJ0NTFxVzAtTVZmRTBjX3l3ZGZTU3d0aXRVSVdpZ21waW5zbkV4Q2dQb3Uxd09rYlR3aEZZYi1CcEdXbjRyaWo4Z1lzdXpEM2l5MEZidlNlOVhKM1ZSak5lUWhtaQ?oc=5",
+      "date": "2026-12-08T09:48:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Malaysia proves itself to be the luxury destination of the year in LLM Readers’ Travel Awards 2026",
+      "source": "Luxury Lifestyle Magazine",
+      "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMThkYm96bjV0WFFSTldVOXpzRVZWVDNJZXFBNy03c1BCNmdyWUpCR1VNcE9LTHlRVU1mM3VEZnduRE5KeTNGLVRYekR4bGlPSVpBVU5VU3dHRzMxbXU0X2Nkcm1BZUh3UDd4WlVxbmlyWVRqZlFhMUNtblVxZUlycnFlRWZSNVNMOG9sLUNtRGg1SE1FMklxWDQ4Mm1LRUo1RlZKSXlJa3B4TG84YlQ2VXBhTVhFRFI3eHpPYnU0X0gyTnRLbndQMmt0Wl85T2YwYnlB?oc=5",
+      "date": "2026-12-08T08:01:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "All the winners of the LLM Readers’ Travel Awards 2026: Full results list",
+      "source": "Luxury Lifestyle Magazine",
+      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVBlVXhQbEJBN19BTXZkaHN6LWRqQUx3bThQSlBEZTY2bFJFeGQxZHlQQjJiUHdzUkVHeWwtbkVKWG1NMER3TVJva3c2R3RCXzlFbVRpcHFPVTlleVpmSkR4WlNsc2NxZ3hoQTNuTU90OTVQcnhEVGRWTDlybms0UFIyVzRHQjdTbTlKVVFNVWJYejQzM2NPNzZxSWl4MUVwWnBRbXdOQ1YxWXA0aGZFQnFXa3ZUODQ?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "SMH: Nvidia's Delayed 10-Q Release Could Be A Clearing Event (Rating Upgrade) (NASDAQ:SMH)",
+      "source": "Seeking Alpha",
+      "lien": "https://seekingalpha.com/article/4975670-smh-nvidias-delayed-10q-release-could-be-a-clearing-event",
+      "date": "2026-12-08T07:57:41+00:00",
+      "resume": "Nvidia's delayed 10-Q could ease concerns if its triple beat holds and no irregularities emerge; the LLM Token Price index rose 25%.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Stack Overflow examines the real economics of AI inference",
+      "source": "news.lavx.hu",
+      "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOU5RSWlMQ1pnVnA3dDlRb01ic0pEb1Uxc2lGSHEwOGlRNWJxMHd6YUNhYXFjdktTZDY1OHZadUJHWUFxb1RjeERFdHVZT0VMTFlMVWZ1Y2lidENUOGJBdHRXcDJVS2RfUml3bTJhQVdIM1FBN2MzbzhhaVlON3VGRDVVdGI5dUVVMENwc0lJREc?oc=5",
+      "date": "2026-12-08T06:49:36+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "It’s Not AI, I Swear. LLMs tend to shy away from graphic… | by Jeff Hayward | Ai-Ai-OH | Dec, 2026",
+      "source": "Medium",
+      "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mUGg4MkxQQ3R5ZFBWNUJYRXE3YnRKVFk1cE85T25DZXQ1MkNqQTV6TURWZjFYMW5zQXNMMkVIZ2h1bVhVbnI5NWZ4VGlJMmF5c2ZtSEI4M0RHRlZnblpITVJLWkp3SWtvT2NN?oc=5",
+      "date": "2026-12-08T05:09:11+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Palo Alto Networks AI Security Papers Accepted to NeurIPS 2026 · cyber.hendryadrian.com",
+      "source": "Howl.Link",
+      "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OUGt6V1NWdndpbmZkTmdaUk8yQ2hieWt4ME9YbjJCaWk0TUhPeTRMb1pldTVpRjMtNEZF?oc=5",
+      "date": "2026-12-08T04:15:22+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic RCT: Claude Code Raises Project Starts 14%, Not Papers",
+      "source": "AI Weekly",
+      "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1NoenNRSHJmbVdBRUFYdW5uNlpQdVdsWUdXODg2YzVBVnFCc2VFZjh3Vl9qQWNMOGRjdTdFVkoxMlk2VngwRnpBMDdSbjFfLXpJclhuUmZZWlZXRDNJem4zOUd2ZnF4c0J2SDNQd0RSRXljeHlLN0tMODJ0b1U4XzJSSlY3ak5wUGZXaHA4MGFUdw?oc=5",
+      "date": "2026-12-08T03:27:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "date": "2026-12-07T21:23:35+00:00",
+      "resume": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "YouTube wants people to stop uploading AI music slop—but it won’t ban generated tracks",
+      "source": "Tubefilter",
+      "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pSXYyT0FRdm94eE5yQXRVS2lCVFFlMERiWFhTcHlhWnRubW9GZDBEMDhzeVp5LVM3T1dBOWFmcVpBTS1mMmxBdktMdmtQeWFaYVV2bXFVN0wzV1cwTU0zUm1zcVlXYUlDNmZFTGszbmoxVW9sU3BF?oc=5",
+      "date": "2026-12-07T20:33:46+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "prevent heavy users from hurting SaaS margins",
+      "source": "Startup Fortune",
+      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFhpeGppU0pxaWNZdTZUeHd4QXdFeUl0UjdQSUtSelJLZ3lmVnAyMkl5dE90WVR2b09EYktpcjd6VnQ4REpCSEd1ZUVfaWo3b2lIblhIZlhXamR4R2NZczdOeURlMURLWUstM2VPRlVwSUx5M0dNTGE1Zlp1RGxsVVNNVQ?oc=5",
+      "date": "2026-12-07T17:39:22+00:00",
+      "resume": "",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Technique KAIST retraçant les mauvaises réponses, 98 % de précision, avancée majeure",
+      "couverture": 1,
+      "titre": "KAIST Develops AI Technique to Trace Wrong Answers to Their Source, Reproducing 98% of Language Model Judgments",
+      "source": "BigGo Finance",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01d1pWc1k3VkluaG9WQnZNWVhwQmhKcndLRUh3aGl3ZVNNQ3Zhc0lReE84OWlLT296R0VuSmRCT1VrWG51TjZBRjAtejBXS2x2SC1hT3pld0VSUXBjSENLMGVvWlh5VGdxaDJfWGE4WnB4MXhHSEE?oc=5",
+      "date": "2026-12-08T01:55:00+00:00",
+      "resume": "",
+      "titre_fr": "Le KAIST développe une technique d'IA pour retracer les mauvaises réponses à leur source, reproduisant 98 % des jugements des modèles de langage"
+    },
+    {
+      "note": 8,
+      "motif": "Nouvelle recherche sur architectures d’agents IA, impact technique",
+      "couverture": 1,
+      "titre": "Information mutation across implemented AI-agent communication architectures",
+      "source": "Nature",
+      "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxVmJhU1NoZXNvSU9sVnF0U0gxZnBKMlUxaWVaYWdYei1Qc0ZzZjVacHFVZ2sxYkJSMXhxWVhrS2gtZUpuVkZjRDZrTjlLUHRQNTlLTTE2MFpZUThORmYw?oc=5",
+      "date": "2026-12-08T11:03:44+00:00",
+      "resume": "",
+      "titre_fr": "Mutation de l'information à travers les architectures de communication d'agents IA implémentées"
+    },
+    {
+      "note": 8,
+      "motif": "Intrusions assistées par LLM, impact sécurité important",
+      "couverture": 1,
+      "titre": "CrowdStrike Details Three LLM-Assisted Intrusions Against Apereo CAS · cyber.hendryadrian.com",
+      "source": "Howl.Link",
+      "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwWlNiak9JQWRLVG8wb01qcERGZk16blc3X2ZBZ1BXVzFfUnM2SWk4ZTR6SUoxTWctWHFZ?oc=5",
+      "date": "2026-12-07T22:26:42+00:00",
+      "resume": "",
+      "titre_fr": "CrowdStrike détaille trois intrusions assistées par LLM contre Apereo CAS – cyber.hendryadrian.com"
+    },
+    {
+      "note": 8,
+      "motif": "Modèle lisant signaux EEG, innovation multimodale majeure",
+      "couverture": 1,
+      "titre": "Vinod Khosla-Backed Sabi Unveils BrainLLM, A Model That Reads EEG Signals And Tells You What A Person Was Thinking",
+      "source": "OfficeChai",
+      "lien": "https://officechai.com/ai/vinod-khosla-backed-sabi-unveils-brainllm-a-model-that-reads-eeg-signals-and-tells-you-what-a-person-was-thinking/",
+      "date": "2026-12-07T18:20:09+00:00",
+      "resume": "LLMs have learned to read text, images, audio and video. A Palo Alto startup now wants them to read something far more ...",
+      "titre_fr": "Sabi, soutenu par Vinod Khosla, lance BrainLLM, un modèle qui lit les signaux EEG et révèle ce qu’une personne pensait"
+    },
+    {
+      "note": 7,
+      "motif": "LLM européen ouvert aux logs, nouveauté notable",
+      "couverture": 1,
+      "titre": "Prelude 9B - Un LLM européen ouvert jusqu'aux logs",
+      "source": "Korben",
+      "lien": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-08T10:16:07+01:00",
+      "resume": "OpenEuroLLM sort Prelude 9B, un modèle en 35 langues publié avec son code, ses logs et presque toutes ses données. Ce qu'il vaut, et pourquoi ce n'est pas encore un chatbot.",
+      "titre_fr": "Prelude 9B – Un LLM européen ouvert jusqu'aux journaux"
+    }
+  ],
+  "articles_notes": 25,
+  "liens_google": 13,
+  "videos": null,
+  "podcasts": null
+}

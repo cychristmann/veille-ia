@@ -1,22 +1,22 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t1.md"
 type: "document"
-community: "Cursor"
+community: "Veille Outils & code 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Veille_Outils__code_2026-11-12
 ---
 
 # Veille Outils & code 2026-11-13
 
 ## Connections
 - [[AWS Emulator]] - `references` [EXTRACTED]
-- [[Amazon Bedrock]] - `references` [EXTRACTED]
+- [[Amazon]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[OpenBot 1.0]] - `references` [EXTRACTED]
 - [[os.neu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12

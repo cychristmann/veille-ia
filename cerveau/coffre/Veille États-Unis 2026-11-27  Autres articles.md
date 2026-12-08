@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Autres articles"
+community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Autres_articles
+  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
 ---
 
 # Veille États-Unis 2026-11-27 : Autres articles
@@ -28,4 +28,4 @@ tags:
 - [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - `references` [EXTRACTED]
 - [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA

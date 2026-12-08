@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Grok"
+community: "MCP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Grok
+  - community/MCP
 ---
 
 # Anthropic Claude Controversy
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Grok
+#graphify/concept #graphify/EXTRACTED #community/MCP

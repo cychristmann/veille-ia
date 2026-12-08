@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t3.md"
 type: "concept"
-community: "Adobe MAX 2026"
+community: "MedGemma 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/MedGemma_2
 ---
 
 # DeepL Aure
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-11  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/concept #graphify/EXTRACTED #community/MedGemma_2

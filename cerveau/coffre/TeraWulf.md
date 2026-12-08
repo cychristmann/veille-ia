@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-13 (T5)"
+community: "Craig Federighi"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-11-13_T5
+  - community/Craig_Federighi
 ---
 
 # TeraWulf
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cipher]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-13_T5
+#graphify/concept #graphify/INFERRED #community/Craig_Federighi

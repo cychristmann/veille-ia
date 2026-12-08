@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "concept"
-community: "Veille France 2026-11-13 : Applications & Outils IA"
+community: "MedGemma 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-13__Applications__Outils_IA
+  - community/MedGemma_2
 ---
 
 # Krea
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-13  Applications & Outils IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-13__Applications__Outils_IA
+#graphify/concept #graphify/EXTRACTED #community/MedGemma_2

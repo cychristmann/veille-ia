@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Shield AI
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Anduril]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Feuilleton Shield AI dévoile le prototype X‑BAT et délègue la navigation à GPT‑6 Astra]] - document - feuilletons/f-0020.md
-- [[Helsing]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Rafael]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Shield AI]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Veille États-Unis 2026-11-12 (Défense)]] - document - veilles/veille-ia-us-2026-11-12-t3.md
+- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
+- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
+- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
+- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
+- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/Shield_AI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-
-## Top bridge nodes
-- [[Shield AI]] - degree 4, connects to 1 community
-- [[Helsing]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - degree 3, connects to 1 community

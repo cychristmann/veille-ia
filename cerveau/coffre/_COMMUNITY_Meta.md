@@ -1,23 +1,22 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Meta
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[ABB]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[ALL Accor]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 - [[Alexandr Wang]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Blackstone]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
 - [[Conductor]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
 - [[HiPerGuard 34,5 kV]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
 - [[Indiana University]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
 - [[Intelleqt]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
 - [[Meta]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Muse]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Muse]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
 - [[Muse AI Agent]] - concept - veilles/veille-ia-us-2026-11-09-t3.md
 - [[Muse AI assistant]] - concept - veilles/veille-ia-us-2026-11-08-t4.md
 - [[Muse Agent]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
@@ -37,27 +36,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_DeepMind_1]]
-- 3 edges to [[_COMMUNITY_Apple_1]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-22  Marché, investissements et actions IA]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-25]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_2]]
+- 3 edges to [[_COMMUNITY_Gemma 4_1]]
+- 2 edges to [[_COMMUNITY_Goldman Sachs]]
+- 2 edges to [[_COMMUNITY_Apple]]
+- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_AWS Quick]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Ogilvy]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Siemens]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Google_2]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
 
 ## Top bridge nodes
-- [[Meta]] - degree 34, connects to 13 communities
-- [[Muse]] - degree 8, connects to 5 communities
-- [[Crux]] - degree 4, connects to 2 communities
-- [[Blackstone]] - degree 3, connects to 1 community
+- [[Meta]] - degree 36, connects to 15 communities
+- [[Muse]] - degree 11, connects to 6 communities

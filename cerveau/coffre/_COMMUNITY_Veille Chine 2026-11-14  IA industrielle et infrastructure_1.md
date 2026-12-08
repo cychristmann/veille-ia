@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - document - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[Veille Chine 2026-11-28  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-28-t2.md
-- [[中国新闻网]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[华尔街见闻]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[证券之星]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[CASRAI]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
+- [[Cellular AI Models]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[China Securities Regulatory Commission]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
+- [[EDPB]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[San Joaquin County]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
+- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - document - veilles/veille-ia-us-2026-11-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +23,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Grok]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - degree 5, connects to 1 community
-- [[IT之家]] - degree 2, connects to 1 community
+- [[CASRAI]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - degree 5, connects to 2 communities

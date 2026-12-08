@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Conférence sur l'IA et la parentalité à Lanta]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Journée dédiée à l'intelligence artificielle à Désertines]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - document - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[Veille Chine 2026-12-08  Politiques, gouvernance et géopolitique IA]] - document - veilles/veille-ia-cn-2026-12-08-t4.md
+- [[中方是否同意协同放缓AI发展步伐？外交部回应]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
+- [[英国央行发布人工智能联盟报告]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t3.md"
 type: "document"
-community: "Agentic AI"
+community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agentic_AI
+  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
 ---
 
 # Veille États-Unis 2026-11-28 : Sécurité et risques
@@ -14,4 +14,4 @@ tags:
 - [[AI encryption breakthroughs]] - `references` [EXTRACTED]
 - [[GT13 Hackers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agentic_AI
+#graphify/document #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA

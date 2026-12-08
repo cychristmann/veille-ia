@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t2.md"
 type: "concept"
-community: "Cryptography"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cryptography
+  - community/ASML
 ---
 
 # DoorDash
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cryptography
+#graphify/concept #graphify/EXTRACTED #community/ASML

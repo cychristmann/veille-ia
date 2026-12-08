@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community

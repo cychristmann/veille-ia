@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
 type: "concept"
-community: "Cryptography"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cryptography
+  - community/ASML
 ---
 
 # Cryptography
@@ -18,4 +18,4 @@ tags:
 - [[National Security Agency (NSA)]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cryptography
+#graphify/concept #graphify/EXTRACTED #community/ASML

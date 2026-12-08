@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t4.md"
 type: "concept"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Veille Outils & code 2026-11-30 (Part 2)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Veille_Outils__code_2026-11-30_Part_2
 ---
 
 # Frostbite
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Architect Labs]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-30_Part_2

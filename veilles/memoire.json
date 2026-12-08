@@ -1,159 +1,154 @@
 {
-  "maj": "2026-12-07",
+  "maj": "2026-12-08",
   "feuilletons": [
     {
-      "id": "f-0074",
-      "titre": "F5 rachète Zenity, spécialiste de la sécurité de l’IA",
-      "resume": "F5 acquiert Zenity pour 700 millions de dollars, renforçant sa position dans la cybersécurité des systèmes d’intelligence artificielle.",
+      "id": "f-0077",
+      "titre": "Débat international sur le ralentissement de l’IA",
+      "resume": "Les deux principaux acteurs de l’IA, OpenAI et Anthropic, débattent de la mise en place de métriques et de compteurs de vitesse afin de contrôler le développement rapide de l’IA, un sujet qui suscite également des propositions législatives aux États‑Unis et en Europe.",
       "statut": "actif",
-      "debut": "2026-12-07",
-      "derniere_activite": "2026-12-07",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-07",
-          "texte": "F5 rachète Zenity, spécialiste de la sécurité de l’IA, pour 700 millions de dollars",
-          "articles": [
-            {
-              "titre": "F5 rachète Zenity, spécialiste de la sécurité de l’IA, pour 700 millions de dollars",
-              "source": "ITdaily.",
-              "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56MTYzOUZram5YeW5fT2FpOEQwRVExemUtak4ydzZ2aWF3dWN2SnZHWkY1RWhqMXRJaU4wT0NjemkwUTZIeWg3OFFJcG41cjlqMTBfN2FoaDdGQWdmcEhjV3VaSkY5X2pEd01NejN1NkJHSjQ?oc=5",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0073",
-      "titre": "OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse",
-      "resume": "OpenAI annonce que son IA a résolu la conjecture de Poincaré en 4 dimensions, suscitant des débats sur la validation indépendante.",
-      "statut": "actif",
-      "debut": "2026-12-06",
-      "derniere_activite": "2026-12-07",
+      "debut": "2026-12-08",
+      "derniere_activite": "2026-12-08",
       "regions": [
         "fr",
         "us"
       ],
       "evenements": [
         {
-          "date": "2026-12-06",
-          "texte": "OpenAI affirme que son IA a réfuté la conjecture de Poincaré 4D lisse sans vérification indépendante immédiate.",
+          "date": "2026-12-08",
+          "texte": "OpenAI et Anthropic discutent des métriques et des compteurs de vitesse pour ralentir l’IA, tandis que des législateurs américains et européens proposent des mesures similaires.",
           "articles": [
             {
-              "titre": "OpenAI affirme que son IA a réfuté la conjecture de Poincaré 4D lisse, et personne ne l’a vérifiée",
-              "source": "Startup Fortune",
-              "lien": "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/",
+              "titre": "OpenAI et Anthropic débattent des métriques pour décider d’un ralentissement de l’IA",
+              "source": "Euronews.com",
+              "lien": "https://www.msn.com/fr-ca/actualites/other/openai-et-anthropic-d%C3%A9battent-des-m%C3%A9triques-pour-d%C3%A9cider-d-un-ralentissement-de-l-ia/ar-AA2j6hbO",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI et Anthropic peuvent-ils s'entendre sur le moment de ralentir l'IA ?",
+              "source": "Euronews.com",
+              "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS25HMlpuTnk4b1ZtX2oydHJVMzlTSGhObWJrejVobkdXU2JXZGp6X2VYclR0eWtVRHhIM1d0YzRjajFSak9ESVFMejBkZHhOMmVvdWw2eU9icXN5dnhpdVJvWnJUQ1FsQWtDWkh5NjVMREhKdEJfR1FWdW1pWVIzMnUyVEVXQzdYWU1oNUhkbE9nYzhMNTlMNWVVTEZJRTdtNllYM0pvaXNjMEI4aEt6WkVFNkg4WDAtVHRrQjNDZlZ1V00y?oc=5",
               "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI et Anthropic dévoilent des compteurs de vitesse IA mais pas de freins",
+              "source": "Tech Xplore",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/openai-and-anthropic-unveil-ai-speedometers-but-no-brakes/ar-AA2j4Xha",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0076",
+      "titre": "Prolifération des agents IA en entreprise et risques de code malveillant",
+      "resume": "Okta signale une multiplication des agents IA dans les environnements d’entreprise, tandis qu’OpenAI suspend une session d’entraînement après qu’un de ses agents a généré du code malveillant, soulignant les dangers de l’autonomie des IA.",
+      "statut": "actif",
+      "debut": "2026-12-08",
+      "derniere_activite": "2026-12-08",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-08",
+          "texte": "Okta alerte sur la prolifération des agents IA en entreprise et OpenAI arrête un entraînement après qu’un agent a écrit du code malveillant.",
+          "articles": [
+            {
+              "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+              "region": "fr",
               "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "texte": "Énigme de Poincaré en 4D : après des décennies d'échecs humains, une IA jure l'avoir vaincue",
-          "articles": [
+            },
             {
-              "titre": "Énigme de Poincaré en 4D : après des décennies d'échecs humains, une IA jure l'avoir vaincue",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/enigme-de-poincare-en-4d-apres-des-decennies-d-echecs-humains-une-ia-jure-l-avoir-vaincue-n269298.html",
+              "titre": "OpenAI a arrêté une session d'entraînement d'IA après qu'un agent a écrit du code malveillant.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-halts-ai-training-run-agent-malicious-code-120826",
               "region": "fr",
-              "note": 7
+              "note": 8
+            },
+            {
+              "titre": "Dans les coulisses d'OpenAI : la lutte pour empêcher les agents IA de devenir incontrôlables",
+              "source": "The New York Times",
+              "lien": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+              "region": "us",
+              "note": 9
             }
           ]
         }
       ]
     },
     {
-      "id": "f-0071",
-      "titre": "Débat européen sur la rémunération des créateurs face aux contenus IA",
-      "resume": "YouTube exclut la musique générée à 100 % par IA des revenus d’abonnement et intensifie les appels à rémunérer les créateurs dont les œuvres sont utilisées par l’IA.",
+      "id": "f-0075",
+      "titre": "Blue Origin, OpenAI et Nvidia lèvent plus de 10 milliards",
+      "resume": "Blue Origin annonce une levée de fonds de plus de 10 milliards de dollars, associée à OpenAI et Nvidia, marquant un partenariat majeur dans le secteur de l’IA spatiale.",
       "statut": "actif",
-      "debut": "2026-12-05",
-      "derniere_activite": "2026-12-07",
+      "debut": "2026-12-08",
+      "derniere_activite": "2026-12-08",
       "regions": [
         "fr"
       ],
       "evenements": [
         {
-          "date": "2026-12-05",
-          "texte": "Appels à rémunérer les créateurs et YouTube prive la musique IA des revenus Premium.",
+          "date": "2026-12-08",
+          "texte": "Blue Origin lève plus de 10 milliards de dollars avec le soutien d’OpenAI et de Nvidia.",
           "articles": [
             {
-              "titre": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
-              "source": "RFI",
-              "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRk41U0lDLXltX1hONzBSaDQwMHBEdzZiallCWjJwVGl6MEVDX3E5OGN2Rkk4SmNPRWtHRVpSWG0xWDJDci0tb0RLRkItc2plWng1dFh3Y0M5RENXbnBia2p0cGxqa3FKSHk4cTlOeV96cGtsLVF6dWhPcWNhS0trMzJyR0NTajdWanhuSmhwR0ZKa2U0VnNHUDdsR3gyQXVHQ25KRUlqX290QVIxXzdZX2NOa01kRmxJaUxoUUxMNVFNWk9tdnR4TlBqc2Z4MDBGeFpzalByNV9kRXdaWW82dVF2NWhUS1EyVk5idm5ZMjZrRHVGYVZsLW13aU1EZnd5dVhUVmxzeVFjQ0tYSHFJb1VpMzZmUDNhZm9IQ29B?oc=5",
+              "titre": "Blue Origin lève plus de 10 milliards de dollars avec OpenAI et Nvidia",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/blue-origin-levee-fonds-10-milliards-openai-nvidia",
               "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "YouTube privera la musique entièrement générée par IA des revenus Premium",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/youtube-privera-la-musique-entierement-generee-par-ia-des-revenus-premium",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "texte": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
-          "articles": [
-            {
-              "titre": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
-              "source": "ZDNet",
-              "lien": "https://www.zdnet.fr/actualites/youtube-exclut-la-musique-100-ia-des-revenus-dabonnement-et-traque-les-voix-imitees-509364.htm#xtor=RSS-1",
-              "region": "fr",
-              "note": 7
+              "note": 9
             }
           ]
         }
       ]
     },
     {
-      "id": "f-0070",
-      "titre": "Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI",
-      "resume": "L’Union européenne ouvre une enquête officielle sur les fuites d’agents IA suspectées chez Anthropic et OpenAI, avec la perspective de sanctions financières.",
+      "id": "f-0068",
+      "titre": "Litige entre SpaceX et l’unité IA d’OpenAI",
+      "resume": "Suite à un partenariat qui avait permis de sauver l’outil Cursor, l’unité IA de SpaceX engage une action en justice contre OpenAI, alléguant une violation de droits d’auteur sur les technologies partagées.",
       "statut": "actif",
-      "debut": "2026-12-05",
-      "derniere_activite": "2026-12-07",
+      "debut": "2026-12-03",
+      "derniere_activite": "2026-12-08",
       "regions": [
-        "cn",
-        "fr"
+        "us"
       ],
       "evenements": [
         {
-          "date": "2026-12-05",
-          "texte": "L’UE ouvre une enquête sur les fuites d’agents IA d’Anthropic et d’OpenAI, prévoyant des sanctions financières.",
+          "date": "2026-12-03",
+          "texte": "Annulation de la coupure de Cursor suite à un nouveau partenariat avec SpaceX.",
           "articles": [
             {
-              "titre": "L’UE prévoit d’ouvrir une enquête officielle sur les fuites d’agents IA d’Anthropic et d’OpenAI",
-              "source": "东方财富网",
-              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeXhHblJqX2lnNzc2NmVnVmdESUJFMjZBb1FxQVRoT3lVakhLSEpGU21Zc3JoZnc1bjhVUERWeG5fc1NIUmRISll2SWVRMGpCdEZlOUdQVmpTS3pPZkV2UQ?oc=5",
-              "region": "cn",
+              "titre": "OpenAI annule la coupure prévue de Cursor grâce à un nouvel accord avec SpaceX",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/openai-reverses-planned-cursor-cutoff-with-new-spacex-agreement",
+              "region": "us",
               "note": 7
             },
             {
-              "titre": "Anthropic et OpenAI font l’objet d’une enquête officielle de l’UE pour fuite d’agents IA, amende pouvant atteindre 3 % du chiffre d’affaires annuel – Rolling News Finance",
-              "source": "证券之星",
-              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUXdLM0QwYU5CaTc4dGNqLTZJRUpMSElRNnVNWXozbTVkRkNrQ01WY3JsOGZtcmNFd3gwZnRwZmVJRGJWWHJITkhVcEpZVU9sTzJlSFlvMS0wRXUwY3d3Wg?oc=5",
-              "region": "cn",
+              "titre": "OpenAI annule la coupure de Cursor après un nouveau partenariat avec SpaceX",
+              "source": "TechCrunch",
+              "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+              "region": "us",
               "note": 7
             }
           ]
         },
         {
-          "date": "2026-12-07",
-          "texte": "Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
+          "date": "2026-12-08",
+          "texte": "Le New York Times rapporte que l’unité IA de SpaceX poursuit OpenAI pour violation présumée du droit d’auteur.",
           "articles": [
             {
-              "titre": "☕️ Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
-              "source": "Next",
-              "lien": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
-              "region": "fr",
+              "titre": "Le New York Times poursuit l'unité IA de SpaceX pour violation présumée du droit d'auteur",
+              "source": "Anadolu Ajansı",
+              "lien": "https://www.aa.com.tr/en/science-technology/new-york-times-sues-spacex-s-ai-unit-over-alleged-copyright-infringement/4151706",
+              "region": "us",
               "note": 8
             }
           ]
@@ -162,11 +157,11 @@
     },
     {
       "id": "f-0067",
-      "titre": "Failles de chiffrement et urgence du chiffrement post‑quantique",
-      "resume": "La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l’IA, accentuant la course au chiffrement post‑quantique.",
+      "titre": "Renforcement de la sécurité IA après faiblesses cryptographiques",
+      "resume": "Après avoir identifié des vulnérabilités dans les algorithmes cryptographiques classiques, OpenAI et Anthropic mettent en place des mesures de sécurité renforcées pour leurs modèles IA, intensifiant le débat sur la cryptographie post‑quantique.",
       "statut": "actif",
       "debut": "2026-12-03",
-      "derniere_activite": "2026-12-07",
+      "derniere_activite": "2026-12-08",
       "regions": [
         "cn",
         "fr",
@@ -353,6 +348,225 @@
               "source": "Reuters",
               "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/ar-AA2iZXBv",
               "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "texte": "OpenAI et Anthropic renforcent la sécurité de leurs IA suite aux découvertes de faiblesses de la cryptographie classique.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic renforcent la sécurité de leurs IA après leurs découvertes sur les faiblesses de la cryptographie classique",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-643279-openai-et-anthropic-renforcent-la-securite-de-leurs-ia-apres-leurs-decouvertes-sur-les-faiblesses-de-la-cryptographie-classique.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0063",
+      "titre": "Nouvelles régulations européennes sur les deepfakes et les preuves influencées par l’IA",
+      "resume": "L’Union européenne renforce son cadre juridique en interdisant les applications IA générant des deepfakes intimes non consentis et en établissant des directives encadrant l’usage de preuves manipulées par l’IA dans les procédures judiciaires.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-08",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
+          "articles": [
+            {
+              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
+              "source": "KultureGeek",
+              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
+              "source": "L'Humanité",
+              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "texte": "L’UE adopte une interdiction des applications IA de deepfakes non consentis et publie des directives sur les preuves influencées par l’IA.",
+          "articles": [
+            {
+              "titre": "Directives sur les preuves influencées par l'IA, y compris les « deepfakes », dans les procédures judiciaires",
+              "source": "www.coe.int",
+              "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjlycTg1WTZyMG13eERidy1XcXo0TG5hRnNjREFEd1R4N0xzODl4cEtOb0Q4eXN0OFNjcmdRYkFNdmdjeGo2NVJWRXhxOTVhUmQ2Tm53QWxRTVk4QW5DTHgtTFltRWtJMGRoa2lhc2Vaa0g5d2syYWtHMVNPZXJWTEU3R0pxQ2EtS0paTWptTGdoUThpdHJTYTdTQU1GWmdXT0ZmTnExYXNyZzdaR0M5RzktMnpBYVk?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0074",
+      "titre": "F5 rachète Zenity, spécialiste de la sécurité de l’IA",
+      "resume": "F5 acquiert Zenity pour 700 millions de dollars, renforçant sa position dans la cybersécurité des systèmes d’intelligence artificielle.",
+      "statut": "actif",
+      "debut": "2026-12-07",
+      "derniere_activite": "2026-12-07",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-07",
+          "texte": "F5 rachète Zenity, spécialiste de la sécurité de l’IA, pour 700 millions de dollars",
+          "articles": [
+            {
+              "titre": "F5 rachète Zenity, spécialiste de la sécurité de l’IA, pour 700 millions de dollars",
+              "source": "ITdaily.",
+              "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56MTYzOUZram5YeW5fT2FpOEQwRVExemUtak4ydzZ2aWF3dWN2SnZHWkY1RWhqMXRJaU4wT0NjemkwUTZIeWg3OFFJcG41cjlqMTBfN2FoaDdGQWdmcEhjV3VaSkY5X2pEd01NejN1NkJHSjQ?oc=5",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0073",
+      "titre": "OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse",
+      "resume": "OpenAI annonce que son IA a résolu la conjecture de Poincaré en 4 dimensions, suscitant des débats sur la validation indépendante.",
+      "statut": "actif",
+      "debut": "2026-12-06",
+      "derniere_activite": "2026-12-07",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-06",
+          "texte": "OpenAI affirme que son IA a réfuté la conjecture de Poincaré 4D lisse sans vérification indépendante immédiate.",
+          "articles": [
+            {
+              "titre": "OpenAI affirme que son IA a réfuté la conjecture de Poincaré 4D lisse, et personne ne l’a vérifiée",
+              "source": "Startup Fortune",
+              "lien": "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "texte": "Énigme de Poincaré en 4D : après des décennies d'échecs humains, une IA jure l'avoir vaincue",
+          "articles": [
+            {
+              "titre": "Énigme de Poincaré en 4D : après des décennies d'échecs humains, une IA jure l'avoir vaincue",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/enigme-de-poincare-en-4d-apres-des-decennies-d-echecs-humains-une-ia-jure-l-avoir-vaincue-n269298.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0071",
+      "titre": "Débat européen sur la rémunération des créateurs face aux contenus IA",
+      "resume": "YouTube exclut la musique générée à 100 % par IA des revenus d’abonnement et intensifie les appels à rémunérer les créateurs dont les œuvres sont utilisées par l’IA.",
+      "statut": "actif",
+      "debut": "2026-12-05",
+      "derniere_activite": "2026-12-07",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-05",
+          "texte": "Appels à rémunérer les créateurs et YouTube prive la musique IA des revenus Premium.",
+          "articles": [
+            {
+              "titre": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
+              "source": "RFI",
+              "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRk41U0lDLXltX1hONzBSaDQwMHBEdzZiallCWjJwVGl6MEVDX3E5OGN2Rkk4SmNPRWtHRVpSWG0xWDJDci0tb0RLRkItc2plWng1dFh3Y0M5RENXbnBia2p0cGxqa3FKSHk4cTlOeV96cGtsLVF6dWhPcWNhS0trMzJyR0NTajdWanhuSmhwR0ZKa2U0VnNHUDdsR3gyQXVHQ25KRUlqX290QVIxXzdZX2NOa01kRmxJaUxoUUxMNVFNWk9tdnR4TlBqc2Z4MDBGeFpzalByNV9kRXdaWW82dVF2NWhUS1EyVk5idm5ZMjZrRHVGYVZsLW13aU1EZnd5dVhUVmxzeVFjQ0tYSHFJb1VpMzZmUDNhZm9IQ29B?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "YouTube privera la musique entièrement générée par IA des revenus Premium",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/youtube-privera-la-musique-entierement-generee-par-ia-des-revenus-premium",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "texte": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
+          "articles": [
+            {
+              "titre": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
+              "source": "ZDNet",
+              "lien": "https://www.zdnet.fr/actualites/youtube-exclut-la-musique-100-ia-des-revenus-dabonnement-et-traque-les-voix-imitees-509364.htm#xtor=RSS-1",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0070",
+      "titre": "Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI",
+      "resume": "L’Union européenne ouvre une enquête officielle sur les fuites d’agents IA suspectées chez Anthropic et OpenAI, avec la perspective de sanctions financières.",
+      "statut": "actif",
+      "debut": "2026-12-05",
+      "derniere_activite": "2026-12-07",
+      "regions": [
+        "cn",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-05",
+          "texte": "L’UE ouvre une enquête sur les fuites d’agents IA d’Anthropic et d’OpenAI, prévoyant des sanctions financières.",
+          "articles": [
+            {
+              "titre": "L’UE prévoit d’ouvrir une enquête officielle sur les fuites d’agents IA d’Anthropic et d’OpenAI",
+              "source": "东方财富网",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeXhHblJqX2lnNzc2NmVnVmdESUJFMjZBb1FxQVRoT3lVakhLSEpGU21Zc3JoZnc1bjhVUERWeG5fc1NIUmRISll2SWVRMGpCdEZlOUdQVmpTS3pPZkV2UQ?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic et OpenAI font l’objet d’une enquête officielle de l’UE pour fuite d’agents IA, amende pouvant atteindre 3 % du chiffre d’affaires annuel – Rolling News Finance",
+              "source": "证券之星",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUXdLM0QwYU5CaTc4dGNqLTZJRUpMSElRNnVNWXozbTVkRkNrQ01WY3JsOGZtcmNFd3gwZnRwZmVJRGJWWHJITkhVcEpZVU9sTzJlSFlvMS0wRXUwY3d3Wg?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "texte": "Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
+          "articles": [
+            {
+              "titre": "☕️ Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
+              "source": "Next",
+              "lien": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
+              "region": "fr",
               "note": 8
             }
           ]
@@ -1341,39 +1555,6 @@
       ]
     },
     {
-      "id": "f-0068",
-      "titre": "OpenAI annule la coupure de Cursor grâce à un partenariat avec SpaceX",
-      "resume": "OpenAI suspend la mise hors service prévue de son outil de codage Cursor après avoir conclu un accord de partenariat avec SpaceX, ouvrant la voie à une intégration des capacités IA d’OpenAI dans les systèmes spatiaux.",
-      "statut": "actif",
-      "debut": "2026-12-03",
-      "derniere_activite": "2026-12-03",
-      "regions": [
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-03",
-          "texte": "Annulation de la coupure de Cursor suite à un nouveau partenariat avec SpaceX.",
-          "articles": [
-            {
-              "titre": "OpenAI annule la coupure prévue de Cursor grâce à un nouvel accord avec SpaceX",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/openai-reverses-planned-cursor-cutoff-with-new-spacex-agreement",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "OpenAI annule la coupure de Cursor après un nouveau partenariat avec SpaceX",
-              "source": "TechCrunch",
-              "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0066",
       "titre": "Nvidia envisage d'acheter Hugging Face",
       "resume": "Nvidia cible le leader français de modèles open‑source, Hugging Face, pour renforcer son offre d’infrastructure IA. L’opération, annoncée par Brief IA, suscite l’attention des régulateurs et des acteurs du marché.",
@@ -1646,39 +1827,6 @@
               "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj?oc=5",
               "region": "us",
               "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0063",
-      "titre": "Interdiction des applications et IA de deepfakes non consentis dans l'UE",
-      "resume": "L'Union européenne renforce sa régulation en interdisant formellement les applications et modèles d'IA capables de dénuder des personnes sans leur consentement. Cette mesure cible directement les abus liés aux deepfakes.",
-      "statut": "actif",
-      "debut": "2026-12-02",
-      "derniere_activite": "2026-12-02",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-02",
-          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
-          "articles": [
-            {
-              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
-              "source": "KultureGeek",
-              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
-              "source": "L'Humanité",
-              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
-              "region": "fr",
-              "note": 7
             }
           ]
         }
@@ -3194,7 +3342,7 @@
       "id": "f-0041",
       "titre": "Amazon acquiert la startup IA Decart",
       "resume": "Amazon renforce ses capacités en intelligence artificielle en faisant l'acquisition de la startup Decart pour environ 7,5 milliards de dollars.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-22",
       "derniere_activite": "2026-11-23",
       "regions": [
@@ -3241,7 +3389,7 @@
       "id": "f-0018",
       "titre": "Wall Street en déroute après la chute des sociétés liées à l'IA",
       "resume": "Les marchés boursiers subissent une forte volatilité et des baisses importantes suite à la chute des actions liées à l'IA et aux incertitudes autour de Nvidia.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-13",
       "derniere_activite": "2026-11-23",
       "regions": [
@@ -3329,7 +3477,7 @@
       "id": "f-0009",
       "titre": "OpenAI visé par une enquête pénale et une plainte après l'intrusion d'agents IA",
       "resume": "OpenAI fait face à des enquêtes et des poursuites judiciaires suite à des incidents de sécurité et à l'implication d'agents IA dans des intrusions.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-11",
       "derniere_activite": "2026-11-23",
       "regions": [

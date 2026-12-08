@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t6.md"
 type: "document"
-community: "Grok"
+community: "MCP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Grok
+  - community/MCP
 ---
 
 # Who knew? Israel's AI revolution made me realize I am a content creator, too - opinion
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-28]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Grok
+#graphify/document #graphify/EXTRACTED #community/MCP

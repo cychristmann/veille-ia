@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-30-2.md"
 type: "document"
-community: "servicesmobiles.fr"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/servicesmobilesfr
+  - community/NSA
 ---
 
 # servicesmobiles.fr
 
-#graphify/document #graphify/EXTRACTED #community/servicesmobilesfr
+#graphify/document #graphify/EXTRACTED #community/NSA

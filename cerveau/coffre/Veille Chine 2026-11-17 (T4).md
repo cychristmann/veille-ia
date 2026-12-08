@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "document"
-community: "LongCat-2.5"
+community: "Tencent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LongCat-25
+  - community/Tencent
 ---
 
 # Veille Chine 2026-11-17 (T4)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei Mate 90]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LongCat-25
+#graphify/document #graphify/EXTRACTED #community/Tencent

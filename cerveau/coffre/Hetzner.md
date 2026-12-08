@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "36Kr"
+community: "Hermes Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/36Kr
+  - community/Hermes_Agent
 ---
 
 # Hetzner
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hetzner Inference API]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/36Kr
+#graphify/concept #graphify/EXTRACTED #community/Hermes_Agent

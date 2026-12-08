@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Veille Chine 2026-11-27 : Finance, services et transformation digitale
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Datasette]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
-- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
-- [[Datasette Apps]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
-- [[GLM-5.4]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
-- [[LLM]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
-- [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
-- [[datasette-maplibre]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[termix_ai]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[ANSSI]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Inria]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[lemagit.fr]] - concept - dossiers/2026-11-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_MCP]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français_1]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_António Guterres]]
 
 ## Top bridge nodes
-- [[Datasette]] - degree 11, connects to 7 communities
-- [[Datasette Agent]] - degree 3, connects to 1 community
-- [[datasette-maplibre]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community
+- [[ANSSI]] - degree 3, connects to 1 community

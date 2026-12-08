@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0068.md"
+source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
 type: "concept"
 community: "Cursor"
 tags:
@@ -11,20 +11,23 @@ tags:
 # Cursor
 
 ## Connections
-- [[Feuilleton  OpenAI annule la coupure de Cursor grâce à un partenariat avec SpaceX]] - `references` [EXTRACTED]
 - [[FileMaker]] - `references` [EXTRACTED]
 - [[Fireworks]] - `references` [EXTRACTED]
 - [[Fireworks AI]] - `references` [EXTRACTED]
+- [[GitHub]] - `references` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]
 - [[Grok Build]] - `conceptually_related_to` [EXTRACTED]
 - [[Grok Build]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
+- [[Jira]] - `references` [EXTRACTED]
 - [[Kimi K2.5]] - `references` [EXTRACTED]
+- [[Linear]] - `references` [EXTRACTED]
 - [[Malicious Claude Code Extension]] - `references` [EXTRACTED]
+- [[Microsoft Teams]] - `references` [EXTRACTED]
 - [[Moonshot AI]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
-- [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Slack]] - `references` [EXTRACTED]
 - [[SpaceX]] - `conceptually_related_to` [INFERRED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13]] - `references` [EXTRACTED]

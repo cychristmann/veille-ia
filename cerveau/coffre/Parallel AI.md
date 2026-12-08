@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t5.md"
 type: "concept"
-community: "WAIC 2026"
+community: "Parallel AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WAIC_2026
+  - community/Parallel_AI
 ---
 
 # Parallel AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/WAIC_2026
+#graphify/concept #graphify/EXTRACTED #community/Parallel_AI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-11-21"
+community: "Veille France 2026-11-30 : Usages sociétaux et éthiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
 ---
 
 # Veille Outils & code 2026-11-22 (t5)
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `cites` [EXTRACTED]
 - [[Formal Verification]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques

@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Technical Marking
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - document - dossiers/2026-12-01-1.md
-- [[Article 50]] - concept - dossiers/2026-11-17-1.md
-- [[JDN]] - concept - dossiers/2026-11-17-1.md
-- [[Midjourney]] - concept - dossiers/2026-12-04-2.md
-- [[Technical Marking]] - concept - dossiers/2026-12-04-2.md
+- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
+- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - document - feuilletons/f-0036.md
+- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Mathlib]] - concept - feuilletons/f-0036.md
+- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
+- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
+- 1 edge to [[_COMMUNITY_HM Treasury_1]]
+- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
 
 ## Top bridge nodes
-- [[Technical Marking]] - degree 6, connects to 4 communities
-- [[Article 50]] - degree 5, connects to 1 community
+- [[Hypothèse de Riemann]] - degree 11, connects to 5 communities
+- [[Isabelle Gallagher]] - degree 2, connects to 1 community
+- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - degree 2, connects to 1 community

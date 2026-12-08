@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0042.md"
 type: "document"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Veille France 2026-11-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Veille_France_2026-11-15
 ---
 
 # Feuilleton: Snowflake lance des agents IA autonomes pour les entreprises
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Snowflake]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-15

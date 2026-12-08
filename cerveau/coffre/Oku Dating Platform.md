@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t6.md"
 type: "concept"
-community: "DATAW.AI"
+community: "Arvica Cloud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DATAWAI
+  - community/Arvica_Cloud
 ---
 
 # Oku Dating Platform
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-16  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DATAWAI
+#graphify/concept #graphify/EXTRACTED #community/Arvica_Cloud

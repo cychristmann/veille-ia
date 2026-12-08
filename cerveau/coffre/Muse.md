@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
+source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
 community: "Meta"
 tags:
@@ -11,6 +11,8 @@ tags:
 # Muse
 
 ## Connections
+- [[ALL Accor]] - `references` [EXTRACTED]
+- [[Meta]] - `conceptually_related_to` [EXTRACTED]
 - [[Meta]] - `conceptually_related_to` [INFERRED]
 - [[Meta]] - `references` [EXTRACTED]
 - [[Signal]] - `references` [EXTRACTED]
@@ -18,6 +20,7 @@ tags:
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-08  Agents IA & Applications]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24 (T4)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Meta

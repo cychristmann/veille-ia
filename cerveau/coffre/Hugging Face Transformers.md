@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Veille France 2026-11-24"
+community: "Hugging Face Transformers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/Hugging_Face_Transformers
 ---
 
 # Hugging Face Transformers
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/code #graphify/EXTRACTED #community/Hugging_Face_Transformers

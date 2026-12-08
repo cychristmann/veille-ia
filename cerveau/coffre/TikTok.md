@@ -1,17 +1,18 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-20-t4.md"
-type: "concept"
-community: "Veille France 2026-11-20 : Applications sociétales et culturelles de l’IA"
+source_file: "dossiers/2026-12-08-3.md"
+type: "code"
+community: "Cursor"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20__Applications_sociétales_et_culturelles_de_lIA
+  - community/Cursor
 ---
 
 # TikTok
 
 ## Connections
+- [[DPC Ireland]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__Applications_sociétales_et_culturelles_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Cursor

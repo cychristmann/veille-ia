@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
+source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "concept"
 community: "Veille France 2026-12-07"
 tags:

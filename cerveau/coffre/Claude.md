@@ -13,11 +13,13 @@ tags:
 ## Connections
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
 - [[AWS]] - `references` [EXTRACTED]
+- [[AWS Greenlight]] - `references` [EXTRACTED]
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
 - [[Andrej Karpathy]] - `calls` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
+- [[Anthropic]] - `references` [INFERRED]
 - [[Apple Watch]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Opus 4.8]] - `references` [EXTRACTED]
@@ -58,6 +60,7 @@ tags:
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-28  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - `references` [EXTRACTED]
 - [[Why Is Claude So Slow 6 Causes and the Settings That Fix Them]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Claude

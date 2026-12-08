@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-11-18]] - document - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Veille Chine 2026-11-24  Autres articles]] - document - veilles/veille-ia-cn-2026-11-24-t6.md
 
 ## Live Query (requires Dataview plugin)
 

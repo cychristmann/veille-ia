@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-08",
+ "mode": "ia",
+ "bilan": "La veille a atteint les objectifs de quantité d'articles pour toutes les sections. Les pourcentages de liens directs restent corrects en France, États‑Unis et Outils & code, mais restent très faibles pour la Chine. Une source importante (news.lavx.hu) est toujours en panne, ce qui pénalise la section Outils & code. Le quota Groq est encore largement disponible, offrant de la marge pour améliorer les sections déficientes.",
+ "a_surveiller": [
+  "Le taux de liens directs très bas pour la section Chine (14 %).",
+  "La source news.lavx.hu reste en panne, réduisant le nombre d'articles disponibles.",
+  "Le quota Groq n'est pas pleinement exploité (67 % utilisé)."
+ ],
+ "lecon": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille.",
+ "actions": [
+  {
+   "date": "2026-12-08",
+   "action": "reprendre",
+   "section": "dev",
+   "source": "KDnuggets",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 16 articles sur l'IA sur 60",
+   "raison": "KDnuggets fournit régulièrement des articles pertinents (16 sur 60) et renforce la diversité des sources Outils & code.",
+   "resultat": "",
+   "libelle": "Reprise de KDnuggets (Outils & code)"
+  },
+  {
+   "date": "2026-12-08",
+   "action": "annuler_reglage",
+   "section": "cn",
+   "source": "places réservées aux médias suivis 0.4 → 0.6",
+   "motif": "score 70.2/100 sur 5 nuits, contre 71.2 avant (-1.0 ; gain exigé : +2.0)",
+   "raison": "Le réglage augmenté a fait baisser le score de la Chine ; l'annuler permet de revenir au paramètre plus performant.",
+   "resultat": "retour au réglage d'avant",
+   "libelle": "Expérience sans effet Chine : places réservées aux médias suivis 0.4 → 0.6, retour arrière"
+  },
+  {
+   "date": "2026-12-08",
+   "action": "pause",
+   "section": "fr",
+   "source": "Mac4Ever",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Mac4Ever ne fournit aucun article pertinent depuis 7 nuits, il faut donc le mettre en pause.",
+   "resultat": "",
+   "libelle": "Mise en pause de Mac4Ever (France)"
+  },
+  {
+   "date": "2026-12-08",
+   "action": "pause",
+   "section": "fr",
+   "source": "Le Revenu",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Le Revenu est hors sujet depuis longtemps et n'apporte aucun contenu utile.",
+   "resultat": "",
+   "libelle": "Mise en pause de Le Revenu (France)"
+  },
+  {
+   "date": "2026-12-08",
+   "action": "ouvrir_section",
+   "section": "sujet",
+   "source": "LLM",
+   "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
+   "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle.",
+   "resultat": "rubrique ouverte : 25 articles dès cette nuit",
+   "libelle": "Nouvelle rubrique « LLM »"
+  }
+ ],
+ "refusees": [
+  {
+   "type": "reprendre",
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 2 articles sur l'IA sur 20",
+   "libelle": "Reprise de 24/7 Wall St. (États-Unis)",
+   "raison": "24/7 Wall St. ne produit que 2 articles sur 20, ce qui ne justifie pas sa reprise."
+  }
+ ],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-08 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-04"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-08 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2026-12-08 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-08"
+  },
+  {
+   "section": "fr",
+   "source": "Blog du Modérateur",
+   "depuis": "2026-12-02",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "fr",
+   "source": "01net",
+   "depuis": "2026-12-03",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "fr",
+   "source": "Mac4Ever",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "fr",
+   "source": "Le Revenu",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "us",
+   "source": "PPC Land",
+   "depuis": "2026-12-04",
+   "raison": "24 articles IA sur 79 (≈30 %) avec un focus clair sur l'IA appliquée au marketing/tech, source fiable."
+  },
+  {
+   "section": "fr",
+   "source": "NeoTeo",
+   "depuis": "2026-12-04",
+   "raison": "12 articles IA sur 50 (24 %) avec des titres clairement centrés IA, média francophone sérieux et spécialisé."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-11-17",
+   "texte": "Tester régulièrement de nouveaux médias aide à maintenir un haut pourcentage de liens directs et à diversifier les sources."
+  },
+  {
+   "date": "2026-11-20",
+   "texte": "Pour les sections où les liens directs sont très faibles, réduire la dépendance à Google Actualités et chercher davantage de sources directes améliore la qualité des références."
+  },
+  {
+   "date": "2026-11-21",
+   "texte": "Pour les sections où les liens directs sont très faibles, comme la Chine, il faut diversifier rapidement les sources et réduire la dépendance aux agrégateurs afin d'augmenter la proportion de liens directs."
+  },
+  {
+   "date": "2026-11-22",
+   "texte": "Diversifier rapidement les sources chinoises et remplacer les médias en panne permet d'augmenter le taux de liens directs, ce qui améliore la qualité globale de la veille."
+  },
+  {
+   "date": "2026-11-26",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans une section où les liens directs sont faibles peut améliorer la diversité des sources et le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-11-29",
+   "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
+  },
+  {
+   "date": "2026-12-01",
+   "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
+  },
+  {
+   "date": "2026-12-03",
+   "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
+  },
+  {
+   "date": "2026-12-04",
+   "texte": "Augmenter rapidement le nombre de nouveaux médias découverts dans une section où les liens directs sont très faibles améliore le taux de références directes dès les premières nuits."
+  },
+  {
+   "date": "2026-12-08",
+   "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Agents IA : au plus 12 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.6,
+    "echeance": "2026-12-11",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Agents IA au plus 12 articles (Outils & code) : les derniers jours montrent une chute après un pic, je prévois que le volume restera bas."
+   },
+   {
+    "enonce": "Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.63,
+    "echeance": "2026-12-11",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Chine au moins 12 articles (toutes sections) : un grand sommet technologique chinois prévu la semaine prochaine devrait relancer la couverture."
+   },
+   {
+    "enonce": "ChatGPT : au moins 10 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.57,
+    "echeance": "2026-12-11",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "ChatGPT au moins 10 articles (toutes sections) : la sortie imminente d'une mise à jour majeure de ChatGPT crée un regain d'intérêt médiatique."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "Google : au plus 10 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-08",
+    "statut": "gagne",
+    "observe": 3,
+    "raisonnement": "Google « au plus 10 articles (Outils & code) » : les dernières semaines montrent une baisse après le pic de lancement de Gemini, ce qui rend le plafond plausible."
+   },
+   {
+    "enonce": "Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.62,
+    "echeance": "2026-12-08",
+    "statut": "gagne",
+    "observe": 14,
+    "raisonnement": "Chine « au moins 12 articles (toutes sections) » : les tensions géopolitiques et le nouveau plan IA du gouvernement chinois assurent un regain d'articles dans les trois prochains jours."
+   },
+   {
+    "enonce": "Amazon : au moins 10 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.58,
+    "echeance": "2026-12-08",
+    "statut": "gagne",
+    "observe": 11,
+    "raisonnement": "Amazon « au moins 10 articles (toutes sections) » : l'annonce imminente d'une mise à jour majeure d'AWS et la promotion de nouveaux services génèrent un pic attendu."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 60,
+   "gagnes": 31,
+   "reussite": 52,
+   "correction": 0.3,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.249,
+    "historique": 0.222,
+    "melange": 0.221
+   },
+   "reussite_au_moins": "13/38",
+   "reussite_au_plus": "18/22",
+   "confiance_moyenne": 67,
+   "brier": 0.263,
+   "paliers": {
+    "50-64 %": {
+     "paris": 19,
+     "reussite": 37
+    },
+    "65-79 %": {
+     "paris": 41,
+     "reussite": 59
+    }
+   }
+  }
+ },
+ "section_ephemere": {
+  "entite": "LLM",
+  "termes": [
+   "LLM"
+  ],
+  "depuis": "2026-12-08",
+  "pic": 12,
+  "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
+  "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle."
+ },
+ "experiences": [
+  {
+   "section": "us",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-05",
+   "base": 81.9,
+   "hypothese": "Augmenter les candidats soumis à l'IA (× 50) aux États‑Unis devrait fournir plus de sources directes et relever le taux de liens directs."
+  },
+  {
+   "section": "fr",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-06",
+   "base": 78.3,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en France devrait améliorer la diversité des sources et le taux de liens directs."
+  },
+  {
+   "section": "dev",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-07",
+   "base": 77.9,
+   "hypothese": "Expérimenter une hausse du facteur de candidats soumis à l'IA (×1.5 → ×1.8) dans Outils & code exploite le quota Groq disponible et devrait améliorer le score global, notamment les liens directs."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 66,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 64,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 14,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 72,
+    "pannes": [
+     "news.lavx.hu"
+    ]
+   }
+  },
+  "quota_groq": 67,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille Outils & code : 50 articles, 14 sans lien direct · 1 source(s) en panne : news.lavx.hu"
+   ]
+  }
+ }
+}

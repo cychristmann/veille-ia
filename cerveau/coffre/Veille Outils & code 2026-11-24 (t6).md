@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "document"
-community: "何小鹏"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/SAP
 ---
 
 # Veille Outils & code 2026-11-24 (t6)
@@ -16,4 +16,4 @@ tags:
 - [[STEWARD]] - `references` [EXTRACTED]
 - [[Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/何小鹏
+#graphify/document #graphify/EXTRACTED #community/SAP

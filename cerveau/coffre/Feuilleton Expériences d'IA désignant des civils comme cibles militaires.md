@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "document"
-community: "Department of Energy (DOE)"
+community: "Arvica Cloud"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Department_of_Energy_DOE
+  - community/Arvica_Cloud
 ---
 
 # Feuilleton: Expériences d'IA désignant des civils comme cibles militaires
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Department_of_Energy_DOE
+#graphify/document #graphify/EXTRACTED #community/Arvica_Cloud

@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # MiniMax
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,13 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique_1]]
 
 ## Top bridge nodes
-- [[MiniMax]] - degree 9, connects to 7 communities
+- [[IA dans le recrutement]] - degree 2, connects to 1 community

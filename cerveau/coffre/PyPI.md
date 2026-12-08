@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "concept"
-community: "AI Market Volatility"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Market_Volatility
+  - community/Cursor
 ---
 
 # PyPI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility
+#graphify/concept #graphify/EXTRACTED #community/Cursor

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
-type: "concept"
-community: "Veille Outils & code 2026-11-15"
+source_file: "feuilletons/f-0053.md"
+type: "document"
+community: "GPT-6 Astra"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/GPT-6_Astra
 ---
 
 # Martin Cid Magazine
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

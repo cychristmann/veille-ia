@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
-community: "DeepMind"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Mistral_AI
 ---
 
 # DeepMind
@@ -31,4 +31,4 @@ tags:
 - [[Veille États-Unis 2026-11-25 (T3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

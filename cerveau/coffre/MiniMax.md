@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
-community: "MiniMax"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/FBI
 ---
 
 # MiniMax
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Yan Junjie]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MiniMax
+#graphify/concept #graphify/EXTRACTED #community/FBI
