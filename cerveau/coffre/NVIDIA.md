@@ -115,6 +115,7 @@ tags:
 - [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-09  Infrastructure et industrie]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Environnement et empreinte carbone de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Autres articles]] - `references` [EXTRACTED]
@@ -142,6 +143,7 @@ tags:
 - [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-08  Industrie & Infrastructure]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09 (Sécurité)]] - `references` [EXTRACTED]
@@ -171,6 +173,7 @@ tags:
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - `references` [EXTRACTED]
+- [[Zscaler]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/NVIDIA

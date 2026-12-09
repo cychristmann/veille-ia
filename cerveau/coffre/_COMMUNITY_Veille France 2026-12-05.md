@@ -27,19 +27,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Claude Code]]
 - 2 edges to [[_COMMUNITY_Microsoft]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_Technical Marking]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Copilot_3]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_YouTube]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-05]] - degree 19, connects to 10 communities
+- [[Veille France 2026-12-05]] - degree 19, connects to 9 communities
 - [[SkatterBencher]] - degree 4, connects to 2 communities
 - [[daa International]] - degree 3, connects to 1 community

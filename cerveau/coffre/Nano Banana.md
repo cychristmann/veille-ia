@@ -1,16 +1,22 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
-type: "code"
-community: "Devin"
+source_file: "veilles/veille-ia-dev-2026-12-09-t1.md"
+type: "concept"
+community: "Nano Banana"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Nano_Banana
 ---
 
 # Nano Banana
 
 ## Connections
+- [[AI Gateway]] - `conceptually_related_to` [EXTRACTED]
+- [[Adobe Firefly]] - `conceptually_related_to` [EXTRACTED]
 - [[Code-driven AI illustrations beat image models for editable design work]] - `references` [EXTRACTED]
+- [[Figma Weave]] - `conceptually_related_to` [EXTRACTED]
+- [[Gemini API]] - `conceptually_related_to` [EXTRACTED]
+- [[Gemini Notebook]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Devin
+#graphify/concept #graphify/EXTRACTED #community/Nano_Banana

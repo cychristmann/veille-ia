@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t5.md"
 type: "document"
-community: "Gemini 4 Live"
+community: "Amazon Bedrock AgentCore"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Live
+  - community/Amazon_Bedrock_AgentCore
 ---
 
 # Veille Outils & code 2026-12-03 : Nouveaux outils et applications multimodales
@@ -16,4 +16,4 @@ tags:
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini Live API]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Live
+#graphify/document #graphify/EXTRACTED #community/Amazon_Bedrock_AgentCore

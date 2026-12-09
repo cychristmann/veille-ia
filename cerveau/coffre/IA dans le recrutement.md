@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t3.md"
 type: "concept"
-community: "MiniMax"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/SpaceX
 ---
 
 # IA dans le recrutement
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MiniMax
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

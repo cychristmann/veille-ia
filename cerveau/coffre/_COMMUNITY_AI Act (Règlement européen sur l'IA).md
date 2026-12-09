@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[HPE AI Governance Tools]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[ScyllaDB]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - document - veilles/veille-ia-dev-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 

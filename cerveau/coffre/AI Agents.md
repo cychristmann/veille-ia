@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "Veille France 2026-11-30 : Usages sociétaux et éthiques"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # AI Agents
@@ -13,7 +13,6 @@ tags:
 ## Connections
 - [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[Agent Substrate]] - `conceptually_related_to` [EXTRACTED]
-- [[Okta]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22 (t5)]] - `cites` [EXTRACTED]
@@ -24,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

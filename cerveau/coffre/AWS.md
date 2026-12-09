@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
 type: "concept"
-community: "AWS"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # AWS
@@ -23,4 +23,4 @@ tags:
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

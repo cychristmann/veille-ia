@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-09-t4.md"
 type: "concept"
 community: "Alibaba"
 tags:
@@ -26,6 +26,8 @@ tags:
 - [[Veille Chine 2026-12-01]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-09  Applications sectorielles]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-09  Infrastructure et industrie]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Alibaba

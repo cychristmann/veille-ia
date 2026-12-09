@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t6.md"
 type: "document"
-community: "Agentic AI"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agentic_AI
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # Veille États-Unis 2026-11-22 : Autres articles
@@ -21,4 +21,4 @@ tags:
 - [[Samsung and SK Hynix AI memory market performance]] - `references` [EXTRACTED]
 - [[Tom Lee AI market outlook]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agentic_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

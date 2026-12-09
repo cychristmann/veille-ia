@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-3.md"
 type: "concept"
-community: "Cursor"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Alibaba
 ---
 
 # DPC Ireland
@@ -15,4 +15,4 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[TikTok]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0037.md"
 type: "document"
-community: "Veille Chine 2026-11-18 : Financement et marché"
+community: "Veille France 2026-12-03"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Financement_et_marché
+  - community/Veille_France_2026-12-03
 ---
 
 # Feuilleton: Appel à interdire les modèles d'IA chinois
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anadolu Ajansı]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-03

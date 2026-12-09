@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-15 : Finances, valorisation et marché de l’IA"
+community: "Veille Outils & code 2026-12-08"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Finances_valorisation_et_marché_de_lIA
+  - community/Veille_Outils__code_2026-12-08
 ---
 
 # Veille Outils & code 2026-12-08
@@ -21,4 +21,4 @@ tags:
 - [[Emergent]] - `references` [EXTRACTED]
 - [[Prelude 9B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Finances_valorisation_et_marché_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08

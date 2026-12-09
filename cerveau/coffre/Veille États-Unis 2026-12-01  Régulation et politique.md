@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t1.md"
 type: "document"
-community: "Jensen Huang"
+community: "Veille Chine 2026-11-18 : Financement et marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_Chine_2026-11-18__Financement_et_marché
 ---
 
 # Veille États-Unis 2026-12-01 : Régulation et politique
@@ -17,4 +17,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché

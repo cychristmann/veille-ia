@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "concept"
-community: "SAP"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # ChatGPT Ads
@@ -14,4 +14,4 @@ tags:
 - [[Codex]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24 (t6)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

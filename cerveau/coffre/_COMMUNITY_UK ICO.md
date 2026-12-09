@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[每日经济新闻]] - concept - feuilletons/f-0051.md
+- [[Astra 6.2]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

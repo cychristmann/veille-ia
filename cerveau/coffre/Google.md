@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
+type: "concept"
 community: "Google"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Google
 ---
@@ -24,8 +24,8 @@ tags:
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
+- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - `references` [EXTRACTED]
 - [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - `references` [EXTRACTED]
-- [[Feuilleton Intensification des cyberattaques IA en Europe et aux États‑Unis]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
@@ -33,6 +33,7 @@ tags:
 - [[Gemini API]] - `references` [EXTRACTED]
 - [[Google AI Plus]] - `references` [INFERRED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
+- [[Google Search]] - `references` [EXTRACTED]
 - [[InfoQ.cn]] - `references` [INFERRED]
 - [[Mandiant]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
@@ -73,5 +74,6 @@ tags:
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Google

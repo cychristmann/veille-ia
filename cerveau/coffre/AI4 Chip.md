@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # AI4 Chip
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

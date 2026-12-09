@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-2.md"
 type: "concept"
-community: "Intel"
+community: "CoreWeave"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/CoreWeave
 ---
 
 # Xeon 6+ (Clearwater Forest)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/CoreWeave

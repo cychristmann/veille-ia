@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-12-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-09-t2.md"
 type: "concept"
-community: "Amazon Bedrock AgentCore"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_Bedrock_AgentCore
+  - community/AWS
 ---
 
 # Gemini Decisions API
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_Bedrock_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/AWS

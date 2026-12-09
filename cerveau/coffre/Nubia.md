@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t5.md"
 type: "concept"
-community: "Aion 1.0"
+community: "36Kr"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aion_10
+  - community/36Kr
 ---
 
 # Nubia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-12  Produits grand public et IA générative]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aion_10
+#graphify/concept #graphify/EXTRACTED #community/36Kr

@@ -1,34 +1,44 @@
 ---
 type: community
-members: 21
+members: 31
 ---
 
 # MedGemma 2
 
-**Members:** 21 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[Adobe MAX 2026]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Bioreactors]] - concept - feuilletons/f-0017.md
-- [[CAA]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[CLARA]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Daft Punk]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[DeepL Aure]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[ECHO]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[GTA VI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Google DeepMind Hurricane Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Japanese Bias in AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Kick]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Krea]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[LEGO]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[MiniMax Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Mozart AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Ogilvy]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[Palo]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Project Screen Test]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Project Sight Span]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Veille Chine 2026-11-11  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Veille France 2026-11-13  Applications & Outils IA]] - document - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[AI Market Volatility]] - concept - veilles/veille-ia-us-2026-11-26-t2.md
+- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
+- [[Autorités chinoises]] - concept - veilles/veille-ia-fr-2026-12-05-t4.md
+- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
+- [[Bruno Retailleau]] - concept - veilles/veille-ia-fr-2026-12-05-t4.md
+- [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Comité de l'usage de l'intelligence artificielle (Santé)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Comité de stabilité financière (FSB)]] - concept - dossiers/2026-11-16-3.md
+- [[Cyber-risques]] - concept - dossiers/2026-11-16-3.md
+- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
+- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - document - dossiers/2026-11-16-3.md
+- [[Federal Reserve]] - concept - feuilletons/f-0021.md
+- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
+- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
+- [[Financement des data-centers]] - concept - dossiers/2026-11-16-3.md
+- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
+- [[Fonds Monétaire International (FMI)]] - concept - dossiers/2026-11-16-3.md
+- [[Impact économique de l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
+- [[Inquiétudes sur la dette liée à l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
+- [[National Financial Regulatory Administration (China)]] - concept - dossiers/2026-11-16-3.md
+- [[Risque financier lié à l'IA]] - concept - dossiers/2026-11-16-3.md
+- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
+- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
+- [[Règlement DORA]] - concept - dossiers/2026-11-16-3.md
+- [[Veille France 2026-11-23  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Veille France 2026-12-05  IA industrielle et économique]] - document - veilles/veille-ia-fr-2026-12-05-t4.md
+- [[Veille États-Unis 2026-11-25  Impact économique et marchés]] - document - veilles/veille-ia-us-2026-11-25-t1.md
+- [[Veille États-Unis 2026-11-26  Impact économique et marché]] - document - veilles/veille-ia-us-2026-11-26-t2.md
+- [[fr.businessam.be]] - document - dossiers/2026-11-16-3.md
+- [[leconomistemaghrebin.com]] - document - dossiers/2026-11-16-3.md
+- [[zonebourse.com]] - document - dossiers/2026-11-16-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +48,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_China_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-13  Applications & Outils IA]] - degree 10, connects to 1 community
+- [[Veille France 2026-12-05  IA industrielle et économique]] - degree 5, connects to 3 communities
+- [[AI Market Volatility]] - degree 5, connects to 2 communities
+- [[Federal Reserve]] - degree 8, connects to 1 community
+- [[Cyber-risques]] - degree 3, connects to 1 community

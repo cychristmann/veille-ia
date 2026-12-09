@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
-- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
+- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
+- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
+- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
+- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 

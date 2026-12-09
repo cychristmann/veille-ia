@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "concept"
-community: "MedGemma 2"
+community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
 ---
 
 # Kick
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-13  Applications & Outils IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MedGemma_2
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA

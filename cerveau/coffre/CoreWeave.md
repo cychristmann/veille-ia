@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-11-t1.md"
+source_file: "veilles/veille-ia-fr-2026-12-09-t4.md"
 type: "concept"
-community: "SAP"
+community: "CoreWeave"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/SAP
+  - community/CoreWeave
 ---
 
 # CoreWeave
@@ -20,6 +20,7 @@ tags:
 - [[Veille Chine 2026-11-11  Marchés et investissements]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/SAP
+#graphify/concept #graphify/INFERRED #community/CoreWeave

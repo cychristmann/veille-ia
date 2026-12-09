@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t1.md"
 type: "concept"
-community: "Qwen4-35B-A3B"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-35B-A3B
+  - community/MiniMax
 ---
 
 # DualEntry Accounting AI Benchmark
@@ -14,4 +14,4 @@ tags:
 - [[MiniMax]] - `conceptually_related_to` [EXTRACTED]
 - [[Qwen4-35B-A3B]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

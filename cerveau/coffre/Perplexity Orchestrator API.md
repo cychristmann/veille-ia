@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t1.md"
 type: "concept"
-community: "Elon Musk"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # Perplexity Orchestrator API
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

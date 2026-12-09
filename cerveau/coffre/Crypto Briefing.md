@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "Crypto Briefing"
+community: "EVA-Bench"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Crypto_Briefing
+  - community/EVA-Bench
 ---
 
 # Crypto Briefing
 
-#graphify/concept #graphify/EXTRACTED #community/Crypto_Briefing
+#graphify/concept #graphify/EXTRACTED #community/EVA-Bench

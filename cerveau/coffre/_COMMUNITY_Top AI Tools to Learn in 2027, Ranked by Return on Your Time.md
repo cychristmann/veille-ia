@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Kevin Feige]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Feuilleton Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay]] - document - feuilletons/f-0045.md
 
 ## Live Query (requires Dataview plugin)
 

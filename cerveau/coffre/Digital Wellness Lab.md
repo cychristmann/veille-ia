@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t4.md"
 type: "concept"
-community: "Copilot"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Gemini
 ---
 
 # Digital Wellness Lab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gallup]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/Gemini

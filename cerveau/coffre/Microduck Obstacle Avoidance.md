@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "AI Act (Règlement européen sur l'IA)"
+community: "Microduck Obstacle Avoidance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act_Règlement_européen_sur_lIA
+  - community/Microduck_Obstacle_Avoidance
 ---
 
 # Microduck Obstacle Avoidance
@@ -14,4 +14,4 @@ tags:
 - [[Isaac Lab]] - `references` [EXTRACTED]
 - [[Newton]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act_Règlement_européen_sur_lIA
+#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance

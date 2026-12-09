@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t6.md"
 type: "concept"
-community: "ASML"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/NSA
 ---
 
 # Bitcoin
@@ -14,4 +14,4 @@ tags:
 - [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/NSA

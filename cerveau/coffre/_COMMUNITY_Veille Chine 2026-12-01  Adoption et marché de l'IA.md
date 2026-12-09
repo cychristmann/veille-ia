@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - document - dossiers/2026-11-16-2.md
-- [[Les résultats de Nvidia pèsent sur la tech  réaction d'une stratège]] - document - dossiers/2026-11-16-2.md
-- [[Nvidia en pleine épreuve  la concurrence de DeepSeek menace sa domination dans l'IA]] - document - dossiers/2026-11-16-2.md
+- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
+- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
+- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
+- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
+- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,4 +26,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - degree 3, connects to 1 community
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community

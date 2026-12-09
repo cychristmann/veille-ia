@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t1.md"
 type: "concept"
-community: "FBI"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/MiniMax
 ---
 
 # MiniMax H3 Model
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-07  Programmation et outils IA]] - `references` [EXTRACTED]
 - [[Yan Junjie]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

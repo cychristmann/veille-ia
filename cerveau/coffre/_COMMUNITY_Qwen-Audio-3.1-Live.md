@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Marvel]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Notebookcheck.fr]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

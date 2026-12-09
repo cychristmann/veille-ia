@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "document"
-community: "Devin"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Claude_Code
 ---
 
 # Veille Outils & code 2026-12-03
@@ -16,4 +16,4 @@ tags:
 - [[Devin]] - `references` [EXTRACTED]
 - [[Flint]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Devin
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

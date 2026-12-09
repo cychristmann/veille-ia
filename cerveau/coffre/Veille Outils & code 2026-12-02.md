@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-02-t1.md"
 type: "document"
-community: "Copilot"
+community: "Veille États-Unis 2026-11-17 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_États-Unis_2026-11-17__Autres_articles
 ---
 
 # Veille Outils & code 2026-12-02
@@ -27,4 +27,4 @@ tags:
 - [[MolmoWeb 2]] - `references` [EXTRACTED]
 - [[Varlock]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles

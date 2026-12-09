@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Bay Security
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Suncly]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 

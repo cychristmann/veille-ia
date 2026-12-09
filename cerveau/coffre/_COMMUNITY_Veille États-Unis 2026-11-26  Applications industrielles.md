@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Suncly]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Traficom (Finland)]] - concept - dossiers/2026-12-05-2.md
 
 ## Live Query (requires Dataview plugin)
 

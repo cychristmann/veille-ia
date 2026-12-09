@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Veille France 2026-11-19 : Autres articles"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-11-19__Autres_articles
+  - community/MiniMax
 ---
 
 # Protection de l'enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Emmanuel Macron]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-19__Autres_articles
+#graphify/concept #graphify/INFERRED #community/MiniMax

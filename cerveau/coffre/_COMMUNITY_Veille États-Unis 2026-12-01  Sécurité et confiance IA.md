@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille États-Unis 2026-12-01 : Sécurité et confiance IA
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +25,3 @@ members: 13
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 1 community

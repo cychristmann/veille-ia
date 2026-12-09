@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hermes Agent]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[Feuilleton Tencent mobilise la moitié de son personnel pour une poussée IA-native]] - document - feuilletons/f-0014.md
 
 ## Live Query (requires Dataview plugin)
 

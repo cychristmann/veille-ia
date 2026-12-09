@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "Veille Chine 2026-11-13 : Industrie et fabrication"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+  - community/FBI
 ---
 
 # National Crime Information Center
@@ -14,4 +14,4 @@ tags:
 - [[Artex (IA Tool)]] - `conceptually_related_to` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+#graphify/concept #graphify/EXTRACTED #community/FBI

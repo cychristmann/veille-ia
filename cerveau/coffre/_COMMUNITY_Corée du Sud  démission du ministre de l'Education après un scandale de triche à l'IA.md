@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Corée du Sud : démission du ministre de l'Education après un scandale de triche à l'IA
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 

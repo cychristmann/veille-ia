@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-22-1.md"
 type: "concept"
-community: "Claude Code"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Fable_52
 ---
 
 # Kevin Buzzard
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Lean 4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

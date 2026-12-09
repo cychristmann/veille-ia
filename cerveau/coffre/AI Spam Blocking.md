@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-16"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-16
+  - community/Claude
 ---
 
 # AI Spam Blocking
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16
+#graphify/concept #graphify/EXTRACTED #community/Claude

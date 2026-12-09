@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "Veille Outils & code 2026-11-14 : Autres articles"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-11-14__Autres_articles
+  - community/AI_Act
 ---
 
 # Digital Omnibus on AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Veille_Outils__code_2026-11-14__Autres_articles
+#graphify/document #graphify/INFERRED #community/AI_Act

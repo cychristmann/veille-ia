@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0069.md"
 type: "document"
-community: "Devin"
+community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
 ---
 
 # Feuilleton: Cognition valorisée à 78 milliards $
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cognition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Devin
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale

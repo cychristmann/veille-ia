@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Agence du médicament]] - concept - veilles/veille-ia-fr-2026-11-29-t2.md
+- [[Vercel’s CEO thinks the next big AI speedup won’t come from smarter models]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

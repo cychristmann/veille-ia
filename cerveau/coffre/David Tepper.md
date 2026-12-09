@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "concept"
-community: "Veille France 2026-12-07"
+community: "SeedRealtime 1.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-07
+  - community/SeedRealtime_10
 ---
 
 # David Tepper
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-07
+#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10

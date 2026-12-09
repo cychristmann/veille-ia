@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : IA dans le commerce et le divertissement"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+  - community/JPMorgan
 ---
 
 # JPMorgan
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "T-Head"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/YouTube
 ---
 
 # ENSTA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Laboratoire dédié (LARIAD)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/T-Head
+#graphify/concept #graphify/EXTRACTED #community/YouTube

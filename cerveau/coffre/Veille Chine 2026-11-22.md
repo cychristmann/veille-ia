@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "document"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # Veille Chine 2026-11-22
@@ -15,4 +15,4 @@ tags:
 - [[Chatterfly]] - `references` [EXTRACTED]
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

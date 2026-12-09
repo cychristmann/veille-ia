@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Adobe MAX 2026
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Brief IA]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Les Echos]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - feuilletons/f-0021.md
+- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
+- [[Feuilleton Prolifération et gouvernance sécurisée des agents IA en entreprise]] - document - feuilletons/f-0076.md
+- [[Formal]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
+- [[Journal du Net]] - document - dossiers/2026-11-18-1.md
+- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Okta]] - concept - dossiers/2026-12-08-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_AI Act]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Dossier  Vers un cadre mondial de sécurité de l’IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_AWS Greenlight]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 2 communities
-- [[Zonebourse]] - degree 2, connects to 1 community
+- [[Formal]] - degree 5, connects to 2 communities
+- [[Feuilleton Prolifération et gouvernance sécurisée des agents IA en entreprise]] - degree 4, connects to 2 communities
+- [[Boursorama]] - degree 3, connects to 2 communities
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 1 community
+- [[Okta]] - degree 3, connects to 1 community

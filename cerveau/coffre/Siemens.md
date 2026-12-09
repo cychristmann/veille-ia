@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-21"
+community: "Siemens"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Siemens
 ---
 
 # Siemens
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2026-12-01  Industrie et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Siemens

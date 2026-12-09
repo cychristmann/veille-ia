@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
+- [[Nano Banana]] - `conceptually_related_to` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Claude

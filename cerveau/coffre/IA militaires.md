@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-17 : Autres articles"
+community: "Veille Chine 2026-11-18 : Financement et marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Autres_articles
+  - community/Veille_Chine_2026-11-18__Financement_et_marché
 ---
 
 # IA militaires
@@ -15,4 +15,4 @@ tags:
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché

@@ -1,22 +1,18 @@
 ---
 type: community
-members: 23
+members: 16
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 23 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[AWS Nitro Sandboxes]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 - [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Datasette Charts]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Electron]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[F.A.S.T. AI Coding Copilot]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[MaxText]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[OCRia-nano-1]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Obsidian Skills]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[OpenCrawl]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Orca]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
@@ -26,11 +22,8 @@ members: 23
 - [[Storage Lens]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[T3 Code]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[Veille Outils & code 2026-11-29]] - document - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
 - [[Verified Garbage]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[datasette-charts-pie]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,18 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_MCP]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Claude Meetings]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Amazon Bedrock AgentCore]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Copilot_3]]
+- 1 edge to [[_COMMUNITY_MCP]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 6 communities
+- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 7 communities
 - [[Datasette Charts]] - degree 4, connects to 2 communities
 - [[T3 Code]] - degree 2, connects to 1 community
-- [[llm.asm]] - degree 2, connects to 1 community

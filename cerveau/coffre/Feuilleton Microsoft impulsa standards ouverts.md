@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "Orange"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Orange
+  - community/Qwen4-35B-A3B
 ---
 
 # Feuilleton: Microsoft impulsa standards ouverts
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Orange
+#graphify/document #graphify/EXTRACTED #community/Qwen4-35B-A3B

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+  - community/Veille_France_2026-12-05
 ---
 
 # Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

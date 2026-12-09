@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-24-3.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -17,13 +17,14 @@ tags:
 - [[Amazon Employees for Climate Justice]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Comité d'experts français]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 - [[Enterprise Data Controls]] - `references` [EXTRACTED]
 - [[Enterprise Frontier Safeguards]] - `references` [EXTRACTED]
 - [[Ergo]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon lève 13 milliards]] - `references` [EXTRACTED]
-- [[Feuilleton Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay]] - `references` [EXTRACTED]
+- [[Feuilleton Prolifération et gouvernance sécurisée des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Globalstar]] - `references` [EXTRACTED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Inferentia]] - `references` [EXTRACTED]

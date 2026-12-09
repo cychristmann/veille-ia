@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[DATAW.AI]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[RWIP]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 

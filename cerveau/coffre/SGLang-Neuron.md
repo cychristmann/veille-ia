@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t2.md"
 type: "concept"
-community: "Amazon Bedrock AgentCore"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_Bedrock_AgentCore
+  - community/AWS
 ---
 
 # SGLang-Neuron
@@ -14,4 +14,4 @@ tags:
 - [[Trainium]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_Bedrock_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/AWS

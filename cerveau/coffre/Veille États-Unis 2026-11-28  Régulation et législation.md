@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t1.md"
 type: "document"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "Veille États-Unis 2026-11-22 : Controverses et réactions publiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/Veille_États-Unis_2026-11-22__Controverses_et_réactions_publiques
 ---
 
 # Veille États-Unis 2026-11-28 : Régulation et législation
@@ -14,4 +14,4 @@ tags:
 - [[Japan's draft AI law]] - `references` [EXTRACTED]
 - [[New York court AI bill]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Controverses_et_réactions_publiques

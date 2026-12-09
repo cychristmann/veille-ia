@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-14 : IA industrielle et infrastructure"
+community: "Veille États-Unis 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-14__IA_industrielle_et_infrastructure
+  - community/Veille_États-Unis_2026-11-18
 ---
 
 # China Securities Regulatory Commission
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-14__IA_industrielle_et_infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18

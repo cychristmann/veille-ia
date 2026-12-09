@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Agentic Commerce Measurement"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agentic_Commerce_Measurement
+  - community/Robin_Li
 ---
 
 # TotalEnergies
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Saft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

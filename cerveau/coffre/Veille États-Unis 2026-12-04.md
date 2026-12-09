@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t1.md"
 type: "document"
-community: "ASML"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Elon_Musk
 ---
 
 # Veille États-Unis 2026-12-04
@@ -28,4 +28,4 @@ tags:
 - [[Resolvd]] - `references` [EXTRACTED]
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ASML
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

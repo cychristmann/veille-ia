@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-2.md"
 type: "concept"
-community: "Siemens"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Puces photoniques IA
@@ -14,4 +14,4 @@ tags:
 - [[Q.ANT]] - `references` [EXTRACTED]
 - [[Tower Semiconductor]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Siemens
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

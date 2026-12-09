@@ -15,7 +15,7 @@ members: 8
 - [[IA dans les médias, création et droit]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
 - [[Prime Video]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
 - [[Veille France 2026-11-28  Médias, création et droit]] - document - veilles/veille-ia-fr-2026-11-28-t5.md
-- [[Veille France 2026-12-02]] - document - veilles/veille-ia-fr-2026-12-02-t6.md
+- [[Veille France 2026-12-02]] - document - veilles/veille-ia-fr-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +27,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
 - 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Discovery Loop]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_MiniMax_1]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
 - 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes

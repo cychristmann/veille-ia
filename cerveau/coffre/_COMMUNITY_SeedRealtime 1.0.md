@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # SeedRealtime 1.0
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Alphabet]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Broadcom]] - concept - veilles/veille-ia-us-2026-11-11-t6.md
+- [[DDR5 1-gamma]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[David Tepper]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Digital Markets Act]] - concept - dossiers/2026-12-06-2.md
+- [[EU Competition Authorities]] - concept - dossiers/2026-12-06-2.md
+- [[Micron]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Veille États-Unis 2026-11-11  Autres articles]] - document - veilles/veille-ia-us-2026-11-11-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +23,21 @@ members: 11
 TABLE source_file, type FROM #community/SeedRealtime_10
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+
+## Top bridge nodes
+- [[David Tepper]] - degree 6, connects to 3 communities
+- [[Broadcom]] - degree 5, connects to 3 communities
+- [[Micron]] - degree 5, connects to 3 communities
+- [[Alphabet]] - degree 3, connects to 1 community

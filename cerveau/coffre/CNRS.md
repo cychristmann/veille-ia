@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "EVA-Bench"
+community: "CNRS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EVA-Bench
+  - community/CNRS
 ---
 
 # CNRS
 
-#graphify/concept #graphify/EXTRACTED #community/EVA-Bench
+#graphify/concept #graphify/EXTRACTED #community/CNRS

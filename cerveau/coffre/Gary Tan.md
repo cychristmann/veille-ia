@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Éthique et société"
+community: "WAIC 2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
+  - community/WAIC_2026
 ---
 
 # Gary Tan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allspring Global Investments]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société
+#graphify/concept #graphify/EXTRACTED #community/WAIC_2026

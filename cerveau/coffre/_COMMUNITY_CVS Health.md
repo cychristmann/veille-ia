@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # CVS Health
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

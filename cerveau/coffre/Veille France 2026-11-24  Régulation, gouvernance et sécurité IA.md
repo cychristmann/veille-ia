@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "Technical Marking"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Technical_Marking
 ---
 
 # Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA
@@ -17,4 +17,4 @@ tags:
 - [[HAS (Haute Autorité de Santé)]] - `references` [EXTRACTED]
 - [[ONU]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/document #graphify/EXTRACTED #community/Technical_Marking

@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-21-3.md"
-type: "code"
-community: "Claude Code"
+source_file: "veilles/veille-ia-fr-2026-11-12-t4.md"
+type: "concept"
+community: "Fable 5.2"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Fable_52
 ---
 
 # Lean 4
@@ -13,9 +13,11 @@ tags:
 ## Connections
 - [[Andrew Sutherland]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
+- [[Fable 5.2]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
 - [[Kevin Buzzard]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
+- [[Mathlib]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

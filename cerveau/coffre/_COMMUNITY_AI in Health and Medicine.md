@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # AI in Health and Medicine
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI Automation]] - concept - dossiers/2026-11-17-3.md
-- [[Job Market]] - concept - dossiers/2026-11-17-3.md
-- [[Policy Responses]] - concept - dossiers/2026-11-17-3.md
+- [[AI in Health and Medicine]] - concept - veilles/veille-ia-cn-2026-12-02-t2.md
+- [[Veille Chine 2026-12-02 Santé et médecine]] - document - veilles/veille-ia-cn-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

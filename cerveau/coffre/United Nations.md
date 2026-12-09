@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-24-t6.md"
+source_file: "veilles/veille-ia-us-2026-12-09-t1.md"
 type: "concept"
-community: "António Guterres"
+community: "ONU"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/António_Guterres
+  - community/ONU
 ---
 
 # United Nations
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[António Guterres]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/António_Guterres
+#graphify/concept #graphify/EXTRACTED #community/ONU

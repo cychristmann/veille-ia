@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[50亿AI基金落地深圳]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[AI时代本科教学如何与时俱进？江苏高校在无锡共探育人新路径]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[AI进课堂：省时间，不能省思考]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[Veille Chine 2026-12-07  Éducation et formation IA]] - document - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[“火线燃梦”点亮山乡课堂 房县40所乡村学校迎来AI课]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[多所出版传媒高校专业“上新”！AI来了，岗位变了，课堂跟上了]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[智数学院顺利举办研究生教学改革交流会]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[第17期贸大卓越博士研究生学术论坛——人工智能与数据科学学院第四届博士生论坛举办]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +23,9 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-14
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community

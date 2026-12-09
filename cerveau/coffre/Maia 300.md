@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-2.md"
 type: "concept"
-community: "Microsoft"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Cursor
 ---
 
 # Maia 300
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Azure]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Cursor

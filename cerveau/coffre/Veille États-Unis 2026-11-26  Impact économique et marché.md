@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t2.md"
 type: "document"
-community: "Federal Reserve"
+community: "MedGemma 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/MedGemma_2
 ---
 
 # Veille États-Unis 2026-11-26 : Impact économique et marché
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Market Volatility]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/MedGemma_2

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t5.md"
 type: "document"
-community: "Parallel AI"
+community: "Veille États-Unis 2026-11-26 : Éthique et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Parallel_AI
+  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
 ---
 
 # Veille Outils & code 2026-11-30 : Lancements de produits IA orientés marché
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Parallel AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Parallel_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société

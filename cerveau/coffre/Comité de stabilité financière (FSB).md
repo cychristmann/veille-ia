@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Federal Reserve"
+community: "MedGemma 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/MedGemma_2
 ---
 
 # Comité de stabilité financière (FSB)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/MedGemma_2

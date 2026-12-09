@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Airbus]] - concept - feuilletons/f-0062.md
-- [[Alliance européenne de l'IA industrielle]] - concept - feuilletons/f-0062.md
-- [[BMW]] - concept - feuilletons/f-0062.md
-- [[EFAI (Laboratoire de recherche IA)]] - concept - veilles/veille-ia-fr-2026-12-03-t1.md
-- [[Feuilleton Alliance industrielle européenne d'IA renforcée]] - document - feuilletons/f-0062.md
-- [[InterContinental Energy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Mescada]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Roland Busch (博乐仁)]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Siemens]] - concept - feuilletons/f-0062.md
-- [[VML]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
-- [[Veille France 2026-12-01  Industrie et entreprises]] - document - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Veille France 2026-12-02  Initiatives industrielles et européennes autour de l'IA]] - document - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - document - veilles/veille-ia-fr-2026-12-03-t1.md
-- [[WPP]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[AWS Emulator]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Agent Toolkit for AWS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Agorapulse]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Archie]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[ClawDOS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Eclipse]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Gemini Computer Use]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Mastra]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Nemotron-Labs-Sigma]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude_1]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
-- 2 edges to [[_COMMUNITY_ASML]]
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA_1]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 1 edge to [[_COMMUNITY_AWS]]
 
 ## Top bridge nodes
-- [[Siemens]] - degree 8, connects to 2 communities
-- [[Alliance européenne de l'IA industrielle]] - degree 7, connects to 2 communities
-- [[Airbus]] - degree 6, connects to 2 communities
-- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - degree 6, connects to 2 communities
-- [[BMW]] - degree 4, connects to 2 communities
+- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 8 communities
+- [[AWS Emulator]] - degree 8, connects to 5 communities
+- [[Archie]] - degree 3, connects to 1 community
+- [[Meta TLX]] - degree 2, connects to 1 community
+- [[Picsart Platform]] - degree 2, connects to 1 community

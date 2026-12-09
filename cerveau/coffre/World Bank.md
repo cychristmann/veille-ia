@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Cailianshe"
+community: "Trust3 AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cailianshe
+  - community/Trust3_AI
 ---
 
 # World Bank
 
-#graphify/concept #graphify/EXTRACTED #community/Cailianshe
+#graphify/concept #graphify/EXTRACTED #community/Trust3_AI

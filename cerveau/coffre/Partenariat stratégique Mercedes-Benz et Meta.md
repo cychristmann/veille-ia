@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-01-t4.md"
 type: "concept"
-community: "AI-Guided Drug Discovery"
+community: "Partenariat stratégique Mercedes-Benz et Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI-Guided_Drug_Discovery
+  - community/Partenariat_stratégique_Mercedes-Benz_et_Meta
 ---
 
 # Partenariat stratégique Mercedes-Benz et Meta
@@ -15,4 +15,4 @@ tags:
 - [[MB.OS]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery
+#graphify/concept #graphify/EXTRACTED #community/Partenariat_stratégique_Mercedes-Benz_et_Meta

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Medical AI Model]] - concept - feuilletons/f-0057.md
+- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
 
 ## Live Query (requires Dataview plugin)
 

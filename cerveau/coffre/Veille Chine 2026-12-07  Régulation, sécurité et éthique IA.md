@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t5.md"
 type: "document"
-community: "Feuilleton: Snowflake lance Cortex IA générative"
+community: "Gemini Spark"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+  - community/Gemini_Spark
 ---
 
 # Veille Chine 2026-12-07 : Régulation, sécurité et éthique IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic CEO]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+#graphify/document #graphify/EXTRACTED #community/Gemini_Spark

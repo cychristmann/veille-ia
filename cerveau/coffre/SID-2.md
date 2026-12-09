@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : IA dans le commerce et le divertissement"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+  - community/JPMorgan
 ---
 
 # SID-2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SID AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

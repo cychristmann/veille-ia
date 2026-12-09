@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[PRISM Benchmark]] - concept - veilles/veille-ia-dev-2026-12-04-t5.md
-- [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - document - veilles/veille-ia-dev-2026-12-04-t5.md
+- [[Joyoung]] - concept - veilles/veille-ia-cn-2026-11-27-t6.md
+- [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - document - veilles/veille-ia-cn-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

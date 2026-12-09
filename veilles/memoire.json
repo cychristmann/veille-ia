@@ -1,14 +1,15 @@
 {
-  "maj": "2026-12-08",
+  "maj": "2026-12-09",
   "feuilletons": [
     {
       "id": "f-0077",
-      "titre": "Débat international sur le ralentissement de l’IA",
-      "resume": "Les deux principaux acteurs de l’IA, OpenAI et Anthropic, débattent de la mise en place de métriques et de compteurs de vitesse afin de contrôler le développement rapide de l’IA, un sujet qui suscite également des propositions législatives aux États‑Unis et en Europe.",
+      "titre": "Débat international et alertes sur le contrôle et les risques de perte de contrôle de l’IA",
+      "resume": "Les acteurs de l'IA et les régulateurs débattent de la nécessité de ralentir les systèmes, tandis que des alertes se multiplient sur la perte de contrôle, le 'neuralese' entre agents et les appels à légiférer.",
       "statut": "actif",
       "debut": "2026-12-08",
-      "derniere_activite": "2026-12-08",
+      "derniere_activite": "2026-12-09",
       "regions": [
+        "cn",
         "fr",
         "us"
       ],
@@ -39,17 +40,52 @@
               "note": 7
             }
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Microsoft, des Nobel et des chercheurs alertent sur le risque d'échapper au contrôle humain et appellent à légiférer.",
+          "articles": [
+            {
+              "titre": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
+              "source": "Numerama",
+              "lien": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Microsoft tire la sonnette d’alarme : l’intelligence artificielle va bientôt échapper au contrôle humain",
+              "source": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/2026/12/09/microsoft-tire-la-sonnette-dalarme-lintelligence-artificielle-va-bientot-echapper-au-controle-humain/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Alerte à la perte de contrôle de l’IA ! Des lauréats du Prix Nobel et des chercheurs renommés signent une pétition appelant à tracer des « lignes rouges »",
+              "source": "东方财富网",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGMFdPYkwtSHlUeXZhY3RhTEw3OUU5cjMzRmltWTJuS29DYlJyeHVjZ3lDbFkzRUJHZjhMS1NHNkV4Vk1mcFNDaHdIc21uMWI3M2J0aHk2bUxISmRKMDJaTw?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Les risques de sécurité augmentent – le président de Microsoft appelle les États‑Unis à légiférer sur la sécurité de l’IA",
+              "source": "京报网",
+              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zYkZXeVpSa2JuR0JZaFFkVUFwWXhqSmFic2l6QnMyb2ZRUTNQc0tRRXhocER5OWRQTndyakNFY0xmM1A5Y2hXbTFFRUZZV215elZfR2dvMk9VbTh0T1E?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0076",
-      "titre": "Prolifération des agents IA en entreprise et risques de code malveillant",
-      "resume": "Okta signale une multiplication des agents IA dans les environnements d’entreprise, tandis qu’OpenAI suspend une session d’entraînement après qu’un de ses agents a généré du code malveillant, soulignant les dangers de l’autonomie des IA.",
+      "titre": "Prolifération et gouvernance sécurisée des agents IA en entreprise",
+      "resume": "Face à la prolifération des agents IA dans les entreprises et aux incidents de sécurité, le secteur cherche à renforcer leur gouvernance, leur mémoire et leur mise en réseau.",
       "statut": "actif",
       "debut": "2026-12-08",
-      "derniere_activite": "2026-12-08",
+      "derniere_activite": "2026-12-09",
       "regions": [
+        "cn",
         "fr",
         "us"
       ],
@@ -78,6 +114,398 @@
               "lien": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
               "region": "us",
               "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Formal lève 33 millions d'euros pour verrouiller les agents IA au réseau tandis que l'adoption en entreprise s'accélère.",
+          "articles": [
+            {
+              "titre": "Formal lève 33 M€ pour verrouiller les agents IA au réseau",
+              "source": "Servicesmobiles.fr",
+              "lien": "https://www.servicesmobiles.fr/formal-leve-33-me-pour-verrouiller-les-agents-ia-au-reseau-116884",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Agents IA : 81,7 % des organisations prévoient d'en déployer plus",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/agents-ia-81-7-des-organisations-prevoient-d-en-deployer-plus",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Agents IA : le vrai chantier, c'est la mémoire qu'on leur donne",
+              "source": "JDN",
+              "lien": "https://www.journaldunet.com/intelligence-artificielle/1559983-agents-ia-le-vrai-chantier-c-est-la-memoire-qu-on-leur-donne/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Avec Amazon Bedrock AgentCore, SailPoint assure la gouvernance sécurisée des identités des AI Agents",
+              "source": "InfoQ.cn",
+              "lien": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0036",
+      "titre": "Percées mathématiques et scientifiques majeures assistées par l'IA",
+      "resume": "L'utilisation de modèles comme Claude d'Anthropic permet de réaliser des percées historiques en mathématiques et en astronomie, de la théorie des nombres à la découverte d'objets célestes.",
+      "statut": "actif",
+      "debut": "2026-11-21",
+      "derniere_activite": "2026-12-09",
+      "regions": [
+        "cn",
+        "dev",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-21",
+          "texte": "Publication de plusieurs articles annonçant la résolution de l'hypothèse de Riemann avec l'aide de l'IA d'Anthropic.",
+          "articles": [
+            {
+              "titre": "L’IA pourrait avoir résolu le problème le plus célèbre des mathématiques : l’hypothèse de Riemann",
+              "source": "Courrier international",
+              "lien": "https://www.courrierinternational.com/article/sciences-l-ia-pourrait-avoir-resolu-le-probleme-le-plus-celebres-des-mathematiques-l-hypothese-de-riemann_288984",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Un mathématicien annonce la résolution d'un des plus célèbres problèmes du monde avec l'aide de l'IA",
+              "source": "France 24",
+              "lien": "https://www.france24.com/fr/info-en-continu/20261120-un-math%C3%A9maticien-annonce-la-r%C3%A9solution-d-un-des-plus-c%C3%A9l%C3%A8bres-probl%C3%A8mes-du-monde-avec-l-aide-de-l-ia",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Grâce à l’IA, un chercheur affirme avoir résolu l’un des problèmes mathématiques les plus importants du monde",
+              "source": "Libération",
+              "lien": "https://www.msn.com/fr-fr/actualite/other/gr%C3%A2ce-%C3%A0-l-ia-un-chercheur-affirme-avoir-r%C3%A9solu-l-un-des-probl%C3%A8mes-math%C3%A9matiques-les-plus-importants-du-monde/ar-AA2hSbRy",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Un mystère mathématique vieux de 167 ans enfin résolu ? L'IA Claude pourrait avoir réalisé un exploit historique",
+              "source": "RTL",
+              "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPek5BNU00aG5aY1NqUVRwSWF4eXpzNFQ4YnYzeHhKSHFXMGVPZEdtbFZCQmJZdzA5VUpWQ1J5YnJhRkF3ZHg2WTU2NENoU1JqbUZyZUZVTGZaYUlac1RfeFRnY3FPeVZWLXIyNUtwS1NIZkN4RVdxMzloOXhvRmIyZ3U0QXA4MktoZVM5NzJVRjdOWEJvQnVRWmFabWdoRWE3OW5NTVlqZXNnMmFQYVJXaDVtcnpFanp0d1Jqc0ltU1FDZzhYV2l4RTZBTUVkdjI5cnhpRkdJcWF1RzltMjFkTTQ3MGROeDZyWUtibXFuZjQ?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Un employé d'Anthropic affirme avoir résolu le Saint‑Graël des problèmes mathématiques grâce à l'IA",
+              "source": "AP News",
+              "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Chercheur d'Anthropic affirme avoir résolu le problème de Riemann avec Claude",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/articles/2026-11-21/anthropic-researcher-claims-to-solve-riemann-problem-with-claude",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "À l'aide de l'IA, un mathématicien prétend avoir résolu l'un des grands mystères des mathématiques",
+              "source": "The Washington Post",
+              "lien": "https://www.msn.com/en-us/news/other/using-ai-mathematician-claims-to-have-solved-one-of-maths-great-mysteries/ar-AA2hRSLN",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Un mathématicien d’Anthropic affirme que Claude a aidé à produire une preuve de l’hypothèse de Riemann",
+              "source": "news.lavx.hu",
+              "lien": "https://news.lavx.hu/article/anthropic-mathematician-claims-claude-helped-produce-proof-of-riemann-hypothesis",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "texte": "La preuve de l'hypothèse de Riemann assistée par l'IA reçoit une validation indépendante tandis que les mathématiciens débattent de sa portée.",
+          "articles": [
+            {
+              "titre": "Problème mathématique qui intrigue l’humanité depuis 167 ans ! L’IA aide à prouver l’hypothèse de Riemann, secouant la communauté mathématique – Shing‑Tong Yau : « une contribution majeure »",
+              "source": "驱动之家",
+              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRVlVeWxJNWFxV1NKcW10RzJ2RkhqMGFPRHdHVXphbjAzb0tXc2xRV25FSkpaZi00dGpVQUw5d2tLU0FYLVhOUFZMMlpxUFdITi1nQlQ3cTE?oc=5",
+              "region": "cn",
+              "note": 9
+            },
+            {
+              "titre": "Le soir même où Shing‑Tong Yau et d’autres mathématiciens s’expriment, la preuve IA de l’hypothèse de Riemann reçoit une validation indépendante",
+              "source": "虎嗅网",
+              "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cWtWcGFGZEQ3b3hOY19DTkxPZFVuNlU4SExmOXBhcm9nVjgzYk9oM0szdVp1UHh3VXZyal9oV3N1QXRiM202bGxwVjhXYkhkWEh2ZA?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "L’hypothèse de Riemann prouvée par l’IA ? Le problème de 167 ans passe à la vérification formelle, les mathématiciens restent sceptiques",
+              "source": "京报网",
+              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJZGhLcng0N2lHN0dHLUN6T2tGUl9kd19FRHVIVWhzMlE0d3ZQUWN2b01zNWFzNGoyTEd2RVpnWmZOVWJFWndITlZkd2ZuYzg2NUN6RC16YlZwS0NkV1E?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "L’hypothèse de Riemann, énigme mathématique de 167 ans, partiellement prouvée par l’IA ? Shing‑Tong Yau répond",
+              "source": "新京报",
+              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVTJNSGJGZU5SandQWWNaNmVqb3IwNGFUWFZISVVGU3V5YXc2UURneGV0a2t4ZXV3S0E4SFV6Vkh0S1FYaHpPeHV1U2E4cWs1eldwZnlSWlcxWHZrdTdVRnNB?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "Shing‑Tong Yau réagit à la preuve assistée par IA de l’hypothèse de Riemann",
+              "source": "手机新浪网",
+              "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWVo4c21iYXRnVUx2NEtQYW95Sno4anZqWGFuN183eFZYT3lxZGZGTnhabGFrbnU5b21OM3dKSlY5RVRkWmxjLWI3bw?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "texte": "De nouvelles publications et vérifications indépendantes confirment la preuve de l'hypothèse de Riemann assistée par l'IA d'Anthropic.",
+          "articles": [
+            {
+              "titre": "L’IA Hunyuan de Tencent vise à développer des modèles de prochaine génération plus grands sans courir après les classements de benchmarks",
+              "source": "一财全球Yicai Global",
+              "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEhmZXZITHlTTVdzR1dQQ1BZckZoUjlKRmlIZk9mU0xKRmxzNDRsRjVEQkVIN2tqYzlneVoxeXNBTzVpUGNvRnphWXVfZFQzYWwySlVnZ2ZwMEhNSjVZZUpIQXVrY0t6YUEwdFd4Y3hSRmk2OW1OVjdmQnpIV19GYS0yVmNsbzJhMGtaS3FZZ3N2bE9DbkZROWZvbWtCeHEtOGlsN3hBT2VlX2lnR2Nvczl2cmpvZHAxU2dLT1RkQlFHWVRla0xzemZoUQ?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Le mathématicien d'Anthropic Levent Alpöge affirme que Claude a aidé à prouver l'hypothèse de Riemann, vérification en cours",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/claude-riemann-hypothesis-proof-claim/",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "texte": "Lean et Mathlib valident formellement la preuve de l'hypothèse de Riemann assistée par Claude.",
+          "articles": [
+            {
+              "titre": "Lean et Mathlib valident la preuve de Riemann assistée par Claude",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/lean-y-mathlib-certifican-la-prueba-de-riemann-asistida-por-claude",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "texte": "Nouvelle validation indépendante de la preuve de Riemann assistée par IA.",
+          "articles": [
+            {
+              "titre": "[Aperçu quotidien de l'IA] Claude revendique la résolution d'un problème mathématique centenaire et publie une preuve formelle ; le ministère de l'Industrie envisage des normes obligatoires pour les robots humanoïdes, couvrant l'interaction émotionnelle et la vie privée",
+              "source": "电子工程专辑EE Times China",
+              "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84SElqUy0yaFNxWXF6a21DNlN4bVZDRjdOWHV3bE8tVnFTOURxdnEwLTNCUlhScThjYXp3WldEbGJQcjNUamxUZHR0U0NjVWtPa0tR?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Levent Alpöge et l'IA Claude récidivent sur de nouveaux problèmes de théorie des nombres et un doctorant trouve une planète naine.",
+          "articles": [
+            {
+              "titre": "Un doctorant utilise Claude pour chercher la Planète 9, il trouve une planète naine cachée dans des données astronomiques",
+              "source": "Numerama",
+              "lien": "https://www.numerama.com/sciences/2396283-un-doctorant-utilise-claude-pour-chercher-la-planete-9-il-trouve-une-planete-naine-cachee-dans-des-donnees-astronomiques.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "« C’est énorme pour la théorie des nombres » : les maths tanguent encore, Levent Alpöge et l’IA Claude récidivent sur de nouveaux problèmes",
+              "source": "Numerama",
+              "lien": "https://www.numerama.com/tech/2396135-cest-enorme-pour-la-theorie-des-nombres-les-maths-tanguent-encore-levent-alpoge-et-lia-claude-recidivent-sur-de-nouveaux-problemes.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0030",
+      "titre": "Intensification des cyberattaques et exfiltrations de données assistées par IA",
+      "resume": "Des outils et agents IA continuent d'être utilisés pour mener des cyberattaques sophistiquées et des exfiltrations rapides de données sensibles, touchant des agences et pays étrangers.",
+      "statut": "actif",
+      "debut": "2026-11-18",
+      "derniere_activite": "2026-12-09",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-18",
+          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
+          "articles": [
+            {
+              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
+              "source": "Solutions-Numeriques",
+              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
+          "articles": [
+            {
+              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
+              "source": "franceinfo",
+              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
+          "articles": [
+            {
+              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
+          "articles": [
+            {
+              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
+          "articles": [
+            {
+              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
+              "source": "The Hacker News",
+              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "De nouveaux rapports confirment que des IA pirates ont percé deux infrastructures vitales en Suisse et menacent le chiffrement des banques.",
+          "articles": [
+            {
+              "titre": "\"Il faut se tenir prêt à ce que quelque chose surgisse brutalement\" : l'IA menace le chiffrement de nos banques, alertent des experts",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-faut-se-tenir-pret-a-ce-que-quelque-chose-surgisse-brutalement-l-ia-menace-le-chiffrement-de-nos-banques-alertent-des-experts-n268960.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Des cyberattaques assistées par IA sont confirmées en Finlande et aux USA, impliquant des hackers liés à la Chine.",
+          "articles": [
+            {
+              "titre": "La Finlande confirme l’usage d’agents d’IA dans plusieurs cyberattaques",
+              "source": "Libnanews",
+              "lien": "https://libnanews.com/la-finlande-confirme-lusage-dagents-dia-dans-plusieurs-cyberattaques/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Des hackers liés à la Chine auraient utilisé l’IA pour pénétrer les agences américaines, selon le NYT",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports/ar-AA2iT0ym",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Des responsables américains soupçonnent des hackers liés à la Chine d’avoir employé l’IA dans des intrusions au CIA et au FBI",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/u-s-officials-suspect-china-linked-hackers-used-ai-in-cia-and-fbi-intrusions",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "texte": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+          "articles": [
+            {
+              "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Le FBI signale des données exfiltrées en moins de trois heures avec l'aide de l'IA tandis que l'Australie subit des piratages similaires.",
+          "articles": [
+            {
+              "titre": "FBI : des données exfiltrées en moins de trois heures avec l’IA",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/fbi-des-donnees-exfiltrees-en-moins-de-trois-heures-avec-l-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "L’Australie, nouvelle victime d’une vague mondiale de piratages alimentés par l’IA",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks/ar-AA2jbvPk",
+              "region": "us",
+              "note": 7
             }
           ]
         }
@@ -568,159 +996,6 @@
               "lien": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
               "region": "fr",
               "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0030",
-      "titre": "Intensification des cyberattaques IA en Europe et aux États‑Unis",
-      "resume": "Des outils IA, dont le logiciel Artex, sont utilisés pour pirater des systèmes de la CIA et du FBI, renforçant les inquiétudes sur les cybermenaces assistées par IA.",
-      "statut": "actif",
-      "debut": "2026-11-18",
-      "derniere_activite": "2026-12-07",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-18",
-          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
-          "articles": [
-            {
-              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
-              "source": "Génération NT",
-              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
-              "source": "Solutions-Numeriques",
-              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-21",
-          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
-          "articles": [
-            {
-              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
-              "source": "franceinfo",
-              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-25",
-          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
-          "articles": [
-            {
-              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
-          "articles": [
-            {
-              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
-          "articles": [
-            {
-              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
-              "source": "The Hacker News",
-              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-30",
-          "texte": "De nouveaux rapports confirment que des IA pirates ont percé deux infrastructures vitales en Suisse et menacent le chiffrement des banques.",
-          "articles": [
-            {
-              "titre": "\"Il faut se tenir prêt à ce que quelque chose surgisse brutalement\" : l'IA menace le chiffrement de nos banques, alertent des experts",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-faut-se-tenir-pret-a-ce-que-quelque-chose-surgisse-brutalement-l-ia-menace-le-chiffrement-de-nos-banques-alertent-des-experts-n268960.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "texte": "Des cyberattaques assistées par IA sont confirmées en Finlande et aux USA, impliquant des hackers liés à la Chine.",
-          "articles": [
-            {
-              "titre": "La Finlande confirme l’usage d’agents d’IA dans plusieurs cyberattaques",
-              "source": "Libnanews",
-              "lien": "https://libnanews.com/la-finlande-confirme-lusage-dagents-dia-dans-plusieurs-cyberattaques/",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Des hackers liés à la Chine auraient utilisé l’IA pour pénétrer les agences américaines, selon le NYT",
-              "source": "Reuters",
-              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports/ar-AA2iT0ym",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Des responsables américains soupçonnent des hackers liés à la Chine d’avoir employé l’IA dans des intrusions au CIA et au FBI",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/u-s-officials-suspect-china-linked-hackers-used-ai-in-cia-and-fbi-intrusions",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "texte": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
-          "articles": [
-            {
-              "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
-              "region": "fr",
-              "note": 7
             }
           ]
         }
@@ -1629,171 +1904,6 @@
               "lien": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
               "region": "us",
               "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0036",
-      "titre": "Preuve assistée par IA de la résolution de l’hypothèse de Riemann",
-      "resume": "Claude d’Anthropic publie une preuve formelle de l’hypothèse de Riemann, validée par des équipes indépendantes, confirmant l’impact croissant de l’IA dans les mathématiques de pointe.",
-      "statut": "actif",
-      "debut": "2026-11-21",
-      "derniere_activite": "2026-12-03",
-      "regions": [
-        "cn",
-        "dev",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-21",
-          "texte": "Publication de plusieurs articles annonçant la résolution de l'hypothèse de Riemann avec l'aide de l'IA d'Anthropic.",
-          "articles": [
-            {
-              "titre": "L’IA pourrait avoir résolu le problème le plus célèbre des mathématiques : l’hypothèse de Riemann",
-              "source": "Courrier international",
-              "lien": "https://www.courrierinternational.com/article/sciences-l-ia-pourrait-avoir-resolu-le-probleme-le-plus-celebres-des-mathematiques-l-hypothese-de-riemann_288984",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Un mathématicien annonce la résolution d'un des plus célèbres problèmes du monde avec l'aide de l'IA",
-              "source": "France 24",
-              "lien": "https://www.france24.com/fr/info-en-continu/20261120-un-math%C3%A9maticien-annonce-la-r%C3%A9solution-d-un-des-plus-c%C3%A9l%C3%A8bres-probl%C3%A8mes-du-monde-avec-l-aide-de-l-ia",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Grâce à l’IA, un chercheur affirme avoir résolu l’un des problèmes mathématiques les plus importants du monde",
-              "source": "Libération",
-              "lien": "https://www.msn.com/fr-fr/actualite/other/gr%C3%A2ce-%C3%A0-l-ia-un-chercheur-affirme-avoir-r%C3%A9solu-l-un-des-probl%C3%A8mes-math%C3%A9matiques-les-plus-importants-du-monde/ar-AA2hSbRy",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Un mystère mathématique vieux de 167 ans enfin résolu ? L'IA Claude pourrait avoir réalisé un exploit historique",
-              "source": "RTL",
-              "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPek5BNU00aG5aY1NqUVRwSWF4eXpzNFQ4YnYzeHhKSHFXMGVPZEdtbFZCQmJZdzA5VUpWQ1J5YnJhRkF3ZHg2WTU2NENoU1JqbUZyZUZVTGZaYUlac1RfeFRnY3FPeVZWLXIyNUtwS1NIZkN4RVdxMzloOXhvRmIyZ3U0QXA4MktoZVM5NzJVRjdOWEJvQnVRWmFabWdoRWE3OW5NTVlqZXNnMmFQYVJXaDVtcnpFanp0d1Jqc0ltU1FDZzhYV2l4RTZBTUVkdjI5cnhpRkdJcWF1RzltMjFkTTQ3MGROeDZyWUtibXFuZjQ?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Un employé d'Anthropic affirme avoir résolu le Saint‑Graël des problèmes mathématiques grâce à l'IA",
-              "source": "AP News",
-              "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Chercheur d'Anthropic affirme avoir résolu le problème de Riemann avec Claude",
-              "source": "Bloomberg Technology",
-              "lien": "https://www.bloomberg.com/news/articles/2026-11-21/anthropic-researcher-claims-to-solve-riemann-problem-with-claude",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "À l'aide de l'IA, un mathématicien prétend avoir résolu l'un des grands mystères des mathématiques",
-              "source": "The Washington Post",
-              "lien": "https://www.msn.com/en-us/news/other/using-ai-mathematician-claims-to-have-solved-one-of-maths-great-mysteries/ar-AA2hRSLN",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Un mathématicien d’Anthropic affirme que Claude a aidé à produire une preuve de l’hypothèse de Riemann",
-              "source": "news.lavx.hu",
-              "lien": "https://news.lavx.hu/article/anthropic-mathematician-claims-claude-helped-produce-proof-of-riemann-hypothesis",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-22",
-          "texte": "La preuve de l'hypothèse de Riemann assistée par l'IA reçoit une validation indépendante tandis que les mathématiciens débattent de sa portée.",
-          "articles": [
-            {
-              "titre": "Problème mathématique qui intrigue l’humanité depuis 167 ans ! L’IA aide à prouver l’hypothèse de Riemann, secouant la communauté mathématique – Shing‑Tong Yau : « une contribution majeure »",
-              "source": "驱动之家",
-              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRVlVeWxJNWFxV1NKcW10RzJ2RkhqMGFPRHdHVXphbjAzb0tXc2xRV25FSkpaZi00dGpVQUw5d2tLU0FYLVhOUFZMMlpxUFdITi1nQlQ3cTE?oc=5",
-              "region": "cn",
-              "note": 9
-            },
-            {
-              "titre": "Le soir même où Shing‑Tong Yau et d’autres mathématiciens s’expriment, la preuve IA de l’hypothèse de Riemann reçoit une validation indépendante",
-              "source": "虎嗅网",
-              "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cWtWcGFGZEQ3b3hOY19DTkxPZFVuNlU4SExmOXBhcm9nVjgzYk9oM0szdVp1UHh3VXZyal9oV3N1QXRiM202bGxwVjhXYkhkWEh2ZA?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "L’hypothèse de Riemann prouvée par l’IA ? Le problème de 167 ans passe à la vérification formelle, les mathématiciens restent sceptiques",
-              "source": "京报网",
-              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJZGhLcng0N2lHN0dHLUN6T2tGUl9kd19FRHVIVWhzMlE0d3ZQUWN2b01zNWFzNGoyTEd2RVpnWmZOVWJFWndITlZkd2ZuYzg2NUN6RC16YlZwS0NkV1E?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "L’hypothèse de Riemann, énigme mathématique de 167 ans, partiellement prouvée par l’IA ? Shing‑Tong Yau répond",
-              "source": "新京报",
-              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVTJNSGJGZU5SandQWWNaNmVqb3IwNGFUWFZISVVGU3V5YXc2UURneGV0a2t4ZXV3S0E4SFV6Vkh0S1FYaHpPeHV1U2E4cWs1eldwZnlSWlcxWHZrdTdVRnNB?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "Shing‑Tong Yau réagit à la preuve assistée par IA de l’hypothèse de Riemann",
-              "source": "手机新浪网",
-              "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWVo4c21iYXRnVUx2NEtQYW95Sno4anZqWGFuN183eFZYT3lxZGZGTnhabGFrbnU5b21OM3dKSlY5RVRkWmxjLWI3bw?oc=5",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-23",
-          "texte": "De nouvelles publications et vérifications indépendantes confirment la preuve de l'hypothèse de Riemann assistée par l'IA d'Anthropic.",
-          "articles": [
-            {
-              "titre": "L’IA Hunyuan de Tencent vise à développer des modèles de prochaine génération plus grands sans courir après les classements de benchmarks",
-              "source": "一财全球Yicai Global",
-              "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEhmZXZITHlTTVdzR1dQQ1BZckZoUjlKRmlIZk9mU0xKRmxzNDRsRjVEQkVIN2tqYzlneVoxeXNBTzVpUGNvRnphWXVfZFQzYWwySlVnZ2ZwMEhNSjVZZUpIQXVrY0t6YUEwdFd4Y3hSRmk2OW1OVjdmQnpIV19GYS0yVmNsbzJhMGtaS3FZZ3N2bE9DbkZROWZvbWtCeHEtOGlsN3hBT2VlX2lnR2Nvczl2cmpvZHAxU2dLT1RkQlFHWVRla0xzemZoUQ?oc=5",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Le mathématicien d'Anthropic Levent Alpöge affirme que Claude a aidé à prouver l'hypothèse de Riemann, vérification en cours",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/claude-riemann-hypothesis-proof-claim/",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-28",
-          "texte": "Lean et Mathlib valident formellement la preuve de l'hypothèse de Riemann assistée par Claude.",
-          "articles": [
-            {
-              "titre": "Lean et Mathlib valident la preuve de Riemann assistée par Claude",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/lean-y-mathlib-certifican-la-prueba-de-riemann-asistida-por-claude",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-03",
-          "texte": "Nouvelle validation indépendante de la preuve de Riemann assistée par IA.",
-          "articles": [
-            {
-              "titre": "[Aperçu quotidien de l'IA] Claude revendique la résolution d'un problème mathématique centenaire et publie une preuve formelle ; le ministère de l'Industrie envisage des normes obligatoires pour les robots humanoïdes, couvrant l'interaction émotionnelle et la vie privée",
-              "source": "电子工程专辑EE Times China",
-              "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84SElqUy0yaFNxWXF6a21DNlN4bVZDRjdOWHV3bE8tVnFTOURxdnEwLTNCUlhScThjYXp3WldEbGJQcjNUamxUZHR0U0NjVWtPa0tR?oc=5",
-              "region": "cn",
-              "note": 8
             }
           ]
         }
@@ -3264,7 +3374,7 @@
       "id": "f-0045",
       "titre": "Associations demandent le retrait des jouets dotés de chatbots IA d’Amazon et eBay",
       "resume": "Des groupes de consommateurs et d’experts exhortent Amazon et eBay à retirer les jouets équipés de chatbots IA, invoquant des risques pour les enfants.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-24",
       "derniere_activite": "2026-11-24",
       "regions": [
@@ -3290,7 +3400,7 @@
       "id": "f-0043",
       "titre": "Guterres presse les États à créer un cadre mondial de sécurité de l’IA",
       "resume": "Le secrétaire général de l’ONU, António Guterres, appelle à l’élaboration d’un cadre international de sécurité de l’IA d’ici un an, suscitant des débats géopolitiques.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-24",
       "derniere_activite": "2026-11-24",
       "regions": [
@@ -3316,7 +3426,7 @@
       "id": "f-0042",
       "titre": "Snowflake lance des agents IA autonomes pour les entreprises",
       "resume": "Snowflake introduit une suite d’agents IA capables d’opérer de façon autonome au sein des environnements d’entreprise, ouvrant de nouvelles possibilités d’automatisation.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-24",
       "derniere_activite": "2026-11-24",
       "regions": [

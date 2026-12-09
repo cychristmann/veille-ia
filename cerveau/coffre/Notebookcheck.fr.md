@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Applications industrielles"
+community: "Qwen-Audio-3.1-Live"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
+  - community/Qwen-Audio-31-Live
 ---
 
 # Notebookcheck.fr
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles
+#graphify/concept #graphify/EXTRACTED #community/Qwen-Audio-31-Live

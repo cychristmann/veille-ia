@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Ubuntu Desktop
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Canonical]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-27

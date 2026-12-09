@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t3.md"
 type: "document"
-community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Veille États-Unis 2026-11-28 : Sécurité et risques
@@ -14,4 +14,4 @@ tags:
 - [[AI encryption breakthroughs]] - `references` [EXTRACTED]
 - [[GT13 Hackers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-15-t1.md"
-type: "concept"
+source_file: "dossiers/2026-12-02-2.md"
+type: "code"
 community: "Apple"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Apple
 ---
@@ -14,6 +14,7 @@ tags:
 - [[Agent IA Apple]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon]] - `conceptually_related_to` [INFERRED]
+- [[App Store for AI Agents]] - `references` [EXTRACTED]
 - [[Apple AI Agent]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
@@ -47,4 +48,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/code #graphify/EXTRACTED #community/Apple

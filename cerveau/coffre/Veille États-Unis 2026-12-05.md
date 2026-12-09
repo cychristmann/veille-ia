@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t3.md"
 type: "document"
-community: "Gemini 4 Hydrogen"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Veille États-Unis 2026-12-05
@@ -32,4 +32,4 @@ tags:
 - [[UH Mānoa researchers use AI to measure the surface tension of droplets]] - `references` [EXTRACTED]
 - [[Washington State University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

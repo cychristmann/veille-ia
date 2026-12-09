@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
+community: "Veille Chine 2026-11-14 : IA industrielle et infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+  - community/Veille_Chine_2026-11-14__IA_industrielle_et_infrastructure
 ---
 
 # Veille États-Unis 2026-11-25 : IA dans la culture et les médias
@@ -17,4 +17,4 @@ tags:
 - [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - `cites` [EXTRACTED]
 - [[Tidal Will Delete 27 Million AI-Generated Tracks]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-14__IA_industrielle_et_infrastructure

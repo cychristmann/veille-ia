@@ -1,0 +1,1066 @@
+{
+  "region": "sujet",
+  "genere_a": "2026-12-09T12:17:52.857326+01:00",
+  "heures": 48,
+  "nombre_demande": 25,
+  "nombre_articles": 25,
+  "synthese": "Cette veille révèle que l’écosystème des grands modèles de langage s’étend rapidement, tant au niveau de l’infrastructure technique que des exigences de fiabilité. Les acteurs majeurs améliorent l’efficacité du déploiement (AWS, Red Hat, Apple) et proposent des outils d’automatisation pour les développeurs. En parallèle, la communauté s’inquiète de la robustesse des modèles, crée des jeux de données d’évaluation rigoureux et débat des risques liés à la cryptographie et aux prompts malveillants. Enfin, de nouveaux paradigmes et modèles émergent, cherchant à dépasser les limites des LLM classiques tout en étant testés dans des applications concrètes comme l’apprentissage des langues ou l’interprétation d‑EEG.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Cette veille révèle que l’écosystème des grands modèles de langage s’étend rapidement, tant au niveau de l’infrastructure technique que des exigences de fiabilité. Les acteurs majeurs améliorent l’efficacité du déploiement (AWS, Red Hat, Apple) et proposent des outils d’automatisation pour les développeurs. En parallèle, la communauté s’inquiète de la robustesse des modèles, crée des jeux de données d’évaluation rigoureux et débat des risques liés à la cryptographie et aux prompts malveillants. Enfin, de nouveaux paradigmes et modèles émergent, cherchant à dépasser les limites des LLM classiques tout en étant testés dans des applications concrètes comme l’apprentissage des langues ou l’interprétation d‑EEG."
+  },
+  "sources_en_echec": [
+    "news.lavx.hu"
+  ],
+  "flux_lus": {
+    "ActuIA": [
+      15,
+      0,
+      0,
+      "2026-12-04"
+    ],
+    "Le Big Data": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "Siècle Digital": [
+      20,
+      0,
+      12,
+      "2026-12-08"
+    ],
+    "Numerama": [
+      15,
+      0,
+      15,
+      "2026-12-09"
+    ],
+    "Frandroid": [
+      15,
+      0,
+      15,
+      "2026-12-09"
+    ],
+    "Journal du Geek": [
+      30,
+      0,
+      30,
+      "2026-12-09"
+    ],
+    "Les Numériques": [
+      40,
+      0,
+      40,
+      "2026-12-09"
+    ],
+    "ZDNet": [
+      50,
+      0,
+      27,
+      "2026-12-09"
+    ],
+    "Clubic": [
+      50,
+      1,
+      50,
+      "2026-12-09"
+    ],
+    "Presse-citron": [
+      30,
+      0,
+      30,
+      "2026-12-09"
+    ],
+    "Next": [
+      50,
+      0,
+      28,
+      "2026-12-09"
+    ],
+    "Korben": [
+      40,
+      1,
+      12,
+      "2026-12-09"
+    ],
+    "Maddyness": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "FrenchWeb": [
+      30,
+      0,
+      13,
+      "2026-12-09"
+    ],
+    "JDN": [
+      60,
+      0,
+      56,
+      "2026-12-09"
+    ],
+    "Le Monde Pixels": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "Brief IA": [
+      50,
+      0,
+      50,
+      "2026-12-09"
+    ],
+    "La Crème Du Gaming": [
+      50,
+      0,
+      50,
+      "2026-12-09"
+    ],
+    "Martin Cid Magazine": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "Foro3D": [
+      200,
+      0,
+      200,
+      "2026-12-09"
+    ],
+    "Servicesmobiles.fr": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "Le Monde Informatique": [
+      50,
+      0,
+      25,
+      "2026-12-09"
+    ],
+    "Le Figaro (High-Tech)": [
+      20,
+      0,
+      5,
+      "2026-12-09"
+    ],
+    "BlogNT": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "Business AM": [
+      100,
+      0,
+      100,
+      "2026-12-09"
+    ],
+    "Quartz en Français": [
+      50,
+      0,
+      50,
+      "2026-12-09"
+    ],
+    "NeoTeo": [
+      50,
+      1,
+      50,
+      "2026-12-09"
+    ],
+    "TechCrunch": [
+      20,
+      1,
+      20,
+      "2026-12-08"
+    ],
+    "The Verge": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Wired": [
+      10,
+      0,
+      2,
+      "2026-12-08"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      9,
+      "2026-12-08"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      3,
+      "2026-12-08"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      12,
+      "2026-12-09"
+    ],
+    "Engadget": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "CNBC": [
+      30,
+      0,
+      28,
+      "2026-12-09"
+    ],
+    "The New York Times": [
+      41,
+      0,
+      16,
+      "2026-12-09"
+    ],
+    "The Information": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "Cisco Blogs": [
+      9,
+      0,
+      9,
+      "2026-12-08"
+    ],
+    "SC Media": [
+      10,
+      1,
+      10,
+      "2026-12-08"
+    ],
+    "SiliconANGLE": [
+      30,
+      0,
+      30,
+      "2026-12-09"
+    ],
+    "The Decoder": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "MarkTechPost": [
+      10,
+      0,
+      0,
+      "2026-12-06"
+    ],
+    "Bloomberg Technology": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      0,
+      27,
+      "2026-12-09"
+    ],
+    "CASRAI": [
+      50,
+      0,
+      21,
+      "2026-12-09"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      21,
+      "2026-12-08"
+    ],
+    "Mashable": [
+      100,
+      0,
+      100,
+      "2026-12-09"
+    ],
+    "Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "PYMNTS.com": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "Startup Fortune": [
+      10,
+      1,
+      10,
+      "2026-12-09"
+    ],
+    "Benzinga": [
+      25,
+      0,
+      25,
+      "2026-12-09"
+    ],
+    "GeekWire": [
+      35,
+      0,
+      12,
+      "2026-12-09"
+    ],
+    "TechTarget": [
+      10,
+      0,
+      10,
+      "2026-12-08"
+    ],
+    "Crypto Briefing": [
+      30,
+      0,
+      30,
+      "2026-12-09"
+    ],
+    "Superpower Daily": [
+      50,
+      0,
+      50,
+      "2026-12-09"
+    ],
+    "PPC Land": [
+      100,
+      0,
+      100,
+      "2026-12-09"
+    ],
+    "量子位": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "IT之家": [
+      60,
+      0,
+      60,
+      "2026-12-09"
+    ],
+    "TechNode": [
+      2000,
+      0,
+      16,
+      "2026-12-09"
+    ],
+    "Pandaily": [
+      20,
+      0,
+      8,
+      "2026-12-09"
+    ],
+    "SCMP Tech": [
+      50,
+      0,
+      19,
+      "2026-12-09"
+    ],
+    "InfoQ.cn": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "智东西": [
+      20,
+      0,
+      16,
+      "2026-12-09"
+    ],
+    "雷峰网": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "GitHub Changelog": [
+      10,
+      0,
+      5,
+      "2026-12-08"
+    ],
+    "GitHub Blog": [
+      10,
+      0,
+      2,
+      "2026-12-08"
+    ],
+    "Simon Willison": [
+      30,
+      1,
+      8,
+      "2026-12-09"
+    ],
+    "Hugging Face": [
+      930,
+      0,
+      2,
+      "2026-12-08"
+    ],
+    "Latent Space": [
+      20,
+      0,
+      4,
+      "2026-12-08"
+    ],
+    "The New Stack": [
+      26,
+      0,
+      15,
+      "2026-12-08"
+    ],
+    "InfoQ": [
+      15,
+      2,
+      8,
+      "2026-12-08"
+    ],
+    "InfoWorld": [
+      20,
+      0,
+      8,
+      "2026-12-09"
+    ],
+    "Hacker News": [
+      20,
+      2,
+      20,
+      "2026-12-09"
+    ],
+    "dev.to": [
+      12,
+      1,
+      12,
+      "2026-12-09"
+    ],
+    "OpenAI": [
+      1450,
+      0,
+      3,
+      "2026-12-08"
+    ],
+    "Product Hunt": [
+      50,
+      0,
+      27,
+      "2026-12-08"
+    ],
+    "Vercel": [
+      100,
+      0,
+      6,
+      "2026-12-09"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      0,
+      "2026-11-25"
+    ],
+    "Cursor": [
+      50,
+      0,
+      0,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      0,
+      20,
+      "2026-12-08"
+    ],
+    "Towards Data Science": [
+      20,
+      0,
+      4,
+      "2026-12-08"
+    ],
+    "Blog du Modérateur": [
+      30,
+      1,
+      12,
+      "2026-12-09"
+    ],
+    "HackerNoon": [
+      20,
+      0,
+      20,
+      "2026-12-09"
+    ],
+    "DevOps.com": [
+      50,
+      0,
+      11,
+      "2026-12-08"
+    ],
+    "IT Brief Australia": [
+      10,
+      0,
+      10,
+      "2026-12-09"
+    ],
+    "TOKENPOST": [
+      50,
+      0,
+      50,
+      "2026-12-09"
+    ],
+    "KDnuggets": [
+      60,
+      1,
+      52,
+      "2026-12-09"
+    ],
+    "01net": [
+      30,
+      0,
+      30,
+      "2026-12-09"
+    ],
+    "Google Actualités": [
+      55,
+      55,
+      55,
+      "2026-12-09"
+    ]
+  },
+  "titre_section": "sujet du moment : LLM",
+  "themes": [
+    {
+      "nom": "Infrastructure & Performance",
+      "resume": "Les titres montrent un intérêt croissant pour l’optimisation du déploiement des LLM : accélération de l’inférence sur AWS, contrôle d’agents autonomes par Red Hat, intégration de ChatGPT/Claude/Gemini sur les écrans connectés, scripts Python pour automatiser les appels LLM et portails API pour découvrir les points d’accès IA.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Optimisation d’inférence LLM sur AWS, technique importante pour l’industrie",
+          "couverture": 1,
+          "titre": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA",
+          "source": "Amazon Web Services (AWS)",
+          "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZXJ4OHhOTEUwLUdZVHVNeU1ReWU5bnAwem1wUGZfRlBrQjZRYnhoMmRoQy02MVhXcHNkV05qTkFtbTNiUWU5bHNGaHg1M0JwaFJielF1bUI1WklNNFJiOHpla3hNNDR4c2VSOXZadzk0OWRlal9QNlN5YUNKTVhKSWMwX21JUzU4bUlXa0p6V2dhcC04WUtqNGVzdVlTamx0WEc2dWNwSnZSRXVGcFowRlRZQlQ1Z2M?oc=5",
+          "date": "2026-12-08T18:57:09+00:00",
+          "resume": "",
+          "titre_fr": "Accélérer l’inférence des LLM sur Amazon EKS avec NVIDIA ModelExpress et EFA"
+        },
+        {
+          "note": 6,
+          "motif": "Analyse des limites des LLM, mais pas de nouveauté majeure",
+          "couverture": 1,
+          "titre": "Not Every Step Needs an LLM: Find the Calls Plain Code Can Replace",
+          "source": "dev.to",
+          "lien": "https://dev.to/promptmaster/not-every-step-needs-an-llm-find-the-calls-plain-code-can-replace-3ifh",
+          "date": "2026-12-09T11:11:50+00:00",
+          "resume": "A support bot starts with one model call. Six months later the same request goes through five: one pulls the order ID out of the message, one labels the intent, one writes \"your order has shipped\", one counts how many messages the customer sent, and one actually answers the question. Each call was e",
+          "titre_fr": "Toutes les étapes ne nécessitent pas de LLM : Identifiez les appels que le code simple peut remplacer"
+        },
+        {
+          "note": 6,
+          "motif": "Redondance avec le point 2, mais source différente",
+          "couverture": 1,
+          "titre": "Red Hat Brings Autonomous AI Agents Under Enterprise Control with Red Hat AI 3.6",
+          "source": "01net",
+          "lien": "https://finance.yahoo.com/technology/ai/articles/red-hat-brings-autonomous-ai-141500209.html",
+          "date": "2026-12-08T17:15:00+00:00",
+          "resume": "Red Hat, the world’s leading provider of open source solutions, today announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The ...",
+          "titre_fr": "Red Hat place les agents IA autonomes sous le contrôle d’entreprise avec Red Hat AI 3.6"
+        },
+        {
+          "note": 6,
+          "motif": "Guide pratique de scripts Python pour automatiser les appels LLM",
+          "couverture": 1,
+          "titre": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+          "source": "KDnuggets",
+          "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0h4YXpOTndlMzladkRJbnYxd2dRZGZXa1Q5ZHUwWFhvYVJ2TnpTVmlRMVdWXzZLc0Z4RnF4RzBqcV9vZHh4VE9kaXRmME5MeVdLNHJUclNUY3RYcGZ4T1NRaVdHSXQ1WFQxc3hidmJ1dHR5ZXpScnBwc0gxcTNYMkQycFcxX1V2ZnB2cUY3LVFZcHV3elcw?oc=5",
+          "date": "2026-12-08T13:06:08+00:00",
+          "resume": "",
+          "titre_fr": "5 scripts Python utiles pour automatiser votre flux d’appels d’outils LLM"
+        },
+        {
+          "note": 5,
+          "motif": "Spéculation sur intégration ChatGPT/Claude/Gemini, intérêt modéré",
+          "couverture": 1,
+          "titre": "Apple HomeView : ChatGPT, Claude et Gemini arriveraient sur l'écran connecté",
+          "source": "Clubic",
+          "lien": "https://www.clubic.com/actualite-643408-apple-homeview-chatgpt-claude-et-gemini-arriveraient-sur-l-ecran-connecte.html",
+          "date": "2026-12-08T16:07:00+00:00",
+          "resume": "Le HomeView, l'écran connecté d'Apple, devrait voir apparaître des concurrents de Siri très prochainement. Les principaux LLM devraient avoir leur version vocale sur l'appareil, pour l'instant pas encore disponible en France.",
+          "titre_fr": "Apple HomeView : ChatGPT, Claude et Gemini arriveront sur l’écran connecté"
+        },
+        {
+          "note": 5,
+          "motif": "Ajout d’un portail API, amélioration fonctionnelle mais peu révolutionnaire",
+          "couverture": 1,
+          "titre": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+          "source": "InfoQ",
+          "lien": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "date": "2026-12-08T09:14:00+00:00",
+          "resume": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpo",
+          "titre_fr": "Amazon API Gateway ajoute un portail API pour découvrir les API et points d’accès IA"
+        }
+      ]
+    },
+    {
+      "nom": "Évaluation, Sécurité & Robustesse",
+      "resume": "Plusieurs contributions portent sur la fiabilité des LLM : durcissement des évaluations et pipelines de production, défaillances des fournisseurs de secours d’API, jeux de données « Golden » pour des évaluations honnêtes, inquiétudes autour des « prompt zombies », limites cryptographiques et modèles qui chutent sous TASTE.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Problème concret d’API fallback LLM, très utile aux praticiens",
+          "couverture": 2,
+          "titre": "Why Your LLM API Fallback Provider Setup Fails When the Outage Hits",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/why-your-llm-api-fallback-provider-setup-fails-when-the-outage-hits/",
+          "date": "2026-12-09T06:06:36+00:00",
+          "resume": "LLM api fallback provider setup lives or dies on testing: the backup model's output format, tool-call order and per-token price all differ from your primary. A 200-request replay against the backup shows how many outputs your own parser rejects.",
+          "titre_fr": "Pourquoi votre configuration de secours d’API LLM échoue lors d’une panne"
+        },
+        {
+          "note": 7,
+          "motif": "Débat sur restriction LLM en cryptographie, implications publiques",
+          "couverture": 1,
+          "titre": "Grubbs Essay: Restricting LLM Access for Cryptography Research Would Devastate Public Scholarship",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVF9lZlpXTG5sd3lHQXBvbUUwVkFiNC1GUzVHVkJyNG11NHRxazdaaFB3aDBFMUYyNXY5Q1BwdXUtdzVJREVmVWVFYTNuemRqSHVLYUFCdVVjYjZwTFowQ1NyTHNpSDhwZThoWEtCOFI1WExUVXo3M1ZnUXhEVmVkUFM4MlNuRTJNMWRRRHJObEljU2pTN0pvakN5ODhjSUlJc2xHTVhVOA?oc=5",
+          "date": "2026-12-08T22:57:21+00:00",
+          "resume": "",
+          "titre_fr": "Essai de Grubbs : Restreindre l’accès aux LLM pour la recherche en cryptographie détruira la recherche publique"
+        },
+        {
+          "note": 6,
+          "motif": "Discussion sur durcissement de l'évaluation LLM et pipelines production",
+          "couverture": 1,
+          "titre": "AI Build Commons Bengaluru 2026: Hardening LLM Evaluation, Production AI Pipelines, and Agentic Commerce Infrastructure + Video",
+          "source": "Howl.Link",
+          "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SYl9WalZTdk5mSWM1dTRLdFdEZFo5UG5SNTAzd21hQVZobVVhU3UtellNYktFbm9IdUJj?oc=5",
+          "date": "2026-12-09T08:04:20+00:00",
+          "resume": "",
+          "titre_fr": "AI Build Commons Bengaluru 2026 : Renforcer l’évaluation des LLM, les pipelines IA en production et l’infrastructure du commerce agentique + vidéo"
+        },
+        {
+          "note": 6,
+          "motif": "Réitération du même débat, moins original que le précédent",
+          "couverture": 1,
+          "titre": "Grubbs: LLM Crypto Limits a 'Catastrophe' for Public Research",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPellVWThxN1FBQmtjT0R3T1pOeFRkRHh5NHFhMW1mX0VaNGJNc2hpMG9Wbm05ZGlRUEFlLWp4cjF4c2VZX0NXZ2RNTGV5cGJnWnh4bHFQUzdRaUhxOWJWWXlRUmlRNDNlTng3NDMwY1N3ek4zQ0RuOFU3c2IzV2lwOUN0TUtsclhsSC1DaWhn?oc=5",
+          "date": "2026-12-08T22:57:21+00:00",
+          "resume": "",
+          "titre_fr": "Grubbs : Les limites des LLM en cryptographie, une « catastrophe » pour la recherche publique"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion sur les « prompt zombies », peu d’impact factuel",
+          "couverture": 1,
+          "titre": "Everyday philosophy: Prompt zombies are taking over our schools",
+          "source": "The New European",
+          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUYydVdYVlQwRHVVeF9aRHFodW9BNFI2WTNTMVY0akdiZUdreS1BY1VrRnhpajJaMXEySDhFOHlBbm1jZnRta2V4YTVnN0REQmc2ZFJpc1VUeTF6QWtjeUw2TGtJRFFGNjlkUVFLWTFhVk1nbzZrX2NZMWt5di01NW0xQkZ2Qnc3dHBYMHQwUmV3aDc5dFU1aUliNDNFcVdQd2lpMk9qdzdZU3Q4M2c?oc=5",
+          "date": "2026-12-09T00:00:00+00:00",
+          "resume": "",
+          "titre_fr": "Philosophie du quotidien : les zombies de prompts envahissent nos écoles"
+        },
+        {
+          "note": 3,
+          "motif": "Résultat de benchmark marginal, peu d’intérêt général",
+          "couverture": 1,
+          "titre": "fjzzq2002: Strongest models fall below chance on TASTE without a shortcut",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BN0ltMnc2SnMxS3ZhdTZVdzE5dTl3U0FCUTUxbmRKNGtibUZOSHQ2dWkzbGl2RGpQYUIyWG9xeU9Bdw?oc=5",
+          "date": "2026-12-08T22:16:31+00:00",
+          "resume": "",
+          "titre_fr": "fjzzq2002 : Les modèles les plus puissants chutent sous le hasard sur TASTE sans raccourci"
+        }
+      ]
+    },
+    {
+      "nom": "Modèles émergents & Paradigmes décisionnels",
+      "resume": "Des travaux explorent de nouveaux modèles d’IA qui remettent en cause les LLM traditionnels : décisionnels alternatifs à JEV, programmation d’espaces de poids, et le Prelude 9B, un LLM européen ouvert aux journaux de logs.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Présentation de nouveaux modèles décisionnels challengant les LLM classiques",
+          "couverture": 1,
+          "titre": "Beyond JEV: The Emerging AI Decision Models Challenging Traditional LLMs",
+          "source": "AI Insider",
+          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNElDX2RFU1hXOFVzcWhBbWtVNE4wd013d2ZwOFBfM1R5dHhOUkVHbmJnSWEwV1Y4TGliUUJXVWt0bmVBdUw3MXJTZ0tKYUZ4YkJFa28zMTVzcjdYNXJnSWFOUjlUUWpTUVhOd05mZW1FZDNpcW1EeXUycVZGd1d0ektVZDM0d25TaFZXcHRHWUZJVFhSY21CSl9iTlFFTUszbldJbDRGMDZDRkxIV2c?oc=5",
+          "date": "2026-12-09T09:21:41+00:00",
+          "resume": "",
+          "titre_fr": "Au‑delà de JEV : Les nouveaux modèles de décision en IA qui remettent en cause les LLM traditionnels"
+        },
+        {
+          "note": 6,
+          "motif": "Annonce d’un LLM européen ouvert, pertinence régionale",
+          "couverture": 1,
+          "titre": "Prelude 9B - Un LLM européen ouvert jusqu'aux logs",
+          "source": "Korben",
+          "lien": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+          "date": "2026-12-08T10:16:07+01:00",
+          "resume": "OpenEuroLLM sort Prelude 9B, un modèle en 35 langues publié avec son code, ses logs et presque toutes ses données. Ce qu'il vaut, et pourquoi ce n'est pas encore un chatbot.",
+          "titre_fr": "Prelude 9B - Un LLM européen ouvert jusqu’aux journaux"
+        }
+      ]
+    },
+    {
+      "nom": "Applications & Cas d’usage",
+      "resume": "Les LLM sont déployés dans des contextes variés : agents autonomes en sandbox, scriptage LLM pour de grands jeux de données, chatbots pour l’apprentissage des langues, décodage EEG via BrainLLM, attaques assistées par LLM, et réflexions sur la conscience interne des modèles.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Lancement de Red Hat AI 3.6 avec agents autonomes, impact industriel",
+          "couverture": 1,
+          "titre": "Red Hat AI 3.6 runs autonomous agents in a sandbox",
+          "source": "Techzine Global",
+          "lien": "https://www.techzine.eu/news/infrastructure/146434/red-hat-ai-3-6-runs-autonomous-agents-in-a-sandbox/",
+          "date": "2026-12-09T09:33:30+00:00",
+          "resume": "Red Hat releases AI 3.6. New features include OpenShell for isolated agent execution, a generally available MCP Gateway, and multi-cluster ...",
+          "titre_fr": "Red Hat AI 3.6 exécute des agents autonomes dans un bac à sable"
+        },
+        {
+          "note": 7,
+          "motif": "Détection d’attaques LLM‑assistées, enjeu majeur de cybersécurité",
+          "couverture": 2,
+          "titre": "CrowdStrike identifies LLM-assisted attacks against Apereo CAS",
+          "source": "SC Media",
+          "lien": "https://www.scworld.com/brief/crowdstrike-identifies-llm-assisted-attacks-against-apereo-cas",
+          "date": "2026-12-08T20:27:21-05:00",
+          "resume": "In a report by Infosecurity Magazine, researchers detailed a series of cyberattacks targeting three companies through the exploitation of the Apereo Central Authentication Service, a widely used open-source single sign-on platform.",
+          "titre_fr": "CrowdStrike détecte des attaques assistées par LLM contre Apereo CAS"
+        },
+        {
+          "note": 6,
+          "motif": "BrainLLM capable de décoder EEG, avancée de recherche prometteuse",
+          "couverture": 1,
+          "titre": "Sabi says its BrainLLM preview can describe what people saw from EEG signals",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9qc0dYNExzZGJSNmdIYnBOV1NxbXZYcElLZGlXMkJ0cThyeTFMSHdwWEljYzVlUnA0bGR3aDU0bGlsQQ?oc=5",
+          "date": "2026-12-09T01:33:29+00:00",
+          "resume": "",
+          "titre_fr": "Sabi affirme que son aperçu BrainLLM peut décrire ce que les gens ont vu à partir des signaux EEG"
+        },
+        {
+          "note": 5,
+          "motif": "Coût du dataset EmiliaDuplex intéressant, mais portée limitée",
+          "couverture": 1,
+          "titre": "Amphion says LLM scripting for its 55,800-hour EmiliaDuplex dataset cost about $1,000",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ncXM1MnVlY2ItS1VkbXNYWi0zZlpQMjFSbEEzNEZKT2U4VFJnVllMamVpTVhpWHhGMEtWcXpwRjBDUQ?oc=5",
+          "date": "2026-12-09T08:43:39+00:00",
+          "resume": "",
+          "titre_fr": "Amphion indique que le script LLM pour son jeu de données EmiliaDuplex de 55 800 heures a coûté environ 1 000 $"
+        },
+        {
+          "note": 5,
+          "motif": "Étude académique sur profils cognitivo‑motivaux, niche scientifique",
+          "couverture": 1,
+          "titre": "How cognitive–motivational profiles relate to self-regulated language learning with LLM chatbots: an epistemic network analysis",
+          "source": "Frontiers",
+          "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nS2U3UTE5Y3Z4aFZqTlVFaFppY2ZxcmtaT3dUOGE4MlMtal9zVlF3cUNCUU5Pdlh3YUk1d3dBV0FfRUtGcHFqSVhhVXpRelNJZjgzbHZYMWdKa0YzejhDbXlJZmwwXzlHS2QtRjFqRy0?oc=5",
+          "date": "2026-12-09T06:35:31+00:00",
+          "resume": "",
+          "titre_fr": "Comment les profils cognitivo‑motivations influencent l’apprentissage autonome des langues avec les chatbots LLM : une analyse de réseau épistémique"
+        },
+        {
+          "note": 5,
+          "motif": "Curiosité sur conversation interne LLM, sujet de niche",
+          "couverture": 1,
+          "titre": "What's It Like to Chat With an LLM About Its Internal Life?",
+          "source": "HotAir",
+          "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeU5MUG1fbU9YdlphWUFRRzJVNjJsY3pDVDI1Vy1jRjJFb0xPcU8zdEZ5WEdfampxVTlwVnZ1LXV1VmpMd2FDU3ZaLXJURWM5bGZRWUZ3NVZLc1BaeFNNVUNLSU1pa2xRM1RVbGZlM1p5MUhsaExneXRfSzlWYWlZd3lzUVh4elFvdEF2anNEMkFkWUpiVUkwZkdaWVJnbXdVU1g1bHQ5RFFvVllI?oc=5",
+          "date": "2026-12-08T21:40:00+00:00",
+          "resume": "",
+          "titre_fr": "Quel est le ressenti d’une conversation avec un LLM sur sa propre vie interne ?"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion francophone similaire au point 13, impact limité",
+          "couverture": 1,
+          "titre": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "source": "Hacker News",
+          "lien": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "date": "2026-12-08T19:57:30+00:00",
+          "resume": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 360 # Comments: 144",
+          "titre_fr": "Un cri de cœur chiffré : restreindre l’usage des LLM pour la recherche en cryptographie est néfaste"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Interview sur stress‑tests d’agents, pertinent pour la sécurité IA",
+          "couverture": 1,
+          "titre": "From Waymo simulations to voice AI evals: Brooke Hopkins on how Coval stress-tests agents",
+          "source": "Dealroom",
+          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWp1UVJqRG5jbmdVM2FuZnNtYUpuWHVqaktEOFBJYVY1NV9sNWhENlZkZE5pWjBVdkxoRnJYN1B2aXRwTmdpVXZNbUo2Ri1maVpZUlhoa0QtaTBxVzhPNy1jM240TkJPTWtyVlh1akhybTIyaktsSmhhN1lvQjhSUkU3MDdfTmcxNVFvN2RQMlA3ZkN3MFRNVWlDYkg3OTRsNkZ6V1dJSkJ2eXh2ZmxHekhGb1dxRFVaVDlmcmFGVQ?oc=5",
+          "date": "2026-12-09T07:19:13+00:00",
+          "resume": "",
+          "titre_fr": "Des simulations Waymo aux évaluations d’IA vocale : Brooke Hopkins explique comment Coval soumet les agents à des tests de résistance"
+        },
+        {
+          "note": 6,
+          "motif": "Nouvel outil CLI LLM avec raisonnement, utile pour développeurs",
+          "couverture": 1,
+          "titre": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "source": "Simon Willison",
+          "lien": "https://simonwillison.net/2026/Dec/7/llm/",
+          "date": "2026-12-07T23:57:32+00:00",
+          "resume": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land i",
+          "titre_fr": "L’outil CLI LLM avec raisonnement, points d’accès OpenAI et intégration à Datasette (Datasette Advent Day 7)"
+        },
+        {
+          "note": 4,
+          "motif": "Annonce de meetup, contenu promotionnel plutôt que nouveauté",
+          "couverture": 1,
+          "titre": "SGLang × Ricursive Meetup at NeurIPS 2026",
+          "source": "Superpower Daily",
+          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUhOVkduN0hFNUw2Rl92Q2t6Q2JseWsyMEhzcWdMMF9Zc3E2NTE1YW9kWG4xSmdZeGNqNTd1R01BZ3J2NTlsNk00SUNiZDlmc2N0R2pBWC1CNHh3bGxLc21LYWxNNTQyOV8tVUVyVzd1eTVheTRqcGpaSExUN3Axb1p1d0p1eWVzMXJEd0M1U19kVEw1TTc4Q3MydF8wUGtvdG9FTmNCTUNBVEc4Uk9wNw?oc=5",
+          "date": "2026-12-09T08:16:56+00:00",
+          "resume": "",
+          "titre_fr": "SGLang × Ricursive Meetup au NeurIPS 2026"
+        },
+        {
+          "note": 4,
+          "motif": "Analyse de visibilité IA liée à la langue, sujet très spécialisé",
+          "couverture": 1,
+          "titre": "Visibilité dans les IA : quel rôle joue la langue d’un site dans les citations des LLM ?",
+          "source": "Blog du Modérateur",
+          "lien": "https://www.blogdumoderateur.com/visibilite-ia-role-langue-site-citations-llm-weglot/",
+          "date": "2026-12-08T08:53:25+00:00",
+          "resume": "Traduire quelques pages ne garantit pas d'apparaître dans les réponses de ChatGPT, Claude ou Google. CMO de Weglot, Eugène Ernoult explique à BDM pourquoi les sujets clés doivent être traités sur chaque marché visé, et comment les choisir.",
+          "titre_fr": "Visibilité dans les IA : quel rôle joue la langue d’un site dans les citations des LLM ?"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The VERDICT is in: Sophos at Black Hat Europe 2026",
+      "source": "Sophos",
+      "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFBhU3dMSlpqb3N6OExlMXdUbDVsTlN4YmRoSXBuSXRXMnB5dWdlNFFWcmUzS3d4Z3BDWmJ2MDJuOTVDNlNzbUI5X1N2UVpiVVBkd0FwbmMtLXpDMEJ3Vk1IQlh3dmJVZW9XeUF0YzlPTTFyalNCdEVPR08xNlpPTzZzdE9vUEx2c1dn?oc=5",
+      "date": "2026-12-09T11:08:23+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The future of personalised interior design",
+      "source": "Luxury Lifestyle Magazine",
+      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmFKdklWekZJMzByUDBVT0RpaE9HQTNaMG5FMF9JakQ5WlRXTUhmRXlraU82UGlNb0ZOM1Jib3NkTWVfR3lFNUtNdUI2UW1ReVRZWTA2UVhFamVvX1NjSWEtMGdjRlpDYjNDWUIyY21XR3JmV1U0dWo1SnVGU2tnd0ZwZjBQdFJjcU1KS1JkMWZaQ1ppOG4xMVp6eGlQalk?oc=5",
+      "date": "2026-12-09T11:00:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "MiniMax stock surges 90% from November low: Is more upside ahead?",
+      "source": "TradingView",
+      "lien": "https://www.msn.com/en-us/news/other/minimax-stock-surges-90-from-november-low-is-more-upside-ahead/ar-AA2javjK",
+      "date": "2026-12-09T07:17:00+00:00",
+      "resume": "MiniMax Group stock has staged a comeback in the past few days, moving from a low of $86.45 in November to the current $174.4. It has jumped by over 90% after releasing its latest AI foundation model ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Beyond bullion: How collectors judge the value of limited edition silver",
+      "source": "Luxury Lifestyle Magazine",
+      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWRaUFBpYm1CRzRUV0F3Wm93UHo5eC15bk8zS0dxNkNGR19ncmpKbEFhNTBwbDRlR2dFTlY1amdtUlNHRXRJUlRaUUlKbVhNN3VaaFhKZXgteXowZlZkQ3JNUFlUVG5qM2haWlFrSENnbDhKemNTekJXZEhINVNydGpsalcwMjM3aFVvRHVYeXB1d0twRFE0Wno4ZVZodG1UeHA5Q3dRTEdZUWRZNjNoN1J5NkNaQQ?oc=5",
+      "date": "2026-12-09T07:09:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "CLAT 2028: Exam Date, Syllabus, Eligibility, Preparation, Question Paper",
+      "source": "Jagran Josh",
+      "lien": "https://www.msn.com/en-in/news/other/clat-2028-exam-date-syllabus-eligibility-preparation-question-paper/ar-AA2ja9W2",
+      "date": "2026-12-09T06:11:57+00:00",
+      "resume": "CLAT 2028 is the Common Law Admission Test conducted by the Consortium of National Law Universities (NLUs) for admission to undergraduate (UG) and postgraduate (PG) law programmes offered by ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "South Korea's Daum, acquired by Upstage, raises 60 billion won at approximately $227 million valuation",
+      "source": "BigGo Finance",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50OHBsV2xkNXhQaXhNaDFaZTRTZ292OGFUMDlwSE5rV2h2ajdKdDdBTkFVWWlmUUFpaDQ4WW4zZkU4YTFvaFNIb3dITEdUemUwazZHMS1pd0V0Rk9tZXJ2bEtHRS0zUGE3UlZjcjJfLU9ucmJNX2c?oc=5",
+      "date": "2026-12-09T02:59:01+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Weight space programming may not be what you think",
+      "source": "alphaXiv",
+      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnVZZWNPTzBrVzdLTTZiSE5Ha3JzUDJfdmNyNVdOZHRKamhMbUhCXzlqbkczTzdlY1M4MENuZUxYQUQ1T3dVTHpqTWdVX2xaNWdiS1NyMGFEazNHWWk2OFVMa2ZuQ3NYWlBlSkkzc0VvQzdIeDBSdmZwYTJZT3JaOWYtWks1NG9KV0E0Q01xbm4wNVdwRlU1LTNadFM?oc=5",
+      "date": "2026-12-09T02:17:24+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Gaonchips Deploys AI Agents for Chip Design",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yOXd2WGxkNzJDNjdCM0ZXQ0lITlR6amQ2VERTWkFOSEVYVk5EMTFoeUpjNTY2anBsb2tGTEVXZ083aFBUcGtyZnN6dFJiSUZHMUtmVGFhczVRVmlIT3JiNUZkQVJ4ZlE?oc=5",
+      "date": "2026-12-09T01:01:04+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "ILNU’s LLM scholars visit JSW-SPP on IIMA campus",
+      "source": "Ahmedabad Mirror",
+      "lien": "https://www.ahmedabadmirror.com/ilnus-llm-scholars-visit-jsw-spp-on-iima-campus/81927781.html",
+      "date": "2026-12-09T00:59:23+00:00",
+      "resume": "Scholars pursuing an LLM with specialisations in constitutional and administrative law and criminal and securities law at the Institute of Law, Nirma University, visited the JSW School of Public ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Machine learning beats FMEA-based supply chain risk framework in audited evaluation",
+      "source": "Bioengineer.org",
+      "lien": "https://bioengineer.org/machine-learning-beats-fmea-based-supply-chain-risk-framework-in-audited-evaluation/",
+      "date": "2026-12-09T00:32:35+00:00",
+      "resume": "A leakage-audited evaluation on 180,519 supply chain records found that a six-layer FMEA decision architecture, including a GPT-4o augmentation pilot, offered no classification advantage over simpler ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Golden Dataset for AI Agents: Build an Honest Eval Set",
+      "source": "explainx.ai",
+      "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVpkNnl3QXhEbWkxZnJISFBLY0EtXzJpc0ZCZGhPckhtOThtR2VrTWVKYlBwRDZTMXRsUWNJMFcwWE9ydU03MnlrcUxEcUxtbU5IVzQtaTRTMGV4YXF0N1I4NVZPZkxERWV6QWwtNVU4YTgzRmJzbjd6VlYtaTlhWTk4YTZsX1hlV05FaG5jWXlYeVdBeHc?oc=5",
+      "date": "2026-12-09T00:00:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "RTX Spark o RTX 5090 para IA local: elige según el modelo",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/rtx-spark-o-rtx-5090-para-ia-local-elige-segun-el-modelo",
+      "date": "2026-12-08T22:22:20+00:00",
+      "resume": "RTX Spark o RTX 5090 para ejecutar LLM en local: memoria por configuración, pruebas de PCWorld y LMSYS, y precio en España de un portátil de 128 GB.",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Présentation de nouveaux modèles décisionnels challengant les LLM classiques",
+      "couverture": 1,
+      "titre": "Beyond JEV: The Emerging AI Decision Models Challenging Traditional LLMs",
+      "source": "AI Insider",
+      "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNElDX2RFU1hXOFVzcWhBbWtVNE4wd013d2ZwOFBfM1R5dHhOUkVHbmJnSWEwV1Y4TGliUUJXVWt0bmVBdUw3MXJTZ0tKYUZ4YkJFa28zMTVzcjdYNXJnSWFOUjlUUWpTUVhOd05mZW1FZDNpcW1EeXUycVZGd1d0ektVZDM0d25TaFZXcHRHWUZJVFhSY21CSl9iTlFFTUszbldJbDRGMDZDRkxIV2c?oc=5",
+      "date": "2026-12-09T09:21:41+00:00",
+      "resume": "",
+      "titre_fr": "Au‑delà de JEV : Les nouveaux modèles de décision en IA qui remettent en cause les LLM traditionnels"
+    },
+    {
+      "note": 8,
+      "motif": "Problème concret d’API fallback LLM, très utile aux praticiens",
+      "couverture": 2,
+      "titre": "Why Your LLM API Fallback Provider Setup Fails When the Outage Hits",
+      "source": "Startup Fortune",
+      "lien": "https://startupfortune.com/why-your-llm-api-fallback-provider-setup-fails-when-the-outage-hits/",
+      "date": "2026-12-09T06:06:36+00:00",
+      "resume": "LLM api fallback provider setup lives or dies on testing: the backup model's output format, tool-call order and per-token price all differ from your primary. A 200-request replay against the backup shows how many outputs your own parser rejects.",
+      "titre_fr": "Pourquoi votre configuration de secours d’API LLM échoue lors d’une panne"
+    },
+    {
+      "note": 7,
+      "motif": "Lancement de Red Hat AI 3.6 avec agents autonomes, impact industriel",
+      "couverture": 1,
+      "titre": "Red Hat AI 3.6 runs autonomous agents in a sandbox",
+      "source": "Techzine Global",
+      "lien": "https://www.techzine.eu/news/infrastructure/146434/red-hat-ai-3-6-runs-autonomous-agents-in-a-sandbox/",
+      "date": "2026-12-09T09:33:30+00:00",
+      "resume": "Red Hat releases AI 3.6. New features include OpenShell for isolated agent execution, a generally available MCP Gateway, and multi-cluster ...",
+      "titre_fr": "Red Hat AI 3.6 exécute des agents autonomes dans un bac à sable"
+    },
+    {
+      "note": 7,
+      "motif": "Interview sur stress‑tests d’agents, pertinent pour la sécurité IA",
+      "couverture": 1,
+      "titre": "From Waymo simulations to voice AI evals: Brooke Hopkins on how Coval stress-tests agents",
+      "source": "Dealroom",
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWp1UVJqRG5jbmdVM2FuZnNtYUpuWHVqaktEOFBJYVY1NV9sNWhENlZkZE5pWjBVdkxoRnJYN1B2aXRwTmdpVXZNbUo2Ri1maVpZUlhoa0QtaTBxVzhPNy1jM240TkJPTWtyVlh1akhybTIyaktsSmhhN1lvQjhSUkU3MDdfTmcxNVFvN2RQMlA3ZkN3MFRNVWlDYkg3OTRsNkZ6V1dJSkJ2eXh2ZmxHekhGb1dxRFVaVDlmcmFGVQ?oc=5",
+      "date": "2026-12-09T07:19:13+00:00",
+      "resume": "",
+      "titre_fr": "Des simulations Waymo aux évaluations d’IA vocale : Brooke Hopkins explique comment Coval soumet les agents à des tests de résistance"
+    },
+    {
+      "note": 7,
+      "motif": "Détection d’attaques LLM‑assistées, enjeu majeur de cybersécurité",
+      "couverture": 2,
+      "titre": "CrowdStrike identifies LLM-assisted attacks against Apereo CAS",
+      "source": "SC Media",
+      "lien": "https://www.scworld.com/brief/crowdstrike-identifies-llm-assisted-attacks-against-apereo-cas",
+      "date": "2026-12-08T20:27:21-05:00",
+      "resume": "In a report by Infosecurity Magazine, researchers detailed a series of cyberattacks targeting three companies through the exploitation of the Apereo Central Authentication Service, a widely used open-source single sign-on platform.",
+      "titre_fr": "CrowdStrike détecte des attaques assistées par LLM contre Apereo CAS"
+    }
+  ],
+  "articles_notes": 25,
+  "liens_google": 14,
+  "videos": null,
+  "podcasts": null
+}

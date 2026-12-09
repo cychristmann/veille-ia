@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
 type: "concept"
-community: "Veille France 2026-11-25 : Santé, médecine et recherche"
+community: "Triche par IA en Corée du Sud, les examens sous haute tension"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25__Santé_médecine_et_recherche
+  - community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension
 ---
 
 # Claude Duet
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Santé_médecine_et_recherche
+#graphify/concept #graphify/EXTRACTED #community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension

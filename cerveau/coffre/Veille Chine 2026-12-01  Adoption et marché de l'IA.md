@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-01-t1.md"
 type: "document"
-community: "Lenovo"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[虎嗅网]] - `cites` [EXTRACTED]
 - [[驱动之家]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lenovo
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

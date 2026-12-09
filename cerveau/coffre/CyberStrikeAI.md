@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "GPT-6 Luna"
+community: "CyberStrikeAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Luna
+  - community/CyberStrikeAI
 ---
 
 # CyberStrikeAI
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna
+#graphify/concept #graphify/EXTRACTED #community/CyberStrikeAI

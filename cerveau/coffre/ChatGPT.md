@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
+- [[Agentic Commerce Protocol]] - `references` [EXTRACTED]
 - [[Amex]] - `references` [EXTRACTED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
@@ -19,6 +20,7 @@ tags:
 - [[Dossier L’IA comme solution à la pénurie de compétences]] - `conceptually_related_to` [EXTRACTED]
 - [[Mastercard]] - `references` [EXTRACTED]
 - [[Minor Hotels]] - `references` [EXTRACTED]
+- [[Mustafa Suleyman]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "How to Test LLM State Tracking With a StateBench-Style Deployment Log"
+community: "Hôpital Émile-Muller"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log
+  - community/Hôpital_Émile-Muller
 ---
 
 # InvestAI
 
-#graphify/concept #graphify/EXTRACTED #community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log
+#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller

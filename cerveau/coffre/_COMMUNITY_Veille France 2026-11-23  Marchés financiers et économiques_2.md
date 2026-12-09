@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Insee]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[Veille Chine 2026-11-24  Autres articles]] - document - veilles/veille-ia-cn-2026-11-24-t6.md
 
 ## Live Query (requires Dataview plugin)
 

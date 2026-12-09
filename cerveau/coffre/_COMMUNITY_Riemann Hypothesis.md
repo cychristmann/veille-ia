@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Riemann Hypothesis
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[ARTEX]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
-- [[Crystal Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[European Commission]] - concept - dossiers/2026-11-21-1.md
-- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
-- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[ODNI]] - concept - dossiers/2026-11-27-1.md
-- [[Onyx Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[Sysper]] - concept - dossiers/2026-11-21-1.md
-- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
+- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
+- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
+- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27  Agents et applications métier]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-13  Industrie et fabrication]]
-- 2 edges to [[_COMMUNITY_Storm-3358_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
-- 1 edge to [[_COMMUNITY_MedGemma 2_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Technologie, modèles et infrastructures]]
-- 1 edge to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_Commission européenne]]
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
 
 ## Top bridge nodes
-- [[ARTEX]] - degree 25, connects to 12 communities
-- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community
+- [[Levent Alpöge]] - degree 12, connects to 6 communities
+- [[Riemann Hypothesis]] - degree 11, connects to 6 communities
+- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 1 community

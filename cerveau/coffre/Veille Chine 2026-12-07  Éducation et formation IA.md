@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-14"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14
+  - community/Veille_Chine_2026-11-29
 ---
 
 # Veille Chine 2026-12-07 : Éducation et formation IA
@@ -19,4 +19,4 @@ tags:
 - [[智数学院顺利举办研究生教学改革交流会]] - `references` [EXTRACTED]
 - [[第17期贸大卓越博士研究生学术论坛——人工智能与数据科学学院第四届博士生论坛举办]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

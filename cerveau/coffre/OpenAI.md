@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # OpenAI
@@ -17,6 +17,7 @@ tags:
 - [[AI Kill-Switch]] - `references` [EXTRACTED]
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
 - [[AgentMon Live]] - `references` [EXTRACTED]
+- [[Agentic Commerce Protocol]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Amplitude Wave]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
@@ -60,12 +61,14 @@ tags:
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Dots (OpenAI Agent)]] - `references` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
+- [[European Union]] - `calls` [EXTRACTED]
 - [[FTC (États-Unis)]] - `references` [EXTRACTED]
-- [[Feuilleton  Débat international sur le ralentissement de l’IA]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]] - `conceptually_related_to` [EXTRACTED]
 - [[Feuilleton  Renforcement de la sécurité IA après faiblesses cryptographiques]] - `references` [EXTRACTED]
+- [[Feuilleton Débat international et alertes sur le contrôle et les risques de perte de contrôle de l’IA]] - `references` [EXTRACTED]
 - [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
+- [[Feuilleton Prolifération et gouvernance sécurisée des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute après la chute des sociétés liées à l'IA]] - `references` [EXTRACTED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-5.6]] - `references` [EXTRACTED]
@@ -78,13 +81,14 @@ tags:
 - [[July 2026 AI Incident]] - `references` [EXTRACTED]
 - [[LVMH]] - `references` [EXTRACTED]
 - [[Legal Advocates for Science & Technology (LASST)]] - `references` [EXTRACTED]
+- [[Legislative Regulation of AI]] - `references` [EXTRACTED]
 - [[Leopold Aschenbrenner]] - `references` [EXTRACTED]
 - [[METR]] - `references` [EXTRACTED]
 - [[ML-KEM]] - `references` [EXTRACTED]
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
 - [[Medicare (Australie)]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
-- [[Microsoft]] - `references` [EXTRACTED]
+- [[Microsoft]] - `conceptually_related_to` [INFERRED]
 - [[Mubadala]] - `references` [EXTRACTED]
 - [[NSA]] - `conceptually_related_to` [INFERRED]
 - [[Navier-Stokes Problem]] - `references` [EXTRACTED]
@@ -96,6 +100,7 @@ tags:
 - [[OpenAI vs Apple Legal Dispute]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
 - [[P-256]] - `references` [INFERRED]
+- [[Perplexity]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Perplexité (métrique)]] - `references` [EXTRACTED]
 - [[Poincaré Conjecture 4D]] - `references` [EXTRACTED]
@@ -111,7 +116,7 @@ tags:
 - [[Tribunal fédéral de San Jose]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[US Criminal Investigation]] - `references` [EXTRACTED]
-- [[Union européenne]] - `calls` [EXTRACTED]
+- [[Union européenne]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
@@ -171,6 +176,7 @@ tags:
 - [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
+- [[Zscaler]] - `references` [EXTRACTED]
 - [[dots]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

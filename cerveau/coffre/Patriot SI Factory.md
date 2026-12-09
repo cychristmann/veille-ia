@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Cisco"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Patriot SI Factory
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Vertiv]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cisco
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

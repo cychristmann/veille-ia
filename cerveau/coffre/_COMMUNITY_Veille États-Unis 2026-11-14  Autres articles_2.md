@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Figma Multiplayer Agent Platform]] - concept - veilles/veille-ia-dev-2026-12-02-t4.md
+- [[Bifrost]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 

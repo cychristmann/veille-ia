@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Technical Marking
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
-- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - document - feuilletons/f-0036.md
-- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Mathlib]] - concept - feuilletons/f-0036.md
-- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
-- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[ANSSI]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Inria]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[lemagit.fr]] - concept - dossiers/2026-11-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
-- 1 edge to [[_COMMUNITY_HM Treasury_1]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
+- 1 edge to [[_COMMUNITY_YouTube_2]]
+- 1 edge to [[_COMMUNITY_ONU]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 11, connects to 5 communities
-- [[Isabelle Gallagher]] - degree 2, connects to 1 community
-- [[Feuilleton  Preuve assistée par IA de l’hypothèse de Riemann]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community
+- [[ANSSI]] - degree 3, connects to 1 community

@@ -35,12 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 3 edges to [[_COMMUNITY_Copilot_2]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Copilot_3]]
 - 2 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_Haiku 5.5]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]]
+- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
@@ -48,3 +49,4 @@ SORT file.name ASC
 - [[Veille Outils & code 2026-12-01]] - degree 10, connects to 3 communities
 - [[Grok Build]] - degree 6, connects to 3 communities
 - [[NightFalcon]] - degree 3, connects to 1 community
+- [[Red Hat AI]] - degree 2, connects to 1 community

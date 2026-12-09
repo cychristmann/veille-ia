@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
+source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "document"
-community: "Souveraineté numérique et IA"
+community: "Veille Outils & code 2026-11-14 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Souveraineté_numérique_et_IA
+  - community/Veille_Outils__code_2026-11-14__Autres_articles
 ---
 
 # Veille France 2026-11-15
@@ -30,4 +30,4 @@ tags:
 - [[This Is Unreal (Spectacle)]] - `references` [EXTRACTED]
 - [[Universités britanniques]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Souveraineté_numérique_et_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Autres_articles

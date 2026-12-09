@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t6.md"
 type: "concept"
-community: "António Guterres"
+community: "ONU"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/António_Guterres
+  - community/ONU
 ---
 
 # Israel Aerospace Industries
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-24]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/António_Guterres
+#graphify/concept #graphify/EXTRACTED #community/ONU

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "HM Treasury"
+community: "Datasette"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/Datasette
 ---
 
 # Datasette
@@ -25,4 +25,4 @@ tags:
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 - [[datasette-maplibre]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HM_Treasury
+#graphify/code #graphify/EXTRACTED #community/Datasette

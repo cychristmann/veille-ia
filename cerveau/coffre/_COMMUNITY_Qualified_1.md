@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Incident de triche à l'examen coréen via IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Initiatives d'éducation et de recherche en IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Risques de bulle et volatilité du marché de l'IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

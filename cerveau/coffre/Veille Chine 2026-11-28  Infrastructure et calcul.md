@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t1.md"
 type: "document"
-community: "Trust3 AI"
+community: "WSJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/WSJ
 ---
 
 # Veille Chine 2026-11-28 : Infrastructure et calcul
 
-#graphify/document #graphify/EXTRACTED #community/Trust3_AI
+#graphify/document #graphify/EXTRACTED #community/WSJ

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "SpaceX"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/NSA_National_Security_Agency
 ---
 
 # FCC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Project Starmind]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

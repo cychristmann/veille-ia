@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-07-t2.md"
 type: "document"
-community: "Veille France 2026-12-07"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-07
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # Veille Outils & code 2026-12-07
@@ -38,4 +38,4 @@ tags:
 - [[Qwen4-35B-A3B]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-07
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

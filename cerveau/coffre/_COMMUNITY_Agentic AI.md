@@ -1,23 +1,19 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Agentic AI
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Ash a leading Physical AI model]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[GLM-5.4]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - document - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[termix_ai]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +21,11 @@ members: 10
 TABLE source_file, type FROM #community/Agentic_AI
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_AWS Greenlight]]
+
+## Top bridge nodes
+- [[Datasette Agent]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - degree 3, connects to 1 community

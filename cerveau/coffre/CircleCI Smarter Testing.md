@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t5.md"
 type: "concept"
-community: "interdiction des deepfakes non consentis"
+community: "AI Ethics, Security and Regulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/interdiction_des_deepfakes_non_consentis
+  - community/AI_Ethics_Security_and_Regulation
 ---
 
 # CircleCI Smarter Testing
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/interdiction_des_deepfakes_non_consentis
+#graphify/concept #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation

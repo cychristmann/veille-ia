@@ -1,29 +1,25 @@
 ---
 type: community
-members: 16
+members: 12
 ---
 
 # ASML
 
-**Members:** 16 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Artificial Intelligence]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Bitcoin]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Cloudflare]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Cloudflare Search for Agents]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Cryptography]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
-- [[DoorDash]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
-- [[F5]] - concept - feuilletons/f-0074.md
-- [[Feuilleton F5 rachète Zenity]] - document - feuilletons/f-0074.md
-- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t1.md
-- [[Zenity]] - concept - feuilletons/f-0074.md
+- [[AI Chips]] - concept - feuilletons/f-0001.md
+- [[ASML]] - concept - feuilletons/f-0062.md
+- [[Ayar Labs]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
+- [[MediaTek]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[TSMC]] - concept - feuilletons/f-0001.md
+- [[Terafab]] - concept - dossiers/2026-11-24-2.md
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,20 +29,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
-- 1 edge to [[_COMMUNITY_Devin]]
-- 1 edge to [[_COMMUNITY_Devin_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 2 edges to [[_COMMUNITY_Siemens]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
-- 1 edge to [[_COMMUNITY_Gemma 4_1]]
+- 1 edge to [[_COMMUNITY_Storm-3358_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_SeedRealtime 1.0]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 7 communities
-- [[Cryptography]] - degree 6, connects to 3 communities
-- [[DoorDash]] - degree 3, connects to 1 community
-- [[Microsoft 365 Copilot]] - degree 3, connects to 1 community
-- [[Bitcoin]] - degree 2, connects to 1 community
+- [[ASML]] - degree 14, connects to 8 communities
+- [[AI Chips]] - degree 4, connects to 2 communities
+- [[Schneider Electric]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 1 community

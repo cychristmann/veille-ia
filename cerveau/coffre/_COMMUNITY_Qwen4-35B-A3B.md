@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Qwen4-35B-A3B
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[DualEntry Accounting AI Benchmark]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[George Hotz]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Qwen4-35B-A3B]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - document - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Hassan KOHEN]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Legal 500]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Libération]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[TF1 Info]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Veille France 2026-12-04  Recherche, santé et société]] - document - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ici.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ina.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[l-express.ca]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Discovery Loop]]
-- 1 edge to [[_COMMUNITY_AWS]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-03]]
+- 2 edges to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Adobe MAX 2026]]
 
 ## Top bridge nodes
-- [[Qwen4-35B-A3B]] - degree 6, connects to 4 communities
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - degree 5, connects to 1 community
-- [[DualEntry Accounting AI Benchmark]] - degree 2, connects to 1 community
-- [[Qualcomm Firewheel]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 2 communities
+- [[Sud Ouest]] - degree 3, connects to 2 communities
+- [[Foro3D]] - degree 3, connects to 1 community
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

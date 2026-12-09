@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "Claude Code"
+community: "Riemann Hypothesis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Riemann_Hypothesis
 ---
 
 # Levent Alpöge
@@ -21,6 +21,7 @@ tags:
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-22  Marchés et finance]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-22  Mathématiques et IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis

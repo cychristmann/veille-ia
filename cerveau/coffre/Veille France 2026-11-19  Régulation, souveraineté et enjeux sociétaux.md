@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t3.md"
 type: "document"
-community: "Claude"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Veille France 2026-11-19 : Régulation, souveraineté et enjeux sociétaux
@@ -16,4 +16,4 @@ tags:
 - [[Qwant]] - `references` [EXTRACTED]
 - [[Shadow]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

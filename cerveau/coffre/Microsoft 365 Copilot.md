@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t2.md"
 type: "concept"
-community: "ASML"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Elon_Musk
 ---
 
 # Microsoft 365 Copilot
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

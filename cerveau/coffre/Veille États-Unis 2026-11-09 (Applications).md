@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t4.md"
 type: "document"
-community: "Dossier: L'IA menace la cryptographie"
+community: "DORA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/DORA
 ---
 
 # Veille États-Unis 2026-11-09 (Applications)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Elvis Presley]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/document #graphify/EXTRACTED #community/DORA

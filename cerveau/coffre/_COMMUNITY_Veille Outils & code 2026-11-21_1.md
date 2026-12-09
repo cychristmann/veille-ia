@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AWS Emulator]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Agent Gateways]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[Agent Toolkit for AWS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[ClawDOS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Eclipse]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Gemini Computer Use]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Kimi Code]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
-- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Mastra]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Nemotron-Labs-Sigma]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Veille Outils & code 2026-11-20]] - document - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[AI Agents]] - code - feuilletons/f-0009.md
+- [[AI Safety and Regulation]] - concept - veilles/veille-ia-us-2026-12-07-t5.md
+- [[Agent Substrate]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Formal Verification]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Kia]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
+- [[Milliman]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
+- [[TensorLean]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille Outils & code 2026-11-22 (t5)]] - document - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
+- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
+- [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - document - veilles/veille-ia-us-2026-12-07-t4.md
+- [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - document - veilles/veille-ia-us-2026-12-07-t5.md
+- [[gVisor]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,24 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 4 edges to [[_COMMUNITY_Claude Code]]
-- 3 edges to [[_COMMUNITY_Amazon Bedrock AgentCore]]
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
-- 2 edges to [[_COMMUNITY_Devin_1]]
-- 2 edges to [[_COMMUNITY_Elon Musk_1]]
-- 2 edges to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Ogilvy]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Apple AI Agent]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 8 communities
-- [[Veille Outils & code 2026-11-20]] - degree 11, connects to 6 communities
-- [[AWS Emulator]] - degree 8, connects to 3 communities
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
-- [[DaisyRose-27B]] - degree 3, connects to 1 community
+- [[AI Agents]] - degree 11, connects to 4 communities
+- [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - degree 4, connects to 2 communities
+- [[Agent Substrate]] - degree 3, connects to 1 community
+- [[gVisor]] - degree 3, connects to 1 community
+- [[TensorLean]] - degree 2, connects to 1 community

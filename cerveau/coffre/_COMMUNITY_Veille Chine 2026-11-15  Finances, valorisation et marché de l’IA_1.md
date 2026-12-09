@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Chine 2026-11-15 : Finances, valorisation et marché de l’IA
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[AWS Quick]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[CentralSquare Technologies]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Claude Meetings]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Meta Ads]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[Moomoo]] - degree 2, connects to 1 community
+- [[AWS Quick]] - degree 6, connects to 3 communities
+- [[Claude Meetings]] - degree 4, connects to 3 communities
+- [[Amplitude Wave]] - degree 2, connects to 1 community
+- [[CentralSquare Technologies]] - degree 2, connects to 1 community

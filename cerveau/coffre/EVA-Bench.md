@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-12 : IA en santé et sciences de la vie"
+community: "EVA-Bench"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-12__IA_en_santé_et_sciences_de_la_vie
+  - community/EVA-Bench
 ---
 
 # EVA-Bench
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-12__IA_en_santé_et_sciences_de_la_vie
+#graphify/concept #graphify/EXTRACTED #community/EVA-Bench

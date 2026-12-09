@@ -1,24 +1,54 @@
 ---
 type: community
-members: 11
+members: 41
 ---
 
 # Veille États-Unis 2026-12-05
 
-**Members:** 11 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[01net.com]] - concept - dossiers/2026-11-17-3.md
+- [[AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
+- [[AI, quantum tech threaten Bitcoin’s cryptographic security]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
+- [[Artex AI Framework]] - concept - veilles/veille-ia-us-2026-12-05-t1.md
+- [[CIA and FBI Network Breaches]] - concept - veilles/veille-ia-us-2026-12-05-t1.md
+- [[CME Group]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[Charles Guillemet]] - concept - dossiers/2026-11-28-2.md
+- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
+- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - document - dossiers/2026-11-28-2.md
+- [[Dossier L’IA comme solution à la pénurie de compétences]] - document - dossiers/2026-12-06-3.md
+- [[Dossier L’impact de l’automatisation par l’IA]] - document - dossiers/2026-11-17-3.md
+- [[Federal Reserve Bank of San Francisco]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
+- [[Google DeepMind paper argues AI safety should focus on system design]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[How to Train AI Models on Google Colab Without Losing Your Progress]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Hyatt]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[NVIDIA says runtime tuning lifts AI output per GPU by up to 2×]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[OCDE]] - concept - dossiers/2026-11-17-3.md
+- [[OpenAI dot pushes a coding theory record]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[PwC]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[Researchers link blacklisted Zhipu’s AI training to a cloud firm reliant on Nvidia chips]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
+- [[UH Mānoa researchers use AI to measure the surface tension of droplets]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
+- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
+- [[Veille États-Unis 2026-12-05]] - document - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Washington State University]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[devdiscourse.com]] - document - dossiers/2026-12-06-3.md
+- [[digitaljournal.com]] - document - dossiers/2026-12-06-3.md
+- [[hacked.com]] - concept - dossiers/2026-11-28-2.md
+- [[hr.economictimes.indiatimes.com]] - document - dossiers/2026-12-06-3.md
+- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
+- [[kucoin.com]] - concept - dossiers/2026-11-28-2.md
+- [[latribune.fr]] - concept - dossiers/2026-11-17-3.md
+- [[lemondeinformatique.fr]] - concept - dossiers/2026-11-28-2.md
+- [[note.com]] - concept - dossiers/2026-11-28-2.md
+- [[numerama.com]] - concept - dossiers/2026-11-28-2.md
+- [[rts.ch]] - document - dossiers/2026-11-28-3.md
+- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Mozilla]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 4 communities
+- [[Veille États-Unis 2026-12-05]] - degree 20, connects to 4 communities
+- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 3 communities
+- [[Dossier L’IA comme solution à la pénurie de compétences]] - degree 6, connects to 1 community

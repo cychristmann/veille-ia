@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Aion 1.0"
+community: "Zhao Liying"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aion_10
+  - community/Zhao_Liying
 ---
 
 # EnBW Energie Baden-Württemberg AG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE Cognigy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aion_10
+#graphify/concept #graphify/EXTRACTED #community/Zhao_Liying

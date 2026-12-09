@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "HM Treasury"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/Hypothèse_de_Riemann
 ---
 
 # Lean
@@ -15,4 +15,4 @@ tags:
 - [[LeftToSolve]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HM_Treasury
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

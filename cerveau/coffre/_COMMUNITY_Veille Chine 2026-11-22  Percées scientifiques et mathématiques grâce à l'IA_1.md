@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Brave]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[NEAR AI]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[Veille États-Unis 2026-11-09  Autres articles]] - document - veilles/veille-ia-us-2026-11-09-t6.md
+- [[Qoder (Aliyun)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Talkie]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Turing Embodied AI Architecture (Xiaopeng)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-cn-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-09  Autres articles]] - degree 3, connects to 1 community
+- [[Talkie]] - degree 2, connects to 1 community

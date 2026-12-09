@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Veille Chine 2026-11-23
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Faire la guerre avec l’IA  Pour l’Ukraine, un cas de conscience moral et politique]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[Gemini 4 Hydrogène]] - concept - veilles/veille-ia-fr-2026-11-16-t6.md
-- [[Kitesurf  Cloudflare libère le code source de son navigateur pour agents IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[La IA generativa divide a los desarrolladores]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[OT Montlouis-Vouvray chatbot sans IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[SambaNova associe les GPU Intel au SN50]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[Veille France 2026-11-16]] - document - veilles/veille-ia-fr-2026-11-16-t6.md
-- [[Wotton Kearney déploie l’IA juridique Harvey]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Ant Afu Client]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[ChuanYun AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Honor 700  Pro Smartphone]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Copilot_3]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-16]] - degree 8, connects to 1 community
+- [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities
+- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
+- [[Hub]] - degree 3, connects to 1 community

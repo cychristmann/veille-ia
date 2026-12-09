@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05"
+community: "Veille Outils & code 2026-12-06 : Infrastructure, déploiement et monitoring"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring
 ---
 
 # Veille Outils & code 2026-12-06 : Infrastructure, déploiement et monitoring
@@ -19,4 +19,4 @@ tags:
 - [[Microsoft Foundry Local]] - `references` [EXTRACTED]
 - [[Qualcomm Firewheel]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring

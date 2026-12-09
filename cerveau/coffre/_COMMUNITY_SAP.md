@@ -28,7 +28,7 @@ members: 33
 - [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
 - [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
 - [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[SAP]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
+- [[SAP]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
 - [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
 - [[StudioX AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
@@ -50,11 +50,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Google_2]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles_2]]
 
 ## Top bridge nodes
 - [[SAP]] - degree 8, connects to 2 communities

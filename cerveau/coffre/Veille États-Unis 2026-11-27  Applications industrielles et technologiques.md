@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t3.md"
 type: "document"
-community: "Siemens"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Veille États-Unis 2026-11-27 : Applications industrielles et technologiques
@@ -18,4 +18,4 @@ tags:
 - [[Q.ANT]] - `cites` [EXTRACTED]
 - [[Salesforce]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Siemens
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

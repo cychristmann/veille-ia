@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "document"
-community: "Gemini 4 Live"
+community: "Amazon Bedrock AgentCore"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Live
+  - community/Amazon_Bedrock_AgentCore
 ---
 
 # Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI-SpaceX Cursor Agreement]] - `references` [EXTRACTED]
 - [[Step 5]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Live
+#graphify/document #graphify/EXTRACTED #community/Amazon_Bedrock_AgentCore

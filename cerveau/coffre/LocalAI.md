@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "LocalAI"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/Veille_France_2026-11-18
 ---
 
 # LocalAI
 
-#graphify/code #graphify/EXTRACTED #community/LocalAI
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-18

@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # YouTube
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI Generated Music]] - concept - feuilletons/f-0071.md
-- [[Affaire Thélyson Orélien]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Andy Burnham]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Docusign]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[EPFL]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[European Countries]] - concept - feuilletons/f-0071.md
-- [[Gabriel Attal]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Gods Don't Give Gifts (Film)]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[IA Souveraine]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
-- [[Jean-Paul Charpin]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Musique générée par IA]] - concept - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Régulation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-14-t3.md
-- [[Sarah El Haïry]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - document - veilles/veille-ia-fr-2026-11-14-t3.md
-- [[Veille France 2026-11-14  Société, éducation et culture]] - document - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Veille France 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - document - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Veille France 2026-12-06  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-06-t2.md
-- [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - document - veilles/veille-ia-us-2026-12-05-t4.md
-- [[Waleed Diab]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[YouTube]] - code - dossiers/2026-12-08-3.md
-- [[Élection présidentielle 2027]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
+- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
+- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
+- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
+- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
+- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
+- [[DGA]] - concept - dossiers/2026-11-15-3.md
+- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
+- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
+- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Rennes]] - concept - dossiers/2026-11-15-3.md
+- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
+- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,14 +32,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
 
 ## Top bridge nodes
-- [[YouTube]] - degree 7, connects to 2 communities
-- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 2 communities
-- [[Deepfakes]] - degree 2, connects to 1 community
-- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - degree 2, connects to 1 community
+- [[ICAID]] - degree 13, connects to 3 communities
+- [[OTAN]] - degree 2, connects to 1 community

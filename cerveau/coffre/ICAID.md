@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
 type: "concept"
-community: "T-Head"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/YouTube
 ---
 
 # ICAID
@@ -25,4 +25,4 @@ tags:
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 - [[boursorama.com]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/T-Head
+#graphify/concept #graphify/EXTRACTED #community/YouTube

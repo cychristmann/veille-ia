@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille France 2026-11-16 : Régulation, sécurité et gouvernance
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Gigabyte]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
+- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
+- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
 
 ## Live Query (requires Dataview plugin)
 

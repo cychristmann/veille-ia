@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t4.md"
 type: "concept"
-community: "Qwen4-35B-A3B"
+community: "Veille Outils & code 2026-12-06 : Infrastructure, déploiement et monitoring"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-35B-A3B
+  - community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring
 ---
 
 # Qualcomm Firewheel
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-12-06  Recherche, industrie et matériel]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring

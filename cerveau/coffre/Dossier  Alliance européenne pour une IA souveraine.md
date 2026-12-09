@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "document"
-community: "Shield AI"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shield_AI
+  - community/Google
 ---
 
 # Dossier : Alliance européenne pour une IA souveraine
@@ -16,4 +16,4 @@ tags:
 - [[Nokia projette une gigafactory]] - `cites` [EXTRACTED]
 - [[OVHcloud  infrastructure IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shield_AI
+#graphify/document #graphify/EXTRACTED #community/Google

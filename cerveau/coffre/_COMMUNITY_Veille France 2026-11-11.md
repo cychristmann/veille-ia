@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Veille France 2026-11-11
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
-- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t1.md
+- [[Amazon SageMaker]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Ploy AI Gateway]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Supermicro]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[VAST AI OS]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[VAST Data]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Veille IA Dev 2026-11-20 T3]] - document - veilles/veille-ia-dev-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google_2]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-11]] - degree 7, connects to 6 communities
+- [[Veille IA Dev 2026-11-20 T3]] - degree 5, connects to 2 communities
+- [[Supermicro]] - degree 4, connects to 1 community

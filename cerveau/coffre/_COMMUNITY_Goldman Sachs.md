@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Goldman Sachs
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[ChatPlayground AI]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
-- [[DOJ]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Michael Burry]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
-- [[Oracle]] - code - veilles/veille-ia-us-2026-11-21-t3.md
-- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - document - veilles/veille-ia-us-2026-11-27-t4.md
-- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Goldman Sachs]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
+- [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - document - veilles/veille-ia-cn-2026-11-10-t4.md
+- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Visa]] - code - feuilletons/f-0019.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_HM Treasury_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
-- [[Michael Burry]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 1 community
-- [[Oracle]] - degree 4, connects to 1 community
-- [[DOJ]] - degree 2, connects to 1 community
+- [[Goldman Sachs]] - degree 7, connects to 4 communities
+- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 2 communities
+- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 1 community
+- [[Visa]] - degree 2, connects to 1 community
+- [[Claude Opus 4.8]] - degree 2, connects to 1 community

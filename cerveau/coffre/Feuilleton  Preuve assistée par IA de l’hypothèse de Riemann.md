@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "document"
-community: "Technical Marking"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Hypothèse_de_Riemann
 ---
 
 # Feuilleton : Preuve assistée par IA de l’hypothèse de Riemann
@@ -14,4 +14,4 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Marking
+#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann

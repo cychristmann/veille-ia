@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
-- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
-- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[AdvanceGxP]] - concept - dossiers/2026-12-06-2.md
+- [[MHRA]] - concept - dossiers/2026-12-06-2.md
+- [[Sana Bouyahia]] - concept - dossiers/2026-12-06-2.md
 
 ## Live Query (requires Dataview plugin)
 

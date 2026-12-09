@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "document"
-community: "AI-Guided Drug Discovery"
+community: "Qualified"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI-Guided_Drug_Discovery
+  - community/Qualified
 ---
 
 # Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Initiatives d'éducation et de recherche en IA]] - `references` [EXTRACTED]
 - [[Risques de bulle et volatilité du marché de l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery
+#graphify/document #graphify/EXTRACTED #community/Qualified

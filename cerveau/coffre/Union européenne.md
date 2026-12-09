@@ -1,19 +1,19 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Union européenne
 
 ## Connections
-- [[Anthropic]] - `calls` [EXTRACTED]
+- [[Anthropic]] - `references` [EXTRACTED]
 - [[Deepfakes]] - `references` [EXTRACTED]
 - [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
-- [[OpenAI]] - `calls` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

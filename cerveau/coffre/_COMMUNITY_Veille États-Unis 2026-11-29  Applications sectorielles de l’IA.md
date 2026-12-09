@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Nature Climate Change]] - concept - veilles/veille-ia-us-2026-11-29-t5.md
+- [[Sharif University of Technology]] - concept - veilles/veille-ia-us-2026-11-29-t5.md
+- [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-29-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,10 @@ members: 4
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Apple]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - degree 4, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t1.md"
 type: "document"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # Veille Chine 2026-11-29: Agents et plateformes IA
@@ -14,4 +14,4 @@ tags:
 - [[Chatterfly]] - `references` [EXTRACTED]
 - [[teamai-cli]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

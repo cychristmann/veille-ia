@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Salesforce"
+community: "Odystoria"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Odystoria
 ---
 
 # Odystoria
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[William Mocaër]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Salesforce
+#graphify/concept #graphify/EXTRACTED #community/Odystoria

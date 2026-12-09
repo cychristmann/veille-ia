@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t5.md"
 type: "concept"
-community: "Nemotron 3 Nano"
+community: "Enterprise RAG Systems"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/Enterprise_RAG_Systems
 ---
 
 # Enterprise RAG Systems
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-16  Recherche, méthodologies et analyses d’agents IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/concept #graphify/EXTRACTED #community/Enterprise_RAG_Systems

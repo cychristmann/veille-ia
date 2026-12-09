@@ -12,13 +12,13 @@ tags:
 
 ## Connections
 - [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
+- [[Agents IA offensifs]] - `conceptually_related_to` [INFERRED]
 - [[Autumn-27]] - `references` [EXTRACTED]
 - [[CIA]] - `references` [AMBIGUOUS]
 - [[Commission européenne]] - `references` [EXTRACTED]
 - [[Crystal Typhoon]] - `references` [EXTRACTED]
 - [[DeepSeek Flash]] - `references` [EXTRACTED]
-- [[FBI]] - `references` [EXTRACTED]
-- [[Feuilleton Intensification des cyberattaques IA en Europe et aux États‑Unis]] - `references` [EXTRACTED]
+- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - `references` [EXTRACTED]
 - [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - `references` [EXTRACTED]
 - [[IA agentique]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Agent Framework]] - `conceptually_related_to` [EXTRACTED]

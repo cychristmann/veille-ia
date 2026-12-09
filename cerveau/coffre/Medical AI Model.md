@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0057.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Environnement, énergie et applications physiques"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Environnement_énergie_et_applications_physiques
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Medical AI Model
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Environnement_énergie_et_applications_physiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

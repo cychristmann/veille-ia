@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "MCP"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MCP
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # OpenAI and Apple Lawsuit
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MCP
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

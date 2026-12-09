@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Gemini Spark"
+community: "Verda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini_Spark
+  - community/Verda
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini_Spark
+#graphify/concept #graphify/EXTRACTED #community/Verda

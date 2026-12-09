@@ -26,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-13]] - degree 11, connects to 3 communities

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Veille États-Unis 2026-11-26 : Applications industrielles"
+community: "Veille France 2026-11-22 : Industrie et infrastructure"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
+  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
 ---
 
 # Nanjing University of Aeronautics and Astronautics
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure

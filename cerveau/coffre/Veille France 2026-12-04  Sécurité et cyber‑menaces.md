@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/NSA
 ---
 
 # Veille France 2026-12-04 : Sécurité et cyber‑menaces
@@ -19,4 +19,4 @@ tags:
 - [[NSA]] - `references` [EXTRACTED]
 - [[RSA 2048 bits]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/NSA

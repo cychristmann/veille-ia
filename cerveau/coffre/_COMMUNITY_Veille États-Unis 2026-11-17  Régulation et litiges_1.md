@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Kairos Materials]] - concept - veilles/veille-ia-fr-2026-12-07-t2.md
+- [[Feuilleton Guterres presse les États à créer un cadre mondial de sécurité de l’IA]] - document - feuilletons/f-0043.md
 
 ## Live Query (requires Dataview plugin)
 

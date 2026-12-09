@@ -1,29 +1,22 @@
 ---
 type: community
-members: 16
+members: 9
 ---
 
 # ASML
 
-**Members:** 16 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Chips]] - concept - feuilletons/f-0001.md
-- [[ASML]] - concept - feuilletons/f-0062.md
-- [[Ayar Labs]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
-- [[MediaTek]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Rebellions]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[SK Hynix]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[TSMC]] - concept - feuilletons/f-0001.md
-- [[Terafab]] - concept - dossiers/2026-11-24-2.md
-- [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - document - veilles/veille-ia-cn-2026-12-07-t6.md
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
+- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,28 +24,3 @@ members: 16
 TABLE source_file, type FROM #community/ASML
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-14  IA industrielle et infrastructure_1]]
-
-## Top bridge nodes
-- [[ASML]] - degree 14, connects to 7 communities
-- [[SK Hynix]] - degree 6, connects to 3 communities
-- [[AI Chips]] - degree 4, connects to 2 communities
-- [[SoftBank]] - degree 4, connects to 2 communities
-- [[Schneider Electric]] - degree 3, connects to 1 community

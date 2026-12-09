@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "IBOU"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBOU
+  - community/YouTube
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/IBOU
+#graphify/concept #graphify/EXTRACTED #community/YouTube

@@ -3,24 +3,27 @@
 > Chaque nuit, le pilote parie sur l'actualité des jours suivants ; les veilles
 > suivantes tranchent. Note réécrite chaque nuit.
 
-**31 gagnés sur 60** (52 %), pour une confiance moyenne de 67 %. Score de Brier : 0.263 (0,25 = hasard, 0 = parfait).
+**33 gagnés sur 63** (52 %), pour une confiance moyenne de 67 %. Score de Brier : 0.261 (0,25 = hasard, 0 = parfait).
 
-Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.249, historique 0.222, moyenne 0.221).
+Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.249, historique 0.223, moyenne 0.222).
 
 ## En cours
 
-- Anthropic : au plus 7 articles (États-Unis) sur les 3 prochains jours — 62 %, échéance 2026-12-09 · [[Anthropic]]
-- Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours — 63 %, échéance 2026-12-09 · [[Gemini]]
-- Copilot : au moins 5 articles (toutes sections) sur les 3 prochains jours — 56 %, échéance 2026-12-09 · [[Copilot]]
 - NVIDIA : au plus 10 articles (États-Unis) sur les 3 prochains jours — 60 %, échéance 2026-12-10 · [[NVIDIA]]
 - Crypto Briefing : au moins 9 articles (toutes sections) sur les 3 prochains jours — 59 %, échéance 2026-12-10 · [[Crypto Briefing]]
 - AWS : au moins 6 articles (Outils & code) sur les 3 prochains jours — 58 %, échéance 2026-12-10 · [[AWS]]
 - Agents IA : au plus 12 articles (Outils & code) sur les 3 prochains jours — 60 %, échéance 2026-12-11 · [[Agents IA]]
 - Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours — 63 %, échéance 2026-12-11 · [[Chine]]
 - ChatGPT : au moins 10 articles (toutes sections) sur les 3 prochains jours — 57 %, échéance 2026-12-11 · [[ChatGPT]]
+- Claude : au moins 29 articles (Outils & code) sur les 3 prochains jours — 62 %, échéance 2026-12-12 · [[Claude]]
+- GitHub : au plus 12 articles (toutes sections) sur les 3 prochains jours — 63 %, échéance 2026-12-12 · [[GitHub]]
+- NSA : au plus 2 articles (toutes sections) sur les 3 prochains jours — 61 %, échéance 2026-12-12 · [[NSA]]
 
 ## Tranchés
 
+- ✅ Copilot : au moins 5 articles (toutes sections) sur les 3 prochains jours (56 %) → 14 article(s) · [[Copilot]]
+- ✅ Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours (63 %) → 8 article(s) · [[Gemini]]
+- ❌ Anthropic : au plus 7 articles (États-Unis) sur les 3 prochains jours (62 %) → 10 article(s) · [[Anthropic]]
 - ✅ Amazon : au moins 10 articles (toutes sections) sur les 3 prochains jours (58 %) → 11 article(s) · [[Amazon]]
 - ✅ Chine : au moins 12 articles (toutes sections) sur les 3 prochains jours (62 %) → 14 article(s) · [[Chine]]
 - ✅ Google : au plus 10 articles (Outils & code) sur les 3 prochains jours (64 %) → 3 article(s) · [[Google]]
@@ -48,6 +51,3 @@ Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier —
 - ❌ Google : au moins 8 articles (Chine) sur les 4 prochains jours (52 %) → 5 article(s) · [[Google]]
 - ✅ Claude Code : au plus 10 articles (Outils & code) sur les 2 prochains jours (52 %) → 10 article(s) · [[Claude Code]]
 - ❌ Anthropic : au moins 30 articles (France et États-Unis) sur les 3 prochains jours (54 %) → 12 article(s) · [[Anthropic]]
-- ✅ Meta : au moins 8 articles (France et États-Unis) sur les 5 prochains jours (53 %) → 9 article(s) · [[Meta]]
-- ❌ China : au moins 8 articles (Chine) sur les 4 prochains jours (56 %) → 4 article(s) · [[China]]
-- ✅ GitHub : au plus 12 articles (Outils & code) sur les 2 prochains jours (54 %) → 3 article(s) · [[GitHub]]

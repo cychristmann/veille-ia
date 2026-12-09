@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-12"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12
+  - community/Gemini_4_Hydrogen
 ---
 
 # Gemini 4 Carbon
@@ -19,4 +19,4 @@ tags:
 - [[MathArena]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen

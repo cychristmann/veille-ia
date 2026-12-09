@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t1.md"
 type: "concept"
-community: "Qwen4-35B-A3B"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-35B-A3B
+  - community/MiniMax
 ---
 
 # Qwen4-35B-A3B
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

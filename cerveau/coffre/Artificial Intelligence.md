@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t2.md"
 type: "concept"
-community: "ASML"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/NSA
 ---
 
 # Artificial Intelligence
@@ -14,4 +14,4 @@ tags:
 - [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
 - [[DoorDash]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/NSA

@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-12-01 : Marché et performance des actions IA
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[LLM Training]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[Hackers Compromise 24 Check Point Management Servers]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Is AI destroying the arts These Tampa Bay professors are mixed]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Rome forum explores how AI can serve Catholicism]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[When AI Makes a Mistake, Who Is Held Accountable]] - document - veilles/veille-ia-us-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 

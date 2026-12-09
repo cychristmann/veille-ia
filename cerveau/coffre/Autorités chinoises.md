@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t4.md"
 type: "concept"
-community: "Federal Reserve"
+community: "MedGemma 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/MedGemma_2
 ---
 
 # Autorités chinoises
@@ -15,4 +15,4 @@ tags:
 - [[Risque systémique de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/MedGemma_2

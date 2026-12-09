@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0074.md"
 type: "concept"
-community: "ASML"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Elon_Musk
 ---
 
 # Zenity
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton F5 rachète Zenity]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

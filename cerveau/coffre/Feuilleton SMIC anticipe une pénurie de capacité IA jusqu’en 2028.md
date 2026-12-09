@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0016.md"
 type: "document"
-community: "Veille France 2026-12-06"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/NVIDIA
 ---
 
 # Feuilleton: SMIC anticipe une pénurie de capacité IA jusqu’en 2028
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SMIC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

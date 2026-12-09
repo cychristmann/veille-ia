@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Bifrost"
+community: "PentAGI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bifrost
+  - community/PentAGI
 ---
 
 # PentAGI
 
-#graphify/concept #graphify/EXTRACTED #community/Bifrost
+#graphify/concept #graphify/EXTRACTED #community/PentAGI

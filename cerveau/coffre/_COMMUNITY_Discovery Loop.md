@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Discovery Loop
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Alphabet]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
-- [[Digital Markets Act]] - concept - dossiers/2026-12-06-2.md
-- [[Discovery Loop]] - concept - feuilletons/f-0072.md
-- [[EU Competition Authorities]] - concept - dossiers/2026-12-06-2.md
-- [[Feuilleton  Discovery Loop lève 1,2 milliard de dollars pour la science par l'IA]] - document - feuilletons/f-0072.md
-- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
-- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
-- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Cegedim EB6 Datacenter]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Dürr Dental VistaSoft 4.0]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Essai de dépistage du cancer du sein assisté par l'IA (NHS)]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Free Traduction Live]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Gemini voix d'assistant sur mesure]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Genspark SecondBrain VoicePad]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Google Search assistant personnel]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[OptimPharma]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Perplexity Monitor API]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[PulseLife assistant IA urgences Lyon]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Snowflake agents IA autonomes]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Unreal Engine 6]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Veille France 2026-11-24  Applications et produits IA]] - document - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Veille Outils & code 2026-11-23]] - document - veilles/veille-ia-dev-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
-- 1 edge to [[_COMMUNITY_Google_2]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Discovery Loop]] - degree 8, connects to 2 communities
-- [[Alphabet]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-24  Applications et produits IA]] - degree 11, connects to 1 community
+- [[Veille Outils & code 2026-11-23]] - degree 4, connects to 1 community

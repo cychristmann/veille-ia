@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Nubia]] - concept - veilles/veille-ia-fr-2026-11-12-t5.md
-- [[Veille France 2026-11-12  Produits grand public et IA générative]] - document - veilles/veille-ia-fr-2026-11-12-t5.md
+- [[Rhea1 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[SiPearl]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+  - community/NVIDIA
 ---
 
 # ESET
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ESET protection IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

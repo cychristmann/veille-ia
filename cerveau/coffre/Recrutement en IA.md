@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t5.md"
 type: "concept"
-community: "Veille France 2026-11-19 : Marché, productivité et perspectives économiques"
+community: "Dossier: Course à l'IA entre États‑Unis et Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
+  - community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine
 ---
 
 # Recrutement en IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine

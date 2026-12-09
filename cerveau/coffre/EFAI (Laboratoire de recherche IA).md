@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-21"
+community: "Siemens"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Siemens
 ---
 
 # EFAI (Laboratoire de recherche IA)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Siemens

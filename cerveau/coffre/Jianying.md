@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-08-t2.md"
+source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Cursor"
+community: "Doubao"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Doubao
 ---
 
 # Jianying
@@ -14,4 +14,4 @@ tags:
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Doubao]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Doubao

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
-community: "institut national de recherche numérique"
+community: "Trust3 AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/institut_national_de_recherche_numérique
+  - community/Trust3_AI
 ---
 
 # Verus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LEO Technologies]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/institut_national_de_recherche_numérique
+#graphify/concept #graphify/EXTRACTED #community/Trust3_AI

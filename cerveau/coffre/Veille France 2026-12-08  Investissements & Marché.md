@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "Veille France 2026-12-08 : Investissements & Marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_France_2026-12-08__Investissements__Marché
 ---
 
 # Veille France 2026-12-08 : Investissements & Marché
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché

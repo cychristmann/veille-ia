@@ -4,26 +4,30 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-08 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-09 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
     "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
     "reprise_refusee": "2026-12-04"
+   },
+   "KDnuggets": {
+    "depuis": "2026-12-09",
+    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
    }
   },
   "cn": {
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-08 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-09 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-08 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-09 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -32,10 +36,6 @@
    }
   },
   "fr": {
-   "Blog du Modérateur": {
-    "depuis": "2026-12-02",
-    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
-   },
    "01net": {
     "depuis": "2026-12-03",
     "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
@@ -491,6 +491,42 @@
    "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
    "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle.",
    "resultat": "rubrique ouverte : 25 articles dès cette nuit"
+  },
+  {
+   "date": "2026-12-09",
+   "action": "reprendre",
+   "section": "fr",
+   "source": "Blog du Modérateur",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 18 articles sur l'IA sur 30",
+   "raison": "Le média « Blog du Modérateur » répond de nouveau et fournit 18 articles sur 30, ce qui améliore la diversité des sources françaises.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-09",
+   "action": "pause",
+   "section": "dev",
+   "source": "KDnuggets",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "raison": "KDnuggets ne fournit plus d'articles pertinents depuis 7 nuits ; le mettre en pause libère de la place pour des sources plus utiles.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-09",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "part de Google Actualités 1.0 → 0.8",
+   "motif": "score actuel 70.3/100",
+   "raison": "Réduire la part de Google Actualités à 0.8 pour la Chine devrait augmenter le pourcentage de liens directs sans perdre de pertinence.",
+   "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-09",
+   "action": "decouvrir",
+   "section": "cn",
+   "source": "médias Chine",
+   "motif": "liens directs sous 30 % depuis 3 nuits (22 %, 14 %, 26 %) : recherche ciblée",
+   "raison": "Découvrir deux nouveaux médias chinois aidera à augmenter rapidement le taux de liens directs, qui est très bas.",
+   "resultat": "aucun nouveau média intéressant trouvé"
   }
  ],
  "essais": {
@@ -510,10 +546,6 @@
   }
  },
  "lecons": [
-  {
-   "date": "2026-11-17",
-   "texte": "Tester régulièrement de nouveaux médias aide à maintenir un haut pourcentage de liens directs et à diversifier les sources."
-  },
   {
    "date": "2026-11-20",
    "texte": "Pour les sections où les liens directs sont très faibles, réduire la dépendance à Google Actualités et chercher davantage de sources directes améliore la qualité des références."
@@ -549,12 +581,16 @@
   {
    "date": "2026-12-08",
    "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
+  },
+  {
+   "date": "2026-12-09",
+   "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
   }
  ],
  "derniere_decouverte": "2026-12-04",
  "reglages": {
   "cn": {
-   "part_google": 1.0,
+   "part_google": 0.8,
    "marge": 1.5,
    "garantie": 0.4
   },
@@ -600,6 +636,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-07",
    "hypothese": "Expérimenter une hausse du facteur de candidats soumis à l'IA (×1.5 → ×1.8) dans Outils & code exploite le quota Groq disponible et devrait améliorer le score global, notamment les liens directs."
+  },
+  "cn": {
+   "param": "part_google",
+   "avant": 1.0,
+   "apres": 0.8,
+   "base": 70.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-09",
+   "hypothese": "Réduire la part de Google Actualités à 0.8 pour la Chine devrait augmenter le pourcentage de liens directs sans perdre de pertinence."
   }
  },
  "experiences_passees": [
@@ -719,7 +764,7 @@
   }
  ],
  "decouvertes_ciblees": {
-  "cn": "2026-12-02"
+  "cn": "2026-12-09"
  },
  "section_ephemere": {
   "entite": "LLM",

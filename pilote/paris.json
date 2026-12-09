@@ -1488,7 +1488,7 @@
    "id": "2026-12-06-1",
    "date": "2026-12-06",
    "echeance": "2026-12-09",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Anthropic",
    "sections": [
     "us"
@@ -1504,13 +1504,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 10,
+   "resolu_le": "2026-12-09"
   },
   {
    "id": "2026-12-06-2",
    "date": "2026-12-06",
    "echeance": "2026-12-09",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Gemini",
    "sections": [
     "dev"
@@ -1526,13 +1528,15 @@
    "probabilite_ia": 0.74,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 8,
+   "resolu_le": "2026-12-09"
   },
   {
    "id": "2026-12-06-3",
    "date": "2026-12-06",
    "echeance": "2026-12-09",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Copilot",
    "sections": [
     "fr",
@@ -1551,7 +1555,9 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 14,
+   "resolu_le": "2026-12-09"
   },
   {
    "id": "2026-12-07-1",
@@ -1692,6 +1698,78 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.59,
    "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-09-1",
+   "date": "2026-12-09",
+   "echeance": "2026-12-12",
+   "statut": "en_cours",
+   "entite": "Claude",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 29,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Claude : au moins 29 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Claude dans Outils & code a déjà montré un pic récent, mais la tendance se stabilise, rendant le seuil bas plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-09-2",
+   "date": "2026-12-09",
+   "echeance": "2026-12-12",
+   "statut": "en_cours",
+   "entite": "GitHub",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "GitHub : au plus 12 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "GitHub globalement en hausse, et la limite supérieure de 12 articles correspond à la moyenne des 3 derniers jours, donc fort probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-09-3",
+   "date": "2026-12-09",
+   "echeance": "2026-12-12",
+   "statut": "en_cours",
+   "entite": "NSA",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 2,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "NSA : au plus 2 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "NSA a très peu d'articles récemment; un plafond de 2 articles sur 3 jours est cohérent avec la faible visibilité actuelle.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
    "methode": "melange"
   }
  ]

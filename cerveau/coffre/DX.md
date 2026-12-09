@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Agent Effectiveness"
+community: "Caixin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Effectiveness
+  - community/Caixin
 ---
 
 # DX
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agent Effectiveness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Effectiveness
+#graphify/concept #graphify/EXTRACTED #community/Caixin

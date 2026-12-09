@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "document"
-community: "Dossier: L’IA comme solution à la pénurie de compétences"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # journaldunet.com
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Fracture IA entre l’Occident et la Chine]] - `cites` [EXTRACTED]
 - [[Dossier L’impact de l’automatisation par l’IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

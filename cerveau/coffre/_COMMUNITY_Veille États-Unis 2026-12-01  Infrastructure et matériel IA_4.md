@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-29  Autres articles]] - document - veilles/veille-ia-dev-2026-11-29-t6.md
+- [[Code-driven AI illustrations are more useful than images from dedicated image models]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

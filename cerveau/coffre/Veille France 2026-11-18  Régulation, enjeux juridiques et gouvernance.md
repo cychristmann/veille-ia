@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t2.md"
 type: "document"
-community: "Meta"
+community: "Agents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Agents_IA
 ---
 
 # Veille France 2026-11-18 : Régulation, enjeux juridiques et gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Commonwealth Bank of Australia]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/Agents_IA

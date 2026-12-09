@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t1.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Impact sociétal et économique"
+community: "Storm-3358"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+  - community/Storm-3358
 ---
 
 # AI RMF (NIST)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+#graphify/concept #graphify/EXTRACTED #community/Storm-3358

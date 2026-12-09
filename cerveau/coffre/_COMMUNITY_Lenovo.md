@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Lenovo
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
-- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[IDC]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Lenovo]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[OceanBase]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[PANSTONE GPC]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Qualcomm]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Reuters]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Tuya Smart]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - document - veilles/veille-ia-cn-2026-11-19-t2.md
+- [[Veille Chine 2026-11-24]] - document - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - document - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Vyoma.AI]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Xiamen University]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_2]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
 
 ## Top bridge nodes
-- [[InfoQ.cn]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities
+- [[Lenovo]] - degree 6, connects to 1 community
+- [[Veille Chine 2026-11-24]] - degree 6, connects to 1 community
+- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - degree 4, connects to 1 community
+- [[Reuters]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "document"
-community: "Comité d'experts français"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/ChatGPT
 ---
 
 # L'IA dans la petite enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Université de Cambridge]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

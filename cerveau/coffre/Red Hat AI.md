@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
+- [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

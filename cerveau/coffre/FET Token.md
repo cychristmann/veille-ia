@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t5.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Recherche, innovation et futur de l’IA"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
+  - community/JPMorgan
 ---
 
 # FET Token
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

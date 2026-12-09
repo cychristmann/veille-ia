@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
-community: "FBI"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/MiniMax
 ---
 
 # MiniMax
 
 ## Connections
+- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - `references` [EXTRACTED]
 - [[Apple]] - `references` [EXTRACTED]
 - [[DualEntry Accounting AI Benchmark]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
@@ -21,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Yan Junjie]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0020.md"
 type: "concept"
-community: "Shield AI"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shield_AI
+  - community/AMD
 ---
 
 # Shield AI
@@ -16,4 +16,4 @@ tags:
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-12 (Défense)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shield_AI
+#graphify/concept #graphify/EXTRACTED #community/AMD
