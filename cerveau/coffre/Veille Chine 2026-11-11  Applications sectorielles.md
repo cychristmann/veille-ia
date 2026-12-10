@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
+community: "Discovery Loop"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+  - community/Discovery_Loop
 ---
 
 # Veille Chine 2026-11-11 : Applications sectorielles
@@ -16,4 +16,4 @@ tags:
 - [[Google DeepMind Hurricane Model]] - `references` [EXTRACTED]
 - [[MiniMax Model]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+#graphify/document #graphify/EXTRACTED #community/Discovery_Loop

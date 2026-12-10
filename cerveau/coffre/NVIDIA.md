@@ -11,7 +11,7 @@ tags:
 # NVIDIA
 
 ## Connections
-- [[AI Chips]] - `references` [EXTRACTED]
+- [[AI Industry]] - `conceptually_related_to` [INFERRED]
 - [[AI Market Volatility]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Overwatch Act]] - `references` [EXTRACTED]
 - [[Amazon]] - `conceptually_related_to` [EXTRACTED]
@@ -24,6 +24,7 @@ tags:
 - [[CUDA]] - `references` [EXTRACTED]
 - [[Cambricon]] - `references` [INFERRED]
 - [[China]] - `references` [EXTRACTED]
+- [[China]] - `shares_data_with` [EXTRACTED]
 - [[Chip Security Act]] - `references` [EXTRACTED]
 - [[Colette Kress]] - `references` [EXTRACTED]
 - [[CoreWeave]] - `conceptually_related_to` [INFERRED]
@@ -97,11 +98,13 @@ tags:
 - [[Starmind Project]] - `shares_data_with` [INFERRED]
 - [[Sunway]] - `shares_data_with` [EXTRACTED]
 - [[Super Micro]] - `calls` [EXTRACTED]
+- [[TSMC]] - `references` [EXTRACTED]
 - [[Tim Teter]] - `references` [EXTRACTED]
 - [[Tim Teter]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[Trump's AI task force]] - `references` [INFERRED]
 - [[US AI Chip Export Controls]] - `conceptually_related_to` [INFERRED]
+- [[US Congress]] - `conceptually_related_to` [INFERRED]
 - [[US Department of Commerce]] - `references` [EXTRACTED]
 - [[US Department of Commerce]] - `references` [EXTRACTED]
 - [[US Restrictions on AI Chips]] - `references` [EXTRACTED]
@@ -116,6 +119,7 @@ tags:
 - [[Veille Chine 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-09  Infrastructure et industrie]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Environnement et empreinte carbone de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Autres articles]] - `references` [EXTRACTED]

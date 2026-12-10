@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Claude Meetings
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[MaxText]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[OCRia-nano-1]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Un diplômé de Princeton se heurte au mur de l’IA]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +23,3 @@ members: 7
 TABLE source_file, type FROM #community/Claude_Meetings
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-
-## Top bridge nodes
-- [[LingSante-3.1-flash]] - degree 2, connects to 1 community
-- [[MaxText]] - degree 2, connects to 1 community
-- [[OCRia-nano-1]] - degree 2, connects to 1 community
-- [[llm.asm]] - degree 2, connects to 1 community

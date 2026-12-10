@@ -1,27 +1,30 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Veille Outils & code 2026-11-24 (T4)
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[ARTEX]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
+- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
+- [[Crystal Typhoon]] - concept - dossiers/2026-11-27-1.md
+- [[European Commission]] - concept - dossiers/2026-11-21-1.md
+- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
+- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
+- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Nmap]] - concept - dossiers/2026-11-16-1.md
+- [[ODNI]] - concept - dossiers/2026-11-27-1.md
+- [[Onyx Sleet]] - concept - dossiers/2026-11-27-1.md
+- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
+- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
+- [[Storm-0940]] - concept - dossiers/2026-11-21-1.md
+- [[Storm-3358]] - concept - dossiers/2026-11-16-1.md
+- [[Sysper]] - concept - dossiers/2026-11-21-1.md
+- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
+- [[curl]] - concept - dossiers/2026-11-16-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +34,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 3 edges to [[_COMMUNITY_FBI]]
+- 2 edges to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Adobe MAX 2026]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Sécurité et chiffrement]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[Agent IA Apple]] - degree 2, connects to 1 community
+- [[ARTEX]] - degree 26, connects to 11 communities
+- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community

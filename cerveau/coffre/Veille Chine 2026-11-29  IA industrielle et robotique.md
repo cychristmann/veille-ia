@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t2.md"
 type: "document"
-community: "Uber Legal Redlining Agent"
+community: "Veille Chine 2026-11-29 : IA industrielle et robotique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Uber_Legal_Redlining_Agent
+  - community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
 ---
 
 # Veille Chine 2026-11-29 : IA industrielle et robotique
@@ -15,4 +15,4 @@ tags:
 - [[芯海科技 K7 系列车规 ASIL-D MCU]] - `references` [EXTRACTED]
 - [[银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Uber_Legal_Redlining_Agent
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique

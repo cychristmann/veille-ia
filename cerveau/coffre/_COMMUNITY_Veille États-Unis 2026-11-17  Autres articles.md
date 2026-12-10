@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Bloomberg Technology]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Lenovo]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[PANSTONE GPC]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Reuters]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - document - veilles/veille-ia-cn-2026-11-19-t2.md
+- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - document - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Vyoma.AI]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Xiamen University]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +32,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Doubao_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
-- [[Varlock]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities
+- [[Lenovo]] - degree 6, connects to 2 communities
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
+- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - degree 4, connects to 1 community
+- [[The Korea Herald]] - degree 2, connects to 1 community

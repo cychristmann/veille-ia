@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
-- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
-- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
+- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

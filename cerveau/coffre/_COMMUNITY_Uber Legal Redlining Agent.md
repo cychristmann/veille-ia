@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-11-29  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[优必选 Walker S3 工业人形机器人]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[芯海科技 K7 系列车规 ASIL-D MCU]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
+- [[IBM Z Atlas]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Sanofi]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Soitec]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Veille France 2026-11-19  Applications sectorielles de l'IA]] - document - veilles/veille-ia-fr-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

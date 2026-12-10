@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Veille France 2026-11-28 : Société et politique
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Biolojic]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[College Board]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Gartner]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Hut 8]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Lilly]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Nuvacore]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t7.md
-- [[Veille États-Unis 2026-12-01  Autres articles]] - document - veilles/veille-ia-us-2026-12-01-t7.md
-- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - document - veilles/veille-ia-us-2026-12-01-t2.md
+- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 2 communities
-- [[Gartner]] - degree 2, connects to 1 community
-- [[Veille États-Unis 2026-12-01  Autres articles]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community

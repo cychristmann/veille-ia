@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[États-Unis]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community

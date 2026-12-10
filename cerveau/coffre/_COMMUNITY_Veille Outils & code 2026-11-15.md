@@ -1,32 +1,25 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # Veille Outils & code 2026-11-15
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Claude Fable]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[CoReMem]] - concept - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[DuckLake]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
-- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[NVIDIA NeMo Switchyard]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
-- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[datasette-vega]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
-- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Ant Group Lingbo Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[Anthropic IPO]] - concept - dossiers/2026-11-19-1.md
+- [[Cryptoast]] - concept - dossiers/2026-11-20-3.md
+- [[Dr. Hendrik Leber]] - concept - dossiers/2026-11-19-1.md
+- [[France 24]] - concept - dossiers/2026-11-20-3.md
+- [[Lenovo AI Servers]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[Moneyvox]] - concept - dossiers/2026-11-20-3.md
+- [[Qwen AI Hardware]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[RFI]] - concept - dossiers/2026-11-20-3.md
+- [[SEC]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Veille Chine 2026-11-19  Autres articles]] - document - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[Wired]] - concept - dossiers/2026-11-19-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,24 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Copilot_3]]
-- 3 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_AWS Greenlight]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA]]
+- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 6 communities
-- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 5 communities
-- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 5 communities
-- [[NVIDIA NeMo Switchyard]] - degree 3, connects to 1 community
-- [[Grok Bot]] - degree 2, connects to 1 community
+- [[Anthropic IPO]] - degree 12, connects to 3 communities
+- [[SEC]] - degree 2, connects to 1 community

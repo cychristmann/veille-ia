@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "concept"
-community: "AWS credsd daemon"
+community: "Central South University"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_credsd_daemon
+  - community/Central_South_University
 ---
 
 # Central South University
@@ -14,4 +14,4 @@ tags:
 - [[Academic Misconduct]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Recherche et Éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon
+#graphify/concept #graphify/EXTRACTED #community/Central_South_University

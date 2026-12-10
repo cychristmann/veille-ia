@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
-type: "concept"
-community: "Gemini 4 Hydrogen"
+source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
+type: "code"
+community: "Veille Outils & code 2026-11-12"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/Veille_Outils__code_2026-11-12
 ---
 
 # Gemini 4 Hydrogen
@@ -25,4 +25,4 @@ tags:
 - [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - `references` [EXTRACTED]
 - [[llm-gemini]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12

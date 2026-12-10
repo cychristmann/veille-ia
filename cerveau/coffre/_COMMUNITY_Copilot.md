@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Copilot
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[18 Jobs ‘A Recession Can’t Kill & Artificial Intelligence Can’t Take’]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[A Layman Thinks About AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[AI roadmap for ecology foundation models, Nov 2026]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Barzilay and Collins Win the 2026 Pritzker Prize for AI in Science Research Excellence]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[CEO Talks Rémy Baume on Using Customer Insights and AI to Drive Growth at Printemps]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Future of AI brain models sparks debate]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[How AI Security Models Are Redefining Banking Resilience]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Japan's Atlas raises $626K for relationship-building AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[LightSite AI Reports Gaps in Website Answers to AI Agent Requests]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta Expands Instagram AI Age Checks Worldwide]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta's AI Bot Won’t Revolutionize Your Finances]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Microsoft's $5,899 AI Laptop Is Here, and You Should Absolutely Not Buy It]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[PODCAST Anthropic heads for the ultimate AI benchmark]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[US and China are failing the same AI race, only differently]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Veille États-Unis 2026-11-12]] - document - veilles/veille-ia-us-2026-11-12-t7.md
+- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +33,9 @@ members: 16
 TABLE source_file, type FROM #community/Copilot
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude Code]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community

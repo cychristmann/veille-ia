@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t3.md"
 type: "document"
-community: "Veille France 2026-11-11"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-11
+  - community/Veille_Chine_2026-12-01
 ---
 
 # Veille IA Dev 2026-11-20 T3
@@ -17,4 +17,4 @@ tags:
 - [[Ploy AI Gateway]] - `references` [EXTRACTED]
 - [[Supermicro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-11
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

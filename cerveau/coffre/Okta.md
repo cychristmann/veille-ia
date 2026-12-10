@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-1.md"
 type: "concept"
-community: "Adobe MAX 2026"
+community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
 ---
 
 # Okta
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Feuilleton Prolifération et gouvernance sécurisée des agents IA en entreprise]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise

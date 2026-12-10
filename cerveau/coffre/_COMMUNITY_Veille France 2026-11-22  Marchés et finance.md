@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Veille France 2026-11-22 : Marchés et finance
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[AI信贷链条先绷紧：债市信号如何传导到科技股估值]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[“AI股神”167页内部信曝光：A社之外，皆为输家]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[中青视线｜每分钟报价最低100元，警惕AI仿冒名人带货视频批量定制]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[杨光：AI元年，中国隐形冠军的必答题已经到来]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[海外AI资本开支预期下修，会不会打断大基金概念的国内传导链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓三个月后，25岁“AI股神“交出167页投资人信]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[美股AI风向变了：软件硬件？]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +26,3 @@ members: 13
 TABLE source_file, type FROM #community/Veille_France_2026-11-22__Marchés_et_finance
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 1 community

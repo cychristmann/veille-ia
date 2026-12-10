@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # People's Bank of China (PBOC)
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Pan Gongsheng]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[People's Bank of China (PBOC)]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[Veille Chine 2026-12-04 Politique et régulation]] - document - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

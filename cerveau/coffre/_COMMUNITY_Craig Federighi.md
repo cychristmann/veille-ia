@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Craig Federighi
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Cipher]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
-- [[IREN]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
-- [[TeraWulf]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
+- [[AI Ethics, Security and Regulation]] - concept - veilles/veille-ia-cn-2026-11-14-t4.md
+- [[Veille Chine 2026-11-14  Éthique, sécurité et réglementation IA]] - document - veilles/veille-ia-cn-2026-11-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

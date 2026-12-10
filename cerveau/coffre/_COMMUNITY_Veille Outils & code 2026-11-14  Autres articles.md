@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Veille Outils & code 2026-11-14 : Autres articles
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_YouTube_2]]
-- 1 edge to [[_COMMUNITY_IBM]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_MiniMax_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_Débats à Saint-Tropez_1]]
-- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-15]] - degree 18, connects to 7 communities
+- [[Veille France 2026-11-23]] - degree 13, connects to 1 community

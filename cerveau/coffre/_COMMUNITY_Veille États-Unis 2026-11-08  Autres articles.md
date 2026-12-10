@@ -1,18 +1,16 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
 - [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
 - [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - document - feuilletons/f-0060.md
 - [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[The Verge]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
 - [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
 
 ## Live Query (requires Dataview plugin)
@@ -23,10 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
 
 ## Top bridge nodes
-- [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 1 community
+- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 2 communities

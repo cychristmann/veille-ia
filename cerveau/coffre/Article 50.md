@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-1.md"
 type: "concept"
-community: "Cursor"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Technical_Marking
 ---
 
 # Article 50
@@ -17,4 +17,4 @@ tags:
 - [[JDN]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

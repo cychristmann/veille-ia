@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-12-05  Sécurité et menaces liées à l’IA]] - document - veilles/veille-ia-us-2026-12-05-t5.md
+- [[Veille États-Unis 2026-11-14  Autres articles]] - document - veilles/veille-ia-us-2026-11-14-t7.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,29 +1,23 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AWS Nitro Sandboxes]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Datasette Charts]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Electron]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[F.A.S.T. AI Coding Copilot]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Obsidian Skills]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[OpenCrawl]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Orca]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[PyTorch GreenLight]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[RADAR]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
-- [[Stacktrace]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Storage Lens]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[T3 Code]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Veille Outils & code 2026-11-29]] - document - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Verified Garbage]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[datasette-charts-pie]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
+- [[Autorités chinoises]] - concept - veilles/veille-ia-fr-2026-12-05-t4.md
+- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
+- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
+- [[Federal Reserve]] - concept - feuilletons/f-0021.md
+- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
+- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
+- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
+- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
+- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Meetings]]
-- 3 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Nano Banana]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Amazon Bedrock AgentCore]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Copilot_3]]
-- 1 edge to [[_COMMUNITY_MCP]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-06_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 7 communities
-- [[Datasette Charts]] - degree 4, connects to 2 communities
-- [[T3 Code]] - degree 2, connects to 1 community
+- [[Federal Reserve]] - degree 8, connects to 3 communities
+- [[Autorités chinoises]] - degree 3, connects to 1 community
+- [[Banque Centrale Européenne (BCE)]] - degree 2, connects to 1 community

@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
+source_file: "veilles/veille-ia-cn-2026-12-10-t1.md"
 type: "concept"
-community: "Tencent"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Cursor
 ---
 
 # Gigabyte
 
 ## Connections
 - [[Nvidia B200]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Cursor

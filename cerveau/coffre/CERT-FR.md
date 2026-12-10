@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "YouTube"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/YouTube
+  - community/DeepSeek
 ---
 
 # CERT-FR
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ICAID]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/YouTube
+#graphify/concept #graphify/INFERRED #community/DeepSeek

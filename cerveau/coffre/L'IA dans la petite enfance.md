@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "document"
-community: "ChatGPT"
+community: "Veille Chine 2026-11-23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_Chine_2026-11-23
 ---
 
 # L'IA dans la petite enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Université de Cambridge]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23

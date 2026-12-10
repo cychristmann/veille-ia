@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "Storm-3358"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Storm-3358
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # Storm-0940
@@ -15,4 +15,4 @@ tags:
 - [[Nmap]] - `references` [EXTRACTED]
 - [[curl]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Storm-3358
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4

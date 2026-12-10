@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Qualified
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Barron's]] - document - feuilletons/f-0059.md
-- [[Feuilleton Amazon lève 13 milliards]] - document - feuilletons/f-0059.md
-- [[GeekWire]] - document - feuilletons/f-0059.md
+- [[Qoder (Aliyun)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Talkie]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Turing Embodied AI Architecture (Xiaopeng)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-cn-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Feuilleton Amazon lève 13 milliards]] - degree 3, connects to 1 community
+- [[Talkie]] - degree 2, connects to 1 community

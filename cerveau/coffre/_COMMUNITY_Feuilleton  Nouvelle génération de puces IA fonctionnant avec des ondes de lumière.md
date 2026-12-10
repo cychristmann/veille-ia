@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[ARPA-H]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
-- [[Oura]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[EnBW Energie Baden-Württemberg AG]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[NiCE Cognigy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 

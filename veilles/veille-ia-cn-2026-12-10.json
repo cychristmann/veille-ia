@@ -1,0 +1,954 @@
+{
+  "region": "cn",
+  "genere_a": "2026-12-10T20:18:08.637908+01:00",
+  "heures": 24,
+  "nombre_demande": 50,
+  "nombre_articles": 50,
+  "synthese": "Les dernières heures ont été marquées par une accélération de l’activité autour des puces et de l’infrastructure AI, avec plusieurs annonces de nouveaux produits, de centres de R&D et de mouvements boursiers. Le débat réglementaire s’intensifie, tant en Chine qu’à l’étranger, autour de la gouvernance, des standards et des risques financiers liés à l’IA. Sur le plan commercial, l’IA se déploie massivement dans la vidéo, la finance, le commerce et même les assurances, tandis que de nouveaux modèles multimodaux et des compétitions stimulent l’innovation. Enfin, la sécurité reste une préoccupation majeure, avec des rapports sur les malwares IA et les enjeux de confidentialité.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont été marquées par une accélération de l’activité autour des puces et de l’infrastructure AI, avec plusieurs annonces de nouveaux produits, de centres de R&D et de mouvements boursiers. Le débat réglementaire s’intensifie, tant en Chine qu’à l’étranger, autour de la gouvernance, des standards et des risques financiers liés à l’IA. Sur le plan commercial, l’IA se déploie massivement dans la vidéo, la finance, le commerce et même les assurances, tandis que de nouveaux modèles multimodaux et des compétitions stimulent l’innovation. Enfin, la sécurité reste une préoccupation majeure, avec des rapports sur les malwares IA et les enjeux de confidentialité."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "量子位": [
+      10,
+      8,
+      8,
+      "2026-12-10"
+    ],
+    "IT之家": [
+      60,
+      14,
+      60,
+      "2026-12-10"
+    ],
+    "TechNode": [
+      2000,
+      2,
+      10,
+      "2026-12-10"
+    ],
+    "Pandaily": [
+      20,
+      4,
+      9,
+      "2026-12-10"
+    ],
+    "SCMP Tech": [
+      50,
+      5,
+      10,
+      "2026-12-10"
+    ],
+    "InfoQ.cn": [
+      20,
+      9,
+      16,
+      "2026-12-10"
+    ],
+    "智东西": [
+      20,
+      7,
+      7,
+      "2026-12-10"
+    ],
+    "雷峰网": [
+      20,
+      10,
+      17,
+      "2026-12-10"
+    ],
+    "Google Actualités": [
+      100,
+      100,
+      100,
+      "2026-12-10"
+    ]
+  },
+  "titre_section": "chinoise",
+  "themes": [
+    {
+      "nom": "Chips & Infrastructure",
+      "resume": "Les titres montrent une dynamique autour des puces AI, du calcul intensif et des plateformes de data‑center, avec des annonces de nouveaux produits, des ouvertures de R&D et des mouvements de marché liés aux fournisseurs de matériel.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Interview au Congrès US sur ventes de puces AI à Chine, enjeu géopolitique",
+          "couverture": 1,
+          "titre": "Nvidia’s Jensen Huang faces classified US Congress interview over China AI chip sales",
+          "source": "SCMP Tech",
+          "lien": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+          "date": "2026-12-10T16:42:26+00:00",
+          "resume": "Nvidia’s embattled CEO Jensen Huang is expected back in the US Capitol on Thursday for a classified interview as lawmakers investigation the national security risks of his company’s chips making their way to China, the latest development in a widening investigation that is touching US President Dona",
+          "titre_fr": "Jensen Huang de Nvidia doit témoigner devant le Congrès américain, classé secret, au sujet des ventes de puces IA à la Chine"
+        },
+        {
+          "note": 8,
+          "motif": "Risque de crédit lié à Nvidia, potentiel impact marché AI",
+          "couverture": 1,
+          "titre": "英伟达风波难平！“AI央行”恐遭信用降级，或引爆AI板块下一轮风险？",
+          "source": "财联社",
+          "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKNHJWMFpQbUtlV1dkbXdPcV9kQjlkdUxScGlBUXFURXdFZFJjSUJLTWprMGZJR0Q1WE5UT0ZoazhSRXM1NUFIdg?oc=5",
+          "date": "2026-12-10T16:15:11+00:00",
+          "resume": "",
+          "titre_fr": "La polémique Nvidia s’enlise ! La « banque centrale IA » risque une dégradation de crédit, ce qui pourrait déclencher une nouvelle vague de risques dans le secteur IA"
+        },
+        {
+          "note": 8,
+          "motif": "Roadmap hardware AI d'Amazon, influence majeure sur le marché",
+          "couverture": 1,
+          "titre": "亚马逊高管勾勒AI硬件路线图：2027年起公司将陆续推出多款移动AI设备",
+          "source": "东方财富网",
+          "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81UWdrYU9DcldPclRuWHhVQ1hObEp1eGVYRmVwWC1URUVwZmVwS1BoaW9GVEJ4Y29oQlc0TkxLRnJybHZkbkJ6ODNyQll3d3ZVSU94ZXdDSGtfMlUzTW9wbmJQUQ?oc=5",
+          "date": "2026-12-10T14:32:54+00:00",
+          "resume": "",
+          "titre_fr": "Un cadre dirigeant d’Amazon décrit la feuille de route hardware IA : à partir de 2027, l’entreprise déploiera plusieurs appareils mobiles IA"
+        },
+        {
+          "note": 8,
+          "motif": "Capex data center +95% lié à AI, signal fort d'investissement",
+          "couverture": 1,
+          "titre": "Data Center Capex Surges 95% as AI Investments Broaden",
+          "source": "Dell'Oro Group",
+          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0NwZUNyTExYYVlHNjc2T2JOcGNUemNLOGMyam02b0wzNUJ6azFodW5DMFJIbzFTTHRJMTAxNG9RQ0poclo0NGhyUm9BZVZIa1RoWnVkSUF1QTBQZ2FidzBOQURtOTRGcmR4czNYNXZxVnhrMEZFalNDbENrZjRZZ3EzQVY1ZTZvS2h4cUJhWW9EQjBQWVZTbXl5SW9QcS1NV0dwdzBBVERaeEU4YUE?oc=5",
+          "date": "2026-12-10T13:30:00+00:00",
+          "resume": "",
+          "titre_fr": "Les dépenses d’investissement des data centers explosent de 95 % avec l’élargissement des investissements IA"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse d'un tournant majeur du logiciel AI chinois, source spécialisée",
+          "couverture": 1,
+          "titre": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+          "source": "InfoQ.cn",
+          "lien": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article",
+          "date": "2026-12-10T21:39:39+00:00",
+          "resume": "点击查看原文>",
+          "titre_fr": "De l'« adaptation passive » à la « co‑création native » : quel tournant la couche logicielle d'IA chinoise a‑t-elle franchi après plus d’un an d'open source du CANN ?"
+        },
+        {
+          "note": 7,
+          "motif": "Brocade voit exploser ses revenus AI, signal fort du marché des puces",
+          "couverture": 1,
+          "titre": "博通涨幅扩大至8.8%：公司AI芯片收入暴增245% 并上调全年AI收入预期",
+          "source": "东方财富网",
+          "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jYVh4Wjc3cy1LN2F1UEJnNDJfQmx0Ukl5YVhrYnpoLS1lRjlJMTlDZFN1d09QVkRoaTA5aG85RUJ3d1h6OG0yZ0k0RkdiSFJOdFR6VnVwSEkwSF92dVNPaUdFMA?oc=5",
+          "date": "2026-12-10T14:57:38+00:00",
+          "resume": "",
+          "titre_fr": "Broadcom voit son action grimper à 8,8 % : les revenus de ses puces IA explosent de 245 % et les prévisions annuelles sont revues à la hausse"
+        },
+        {
+          "note": 7,
+          "motif": "Standardisation AI dans la baie, initiative réglementaire importante",
+          "couverture": 1,
+          "titre": "市场监管总局：加快人工智能、数字经济等领域“湾区标准”布局",
+          "source": "21财经",
+          "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWNPQ0E1cXpKN1NqZmhXbEk1cVhRaTRiQXdnc09GenU0Q3BYVXAybmViRmpiTDFwdW1iRE1BZGNMNGgxQ0Ruc01ZMnlOcWJRaDJuZm8ycngyOC1oNGxuQ1ZEWlY4M19DVjBtdkpKNkVlamVXcEY5QXVCLUd2N1BvSlh3VmtkU0pKV3lPcg?oc=5",
+          "date": "2026-12-10T14:14:00+00:00",
+          "resume": "",
+          "titre_fr": "Administration nationale de la régulation du marché : accélération du déploiement des normes « Bay Area » pour l’IA, l’économie numérique, etc."
+        },
+        {
+          "note": 6,
+          "motif": "Lien entre IA et demande de refroidissement, impact industriel limité",
+          "couverture": 1,
+          "titre": "AI算力需求驱动液冷行业“不冷” 逾二十股营收净利双增-证券之星",
+          "source": "证券之星",
+          "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OUlpYLXJwdUdkbG4wbTcxb2RWWjFlMktCcF9fRVl6dG9DZTZ5OGNWdDJiR3hLUllQNzZOYmpBZVotcFZocVJkQ0RaNE1xNC05LVdFOXVqMnlLeEwxRnc?oc=5",
+          "date": "2026-12-10T18:59:57+00:00",
+          "resume": "",
+          "titre_fr": "La demande de puissance de calcul IA stimule le secteur du refroidissement liquide, qui ne « refroidit » pas : plus de vingt actions voient leurs revenus et leurs bénéfices doubler – Securities Star"
+        },
+        {
+          "note": 6,
+          "motif": "Déploiement WAN AI en Yunnan, renforcement d'infrastructure régionale",
+          "couverture": 1,
+          "titre": "活动速递｜云南电信基于AI WAN弹性无损低时延广域，打造面向两亚的算力与AI枢纽",
+          "source": "C114通信网",
+          "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CSmZEYXJXaUc3UTQ4ZG8tWWVwa2N5UElyUmdDVnVpRHJNcjczSTRRTWlkWU1NR3JtQ1VmdDZMbHdQY0h3ZmxqZmNEUmg5YXcySkpfVXBFelAwdw?oc=5",
+          "date": "2026-12-10T14:17:00+00:00",
+          "resume": "",
+          "titre_fr": "Actualités – China Telecom Yunnan déploie un WAN IA à faible latence, sans perte, pour créer un hub de calcul et d’IA destiné aux deux régions asiatiques"
+        },
+        {
+          "note": 5,
+          "motif": "Incident de conformité sur puces Blackwell, impact limité",
+          "couverture": 1,
+          "titre": "技嘉董事长叶培城回应英伟达 Blackwell 服务器不小心流入上海：合约明确禁止转运，违规将依法追责",
+          "source": "IT之家",
+          "lien": "https://www.ithome.com/1/040/187.htm",
+          "date": "2026-12-10T15:19:06+00:00",
+          "resume": "IT之家 12 月 10 日消息，技嘉董事长叶培城今日出席技嘉旗下技钢科技 GAIFA 算力中心启用暨技算力正式营运记者会时，谈到了有关英伟达受管制 AI 芯片疑似经第三地流入中国的争议。 他表示，技嘉将进一步加强客户审核机制，未来必须完成事先送审、事先审核，确认通过后才会安排服务器生产和发货。 他强调，公司与客户签订的合约明确禁止产品转运，若发现客户违规，公司将依法依约追究责任。他还表示，技嘉一直按照法规执行出货，确保相关业务合法合规，但部分媒体报道存在偏颇和穿凿附会，对一家负责任的企业并不公平。 对于客户擅自将产品转运至其他国家或地区的情况，叶培城表示，技嘉在出货合约中已经明确约定禁止转运",
+          "titre_fr": "Le président de Gigabyte, Ye Peicheng, répond à la fuite accidentelle de serveurs Nvidia Blackwell à Shanghai : le contrat interdit explicitement le ré‑expédition, les contrevenants seront poursuivis"
+        },
+        {
+          "note": 5,
+          "motif": "Installation d'un centre de R&D AI chez XPeng, pertinence automobile",
+          "couverture": 1,
+          "titre": "小鹏汽车在香港设立物理人工智能研发中心",
+          "source": "东方财富网",
+          "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mV09TY292VWU4VkN4YWJUY1Zjbk54ZEVTbVQyQzJkd1NYUHEtVzZhUFQ2dDQ4dWZUYjB5U3M4QmJtUjNnUk5VZmVpUmNVQlM5QWpuYTVEdjJJcHFhWFZJQg?oc=5",
+          "date": "2026-12-10T15:16:35+00:00",
+          "resume": "",
+          "titre_fr": "Xpeng Motors ouvre un centre de recherche en IA physique à Hong Kong"
+        }
+      ]
+    },
+    {
+      "nom": "Politique & Régulation",
+      "resume": "Plusieurs articles traitent de la gouvernance de l’IA en Chine et à l’international, des débats législatifs, des standards régionaux et des risques de crédit liés à l’adoption de l’IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Trois mentions de l'IA au niveau macroéconomique national",
+          "couverture": 1,
+          "titre": "中央经济工作会议三提“人工智能”：涉及就业、产业、安全",
+          "source": "21财经",
+          "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYm83OFU2SEJqNHdYMDFkMXA5d25veFkxQUc2NUJnczlmdUs3QWItY0Z6MHgtZC1EempVaUFmZlFrdGI3SGtaMTBKMl85eTBCMFB0azhXYWdaRUU0dDJoQVBSVVJ2bjhja2lXd2JKSmtQNTV6QngtdVN1enhHUjlVbUpPY2lvakpBM1pSUA?oc=5",
+          "date": "2026-12-10T15:10:00+00:00",
+          "resume": "",
+          "titre_fr": "La réunion centrale sur le travail économique mentionne trois fois « intelligence artificielle » : emploi, industrie, sécurité"
+        },
+        {
+          "note": 7,
+          "motif": "Proposition législative US sur registre des outils AI chinois, enjeu réglementaire",
+          "couverture": 1,
+          "titre": "美国众议院两党议员提出新法案，要求开源平台对使用中国开发人工智能工具用户进行登记注册",
+          "source": "美国之音",
+          "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFhJVFlWLXEzQjlsbWJtNzRGZndLZlBkQm5UTDhKaXpWUWdDZFhBcEkwSTNQVkQzaDNfdmRUenFkSnMyOUdKRFBPQ1p0UjdubnF2WUhXTGVWbUJWeHBWbjRjNVFqaFREcWowVTh4SGx2Smx6eGNBVkZPNDdmYmpOUzE0em9rOEtQVkV3bjdLS0NSRmV4V2hFMkVGTDFTejVTSkHSAaQBQVVfeXFMT2J2N19sRFhRVGZ4YkF5RkZVR0pNaXNnbDFXOXNTeEZIeG5YQ21EOWxzYXY0V3VjeGFXcXNneTE2ZDhobVlpSTd0Yzk3SUFvR1dqNDlwODNMSjFjSXdLVnV2ZWdRNVpLSElDTDJPSGdEMGdYb1hheDJoaGs3RE41NTJUdWxWajdTNXkyLTc0YV85bUsxZ01EUW5FOEg5bVlsZmw1UUo?oc=5",
+          "date": "2026-12-10T16:03:48+00:00",
+          "resume": "",
+          "titre_fr": "Des membres bipartites de la Chambre des représentants américaine proposent un nouveau projet de loi obligeant les plateformes open source à enregistrer les utilisateurs de outils d’IA développés en Chine"
+        },
+        {
+          "note": 7,
+          "motif": "Rappel du lien IA-emploi au niveau gouvernemental",
+          "couverture": 1,
+          "titre": "今年中央经济工作会议，把AI和就业写进同一句话里",
+          "source": "新京报",
+          "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sd3ZiTUZNWktYX0Z6SHdGbTVITmVjNUo4QnBZRmNiTHdUYUVhLVBWWWRlbkFRSFV4MjBmaUpzN1N2X3ZlUDUzX21oRnd3YWxqb3JTNzVSMndZanhwajNXdGx1ODc?oc=5",
+          "date": "2026-12-10T14:20:00+00:00",
+          "resume": "",
+          "titre_fr": "Lors de la réunion centrale sur le travail économique de cette année, IA et emploi ont été cités dans la même phrase"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse de l'investissement AI en phase de digestion, perspective de marché",
+          "couverture": 1,
+          "titre": "海外研选 | AI投资或进入消化期，瑞银为何更看好大型云厂商？",
+          "source": "财联社",
+          "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GMndLdlBHWXJaaWt2SGhzajd1Y3V6bDRtN04yaXVJM0VNUVAtbjBnanhmTVVwdWRPamNjLXRwZnkySEdrb25JYw?oc=5",
+          "date": "2026-12-10T12:26:13+00:00",
+          "resume": "",
+          "titre_fr": "Sélection internationale – Les investissements IA pourraient entrer en phase de digestion ; pourquoi UBS mise davantage sur les grands fournisseurs de cloud"
+        },
+        {
+          "note": 6,
+          "motif": "Débat sur AI comme bien public, perspective internationale",
+          "couverture": 1,
+          "titre": "中外专家杭州共话AI公共产品开放共享促技术向善",
+          "source": "中国新闻网",
+          "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hRHlfVHNZaGwzb3pYbU0tOUpsVGFYdWQ5SFFxazc3X1JkeThCR2RjOWlVcDZIMGtqSXBsMlpUa3ZRVFFYeDRpRFgxNm1Pdkx6cm1BR01SY3dIZnQwSXpPQ3dHb2lVVlRf?oc=5",
+          "date": "2026-12-10T13:38:22+00:00",
+          "resume": "",
+          "titre_fr": "Experts chinois et étrangers se réunissent à Hangzhou pour débattre de l’ouverture et du partage des produits publics IA afin de favoriser une technologie bénéfique"
+        },
+        {
+          "note": 6,
+          "motif": "Focus sur emploi IA post-CE, suivi des effets socio‑économiques",
+          "couverture": 1,
+          "titre": "关注人工智能就业影响，中央经济工作会议：加强监测评估与有效应对",
+          "source": "京报网",
+          "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE00WWtOejlRQkxzR1F6cW1zY1FzM2haaU1ObWk5eDFocDVBVnBGbnZpRF91UnMxYjlheHJWbk9Kaks0RktTbVRLcEJCTXNBMjAzS2ZIODJJbThmV082bUlMUXVQem0tZU9scmRROTBmOGlSUQ?oc=5",
+          "date": "2026-12-10T12:57:00+00:00",
+          "resume": "",
+          "titre_fr": "Sur l’impact de l’IA sur l’emploi, la réunion centrale sur le travail économique : renforcer la surveillance, l’évaluation et les réponses efficaces"
+        },
+        {
+          "note": 5,
+          "motif": "Investissement européen en robotique AI, perspective concurrentielle",
+          "couverture": 1,
+          "titre": "美媒：欧洲AI公司花九位数买机器人，想撼动中国制造",
+          "source": "21财经",
+          "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkE0UWl5QWJ6RGxOVklPV1A0ZE1uRmt5SEJxdF9wSFR4c1hfUTNOMmc5bVdwTVh1SDVRV0Jtb0loa19JQkZpN0gycElycXhoMzhDV2J2eElDdjlMLS04a0c5dlBJTUJlREZUR2lLUldKNUFmeEg4bTc2WE41cXRkZUZyZEtNWlNIQUNpRg?oc=5",
+          "date": "2026-12-10T12:55:00+00:00",
+          "resume": "",
+          "titre_fr": "Presse américaine : des entreprises IA européennes dépensent des dizaines de millions pour acquérir des robots afin de concurrencer la fabrication chinoise"
+        }
+      ]
+    },
+    {
+      "nom": "Applications industrielles et commerciales",
+      "resume": "Un grand nombre de titres décrivent l’intégration de l’IA dans des secteurs variés – vidéo, finance, santé, assurance, commerce, robotique – ainsi que des initiatives de monétisation et de compétitivité.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "McKinsey estime valeur AI à 12 000 Mds$, impact macroéconomique majeur",
+          "couverture": 1,
+          "titre": "麦肯锡：AI蕴藏12万亿美元潜在价值 消费者或成最大赢家",
+          "source": "财联社",
+          "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KUWtTeHNibXNNUl9CTUJIZ2xPN01jLVg3UmlfRGlrUXQ1Q1Mwa1loaGROWElVVnd3bjVobmZ4RlFibHhtcm1raA?oc=5",
+          "date": "2026-12-10T13:53:00+00:00",
+          "resume": "",
+          "titre_fr": "McKinsey : l’IA recèle 12 000 milliards de dollars de valeur potentielle, les consommateurs seront les plus grands gagnants"
+        },
+        {
+          "note": 7,
+          "motif": "Premier modèle audio complet AI, avancée technique notable",
+          "couverture": 1,
+          "titre": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "source": "InfoQ.cn",
+          "lien": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
+          "date": "2026-12-10T14:57:25+00:00",
+          "resume": "点击查看原文>",
+          "titre_fr": "Kunlun Wanwei Skywork AI lance SkyAudio, le premier modèle audio intégral au monde"
+        },
+        {
+          "note": 7,
+          "motif": "Concurrence vidéo AI entre géants, bataille commerciale majeure",
+          "couverture": 1,
+          "titre": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
+          "source": "极客公园",
+          "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pV3o2bFIzODl4RGJMSmxqdktkdy1zQWt2anRSanNtTTBvRG5IRE4tWVFfbmZVYjFBSHV2TE55cnpSZS1ZcjNYQkVYQkI?oc=5",
+          "date": "2026-12-10T13:12:11+00:00",
+          "resume": "",
+          "titre_fr": "ByteDance, Alibaba et Sand.ai déclenchent une nouvelle vague de guerre commerciale autour de la vidéo IA"
+        },
+        {
+          "note": 7,
+          "motif": "Huawei upgrade AI network, stratégie de croissance Agentic AI",
+          "couverture": 1,
+          "titre": "GITEX GLOBAL 2026 | 华为星河AI网络全面升级，以安全智联共赢Agentic AI 时代新增长",
+          "source": "美通社",
+          "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tWkkwZXFDczdvNjNjTUp3bTFiZE05Z3ZBendZSGFEWHZTZkRrajA3RjJfdGV0RVFnRm14cUpScWs4aFo3UGk1dlJmV0xQdkNuYWswZG0tbXNSbF9kdjJnTm1mNnVoelZPVGJQeDZB?oc=5",
+          "date": "2026-12-10T12:58:00+00:00",
+          "resume": "",
+          "titre_fr": "GITEX GLOBAL 2026 – Huawei Galaxy AI Network passe à la vitesse supérieure, alliant sécurité et IA agentic pour une nouvelle croissance"
+        },
+        {
+          "note": 7,
+          "motif": "Test du personal AI agent Meta, enjeux de confidentialité",
+          "couverture": 1,
+          "titre": "A day with Meta’s Muse: personal AI agent has promise, but at a privacy price",
+          "source": "SCMP Tech",
+          "lien": "https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price",
+          "date": "2026-12-10T12:30:54+00:00",
+          "resume": "It took me only a few minutes of playing around with Muse, Meta Platforms’ personal artificial intelligence agent, which launched in Hong Kong on Thursday, to confront an uncomfortable question: how much of my digital life was I willing to hand over to AI in exchange for convenience? The app appears",
+          "titre_fr": "Une journée avec Muse de Meta : l’agent IA personnel montre du potentiel, mais à quel prix pour la vie privée ?"
+        },
+        {
+          "note": 6,
+          "motif": "Initiative d'ouverture d'API shopping AI, potentiel influence consommateur",
+          "couverture": 1,
+          "titre": "AI 购物也能货比三家：苹果 Siri 联合创始人拟制定 AI 购物智能体开放协议，希望能帮消费者争取到最优惠的价格",
+          "source": "IT之家",
+          "lien": "https://www.ithome.com/1/040/189.htm",
+          "date": "2026-12-10T15:26:51+00:00",
+          "resume": "IT之家 12 月 10 日消息，Siri 联合创始人汤姆 · 格鲁伯（Tom Gruber）正与 AI 企业家本 · 维戈达（Ben Vigoda）合作成立非营利组织 Agentic Ecommerce Commons，计划制定一套面向 AI 购物智能体的开放通信协议，希望让 AI 智能体在网购过程中更好地维护消费者利益，帮助用户识别虚假商品信息、筛选可靠商家并争取更合适的交易条件。 据《连线》（WIRED）当地时间 12 月 9 日报道，随着 AI 智能体逐渐具备自主搜索商品、比较价格乃至完成购买的能力，格鲁伯认为，消费者需要关注一个问题：这些 AI 智能体究竟代表谁的利益？ 他指出，现有",
+          "titre_fr": "Faire du shopping avec l’IA : le co‑fondateur d’Apple Siri prépare un protocole d’IA d’achat ouvert pour aider les consommateurs à obtenir les meilleurs prix"
+        },
+        {
+          "note": 6,
+          "motif": "Lancement de lunettes AI avec support Gemini, innovation produit",
+          "couverture": 1,
+          "titre": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起",
+          "source": "IT之家",
+          "lien": "https://www.ithome.com/1/040/182.htm",
+          "date": "2026-12-10T15:04:59+00:00",
+          "resume": "IT之家 12 月 10 日消息，谷歌与三星电子联合推出的智能眼镜于当地时间 12 月 10 日正式上市，首发市场包括美国和韩国。整机重约 41 克，不同款式的实际重量略有差异。 该产品由谷歌、三星与眼镜品牌 Warby Parker、Gentle Monster 合作开发，内置谷歌 Gemini 人工智能助手，提供语音交互、实时翻译、导航及视觉识别等功能。 其中 Warby Parker 系列仅在美国上市，Gentle Monster 系列则面向美国和韩国市场发售。美国市场上，Warby Parker 系列起售价为 395 美元 （IT之家注：现汇率约合 2,641 元人民币） ，Gentl",
+          "titre_fr": "Google et Samsung lancent des lunettes intelligentes aux États‑Unis et en Corée du Sud : support de Gemini, à partir de 395 $"
+        },
+        {
+          "note": 6,
+          "motif": "Pratique d'intégration UI code via AI, intérêt pour développeurs",
+          "couverture": 1,
+          "titre": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+          "source": "InfoQ.cn",
+          "lien": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article",
+          "date": "2026-12-10T15:00:00+00:00",
+          "resume": "点击查看原文>",
+          "titre_fr": "Intégration conception‑production à l’ère de l’IA : pratique d’une livraison d‑code UI d’entreprise à haute disponibilité – AICon Beijing"
+        },
+        {
+          "note": 6,
+          "motif": "Exposition d'abus financiers AI, sensibilisation réglementaire",
+          "couverture": 1,
+          "titre": "揭秘AI时代新型非法证券活动 《股东来了》防非微剧场第二季即将开播",
+          "source": "经济观察网",
+          "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuSXZtcm5PSmZxYThQZ1ZtVlduYV9lQ3hLTkxpanJvUFZkTXZTLTNUaEE1U1U4VjNUMnlPcEdDdmd4Q1gwdENLMS10LUtkZkxfa2c3bEUyakg?oc=5",
+          "date": "2026-12-10T13:06:05+00:00",
+          "resume": "",
+          "titre_fr": "Enquête : nouvelles formes illégales de titres financiers à l’ère de l’IA – La deuxième saison de la micro‑série « Share‑holders Arrive » bientôt diffusée"
+        },
+        {
+          "note": 6,
+          "motif": "Lancement du meilleur AI glasses Xiaomi, impact produit grand public",
+          "couverture": 1,
+          "titre": "雷军掀桌！3199元旗舰机到手，小米史上最强AI眼镜登场，卢伟冰称压力最大的一年",
+          "source": "智东西",
+          "lien": "https://zhidx.com/p/619213.html",
+          "date": "2026-12-10T21:00:59+08:00",
+          "resume": "智东西 作者 | 云鹏 编辑 | 心缘 2026年最后一款旗舰手机新品， 来了。 智东西12月10日北京现场报道，刚刚， 小米18标准版 正式发布，其叠加各种补贴后的 最低到手价直接杀到了3199元， 在今天旗舰机普遍五六千元起步的情况下，可以说是 一个“掀桌子”的价格。 小米18标准版搭载了高通最新 2nm旗舰芯第六代骁龙8至尊版， 其搭载了2亿像素主摄和 标准版上首个潜望式长焦镜头， 电池容量7250mAh，满电 一次能刷884集AI短剧。 这次主持发布新品的是小米集团总裁、手机部总裁卢伟冰，而非雷军。 卢伟冰一开场先“吐苦水”，他说，手机行业正面临前所未有的挑战，这是 他从业20多年来压",
+          "titre_fr": "Xiaomi en colère ! Un smartphone phare à 3 199 ¥, les lunettes IA les plus puissantes de l’histoire de la marque, et Lu Weibing qualifie 2023 d’année la plus stressante"
+        },
+        {
+          "note": 5,
+          "motif": "Stratégie tarifaire sur modèles vidéo AI, intérêt sectoriel",
+          "couverture": 1,
+          "titre": "大厂价格攻势压向AI视频模型 炫佳科技秦林：赛道不会走向赢者通吃",
+          "source": "每日经济新闻",
+          "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3REhnYVZSUTBlaUwyRi1MTXRGZEprV2xIRFd4UlY3Q3FDZVhRODhXeEZETDE4VnVLbmZBRHV6U1BRYVd6TWRkaGNkdjhOSWpxTnRtTFY0VEpKRUYtXzU4M05nbHFzQQ?oc=5",
+          "date": "2026-12-10T15:59:00+00:00",
+          "resume": "",
+          "titre_fr": "Les géants imposent leurs prix aux modèles vidéo IA – Qin Lin de Xuanjia Technology : la course ne mènera pas à un « winner‑takes‑all »"
+        },
+        {
+          "note": 5,
+          "motif": "Couverture d'un grand événement AI en Chine, pertinence sectorielle",
+          "couverture": 1,
+          "titre": "AI向实·产业向新，第四届“大模型·大未来”人工智能发展大会在成都举行",
+          "source": "Sohu",
+          "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9naWhYb1h2Vk1BYlVCOFJMQkkydkRYb1RvZ2p3V3pjRzFPdVV3T3MzYmw3UzctNDI4aFd6d3NfekZtelJnZmtHbEwzTVZ1cU9qUUE?oc=5",
+          "date": "2026-12-10T15:26:56+00:00",
+          "resume": "",
+          "titre_fr": "L’IA se tourne vers l’industrie réelle – La 4ᵉ conférence « Grand modèle, grand avenir » sur le développement de l’intelligence artificielle se tient à Chengdu"
+        },
+        {
+          "note": 4,
+          "motif": "Discussion généraliste sur valeur commerciale de l'IA",
+          "couverture": 1,
+          "titre": "AI如何转化为商业价值？｜小锦探“新”",
+          "source": "Sohu",
+          "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmk0dlc1YXpVel9HcnRtdkNnbVBPX1dBV2haSlZLdGV6VjJ4UlM4QVJpQmpjcVU1TDhnUUMzUDM3dkJaNnd0ZmJpRFZCOHZ2dlo5aDdwNl84b21oaTR6S0RaVWhYOS1qRlBHQWtzb05kb0tMYnlkVnktWTlzV29zM1dQX2I1b01x?oc=5",
+          "date": "2026-12-10T15:38:00+00:00",
+          "resume": "",
+          "titre_fr": "Comment l’IA se transforme‑t‑elle en valeur commerciale ? – Petit Jin explore le « nouveau »"
+        },
+        {
+          "note": 4,
+          "motif": "Compétition éducative AI, intérêt limité à la communauté",
+          "couverture": 1,
+          "titre": "AI赋能教育创新应用大赛决赛在桂林举行",
+          "source": "中国新闻网",
+          "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JTTROT3IxWTd2azlDTGJCaDFQTTBfakZ3RVQwUGdFcmJOUVFPU2wybmlzTVNvZDl4VzN5eXZKVnlMdjE1Q2ZfQy1STUMtbFM0bm9ucmt0aG1zOTNEQTgxRWotcmhiaFhOMHc?oc=5",
+          "date": "2026-12-10T14:33:41+00:00",
+          "resume": "",
+          "titre_fr": "Finale du concours d’applications éducatives alimentées par l’IA à Guilin"
+        },
+        {
+          "note": 4,
+          "motif": "Clôture d'un concours AI, intérêt limité",
+          "couverture": 1,
+          "titre": "“澄迈杯”人工智能+创新创业大赛总决赛落幕",
+          "source": "中国新闻网",
+          "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Hc3gzNVpsMXFOYUZCUTdrRVIzZ0pxeEdMc1V4YnZTSXp0WUFGUjlnUnFTLXFidThKaXhrUjR2Mi1lTmdzRUg5aDhSazN4UWowMnlXalVzYUpReWZCLTFhUEF4cU1HTEY0cGc?oc=5",
+          "date": "2026-12-10T13:53:42+00:00",
+          "resume": "",
+          "titre_fr": "Clôture de la finale du « Chengmai Cup » IA + innovation entrepreneuriale"
+        },
+        {
+          "note": 4,
+          "motif": "Réflexion pédagogique sur AI dans les écoles de robotique",
+          "couverture": 1,
+          "titre": "机器人学校里的“老师”，在教AI学员什么？",
+          "source": "新蓝网",
+          "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HT0h0Q1VaeUpKdV9MelJLRkhCRzJid2hOQVU2UEFVRElqUk9IOFhBUkpfSGNjOU03NWZWaFRtWnM2MHAyS3V2TlBSVjlwSU0?oc=5",
+          "date": "2026-12-10T12:36:00+00:00",
+          "resume": "",
+          "titre_fr": "Les « professeurs » des écoles de robotique – Que transmettent‑ils aux apprenants IA ?"
+        },
+        {
+          "note": 3,
+          "motif": "Événement local de promotion AI, portée très restreinte",
+          "couverture": 1,
+          "titre": "AI提升企业接单能力！“广州新穗商AI＋大学堂”12月专场活动邀您参与",
+          "source": "https://xxsb.gz-cmc.com/",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWRJTVNWWFFCZy1zeU9GcGMzbmlKeDhzSWUtZ3AzMmxsTFplZkNNeDBONWtMaEYyUGpLcHQ5NFlmbHEyQTVoaEN3WWxWNkNWRUhZZnl4MlVLQ3BVZDI5Nk1JR0xpREN3em53dGlodllkOVJ3RTBvcUF1YUQ3eW50WWx1UlY?oc=5",
+          "date": "2026-12-10T14:53:48+00:00",
+          "resume": "",
+          "titre_fr": "L’IA booste la capacité de prise de commande des entreprises ! Participez à l’événement spécial « Guangzhou XinSui Business AI + University Hall » de décembre"
+        }
+      ]
+    },
+    {
+      "nom": "Recherche, innovation et modèles",
+      "resume": "Ces titres mettent en avant les avancées scientifiques, les nouveaux modèles d’IA, les compétitions et les projets de recherche, ainsi que les collaborations académiques et industrielles.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Retours d'expérience sur migration cloud avec Claude, leçon technique",
+          "couverture": 1,
+          "titre": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+          "source": "InfoQ.cn",
+          "lien": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
+          "date": "2026-12-10T14:00:00+00:00",
+          "resume": "点击查看原文>",
+          "titre_fr": "Claude a écrit 800 lignes de script pour migrer, mais la sauvegarde a planté 48 heures : revue de Yelp sur les risques cachés d’EKS dans le cloud"
+        },
+        {
+          "note": 5,
+          "motif": "Projet de recherche participatif AI, curiosité scientifique",
+          "couverture": 1,
+          "titre": "千人组团研究哥德巴赫猜想，带上AI普通人也能参与大科学问题！",
+          "source": "上观新闻",
+          "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzam1WdC1uMjFNS2VCN0h3aWdxZXlCV1FGOHdLVlZITEpjRzU2dWNLR3RJY3JvdktkNTdFZnV6WmhFWVYtN2pLNC15aVpoRlpINDB1Zk1KRUZadw?oc=5",
+          "date": "2026-12-10T13:42:00+00:00",
+          "resume": "",
+          "titre_fr": "Une équipe de mille chercheurs s’attaque à la conjecture de Goldbach, et grâce à l’IA, le grand public peut aussi participer aux grands problèmes scientifiques"
+        },
+        {
+          "note": 5,
+          "motif": "Prix IDC AI, reconnaissance sectorielle",
+          "couverture": 1,
+          "titre": "网宇集团获2026年度中国IDC产业数智基建与AI融合创新奖",
+          "source": "中国科技网",
+          "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95V3NlVG04YmtmNm84dkZCYVZOMFJVQ2hIQkN6VEJEUFF4N19jWEcwSWZkQjJYVF91TDg4VnE3RG8tRmZJN2RPQXc4YV95VlEzQ3dBamV1NlhNNzBoeXM0LThrSklScHlIQURnZTVUVTE?oc=5",
+          "date": "2026-12-10T13:34:04+00:00",
+          "resume": "",
+          "titre_fr": "Wangyu Group remporte le prix 2026 du « IDC China – Infrastructure numérique et IA – Innovation »"
+        },
+        {
+          "note": 5,
+          "motif": "Partenariat AI finance, impact limité à niche",
+          "couverture": 1,
+          "titre": "沐曦股份与中电金信共建AI金融产业创新中心",
+          "source": "观点网",
+          "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GTy1vLWIxQzdTaVJjTGNRejJnQTB0UlItQnNCeThqWmdLUFFQVGdvRjFMVEwxNm45Z0lyc2J3eEh6U0tKV0xrUVRPelNLLUVXVVNQY1M1Wmo0LWhBMlBlS1F3?oc=5",
+          "date": "2026-12-10T13:31:29+00:00",
+          "resume": "",
+          "titre_fr": "Moxi Co. et China Electric Gold‑Xin co‑fondent un centre d’innovation IA pour le secteur financier"
+        },
+        {
+          "note": 4,
+          "motif": "Rappel historique, peu d'actualité IA concrète",
+          "couverture": 1,
+          "titre": "直播丨30年前他就预言了AI？去钱学森图书馆翻书信找答案",
+          "source": "ThePaper.cn",
+          "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4MTlvTWVPUF9oVjJ1YkdIbDJ0QnVnYkVuQXF4ZnJBV2dScnVSNkFWVTV6Z2FIaWpfSFJoZEE2OVRmSFpTaHFzTFltYUJDRHNmUmFIbTNneUVSQVhJX2hMUw?oc=5",
+          "date": "2026-12-10T16:16:06+00:00",
+          "resume": "",
+          "titre_fr": "En direct – Il prédisait l’IA il y a 30 ans ? Recherche de réponses dans les lettres du Bibliothèque Qian Xuesen"
+        },
+        {
+          "note": 4,
+          "motif": "Guide grand public AI, contenu éducatif basique",
+          "couverture": 1,
+          "titre": "《AI通识100分》（长者版）【58】：如何跟AI说话？",
+          "source": "上观新闻",
+          "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNXlTVlRGMzhJSllpajFRUzN3TUcwX1E1OG9xdXo1VkZNekxOVl9wcFFTd2RnYjZ4WnNyMmo5NzFKRmhnSEd5MTlwU3hOSk9HMHV5UmRCa0otdw?oc=5",
+          "date": "2026-12-10T14:04:00+00:00",
+          "resume": "",
+          "titre_fr": "« AI Basics 100 points » (édition senior) – Episode 58 : comment dialoguer avec l’IA ?"
+        },
+        {
+          "note": 4,
+          "motif": "Discussion sur menace AI, opinion plutôt que fait",
+          "couverture": 1,
+          "titre": "《AI通识100分》（长者版）【57】：AI会不会威胁我们的生活？",
+          "source": "上观新闻",
+          "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55aVRheXVYWE92R2JFdUNlZWhTVW5VcUVBS0NEd0FFQlVQWGpZSEJJOTRyZmJYaGxHU2FLdEJmU2tGelFRck9yMzFfdjhGSFdsQVJyN09NeGlGUQ?oc=5",
+          "date": "2026-12-10T14:03:00+00:00",
+          "resume": "",
+          "titre_fr": "« AI Basics 100 points » (édition senior) – Episode 57 : l’IA menace‑t‑elle notre quotidien ?"
+        },
+        {
+          "note": 4,
+          "motif": "News roundup quotidien, peu de profondeur",
+          "couverture": 1,
+          "titre": "澎湃AI晚新闻丨2026年12月10日__澎湃新闻-The Paper",
+          "source": "ThePaper.cn",
+          "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CYWRiclZSSmVleEl4SjduVzdsWTU4SEVMUTFhWk5CUkxLelhWeENGS1JGcUZuWTdCeG5HRDlqSzBrbE5kQTVkMGRDWTdnbEpVQ25kYzRnVVpMX29SWVByNA?oc=5",
+          "date": "2026-12-10T13:54:11+00:00",
+          "resume": "",
+          "titre_fr": "Le soir de l’IA – 10 décembre 2026 – The Paper"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité, éthique et risques",
+      "resume": "Quelques articles soulignent les menaces liées à l’IA, comme les malwares assistés par IA ou les inquiétudes sur la vie privée et la sécurité des systèmes.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Malware AI ciblant PLC, incident de cybersécurité critique",
+          "couverture": 1,
+          "titre": "AI辅助编写的恶意软件，入侵了数千个工控PLC",
+          "source": "安全内参",
+          "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1ZkpMSU05OHFocUptOGhDR2kybFJMZlB2QUVmVnVWeTQ4TVBVdXdyeUk0dXZTZEJlNFBjdVlaTjJoY0w0dV9LOE55cXFzdw?oc=5",
+          "date": "2026-12-10T13:23:05+00:00",
+          "resume": "",
+          "titre_fr": "Des logiciels malveillants assistés par IA ont infiltré des milliers de PLC industriels"
+        },
+        {
+          "note": 6,
+          "motif": "Sécurité réseau à l'ère AI, recommandations de haut niveau",
+          "couverture": 1,
+          "titre": "齐向东：人工智能时代，保障网络安全要换打法",
+          "source": "人民网财经",
+          "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TUHRWM0FFdjVIM1RNM2g2YzNxSV9ZbTBUQlg1MEpQSWpERk1lQjhxSnlCR1pwSVpPeEk0cFR5UnNHQUVGVzdGdlhsajVfZDBySjFqVzBnRFQ1ZVNuQWp1UWhNaHNlalJSYWFaOXlB?oc=5",
+          "date": "2026-12-10T12:32:00+00:00",
+          "resume": "",
+          "titre_fr": "Qi Xiangdong : à l’ère de l’IA, la cybersécurité doit adopter de nouvelles stratégies"
+        },
+        {
+          "note": 3,
+          "motif": "Activité de vulgarisation locale, portée limitée",
+          "couverture": 1,
+          "titre": "沙龙社区开展AI科普进社区活动",
+          "source": "央广网",
+          "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UdzVDWTkwc3RqSGVLMExyZlVjRTU1NEttU1ZkckZyZWMtMnhBLUgzM0tnNUpZRUgwSHdjN0g4eDBfQ1NZX2FhTHJZanV6c2c0Q2FuM21hb1lhWG5FclkzbmdGSEVQcDFK?oc=5",
+          "date": "2026-12-10T12:27:08+00:00",
+          "resume": "",
+          "titre_fr": "Le salon communautaire lance une action de vulgarisation de l’IA dans les quartiers"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Analyse des 3 mentions IA au CE, éclairage politique",
+          "couverture": 1,
+          "titre": "中央经济工作会议3次提及“人工智能”，最新解读——",
+          "source": "Sohu",
+          "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdVhRX1dpcXBZb09qaWZRUWg0SWdVbElYY2ZqMUpCZ1JYLXFvdDVQbHlXSURfNDNlWjlWaGlUTk8tb0Z3NlpCOW91Y2RyOTNTN3c?oc=5",
+          "date": "2026-12-10T13:40:00+00:00",
+          "resume": "",
+          "titre_fr": "L’IA mentionnée trois fois lors de la réunion centrale sur le travail économique – Analyse des dernières interprétations"
+        },
+        {
+          "note": 6,
+          "motif": "Rumeur de financement d'AI glasses, potentiel industriel",
+          "couverture": 1,
+          "titre": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
+          "source": "雷峰网",
+          "lien": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+          "date": "2026-12-10T21:51:00+08:00",
+          "resume": "理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。 雷峰网独家获悉，理想正考虑将AI眼镜业务拆分独立，由范皓宇担任负责人，或将于2027年初启动融资。 这一调整的基础，是第一代Livis已经取得的市场进展。目前，理想第一代AI眼镜Livis累计出货量超过10万套，已完成产品从0到1的验证。接下来，该业务将面向理想车主之外更广泛的用户群体，提供产品和服务。 雷峰网也了解到，第二代AI眼镜Livis正在筹备中，预计将在2027年底推出。新产品拥有显示功能，将搭载全新芯片。 从汽车公司的智能附件，到面向大众用户的独立业务，AI眼镜Livis的产品定位与组织形态正在一起变化。而主导它完成内部",
+          "titre_fr": "Exclusif – Les lunettes IA de Li Auto pourraient lever des fonds en autonomie, avec Fan Haoyu à la tête du projet"
+        },
+        {
+          "note": 5,
+          "motif": "Court métrage AI primé, intérêt culturel plutôt que technologique",
+          "couverture": 1,
+          "titre": "AI 短片《贝蒂》获评 “2026AI电影数字表演年度之选”",
+          "source": "上观新闻",
+          "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV0F4TEFQMUpScFc1cUVxSm1hSjRmYTE1OHdyaURzLUZBRUc5ZEdGaDBWLXFuUjV2ZVZJckhtbTdDSTNHT0pNclk2ZUNUOEtBLU1XQVhWTTc3UQ?oc=5",
+          "date": "2026-12-10T14:08:00+00:00",
+          "resume": "",
+          "titre_fr": "Le court métrage IA « Betty » désigné « Film numérique IA de l’année 2026 »"
+        },
+        {
+          "note": 3,
+          "motif": "Hyperbole sur le cours de Microsoft, peu de nouveauté IA",
+          "couverture": 1,
+          "titre": "微软股价40年1.2万倍！AI浪潮刚刚开始",
+          "source": "新浪网",
+          "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcDdhNngtRnpiUDdURTBsNXV3b1ZydW8xbk1yaHVKM3lhZ01rUDN5eVVMaEp0ckRVZ1JkWnluNG9uMW1PNGZnSHp0VG10YTJKOXVsNVZNUkFqcG9DVFR5WXQ0VThCMGpNN2xSZi0zRVpFUQ?oc=5",
+          "date": "2026-12-10T17:39:25+00:00",
+          "resume": "",
+          "titre_fr": "Le cours de l'action Microsoft a multiplié par 12 000 en 40 ans ! La vague IA ne fait que commencer"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "宇树科技王兴兴：个人非常看好太空算力，它能让人类文明真正变成星际文明",
+      "source": "IT之家",
+      "lien": "https://www.ithome.com/1/040/196.htm",
+      "date": "2026-12-10T15:48:32+00:00",
+      "resume": "IT之家 12 月 10 日消息，据每日经济新闻报道，12 月 10 日，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示， 个人非常看好太空算力 。 王兴兴认为，它（太空算力）解决的问题不只是“算力”本身，最大的意义在于，它能让人类文明真正变成星际文明。 王兴兴相信， 未来几年，人类真的可以发射一台纯粹用于算力的火箭、一艘飞船，飞出太阳系、飞到银河系之外 。人类的肉体也许出不去，但在某种意义上，人类文明在未来几年就可以变成星际文明 —— 这件事的概率非常大。 据IT之家此前报道， 王兴兴曾在第九届中国企业论坛上表示 ，随着 AI 能力不断增强， 未来最重要",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "事实核查：有关梁杰财遇害案 这些“突发消息”都是假的",
+      "source": "DW.com",
+      "lien": "https://news.google.com/rss/articles/CBMihANBVV95cUxNWURXWmlaQ1RCb3otYWNxc01lSXdlRG80aEFHRGVOcERnMTJHanBLN1p6LXZDZ0MwWUs0c0VxZU16ajdWdHlxSlg2WnB3MDctTlFHU3pIY0FOSE9STFZKMFZGLUZIVHhHS3FoOEhHUlhrVW5oRW5mcXF1alM4OFpqaGlGUFlXV3diczhPWnRIeGNUdWFQMU9QS3c4RFdBU0tLSXJoWGxxd3NBc2MxcWZqZHp5OWpDTFdwR1dVZlJheDVLNXBtM3FXY1dBVHVnQzQ1eU5zVHZxVEZjWUFueFhJVjJzZUZXYmw5ZjhpYUhXMDNhZ0gtZ0dYVWtXcjRSVllVcGgyOHBxcENjeUpZS19SZ01JZ1I3Z0RTUk1jOEJtWTB2SDJtTmttTVZYTE43LUJFa0FPSTJSdmRqX0gxNjlFbkJKNk1GdlBZR19ZSm5mbVpoWU5OMTRuOU92bjZVWjlrNDNGWkhHbURYLXI5S0tzaEx5N0dJQlBwNnFBelZZX29raDVI0gGEA0FVX3lxTE0xUmlJcVZPMWVaTDUtNlU5MUJ4MDBHN01obXBJXzl0bmVnaUFBMlRaSFowRE0xdDNtQ2hwSkRVbVloNjdJVWdJcmNWVlhna3lEZHR1dXhTbXJkaFVlb1RGRTlWWVBQc2IyWkUtYVBJT1lZdnZSTmxlR1JDQ01DTW9ocXJFbG1PeGwycEo0WERsdDloM25mdDAxOWxRbUxtN3B6bm5EMmRhaHhTWUQxdGRfQnQ4N3RlZ0JfY1VEQ20xTHJIei1oRGZiZHlkMjFfc1F6VjYtZm5rcS1GSC12UTBXZXNsUGtxNHFFbFk3UWttSUdOVGQ5VGRoVWVjWTA5Q1AyY1RoMHE0R1ljWVFBNXI2TFBaV1ltX0pUR2VMMWtzaWtudHlmTEt1b1NaYzRQdEt3RXk0TllBRnFzUFB4M0FYaGdVOUduVFpCTDRGTElJcjJmSGdxZ2ItdFpGaHNTcXRQdXBYS0RISlU0b29kcXJKaVN4Z3dwMnJndnRhaVpNRDRIUlA?oc=5",
+      "date": "2026-12-10T12:46:40+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "source": "量子位",
+      "lien": "https://www.qbitai.com/2026/12/516403.html",
+      "date": "2026-12-10T09:09:23+00:00",
+      "resume": "奖金和新股票也暂停了",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Interview au Congrès US sur ventes de puces AI à Chine, enjeu géopolitique",
+      "couverture": 1,
+      "titre": "Nvidia’s Jensen Huang faces classified US Congress interview over China AI chip sales",
+      "source": "SCMP Tech",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+      "date": "2026-12-10T16:42:26+00:00",
+      "resume": "Nvidia’s embattled CEO Jensen Huang is expected back in the US Capitol on Thursday for a classified interview as lawmakers investigation the national security risks of his company’s chips making their way to China, the latest development in a widening investigation that is touching US President Dona",
+      "titre_fr": "Jensen Huang de Nvidia doit témoigner devant le Congrès américain, classé secret, au sujet des ventes de puces IA à la Chine"
+    },
+    {
+      "note": 9,
+      "motif": "McKinsey estime valeur AI à 12 000 Mds$, impact macroéconomique majeur",
+      "couverture": 1,
+      "titre": "麦肯锡：AI蕴藏12万亿美元潜在价值 消费者或成最大赢家",
+      "source": "财联社",
+      "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KUWtTeHNibXNNUl9CTUJIZ2xPN01jLVg3UmlfRGlrUXQ1Q1Mwa1loaGROWElVVnd3bjVobmZ4RlFibHhtcm1raA?oc=5",
+      "date": "2026-12-10T13:53:00+00:00",
+      "resume": "",
+      "titre_fr": "McKinsey : l’IA recèle 12 000 milliards de dollars de valeur potentielle, les consommateurs seront les plus grands gagnants"
+    },
+    {
+      "note": 9,
+      "motif": "Malware AI ciblant PLC, incident de cybersécurité critique",
+      "couverture": 1,
+      "titre": "AI辅助编写的恶意软件，入侵了数千个工控PLC",
+      "source": "安全内参",
+      "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1ZkpMSU05OHFocUptOGhDR2kybFJMZlB2QUVmVnVWeTQ4TVBVdXdyeUk0dXZTZEJlNFBjdVlaTjJoY0w0dV9LOE55cXFzdw?oc=5",
+      "date": "2026-12-10T13:23:05+00:00",
+      "resume": "",
+      "titre_fr": "Des logiciels malveillants assistés par IA ont infiltré des milliers de PLC industriels"
+    },
+    {
+      "note": 8,
+      "motif": "Risque de crédit lié à Nvidia, potentiel impact marché AI",
+      "couverture": 1,
+      "titre": "英伟达风波难平！“AI央行”恐遭信用降级，或引爆AI板块下一轮风险？",
+      "source": "财联社",
+      "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKNHJWMFpQbUtlV1dkbXdPcV9kQjlkdUxScGlBUXFURXdFZFJjSUJLTWprMGZJR0Q1WE5UT0ZoazhSRXM1NUFIdg?oc=5",
+      "date": "2026-12-10T16:15:11+00:00",
+      "resume": "",
+      "titre_fr": "La polémique Nvidia s’enlise ! La « banque centrale IA » risque une dégradation de crédit, ce qui pourrait déclencher une nouvelle vague de risques dans le secteur IA"
+    },
+    {
+      "note": 8,
+      "motif": "Trois mentions de l'IA au niveau macroéconomique national",
+      "couverture": 1,
+      "titre": "中央经济工作会议三提“人工智能”：涉及就业、产业、安全",
+      "source": "21财经",
+      "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYm83OFU2SEJqNHdYMDFkMXA5d25veFkxQUc2NUJnczlmdUs3QWItY0Z6MHgtZC1EempVaUFmZlFrdGI3SGtaMTBKMl85eTBCMFB0azhXYWdaRUU0dDJoQVBSVVJ2bjhja2lXd2JKSmtQNTV6QngtdVN1enhHUjlVbUpPY2lvakpBM1pSUA?oc=5",
+      "date": "2026-12-10T15:10:00+00:00",
+      "resume": "",
+      "titre_fr": "La réunion centrale sur le travail économique mentionne trois fois « intelligence artificielle » : emploi, industrie, sécurité"
+    }
+  ],
+  "articles_notes": 50,
+  "liens_google": 39,
+  "videos": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "AI代理程式發動「蜂群式」攻擊 全球港口.企業恐陷資安危機｜十點不一樣20261210 @TVBSNEWS01",
+        "source": "TVBS NEWS",
+        "lien": "https://www.youtube.com/watch?v=jBD-bf0Tgvo",
+        "date": "2026-12-10T14:54:28Z",
+        "image": "https://i.ytimg.com/vi/jBD-bf0Tgvo/mqdefault.jpg",
+        "extrait": "AI成了駭客攻擊的新武器，企業的資安防線卻追不上攻擊速度，澳洲超市巨頭【伍爾沃斯】近期接連遭駭，網購服務喊停，全澳洲 ...",
+        "description": "Analyse d’une nouvelle forme d’attaque cyber : des agents IA déclenchent une attaque en essaim contre les ports mondiaux, mettant en lumière les risques de sécurité pour les entreprises."
+      },
+      {
+        "titre": "六款国产办公智能体实测，谁能挑战ChatGPT？",
+        "source": "超级米奥",
+        "lien": "https://www.youtube.com/watch?v=7StxEUJWkBA",
+        "date": "2026-12-10T14:10:49Z",
+        "image": "https://i.ytimg.com/vi/7StxEUJWkBA/mqdefault.jpg",
+        "extrait": "WorkBuddy、DeepSeek Harness、豆包工作、千问办公、MiniMax Code、百度搭子、ChatGPT Work实测横评.",
+        "description": "Évaluation comparative de six assistants IA chinois (WorkBuddy, DeepSeek Harness, 豆包工作, 千问办公, MiniMax Code, 百度搭子) face à ChatGPT, avec tests de performances et d’applications professionnelles."
+      },
+      {
+        "titre": "Meta Muse AI 新手下載後必看｜幫你寫信、規劃行程還能自動搶票 10 個功能設定與心得一次看 -壹哥",
+        "source": "壹哥的科技生活 OneGeek1979",
+        "lien": "https://www.youtube.com/watch?v=4KQlVNp-PZ0",
+        "date": "2026-12-10T13:24:00Z",
+        "image": "https://i.ytimg.com/vi/4KQlVNp-PZ0/mqdefault.jpg",
+        "extrait": "Meta 代理式AI —— Muse AI 終於來了！這一集我整理出10 大關鍵功能與使用心得。從最基本的免帳密電話登入、生物辨識防護、 ...",
+        "description": "Présentation détaillée des dix fonctions clés de Meta Muse AI, un assistant IA personnel, incluant la rédaction de lettres, la planification de voyages et l’achat de billets."
+      },
+      {
+        "titre": "阿里巴巴跳动发布HappyWan挑战字节跳动Seedance霸权，腾讯AI落后全公司动员，中国AI内斗更有利于产业健康，内战内行，外战才能不外行！",
+        "source": "老特说",
+        "lien": "https://www.youtube.com/watch?v=YkYXbD-_zwg",
+        "date": "2026-12-10T13:15:25Z",
+        "image": "https://i.ytimg.com/vi/YkYXbD-_zwg/mqdefault.jpg",
+        "extrait": "视频文稿和资料：https://lcz.me/topic/3766 阿里巴巴推出视频模型HappyWan，向字节跳动的Seedance 发起挑战。关于下游厂商 ...",
+        "description": "Reportage sur le lancement du modèle vidéo HappyWan d’Alibaba, destiné à concurrencer le modèle Seedance de ByteDance, et sur les tensions entre les géants chinois de l’IA."
+      },
+      {
+        "titre": "「Muse AI」登台！手機關機也能運作　「比價、清信箱」全包｜鏡週刊X鏡新聞",
+        "source": "鏡週刊",
+        "lien": "https://www.youtube.com/watch?v=XtDPL6NHdFw",
+        "date": "2026-12-10T12:30:36Z",
+        "image": "https://i.ytimg.com/vi/XtDPL6NHdFw/mqdefault.jpg",
+        "extrait": "過去大家熟悉的聊天機器人，大多只能回答問題，但現在最新趨勢，是能直接幫你「把事情做完」。Meta旗下的個人AI代理「Muse ...",
+        "description": "Reportage sur le lancement de Muse AI de Meta, capable de fonctionner même hors ligne et d’accomplir des tâches comme la comparaison de prix et la gestion de boîte mail."
+      },
+      {
+        "titre": "AI人工智能，能否破解數學界最著名的難題?#科普 #漲知識",
+        "source": "奇趣實驗室",
+        "lien": "https://www.youtube.com/watch?v=QknKWYQzI1Q",
+        "date": "2026-12-10T11:30:21Z",
+        "image": "https://i.ytimg.com/vi/QknKWYQzI1Q/mqdefault.jpg",
+        "extrait": "",
+        "description": "Exploration de la capacité de l’IA à résoudre des problèmes mathématiques réputés difficiles, illustrant les avancées récentes en IA de type « science‑cognition »."
+      },
+      {
+        "titre": "RTX 5060 Ti 16G 跑大模型实测：凭什么反杀 128G 统一内存？",
+        "source": "AI前沿",
+        "lien": "https://www.youtube.com/watch?v=yWToY8SFXnM",
+        "date": "2026-12-10T09:06:12Z",
+        "image": "https://i.ytimg.com/vi/yWToY8SFXnM/mqdefault.jpg",
+        "extrait": "RTX 5060 Ti 16G 视频说明一张16G 显存的RTX 5060 Ti，能跑Qwen4-35B-A3B 256K 上下文（散文89.1 tok/s、写代码176.8 ...",
+        "description": "Test de performance du GPU RTX 5060 Ti 16 Go exécutant un grand modèle IA (Qwen4‑35B‑A3B) et démontrant comment un GPU « modeste » peut rivaliser avec des machines à mémoire unifiée de 128 Go."
+      },
+      {
+        "titre": "Orca vs T3 Code 多智能体Agent 工作流定义能力，谁更强？｜Orca自动编排｜T3 Code Workflows 新功能尝鲜｜工作流断点恢复｜Orca Orchestration",
+        "source": "畅的科技工坊",
+        "lien": "https://www.youtube.com/watch?v=-IsdPUKkpaI",
+        "date": "2026-12-10T07:25:54Z",
+        "image": "https://i.ytimg.com/vi/-IsdPUKkpaI/mqdefault.jpg",
+        "extrait": "让不同AI 智能体接手规划、开发和验收，Orca 和T3 Code 会怎么做？ 这期实测Orca 喝T3 Code 多个工作流编排功能，看看谁能编排 ...",
+        "description": "Comparaison entre les plateformes d’orchestration d’agents IA Orca et T3 Code, évaluant leurs capacités à gérer des workflows multi‑agents complexes."
+      },
+      {
+        "titre": "把 AI 装进 U 盘！不用联网、不用安装，免费使用本地人工智能！",
+        "source": "西部天下",
+        "lien": "https://www.youtube.com/watch?v=0ByBrR5U6oY",
+        "date": "2026-12-10T07:03:53Z",
+        "image": "https://i.ytimg.com/vi/0ByBrR5U6oY/mqdefault.jpg",
+        "extrait": "如果有一天，即使没有网络，你的电脑依然能够使用AI 人工智能，你觉得怎么样？ 这期视频就来实现这个想法！我们将借助一款名 ...",
+        "description": "Tutoriel montrant comment installer une IA locale sur une clé USB, permettant d’utiliser l’intelligence artificielle sans connexion Internet ni installation lourde."
+      },
+      {
+        "titre": "三大模型情绪戏对比：父女机场离别，谁演得更真？#shorts",
+        "source": "AI追光",
+        "lien": "https://www.youtube.com/watch?v=p-2hn-LPx0A",
+        "date": "2026-12-10T06:05:27Z",
+        "image": "https://i.ytimg.com/vi/p-2hn-LPx0A/mqdefault.jpg",
+        "extrait": "同一个提示词，几个模型依次播放对比：登机口· 父女离别结论：三家台词都说对了，MAGI-2 情绪最细，Seedance 2.5 出现「小 ...",
+        "description": "Démo comparant les performances émotionnelles de trois grands modèles IA (MAGI‑2, Seedance 2.5, etc.) à travers une scène d’au revoir père‑fille à l’aéroport."
+      }
+    ]
+  },
+  "podcasts": {
+    "statut": "ok",
+    "fenetre_heures": 72,
+    "elements": [
+      {
+        "titre": "美国封锁算力，却可能逼出另一种AI！DeepSeek、MiniMax如何把AI做成制造业？",
+        "source": "人民公园说AI",
+        "lien": "https://podcasts.apple.com/cn/podcast/%E7%BE%8E%E5%9B%BD%E5%B0%81%E9%94%81%E7%AE%97%E5%8A%9B-%E5%8D%B4%E5%8F%AF%E8%83%BD%E9%80%BC%E5%87%BA%E5%8F%A6%E4%B8%80%E7%A7%8Dai-deepseek-minimax%E5%A6%82%E4%BD%95%E6%8A%8Aai%E5%81%9A%E6%88%90%E5%88%B6%E9%80%A0%E4%B8%9A/id1716905432?i=1000806754988&uo=4",
+        "date": "2026-12-10T09:58:43+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/32/0e/6a/320e6a03-a963-36d9-fdc3-86335decc1b9/mza_9339297483326966446.png/160x160bb.jpg",
+        "duree_min": 22,
+        "extrait": "聊聊MinimaxM4发布。美国吃下以 coding 为代表的 30% 高价值需求，可能拿走 70% 甚至更高的利润，中国模型则卷进了剩下 70% 的薄利市场。从 MiniMax M4 把部分显存换成国产 SSD、靠工程效率压榨利润",
+        "description": "Discussion sur la façon dont les modèles chinois comme DeepSeek et MiniMax transforment l'IA industrielle et la fabrication en Chine."
+      },
+      {
+        "titre": "AI突破人类认知极限 当数学难题由AI解答",
+        "source": "AI拉呱：专注于人工智能与前沿技术",
+        "lien": "https://podcasts.apple.com/cn/podcast/ai%E7%AA%81%E7%A0%B4%E4%BA%BA%E7%B1%BB%E8%AE%A4%E7%9F%A5%E6%9E%81%E9%99%90-%E5%BD%93%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E7%94%B1ai%E8%A7%A3%E7%AD%94/id1896828927?i=1000806742784&uo=4",
+        "date": "2026-12-10T08:40:42+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8d/98/ff/8d98ff59-a582-d01c-8044-9a2f82a2eec2/mza_4577306030952774765.png/160x160bb.jpg",
+        "duree_min": 12,
+        "extrait": "本期节目探讨前沿AI在数学领域的重磅突破。从尝试破解百年黎曼猜想，到生成人类无法直接理解的复杂证明，AI正在重塑科学发现范式，带你解码人机协同的未来趋势。",
+        "description": "Exploration des percées de l'IA dans les mathématiques, notamment la résolution de problèmes comme la conjecture de Riemann."
+      },
+      {
+        "titre": "每日回顾 · 2026-12-10",
+        "source": "AI VFX PODCAST：AI领域要闻",
+        "lien": "https://podcasts.apple.com/cn/podcast/%E6%AF%8F%E6%97%A5%E5%9B%9E%E9%A1%BE-2026-12-10/id6797152072?i=1000806727429&uo=4",
+        "date": "2026-12-10T06:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/8e/1a/e18e1a55-2205-4417-2bae-a1520ef188e2/mza_855544194712682703.jpg/160x160bb.jpg",
+        "duree_min": 17,
+        "extrait": "昨天给人的感觉是，工具们不再要求你信任它们，而是开始拿出实证：开放权重、未动的像素、没有烘焙光照贴图。Ideogram 以开放权重发布了 4.6 Dev 编辑模型，而 Nano Banana 3 的 Precise Edit 承诺",
+        "description": "Revue quotidienne des nouveaux outils IA, avec Ideogram qui publie des poids ouverts et Nano Banana 3 qui propose l'édition précise d'images."
+      },
+      {
+        "titre": "2026-12-09-AI科技大霹雳",
+        "source": "AI宏论：用AI看产业与未来",
+        "lien": "https://podcasts.apple.com/cn/podcast/2026-12-09-ai%E7%A7%91%E6%8A%80%E5%A4%A7%E9%9C%B9%E9%9B%B3/id1864718206?i=1000806678489&uo=4",
+        "date": "2026-12-10T01:51:36+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a9/d8/aa/a9d8aacb-0bf2-ee0d-3fdf-cbe2da5b82ff/mza_17194336404396617694.jpeg/160x160bb.jpg",
+        "duree_min": 10,
+        "extrait": "主消息： 谷歌 Nano Banana 3：对象级精准编辑、图层拆分、透明背景、可编辑文字分层 SVG；原生 1K/2K，放大 4K/8K；接入 Gemini/Flow/ 付费 API，带 SynthID 水印与 C2PA 凭证（效果提升为官方口径）。 Me",
+        "description": "Analyse des dernières innovations de Google Nano Banana 3 et de leurs implications pour le rendu et les API d'IA."
+      },
+      {
+        "titre": "台积电（下）：做到客户第一",
+        "source": "AI每周谈",
+        "lien": "https://podcasts.apple.com/cn/podcast/%E5%8F%B0%E7%A7%AF%E7%94%B5-%E4%B8%8B-%E5%81%9A%E5%88%B0%E5%AE%A2%E6%88%B7%E7%AC%AC%E4%B8%80/id1856190518?i=1000806659697&uo=4",
+        "date": "2026-12-09T23:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/11/ac/c611acfd-fde4-1767-4e20-11e1bc61f024/mza_14076889400822062913.png/160x160bb.jpg",
+        "duree_min": 49,
+        "extrait": "这期来聊一聊台积电如何践行“客户第一”的文化 我们正在招募2027年广告合作伙伴！播客用户可以在微信搜索【AI每周谈Eric】，关注后回复【听友群】或【商业合作】，即可添加小助手。苹",
+        "description": "Entretien sur la stratégie de TSMC axée sur le client, illustrant l'impact de l'IA sur la chaîne de valeur des semi-conducteurs."
+      },
+      {
+        "titre": "【1210 | AI日报】谷歌生图进入图层时代/亚马逊万亿参数模型/Claude限制破解加密",
+        "source": "AI圈儿",
+        "lien": "https://podcasts.apple.com/cn/podcast/1210-ai%E6%97%A5%E6%8A%A5-%E8%B0%B7%E6%AD%8C%E7%94%9F%E5%9B%BE%E8%BF%9B%E5%85%A5%E5%9B%BE%E5%B1%82%E6%97%B6%E4%BB%A3-%E4%BA%9A%E9%A9%AC%E9%80%8A%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0%E6%A8%A1%E5%9E%8B-claude%E9%99%90%E5%88%B6%E7%A0%B4%E8%A7%A3%E5%8A%A0%E5%AF%86/id1872685556?i=1000806659626&uo=4",
+        "date": "2026-12-09T23:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f7/64/b2/f764b2fd-f553-ec15-c419-3ec7fde5acd8/mza_18065723763115925921.png/160x160bb.jpg",
+        "duree_min": 23,
+        "extrait": "早安！ 你身边的AI资讯网站【AI圈】：aidailynews.com.cn 欢迎添加＋vx：KyroMa（管理员），加入听友群 今天是2026年12月10日，星期四 欢迎查收你的每日AI资讯速递！今日内容如下： ⏰【AI时间线】 2",
+        "description": "Bulletin quotidien d'actualités IA en Chine, couvrant les dernières annonces de modèles, recherches et applications."
+      },
+      {
+        "titre": "2026.12.09 | 基准冲分的收益与局限；边想边说的承诺门",
+        "source": "HuggingFace 每日AI论文速递",
+        "lien": "https://podcasts.apple.com/cn/podcast/2026-12-09-%E5%9F%BA%E5%87%86%E5%86%B2%E5%88%86%E7%9A%84%E6%94%B6%E7%9B%8A%E4%B8%8E%E5%B1%80%E9%99%90-%E8%BE%B9%E6%83%B3%E8%BE%B9%E8%AF%B4%E7%9A%84%E6%89%BF%E8%AF%BA%E9%97%A8/id1759487002?i=1000806660713&uo=4",
+        "date": "2026-12-09T23:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fc/36/cf/fc36cf89-3e3a-c480-536b-7b131b78a8a3/mza_2002397294931190567.png/160x160bb.jpg",
+        "duree_min": 10,
+        "extrait": "⏱️ Highlights[00:26] 🧪 ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training（ZGCM-1.5-27B：后训练中基准冲分收益与局限的完全开放研究）[01:02] 🎙️ Speak Early, Commit Late: An Anch",
+        "description": "Résumé des papiers IA du jour, mettant en avant des études sur le gain et les limites du benchmark post‑training."
+      },
+      {
+        "titre": "[人人能懂AI前沿] 从探索编排、相干拟合到在线蒸馏",
+        "source": "AI可可AI生活",
+        "lien": "https://podcasts.apple.com/cn/podcast/%E4%BA%BA%E4%BA%BA%E8%83%BD%E6%87%82ai%E5%89%8D%E6%B2%BF-%E4%BB%8E%E6%8E%A2%E7%B4%A2%E7%BC%96%E6%8E%92-%E7%9B%B8%E5%B9%B2%E6%8B%9F%E5%90%88%E5%88%B0%E5%9C%A8%E7%BA%BF%E8%92%B8%E9%A6%8F/id1755963354?i=1000806654204&uo=4",
+        "date": "2026-12-09T22:14:58+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/03/9e/0f/039e0f99-c322-9c6d-360c-0db2728bd26b/mza_8520572596064985909.jpg/160x160bb.jpg",
+        "duree_min": 30,
+        "extrait": "今天我们一口气带来五篇最新论文，揭秘AI在“思考”与“学习”上那些让人拍案叫绝的“反直觉”真相。你会听到：AI越想越窄怎么靠“指挥官”破局，深度学习如何靠“先粗后细”的节奏摆",
+        "description": "Présentation de cinq articles récents révélant des comportements « contre‑intuitifs » de l'IA dans la pensée et l'apprentissage."
+      },
+      {
+        "titre": "AI 无障碍是真便利残障群体，还是仅供展示的漂亮演示？",
+        "source": "Ai先声",
+        "lien": "https://podcasts.apple.com/cn/podcast/ai-%E6%97%A0%E9%9A%9C%E7%A2%8D%E6%98%AF%E7%9C%9F%E4%BE%BF%E5%88%A9%E6%AE%8B%E9%9A%9C%E7%BE%A4%E4%BD%93-%E8%BF%98%E6%98%AF%E4%BB%85%E4%BE%9B%E5%B1%95%E7%A4%BA%E7%9A%84%E6%BC%82%E4%BA%AE%E6%BC%94%E7%A4%BA/id1895904514?i=1000806564852&uo=4",
+        "date": "2026-12-09T13:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/66/b9/4a/66b94a92-c620-e8e7-d962-2e3298be0d1c/mza_14333628530396838989.jpeg/160x160bb.jpg",
+        "duree_min": 9,
+        "extrait": "无障碍 AI 不是锦上添花，不该只停留在样板演示里 AI 助盲、实时字幕、语音转文字，很多无障碍功能被包装成技术向善的成果。可真实使用场景里，识别失灵、适配缺失、脱离残障用户真",
+        "description": "Débat sur l'accessibilité de l'IA pour les personnes handicapées, au-delà des démonstrations superficielles."
+      },
+      {
+        "titre": "早安AI·20261210",
+        "source": "早安AI",
+        "lien": "https://podcasts.apple.com/cn/podcast/%E6%97%A9%E5%AE%89ai-20261210/id6841757003?i=1000806634912&uo=4",
+        "date": "2026-12-09T20:36:34+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/2c/06/f92c061d-7bef-b083-02fb-186b03d2274d/mza_12656510095570298330.jpeg/160x160bb.jpg",
+        "duree_min": 14,
+        "extrait": "早上好，今天是 2026 年 12 月 10 日。今日重点：美联储年内第二次加息；司法部起诉向中国转运集成 NVIDIA 技术的服务器。共十五条资讯。 1. 美联储年内第二次加息至 4.00%–4.25%——来源：美联",
+        "description": "Synthèse matinale des nouvelles IA, incluant les régulations américaines, les poursuites liées aux serveurs NVIDIA et d’autres faits marquants."
+      }
+    ]
+  }
+}

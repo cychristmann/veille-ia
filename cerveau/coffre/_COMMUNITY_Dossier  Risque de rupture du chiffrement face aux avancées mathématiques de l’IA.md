@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
+- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
+- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot_3]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Fable 5.2_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-21  Anthropic & Riemann]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 5 communities
-- [[Vibe Coding]] - degree 4, connects to 1 community
-- [[MAI Code 2]] - degree 2, connects to 1 community
+- [[Levent Alpöge]] - degree 12, connects to 6 communities
+- [[Riemann Hypothesis]] - degree 11, connects to 6 communities
+- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 1 community

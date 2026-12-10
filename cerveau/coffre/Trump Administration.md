@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-16-t1.md"
+source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "Amazon"
+community: "Trump Administration"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Trump_Administration
 ---
 
 # Trump Administration
@@ -14,8 +14,10 @@ tags:
 - [[Amazon]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
+- [[NIST]] - `references` [EXTRACTED]
+- [[NSA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-11-16 (Gouvernance)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Trump_Administration

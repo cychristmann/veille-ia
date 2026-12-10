@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Autres articles"
+community: "Veille IA US 2026-12-03 T2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Autres_articles
+  - community/Veille_IA_US_2026-12-03_T2
 ---
 
 # Bifrost
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2

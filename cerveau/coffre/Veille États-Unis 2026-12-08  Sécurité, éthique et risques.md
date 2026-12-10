@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t4.md"
 type: "document"
-community: "AMD"
+community: "US Legislation on AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/US_Legislation_on_AI
 ---
 
 # Veille États-Unis 2026-12-08 : Sécurité, éthique et risques
@@ -16,4 +16,4 @@ tags:
 - [[AI Security]] - `conceptually_related_to` [EXTRACTED]
 - [[Brickken]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI

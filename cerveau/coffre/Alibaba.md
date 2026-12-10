@@ -11,7 +11,6 @@ tags:
 # Alibaba
 
 ## Connections
-- [[AI Chips]] - `references` [EXTRACTED]
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[OPPO]] - `conceptually_related_to` [EXTRACTED]

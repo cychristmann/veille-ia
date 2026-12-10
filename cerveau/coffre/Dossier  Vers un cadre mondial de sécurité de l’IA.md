@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "document"
-community: "Dossier : Vers un cadre mondial de sécurité de l’IA"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Dossier : Vers un cadre mondial de sécurité de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[France]] - `references` [EXTRACTED]
 - [[Sommet spécial de Bridgetown]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

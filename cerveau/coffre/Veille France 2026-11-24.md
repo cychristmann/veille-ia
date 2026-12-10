@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-14 : Autres articles"
+community: "Veille France 2026-11-24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Autres_articles
+  - community/Veille_France_2026-11-24
 ---
 
 # Veille France 2026-11-24
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24

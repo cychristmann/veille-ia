@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-25-3.md"
+source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
 community: "Microsoft"
 tags:

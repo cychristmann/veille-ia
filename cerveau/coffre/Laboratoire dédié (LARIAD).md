@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "YouTube"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/DeepSeek
 ---
 
 # Laboratoire dédié (LARIAD)
@@ -14,4 +14,4 @@ tags:
 - [[ENSTA]] - `references` [EXTRACTED]
 - [[ICAID]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

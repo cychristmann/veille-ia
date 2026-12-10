@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Claude]] - `references` [EXTRACTED]
+- [[ClickFix Campaign]] - `references` [EXTRACTED]
 - [[GitHub Copilot CLI]] - `conceptually_related_to` [INFERRED]
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]

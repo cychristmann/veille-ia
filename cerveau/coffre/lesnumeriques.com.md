@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-30-1.md"
 type: "concept"
-community: "CoreWeave"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/IBM
 ---
 
 # lesnumeriques.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/IBM

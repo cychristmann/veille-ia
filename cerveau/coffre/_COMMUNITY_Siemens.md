@@ -31,11 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-- 2 edges to [[_COMMUNITY_Storm-3358_1]]
-- 2 edges to [[_COMMUNITY_ASML_1]]
-- 2 edges to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_NVIDIA_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-04]]
+- 2 edges to [[_COMMUNITY_ASML]]
+- 2 edges to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes

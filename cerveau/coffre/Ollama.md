@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Inkling 2 Mini]] - `references` [EXTRACTED]
 - [[Nimble]] - `shares_data_with` [EXTRACTED]
+- [[Veille Outils & code 2026-12-10 (T4)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06

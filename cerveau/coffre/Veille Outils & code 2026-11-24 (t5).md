@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t5.md"
 type: "document"
-community: "Agentic AI"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agentic_AI
+  - community/Veille_France_2026-11-25
 ---
 
 # Veille Outils & code 2026-11-24 (t5)
@@ -15,4 +15,4 @@ tags:
 - [[GLM-5.4]] - `references` [EXTRACTED]
 - [[termix_ai]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agentic_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25

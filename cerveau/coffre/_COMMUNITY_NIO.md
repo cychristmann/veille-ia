@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - document - feuilletons/f-0038.md
+- [[Puces photoniques]] - concept - feuilletons/f-0038.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t1.md"
 type: "document"
-community: "AWS"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # Veille Outils & code 2026-12-09
@@ -14,7 +14,7 @@ tags:
 - [[Adversa AI AIDR platform]] - `references` [EXTRACTED]
 - [[Blitzy]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
-- [[ClickFix campaign]] - `references` [EXTRACTED]
+- [[ClickFix Campaign]] - `references` [EXTRACTED]
 - [[Copado Agentia Headless]] - `references` [EXTRACTED]
 - [[Copilot Fusion]] - `references` [EXTRACTED]
 - [[Ergo (Amazon)]] - `references` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Zscaler AI agent security tools]] - `references` [EXTRACTED]
 - [[theCloaq]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

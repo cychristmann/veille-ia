@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[248 Ventures]] - concept - dossiers/2026-11-16-2.md
+- [[Caixin]] - concept - feuilletons/f-0021.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-01-t4.md"
 type: "document"
-community: "Partenariat stratégique Mercedes-Benz et Meta"
+community: "Veille France 2026-11-09 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Partenariat_stratégique_Mercedes-Benz_et_Meta
+  - community/Veille_France_2026-11-09__Autres_articles
 ---
 
 # Veille Chine 2026-12-01 : Applications sectorielles de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Partenariat_stratégique_Mercedes-Benz_et_Meta
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Autres_articles

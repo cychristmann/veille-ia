@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-2.md"
 type: "code"
-community: "Elon Musk"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Grok
@@ -21,4 +21,4 @@ tags:
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Elon_Musk
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

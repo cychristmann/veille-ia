@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t5.md"
 type: "concept"
-community: "AI in Education"
+community: "AWS AI productivity tools"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Education
+  - community/AWS_AI_productivity_tools
 ---
 
 # AI in Education
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-04  Société, éducation et talents]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Education
+#graphify/concept #graphify/EXTRACTED #community/AWS_AI_productivity_tools

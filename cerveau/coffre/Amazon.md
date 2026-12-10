@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
+source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AWS]] - `references` [EXTRACTED]
 - [[AgentCore Gateway]] - `references` [EXTRACTED]
+- [[Alexa]] - `references` [EXTRACTED]
 - [[Amazon Bedrock Trusted Access API]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon Employees for Climate Justice]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
@@ -31,6 +32,7 @@ tags:
 - [[MGM]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA NeMo Switchyard]] - `conceptually_related_to` [EXTRACTED]
+- [[Panos Panay]] - `references` [EXTRACTED]
 - [[Project Starmind]] - `references` [EXTRACTED]
 - [[Trainium]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]

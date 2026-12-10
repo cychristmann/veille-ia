@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "code"
-community: "CoreWeave"
+community: "Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA
 ---
 
 # Intel
@@ -19,4 +19,4 @@ tags:
 - [[Xe3P (Crescent Island)]] - `references` [EXTRACTED]
 - [[Xeon 6+ (Clearwater Forest)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CoreWeave
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA

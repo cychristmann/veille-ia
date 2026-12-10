@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille France 2026-11-19 : Marché, productivité et perspectives économiques
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Coca-Cola Europacific Partners]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Employment Hero]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Fabrex]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[NEO AI]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Rex (AI Agent)]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[VMFS USA]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - document - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Claude Meetings]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_AWS Quick]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - degree 5, connects to 1 community
+- [[Claude Meetings]] - degree 4, connects to 3 communities
+- [[Veille Outils & code 2026-11-13 (T6)]] - degree 4, connects to 1 community
+- [[Amplitude Wave]] - degree 2, connects to 1 community

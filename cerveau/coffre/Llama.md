@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-18"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18
+  - community/Elon_Musk
 ---
 
 # Llama
@@ -14,4 +14,4 @@ tags:
 - [[NIH]] - `references` [EXTRACTED]
 - [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

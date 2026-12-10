@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # Anthropic
@@ -80,6 +80,7 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq]] - `references` [EXTRACTED]
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
+- [[Nscale]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]
 - [[P-256]] - `references` [INFERRED]
@@ -93,7 +94,7 @@ tags:
 - [[SpaceX]] - `conceptually_related_to` [EXTRACTED]
 - [[SpaceX and Anthropic listings flip the US stock supply story]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
-- [[Union européenne]] - `references` [EXTRACTED]
+- [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11  Marchés et investissements]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Anthropic et concurrence]] - `references` [EXTRACTED]
@@ -148,6 +149,7 @@ tags:
 - [[Veille France 2026-12-08  Industrie & Infrastructure]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-10]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
@@ -177,4 +179,4 @@ tags:
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

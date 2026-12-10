@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "document"
-community: "Amazon Bedrock AgentCore"
+community: "Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon_Bedrock_AgentCore
+  - community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
 ---
 
 # Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI-SpaceX Cursor Agreement]] - `references` [EXTRACTED]
 - [[Step 5]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon_Bedrock_AgentCore
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA

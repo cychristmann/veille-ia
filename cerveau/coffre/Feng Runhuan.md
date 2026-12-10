@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "MedGemma 2"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Feng Runhuan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Risques financiers liés à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MedGemma_2
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Robin Li"
+community: "Saft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Saft
 ---
 
 # Saft
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[TotalEnergies]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Robin_Li
+#graphify/concept #graphify/EXTRACTED #community/Saft

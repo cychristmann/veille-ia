@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t1.md"
 type: "concept"
-community: "MiniMax"
+community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
 ---
 
 # Milletcode
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-07  Programmation et outils IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MiniMax
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs

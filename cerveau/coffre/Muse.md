@@ -16,6 +16,7 @@ tags:
 - [[Meta]] - `conceptually_related_to` [INFERRED]
 - [[Meta]] - `references` [EXTRACTED]
 - [[Signal]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - `references` [EXTRACTED]

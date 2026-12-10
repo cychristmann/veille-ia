@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0022.md"
 type: "concept"
-community: "Gemini"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Amazon
 ---
 
 # Arthur Mensch
@@ -15,4 +15,4 @@ tags:
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/Amazon

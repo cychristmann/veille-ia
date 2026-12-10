@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t4.md"
 type: "document"
-community: "AMD"
+community: "US Legislation on AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/US_Legislation_on_AI
 ---
 
 # Veille Chine 2026-11-24 : Technologie, modèles et infrastructures
@@ -16,4 +16,4 @@ tags:
 - [[Moore Threads]] - `references` [EXTRACTED]
 - [[Thunderobot (雷神)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI

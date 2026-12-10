@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # NSA (National Security Agency)
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[FCC]] - concept - dossiers/2026-11-26-3.md
-- [[Project Starmind]] - concept - dossiers/2026-11-26-3.md
-- [[Viasat]] - concept - dossiers/2026-11-26-3.md
+- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
+- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
+- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
+- [[P-256]] - concept - dossiers/2026-12-04-1.md
+- [[RSA]] - concept - dossiers/2026-12-04-1.md
+- [[X25519]] - concept - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Trump Administration]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
 
 ## Top bridge nodes
-- [[Project Starmind]] - degree 6, connects to 3 communities
+- [[P-256]] - degree 3, connects to 2 communities
+- [[NSA (National Security Agency)]] - degree 6, connects to 1 community
+- [[ML-DSA-87]] - degree 2, connects to 1 community
+- [[ML-KEM-1024]] - degree 2, connects to 1 community
+- [[RSA]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t5.md"
 type: "document"
-community: "Elon Musk"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Veille Chine 2026-11-11
@@ -16,4 +16,4 @@ tags:
 - [[Pingtouge (T-Head)]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

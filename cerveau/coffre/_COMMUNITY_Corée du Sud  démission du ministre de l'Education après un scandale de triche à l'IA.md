@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
-- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[ISOIEC 420012026]] - concept - veilles/veille-ia-fr-2026-12-09-t3.md
+- [[Vantea SMART]] - concept - veilles/veille-ia-fr-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

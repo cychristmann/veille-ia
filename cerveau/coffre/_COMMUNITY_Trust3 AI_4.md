@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-11-30  IA dans l'éducation et la formation]] - document - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Corvic AI]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

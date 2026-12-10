@@ -1,21 +1,17 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Veille France 2026-11-09 : Autres articles
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Un diplômé de Princeton se heurte au mur de l’IA]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +19,13 @@ members: 8
 TABLE source_file, type FROM #community/Veille_France_2026-11-09__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 3 communities
+- [[Claude Opus 4.8]] - degree 2, connects to 1 community

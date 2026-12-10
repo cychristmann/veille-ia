@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Bland
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-12-08  Politiques, gouvernance et géopolitique IA]] - document - veilles/veille-ia-cn-2026-12-08-t4.md
-- [[中方是否同意协同放缓AI发展步伐？外交部回应]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
-- [[英国央行发布人工智能联盟报告]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
+- [[Bland]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Tofu-1]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

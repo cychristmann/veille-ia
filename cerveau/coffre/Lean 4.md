@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-12-t4.md"
-type: "concept"
+source_file: "dossiers/2026-11-21-3.md"
+type: "code"
 community: "Fable 5.2"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Fable_52
 ---
@@ -20,4 +20,4 @@ tags:
 - [[Mathlib]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/code #graphify/EXTRACTED #community/Fable_52

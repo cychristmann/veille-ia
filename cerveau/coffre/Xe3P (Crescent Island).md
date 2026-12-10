@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-2.md"
 type: "concept"
-community: "CoreWeave"
+community: "Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA
 ---
 
 # Xe3P (Crescent Island)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA

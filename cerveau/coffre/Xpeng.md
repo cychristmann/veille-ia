@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Jensen_Huang
 ---
 
 # Xpeng
@@ -21,4 +21,4 @@ tags:
 - [[VLA]] - `references` [EXTRACTED]
 - [[X-VMC 2.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

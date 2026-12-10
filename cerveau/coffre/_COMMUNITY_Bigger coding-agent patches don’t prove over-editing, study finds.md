@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Nouvelles régulations européennes sur les deepfakes]] - document - feuilletons/f-0063.md
+- [[Feuilleton DeepMind présente Gemini Robotics 2.5]] - document - feuilletons/f-0010.md
 
 ## Live Query (requires Dataview plugin)
 

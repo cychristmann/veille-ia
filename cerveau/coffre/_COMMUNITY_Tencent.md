@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Tencent
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[CircleCI]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[GitHub Issue Statuses and Repository Boards]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Ladybird Browser]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Netflix SDLC]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[OpenAI and Cisco Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Veille Outils & code 2026-11-24 (T4)]] - document - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[DFly2]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Hunyuan AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[IA-native Strategy]] - concept - dossiers/2026-11-12-2.md
+- [[LG Energy Solution]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
+- [[Samsung SDI]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
+- [[Sanmina]] - concept - veilles/veille-ia-us-2026-11-10-t6.md
+- [[Tencent]] - concept - veilles/veille-ia-cn-2026-11-19-t2.md
+- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t6.md
+- [[Veille Chine 2026-11-20  Finances & Investissements]] - document - veilles/veille-ia-cn-2026-11-20-t3.md
+- [[Veille États-Unis 2026-11-10  Marché, concurrence et tendances]] - document - veilles/veille-ia-us-2026-11-10-t6.md
+- [[Yuanbao AI App]] - concept - veilles/veille-ia-cn-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,13 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-24 (T4)]] - degree 8, connects to 3 communities
-- [[CircleCI]] - degree 4, connects to 3 communities
+- [[Tencent]] - degree 16, connects to 9 communities
+- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - degree 4, connects to 1 community

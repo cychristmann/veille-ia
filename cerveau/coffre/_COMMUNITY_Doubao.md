@@ -9,7 +9,7 @@ members: 12
 
 ## Members
 - [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 - [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
 - [[Jianying]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 - [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
@@ -29,11 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  Régulation, éthique et société]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
 - 1 edge to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
 
 ## Top bridge nodes

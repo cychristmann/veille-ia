@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-17-t3.md"
 type: "document"
-community: "HM Treasury"
+community: "Datasette"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/Datasette
 ---
 
 # Veille France 2026-11-17
@@ -35,4 +35,4 @@ tags:
 - [[Samsung One UI 9.5]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HM_Treasury
+#graphify/document #graphify/EXTRACTED #community/Datasette

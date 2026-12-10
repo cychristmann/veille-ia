@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
+community: "Discovery Loop"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+  - community/Discovery_Loop
 ---
 
 # Project Screen Test
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Adobe MAX 2026]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop

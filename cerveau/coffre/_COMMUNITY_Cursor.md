@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Cursor
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Feuilleton Projet de loi américain pour l'enregistrement des utilisateurs d'outils d'IA chinois open source]] - document - feuilletons/f-0079.md
+- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[US Congress]] - concept - veilles/veille-ia-cn-2026-12-04-t6.md
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
-- [[Mozilla]] - degree 3, connects to 1 community
+- [[US Congress]] - degree 7, connects to 2 communities
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community

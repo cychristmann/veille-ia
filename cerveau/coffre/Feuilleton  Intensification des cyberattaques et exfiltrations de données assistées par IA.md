@@ -1,20 +1,16 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "FBI"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/IBM
 ---
 
 # Feuilleton : Intensification des cyberattaques et exfiltrations de données assistées par IA
 
 ## Connections
-- [[ARTEX]] - `references` [EXTRACTED]
-- [[CIA]] - `references` [EXTRACTED]
-- [[FBI]] - `references` [EXTRACTED]
-- [[Google]] - `references` [EXTRACTED]
-- [[IBM]] - `references` [EXTRACTED]
+- [[Cyberattaques assistées par IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/IBM

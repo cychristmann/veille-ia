@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Veille France 2026-11-15
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Blackstone]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Liz Santoro]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Pierre Godard]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[This Is Unreal (Spectacle)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 2 edges to [[_COMMUNITY_DeepSeek_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
-- [[Crux]] - degree 4, connects to 2 communities
-- [[Senate Banking Committee]] - degree 3, connects to 1 community
-- [[Blackstone]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-15]] - degree 18, connects to 6 communities

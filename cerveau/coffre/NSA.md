@@ -18,6 +18,7 @@ tags:
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
+- [[Trump Administration]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]

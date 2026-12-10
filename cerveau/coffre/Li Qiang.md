@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "AMD"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AMD
+  - community/US_Legislation_on_AI
 ---
 
 # Li Qiang
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Governance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AMD
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

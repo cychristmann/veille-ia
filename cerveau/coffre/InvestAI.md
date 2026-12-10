@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Hôpital Émile-Muller"
+community: "Trust3 AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hôpital_Émile-Muller
+  - community/Trust3_AI
 ---
 
 # InvestAI
 
-#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller
+#graphify/concept #graphify/EXTRACTED #community/Trust3_AI

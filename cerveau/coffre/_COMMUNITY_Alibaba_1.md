@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Alibaba
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alibaba]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
-- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Hangzhou AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
-- [[OPPO]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Southern Power Grid]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[US Department of Commerce]] - concept - dossiers/2026-11-26-2.md
-- [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - document - veilles/veille-ia-cn-2026-11-20-t2.md
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Veille Chine 2026-12-09  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-09-t3.md
-- [[Veille Chine 2026-12-09  Infrastructure et industrie]] - document - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[Wuxi AI Industry]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
+- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
+- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
+- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
+- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
+- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,25 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 3 edges to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]]
-- 1 edge to [[_COMMUNITY_Tencent_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
-- 1 edge to [[_COMMUNITY_Qwen4-Max]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Alibaba]] - degree 18, connects to 10 communities
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - degree 7, connects to 2 communities
-- [[US Department of Commerce]] - degree 4, connects to 1 community
-- [[OPPO]] - degree 4, connects to 1 community
-- [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - degree 2, connects to 1 community
+- [[Han Won-seok]] - degree 3, connects to 1 community

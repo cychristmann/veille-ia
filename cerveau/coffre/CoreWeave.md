@@ -4,13 +4,14 @@ type: "concept"
 community: "CoreWeave"
 tags:
   - graphify/concept
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/CoreWeave
 ---
 
 # CoreWeave
 
 ## Connections
+- [[Elon Musk]] - `references` [EXTRACTED]
 - [[Intel]] - `shares_data_with` [INFERRED]
 - [[Marvell]] - `shares_data_with` [INFERRED]
 - [[Micron]] - `shares_data_with` [INFERRED]
@@ -23,4 +24,4 @@ tags:
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/CoreWeave

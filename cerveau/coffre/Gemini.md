@@ -13,6 +13,8 @@ tags:
 ## Connections
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
 - [[Epoch]] - `references` [EXTRACTED]
+- [[Gemini Notebook]] - `references` [EXTRACTED]
+- [[Gemini in Chrome]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Google Traduction]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]

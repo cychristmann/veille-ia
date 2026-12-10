@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-11-28 : Éducation et institutions
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[CISA Warning on Agentic Offensive Frameworks]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[EU AI Act Nudification Ban]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[Microsoft CyberStrikeAI ISP Breach]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[NSA Post-Quantum Cryptography Advisory]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[Patients Before Algorithms Act]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[Veille États-Unis 2026-12-02  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 

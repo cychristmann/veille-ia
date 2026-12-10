@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "concept"
-community: "Amazon Bedrock AgentCore"
+community: "Datasette"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_Bedrock_AgentCore
+  - community/Datasette
 ---
 
 # Gemini 4 Live
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_Bedrock_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/Datasette

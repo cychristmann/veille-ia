@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Keyrus]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Feuilleton Nouvelles régulations européennes sur les deepfakes]] - document - feuilletons/f-0063.md
 
 ## Live Query (requires Dataview plugin)
 

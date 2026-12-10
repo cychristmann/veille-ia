@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # Veille États-Unis 2026-11-10 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Artifact AI]] - `references` [EXTRACTED]
 - [[Venture Global]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/ICAID

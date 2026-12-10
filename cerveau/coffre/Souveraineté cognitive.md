@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t4.md"
 type: "concept"
-community: "ONU"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ONU
+  - community/Veille_France_2026-11-10
 ---
 
 # Souveraineté cognitive
@@ -14,4 +14,4 @@ tags:
 - [[Académie de Versailles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-22  Régulation, éthique et société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ONU
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10

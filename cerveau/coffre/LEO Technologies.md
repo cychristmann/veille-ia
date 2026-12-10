@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
-community: "Trust3 AI"
+community: "Arm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Arm
 ---
 
 # LEO Technologies
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Verus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trust3_AI
+#graphify/concept #graphify/EXTRACTED #community/Arm

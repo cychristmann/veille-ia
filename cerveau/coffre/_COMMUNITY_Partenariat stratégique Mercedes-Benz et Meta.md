@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Partenariat stratégique Mercedes-Benz et Meta
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Glasses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
-- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
-- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Robo.ai]] - concept - veilles/veille-ia-cn-2026-11-18-t3.md
+- [[Veille Chine 2026-11-18  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-18-t3.md
+- [[中能拾贝]] - concept - veilles/veille-ia-cn-2026-11-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[AI Glasses]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-18  Applications sectorielles]] - degree 3, connects to 1 community

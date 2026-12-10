@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-09-t6.md"
+source_file: "veilles/veille-ia-fr-2026-12-10-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-09"
+community: "Trump Administration"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-09
+  - community/Trump_Administration
 ---
 
 # Elizabeth Warren
 
 ## Connections
+- [[Veille France 2026-12-10  Régulation, gouvernance et souveraineté]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/Trump_Administration

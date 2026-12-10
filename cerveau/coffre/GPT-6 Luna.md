@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Skeleton"
+community: "GPT-6 Luna"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Skeleton
+  - community/GPT-6_Luna
 ---
 
 # GPT-6 Luna
 
-#graphify/concept #graphify/EXTRACTED #community/Skeleton
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna

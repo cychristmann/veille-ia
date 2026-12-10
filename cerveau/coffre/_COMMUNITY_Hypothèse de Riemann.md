@@ -28,17 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude]]
-- 2 edges to [[_COMMUNITY_Fable 5.2]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Fable 5.2_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 11, connects to 4 communities
+- [[Hypothèse de Riemann]] - degree 11, connects to 5 communities
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - degree 4, connects to 2 communities
 - [[LeftToSolve]] - degree 4, connects to 1 community
 - [[Lean]] - degree 3, connects to 1 community

@@ -1,19 +1,26 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Storm-3358
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[CERN]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Nolej]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Siri]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Take Two]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[iOS 27.3]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[SCMP Tech]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
+- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +28,3 @@ members: 6
 TABLE source_file, type FROM #community/Storm-3358
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - degree 5, connects to 1 community
-- [[Siri]] - degree 3, connects to 1 community

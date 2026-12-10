@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t2.md"
 type: "document"
-community: "Veille France 2026-11-30 : Usages sociétaux et éthiques"
+community: "Veille Chine 2026-11-18 : Financement et marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+  - community/Veille_Chine_2026-11-18__Financement_et_marché
 ---
 
 # Veille Chine 2026-11-18 : Financement et marché
@@ -16,4 +16,4 @@ tags:
 - [[Pedestal AI]] - `references` [EXTRACTED]
 - [[识渊科技]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché

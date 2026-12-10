@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[IA dans l'enseignement supérieur]] - concept - veilles/veille-ia-cn-2026-11-13-t1.md
-- [[Veille Chine 2026-11-13  Éducation et formation]] - document - veilles/veille-ia-cn-2026-11-13-t1.md
+- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 

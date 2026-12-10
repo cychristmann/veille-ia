@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t2.md"
 type: "document"
-community: "Alibaba"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Veille France 2026-11-20
@@ -21,4 +21,4 @@ tags:
 - [[TikTok]] - `references` [EXTRACTED]
 - [[Zevra]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

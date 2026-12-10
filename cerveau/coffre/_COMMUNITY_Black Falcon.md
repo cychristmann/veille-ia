@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Black Falcon
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Bochuan Data]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Veille Chine 2026-11-26  Autres articles]] - document - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Xinghaitu]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 

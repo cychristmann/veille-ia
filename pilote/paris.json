@@ -1563,7 +1563,7 @@
    "id": "2026-12-07-1",
    "date": "2026-12-07",
    "echeance": "2026-12-10",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "NVIDIA",
    "sections": [
     "us"
@@ -1579,13 +1579,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2026-12-10"
   },
   {
    "id": "2026-12-07-2",
    "date": "2026-12-07",
    "echeance": "2026-12-10",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Crypto Briefing",
    "sections": [
     "fr",
@@ -1604,13 +1606,15 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 13,
+   "resolu_le": "2026-12-10"
   },
   {
    "id": "2026-12-07-3",
    "date": "2026-12-07",
    "echeance": "2026-12-10",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "AWS",
    "sections": [
     "dev"
@@ -1626,7 +1630,9 @@
    "probabilite_ia": 0.73,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 7,
+   "resolu_le": "2026-12-10"
   },
   {
    "id": "2026-12-08-1",
@@ -1771,6 +1777,78 @@
    "probabilite_stat": 0.68,
    "historique": "14/20",
    "methode": "melange"
+  },
+  {
+   "id": "2026-12-10-1",
+   "date": "2026-12-10",
+   "echeance": "2026-12-13",
+   "statut": "en_cours",
+   "entite": "NVIDIA",
+   "sections": [
+    "us"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 10,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "NVIDIA : au plus 10 articles (États-Unis) sur les 3 prochains jours",
+   "raisonnement": "NVIDIA a eu un pic de citations suivi d'une baisse récente (6 articles aux US), rendant l'hypothèse d'un total modéré très probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.7,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "historique"
+  },
+  {
+   "id": "2026-12-10-2",
+   "date": "2026-12-10",
+   "echeance": "2026-12-13",
+   "statut": "en_cours",
+   "entite": "Google",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 21,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "Google : au moins 21 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Google montre une forte dynamique sur les derniers jours avec 21 et 12 articles, dépassant largement le seuil minimal de 21.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.65,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "historique"
+  },
+  {
+   "id": "2026-12-10-3",
+   "date": "2026-12-10",
+   "echeance": "2026-12-13",
+   "statut": "en_cours",
+   "entite": "AI Agents",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 17,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "AI Agents : au moins 17 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Les AI Agents s'installent durablement dans l'actualité des outils et code, assurant un volume constant supérieur au seuil.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.65,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "historique"
   }
  ]
 }

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Gemini"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Amazon
 ---
 
 # Mistral AI
@@ -15,6 +15,7 @@ tags:
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Arthur Mensch]] - `references` [EXTRACTED]
 - [[BNP Paribas CIB]] - `references` [EXTRACTED]
+- [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[ICAID]] - `references` [EXTRACTED]
 - [[Mozilla]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
@@ -28,4 +29,4 @@ tags:
 - [[Veille France 2026-11-21  Politique & gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/Amazon

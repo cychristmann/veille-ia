@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Dossier: Scandale Nvidia
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Colette Kress]] - concept - dossiers/2026-11-15-1.md
-- [[Congress Wants China Chip Limits in the Defense Bill After Nvidia’s Spy Scandal]] - document - dossiers/2026-11-15-1.md
-- [[Dossier Scandale Nvidia]] - document - dossiers/2026-11-15-1.md
-- [[Garanties financières de NVIDIA  l’entreprise aurait aidé des clients IA à payer ses GPU, Jensen Huang redoutait une « avalanche »]] - document - dossiers/2026-11-15-1.md
-- [[Le départ soudain de Jensen Huang redessine le financement des start-up IA]] - document - dossiers/2026-11-15-1.md
-- [[Les investisseurs craignent que le secteur de l'IA ne perde les largesses de Nvidia après le départ de Huang]] - document - dossiers/2026-11-15-1.md
+- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +20,3 @@ members: 6
 TABLE source_file, type FROM #community/Dossier_Scandale_Nvidia
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-
-## Top bridge nodes
-- [[Dossier Scandale Nvidia]] - degree 7, connects to 2 communities
-- [[Colette Kress]] - degree 2, connects to 1 community

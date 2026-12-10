@@ -18,8 +18,8 @@ members: 13
 - [[Maddyness]] - concept - feuilletons/f-0022.md
 - [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
 - [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
 - [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Tidal]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
 - [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
@@ -30,17 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 - 1 edge to [[_COMMUNITY_Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Alibaba_2]]
 - 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_TSMC]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_Perplexity]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-27]] - degree 22, connects to 11 communities

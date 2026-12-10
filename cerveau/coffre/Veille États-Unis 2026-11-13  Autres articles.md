@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t5.md"
 type: "document"
-community: "WSJ"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Veille États-Unis 2026-11-13 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/WSJ
+#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

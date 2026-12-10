@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "MiniMax"
+community: "Veille Chine 2026-11-18 : Financement et marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/Veille_Chine_2026-11-18__Financement_et_marché
 ---
 
 # Emmanuel Macron
@@ -13,6 +13,9 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [INFERRED]
 - [[Appel de Paris]] - `references` [EXTRACTED]
+- [[Europe]] - `references` [EXTRACTED]
+- [[French Army]] - `references` [EXTRACTED]
+- [[Mistral AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[Protection de l'enfance]] - `references` [INFERRED]
 - [[Sommet Tech Creators]] - `references` [EXTRACTED]
@@ -20,5 +23,8 @@ tags:
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-10]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-10  IA militaire et défense]] - `references` [EXTRACTED]
+- [[École de guerre]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MiniMax
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché

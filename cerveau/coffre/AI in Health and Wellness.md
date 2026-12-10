@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t2.md"
 type: "concept"
-community: "Sécurité et risques de l'IA"
+community: "WAIC 2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/WAIC_2026
 ---
 
 # AI in Health and Wellness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-20  Applications santé et bien‑être]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/WAIC_2026

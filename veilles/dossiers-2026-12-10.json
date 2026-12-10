@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-10",
+  "genere_a": "2026-12-10T20:24+01:00",
+  "dossiers": [
+    {
+      "titre": "Le TRACE Act : Vers une gouvernance technologique renforcée et des tensions sino‑américaines accrues",
+      "chapeau": "Le projet de loi bipartisan TRACE Act impose aux plateformes open‑source d’enregistrer les utilisateurs de modèles d’IA d’origine chinoise. Cette mesure pourrait transformer la régulation du secteur tout en exacerçant les frictions entre les États‑Unis et la Chine.",
+      "analyse": "Le 9 décembre 2026, les représentants Josh Gottheimer (D‑NJ) et John Moolenaar (R‑MI) ont présenté le TRACE Act, un texte bipartite visant à contraindre les hébergeurs open‑source comme GitHub et Hugging Face à identifier les utilisateurs qui téléchargent ou téléversent des modèles d’IA, agents ou outils de hacking provenant d’« adversaires étrangers », dont la Chine. Les législateurs justifient cette démarche par des incidents de cyber‑espionnage attribués à des hackers soutenus par l’État chinois, qui utiliseraient déjà ces ressources open‑source pour cibler banques, gouvernements et organisations à l’échelle mondiale.\n\nLe dispositif prévoit que le Département du Commerce élabore les règles d’application, incluant des vérifications d’identité (KYC) et des garanties de protection de la vie privée pour les données collectées. Les sanctions envisagées sont de 50 000 $ pour les plateformes non conformes et de 10 000 $ d’amende pour les utilisateurs individuels. La portée du texte dépendra de la définition que le Département donnera aux modèles et outils concernés : une interprétation stricte limiterait l’impact, alors qu’une interprétation large pourrait toucher une grande partie de l’écosystème open‑source, qui comprend plus de trois millions de modèles hébergés et 18 millions de développeurs, comme le souligne le rachat récent de Hugging Face par Nvidia.\n\nSur le plan géopolitique, le porte‑parole de l’ambassade de Chine a rejeté les accusations, affirmant que la Chine s’oppose au hacking et à toute instrumentalisation de la cybersécurité pour la discréditer. Cette réaction indique que le TRACE Act risque d’alimenter une nouvelle vague de méfiance entre Washington et Pékin, avec des répercussions possibles sur les échanges technologiques et la coopération en matière de recherche.\n\nEnfin, le texte est actuellement renvoyé au comité House Energy and Commerce pour examen. Il devra encore être adopté par les deux chambres du Congrès avant d’entrer en vigueur, ce qui laisse place à d’éventuelles modifications ou à un rejet complet. Le débat en cours montre déjà les tensions entre la volonté de sécuriser les infrastructures critiques et le risque de freiner l’innovation open‑source, qui repose sur la libre circulation des modèles et des contributions.",
+      "points_cles": [
+        "Le TRACE Act impose des obligations de KYC aux plateformes open‑source pour les modèles d’IA d’origine chinoise.",
+        "Les sanctions prévues peuvent atteindre 50 000 $ pour les plateformes et 10 000 $ pour les utilisateurs.",
+        "Le Département du Commerce définira la portée du règlement, ce qui déterminera son impact sur l’écosystème open‑source.",
+        "Le texte reflète une escalade des tensions technologiques entre les États‑Unis et la Chine.",
+        "Le projet est encore en phase de comité et doit être adopté par les deux chambres du Congrès."
+      ],
+      "incertitudes": [
+        "L’interprétation exacte de la notion « adversaire étranger » et la définition des modèles concernés restent à préciser par le Département du Commerce.",
+        "L’impact réel sur les plateformes open‑source dépendra de la décision finale du comité House Energy and Commerce.",
+        "Les réactions de la communauté open‑source et les éventuelles contestations juridiques aux exigences de KYC ne sont pas encore connues."
+      ],
+      "feuilleton": "f-0079",
+      "angle": "Comment le projet de loi bipartisan américain visant à obliger les plateformes open‑source à enregistrer les utilisateurs d’outils d’IA développés en Chine pourrait remodeler la gouvernance technologique et les relations sino‑américaines ?",
+      "pourquoi": "Cette législation marque une escalade réglementaire qui touche directement l’écosystème open‑source mondial, avec des répercussions géopolitiques et économiques majeures.",
+      "requetes": [
+        "US bill AI open source China user registration",
+        "réaction industrie IA open source USA"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "US bill targets anonymous access to foreign AI hacking tools",
+          "lien": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+          "source": "cointelegraph.com"
+        },
+        {
+          "titre": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+          "lien": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
+          "source": "cryptobriefing.com"
+        },
+        {
+          "titre": "Nvidia : Hugging Face défend l’IA open source après le départ de Jensen Huang",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/nvidia-hugging-face-defend-l-ia-open-source-apres-",
+          "source": "lemondeinformatique.fr"
+        }
+      ]
+    },
+    {
+      "titre": "Cyberattaques massives assistées par IA contre les systèmes d'allocation chômage américains",
+      "chapeau": "Au moins 17 États américains ont été touchés par des vagues de cyberattaques assistées par l'intelligence artificielle ciblant leurs systèmes d'assurance chômage. Face à cette menace croissante, le Département du Travail a ouvert une enquête criminelle tandis que le débat s'intensifie entre la nécessité de réguler fortement les modèles d'IA et le choix de privilégier la flexibilité réglementaire pour les entreprises.",
+      "analyse": "Une série de cyberattaques d'envergure nationale a visé les systèmes d'assurance chômage de dix-sept États américains, poussant sept d'entre eux, ainsi que le fournisseur technologique CGI, à mettre temporairement leurs sites hors ligne pour protéger les données. Les incidents sont associés à des activités suspectes telles que des pics de réclamations au nom de personnes décédées et des modifications inhabituelles de coordonnées bancaires ou d'e-mails. Ces attaques s'inscrivent dans un contexte plus large de menaces alimentées par l'IA signalées par la CISA et le FBI, ce dernier ayant alerté début décembre sur l'utilisation de l'outil ARTEX pour automatiser les intrusions et exfiltrer des données en un temps record.\n\nLa nature automatisée et rapide de ces attaques relance le débat sur la gouvernance des technologies avancées aux États-Unis. D'un côté, des voix influentes comme le président de Microsoft, Brad Smith, alertent sur les dangers de ces outils et plaident pour une législation fédérale dès 2027 exigeant des évaluations gouvernementales préalables avec un pouvoir de veto pour l'État. D'un autre côté, l'administration Trump adopte une approche plus souple, encouragée par son groupe de travail sur l'IA, en préconisant d'éviter de sévir contre les entreprises et de limiter la responsabilité réglementaire afin de stimuler le signalement volontaire des vulnérabilités, tout en collaborant avec la NSA et le NIST.\n\nLa rapidité des actions menées par les pirates informatique, soulignée par les alertes du FBI recommandant des ripostes automatisées sans intervention humaine, contraste avec la complexité des réponses institutionnelles. Alors que des experts en IA vont jusqu'à demander une interdiction temporaire des agents d'IA pour éviter une aggravation de la situation, les agences fédérales et les États coopèrent pour endiguer les dégâts, naviguant entre la protection immédiate des infrastructures critiques et des choix politiques partagés entre régulation stricte et flexibilité pour l'industrie technologique.",
+      "points_cles": [
+        "Dix-sept États américains touchés par des cyberattaques sur leurs systèmes d'assurance chômage, avec sept États ayant coupé leurs services en ligne.",
+        "Implication présumée ou confirmée d'outils d'intelligence artificielle et de l'outil ARTEX pour automatiser les intrusions et le vol de données.",
+        "Ouverture d'une enquête criminelle par le Département du Travail des États-Unis et collaboration inter-agences coordonnée.",
+        "Contraste des réponses politiques entre la demande de régulation stricte portée par des acteurs privés et la flexibilité réglementaire privilégiée par l'administration."
+      ],
+      "incertitudes": [
+        "Le lien direct et technique entre les dysfonctionnements des systèmes d'allocations chômage et l'utilisation de l'IA reste rapporté ou supposé par certaines sources plutôt qu'officiellement certifié dans tous ses détails.",
+        "L'efficacité réelle et l'application des propositions de régulation fédérale pour 2027 face à la volonté de l'administration en place de maintenir une flexibilité réglementaire pour les entreprises d'IA."
+      ],
+      "feuilleton": "f-0030",
+      "angle": "Dans quelle mesure les outils d’intelligence artificielle automatisent et amplifient les cyberattaques contre les infrastructures publiques, et quelles réponses législatives et techniques sont envisagées aux États‑Unis ?",
+      "pourquoi": "Les attaques perturbent des services essentiels, exposent les failles de la cybersécurité nationale et soulèvent la question de la régulation de l’IA à des fins malveillantes.",
+      "requetes": [
+        "AI‑enabled cyber attacks unemployment benefits US",
+        "législation IA cyberattaques États‑Unis"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "Cyberattacks hit unemployment insurance systems in at least 17 US states",
+          "lien": "https://www.aa.com.tr/en/americas/cyberattacks-hit-unemployment-insurance-systems-in-at-least-17-us-states/4154156",
+          "source": "aa.com.tr"
+        },
+        {
+          "titre": "More than a dozen states hit with AI attack on states' unemployment systems, according to AP source",
+          "lien": "https://www.koat.com/article/dozen-states-ai-attack-states-unemployment-systems/74661787",
+          "source": "koat.com"
+        },
+        {
+          "titre": "US Labor Department says it’s investigating AI-assisted attacks that hit state unemployment systems",
+          "lien": "https://www.bostonherald.com/2026/12/10/labor-department-unemployment-system-attacks-ai/",
+          "source": "bostonherald.com"
+        },
+        {
+          "titre": "Cyberattaques dopées à l’IA : le FBI appelle à riposter à « la vitesse des machines »",
+          "lien": "https://www.01net.com/actualites/cyberattaques-dopees-a-lia-le-fbi-appelle-a-riposter-a-la-vitesse-des-machines.html",
+          "source": "01net.com"
+        },
+        {
+          "titre": "Microsoft craint que l’IA échappe au contrôle humain et appelle Washington à agir rapidement",
+          "lien": "https://siecledigital.fr/2026/12/08/microsoft-craint-que-lia-echappe-au-controle-humain-et-appelle-washington-a-agir-rapidement/",
+          "source": "siecledigital.fr"
+        },
+        {
+          "titre": "IA : les États-Unis veulent laisser les modèles jouer en paix",
+          "lien": "https://www.lemagit.fr/actualites/366654711/IA-les-Etats-Unis-veulent-laisser-les-modeles-jouer-en-paix",
+          "source": "lemagit.fr"
+        }
+      ]
+    },
+    {
+      "titre": "Macron appelle à une défense européenne du cinquième âge de la guerre intégrant l'IA",
+      "chapeau": "Emmanuel Macron a plaidé pour l'adaptation de l'armée française et européenne à ce qu'il nomme le cinquième âge de la guerre grâce à l'intelligence artificielle. Cette stratégie vise à concilier souveraineté technologique et maintien d'un strict contrôle humain sur les décisions d'armement.",
+      "analyse": "Lors d'un discours prononcé à l'occasion du 150e anniversaire de l'École de Guerre, Emmanuel Macron a appelé à doter la France et l'Europe d'une intelligence artificielle militaire encadrée par des garde-fous éthiques. Le chef de l'État a souligné la nécessité d'une coopération européenne accrue en matière de défense et a plaidé pour un soutien renforcé à l'entreprise Mistral AI afin de garantir la souveraineté technologique du continent. Cette vision stratégique intervient alors que l'armée française développe déjà des applications concrètes sur le terrain.\n\nDans cette perspective, la France teste actuellement des dispositifs d'aide à la fuite pilotés par l'intelligence artificielle sur des avions Mirage 2000D modernisés. De plus, l'initiative HypAIRion, lancée en juillet, intègre des avions pilotés à des drones autonomes. Parmi les outils développés figure également le logiciel Tactical Route Planner, conçu par Thales pour calculer des trajectoires de contournement. L'ensemble de ces efforts s'inscrit dans un calendrier précis, l'objectif affiché par l'armée française étant d'atteindre une autonomie souveraine d'ici 2028.\n\nFace aux inquiétudes légitimes liées à la prolifération de systèmes automatisés, le ministère des Forces armées a tenu à clarifier la doctrine française. Il a ainsi officiellement souligné que le pouvoir de décision pour le déploiement des armes restera en permanence sous contrôle humain. Cette position cherche à rassurer sur l'utilisation éthique de ces technologies de pointe tout en maintenant l'avantage tactique des armées européennes face à la concurrence mondiale.",
+      "points_cles": [
+        "Discours d'Emmanuel Macron pour le 150e anniversaire de l'École de Guerre appelant à une IA militaire européenne.",
+        "Objectif d'autonomie souveraine fixé à 2028 par l'armée française.",
+        "Tests en cours de dispositifs d'aide à la fuite par IA sur Mirage 2000D et lancement de l'initiative HypAIRion associant avions et drones autonomes.",
+        "Conception du logiciel Tactical Route Planner par Thales pour le calcul de trajectoires.",
+        "Maintien garanti du contrôle humain sur le déploiement des armes selon le ministère des Forces armées."
+      ],
+      "incertitudes": [],
+      "feuilleton": "f-0078",
+      "angle": "Comment la France et l’Europe peuvent‑elles développer des capacités militaires basées sur l’IA tout en implantant des garde‑fous éthiques, face aux risques de course aux armements numériques ?",
+      "pourquoi": "Le discours du président ouvre le débat sur la souveraineté technologique, l’éthique de la guerre autonome et le financement de la recherche militaire européenne.",
+      "requetes": [
+        "défense IA Europe garde‑fous éthiques",
+        "EU military AI ethical guidelines"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "La France équipe ses avions de combat Mirage 2000 de systèmes d’intelligence artificielle destinés à calculer des itinéraires de vol sûrs",
+          "lien": "https://fr.businessam.be/la-france-equipe-ses-avions-de-combat-mirage-2000-de-systemes-dintelligence-artificielle-destines-a-calculer-des-itineraires-de-vol-surs/",
+          "source": "Business AM"
+        },
+        {
+          "titre": "Emmanuel Macron souhaite accorder un rôle plus important à l’IA et à la robotique dans les opérations militaires françaises",
+          "lien": "https://fr.businessam.be/emmanuel-macron-souhaite-accorder-un-role-plus-important-a-lia-et-a-la-robotique-dans-les-operations-militaires-francaises/",
+          "source": "Business AM"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    "Sujet retenu : « Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis » — Cette législation marque une escalade réglementaire qui touche directement l’écosystème open‑source mondial, avec des répercussions géopolitiques et économiques majeures.",
+    "Sujet retenu : « Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains » — Les attaques perturbent des services essentiels, exposent les failles de la cybersécurité nationale et soulèvent la question de la régulation de l’IA à des fins malveillantes.",
+    "Sujet retenu : « Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA » — Le discours du président ouvre le débat sur la souveraineté technologique, l’éthique de la guerre autonome et le financement de la recherche militaire européenne.",
+    "[Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis] Recherche « US bill AI open source China user registration » (en) : 4 résultats.",
+    "[Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis] Lecture : 2 articles lisibles sur 5 ouverts.",
+    "[Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis] Pas assez : Il manque des perspectives de l'industrie et des analyses d'impact sur la gouvernance technologique → nouvelle recherche « réaction industrie IA open source USA ».",
+    "[Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis] Recherche « réaction industrie IA open source USA » (fr) : 1 résultats.",
+    "[Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis] Lecture : 1 articles lisibles sur 1 ouverts.",
+    "[Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Enregistrement obligatoire des utilisateurs d’IA open‑source chinoise aux États‑Unis] Dossier rédigé à partir de 3 articles.",
+    "[Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains] Recherche « AI‑enabled cyber attacks unemployment benefits US » (en) : 12 résultats.",
+    "[Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains] Lecture : 3 articles lisibles sur 7 ouverts.",
+    "[Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains] Pas assez : Il manque des sources détaillant les réponses législatives et techniques envisagées aux États‑Unis → nouvelle recherche « législation IA cyberattaques États‑Unis ».",
+    "[Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains] Recherche « législation IA cyberattaques États‑Unis » (fr) : 11 résultats.",
+    "[Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains] Lecture : 3 articles lisibles sur 4 ouverts.",
+    "[Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Cyberattaques massives assistées par IA sur les systèmes d’allocation chômage américains] Dossier rédigé à partir de 6 articles.",
+    "[Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA] Recherche « défense IA Europe garde‑fous éthiques » (fr) : 3 résultats.",
+    "[Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA] Lecture : 3 articles lisibles sur 6 ouverts.",
+    "[Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA] Pas assez : Il manque des perspectives européennes et des détails précis sur les garde-fous éthiques de l'IA militaire. → nouvelle recherche « EU military AI ethical guidelines ».",
+    "[Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA] Recherche « EU military AI ethical guidelines » (en) : 0 résultats.",
+    "[Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA] Lecture : 0 articles lisibles sur 0 ouverts.",
+    "[Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Macron appelle à une défense européenne « du cinquième âge de la guerre » intégrant l’IA] Dossier rédigé à partir de 2 articles."
+  ],
+  "appels": 12
+}

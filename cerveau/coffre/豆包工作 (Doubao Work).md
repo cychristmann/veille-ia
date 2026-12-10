@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t3.md"
 type: "concept"
-community: "régulation de l'IA chinoise"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/régulation_de_lIA_chinoise
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # 豆包工作 (Doubao Work)
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-11-16  Applications sectorielles]] - `references` [EXTRACTED]
 - [[豆包工作台 (Doubao Workbench)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/régulation_de_lIA_chinoise
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI Cheating Scandal]] - concept - dossiers/2026-11-22-2.md
+- [[Claude Duet]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 

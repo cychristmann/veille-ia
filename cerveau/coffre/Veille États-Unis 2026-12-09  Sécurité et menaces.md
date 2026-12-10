@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t3.md"
 type: "document"
-community: "ICAID"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/NVIDIA
 ---
 
 # Veille États-Unis 2026-12-09 : Sécurité et menaces
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Zscaler]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

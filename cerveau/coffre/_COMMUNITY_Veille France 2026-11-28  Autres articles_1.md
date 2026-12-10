@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-11-28  Autres articles]] - document - veilles/veille-ia-fr-2026-11-28-t6.md
+- [[DORA]] - concept - dossiers/2026-12-04-3.md
 
 ## Live Query (requires Dataview plugin)
 

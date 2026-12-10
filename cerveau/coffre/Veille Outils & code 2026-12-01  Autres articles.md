@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t4.md"
 type: "document"
-community: "Devin"
+community: "Dell"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Dell
 ---
 
 # Veille Outils & code 2026-12-01 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[Raspberry Pi OS Security]] - `references` [EXTRACTED]
 - [[Weight2Shell Backdoor]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Devin
+#graphify/document #graphify/EXTRACTED #community/Dell

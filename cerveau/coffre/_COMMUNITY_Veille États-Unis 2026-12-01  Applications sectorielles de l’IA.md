@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Beijing University of Posts and Telecommunications]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

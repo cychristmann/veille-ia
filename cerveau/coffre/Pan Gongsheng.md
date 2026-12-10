@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "concept"
-community: "People's Bank of China (PBOC)"
+community: "Bland"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Peoples_Bank_of_China_PBOC
+  - community/Bland
 ---
 
 # Pan Gongsheng
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[People's Bank of China (PBOC)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Peoples_Bank_of_China_PBOC
+#graphify/concept #graphify/EXTRACTED #community/Bland

@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Cegedim EB6 Datacenter]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Dürr Dental VistaSoft 4.0]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Essai de dépistage du cancer du sein assisté par l'IA (NHS)]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Free Traduction Live]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Gemini voix d'assistant sur mesure]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Genspark SecondBrain VoicePad]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[Google Search assistant personnel]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[OptimPharma]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Perplexity Monitor API]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[PulseLife assistant IA urgences Lyon]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Snowflake agents IA autonomes]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Unreal Engine 6]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[Veille France 2026-11-24  Applications et produits IA]] - document - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Veille Outils & code 2026-11-23]] - document - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[Blackstone]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +31,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Meta_1]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_régulation de l'IA chinoise]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Sécurité et chiffrement]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Applications et produits IA]] - degree 11, connects to 1 community
-- [[Veille Outils & code 2026-11-23]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
+- [[Crux]] - degree 4, connects to 2 communities
+- [[Senate Banking Committee]] - degree 3, connects to 1 community
+- [[UNESCO]] - degree 3, connects to 1 community
+- [[Blackstone]] - degree 3, connects to 1 community

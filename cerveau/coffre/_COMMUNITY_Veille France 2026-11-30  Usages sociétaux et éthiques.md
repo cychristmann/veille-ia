@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Kinexys]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling Image 4.0]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Pedestal AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Veille Chine 2026-11-18  Financement et marché]] - document - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[识渊科技]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
+- [[Epita]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[France Tourisme Tech]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Institut national pour l’évaluation et la sécurité de l’intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Meta AI Data Center (Louisiana)]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Veille France 2026-12-10]] - document - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Virage AI]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Sécurité et chiffrement]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
 
 ## Top bridge nodes
-- [[Kling AI]] - degree 3, connects to 1 community
-- [[Kinexys]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-10]] - degree 9, connects to 5 communities

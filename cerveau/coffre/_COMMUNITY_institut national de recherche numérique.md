@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
-- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

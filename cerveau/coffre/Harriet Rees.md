@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t1.md"
 type: "concept"
-community: "Veille France 2026-11-15"
+community: "régulation de l'IA chinoise"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15
+  - community/régulation_de_lIA_chinoise
 ---
 
 # Harriet Rees
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[HM Treasury]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-15
+#graphify/concept #graphify/EXTRACTED #community/régulation_de_lIA_chinoise

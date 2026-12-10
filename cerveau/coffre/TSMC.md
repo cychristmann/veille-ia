@@ -1,20 +1,20 @@
 ---
 source_file: "feuilletons/f-0001.md"
-type: "concept"
-community: "ASML"
+type: "code"
+community: "TSMC"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/ASML
+  - community/TSMC
 ---
 
 # TSMC
 
 ## Connections
-- [[AI Chips]] - `references` [EXTRACTED]
 - [[ASML]] - `references` [EXTRACTED]
 - [[Ayar Labs]] - `references` [EXTRACTED]
 - [[MediaTek]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/code #graphify/EXTRACTED #community/TSMC

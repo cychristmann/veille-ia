@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "document"
-community: "Veille France 2026-11-16 : Régulation, sécurité et gouvernance"
+community: "Dossier: Failles de chiffrement révélées par les IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
+  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
 ---
 
 # Dossier: Failles de chiffrement révélées par les IA
@@ -14,4 +14,4 @@ tags:
 - [[astuce-aide-informatique.info]] - `cites` [EXTRACTED]
 - [[kingofgeek.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
+#graphify/document #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA

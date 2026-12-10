@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Elon Musk
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[F5]] - concept - feuilletons/f-0074.md
-- [[Feuilleton F5 rachète Zenity]] - document - feuilletons/f-0074.md
-- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t1.md
-- [[Zenity]] - concept - feuilletons/f-0074.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,16 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Devin]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 8 communities
-- [[Microsoft 365 Copilot]] - degree 3, connects to 1 community
+- [[KAIST]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

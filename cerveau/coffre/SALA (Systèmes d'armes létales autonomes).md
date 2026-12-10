@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-1.md"
 type: "concept"
-community: "Dossier : Vers un cadre mondial de sécurité de l’IA"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # SALA (Systèmes d'armes létales autonomes)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[France]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

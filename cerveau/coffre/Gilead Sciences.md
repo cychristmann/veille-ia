@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "CSIRT européens"
+community: "Axelera AI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CSIRT_européens
+  - community/Axelera_AI
 ---
 
 # Gilead Sciences
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Genesis Molecular AI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CSIRT_européens
+#graphify/code #graphify/EXTRACTED #community/Axelera_AI

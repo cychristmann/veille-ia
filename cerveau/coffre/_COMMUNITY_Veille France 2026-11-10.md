@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Veille France 2026-11-10
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Nokia]] - concept - dossiers/2026-11-19-3.md
-- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t6.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[António Guterres]] - concept - feuilletons/f-0043.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
+- [[ONU]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,18 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_Agents IA]]
-- 1 edge to [[_COMMUNITY_NVIDIA_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-10]] - degree 8, connects to 5 communities
-- [[Orange]] - degree 4, connects to 1 community
-- [[Nokia]] - degree 4, connects to 1 community
-- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
-- [[Neysa Networks]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
+- [[António Guterres]] - degree 4, connects to 1 community
+- [[ONU]] - degree 3, connects to 1 community

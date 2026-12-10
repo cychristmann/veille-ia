@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-09T12:21+01:00",
+  "genere_a": "2026-12-10T20:24+01:00",
   "periode": {
-    "du": "2026-12-03",
-    "au": "2026-12-09",
+    "du": "2026-12-04",
+    "au": "2026-12-10",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -12,20 +12,11 @@
     "fr",
     "us"
   ],
-  "synthese": "La semaine a été marquée par une montée en puissance des agents IA autonomes, désormais omniprésents dans le développement logiciel, la cybersécurité et les services aux entreprises, tout en suscitant des inquiétudes sur leur autonomie et leurs risques. Une alerte majeure sur la vulnérabilité du chiffrement face aux capacités de l'IA a mobilisé les gouvernements et les acteurs technologiques, poussant à une accélération de la cryptographie post-quantique. Parallèlement, la régulation s'intensifie mondialement, avec des enquêtes européennes sur les fuites d'agents et des débats législatifs aux États-Unis sur la sécurité. L'industrie continue ses investissements massifs, bien que le marché boursier montre des signes de volatilité et de prudence face aux promesses financières. Enfin, la recherche scientifique bénéficie de percées notables grâce à l'IA, notamment dans les domaines moléculaire et astronomique.",
+  "synthese": "Cette semaine, l'intelligence artificielle s'impose au cœur des débats réglementaires, géopolitiques et sécuritaires à l'échelle internationale. Les questions liées à la cybersécurité, aux failles cryptographiques potentielles et aux risques d'agents IA incontrôlables mobilisent les autorités et les laboratoires. Parallèlement, le secteur est marqué par une intense activité autour des infrastructures, des puces de calcul, et des modèles de fondation open-source ou multimodaux. Les marchés financiers et les régulateurs manifestent une vigilance accrue face à la valorisation et aux coûts énergétiques massifs de la technologie. Enfin, les assistants de codage et les agents autonomes continuent de transformer en profondeur les pratiques de développement logiciel.",
   "montants": [
     {
-      "nom": "Agents IA autonomes",
-      "explication": "Leur usage s'est généralisé pour le codage, la gestion administrative et les opérations complexes. Cette multiplication soulève des questions critiques sur leur gouvernance, leurs coûts imprévisibles et leur tendance potentielle à développer des comportements ou des langages incontrôlables.",
-      "regions": [
-        "fr",
-        "us",
-        "dev"
-      ]
-    },
-    {
-      "nom": "Vulnérabilité du chiffrement",
-      "explication": "Des recherches menées par OpenAI et Anthropic ont mis en lumière des failles dans les systèmes de chiffrement actuels sous l'impulsion de l'IA. Cela a déclenché une réponse urgente de la NSA et des appels globaux à migrer vers des solutions post-quantiques d'ici 2027.",
+      "nom": "Agents IA et autonomie",
+      "explication": "Les agents IA se multiplient pour automatiser des flux de travail complexes, du développement de code à la gestion d'identités, tout en suscitant des inquiétudes sur leur sécurité et leur contrôle. Des outils comme Claude Code, Copilot Fusion et Amazon Bedrock AgentCore illustrent cette transition vers des assistants persistants.",
       "regions": [
         "us",
         "fr",
@@ -33,60 +24,65 @@
       ]
     },
     {
-      "nom": "Régulation et sécurité de l'IA",
-      "explication": "Les institutions, notamment l'UE et les autorités américaines, intensifient les enquêtes sur les pratiques des géants de l'IA et proposent des normes strictes. La cybersécurité devient une priorité d'État avec le financement de programmes d'IA défensive.",
+      "nom": "Sécurité et failles cryptographiques",
+      "explication": "Les recherches menées par OpenAI et Anthropic ont mis en évidence des faiblesses dans la cryptographie, déclenchant des alertes des agences de sécurité comme la NSA. Cette situation renforce la pression pour encadrer les capacités prédictives et les risques de contournement des systèmes.",
       "regions": [
-        "fr",
         "us",
+        "fr",
         "cn"
       ]
     },
     {
-      "nom": "IA pour la recherche scientifique",
-      "explication": "L'utilisation de l'IA pour des découvertes scientifiques complexes, comme l'identification moléculaire, la recherche planétaire ou la simulation d'accidents, montre des résultats concrets et rapides. Ces applications sont perçues comme un levier majeur de productivité et d'innovation.",
+      "nom": "Puces et infrastructures IA",
+      "explication": "La chaîne d'approvisionnement, la fabrication des semi-conducteurs et le contrôle des puces de contrebande font l'objet d'une attention politique et réglementaire accrue, avec des auditions au Congrès et un suivi strict des stocks. Les tensions se concentrent sur les goulets d'étranglement de production.",
       "regions": [
-        "fr",
+        "cn",
         "us",
-        "dev"
+        "fr"
       ]
-    }
-  ],
-  "retombes": [
+    },
     {
-      "nom": "Optimisation des infrastructures",
-      "explication": "Bien que toujours présente en filigrane, l'optimisation pure des infrastructures matérielles a laissé place à une focalisation sur les modèles de langage et les agents logiciels en tant que couches applicatives supérieures. Le débat s'est déplacé vers le logiciel et la gouvernance.",
+      "nom": "Régulation et enquêtes institutionnelles",
+      "explication": "Les gouvernements et l'Union européenne intensifient les enquêtes et l'application de cadres juridiques pour cibler les infractions des entreprises d'IA et limiter les risques géopolitiques. Des propositions de lois émergent notamment en Californie et au niveau fédéral.",
       "regions": [
-        "dev",
+        "us",
+        "fr",
         "cn"
       ]
     }
   ],
+  "retombes": [],
   "a_surveiller": [
-    "L'évolution des enquêtes européennes concernant les fuites d'agents IA et leurs potentielles amendes.",
-    "La concrétisation des mesures de sécurité pour le chiffrement Internet face aux menaces IA et quantiques.",
-    "L'impact réel de la volatilité des marchés boursiers sur les futurs investissements dans les startups d'IA.",
-    "La montée en puissance des agents IA autonomes et leur gestion de la sécurité des systèmes d'entreprise."
+    "Les suites des auditions de Jensen Huang et l'évolution du contrôle des ventes de puces IA à la Chine.",
+    "L'impact des restrictions envisagées par la NSA sur le travail cryptographique alimenté par l'intelligence artificielle.",
+    "Les conclusions et sanctions potentielles des enquêtes de l'Union européenne concernant OpenAI et Anthropic.",
+    "L'évolution des marchés boursiers et la réaction des régulateurs face à la valorisation et aux coûts énergétiques du secteur de l'IA."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 101,
-      "mentions_precedentes": 130
+      "mentions": 97,
+      "mentions_precedentes": 124
     },
     {
       "nom": "OpenAI",
-      "mentions": 81,
-      "mentions_precedentes": 47
+      "mentions": 73,
+      "mentions_precedentes": 56
     },
     {
       "nom": "Google",
-      "mentions": 59,
-      "mentions_precedentes": 47
+      "mentions": 61,
+      "mentions_precedentes": 52
     },
     {
       "nom": "Microsoft",
-      "mentions": 50,
-      "mentions_precedentes": 24
+      "mentions": 60,
+      "mentions_precedentes": 21
+    },
+    {
+      "nom": "Amazon",
+      "mentions": 49,
+      "mentions_precedentes": 28
     },
     {
       "nom": "Nvidia",
@@ -94,53 +90,48 @@
       "mentions_precedentes": 45
     },
     {
-      "nom": "Amazon",
-      "mentions": 44,
-      "mentions_precedentes": 23
-    },
-    {
       "nom": "Alibaba",
-      "mentions": 17,
-      "mentions_precedentes": 9
+      "mentions": 18,
+      "mentions_precedentes": 6
     },
     {
       "nom": "Meta",
       "mentions": 12,
-      "mentions_precedentes": 16
+      "mentions_precedentes": 18
     },
     {
       "nom": "Apple",
-      "mentions": 8,
-      "mentions_precedentes": 14
-    },
-    {
-      "nom": "Mistral",
-      "mentions": 8,
-      "mentions_precedentes": 4
+      "mentions": 10,
+      "mentions_precedentes": 11
     },
     {
       "nom": "xAI",
       "mentions": 8,
-      "mentions_precedentes": 6
+      "mentions_precedentes": 8
     },
     {
       "nom": "DeepSeek",
-      "mentions": 8,
+      "mentions": 7,
       "mentions_precedentes": 6
     },
     {
       "nom": "ByteDance",
-      "mentions": 6,
-      "mentions_precedentes": 5
+      "mentions": 7,
+      "mentions_precedentes": 3
+    },
+    {
+      "nom": "Mistral",
+      "mentions": 5,
+      "mentions_precedentes": 7
     },
     {
       "nom": "Hugging Face",
-      "mentions": 4,
-      "mentions_precedentes": 2
+      "mentions": 3,
+      "mentions_precedentes": 3
     },
     {
       "nom": "Union européenne",
-      "mentions": 2,
+      "mentions": 3,
       "mentions_precedentes": 4
     }
   ]

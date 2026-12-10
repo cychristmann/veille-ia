@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
-type: "code"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+source_file: "veilles/veille-ia-dev-2026-11-28-t1.md"
+type: "concept"
+community: "Devin"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Devin
 ---
 
 # SWE-2.1
@@ -14,4 +14,4 @@ tags:
 - [[Cognition]] - `references` [EXTRACTED]
 - [[Show HN Interactive model benchmarks from routing real development work]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/concept #graphify/EXTRACTED #community/Devin

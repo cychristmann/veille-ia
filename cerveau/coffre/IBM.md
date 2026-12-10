@@ -11,9 +11,9 @@ tags:
 # IBM
 
 ## Connections
+- [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
 - [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - `references` [EXTRACTED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `references` [EXTRACTED]
-- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-15  Recherche, outils et modèles IA]] - `references` [EXTRACTED]

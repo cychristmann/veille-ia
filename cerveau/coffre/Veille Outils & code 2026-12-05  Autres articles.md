@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA"
+community: "Craig Federighi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+  - community/Craig_Federighi
 ---
 
 # Veille Outils & code 2026-12-05 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[GNAT Foundry AI Safety Code]] - `references` [EXTRACTED]
 - [[OpenAI dot]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Craig_Federighi

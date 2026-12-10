@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t3.md"
 type: "concept"
-community: "NVIDIA"
+community: "Souveraineté numérique et IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Souveraineté_numérique_et_IA
 ---
 
 # Ornans
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Affiches IA bannies à Ornans]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/Souveraineté_numérique_et_IA

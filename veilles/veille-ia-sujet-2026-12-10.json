@@ -1,0 +1,1157 @@
+{
+  "region": "sujet",
+  "genere_a": "2026-12-10T20:22:03.766128+01:00",
+  "heures": 48,
+  "nombre_demande": 25,
+  "nombre_articles": 24,
+  "synthese": "La veille du jour révèle un paysage LLM très dynamique : les régulateurs et les législateurs s'intéressent de plus en plus aux usages académiques et à la conformité GDPR, tandis que les gouvernements européens soutiennent le développement local comme Mistral. Sur le plan technique, les petits modèles continuent de rivaliser avec les géants grâce à des benchmarks pointus et à des puces spécialisées, et de nouveaux cadres de raisonnement guident leurs stratégies. Les entreprises investissent dans des solutions sécurisées, privées et agentiques, accompagnées de pratiques SRE pour gérer les pannes d'API, et la cybersécurité se renforce avec des LLM dédiés.",
+  "verification": {
+    "problemes": [
+      {
+        "passage": "l'infrastructure cloud et les interfaces vocales ultra‑rapides deviennent des piliers essentiels pour déployer ces technologies à grande échelle.",
+        "raison": "Aucun titre ne mentionne l'infrastructure cloud ; les titres portent sur les interfaces vocales ultra‑rapides, les ressources GPU et le domaine personnalisé, mais pas sur le cloud."
+      }
+    ],
+    "synthese_originale": "La veille du jour révèle un paysage LLM très dynamique : les régulateurs et les législateurs s'intéressent de plus en plus aux usages académiques et à la conformité GDPR, tandis que les gouvernements européens soutiennent le développement local comme Mistral. Sur le plan technique, les petits modèles continuent de rivaliser avec les géants grâce à des benchmarks pointus et à des puces spécialisées, et de nouveaux cadres de raisonnement guident leurs stratégies. Les entreprises investissent dans des solutions sécurisées, privées et agentiques, accompagnées de pratiques SRE pour gérer les pannes d'API, et la cybersécurité se renforce avec des LLM dédiés. Enfin, l'infrastructure cloud et les interfaces vocales ultra‑rapides deviennent des piliers essentiels pour déployer ces technologies à grande échelle."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "ActuIA": [
+      15,
+      0,
+      6,
+      "2026-12-10"
+    ],
+    "Le Big Data": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "Blog du Modérateur": [
+      30,
+      0,
+      11,
+      "2026-12-10"
+    ],
+    "Siècle Digital": [
+      20,
+      0,
+      12,
+      "2026-12-10"
+    ],
+    "Numerama": [
+      15,
+      0,
+      15,
+      "2026-12-10"
+    ],
+    "Frandroid": [
+      15,
+      0,
+      15,
+      "2026-12-10"
+    ],
+    "Journal du Geek": [
+      30,
+      0,
+      30,
+      "2026-12-10"
+    ],
+    "Les Numériques": [
+      40,
+      0,
+      40,
+      "2026-12-10"
+    ],
+    "ZDNet": [
+      50,
+      0,
+      42,
+      "2026-12-10"
+    ],
+    "Clubic": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "Presse-citron": [
+      30,
+      0,
+      30,
+      "2026-12-10"
+    ],
+    "Next": [
+      50,
+      0,
+      27,
+      "2026-12-10"
+    ],
+    "Korben": [
+      40,
+      0,
+      13,
+      "2026-12-10"
+    ],
+    "Maddyness": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "FrenchWeb": [
+      30,
+      0,
+      15,
+      "2026-12-10"
+    ],
+    "JDN": [
+      60,
+      1,
+      60,
+      "2026-12-10"
+    ],
+    "Le Monde Pixels": [
+      20,
+      0,
+      19,
+      "2026-12-10"
+    ],
+    "Brief IA": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "La Crème Du Gaming": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "Martin Cid Magazine": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "Foro3D": [
+      200,
+      0,
+      200,
+      "2026-12-10"
+    ],
+    "Servicesmobiles.fr": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "Le Monde Informatique": [
+      50,
+      0,
+      19,
+      "2026-12-10"
+    ],
+    "Le Figaro (High-Tech)": [
+      20,
+      0,
+      3,
+      "2026-12-09"
+    ],
+    "BlogNT": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "Business AM": [
+      100,
+      0,
+      100,
+      "2026-12-10"
+    ],
+    "Quartz en Français": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "NeoTeo": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "TechCrunch": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "The Verge": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "Wired": [
+      10,
+      0,
+      8,
+      "2026-12-10"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      5,
+      "2026-12-10"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      2,
+      "2026-12-09"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      14,
+      "2026-12-10"
+    ],
+    "Engadget": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "CNBC": [
+      30,
+      0,
+      30,
+      "2026-12-10"
+    ],
+    "The New York Times": [
+      33,
+      0,
+      7,
+      "2026-12-10"
+    ],
+    "The Information": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "Cisco Blogs": [
+      9,
+      0,
+      9,
+      "2026-12-10"
+    ],
+    "SC Media": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "SiliconANGLE": [
+      30,
+      0,
+      30,
+      "2026-12-10"
+    ],
+    "The Decoder": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "MarkTechPost": [
+      10,
+      0,
+      6,
+      "2026-12-10"
+    ],
+    "Bloomberg Technology": [
+      20,
+      0,
+      19,
+      "2026-12-10"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      0,
+      25,
+      "2026-12-10"
+    ],
+    "CASRAI": [
+      50,
+      0,
+      29,
+      "2026-12-10"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      14,
+      "2026-12-10"
+    ],
+    "Mashable": [
+      100,
+      0,
+      100,
+      "2026-12-10"
+    ],
+    "Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "PYMNTS.com": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "Startup Fortune": [
+      10,
+      1,
+      10,
+      "2026-12-10"
+    ],
+    "Benzinga": [
+      25,
+      0,
+      25,
+      "2026-12-10"
+    ],
+    "GeekWire": [
+      35,
+      0,
+      14,
+      "2026-12-10"
+    ],
+    "TechTarget": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "Crypto Briefing": [
+      30,
+      0,
+      30,
+      "2026-12-10"
+    ],
+    "Superpower Daily": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "PPC Land": [
+      100,
+      0,
+      100,
+      "2026-12-10"
+    ],
+    "量子位": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "IT之家": [
+      60,
+      0,
+      60,
+      "2026-12-10"
+    ],
+    "TechNode": [
+      2000,
+      0,
+      18,
+      "2026-12-10"
+    ],
+    "Pandaily": [
+      20,
+      0,
+      11,
+      "2026-12-10"
+    ],
+    "SCMP Tech": [
+      50,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "InfoQ.cn": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "智东西": [
+      20,
+      0,
+      15,
+      "2026-12-10"
+    ],
+    "雷峰网": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "GitHub Changelog": [
+      10,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "GitHub Blog": [
+      10,
+      0,
+      4,
+      "2026-12-10"
+    ],
+    "Simon Willison": [
+      30,
+      0,
+      9,
+      "2026-12-10"
+    ],
+    "Hugging Face": [
+      935,
+      0,
+      9,
+      "2026-12-10"
+    ],
+    "Latent Space": [
+      20,
+      0,
+      3,
+      "2026-12-10"
+    ],
+    "The New Stack": [
+      26,
+      0,
+      25,
+      "2026-12-10"
+    ],
+    "InfoQ": [
+      15,
+      0,
+      6,
+      "2026-12-10"
+    ],
+    "InfoWorld": [
+      20,
+      0,
+      13,
+      "2026-12-10"
+    ],
+    "Hacker News": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "dev.to": [
+      12,
+      1,
+      12,
+      "2026-12-10"
+    ],
+    "OpenAI": [
+      1455,
+      0,
+      5,
+      "2026-12-10"
+    ],
+    "Product Hunt": [
+      50,
+      0,
+      24,
+      "2026-12-09"
+    ],
+    "Vercel": [
+      100,
+      0,
+      8,
+      "2026-12-10"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      1,
+      "2026-12-10"
+    ],
+    "Cursor": [
+      50,
+      0,
+      0,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      0,
+      10,
+      "2026-12-10"
+    ],
+    "Towards Data Science": [
+      20,
+      0,
+      4,
+      "2026-12-10"
+    ],
+    "HackerNoon": [
+      20,
+      0,
+      20,
+      "2026-12-10"
+    ],
+    "DevOps.com": [
+      50,
+      1,
+      10,
+      "2026-12-10"
+    ],
+    "IT Brief Australia": [
+      10,
+      0,
+      10,
+      "2026-12-11"
+    ],
+    "news.lavx.hu": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "TOKENPOST": [
+      50,
+      0,
+      50,
+      "2026-12-10"
+    ],
+    "01net": [
+      30,
+      0,
+      30,
+      "2026-12-10"
+    ],
+    "Google Actualités": [
+      43,
+      43,
+      43,
+      "2026-12-10"
+    ]
+  },
+  "titre_section": "sujet du moment : LLM",
+  "themes": [
+    {
+      "nom": "Régulation et juridique",
+      "resume": "Les titres mettent en avant les cadres légaux et les débats autour de l'usage des LLM, depuis les règles académiques (1) jusqu'aux demandes de suppression GDPR (2) et les appels politiques européens pour soutenir Mistral (8). Un sondage montre que les jeunes adultes perçoivent à la fois les bénéfices et les risques de l'IA (24).",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Impact réglementaire GDPR, sujet pertinent mais déjà largement abordé",
+          "couverture": 2,
+          "titre": "How to answer a GDPR deletion request when the data sits in LLM API logs",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/how-to-answer-a-gdpr-deletion-request-when-the-data-sits-in-llm-api-logs/",
+          "date": "2026-12-10T19:07:24+00:00",
+          "resume": "GDPR deletion requests for LLM API logs reach further than most founders expect. OpenAI keeps API prompts for up to 30 days for abuse checks, and in 2025 a US court ordered it to preserve logs it would normally delete. Here is how to map, purge and document the rest.",
+          "titre_fr": "Comment répondre à une demande de suppression GDPR lorsque les données figurent dans les journaux d’API LLM"
+        },
+        {
+          "note": 6,
+          "motif": "Appel politique à financer Mistral, impact européen mais encore embryonnaire",
+          "couverture": 1,
+          "titre": "Macron Calls for European Support to Fund Mistral",
+          "source": "Brief IA",
+          "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdkFtUC1TbWlHYndrOFM4LVUxVk1Zc2w2MHdIRGJwREl6aDFFN2dsdHd3R29CYlJXX09BRnQxZFBJQ25yVjVHS3BIcG1Hd2VEV0tqcVdVNWpqMElpeEllWndmeXdnT1NtcmZxNEo5T3F6ZWg2UFJxblRhdjBsSWVrTUJKLVNSaFhMRkFvOVpjNkdBaUhP?oc=5",
+          "date": "2026-12-10T15:13:28+00:00",
+          "resume": "",
+          "titre_fr": "Macron demande un soutien européen pour financer Mistral"
+        },
+        {
+          "note": 6,
+          "motif": "Enquête usage IA chez les jeunes, portée sociétale notable",
+          "couverture": 1,
+          "titre": "Young adults use AI for everything from assignments to emotional support, yet 45% believe it is harming s",
+          "source": "The Times of India",
+          "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNT1ZyUjVzQjVRdEJLaEVKNlcxcENpSVh1aHdGcGFSeHBFdmxiMmFHRURDb2VXdkE4Qkg4ZzNVR1c2Qk1YbHdROVJsQzE5Zld2S3dVSEpVRVdhaV9yRlUtSGp1cmlFamN2WEQ2akRFTkVXUXk1OUhDZUIwcjBqeTR5d0RiVzNKa01KbnB0ZUkxdk5CNnVuczQ5VkNsUWNmUEdjb2pOeUY0Zm1PX3llZG1tc21SZndmZVgyN3ZrNEhOY2t5a09mRDF3YU9hbkd6ZzdtdGp2VHRvMUpiZ1J0Xy1qa3c3bzVMMzNXUEMxd0toXzNFbC1JWFhEXzRLSHlKa0NESzI4ODlJRkMyc2NjY240ejF6SFUwSzlVaXgxbURLY3B3QUtS0gGqAkFVX3lxTE55SWVQcVJrSHhkT0ZTZVUxZG1ocTNjZ3VzY2NRNXlHYnBTUXM2WWhwS0gtbk9QaXNHZUE4R254RUR4LVRZUVFkcWtNYktDZlgyMmJLalNuMm5IWVhUbDU1cFVHbXhmUWNMSkVUUktfYnA1UDNmMHk1andPTkdNMV9yc3ZUdVJvc1RCQnpyTmdCNEl5Zy1QVGtfQnQ2SlJFYWNGM01VNkdGS3ZmVm5oRTY2YkNZSXFCRGhtZ2lRcHQxWHA1QnhfdF8yX0RSMFdteVhtLUVMM3BSSG9oUGNMLWNMVExidGhrWHp5TVV2YmJUTHhKZjNPakk2ZE5CaTJiTHEyZFlYNlpaMWdXNEZqSm8ySFFPTk1aaG0xWjNvX1FJdnRSa2JwcklTSkE?oc=5",
+          "date": "2026-12-10T10:13:00+00:00",
+          "resume": "",
+          "titre_fr": "Les jeunes adultes utilisent l’IA pour tout, des devoirs au soutien émotionnel, mais 45 % estiment qu’elle leur nuit"
+        },
+        {
+          "note": 4,
+          "motif": "Guide pratique, peu de nouveauté, ciblé sur usage juridique",
+          "couverture": 1,
+          "titre": "What Are the Rules for Using AI During an LL.M.?",
+          "source": "LLM Guide",
+          "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbU5zNVhST0ZwUG9MNXlubml6QmduNG53MzhpMHpXbDZLcjJEeFE1VElYR05RdlhNTnpyT1lsSERCMDRNemhHbm5LamlnNU9hUEZoYnRRZlpTTnFvUHdwN21URW1OenRPbm1mMFBTN1NfbThiaHJRZzIwdkp4bEJEVWhoRQ?oc=5",
+          "date": "2026-12-10T19:10:10+00:00",
+          "resume": "",
+          "titre_fr": "Quelles sont les règles d’utilisation de l’IA pendant un LL.M. ?"
+        }
+      ]
+    },
+    {
+      "nom": "Benchmarks et performances techniques",
+      "resume": "Plusieurs publications comparent les performances de petits modèles ou de nouveaux LLM, que ce soit contre TF‑IDF (3), sur la puce Mythic (5), avec Scikit‑Ollama pour la classification (9), ou via le benchmark OpticsLab (32). Des systèmes de raisonnement guident les LLM dans le choix de stratégies (16) et un projet MIT/Harvard propose un pilote d'IA pour la résolution de problèmes (33).",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Nouveau chip Mythic, performance GPU‑level, forte portée hardware",
+          "couverture": 1,
+          "titre": "Mythic Chip Runs Qwen 2.5 LLMs With GPU-level Accuracy",
+          "source": "Quantum Zeitgeist",
+          "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fbWZRYjFwMlRfbjM0ZWpJcllzODBEUWt2aTUxdUNaNS0zUExCMUx3dVlJb3RISmdUWDNZTUlqT3lqWDM5NV9OQkV4MnNUb3l5T0RqNHQxVlFJUmVvMGFjRlZUMEh5d0Q2VWxyRw?oc=5",
+          "date": "2026-12-10T15:45:00+00:00",
+          "resume": "",
+          "titre_fr": "Le processeur Mythic exécute les LLM Qwen 2.5 avec une précision comparable à celle d’un GPU"
+        },
+        {
+          "note": 7,
+          "motif": "Système de raisonnement guidant LLM, avancée méthodologique notable",
+          "couverture": 1,
+          "titre": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+          "source": "Tech Xplore",
+          "lien": "https://techxplore.com/news/2026-12-llms-problem-strategy.html",
+          "date": "2026-12-10T14:00:04+00:00",
+          "resume": "A new system developed by researchers at MIT, Harvard and the MIT-IBM Computing Research Lab enables large language models (LLMs) to more effectively solve complicated, real-world problems by helping ...",
+          "titre_fr": "Un système de raisonnement guide les LLM pour choisir la meilleure stratégie de résolution de problème"
+        },
+        {
+          "note": 7,
+          "motif": "Benchmark physique, montre limites actuelles des modèles IA",
+          "couverture": 1,
+          "titre": "Top AI models pass only half of physics lab tasks in OpticsLab benchmark",
+          "source": "MLQ.ai",
+          "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUc4amdaT1JNV1dRZUVxUVhveFVDdER2Nlo4TVhwbk95ekRRc3lKb0tRX0kxb2xJT1NaQnVvWHh0cllkNGhBb0VCQTlqNTRBQURpeHZPRW5DOTk4MVVtVHo1ZndteExacktTekJLd2VfVERZY3VlTHp1dUlpTldmazlieWVBNWJfTEVMdXItbkhTWjdy?oc=5",
+          "date": "2026-12-10T06:22:25+00:00",
+          "resume": "",
+          "titre_fr": "Les principaux modèles d’IA ne réussissent que la moitié des tâches de laboratoire de physique du benchmark OpticsLab"
+        },
+        {
+          "note": 6,
+          "motif": "Benchmark de petits LLM, utile pour communauté mais limité en portée",
+          "couverture": 1,
+          "titre": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+          "source": "KDnuggets",
+          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
+          "date": "2026-12-10T15:10:57+00:00",
+          "resume": "",
+          "titre_fr": "Évaluer les petits LLM locaux pour la classification de texte avec Scikit‑Ollama"
+        },
+        {
+          "note": 6,
+          "motif": "Système MIT/Harvard guidant IA, pertinence académique forte",
+          "couverture": 1,
+          "titre": "AlgoPilot: MIT and Harvard System Guides AI Problem-Solving",
+          "source": "Wisevoter",
+          "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjM1cGQ4cWRUeFZkYmNUMGJOZXJVQlBlWncwMWplbU45OTkxUHhpaUJJN0tVZUxVcll3dkgyTXpaY3V3b29YS0d1bmZ1QXlScHA1VEpiWVdSUXR1TWUtTzJzSXo0SHBqb2VaSVJGQ3EwUTZXOHdFZWNRbEhXV2hjQjROTkJkRHFlN3c?oc=5",
+          "date": "2026-12-10T05:15:00+00:00",
+          "resume": "",
+          "titre_fr": "AlgoPilot : le système MIT‑Harvard guide la résolution de problèmes par l’IA"
+        },
+        {
+          "note": 6,
+          "motif": "Théorie de l’esprit LLM, recherche fondamentale intéressante",
+          "couverture": 1,
+          "titre": "LLM theory-of-mind may rely on domain-general attention heads",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWJWS1VMWFZiNnhDNXAtdnJieU80TFFDV1E1QXJYMFRDMEV4RmdnSWppVjNNSC1PRVhqUGlBMElzWHVqaWJjcHlFT1hqaDN2M1UySTR1VzVQTEJQQ215c0lyREZ2ZEJZMGFvdUNRRUxhRk5NRDBNRzVBemVRNjdrYjhILTZ2eWg0Rk00RlBQRnNmZw?oc=5",
+          "date": "2026-12-09T21:12:01+00:00",
+          "resume": "",
+          "titre_fr": "La théorie de l’esprit des LLM pourrait reposer sur des têtes d’attention générales"
+        },
+        {
+          "note": 5,
+          "motif": "Comparaison technique intéressante, mais pas de percée majeure",
+          "couverture": 1,
+          "titre": "Where Rules, TFIDF, and Small Models Still Beat LLMs",
+          "source": "dev.to",
+          "lien": "https://dev.to/tomerbendavid/where-rules-tfidf-and-small-models-still-beat-llms-27fg",
+          "date": "2026-12-10T19:06:46+00:00",
+          "resume": "Most production AI systems burn latency, tokens, and reliability by sending every decision to an LLM when a plain rule or a ten millisecond classical model would get the right answer faster. Frontier models are impressive at open ended reasoning, so teams naturally start using them as a universal fu",
+          "titre_fr": "Quand les règles, le TFIDF et les petits modèles surpassent encore les LLM"
+        }
+      ]
+    },
+    {
+      "nom": "Solutions d'entreprise et cybersécurité",
+      "resume": "Des acteurs publient des solutions d'IA d'entreprise sécurisées, notamment via des LLM privés et le RAG (6) ou un toolkit agentique IBM (10). La cybersécurité est mise en avant avec un LLM dédié (7) et des alertes sur des failles du noyau Linux exploitées par des LLM (13). Des guides SRE pour les pannes d'API LLM (19) et des stratégies de basculement (20) complètent le tableau, tout comme l'expansion de tests de pénétration IA (25).",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Vulnérabilité kernel exploitée via LLM, incident à haute gravité sécuritaire",
+          "couverture": 1,
+          "titre": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+          "date": "2026-12-10T14:28:05+00:00",
+          "resume": "CISA has added CVE-2026-52910, a race condition in the Linux kernel potentially leading to root code execution, to the KEV catalog.",
+          "titre_fr": "Faille du noyau Linux ciblée dans des attaques assistées par LLM, ajoutée au CISA KEV"
+        },
+        {
+          "note": 7,
+          "motif": "LLM dédié cybersécurité, amélioration notable des capacités d'exploitation",
+          "couverture": 1,
+          "titre": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
+          "source": "CyberSecurityNews",
+          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5",
+          "date": "2026-12-10T15:16:25+00:00",
+          "resume": "",
+          "titre_fr": "MopMonk AI dévoile un LLM cybersécurité, augmentant les capacités d’exploitation de DeepSeek de près de 60 %"
+        },
+        {
+          "note": 7,
+          "motif": "Playbook SRE pour pannes d'API LLM, très utile pour opérateurs",
+          "couverture": 2,
+          "titre": "LLM API Outages: An SRE Playbook for AI Provider Downtime",
+          "source": "DevOps.com",
+          "lien": "https://devops.com/llm-api-outages-an-sre-playbook-for-ai-provider-downtime",
+          "date": "2026-12-10T12:52:23+00:00",
+          "resume": "LLM API outages are becoming an increasingly significant production reliability challenge. This six-step SRE playbook explores how dependency mapping, completion-level SLOs, intelligent failover and resilient operational tooling can prevent model provider disruptions from becoming enterprise-wide ou",
+          "titre_fr": "Pannes d’API LLM : manuel SRE pour les interruptions de fournisseurs d’IA"
+        },
+        {
+          "note": 5,
+          "motif": "Cas d'usage entreprise privé, intéressant mais promotionnel",
+          "couverture": 1,
+          "titre": "Hyperlink InfoSystem: Building Secure Enterprise AI Solutions Using Private LLMs and RAG Technology",
+          "source": "TMCnet",
+          "lien": "https://finance.yahoo.com/technology/ai/articles/hyperlink-infosystem-building-secure-enterprise-133000436.html",
+          "date": "2026-12-10T15:25:34+00:00",
+          "resume": "The growing adoption of Generative AI is transforming how enterprises manage information, automate operations, and make business decisions. However, concerns surrounding sensitive business data, ...",
+          "titre_fr": "Hyperlink InfoSystem : créer des solutions IA d’entreprise sécurisées avec des LLM privés et la technologie RAG"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce produit IBM, orientation commerciale plus que nouveauté technique",
+          "couverture": 1,
+          "titre": "Unleash agentic AI from order to delivery, right inside your own environment, with IBM Sterling OMS Agentic Toolkit",
+          "source": "IBM",
+          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnFsV2l2ZkE3MG5QRjI5a0p5RXJ6X1BZeTBzOHBOMVVxLXRBVnpZb0J1S0pNanh6a3FsRUJRcy13UmtjVEQ0VXFMUTU5SUNNbF9FcjdvR2RBV2J2OGJINlBMSjBHRENpcUZsOHlSd3J1MlR2eUxFM1lqLUZQbDlidE04cFE5OHlqb0FEVFJhOGFURlhMZE5tcms0RUI2akhYREtmVmo4OUF1NGVCOGJTRVBtWkV3R2lQVk5SYVFVV3pHYTdwVjBRV0pqOUtpeHpSM3N4WHQySTN3NE80MEpVN2ZUUlRxdw?oc=5",
+          "date": "2026-12-10T15:04:30+00:00",
+          "resume": "",
+          "titre_fr": "Libérez l’IA agentique du mandat à la livraison, directement dans votre environnement, avec IBM Sterling OMS Agentic Toolkit"
+        },
+        {
+          "note": 5,
+          "motif": "Technique de basculement API, pertinent mais déjà couvert",
+          "couverture": 1,
+          "titre": "LLM API failover preserving JSON tool calls",
+          "source": "Startup Fortune",
+          "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS20yd0xUU2kwSWlYV1RNTUdCQjRTZ0lvajlya21KM0UtaDJ6ZlNEakphdWVTbkxJc1JfLTUwM1FnWTZzSGpkRF9ucUR0TXEtaUFtVGlzamJEVko1MHh2ZWlUT3Mzb0IyOXl3Y1FiU2FrTHkySXNfWm9WcTFYaFhKbQ?oc=5",
+          "date": "2026-12-10T11:51:21+00:00",
+          "resume": "",
+          "titre_fr": "Basculement d’API LLM préservant les appels d’outils JSON"
+        },
+        {
+          "note": 5,
+          "motif": "Extension de tests IA pentest, intéressant pour sécurité mais limité",
+          "couverture": 1,
+          "titre": "Pentestica Expands AI Penetration Testing to Seven Assessments, Including Agent and MCP Server Reviews",
+          "source": "Wisevoter",
+          "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN25WdHB2MlIxa1dTU2RHdXZDamdwZkRVNjJqR0hRdGduTTRlLW9ZbjRLZ2hGMHpSeEZKcHpwMXgyUjNGRE5FdTRlVWF6azJnNmZTTGRBSkZNZnJQa1gxVlZKazlneGl4b1FQMVVVQnRONDFGaUtGWGRtZEJpODZXcmNZQkpzRE00eUVLZ1NxNTJrNzZLTk9hOGV1cGs5N0Y1LUE?oc=5",
+          "date": "2026-12-10T09:28:00+00:00",
+          "resume": "",
+          "titre_fr": "Pentestica élargit les tests d’intrusion IA à sept évaluations, dont les revues d’agents et de serveurs MCP"
+        }
+      ]
+    },
+    {
+      "nom": "Agents IA, interfaces vocales et infrastructures",
+      "resume": "L'essor des agents IA se reflète dans un guide illustré (15), des outils d'agentique IBM (10) et des solutions vocales ultra‑rapides (17). L'accès à des ressources GPU via une plateforme astronomique (18) montre l'importance de l'infrastructure pour supporter ces modèles. Enfin, un article commercial souligne l'impact du domaine personnalisé sur la confiance en IA (14).",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Lien IA‑quantique, architecture novatrice, fort potentiel futur",
+          "couverture": 1,
+          "titre": "Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis",
+          "source": "Quantum Computing Report",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRzFvZFRhQmJkNExOd0JTMm9mMnpObzZkeUpPT3F6NHB6SFhhdVJaVHpfRHpVYVJKSlNGenZmN1A5cklrZ29kZ1NqVFN1cW14ZmtSMG03eXVyTEdfX3c1Y0VnVlpDSGZwTEdqNnV4ZWFrT3Z3LVpJU3RXdW96dFY2LUs2VGhoQlhyczNlZ3dhVjFJTnhOZnNVX1BMbWtWT201dndWemozRGdXMmF3bDFERGRVTDlxM29GY1c1Q2k5aUY0ZFNqdjA1bnJpMlFQWlVRMkhHUG4ySGg5R0dWMzljcmNPYTl5YWJ5M2ExNVRZc9IB9AFBVV95cUxQMm1ESmgxV054dUd0dXIzVkdKeXE0eWhCVW4wTkM1Rlgyd2lBQWl2eTlZN3daSmluRGFzdDdRMXlVbDY5UE5XVVZLMUJ1enNtcTB0RElreXROOVNLU2dqTk9XYno2UXVtb0liSmFaWjdwZ2M0SVR3WWpkRW5BcTE3V1hnRlc3eEtaMk1kaEduZTZPb1dIckZlRHFDMGhVN2tfbHkyWDFrNlFSTlBuMkd5Q0RnZV9HLWw2LTdYcTZEN1RTR3ZwWjNSeUMxRGl5d2hvR1MxZk5YREpRTHpwNkFyb1hqdzJJQ1Z4eDljQ3ZLRk1aZFhE?oc=5",
+          "date": "2026-12-09T20:30:01+00:00",
+          "resume": "",
+          "titre_fr": "Quantinuum décrit une architecture IA bidirectionnelle et quantique liant découverte d’algorithmes LLM et synthèse de circuits GenQAI"
+        },
+        {
+          "note": 5,
+          "motif": "Lancement Voice AI rapide, intérêt produit mais peu d'impact global",
+          "couverture": 1,
+          "titre": "Voice AI: Eleven Realtime v1 Max Starts in 0.57 Seconds",
+          "source": "Brief IA",
+          "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVnZfX0dJd3FBS2RpQWQyQkhwWkU0ZUVxX1Z3TGRkR3BMTXNod25Eb1FvZENjYTQxbk5HallYckdGdFFWV3dLQVBnSFhuMDlNS2gxcU1ncnZ0ZG0tWTdrNDBVcldhS3lhZll1b3hLRjNVdHR4ZFpHMFpIa1RNbGJXNjFnUW1XYlpOb0x5LXB2c2h6Q2VE?oc=5",
+          "date": "2026-12-10T13:17:28+00:00",
+          "resume": "",
+          "titre_fr": "IA vocale : Eleven Realtime v1 Max démarre en 0,57 seconde"
+        },
+        {
+          "note": 4,
+          "motif": "Guide illustré, contenu pédagogique sans nouveauté majeure",
+          "couverture": 1,
+          "titre": "Beyond the Book: An Illustrated Guide to AI Agents",
+          "source": "O'Reilly Media",
+          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG1JcEJUM3UycmdyaGxZMGVxXzFLcWV5V1pUdC04clFVaHhvWmxnTHF2UVNJeTNScHVUUmxuR1BrdEt0VWVIZFhXWVBxY0pLNmhxT3RTakY0bTZqU2ZIWk0zamxNRGtPRDVyRzQyeTJpUTJBTEMwckQyeS00M01kUmhzZ19yNkk?oc=5",
+          "date": "2026-12-10T14:01:53+00:00",
+          "resume": "",
+          "titre_fr": "Au‑delà du livre : guide illustré des agents IA"
+        },
+        {
+          "note": 4,
+          "motif": "Mise à disposition GPU AI pour astrophysique, niche spécialisée",
+          "couverture": 1,
+          "titre": "Astronomer Makes AI Provider and GPU Nodes Available on Astro Platform",
+          "source": "Wisevoter",
+          "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDNmaU14aE1lSzY5b3JEOUdtejdXd3lER1NOTDJjTWJaOWlSUHVLOHdzSDI3S0p1Q09Ba2ZNMmxUbjloN0lVYWdmWjNXdXZIcHVhZE04UmY3TGJIOHAxdXpMN3ZUN2w2dXNiR2MyOWtEdWhueGNyUm94N0o2eV95VjFOaw?oc=5",
+          "date": "2026-12-10T13:16:00+00:00",
+          "resume": "",
+          "titre_fr": "Astronomer rend le fournisseur d’IA et les nœuds GPU disponibles sur la plateforme Astro"
+        },
+        {
+          "note": 3,
+          "motif": "Opinion sur domaine custom, peu liée à IA, plus marketing",
+          "couverture": 1,
+          "titre": "Technology - Why a custom domain signals trust in the age of AI",
+          "source": "Business Reporter",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxONi1ONl90cXhkSVFtam5BRHlWRnBZVm5XdnIycFNEUm14Y0YxWW80cEZYaU9nczVEOEljVXAzOGdmakNsaUwtOTlJTWNvYzJ1NUVRTGRMSWljR0xGSTJ0SXhfcnNkNWRZYmptdTJiWUdpZEpWZ08yYzVOcW1nLTNRdjI4Q1RpZW40c0dZR1FfMzRMS3laTi1iaDFzZ1NuZw?oc=5",
+          "date": "2026-12-10T14:10:13+00:00",
+          "resume": "",
+          "titre_fr": "Technologie : pourquoi un domaine personnalisé inspire confiance à l’ère de l’IA"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 3,
+          "motif": "Anecdote locale sur LLM personnel, peu d'impact sectoriel",
+          "couverture": 1,
+          "titre": "I gave my local LLM one job, and no command runs on my PC until it signs off",
+          "source": "XDA",
+          "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbFNZeUtvWjMtX25iU21fUDRNM1RwcDhVY2lSQWowaFpUNVEyekZBZ3lnYXJQT2ItY0l1V1JkdGNlT0lWcHc0SVVkVmJwWnhib1E5SGtyblNMaGlSYUpIdVFOclJvTVU5bFlOREcwbzVBUkFNOEpYZ3VsRnZfdkNjRjBGNkxESmN0eXh1Q24zRmNqLXBhRUR2bVRCQndCN1Zic2dnZEpmM08zZFU?oc=5",
+          "date": "2026-12-10T17:00:23+00:00",
+          "resume": "",
+          "titre_fr": "J’ai confié une tâche à mon LLM local, et aucune commande ne s’exécute sur mon PC tant qu’il n’a pas validé"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Women students top WBNUJS undergraduate, postgraduate programmes",
+      "source": "EdexLive",
+      "lien": "https://www.msn.com/en-in/news/other/women-students-top-wbnujs-undergraduate-postgraduate-programmes/ar-AA2jh6vc",
+      "date": "2026-12-10T14:45:00+00:00",
+      "resume": "Kolkata, Dec 10 (PTI) Women students have bagged top positions in the undergraduate and postgraduate programmes of the West Bengal National University of Juridical Sciences (WBNUJS) this year, with ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Who is Navi Pillay? Indian-origin jurist who received 2026 Nobel Peace Prize",
+      "source": "WION",
+      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZDlieWZmeERZVHk5X0RJcUNZbm1Oc1FIQWtINkVVSUp2aUJ6Z3dnQzNDU0Fha2MtelMtUF9IU3h2RFFZT21qalViOU96V3FRZC12QlBvQTV2eGhEZ0tCYVI5TWRjYzlQOWo3b3ZrdUdHM0VVVmFUSkRaTFpob2s2TXF3cTNHSzlPakxCYkJodWUwdzBOaXZjcGZGbTFfTkZWc1hsNTR1V2hfUl9VSlhrRU1FRnE1WVp3Yk5DSEM2NXPSAcABQVVfeXFMTmQ5YnlmZnhEWVR5OV9ESXFDWW5tTnNRSEFrSDZFVUlKdmlCemd3Z0MzQ1NBYWtjLXpTLVBfSFN4dkRRWU9tampVYjlPeldxUWQtdkJQb0E1dnhoRGdLQmFSOU1kY2M5UDlqN292a3VHRzNFVVZhVEpEWkxaaG9rNk1xd3EzR0s5T2pMQmJCaHVlMHcwTml2Y3BmRm0xX05GVnNYbDU0dVdoX1JfVUpYa0VNRUZxNVlad2JOQ0hDNjVz?oc=5",
+      "date": "2026-12-10T14:42:24+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Penang pushes for wider fishing access beneath bridges after 40-angler cap",
+      "source": "Newswav",
+      "lien": "https://www.malaymail.com/news/malaysia/2026/12/10/penang-pushes-for-wider-fishing-access-beneath-bridges-after-40-angler-cap/246738",
+      "date": "2026-12-10T11:22:00+00:00",
+      "resume": "The Penang state government will continue negotiations to allow fishing activities to resume beneath the Penang Bridge and Sultan Abdul Halim ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Kacper Fraczek, Pan-European Seal Professional Traineeship Programme",
+      "source": "UCL | University College London",
+      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0pZa2Q4SndsNFdBcDc2ck1oMmhPb1V6MjN4dVMyd3NmRjNhVE10dnZvUzhzX2FqVFhoeUdBOUdwaXROUDRESFVkWnhIVGU3QjRKUzhDZUJnNWJuRFFqM2hxRWRfcDdaZGwtUmU0cGM3bEY5WGNvdUZQRGhDNkluNDRPdVVYY2RoM2NJcE5wNEc3Zk9xYUk0RFhn?oc=5",
+      "date": "2026-12-10T10:41:48+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Godfather of Process Mining Tells India to Stop Chasing the LLM Race",
+      "source": "Analytics India Magazine",
+      "lien": "https://analyticsindiamag.com/ai-features/godfather-of-process-mining-tells-india-to-stop-chasing-the-llm-race",
+      "date": "2026-12-10T10:41:13+00:00",
+      "resume": "Wil van der Aalst, Chief Scientist at Celonis, says enterprises are rushing towards autonomous AI without fixing their underlying processes.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "In numerical examples, busy-state failures drive queue growth most",
+      "source": "Bioengineer.org",
+      "lien": "https://bioengineer.org/in-numerical-examples-busy-state-failures-drive-queue-growth-most/",
+      "date": "2026-12-10T09:10:26+00:00",
+      "resume": "The paper, published in Computational Mathematics and Modeling, derives the full steady-state distribution of server state and queue length in closed form and shows that, in its numerical examples, ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The Luxury Lifestyle List: Kirsten Boisvert, the UK entrepreneur best known for creating the holiday app Elf Watch",
+      "source": "Luxury Lifestyle Magazine",
+      "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcjA4bXg3V0NieV8xUjdMMnhfeGRVTUR0M19xMG5jSEdsRUZ6cmcxRDV1TUhfSHF4dnFNTEYyM0VmTHF1N2hUUVVONHc2VENneUs2czM3RzVCc2pwN21saVROQ0RZbHdOcGtrOTBrSWNySmNOay1ZNjBBLUw2SjRxU25qczJYTk9lUk40dDE2UnBkcE40M2lFLXM0RlpDOVdWX2VrcVlVSGFSZTRBLW5vTnJzTWZWalVIOVBFaEp4YUNBMkVISlZVellsNUtEUUJsT1VRWWZqRHRuRkJ6cjhVbWZsMTVxUXlYdmt3am9ONVRJZkFfc0pObjZwSU83Uzg5M0YyWWtsdw?oc=5",
+      "date": "2026-12-10T08:50:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "SLS AIAT Admit Card 2027: Download Hall Ticket, Get Direct Link",
+      "source": "KollegeApply News",
+      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmFBeEQyR2I2YlZIYktVUHdUd3drMjBHOTdZcnFjbnl3aHdRT2xXUGRtdGt6T2NwX2xTaHhnc09rR3E3OEpvQldOTE9BdlNiTWkxekVMSmRUb0x1SWdxcXo3S0pQdkZnUVBDVFN5SDNuVmVSdWtzWDlqbUNFWXhYYVZrUUUycmhZbEUyaFVsWWI4TjMyUE9Cb3lmdHM?oc=5",
+      "date": "2026-12-10T08:19:08+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Motif Technologies Wins AX Frontier Award, Proving the Technical Prowess of Its Self-Developed Motif 3",
+      "source": "뉴스1",
+      "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnQS1SOXd1aEk2OU1Kc3R5V01wOGlVSjYwcXByX0ZPVUNtc2RqWWM4QnNNYnlQVFdhMmlZanhzSUpabHlkMURPX0RJNGNvN3phM2c1VHJ3?oc=5",
+      "date": "2026-12-10T07:25:24+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Jim Nielsen argues LLMs shift the developer question from 'can I build this' to 'who will I become'",
+      "source": "news.lavx.hu",
+      "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1Nsb01Ld1E0LTN6bTNad2NPcnVuUjNqMEJ6WXd5OTBveUlDekVNOWlJVXZEZTNEXzJzRHNsT2hrM0tTdjZYZUx5Q0xtLWN0bVlsWkt2LU91akt4MVh0T3QwajJSdnk4VXRndUVrZFBtdFphcFlqRHBjbGVkQ1ZUYjdzZXI0Rmo2VGZzV3dDS0o5V1ZrQUs2bDNPbkVuNFFYZDE5WmFTWWxzNGpaeXJzZkNOVm5tMDNOaHpiTUpac01vdw?oc=5",
+      "date": "2026-12-10T06:49:52+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Wang Xingxing: Embodied Intelligence's \"GPT Moment\" Nearing Critical Point, Space Computing Will Propel Human Civilization Into the Stars",
+      "source": "finance.biggo.com",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12am9xblVxaXBleS1nbDNjRExfa1Nadjl3cmRZMTl1b1ZSbWVWNk55QllBUnJLeUc4SXFJbHNQTi1fR3AyMmo1QWZBMHNodUdGaG5od3YybnBlX0dCRk00ckNPQ0ZoUjJmcTcxaExXZGxhMm9XcVE?oc=5",
+      "date": "2026-12-10T06:25:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The Best AI Builder and Developer Communities in 2026 (Ranked)",
+      "source": "SaasRise",
+      "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnpVaE0tZlo5ajE3dFBiQVFEa3gwRVhHNHNSUnhQYmp3YXFRTVdERy1nT0xOdllzZW41N0paRTE5QjlOWlIwa1lTTXFyaFdSVGJJSzlWQkZXMURUNnRJNjJSU0JKZWtwNDNfWFE2VVlKdHFkTzhPSU9UNW1VUlFSaGNR?oc=5",
+      "date": "2026-12-10T00:06:51+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "“Feels More Like a Personalized LLM Than a Simple Assistant” ... Trying Meta’s ‘Muse’",
+      "source": "매일경제",
+      "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xcmYzWnluWWRyRlpvWl9PbzdMeGR1V3lDWmM3bXdsbUxtdjNwMmJkM2RWXy1JMG52U2RBaXdDYURSMnF0NHlmcDlmUQ?oc=5",
+      "date": "2026-12-10T00:01:51+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Humans of HTX: Turning a failed start-up venture into a lesson in building better tech",
+      "source": "HTX | Home Team Science and Technology Agency",
+      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejJJeHNZcXJuc3pDdk1pY1NCZDhDY3phOHgxYmVWWjFEVXN3a24wcjBrMlItOVBYby03ak1tUDVtcW15RXpOT1YwdUtyeGtPYm9XSVl5SHhnT2dIbDREakJhVlBsaFY5MTl2QzMzUEZicl9WSVdnejZZN1ByMm1WRk1taUNjbHo5cmpjc2hyQ3BzeldRblBOaUgySjFqYkdnc1pMSjUwRmRqaGVyOXd0WUhlTUQ3YUoyeHlBLWpDRy1FSkkzTnppdEhkNDc3VVE?oc=5",
+      "date": "2026-12-09T23:30:05+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Face aux LLM, les distributeurs adoptent-ils l'IA ?",
+      "source": "JDN",
+      "lien": "https://www.journaldunet.com/retail/1560071-face-aux-llm-les-distributeurs-adoptent-l-ia/",
+      "date": "2026-12-09T15:47:35+01:00",
+      "resume": "Dans le précédent post nous avons vu pourquoi les géants de l'IA s'intéressent au commerce. L'incursion n'est pas restée invisible très longtemps pour les distributeurs.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Pandan Indah traffic junction set for January completion",
+      "source": "The Star",
+      "lien": "https://www.msn.com/en-my/news/national/pandan-indah-traffic-junction-set-for-january-completion/ar-AA2jerZZ",
+      "date": "2026-12-09T23:29:41+00:00",
+      "resume": "THE traffic dispersal project in Pandan Indah, Selangor, is expected to be completed by mid-January next year.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Penetration testing company Pentestica expands AI penetration testing to AI agents and MCP servers",
+      "source": "USA Today",
+      "lien": "https://www.usatoday.com/press-release/story/62173/penetration-testing-company-pentestica-expands-ai-penetration-testing-to-ai-agents-and-mcp-servers/",
+      "date": "2026-12-09T23:09:02+00:00",
+      "resume": "Penetration testing company Pentestica now runs seven AI security assessments, from LLM penetration testing to AI agent ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "A&B Polls: VC, LLM Again Lead Girls; Central Cass, Our Reedemer's On Top Of Boys Preseason Rankings",
+      "source": "News Dakota",
+      "lien": "https://www.newsdakota.com/2026/12/09/a-central-cass-our-reedemers-on-top-of-boys-preseason-rankings/",
+      "date": "2026-12-09T22:05:44+00:00",
+      "resume": "The latest Class A & B girls basketball polls see no change at the top, while the boys preseason rankings are revealed. All these polls were released Wednesday by the North Dakota Associated Press Sp ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Dennis Michael Kuba",
+      "source": "The Press Democrat",
+      "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdTh4TWg3dmJyMzVUTm81Tnh4NGV5eUhHVGxpaHZ3aUNzYlNHMUJyVEswaEZhakFySlBvWjRzbTFtZ0tDYW5LMDdYdHVEdHpzN1JRVGpyMjJLSVUzd2NJS2UwTmVZWjNhd1hYTDdDNnlydHFrOGt2aWluTzBQcmE5eA?oc=5",
+      "date": "2026-12-09T21:20:33+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "ICYMI: Faculty Publications, Media Mentions, and Faculty & Staff Activities",
+      "source": "University of Colorado Boulder",
+      "lien": "https://www.colorado.edu/law/2025/12/08/icymi-faculty-publications-media-mentions-and-faculty-staff-activities",
+      "date": "2026-12-09T20:57:19+00:00",
+      "resume": "Widely recognized for its intellectual diversity and originality, the faculty at Colorado Law encompasses an array of prominent legal scholars who are widely cited, both in academia and throughout the ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Board Meeting Minutes - December 2026",
+      "source": "GameDev.net",
+      "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMcHdiQlpMUThvTGtUZkJmOWY1dlM0ak03b0NCU3I2dm1yWndRZnBDYVdIUlNoZlp3VERHa041bXV2TnotRUd5VnJXNC1kZjh5V093VkdMUlN5UC1RUVlwYnVfSy1mS29JeFFBYjg2czgzUktB?oc=5",
+      "date": "2026-12-09T19:30:42+00:00",
+      "resume": "",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Nouveau chip Mythic, performance GPU‑level, forte portée hardware",
+      "couverture": 1,
+      "titre": "Mythic Chip Runs Qwen 2.5 LLMs With GPU-level Accuracy",
+      "source": "Quantum Zeitgeist",
+      "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fbWZRYjFwMlRfbjM0ZWpJcllzODBEUWt2aTUxdUNaNS0zUExCMUx3dVlJb3RISmdUWDNZTUlqT3lqWDM5NV9OQkV4MnNUb3l5T0RqNHQxVlFJUmVvMGFjRlZUMEh5d0Q2VWxyRw?oc=5",
+      "date": "2026-12-10T15:45:00+00:00",
+      "resume": "",
+      "titre_fr": "Le processeur Mythic exécute les LLM Qwen 2.5 avec une précision comparable à celle d’un GPU"
+    },
+    {
+      "note": 8,
+      "motif": "Vulnérabilité kernel exploitée via LLM, incident à haute gravité sécuritaire",
+      "couverture": 1,
+      "titre": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+      "date": "2026-12-10T14:28:05+00:00",
+      "resume": "CISA has added CVE-2026-52910, a race condition in the Linux kernel potentially leading to root code execution, to the KEV catalog.",
+      "titre_fr": "Faille du noyau Linux ciblée dans des attaques assistées par LLM, ajoutée au CISA KEV"
+    },
+    {
+      "note": 8,
+      "motif": "Lien IA‑quantique, architecture novatrice, fort potentiel futur",
+      "couverture": 1,
+      "titre": "Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis",
+      "source": "Quantum Computing Report",
+      "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRzFvZFRhQmJkNExOd0JTMm9mMnpObzZkeUpPT3F6NHB6SFhhdVJaVHpfRHpVYVJKSlNGenZmN1A5cklrZ29kZ1NqVFN1cW14ZmtSMG03eXVyTEdfX3c1Y0VnVlpDSGZwTEdqNnV4ZWFrT3Z3LVpJU3RXdW96dFY2LUs2VGhoQlhyczNlZ3dhVjFJTnhOZnNVX1BMbWtWT201dndWemozRGdXMmF3bDFERGRVTDlxM29GY1c1Q2k5aUY0ZFNqdjA1bnJpMlFQWlVRMkhHUG4ySGg5R0dWMzljcmNPYTl5YWJ5M2ExNVRZc9IB9AFBVV95cUxQMm1ESmgxV054dUd0dXIzVkdKeXE0eWhCVW4wTkM1Rlgyd2lBQWl2eTlZN3daSmluRGFzdDdRMXlVbDY5UE5XVVZLMUJ1enNtcTB0RElreXROOVNLU2dqTk9XYno2UXVtb0liSmFaWjdwZ2M0SVR3WWpkRW5BcTE3V1hnRlc3eEtaMk1kaEduZTZPb1dIckZlRHFDMGhVN2tfbHkyWDFrNlFSTlBuMkd5Q0RnZV9HLWw2LTdYcTZEN1RTR3ZwWjNSeUMxRGl5d2hvR1MxZk5YREpRTHpwNkFyb1hqdzJJQ1Z4eDljQ3ZLRk1aZFhE?oc=5",
+      "date": "2026-12-09T20:30:01+00:00",
+      "resume": "",
+      "titre_fr": "Quantinuum décrit une architecture IA bidirectionnelle et quantique liant découverte d’algorithmes LLM et synthèse de circuits GenQAI"
+    },
+    {
+      "note": 7,
+      "motif": "LLM dédié cybersécurité, amélioration notable des capacités d'exploitation",
+      "couverture": 1,
+      "titre": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60%",
+      "source": "CyberSecurityNews",
+      "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5",
+      "date": "2026-12-10T15:16:25+00:00",
+      "resume": "",
+      "titre_fr": "MopMonk AI dévoile un LLM cybersécurité, augmentant les capacités d’exploitation de DeepSeek de près de 60 %"
+    },
+    {
+      "note": 7,
+      "motif": "Système de raisonnement guidant LLM, avancée méthodologique notable",
+      "couverture": 1,
+      "titre": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "source": "Tech Xplore",
+      "lien": "https://techxplore.com/news/2026-12-llms-problem-strategy.html",
+      "date": "2026-12-10T14:00:04+00:00",
+      "resume": "A new system developed by researchers at MIT, Harvard and the MIT-IBM Computing Research Lab enables large language models (LLMs) to more effectively solve complicated, real-world problems by helping ...",
+      "titre_fr": "Un système de raisonnement guide les LLM pour choisir la meilleure stratégie de résolution de problème"
+    }
+  ],
+  "articles_notes": 24,
+  "liens_google": 18,
+  "videos": null,
+  "podcasts": null
+}

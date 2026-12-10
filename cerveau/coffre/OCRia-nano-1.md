@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t1.md"
 type: "code"
-community: "Claude Meetings"
+community: "JPMorgan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Claude_Meetings
+  - community/JPMorgan
 ---
 
 # OCRia-nano-1
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 3)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Meetings
+#graphify/code #graphify/EXTRACTED #community/JPMorgan

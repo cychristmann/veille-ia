@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Veille France 2026-12-07"
+community: "Perplexity"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-07
+  - community/Perplexity
 ---
 
 # Perplexity
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-07
+#graphify/concept #graphify/EXTRACTED #community/Perplexity

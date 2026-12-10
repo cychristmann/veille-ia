@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t2.md"
 type: "concept"
-community: "Veille France 2026-11-30 : Usages sociétaux et éthiques"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+  - community/JPMorgan
 ---
 
 # Kinexys
@@ -14,4 +14,4 @@ tags:
 - [[JPMorgan]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-18  Financement et marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-30__Usages_sociétaux_et_éthiques
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

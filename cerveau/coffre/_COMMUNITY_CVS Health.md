@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # CVS Health
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
-- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
+- [[MAGI-2]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - document - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[gBench]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

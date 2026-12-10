@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "Zeta Global"
+community: "MarkTechPost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zeta_Global
+  - community/MarkTechPost
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/Zeta_Global
+#graphify/concept #graphify/EXTRACTED #community/MarkTechPost

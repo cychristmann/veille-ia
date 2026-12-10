@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-08-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "Veille France 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Veille_France_2026-12-07
 ---
 
 # PostgreSQL
@@ -14,4 +14,4 @@ tags:
 - [[Azure HorizonDB]] - `references` [EXTRACTED]
 - [[HaishanDB]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-07

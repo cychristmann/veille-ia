@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t6.md"
 type: "concept"
-community: "ONU"
+community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ONU
+  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
 ---
 
 # Israel Aerospace Industries
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-24]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ONU
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités

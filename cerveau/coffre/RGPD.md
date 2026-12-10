@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "Edelbyte"
+community: "Agence du médicament"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/Agence_du_médicament
 ---
 
 # RGPD
 
-#graphify/concept #graphify/EXTRACTED #community/Edelbyte
+#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "AWS Budgets"
+community: "Bland"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AWS_Budgets
+  - community/Bland
 ---
 
 # KubeMQ
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Apache Kafka]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AWS_Budgets
+#graphify/code #graphify/EXTRACTED #community/Bland

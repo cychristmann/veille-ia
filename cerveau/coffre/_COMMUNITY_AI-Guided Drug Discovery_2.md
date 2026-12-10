@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI-Guided Drug Discovery]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Enamine]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[NamuICT]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

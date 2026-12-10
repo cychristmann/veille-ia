@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "NIO"
+community: "Arkestro AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NIO
+  - community/Arkestro_AI
 ---
 
 # Arkestro AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Phillips 66]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NIO
+#graphify/concept #graphify/EXTRACTED #community/Arkestro_AI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "China"
+community: "Donald Trump"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Donald_Trump
 ---
 
 # Donald Trump
@@ -17,4 +17,4 @@ tags:
 - [[USA]] - `references` [INFERRED]
 - [[Veille États-Unis 2026-11-19  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Donald_Trump

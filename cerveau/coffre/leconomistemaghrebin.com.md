@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "document"
-community: "MedGemma 2"
+community: "Veille France 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/Veille_France_2026-12-06
 ---
 
 # leconomistemaghrebin.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MedGemma_2
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06

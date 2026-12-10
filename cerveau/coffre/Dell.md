@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t5.md"
 type: "code"
-community: "Devin"
+community: "Dell"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Dell
 ---
 
 # Dell
@@ -24,4 +24,4 @@ tags:
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Devin
+#graphify/code #graphify/EXTRACTED #community/Dell

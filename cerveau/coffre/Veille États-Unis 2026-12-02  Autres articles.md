@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t4.md"
 type: "document"
-community: "Gemini"
+community: "Veille France 2026-12-06 : Sécurité et chiffrement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Veille_France_2026-12-06__Sécurité_et_chiffrement
 ---
 
 # Veille États-Unis 2026-12-02 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06__Sécurité_et_chiffrement

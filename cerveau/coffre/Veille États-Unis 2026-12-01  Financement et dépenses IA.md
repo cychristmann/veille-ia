@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t2.md"
 type: "document"
-community: "Veille France 2026-11-28 : Société et politique"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Société_et_politique
+  - community/Veille_France_2026-11-25
 ---
 
 # Veille États-Unis 2026-12-01 : Financement et dépenses IA
@@ -20,4 +20,4 @@ tags:
 - [[Nuvacore]] - `references` [EXTRACTED]
 - [[OOAK]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Société_et_politique
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25

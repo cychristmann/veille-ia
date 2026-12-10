@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0047.md"
-type: "document"
-community: "T-Head"
+source_file: "veilles/veille-ia-fr-2026-12-04-t4.md"
+type: "concept"
+community: "Alibaba"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/Alibaba
 ---
 
 # Science et vie
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-11-25  Santé, médecine et recherche]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/T-Head
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

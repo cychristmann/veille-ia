@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t4.md"
 type: "document"
-community: "Dossier : Preuve assistée par IA de l’hypothèse de Riemann"
+community: "Veille France 2026-12-02 : Régulation, éthique et sécurité de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+  - community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA
 ---
 
 # Veille France 2026-12-02 : Régulation, éthique et sécurité de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gouvernement Canadien]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA

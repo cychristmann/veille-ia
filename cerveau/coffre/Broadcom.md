@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t6.md"
 type: "concept"
-community: "SeedRealtime 1.0"
+community: "David Tepper"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/David_Tepper
 ---
 
 # Broadcom
@@ -17,4 +17,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/concept #graphify/EXTRACTED #community/David_Tepper

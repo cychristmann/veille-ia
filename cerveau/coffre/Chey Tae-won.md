@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t7.md"
 type: "concept"
-community: "Elon Musk"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Chey Tae-won
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SK Group]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

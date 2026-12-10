@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Kindo"
+community: "Retail VR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kindo
+  - community/Retail_VR
 ---
 
 # US Legislation on AI Insurance Refusals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Kindo
+#graphify/concept #graphify/EXTRACTED #community/Retail_VR

@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0001.md"
+source_file: "dossiers/2026-11-24-2.md"
 type: "concept"
 community: "ASML"
 tags:
@@ -11,9 +11,6 @@ tags:
 # AI Chips
 
 ## Connections
-- [[Alibaba]] - `references` [EXTRACTED]
 - [[EUV Lithography]] - `references` [EXTRACTED]
-- [[NVIDIA]] - `references` [EXTRACTED]
-- [[TSMC]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/ASML

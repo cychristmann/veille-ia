@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-27 : Marchés financiers et investissements IA"
+community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-27__Marchés_financiers_et_investissements_IA
+  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
 ---
 
 # Ethereum
@@ -14,4 +14,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 - [[Vitalik Buterin]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Marchés_financiers_et_investissements_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie

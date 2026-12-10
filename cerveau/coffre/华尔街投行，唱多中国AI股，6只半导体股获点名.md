@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-08-t3.md"
 type: "concept"
-community: "ASML"
+community: "Veille Chine 2026-12-08 : Financement, investissement et marché IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Veille_Chine_2026-12-08__Financement_investissement_et_marché_IA
 ---
 
 # 华尔街投行，唱多中国AI股，6只半导体股获点名
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08__Financement_investissement_et_marché_IA

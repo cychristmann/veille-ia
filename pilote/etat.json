@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-09 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-10 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -20,14 +20,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-09 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-10 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-09 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-10 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -36,10 +36,6 @@
    }
   },
   "fr": {
-   "01net": {
-    "depuis": "2026-12-03",
-    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
-   },
    "Mac4Ever": {
     "depuis": "2026-12-08",
     "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
@@ -527,6 +523,33 @@
    "motif": "liens directs sous 30 % depuis 3 nuits (22 %, 14 %, 26 %) : recherche ciblée",
    "raison": "Découvrir deux nouveaux médias chinois aidera à augmenter rapidement le taux de liens directs, qui est très bas.",
    "resultat": "aucun nouveau média intéressant trouvé"
+  },
+  {
+   "date": "2026-12-10",
+   "action": "reprendre",
+   "section": "fr",
+   "source": "01net",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 4 articles sur l'IA sur 30",
+   "raison": "Le média 01net répond de nouveau et propose des articles pertinents sur l'IA.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-10",
+   "action": "fermer_section",
+   "section": "sujet",
+   "source": "LLM",
+   "motif": "le sujet retombe : 4 articles en 2 jours, contre 12 au plus fort",
+   "raison": "Le sujet LLM retombe avec seulement 4 articles en 2 jours, il faut donc fermer la section.",
+   "resultat": "rubrique fermée (ses veilles restent dans l'historique)"
+  },
+  {
+   "date": "2026-12-10",
+   "action": "annuler_reglage",
+   "section": "us",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score 78.7/100 sur 5 nuits, contre 81.9 avant (-3.2 ; gain exigé : +2.0)",
+   "raison": "L'expérience sur les candidats aux États-Unis a dégradé le score global, la modification est donc annulée.",
+   "resultat": "retour au réglage d'avant"
   }
  ],
  "essais": {
@@ -601,7 +624,7 @@
   "us": {
    "part_google": 1.0,
    "heures_min": 24,
-   "marge": 1.8
+   "marge": 1.5
   },
   "fr": {
    "part_google": 1.0,
@@ -610,15 +633,6 @@
   }
  },
  "experiences": {
-  "us": {
-   "param": "marge",
-   "avant": 1.5,
-   "apres": 1.8,
-   "base": 81.9,
-   "seuil": 2.0,
-   "depuis": "2026-12-05",
-   "hypothese": "Augmenter les candidats soumis à l'IA (× 50) aux États‑Unis devrait fournir plus de sources directes et relever le taux de liens directs."
-  },
   "fr": {
    "param": "marge",
    "avant": 1.5,
@@ -746,6 +760,19 @@
    "fin": "2026-12-08",
    "score_apres": 70.2,
    "verdict": "annule"
+  },
+  {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 81.9,
+   "seuil": 2.0,
+   "depuis": "2026-12-05",
+   "hypothese": "Augmenter les candidats soumis à l'IA (× 50) aux États‑Unis devrait fournir plus de sources directes et relever le taux de liens directs.",
+   "section": "us",
+   "fin": "2026-12-10",
+   "score_apres": 78.7,
+   "verdict": "annule"
   }
  ],
  "sections_passees": [
@@ -761,19 +788,21 @@
    "raison": "Le sujet Jensen Huang est d'actualité (départ du dirigeant) et justifie une rubrique éphémère pour plusieurs jours.",
    "fin": "2026-11-26",
    "motif_fin": "le sujet retombe : 4 articles en 2 jours, contre 15 au plus fort"
+  },
+  {
+   "entite": "LLM",
+   "termes": [
+    "LLM"
+   ],
+   "depuis": "2026-12-08",
+   "pic": 12,
+   "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
+   "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle.",
+   "fin": "2026-12-10",
+   "motif_fin": "le sujet retombe : 4 articles en 2 jours, contre 12 au plus fort"
   }
  ],
  "decouvertes_ciblees": {
   "cn": "2026-12-09"
- },
- "section_ephemere": {
-  "entite": "LLM",
-  "termes": [
-   "LLM"
-  ],
-  "depuis": "2026-12-08",
-  "pic": 12,
-  "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
-  "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle."
  }
 }

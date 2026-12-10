@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Triche par IA en Corée du Sud, les examens sous haute tension
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude Duet]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
+- [[银河通用 (Galaxy General)]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

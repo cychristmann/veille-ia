@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-10",
+ "analyses": [
+  {
+   "signal": "montée",
+   "titre": "Forte hausse des actualisations et l'expansion des services IA de Google",
+   "constat": "Google fait l'objet d'une forte couverture médiatique avec six mentions récentes rapportées par les sources. Les actualités mettent en avant l'automatisation des compétences de Gemini dans Chrome (Crypto Briefing, Brief IA), le lancement de lunettes connectées aux États-Unis (Clubic), ainsi que des études sur les liens SEO dans les recherches juridiques (Startup Fortune).",
+   "pourquoi": "Ces annonces montrent l'intégration croissante des fonctionnalités d'intelligence artificielle de Google dans les outils du quotidien et le matériel. Elles soulignent également les impacts sur le référencement et la sécurité informatique, notamment avec les recherches sur les clés Bitcoin (Crypto Briefing).",
+   "a_surveiller": "Il faudra surveiller l'évolution des usages de ces nouvelles fonctionnalités et l'impact de l'IA sur le trafic des sites web.",
+   "entites": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "titre": "Google lets Gemini in Chrome apply saved skills automatically",
+     "lien": "https://cryptobriefing.com/gemini-chrome-automatic-skill-application/",
+     "source": "Crypto Briefing"
+    },
+    {
+     "titre": "4 in 5 Google AI Overview Links Fell Outside the Top 10 in a Study of Legal Searches",
+     "lien": "https://startupfortune.com/4-in-5-google-ai-overview-links-fell-outside-the-top-10-in-a-study-of-legal-searches/",
+     "source": "Startup Fortune"
+    },
+    {
+     "titre": "AMA gives members free access to Google’s AI training for healthcare professionals",
+     "lien": "https://superpowerdaily.com/posts/ama-gives-members-free-access-to-google-s-ai-training-for-healthcare-professionals",
+     "source": "Superpower Daily"
+    },
+    {
+     "titre": "Google Quantum AI paper estimates future quantum computer could recover Bitcoin keys in about 21 seconds",
+     "lien": "https://cryptobriefing.com/google-quantum-ai-bitcoin-key-recovery-21-seconds/",
+     "source": "Crypto Briefing"
+    },
+    {
+     "titre": "Google says AI search conversations grew longer as follow-up questions more than doubled",
+     "lien": "https://superpowerdaily.com/posts/google-says-ai-search-conversations-grew-longer-as-follow-up-questions-more-than-doubled",
+     "source": "Superpower Daily"
+    }
+   ]
+  },
+  {
+   "signal": "montée",
+   "titre": "Forte hausse des discussions autour de ChatGPT et de ses usages divers",
+   "constat": "Le 10 décembre 2026, ZDNET indique que les utilisateurs peuvent réserver des rendez-vous médicaux via ChatGPT, tandis que L'Humanité rapporte qu'une étude de Terra Nova prévoit que 25 % des électeurs utiliseront l'IA pour la présidentielle de 2027. Parallèlement, Next révèle le 10 décembre qu'une requête ChatGPT consomme en moyenne 2,9 Wh et 1 ml d'eau.",
+   "pourquoi": "Ces publications montrent à la fois l'élargissement des applications concrètes de ChatGPT au quotidien et les interrogations croissantes concernant son impact environnemental. Ces différents aspects renforcent la visibilité de l'outil dans l'actualité médiatique internationale.",
+   "a_surveiller": "Il conviendra de suivre l'évolution des nouvelles fonctionnalités de santé et de commerce ainsi que les réactions sur la consommation énergétique d'OpenAI.",
+   "entites": [
+    "ChatGPT"
+   ],
+   "sources": [
+    {
+     "titre": "ChatGPT users can book doctor appointments through the app now – how it works",
+     "lien": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+     "source": "ZDNET"
+    },
+    {
+     "titre": "Using ChatGPT and Other AI Chatbots for Health Information",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkNGRzVUclcxMmowakxVekF2Y2paWW5pcnExWkQ1QWhtLVVDN2RCTTJwUW80Ym04N0J3QjlfenRJQWtXSklHSmlWS2R0cHVlVGU1UGZDVlpvTUN3a0VnUzdhY3YwSFRsbzN3MFZoUEVyd0pYZ2ZucG5qd3RORk5SQmdRNVZndjJFTEVudEd4cjNMREU3dUpWeUphT2RFSTRqaGUzbkVPMC0?oc=5",
+     "source": "American Cancer Society"
+    },
+    {
+     "titre": "« ChatGPT ! Dis-moi pour qui je dois voter en 2027 ? » : comment les Français utilisent l’IA pour la présidentielle",
+     "lien": "https://www.humanite.fr/politique/election-presidentielle/chatgpt-dis-moi-pour-qui-je-dois-voter-en-2027-comment-les-francais-utilisent-lia-pour-la-presidentielle",
+     "source": "L'Humanité"
+    },
+    {
+     "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+     "lien": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+     "source": "Next"
+    },
+    {
+     "titre": "OpenAI Agentic Commerce Protocol : comment ChatGPT passe du conseil à l’achat",
+     "lien": "https://www.lebigdata.fr/openai-agentic-commerce-protocol",
+     "source": "Le Big Data"
+    }
+   ]
+  },
+  {
+   "signal": "nouveauté",
+   "titre": "Le TRACE Act : première législation américaine ciblant les IA chinoises",
+   "constat": "Le projet de loi bipartisan TRACE Act, présenté le 10 décembre 2026, impose aux plateformes open‑source d’enregistrer les utilisateurs de modèles d’IA d’origine chinoise (dossier/feuilleton, 2026-12-10). Cette mesure constitue la première apparition d’une législation américaine spécifiquement dédiée à la régulation de l’intelligence artificielle.",
+   "pourquoi": "Cette initiative marque un tournant dans la gouvernance technologique aux États‑Unis, en introduisant des obligations de traçabilité qui pourraient remodeler le marché de l’IA open‑source. Elle risque également d’accentuer les tensions géopolitiques entre les États‑Unis et la Chine, en ciblant explicitement les technologies chinoises.",
+   "a_surveiller": "L’évolution du texte législatif, les réactions des plateformes open‑source et les réponses diplomatiques de la Chine dans les prochaines semaines.",
+   "entites": [
+    "US Legislation on AI"
+   ],
+   "sources": [
+    {
+     "titre": "[2026-12-10 · dossier/feuilleton] Dossier : Le TRACE Act : Vers une gouvernance technologique renforcée et des tensions",
+     "lien": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Nscale suspend un projet de centre de données en Virginie-Occidentale",
+   "constat": "Le 10 décembre 2026, Startup Fortune a rapporté que Nscale a suspendu le projet de centre de données Monarch en Virginie-Occidentale. L'entreprise indique avoir besoin d'un financement relais soutenu par Nvidia avant de redémarrer ce campus Anthropic dans le comté de Mason.",
+   "pourquoi": "Cette suspension impacte directement le carnet de commandes de Caterpillar et retarde le développement de ce campus prévu pour le premier trimestre 2027.",
+   "a_surveiller": "Il faut surveiller l'obtention du financement relais par Nscale pour relancer le chantier au premier trimestre 2027.",
+   "entites": [
+    "Nscale",
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "titre": "Caterpillar stock falls after Nscale halts a West Virginia AI data center",
+     "lien": "https://startupfortune.com/caterpillar-stock-falls-after-nscale-halts-a-west-virginia-ai-data-center/",
+     "source": "Startup Fortune"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

@@ -30,8 +30,8 @@ tags:
 - [[Sandisk]] - `references` [EXTRACTED]
 - [[Schneider Electric]] - `references` [EXTRACTED]
 - [[Sud Ouest]] - `references` [EXTRACTED]
+- [[TIDAL]] - `references` [EXTRACTED]
 - [[TendanceHotellerie]] - `references` [EXTRACTED]
-- [[Tidal]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-27

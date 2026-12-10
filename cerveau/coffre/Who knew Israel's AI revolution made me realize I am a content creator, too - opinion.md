@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Veille France 2026-11-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_France_2026-11-11
 ---
 
 # Who knew? Israel's AI revolution made me realize I am a content creator, too - opinion
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-28]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-11

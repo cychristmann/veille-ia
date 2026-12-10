@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille Chine 2026-12-09
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-12-09]] - document - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[北京市促进人工智能+视听”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[新老侨商广西南宁共话AI时代跨境合作]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[第三届“京沪论坛”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[较真局 AI学习机批改出错算不算产品缺陷？]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[Ghostty]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Mitchell Hashimoto]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Rex]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Veille Outils & code 2026-12-05 (t3)]] - document - veilles/veille-ia-dev-2026-12-05-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,11 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-09
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-12-05 (t3)]] - degree 5, connects to 3 communities

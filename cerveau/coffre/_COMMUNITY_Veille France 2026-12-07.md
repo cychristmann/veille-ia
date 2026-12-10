@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Arduino]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Arista Networks]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Brian Armstrong]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Databricks]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Daybreak]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[GoDaddy]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
-- [[Perplexity]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - document - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - document - veilles/veille-ia-us-2026-11-22-t3.md
+- [[AWS Quick and Kiro]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Akamai Inference Distribution]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Azure HorizonDB]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Copilot usage metrics API]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Google Cloud deferred Gemini tier]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[HaishanDB]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Microsoft Foundry Local]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[PostgreSQL]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - document - veilles/veille-ia-dev-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_SeedRealtime 1.0]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_2]]
 
 ## Top bridge nodes
-- [[Perplexity]] - degree 6, connects to 4 communities
-- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - degree 4, connects to 1 community
-- [[Daybreak]] - degree 3, connects to 1 community
+- [[Copilot usage metrics API]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - degree 7, connects to 1 community
+- [[Azure HorizonDB]] - degree 3, connects to 1 community
+- [[HaishanDB]] - degree 2, connects to 1 community

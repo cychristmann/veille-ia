@@ -1,32 +1,23 @@
 ---
 type: community
-members: 19
+members: 10
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 19 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Agent Compute Engine]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-11-22-t1.md
-- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[AI Act]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
+- [[Article 27]] - concept - dossiers/2026-11-17-1.md
+- [[Code of Practice on Transparency of AI-Generated Content]] - document - dossiers/2026-12-01-1.md
+- [[Consultation publique]] - concept - dossiers/2026-11-17-1.md
+- [[Digital Omnibus on AI]] - document - dossiers/2026-12-01-1.md
+- [[Feuilleton Mise à jour de l'AI Act]] - document - feuilletons/f-0061.md
+- [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - document - feuilletons/f-0022.md
+- [[Journaldunet]] - concept - dossiers/2026-11-17-1.md
+- [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - document - dossiers/2026-12-01-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,19 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Copilot_3]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 3 edges to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 2 edges to [[_COMMUNITY_Technical Marking_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA MPS]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 7 communities
-- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - degree 3, connects to 2 communities
-- [[Agent Compute Engine]] - degree 3, connects to 1 community
-- [[DGX Spark]] - degree 2, connects to 1 community
+- [[AI Act]] - degree 19, connects to 8 communities

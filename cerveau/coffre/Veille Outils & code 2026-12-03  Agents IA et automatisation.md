@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t4.md"
 type: "document"
-community: "Black Falcon"
+community: "AWS AgentCore"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Black_Falcon
+  - community/AWS_AgentCore
 ---
 
 # Veille Outils & code 2026-12-03 : Agents IA et automatisation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AWS AgentCore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Black_Falcon
+#graphify/document #graphify/EXTRACTED #community/AWS_AgentCore

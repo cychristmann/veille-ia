@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "concept"
-community: "Souveraineté numérique et IA"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Souveraineté_numérique_et_IA
+  - community/DeepMind
 ---
 
 # Snowflake
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton Snowflake lance des agents IA autonomes pour les entreprises]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Souveraineté_numérique_et_IA
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

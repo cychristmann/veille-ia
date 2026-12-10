@@ -1,29 +1,24 @@
 ---
 type: community
-members: 16
+members: 11
 ---
 
 # Veille Chine 2026-11-17 : Marché, financement et régulation
 
-**Members:** 16 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Security and Ethics Concerns]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[CellGemma]] - code - veilles/veille-ia-dev-2026-12-09-t5.md
-- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[DeepMind]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Dossier L'auto-amélioration chez DeepMind]] - document - dossiers/2026-11-29-1.md
-- [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - document - feuilletons/f-0054.md
-- [[Gemini 4 Argon]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Neel Nanda]] - concept - dossiers/2026-11-29-1.md
-- [[Recursive Self-Improvement (RSI)]] - concept - dossiers/2026-11-29-1.md
-- [[Shane Legg]] - concept - dossiers/2026-11-29-1.md
-- [[USC]] - concept - veilles/veille-ia-us-2026-11-25-t3.md
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Veille États-Unis 2026-11-11]] - document - veilles/veille-ia-us-2026-11-11-t4.md
-- [[Veille États-Unis 2026-11-25 (T3)]] - document - veilles/veille-ia-us-2026-11-25-t3.md
-- [[Veille États-Unis 2026-12-06  Autres articles]] - document - veilles/veille-ia-us-2026-12-06-t5.md
+- [[AI Market Trends]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[Apollo Go (萝卜快跑)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Apple HomeView]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
+- [[Baidu]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[ChangXin Memory Technologies (长鑫科技)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[MEOMURU]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
+- [[Suno]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
+- [[University of Science and Technology of China (中国科大)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[Veille Chine 2026-11-15  Autres articles]] - document - veilles/veille-ia-cn-2026-11-15-t7.md
+- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - document - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[Xiaopeng G9]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,20 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Copilot_3]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Souveraineté numérique et IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Meta_1]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Robin Li]]
+- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[DeepMind]] - degree 20, connects to 9 communities
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community
-- [[Gemini 4 Argon]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-11]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - degree 7, connects to 3 communities
+- [[AI Market Trends]] - degree 6, connects to 3 communities
+- [[Baidu]] - degree 5, connects to 2 communities
+- [[Suno]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-15  Autres articles]] - degree 4, connects to 1 community

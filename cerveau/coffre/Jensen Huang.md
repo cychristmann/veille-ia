@@ -19,6 +19,7 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Senate Banking Committee]] - `references` [EXTRACTED]
 - [[US Congress]] - `conceptually_related_to` [EXTRACTED]
+- [[US Congress]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Marché financier et investissements IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]

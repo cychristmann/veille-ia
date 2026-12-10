@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t5.md"
 type: "concept"
-community: "36Kr"
+community: "CSIRT européens"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/36Kr
+  - community/CSIRT_européens
 ---
 
 # Nubia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-12  Produits grand public et IA générative]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/36Kr
+#graphify/concept #graphify/EXTRACTED #community/CSIRT_européens

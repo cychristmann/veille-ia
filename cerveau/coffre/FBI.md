@@ -11,11 +11,12 @@ tags:
 # FBI
 
 ## Connections
-- [[Agents IA offensifs]] - `conceptually_related_to` [INFERRED]
+- [[ARTEX]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Artex (IA Tool)]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptographic Vulnerabilities]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptographie post-quantique]] - `references` [EXTRACTED]
-- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - `references` [EXTRACTED]
+- [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 - [[National Crime Information Center]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]

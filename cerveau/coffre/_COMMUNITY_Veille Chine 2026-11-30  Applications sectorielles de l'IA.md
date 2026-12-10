@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Veille Chine 2026-11-30 : Applications sectorielles de l'IA
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
-- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[AI Omnibus]] - concept - dossiers/2026-12-02-2.md
+- [[Commission LIBE]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act (DSA)]] - concept - dossiers/2026-12-02-2.md
+- [[Directive européenne de 2024 sur les violences faites aux femmes]] - concept - dossiers/2026-12-02-2.md
+- [[Dossier Impact des nouvelles régulations européennes]] - document - dossiers/2026-12-08-3.md
+- [[EU AI Act]] - concept - dossiers/2026-12-08-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +22,14 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+
+## Top bridge nodes
+- [[Commission LIBE]] - degree 6, connects to 4 communities
+- [[EU AI Act]] - degree 2, connects to 1 community

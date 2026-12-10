@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+  - community/NSA_National_Security_Agency
 ---
 
 # Infrastructure et Technique IA
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

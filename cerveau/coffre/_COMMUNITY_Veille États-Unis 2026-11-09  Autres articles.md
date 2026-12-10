@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-09 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Brave]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[NEAR AI]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[Veille États-Unis 2026-11-09  Autres articles]] - document - veilles/veille-ia-us-2026-11-09-t6.md
+- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[Cardano founder Charles Hoskinson addresses AI cryptography rumors]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[‘Like Being Friends With Your Drug Dealer’ Inside AA for AI]] - document - veilles/veille-ia-us-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-09  Autres articles]] - degree 3, connects to 1 community
+- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - degree 2, connects to 1 community

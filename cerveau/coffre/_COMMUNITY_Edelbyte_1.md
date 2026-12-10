@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier  Normes IA mondiales]] - document - dossiers/2026-11-25-3.md
+- [[Dossier L'IA menace la cryptographie]] - document - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 

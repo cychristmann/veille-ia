@@ -1,23 +1,21 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Jensen Huang
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[AI 新业态纳税]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
 - [[Gaspard de Monclin]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
 - [[Giuliano da Empoli]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
 - [[Google Cloud]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
+- [[Greg Brockman]] - concept - veilles/veille-ia-us-2026-12-01-t1.md
 - [[Guillaume Coqueret]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
 - [[Industrial AI]] - concept - veilles/veille-ia-cn-2026-11-17-t1.md
 - [[Jensen Huang]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[US Congress]] - concept - feuilletons/f-0001.md
 - [[Veille Chine 2026-11-12  Marché financier et investissements IA]] - document - veilles/veille-ia-cn-2026-11-12-t7.md
 - [[Veille Chine 2026-11-17]] - document - veilles/veille-ia-cn-2026-11-17-t6.md
 - [[Veille Chine 2026-12-04]] - document - veilles/veille-ia-cn-2026-12-04-t6.md
@@ -26,6 +24,7 @@ members: 20
 - [[Veille France 2026-11-15  Recherche, outils et modèles IA]] - document - veilles/veille-ia-fr-2026-11-15-t4.md
 - [[Veille France 2026-12-01  Marchés financiers et bourses]] - document - veilles/veille-ia-fr-2026-12-01-t5.md
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t6.md
+- [[Veille États-Unis 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-01-t1.md
 - [[Vincent Courboulay]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
 - [[苹果手机 AI 功能]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
 
@@ -39,27 +38,30 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_NVIDIA]]
 - 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-15]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Discovery Loop]]
+- 2 edges to [[_COMMUNITY_Cursor]]
 - 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Dossier Scandale Nvidia]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_China_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-13]]
 - 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Usages sociétaux et éthiques]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
 - 1 edge to [[_COMMUNITY_SAP]]
 
 ## Top bridge nodes
-- [[Jensen Huang]] - degree 25, connects to 12 communities
+- [[Jensen Huang]] - degree 26, connects to 12 communities
 - [[Veille Chine 2026-11-17]] - degree 11, connects to 6 communities
 - [[Veille France 2026-11-15  Recherche, outils et modèles IA]] - degree 6, connects to 4 communities
+- [[Veille États-Unis 2026-12-01  Régulation et politique]] - degree 5, connects to 3 communities
 - [[Veille France 2026-12-01  Marchés financiers et bourses]] - degree 4, connects to 3 communities
-- [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - degree 3, connects to 2 communities

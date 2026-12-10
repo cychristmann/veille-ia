@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Devin
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Canto-2]] - concept - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
-- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - document - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AWS Transform]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
+- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Cognition]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Devin]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Feuilleton Cognition valorisée à 78 milliards $]] - document - feuilletons/f-0069.md
+- [[OpenComputer]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[SWE-2.1]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Show HN Interactive model benchmarks from routing real development work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_HM Treasury_1]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
 
 ## Top bridge nodes
-- [[Dell]] - degree 12, connects to 6 communities
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - degree 3, connects to 1 community
-- [[Nvidia HGX B300]] - degree 2, connects to 1 community
+- [[Devin]] - degree 7, connects to 3 communities
+- [[Cognition]] - degree 5, connects to 2 communities
+- [[Code-driven AI illustrations beat image models for editable design work]] - degree 3, connects to 1 community
+- [[OpenComputer]] - degree 2, connects to 1 community

@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AI Agents]] - code - feuilletons/f-0009.md
-- [[AI Safety and Regulation]] - concept - veilles/veille-ia-us-2026-12-07-t5.md
-- [[Agent Substrate]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Formal Verification]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Kia]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
-- [[Milliman]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
-- [[TensorLean]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Veille Outils & code 2026-11-22 (t5)]] - document - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
-- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
-- [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - document - veilles/veille-ia-us-2026-12-07-t4.md
-- [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - document - veilles/veille-ia-us-2026-12-07-t5.md
-- [[gVisor]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[AWS Emulator]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Agent Toolkit for AWS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Agorapulse]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[Archie]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[ClawDOS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Eclipse]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Gemini Computer Use]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Mastra]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Nemotron-Labs-Sigma]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Veille Outils & code 2026-11-15 (T4)]] - document - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +34,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Apple AI Agent]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
+- 3 edges to [[_COMMUNITY_Adobe MAX 2026]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Devin]]
+- 1 edge to [[_COMMUNITY_Perplexity]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
+- 1 edge to [[_COMMUNITY_AWS Quick]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
 
 ## Top bridge nodes
-- [[AI Agents]] - degree 11, connects to 4 communities
-- [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - degree 4, connects to 2 communities
-- [[Agent Substrate]] - degree 3, connects to 1 community
-- [[gVisor]] - degree 3, connects to 1 community
-- [[TensorLean]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 9 communities
+- [[AWS Emulator]] - degree 8, connects to 4 communities
+- [[Archie]] - degree 3, connects to 1 community
+- [[Amazon SageMaker Canvas]] - degree 3, connects to 1 community
+- [[Meta TLX]] - degree 2, connects to 1 community

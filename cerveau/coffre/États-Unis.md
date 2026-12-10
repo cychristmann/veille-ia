@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA"
+community: "États-Unis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+  - community/États-Unis
 ---
 
 # États-Unis
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Président Trump]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/États-Unis

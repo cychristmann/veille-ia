@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "S&P 500"
+community: "Ramp"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SP_500
+  - community/Ramp
 ---
 
 # Hai
 
-#graphify/concept #graphify/EXTRACTED #community/SP_500
+#graphify/concept #graphify/EXTRACTED #community/Ramp

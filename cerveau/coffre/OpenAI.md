@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # OpenAI
@@ -116,7 +116,7 @@ tags:
 - [[Tribunal fédéral de San Jose]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[US Criminal Investigation]] - `references` [EXTRACTED]
-- [[Union européenne]] - `references` [EXTRACTED]
+- [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
@@ -149,6 +149,8 @@ tags:
 - [[Veille France 2026-12-06  Sécurité et chiffrement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-08  Industrie & Infrastructure]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-10]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-10  IA et économiefinance]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -174,9 +176,10 @@ tags:
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[dots]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

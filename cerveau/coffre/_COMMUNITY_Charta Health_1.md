@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-09  Sécurité et conformité des agents IA]] - document - veilles/veille-ia-dev-2026-12-09-t4.md
+- [[Top AI Tools to Learn in 2027, Ranked by Return on Your Time]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
 
 ## Live Query (requires Dataview plugin)
 

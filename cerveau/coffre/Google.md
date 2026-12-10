@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
+source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
 community: "Google"
 tags:
@@ -17,14 +17,15 @@ tags:
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
 - [[Agent Compute Engine]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
+- [[American Medical Association (AMA)]] - `references` [EXTRACTED]
 - [[Chaîne TV générée par IA]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
+- [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
-- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - `references` [EXTRACTED]
 - [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
@@ -60,6 +61,8 @@ tags:
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28  Santé et médecine]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-10]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Économie, Marchés et Investissements]] - `references` [EXTRACTED]

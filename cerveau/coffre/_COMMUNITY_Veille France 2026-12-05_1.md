@@ -1,30 +1,33 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Veille France 2026-12-05
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[CSIRT Europe]] - concept - feuilletons/f-0032.md
+- [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[Claude Apps]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Claude Ship]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[GPTZero]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[GitHub]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Microsoft Agent Framework]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[PR Steward]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[PyPI]] - concept - feuilletons/f-0032.md
+- [[RTX 3050]] - concept - veilles/veille-ia-cn-2026-12-03-t1.md
+- [[San José State University]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[SkatterBencher]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Veille France 2026-12-05]] - document - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - document - veilles/veille-ia-dev-2026-11-18-t3.md
+- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[daa International]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +35,29 @@ members: 17
 TABLE source_file, type FROM #community/Veille_France_2026-12-05
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Microsoft]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-05]] - degree 19, connects to 8 communities
+- [[Claude Ship]] - degree 12, connects to 5 communities
+- [[Microsoft Agent Framework]] - degree 8, connects to 4 communities
+- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - degree 4, connects to 3 communities
+- [[GitHub]] - degree 5, connects to 2 communities

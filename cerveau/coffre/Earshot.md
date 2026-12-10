@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Dossier: L'IA menace la cryptographie"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # Earshot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cohere Transcript 2 Nano]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

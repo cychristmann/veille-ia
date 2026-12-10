@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "AWS credsd daemon"
+community: "AI Ethics, Security and Regulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_credsd_daemon
+  - community/AI_Ethics_Security_and_Regulation
 ---
 
 # Taiwan Fore Electronics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASE Technology]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon
+#graphify/concept #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation

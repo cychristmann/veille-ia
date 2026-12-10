@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-08-t3.md"
 type: "document"
-community: "ASML"
+community: "Veille Chine 2026-12-08 : Financement, investissement et marché IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Veille_Chine_2026-12-08__Financement_investissement_et_marché_IA
 ---
 
 # Veille Chine 2026-12-08 : Financement, investissement et marché IA
@@ -20,4 +20,4 @@ tags:
 - [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - `references` [EXTRACTED]
 - [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ASML
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08__Financement_investissement_et_marché_IA

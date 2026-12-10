@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t2.md"
 type: "concept"
-community: "Agents IA"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agents_IA
+  - community/Veille_France_2026-11-10
 ---
 
 # Agents IA
@@ -19,4 +19,4 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agents_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
+community: "Hugging Face Transformers"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+  - community/Hugging_Face_Transformers
 ---
 
 # Veille Chine 2026-12-04 : Finance, crypto et marché
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+#graphify/document #graphify/EXTRACTED #community/Hugging_Face_Transformers

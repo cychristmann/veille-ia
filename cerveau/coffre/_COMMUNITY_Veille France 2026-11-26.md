@@ -1,13 +1,15 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
 - [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
 - [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
 - [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
@@ -20,6 +22,7 @@ members: 13
 - [[Samsara]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
 - [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
 - [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
 - [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -30,13 +33,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26]] - degree 13, connects to 7 communities
+- [[Veille France 2026-11-26]] - degree 13, connects to 6 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community

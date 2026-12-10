@@ -1,24 +1,25 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t5.md"
 type: "concept"
-community: "Riemann Hypothesis"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # ARTEX
 
 ## Connections
 - [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
-- [[Agents IA offensifs]] - `conceptually_related_to` [INFERRED]
 - [[Autumn-27]] - `references` [EXTRACTED]
 - [[CIA]] - `references` [AMBIGUOUS]
 - [[Commission européenne]] - `references` [EXTRACTED]
 - [[Crystal Typhoon]] - `references` [EXTRACTED]
+- [[Cyberattaques assistées par IA]] - `conceptually_related_to` [EXTRACTED]
 - [[DeepSeek Flash]] - `references` [EXTRACTED]
-- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - `references` [EXTRACTED]
+- [[FBI]] - `references` [EXTRACTED]
+- [[FBI]] - `references` [EXTRACTED]
 - [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - `references` [EXTRACTED]
 - [[IA agentique]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Agent Framework]] - `conceptually_related_to` [EXTRACTED]
@@ -37,4 +38,4 @@ tags:
 - [[Veille Outils & code 2026-11-15 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4

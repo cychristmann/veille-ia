@@ -44,6 +44,7 @@ tags:
 - [[ML-KEM-1024]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]

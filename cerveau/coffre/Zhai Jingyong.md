@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t3.md"
 type: "concept"
-community: "Corée du Sud : démission du ministre de l'Education après un scandale de triche à l'IA"
+community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA
+  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
 ---
 
 # Zhai Jingyong
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Rongshu Investment]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail

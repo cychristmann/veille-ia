@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t3.md"
 type: "document"
-community: "HM Treasury"
+community: "Veille Chine 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HM_Treasury
+  - community/Veille_Chine_2026-12-09
 ---
 
 # Veille Outils & code 2026-12-05 (t3)
@@ -17,4 +17,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Rex]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HM_Treasury
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-09

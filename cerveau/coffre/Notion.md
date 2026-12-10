@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-10-t4.md"
+source_file: "veilles/veille-ia-fr-2026-11-12-t4.md"
 type: "concept"
-community: "Veille France 2026-12-09"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-09
+  - community/FBI
 ---
 
 # Notion
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/FBI

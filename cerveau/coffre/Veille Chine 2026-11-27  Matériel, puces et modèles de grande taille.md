@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t6.md"
 type: "document"
-community: "PRISM Benchmark"
+community: "Joyoung"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PRISM_Benchmark
+  - community/Joyoung
 ---
 
 # Veille Chine 2026-11-27 : Matériel, puces et modèles de grande taille
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Joyoung]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PRISM_Benchmark
+#graphify/document #graphify/EXTRACTED #community/Joyoung

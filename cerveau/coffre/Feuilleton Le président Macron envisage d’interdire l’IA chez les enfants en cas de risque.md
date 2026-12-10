@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0006.md"
 type: "document"
-community: "Edelbyte"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque
 
-#graphify/document #graphify/EXTRACTED #community/Edelbyte
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

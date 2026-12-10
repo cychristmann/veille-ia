@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "LlamaFactory"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LlamaFactory
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # LlamaFactory
 
-#graphify/code #graphify/EXTRACTED #community/LlamaFactory
+#graphify/code #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

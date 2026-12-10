@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Context Studio"
+community: "Deploying AI into Workplaces: What Leaders Need to Know"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Context_Studio
+  - community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
 ---
 
 # Dr. K. Ian White
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[UT Health San Antonio]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Context_Studio
+#graphify/concept #graphify/EXTRACTED #community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know

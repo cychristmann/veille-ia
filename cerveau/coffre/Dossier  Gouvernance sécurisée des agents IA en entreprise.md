@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-2.md"
 type: "document"
-community: "Adobe MAX 2026"
+community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
 ---
 
 # Dossier : Gouvernance sécurisée des agents IA en entreprise
@@ -18,4 +18,4 @@ tags:
 - [[Journal du Net]] - `cites` [EXTRACTED]
 - [[Okta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/document #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise

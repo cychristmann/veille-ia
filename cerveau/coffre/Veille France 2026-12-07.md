@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
 type: "document"
-community: "Copilot"
+community: "Veille France 2026-12-07"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_France_2026-12-07
 ---
 
 # Veille France 2026-12-07
@@ -22,4 +22,4 @@ tags:
 - [[Taylor Finley]] - `references` [EXTRACTED]
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-07
