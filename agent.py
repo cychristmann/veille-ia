@@ -147,6 +147,21 @@ FLUX_DEV = {
     "Blog du Modérateur": "https://www.blogdumoderateur.com/feed/",
 }
 
+# Section « Sécurité IA » (10 articles) : médias de cybersécurité, filtrés sur l'IA.
+FLUX_SEC = {
+    "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
+    "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
+    "SecurityWeek": "https://www.securityweek.com/feed/",
+    "Dark Reading": "https://www.darkreading.com/rss.xml",
+    "The Register (sécurité)": "https://www.theregister.com/security/headlines.atom",
+    "Help Net Security": "https://www.helpnetsecurity.com/feed/",
+    "CSO Online": "https://www.csoonline.com/feed/",
+    "Schneier on Security": "https://www.schneier.com/feed/atom/",
+    "Embrace The Red": "https://embracethered.com/blog/index.xml",  # blog consacré aux attaques contre l'IA
+    "ZATAZ": "https://www.zataz.com/feed/",
+    "UnderNews": "https://www.undernews.fr/feed",
+}
+
 REGIONS = {
     "fr": Region(
         code="fr",
@@ -231,6 +246,39 @@ REGIONS = {
             "guide pratique) ; note bas l'actualité financière, les levées de fonds et les "
             "opinions.\n\n"),
     ),
+    "sec": Region(
+        code="sec",
+        nom="sécurité IA",
+        langue="anglophones et francophones (médias de cybersécurité)",
+        requete_google=('"AI security" OR "prompt injection" OR "LLM security" OR "AI vulnerability" OR '
+                        '"AI jailbreak" OR "AI-powered attack" OR "AI malware" OR "deepfake scam" OR '
+                        '"agent security" OR "sécurité de l\'IA"'),
+        parametres_google="hl=en-US&gl=US&ceid=US:en",
+        flux_medias=FLUX_SEC,
+        # Les médias de cybersécurité parlent de tout : on ne garde que ce qui touche à l'IA.
+        mots_ia=re.compile(
+            r"\bAI\b|\bIA\b|\b(?i:LLMs?|AI agents?|agents? IA|agentic|agentique|ChatGPT|OpenAI|"
+            r"Anthropic|Claude|Gemini|Copilot|deepfakes?|prompt injection|injection de prompt|"
+            r"jailbreak\w*|machine learning|intelligence artificielle|GPT-?\d*|DeepSeek|MCP|"
+            r"model context protocol|hallucinat\w*)\b"
+        ),
+        toujours_ia=frozenset({"Embrace The Red"}),
+        hors_sujet=("qui ne portent pas sur la sécurité de l'IA ou l'IA dans la cybersécurité. "
+                    "Sont dans le sujet : les attaques contre des modèles, agents ou outils d'IA "
+                    "(injection de prompt, jailbreak, empoisonnement, vol de données), leurs "
+                    "failles et correctifs, l'usage de l'IA par des attaquants (deepfakes, "
+                    "hameçonnage, logiciels malveillants), les défenses à base d'IA, la "
+                    "régulation de la sécurité de l'IA. Sont hors sujet : les failles et "
+                    "attaques sans lien avec l'IA, et l'actualité de l'IA sans enjeu de sécurité"),
+        part_google=0.35,
+        marche_bing="en-US",
+        heures_min=48,
+        orientation=(
+            "Cette petite rubrique (10 articles) suit la sécurité de l'IA. Valorise les faits "
+            "concrets : nouvelle attaque ou faille visant un modèle, un agent ou un outil d'IA, "
+            "usage malveillant de l'IA observé, correctif, recherche, alerte officielle ; note "
+            "bas les tribunes générales, les sondages et les contenus promotionnels.\n\n"),
+    ),
 }
 
 
@@ -284,7 +332,9 @@ def sources_en_pause(code_region: str) -> set[str]:
 # retombe. Tant qu'elle est ouverte, elle figure dans REGIONS : la veille de nuit, l'app et
 # les autres agents la traitent comme une section ordinaire (plus courte).
 CODE_EPHEMERE = "sujet"
-REGIONS_PERMANENTES = ("fr", "us", "cn", "dev")  # les sections hors rubrique éphémère
+REGIONS_PERMANENTES = ("fr", "us", "cn", "dev", "sec")  # les sections hors rubrique éphémère
+# Nombre d'articles des sections plus courtes que les 50 habituels.
+NOMBRES_SECTION = {"sec": 10}
 NOMBRE_EPHEMERE = 25  # articles de la section éphémère (moitié d'une section ordinaire)
 
 
@@ -605,7 +655,7 @@ def _modele(schema: type[BaseModel], max_tokens: int = 4000):
 
 
 class EtatVeille(TypedDict, total=False):
-    region: str  # "fr", "us", "cn" ou "dev" (section outils & code)
+    region: str  # "fr", "us", "cn", "dev" (outils & code), "sec" (sécurité IA) ou "sujet"
     nombre: int  # nombre d'articles voulus
     heures: int  # fenêtre de publication
     candidats: list[Article]
@@ -1250,7 +1300,7 @@ def build_graph():
 def lancer_veilles(regions: list[str], nombre: int = 50, heures: int = 24) -> list[EtatVeille]:
     """Lance la veille de chaque région, l'une après l'autre."""
     graphe = build_graph()
-    return [graphe.invoke({"region": r, "nombre": NOMBRE_EPHEMERE if r == CODE_EPHEMERE else nombre,
+    return [graphe.invoke({"region": r, "nombre": NOMBRE_EPHEMERE if r == CODE_EPHEMERE else NOMBRES_SECTION.get(r, nombre),
                            "heures": heures}) for r in regions]
 
 

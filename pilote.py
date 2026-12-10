@@ -100,7 +100,7 @@ VALEURS = {
 }
 NOMS_REGLAGES = {"heures_min": "fenêtre de collecte (heures)", "part_google": "part de Google Actualités",
                  "marge": "candidats soumis à l'IA (× 50)", "garantie": "places réservées aux médias suivis"}
-SECTIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code"}
+SECTIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code", "sec": "Sécurité IA"}
 CODE_EPHEMERE = "sujet"  # même code que agent.CODE_EPHEMERE (pilote.py n'importe pas agent au chargement)
 
 

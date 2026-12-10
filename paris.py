@@ -38,7 +38,7 @@ GRAPHE = RACINE / "cerveau" / "graphify-out" / "graph.json"
 FICHIER = RACINE / "pilote" / "paris.json"
 NOTE = RACINE / "cerveau" / "coffre" / "Pilote" / "Paris du pilote.md"
 
-SECTIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code"}
+SECTIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code", "sec": "Sécurité IA"}
 NOUVEAUX_PARIS = 3
 MAX_EN_COURS = 12
 HORIZONS = range(1, 6)  # jours

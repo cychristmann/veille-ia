@@ -1003,7 +1003,7 @@
   <aside class="barre" id="barre" aria-label="Historique des veilles">
     <div class="marque">
       <div class="logo"><svg class="icone" data-icone="etincelles"></svg></div>
-      <div><strong>Veille IA</strong><span>France, États-Unis, Chine, outils &amp; code · chaque jour</span></div>
+      <div><strong>Veille IA</strong><span>France, États-Unis, Chine, outils &amp; code, sécurité · chaque jour</span></div>
     </div>
 
     <button class="bouton-principal" id="lancer" type="button">
@@ -1690,6 +1690,7 @@ function heureArticle(iso, jourVeille) {
 const REGIONS = {
   // Outils & code en premier : c'est la section prioritaire du lecteur (PRODUCT.md).
   dev: { code: "DEV", nom: "Outils & code", sous: "Outils IA, agents, code", teinte: 190, adjectif: "outils & code", medias: "blogs d'outils et médias tech" },
+  sec: { code: "SEC", nom: "Sécurité IA", sous: "Attaques, failles et défenses", teinte: 250, adjectif: "sécurité IA", medias: "médias de cybersécurité" },
   fr: { code: "FR", nom: "France", sous: "Presse francophone", teinte: 224, adjectif: "francophone", medias: "médias francophones" },
   us: { code: "US", nom: "États-Unis", sous: "Presse américaine", teinte: 202, adjectif: "américaine", medias: "médias américains" },
   cn: { code: "CN", nom: "Chine", sous: "Presse chinoise", teinte: 213, adjectif: "chinoise", medias: "médias chinois" },
@@ -1699,7 +1700,7 @@ const REGIONS = {
 };
 
 // Les quatre sections permanentes (sans la rubrique éphémère), pour les stats et les sources.
-const CODES_FIXES = ["dev", "fr", "us", "cn"];
+const CODES_FIXES = ["dev", "fr", "us", "cn", "sec"];
 
 // ===== État =====
 let jours = [];          // liste des jours : [{date, regions: {fr: {...}, us: {...}}}]
@@ -3093,7 +3094,7 @@ async function chargerSante(date) {
 
 // ===== Pilote automatique (pilote.py) =====
 let piloteCache = null;
-const NOMS_SECTIONS = { fr: "France", us: "États-Unis", cn: "Chine", dev: "Outils & code" };
+const NOMS_SECTIONS = { fr: "France", us: "États-Unis", cn: "Chine", dev: "Outils & code", sec: "Sécurité IA" };
 async function chargerPilote(date) {
   const bloc = $("pilote");
   bloc.hidden = true;
@@ -3137,6 +3138,7 @@ var galaxie = (() => {  // var : montrerVue peut l'appeler avant cette ligne
     us: { nom: "États-Unis", couleur: "#3fc8e4" },
     cn: { nom: "Chine", couleur: "#f2687f" },
     dev: { nom: "Outils & code", couleur: "#5ad69e" },
+    sec: { nom: "Sécurité IA", couleur: "#b48cff" },
   };
   // L'infobulle de la bibliothèque 3D est écrite en HTML (innerHTML) : un nom d'entité,
   // tiré des articles par l'IA, est échappé avant d'y entrer (jamais de HTML venu des flux).

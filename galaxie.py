@@ -19,7 +19,7 @@ from pathlib import Path
 import paris
 
 VEILLES = Path(__file__).parent / "veilles"
-SECTIONS = ("fr", "us", "cn", "dev")
+SECTIONS = ("fr", "us", "cn", "dev", "sec")
 MAX_ENTITES = 300
 MAX_LIENS = 900
 MIN_LIEN = 2  # articles en commun pour tracer un lien

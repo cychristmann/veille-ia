@@ -53,6 +53,7 @@ REQUETES_EN_PLUS = {
     "us": ["ChatGPT OR OpenAI OR Anthropic", '"generative AI" OR "AI agents"'],
     "cn": ["DeepSeek OR 通义 OR 豆包 OR Kimi", "智能体 OR 生成式AI"],
     "dev": ["\"AI coding\" OR \"coding agent\"", "\"AI tools\" OR \"AI agent framework\""],
+    "sec": ['"AI security" OR "LLM security"', '"prompt injection" OR "AI jailbreak" OR "deepfake scam"'],
 }
 
 VERROU_FICHIER = threading.Lock()  # l'interface peut écrire depuis plusieurs requêtes
@@ -211,6 +212,7 @@ REQUETES_CIBLEES = {
     "us": ['"artificial intelligence" startup OR funding', '"AI chips" OR "data center" OR Nvidia'],
     "cn": ["人工智能 大模型", "AI 芯片 OR 算力 OR 英伟达", "百度 OR 阿里 OR 腾讯 OR 字节 人工智能"],
     "dev": ['"open source" LLM OR "local LLM"', '"developer tools" AI OR "AI SDK"'],
+    "sec": ['"AI agents" vulnerability OR exploit', '"cybersécurité" IA OR "sécurité de l\'IA"'],
 }
 MAX_CANDIDATS_CIBLES = 20
 

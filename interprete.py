@@ -45,7 +45,7 @@ MAX_SIGNAUX = 4      # analyses par jour
 PAR_TYPE = 3         # candidats retenus par type de signal
 MEMOIRE_JOURS = 3    # une entité analysée ces 3 derniers jours n'est pas reprise
                      # (sauf lien nouveau avec une autre entité : c'est un fait nouveau)
-NOMS_REGIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code"}
+NOMS_REGIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code", "sec": "Sécurité IA"}
 REGIONS_GEO = ("fr", "us", "cn")  # écarts entre régions : la section outils n'en est pas une
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]

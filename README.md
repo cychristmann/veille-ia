@@ -16,6 +16,7 @@ d'accueil du téléphone (PWA) et se lit hors connexion.
 | Rubrique | Contenu |
 |---|---|
 | **4 sections** | France, États-Unis, Chine, Outils & code : environ 50 articles chacune, notés de 1 à 10, regroupés par thème. Les titres étrangers sont traduits. |
+| **Sécurité IA** | Une petite section de 10 articles : attaques et failles visant l'IA, usages malveillants de l'IA, défenses (médias de cybersécurité anglophones et francophones). |
 | **Rubrique éphémère ⚡** | Ouverte seule par le pilote quand un sujet explose (ex. Jensen Huang, 24/11), puis fermée quand il retombe. |
 | **Briefing audio** | La veille du jour racontée en 2 à 3 minutes. Le dimanche, l'édition de la semaine. |
 | **À lire en priorité** | Les articles les mieux notés. |

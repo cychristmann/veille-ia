@@ -18,7 +18,7 @@ from pathlib import Path
 RACINE = Path(__file__).parent
 VEILLES = RACINE / "veilles"
 CERVEAU = RACINE / "cerveau"
-SECTIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code"}
+SECTIONS = {"fr": "France", "us": "États-Unis", "cn": "Chine", "dev": "Outils & code", "sec": "Sécurité IA"}
 ORDRE = {"ok": 0, "attention": 1, "echec": 2}
 # Avant cette date, toutes les étapes n'existaient pas encore (4e section, interprète) :
 # un bilan y signalerait de fausses pannes.
