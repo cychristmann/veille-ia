@@ -24,7 +24,12 @@ from agent import DOSSIER_RAPPORTS, REGIONS, REGIONS_PERMANENTES, _modele
 
 FICHIER_TENDANCES = DOSSIER_RAPPORTS / "tendances.json"
 JOURS = 7
-TITRES_PAR_JOUR = 6  # meilleurs titres de chaque jour et région soumis au modèle
+TITRES_PAR_JOUR = 4  # meilleurs titres de chaque jour et région soumis au modèle
+MAX_TOKENS_REPONSE = 2500  # la réponse (synthèse, sujets, à surveiller) en utilise ~1 000
+# Taille maximale du journal (caractères) : ~6 caractères par token mesurés (35 476
+# caractères = 5 652 tokens le 10/12) ; avec la consigne et la réponse (2 500), la demande
+# doit rester sous les 8 000 tokens de Groq, marge comprise.
+BUDGET_JOURNAL = 24_000
 NOM_FICHIER = re.compile(r"veille-ia-(?P<region>[a-z]+)-(?P<date>\d{4}-\d{2}-\d{2})\.json")
 
 # Acteurs comptés dans les titres (nom affiché -> variantes reconnues, sans tenir compte
@@ -124,16 +129,23 @@ def analyser() -> dict:
     if not periode:
         raise SystemExit("Aucune veille enregistrée : rien à analyser.")
 
-    blocs = []
-    for d in periode:
-        for code, veille in sorted(tout[d].items()):
-            tops = sorted(_articles(veille), key=lambda a: -(a.get("note") or 0))[:TITRES_PAR_JOUR]
-            titres = "\n".join(
-                f"   - ({a.get('note') or '?'}/10) {a.get('titre_fr') or a.get('titre', '')}" for a in tops
-            )
-            synthese = (veille.get("synthese") or "")[:500]
-            blocs.append(f"[{d} · {code}] {synthese}\n{titres}")
-    journal = "\n\n".join(blocs)
+    # La demande doit tenir dans la limite gratuite de Groq (8 000 tokens, réponse comprise).
+    # Avec 500 caractères de synthèse et 6 titres, elle en faisait 9 652 : Groq la refusait
+    # chaque jour et seul Gemini répondait ; le 10/12, Gemini a refusé aussi et la mission
+    # s'est arrêtée. On raccourcit pas à pas jusqu'à passer sous le budget.
+    for nb_titres, longueur in ((TITRES_PAR_JOUR, 300), (3, 220), (2, 160), (1, 120)):
+        blocs = []
+        for d in periode:
+            for code, veille in sorted(tout[d].items()):
+                tops = sorted(_articles(veille), key=lambda a: -(a.get("note") or 0))[:nb_titres]
+                titres = "\n".join(
+                    f"   - ({a.get('note') or '?'}/10) {(a.get('titre_fr') or a.get('titre', ''))[:140]}" for a in tops
+                )
+                synthese = (veille.get("synthese") or "")[:longueur]
+                blocs.append(f"[{d} · {code}] {synthese}\n{titres}")
+        journal = "\n\n".join(blocs)
+        if len(journal) <= BUDGET_JOURNAL:
+            break
 
     actuels = compter_acteurs({d: tout[d] for d in periode})
     anciens = compter_acteurs({d: tout[d] for d in precedente})
@@ -145,7 +157,7 @@ def analyser() -> dict:
     ligne_acteurs = "\n".join(f"- {a['nom']} : {a['mentions']} / {a['mentions_precedentes']}" for a in acteurs)
 
     prompt = PROMPT_TENDANCES.format(jours=len(periode), journal=journal, acteurs=ligne_acteurs or "(aucune)")
-    tendances = _modele(Tendances).invoke(prompt)
+    tendances = _modele(Tendances, max_tokens=MAX_TOKENS_REPONSE).invoke(prompt)
 
     resultat = {
         "genere_a": datetime.now().astimezone().isoformat(timespec="minutes"),

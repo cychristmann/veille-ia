@@ -88,22 +88,34 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: uv run python agent.py
 
+      # Mémoire, rédacteur, tendances : facultatifs. Le 10/12, l'échec des tendances (Groq
+      # et Gemini indisponibles) avait arrêté toute la mission et la veille du jour, pourtant
+      # faite, n'avait pas été enregistrée. Seule la veille des 4 sections est indispensable.
       - name: Mettre à jour la mémoire des feuilletons
+        id: memoire
         if: steps.decision.outputs.lancer == 'true'
+        continue-on-error: true
+        timeout-minutes: 10
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }} # secours (facultatif)
         run: uv run python memoire.py
 
       - name: Rédacteur en chef (enquêtes et dossiers du jour)
+        id: redacteur
         if: steps.decision.outputs.lancer == 'true'
+        continue-on-error: true
+        timeout-minutes: 15
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }} # secours (facultatif)
         run: uv run python redacteur.py
 
       - name: Analyser les tendances de la semaine
+        id: tendances
         if: steps.decision.outputs.lancer == 'true'
+        continue-on-error: true
+        timeout-minutes: 5
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }} # secours (facultatif)
@@ -150,7 +162,7 @@ jobs:
       - name: Noter le résultat des étapes facultatives
         if: steps.decision.outputs.lancer == 'true'
         run: |
-          echo '{"cerveau": "${{ steps.cerveau.outcome }}", "interprete": "${{ steps.interprete.outcome }}", "briefing": "${{ steps.briefing.outcome }}"}'             > "veilles/etapes-$(date +%F).json"
+          echo '{"memoire": "${{ steps.memoire.outcome }}", "redacteur": "${{ steps.redacteur.outcome }}", "tendances": "${{ steps.tendances.outcome }}", "cerveau": "${{ steps.cerveau.outcome }}", "interprete": "${{ steps.interprete.outcome }}", "briefing": "${{ steps.briefing.outcome }}"}'             > "veilles/etapes-$(date +%F).json"
 
       # Pilote automatique (mini AGI, étape 4) : la veille s'observe et se règle seule
       # (pauses, relance d'une section ratée, recherche et essai de nouveaux médias ;
