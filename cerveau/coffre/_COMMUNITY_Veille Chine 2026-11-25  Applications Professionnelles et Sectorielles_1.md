@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
-- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
-- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[AI Impact on E-commerce]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Black Friday AI Usage]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[GTA VI AI Porting Challenges]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Google AI TV Patent]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Meta Instagram Muse]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Veille France 2026-11-25  Médias, divertissement et communication]] - document - veilles/veille-ia-fr-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +21,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 1 community
-- [[llm-gemini]] - degree 2, connects to 1 community

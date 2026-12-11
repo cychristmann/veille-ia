@@ -1,0 +1,1208 @@
+{
+  "region": "us",
+  "genere_a": "2026-12-11T16:02:08.905823+01:00",
+  "heures": 24,
+  "nombre_demande": 50,
+  "nombre_articles": 50,
+  "synthese": "Les dernières heures sont marquées par une intensification des débats réglementaires, avec plusieurs gouvernements et législateurs qui proposent des cadres de sécurité et des ordres exécutifs pour encadrer l’IA. Sur le plan économique, les marchés restent volatils : les actions liées à l’IA connaissent des baisses, tandis que des levées de fonds importantes alimentent la course aux data‑centers et aux modèles de grande taille. Le volet technique progresse rapidement, avec le lancement de nouveaux modèles de langage, d’outils de transcription et même de gadgets mobiles prévus pour 2027. Parallèlement, la sécurité et les risques liés à l’IA suscitent de vives inquiétudes, notamment en matière de cyberattaques hebdomadaires et de fraudes automatisées, stimulant l’émergence de startups spécialisées. Enfin, l’IA se déploie dans des applications concrètes, de la prise de rendez‑vous, en passant par l’automatisation des services juridiques et des travaux du bâtiment.",
+  "verification": {
+    "problemes": [
+      {
+        "passage": "du diagnostic médical",
+        "raison": "Aucun titre ne mentionne explicitement l’utilisation de l’IA pour le diagnostic médical"
+      }
+    ],
+    "synthese_originale": "Les dernières heures sont marquées par une intensification des débats réglementaires, avec plusieurs gouvernements et législateurs qui proposent des cadres de sécurité et des ordres exécutifs pour encadrer l’IA. Sur le plan économique, les marchés restent volatils : les actions liées à l’IA connaissent des baisses, tandis que des levées de fonds importantes alimentent la course aux data‑centers et aux modèles de grande taille. Le volet technique progresse rapidement, avec le lancement de nouveaux modèles de langage, d’outils de transcription et même de gadgets mobiles prévus pour 2027. Parallèlement, la sécurité et les risques liés à l’IA suscitent de vives inquiétudes, notamment en matière de cyberattaques hebdomadaires et de fraudes automatisées, stimulant l’émergence de startups spécialisées. Enfin, l’IA se déploie dans des applications concrètes, du diagnostic médical à la prise de rendez‑vous, en passant par l’automatisation des services juridiques et des travaux du bâtiment."
+  },
+  "sources_en_echec": [
+    "Google Actualités"
+  ],
+  "flux_lus": {
+    "TechCrunch": [
+      20,
+      5,
+      8,
+      "2026-12-11"
+    ],
+    "The Verge": [
+      10,
+      7,
+      8,
+      "2026-12-11"
+    ],
+    "Wired": [
+      10,
+      3,
+      4,
+      "2026-12-11"
+    ],
+    "Ars Technica": [
+      20,
+      2,
+      2,
+      "2026-12-10"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      0,
+      "2026-12-09"
+    ],
+    "ZDNET": [
+      25,
+      2,
+      5,
+      "2026-12-11"
+    ],
+    "Engadget": [
+      20,
+      3,
+      18,
+      "2026-12-11"
+    ],
+    "CNBC": [
+      30,
+      6,
+      18,
+      "2026-12-11"
+    ],
+    "The New York Times": [
+      28,
+      0,
+      6,
+      "2026-12-11"
+    ],
+    "The Information": [
+      20,
+      8,
+      12,
+      "2026-12-11"
+    ],
+    "Cisco Blogs": [
+      9,
+      3,
+      7,
+      "2026-12-11"
+    ],
+    "SC Media": [
+      10,
+      2,
+      10,
+      "2026-12-11"
+    ],
+    "SiliconANGLE": [
+      30,
+      10,
+      13,
+      "2026-12-11"
+    ],
+    "The Decoder": [
+      10,
+      5,
+      6,
+      "2026-12-11"
+    ],
+    "MarkTechPost": [
+      10,
+      3,
+      3,
+      "2026-12-11"
+    ],
+    "Bloomberg Technology": [
+      20,
+      9,
+      20,
+      "2026-12-11"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      7,
+      20,
+      "2026-12-11"
+    ],
+    "CASRAI": [
+      50,
+      7,
+      21,
+      "2026-12-11"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      7,
+      20,
+      "2026-12-11"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      1,
+      6,
+      "2026-12-10"
+    ],
+    "Mashable": [
+      100,
+      3,
+      56,
+      "2026-12-11"
+    ],
+    "Fortune": [
+      10,
+      2,
+      8,
+      "2026-12-11"
+    ],
+    "PYMNTS.com": [
+      10,
+      3,
+      10,
+      "2026-12-11"
+    ],
+    "Startup Fortune": [
+      10,
+      5,
+      10,
+      "2026-12-11"
+    ],
+    "Benzinga": [
+      25,
+      2,
+      25,
+      "2026-12-11"
+    ],
+    "GeekWire": [
+      35,
+      2,
+      5,
+      "2026-12-11"
+    ],
+    "TechTarget": [
+      10,
+      5,
+      10,
+      "2026-12-11"
+    ],
+    "Crypto Briefing": [
+      30,
+      9,
+      30,
+      "2026-12-11"
+    ],
+    "Superpower Daily": [
+      50,
+      49,
+      50,
+      "2026-12-11"
+    ],
+    "PPC Land": [
+      100,
+      10,
+      37,
+      "2026-12-11"
+    ]
+  },
+  "titre_section": "américaine",
+  "themes": [
+    {
+      "nom": "Régulation et gouvernance",
+      "resume": "De multiples initiatives législatives et exécutives visent à encadrer l'IA, des projets de loi aux ordres exécutifs, en passant par des consultations publiques et des recommandations de sécurité.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Nouvelles mesures de sécurité de l'IA en Californie.",
+          "couverture": 1,
+          "titre": "Gavin Newsom is expected to set out new AI safety measures today — here's what to know",
+          "source": "markets.businessinsider.com",
+          "lien": "https://www.businessinsider.com/gavin-newsom-new-ai-safety-measures-final-days-office-2026-12",
+          "date": "2026-12-11T13:45:40+00:00",
+          "resume": "The outgoing Democratic governor and likely 2028 presidential contender plans to sign an executive order to strengthen the state's cyber defenses.",
+          "titre_fr": "Gavin Newsom devrait annoncer aujourd’hui de nouvelles mesures de sécurité IA — voici ce qu’il faut savoir"
+        },
+        {
+          "note": 7,
+          "motif": "Médiation britannique pour un accord IA entre USA et Chine.",
+          "couverture": 1,
+          "titre": "Britain Seeks to Broker AI Accord Between US and China",
+          "source": "Bloomberg Technology",
+          "lien": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china",
+          "date": "2026-12-11T08:00:00+00:00",
+          "resume": "The UK is engaging American and Chinese officials in an attempt to broker an agreement on artificial intelligence safety soon in the new year that would involve deep independent access to their technology companies akin to nuclear inspections.",
+          "titre_fr": "Le Royaume‑Uni veut jouer les médiateurs d’un accord IA entre les États‑Unis et la Chine"
+        },
+        {
+          "note": 6,
+          "motif": "Soutien bipartisan pour le projet de loi SAFE AI Act.",
+          "couverture": 1,
+          "titre": "33 advocacy groups back bipartisan SAFE AI Act, Axios reports",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/advocacy-groups-back-safe-ai-act/",
+          "date": "2026-12-11T14:39:17+00:00",
+          "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+          "titre_fr": "33 groupes de défense soutiennent le projet bipartite de loi SAFE AI, selon Axios"
+        },
+        {
+          "note": 6,
+          "motif": "Nouvel ordre exécutif en Californie sur les règles d'arrêt.",
+          "couverture": 1,
+          "titre": "Newsom's last AI executive order tells California agencies to get kill-switch rules ready",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/newsoms-last-ai-executive-order-tells-california-agencies-to-get-kill-switch-rules-ready/",
+          "date": "2026-12-11T14:11:35+00:00",
+          "resume": "Agencies are being told to hire AI risk specialists, track recursive self-improvement and write shutdown guidance for large model developers. Governor-elect Xavier Becerra, who takes over in January, has called the underlying November safety report a starting point he will build on.",
+          "titre_fr": "Le dernier décret IA de Newsom exige des agences californiennes qu’elles préparent des règles de coupe‑circuit"
+        },
+        {
+          "note": 6,
+          "motif": "Proposition de régulation de l'IA en Virginie.",
+          "couverture": 1,
+          "titre": "Virginia governor proposes new artificial intelligence regulations",
+          "source": "SC Media",
+          "lien": "https://www.scworld.com/brief/virginia-governor-proposes-new-artificial-intelligence-regulations",
+          "date": "2026-12-11T08:39:10-05:00",
+          "resume": "",
+          "titre_fr": "Le gouverneur de Virginie propose de nouvelles réglementations sur l’intelligence artificielle"
+        },
+        {
+          "note": 6,
+          "motif": "Désaccords affichés sur la sécurité entre leaders du secteur.",
+          "couverture": 1,
+          "titre": "Amodei says Huang and Zuckerberg misunderstand AI safety in CBS interview",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/amodei-says-huang-and-zuckerberg-misunderstand-ai-safety-in-cbs-interview",
+          "date": "2026-12-11T11:42:18+00:00",
+          "resume": "CBS’s newly published excerpts put the Anthropic chief’s objection in concrete terms: dangerous AI may not have a single flaw engineers can identify and repair.",
+          "titre_fr": "Amodei accuse Huang et Zuckerberg de mal comprendre la sécurité de l’IA lors d’une interview sur CBS"
+        },
+        {
+          "note": 5,
+          "motif": "Exclusion des labos de recherche dans un projet de moratoire.",
+          "couverture": 1,
+          "titre": "Hawley AI data-centre moratorium bill excludes public research facilities",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/hawley-ai-data-center-moratorium-public-research-exclusion-2026",
+          "date": "2026-12-11T11:07:33+00:00",
+          "resume": "Hawley’s AI data-centre moratorium bill excludes qualifying public research facilities and would pause covered construction for one year.",
+          "titre_fr": "Le projet de loi d’interdiction des centres de données IA de Hawley exclut les installations de recherche publiques"
+        }
+      ]
+    },
+    {
+      "nom": "Marchés, financement et enjeux économiques",
+      "resume": "Les titres boursiers, les levées de fonds et les inquiétudes financières autour des data‑centers et des modèles d’affaires IA dominent l’actualité économique du secteur.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Difficultés financières de Nscale après des contrats massifs.",
+          "couverture": 1,
+          "titre": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+          "source": "CNBC",
+          "lien": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+          "date": "2026-12-11T12:42:27+00:00",
+          "resume": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+          "titre_fr": "Nscale, soutenu par Nvidia, signe 100 milliards de dollars de contrats IA et cherche maintenant du financement"
+        },
+        {
+          "note": 8,
+          "motif": "Freins économiques majeurs rencontrés par le boom de l'IA.",
+          "couverture": 1,
+          "titre": "The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears",
+          "source": "The Wall Street Journal (Tech)",
+          "lien": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51?mod=rss_Technology",
+          "date": "2026-12-11T10:52:00+00:00",
+          "resume": "Plus, the mystery surrounding Kim Jong Un’s hidden offspring, and how a few moments on a subway platform led to a painful reckoning for New York City.",
+          "titre_fr": "Le boom de l’IA heurte le mur de la hausse des taux, des projets en stand‑by et des craintes d’endettement"
+        },
+        {
+          "note": 7,
+          "motif": "Impact du report Nscale sur les centres de données IA.",
+          "couverture": 1,
+          "titre": "Copper slides toward $11,900 as the Nscale pause revives the AI data center scare",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/copper-slides-toward-11900-as-the-nscale-pause-revives-the-ai-data-center-scare/",
+          "date": "2026-12-11T14:53:52+00:00",
+          "resume": "London's three-month copper contract fell 1.52% to $11,931 a tonne on Thursday, roughly 20% under September's record. Chinese importers kept paying a $420 Yangshan premium, a sign that physical demand is holding even as investors dump the AI trade.",
+          "titre_fr": "Le cuivre glisse vers 11 900 $ alors que la pause de Nscale ravive la crainte autour des centres de données IA"
+        },
+        {
+          "note": 7,
+          "motif": "Chute de Dell suite aux projets de Nvidia.",
+          "couverture": 1,
+          "titre": "Dell shares fall 8% as Nvidia plans to keep ownership of some AI systems",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+          "date": "2026-12-11T14:45:46+00:00",
+          "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+          "titre_fr": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA"
+        },
+        {
+          "note": 7,
+          "motif": "Inquiétudes sur le financement de l'IA suite à Nscale.",
+          "couverture": 1,
+          "titre": "Stocks slide and investors seek bonds and the dollar as Nscale pause stokes AI funding worries",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/nscale-pause-stocks-fall-ai-funding-worries/",
+          "date": "2026-12-11T14:26:13+00:00",
+          "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+          "titre_fr": "Les actions reculent et les investisseurs se tournent vers les obligations et le dollar alors que la pause de Nscale alimente les inquiétudes sur le financement de l’IA"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse du paradoxe de mise à l'échelle et rentabilité.",
+          "couverture": 1,
+          "titre": "AI’s scaling paradox: racing ahead on compute, stalling on enterprise returns",
+          "source": "Fortune",
+          "lien": "https://fortune.com/2026/12/11/ai-scaling-paradox-enterprise-trust-verification/",
+          "date": "2026-12-11T12:30:00+00:00",
+          "resume": "The bill for the buildout is coming due.",
+          "titre_fr": "Le paradoxe de l’échelle de l’IA : accélération du calcul, mais stagnation des retours en entreprise"
+        },
+        {
+          "note": 7,
+          "motif": "Impact de la location de puces Nvidia sur les néoclouds.",
+          "couverture": 1,
+          "titre": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis",
+          "source": "The Information",
+          "lien": "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis",
+          "date": "2026-12-11T00:24:49+00:00",
+          "resume": "Nvidia’s plan to change its business model by renting out AI server chips to “regional” cloud providers, rather than selling chips to them the way it currently does, would upend a group of customers Nvidia has been counting on to diversify its sales. But it would also give Nvidia something elusive t",
+          "titre_fr": "Le passage de Nvidia à la location de puces pourrait alléger la crise de crédit des néo‑clouds"
+        },
+        {
+          "note": 6,
+          "motif": "Menaces cyber accrues liées à l'IA selon l'Australie.",
+          "couverture": 1,
+          "titre": "Australian officials warn AI is accelerating cyber threats as breaches mount",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/australian-officials-warn-ai-is-accelerating-cyber-threats-as-breaches-mount",
+          "date": "2026-12-11T14:57:40+00:00",
+          "resume": "Officials want unnecessary devices disconnected and incidents reported. Their warning does not establish that AI drove each of the recent breaches.",
+          "titre_fr": "Les autorités australiennes alertent sur l’accélération des cybermenaces par l’IA alors que les violations se multiplient"
+        },
+        {
+          "note": 6,
+          "motif": "Forte demande pour le profil d'ingénieur en IA.",
+          "couverture": 1,
+          "titre": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+          "source": "CNBC",
+          "lien": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+          "date": "2026-12-11T06:00:01+00:00",
+          "resume": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+          "titre_fr": "Ingénieurs déployés sur le terrain : les postes IA à six chiffres que les entreprises peinent à pourvoir"
+        },
+        {
+          "note": 5,
+          "motif": "Nouveautés logicielles visant à réduire les coûts de production.",
+          "couverture": 1,
+          "titre": "AI’s Latest Releases Target the Cost of Getting Work Done",
+          "source": "PYMNTS.com",
+          "lien": "https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/",
+          "date": "2026-12-11T00:19:50+00:00",
+          "resume": "The frontier labs held back this week, with no new flagship models from OpenAI, Google or Anthropic, and the action moved to the back office. Microsoft and Cohere released new speech-to-text models, Meta cut the price of its agent workhorse and Amazon updated its forecasting model. Three Chinese lab",
+          "titre_fr": "Les dernières versions d’IA ciblent le coût du travail accompli"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion d'un analyste sur une opportunité d'achat.",
+          "couverture": 1,
+          "titre": "AI Selloff Creating a Buying Opportunity, Says Voya’s Reinhard",
+          "source": "Bloomberg Technology",
+          "lien": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-creating-a-buying-opportunity-reinhard-says-video",
+          "date": "2026-12-11T14:06:47+00:00",
+          "resume": "Barbara Reinhard, CIO of multi asset strategies and solutions at Voya Investment Management, says, “valuations are in your favor” on the S&P 500 as markets ignore the positives of artificial intelligence, creating a buying opportunity. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+          "titre_fr": "Voya’s Reinhard voit dans la vente massive d’IA une opportunité d’achat"
+        }
+      ]
+    },
+    {
+      "nom": "Innovations techniques et produits IA",
+      "resume": "De nouvelles architectures, modèles de langage, outils de transcription et gadgets mobiles montrent l’évolution rapide des capacités technologiques de l’IA.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Disponibilité générale de l'agent Claude Duet d'Anthropic.",
+          "couverture": 1,
+          "titre": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
+          "source": "SiliconANGLE",
+          "lien": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+          "date": "2026-12-10T22:50:41+00:00",
+          "resume": "Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, and the waitlist that has controlled access to the agent since its launch in October has also lifted. Introduced initially to Pro and Max subscri",
+          "titre_fr": "L’agent IA Claude Duet d’Anthropic pour le travail sort de la prévisualisation de recherche et supprime sa liste d’attente"
+        },
+        {
+          "note": 6,
+          "motif": "Sortie d'un nouveau modèle MoE diffusion par Zyphra.",
+          "couverture": 1,
+          "titre": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+          "date": "2026-12-11T12:02:45+00:00",
+          "resume": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Acti",
+          "titre_fr": "Zyphra dévoile ZAYA1.5‑8B‑Diffusion : un LLM MoE diffusion auto‑spéculatif avec 1,3 milliard de paramètres actifs et un décodage jusqu’à 2,1 fois plus rapide"
+        },
+        {
+          "note": 6,
+          "motif": "Amélioration des modèles de transcription vocale de Google.",
+          "couverture": 1,
+          "titre": "Google’s newest speech transcription models are faster and make fewer mistakes",
+          "source": "SiliconANGLE",
+          "lien": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+          "date": "2026-12-11T02:16:11+00:00",
+          "resume": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription. The new models are called Gemini Transcribe Live 1 and Gemini Transcribe 1, but despite what the name suggests, they’re really just updates to Google’s existing tra",
+          "titre_fr": "Les nouveaux modèles de transcription vocale de Google sont plus rapides et font moins d’erreurs"
+        },
+        {
+          "note": 5,
+          "motif": "Ajout de projets partagés pour les équipes sur Grok.",
+          "couverture": 1,
+          "titre": "Grok Bot is reportedly adding shared projects for teams",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/grok-bot-collaborative-projects-feature/",
+          "date": "2026-12-11T14:55:23+00:00",
+          "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+          "titre_fr": "Grok Bot ajouterait des projets partagés pour les équipes, selon des informations"
+        },
+        {
+          "note": 5,
+          "motif": "Étude USC sur les questions de détresse de GPT-4.1.",
+          "couverture": 1,
+          "titre": "GPT-4.1 asked fewer questions about distress over four weeks, USC study finds",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/gpt-4-1-asked-fewer-questions-about-distress-over-four-weeks-usc-study-finds",
+          "date": "2026-12-11T14:27:14+00:00",
+          "resume": "An analysis of roughly 47,000 messages found different response patterns across three chatbots. The researchers’ concerns about support quality are not clinical assessments.",
+          "titre_fr": "GPT‑4.1 a posé moins de questions sur la détresse sur quatre semaines, révèle une étude de l’USC"
+        },
+        {
+          "note": 5,
+          "motif": "Conseils techniques sur le cache des prompts LLM.",
+          "couverture": 1,
+          "titre": "Why is my LLM prompt cache not hitting, and what is it costing you?",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/why-is-my-llm-prompt-cache-not-hitting-and-what-is-it-costing-you/",
+          "date": "2026-12-11T13:36:12+00:00",
+          "resume": "Manus co-founder Yichao Ji called KV-cache hit rate the single most important metric for a production agent. On Claude Sonnet, cached input cost $0.30 per million tokens against $3 uncached. Ji flagged a timestamp precise to the second at the start of the system prompt as a common mistake that kills",
+          "titre_fr": "Pourquoi mon cache de prompts LLM ne fonctionne pas et quel en est le coût ?"
+        },
+        {
+          "note": 5,
+          "motif": "Initiative pour standardiser le contexte des modèles d'IA.",
+          "couverture": 1,
+          "titre": "Move to standardize context for AI is significant, but just a start",
+          "source": "TechTarget",
+          "lien": "https://www.techtarget.com/news/move-to-standardize-context-for-ai-is-significant-but-just-a-start/877046/",
+          "date": "2026-12-11T06:54:43-05:00",
+          "resume": "The formation of a working group by Microsoft, OpenAI, Nvidia and Notion is just the beginning of building an interoperable context standard.",
+          "titre_fr": "La standardisation du contexte pour l’IA est importante, mais n’est qu’un début"
+        },
+        {
+          "note": 5,
+          "motif": "Partenariat de Google en Afrique du Sud sur les politiques IA.",
+          "couverture": 1,
+          "titre": "Google's two-year AI lab will vet South African policy before Cabinet",
+          "source": "PPC Land",
+          "lien": "https://ppc.land/googles-two-year-ai-lab-will-vet-south-african-policy-before-cabinet/",
+          "date": "2026-12-10T23:46:26+01:00",
+          "resume": "Presidency officials are to use Policy Compass to sort claims in draft rules as supported, contradicted or unproven. Which Google model runs it is undisclosed.",
+          "titre_fr": "Le laboratoire IA de deux ans de Google examinera la politique sud‑africaine avant le cabinet"
+        },
+        {
+          "note": 3,
+          "motif": "Promotion commerciale d'un outil PDF.",
+          "couverture": 1,
+          "titre": "This $50 AI-powered PDF editor is still on sale for extended Cyber Monday",
+          "source": "Mashable",
+          "lien": "https://mashable.com/tech/dec-11-pdnob-pro-pdf-editor-lifetime-subscription",
+          "date": "2026-12-11T10:00:00+00:00",
+          "resume": "Stop struggling with PDFs for good with this lifetime subscription to PDNob Pro PDF Editor.",
+          "titre_fr": "Cet éditeur PDF à 50 $ propulsé par l’IA reste en promotion prolongée pour le Cyber Monday"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité, risques et usages malveillants",
+      "resume": "Les préoccupations autour de la cybersécurité, des fraudes automatisées et des risques inhérents aux modèles d’IA sont au cœur des débats, avec plusieurs levées de fonds pour des startups spécialisées.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Progrès de l'IA open-source face au retard de la sécurité.",
+          "couverture": 1,
+          "titre": "Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind",
+          "source": "The Information",
+          "lien": "https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind",
+          "date": "2026-12-11T14:00:58+00:00",
+          "resume": "U.S. businesses are increasingly turning to open-source AI. But the companies developing such models don’t know how to prevent hackers and other adversaries from using them in cyberattacks or other dangerous actions—and are only in the early stages of trying to figure it out. Proponents say open-sou",
+          "titre_fr": "L’IA open‑source gagne rapidement du terrain, mais les efforts de sécurité restent à la traîne"
+        },
+        {
+          "note": 8,
+          "motif": "Alerte d'Anthropic sur les risques de sa recherche automatisée.",
+          "couverture": 1,
+          "titre": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+          "source": "The Decoder",
+          "lien": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "date": "2026-12-11T12:29:30+00:00",
+          "resume": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretrainin",
+          "titre_fr": "Anthropic rehausse le risque de recherche IA automatisée à « incertain » après que le modèle interne « Model 7 » a franchi le seuil d’avertissement"
+        },
+        {
+          "note": 7,
+          "motif": "Levée de fonds importante de 90 millions pour Runlayer.",
+          "couverture": 1,
+          "titre": "AI security startup Runlayer raises 90 million dollars in funding",
+          "source": "SC Media",
+          "lien": "https://www.scworld.com/brief/ai-security-startup-runlayer-raises-90-million-dollars-in-funding",
+          "date": "2026-12-11T09:02:41-05:00",
+          "resume": "",
+          "titre_fr": "La startup de sécurité IA Runlayer lève 90 millions de dollars"
+        },
+        {
+          "note": 7,
+          "motif": "Nouvelle levée de fonds pour la startup Runlayer.",
+          "couverture": 1,
+          "titre": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+          "source": "SiliconANGLE",
+          "lien": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+          "date": "2026-12-11T01:25:36+00:00",
+          "resume": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined by Khosla Ventures, Headline and Felicis, but the biggest dra",
+          "titre_fr": "La startup de sécurité agentique Runlayer obtient 90 M$ de financement d’Iconiq, Khosla et de grands noms de Microsoft"
+        },
+        {
+          "note": 6,
+          "motif": "Usage des agents IA contre la criminalité financière.",
+          "couverture": 1,
+          "titre": "AI Agents Point Financial Crime Teams Toward Criminal Networks",
+          "source": "PYMNTS.com",
+          "lien": "https://www.pymnts.com/cybersecurity/2026/ai-agents-point-financial-crime-teams-toward-criminal-networks/",
+          "date": "2026-12-11T09:03:29+00:00",
+          "resume": "Watch more: What’s Next in Payments With Flagright’s Chris Phillips For banks, financial crime prevention is a bit like whack-a-mole. Every money mule account that a bank identifies and closes represents a compliance success. But if the criminal organization recruiting those mules remains operationa",
+          "titre_fr": "Les agents IA orientent les équipes de lutte contre la criminalité financière vers les réseaux criminels"
+        },
+        {
+          "note": 6,
+          "motif": "Alerte de Google sur la hausse des arnaques sentimentales.",
+          "couverture": 1,
+          "titre": "Google Warns AI Fuels Surge in Romance Scams and Copycat Online Stores",
+          "source": "PYMNTS.com",
+          "lien": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/google-warns-ai-fuels-surge-in-romance-scams-and-copycat-online-stores/",
+          "date": "2026-12-11T00:50:14+00:00",
+          "resume": "Five online scam trends have been evolving or making seasonal appearances during the second half of the year, Google said in a Thursday (Dec. 10) blog post. In one trend, scammers have made their fake business outreach seem more convincing by using forged paperwork to create fake company profiles on",
+          "titre_fr": "Google avertit que l’IA alimente la hausse des escroqueries romantiques et des boutiques en ligne copies"
+        }
+      ]
+    },
+    {
+      "nom": "Applications concrètes et impact sociétal",
+      "resume": "Des cas d’usage variés – du secteur de la santé aux services financiers, en passant par les métiers du bâtiment – illustrent comment l’IA s’intègre dans la vie quotidienne et professionnelle.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Impact des données de recherche Google AI sur les sites.",
+          "couverture": 1,
+          "titre": "Google's new AI Search data is revealing which sites get clicks — and which get crushed",
+          "source": "markets.businessinsider.com",
+          "lien": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+          "date": "2026-12-11T11:02:44+00:00",
+          "resume": "Google is opening up the black box of AI Search, showing how many people click on links in AI Overviews or AI Mode. Not everyone likes what they see.",
+          "titre_fr": "Les nouvelles données de recherche IA de Google révèlent quels sites obtiennent des clics et lesquels sont écrasés"
+        },
+        {
+          "note": 6,
+          "motif": "Fuite de données via un système frontalier au Nigéria.",
+          "couverture": 1,
+          "titre": "Sam Altman's passport leaked through Nigeria's AI-built border system",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/sam-altmans-passport-leaked-through-nigerias-ai-built-border-system/",
+          "date": "2026-12-11T11:31:57+00:00",
+          "resume": "Researcher Eaton Zveare showed at Black Hat Europe that Nigeria's border platform accepted any password and exposed 2.47 million domestic passport applications. He says the system was built largely with AI tools, and that someone else had already used its AI assistant to download visas.",
+          "titre_fr": "Le passeport de Sam Altman fuit via le système de contrôle frontalier IA du Nigeria"
+        },
+        {
+          "note": 6,
+          "motif": "Résultats mitigés sur l'évaluation des embryons par IA.",
+          "couverture": 1,
+          "titre": "IVF trial fails to show AI embryo assessment is no worse than human judgment",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/ivf-trial-fails-to-show-ai-embryo-assessment-is-no-worse-than-human-judgment",
+          "date": "2026-12-11T11:03:26+00:00",
+          "resume": "The 1,066-person study found pregnancy rates of 46.5% with Ivy and 48.2% without it. The inconclusive comparison does not prove the AI was inferior.",
+          "titre_fr": "Essai d’IVF n’a pas démontré que l’évaluation d’embryons par IA soit moins fiable que le jugement humain"
+        },
+        {
+          "note": 6,
+          "motif": "Lancement d'une application dédiée pour l'agent IA Instinct.",
+          "couverture": 1,
+          "titre": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "source": "TechCrunch",
+          "lien": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "date": "2026-12-11T07:41:20+00:00",
+          "resume": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+          "titre_fr": "L’agent IA Instinct lance sa propre application avant d’être retiré de WhatsApp"
+        },
+        {
+          "note": 5,
+          "motif": "Adoption croissante de l'IA dans les petits métiers.",
+          "couverture": 1,
+          "titre": "Housecall Pro co-founder: Your plumber is probably using AI. Our data shows just how much the trades rely on it",
+          "source": "Fortune",
+          "lien": "https://fortune.com/2026/12/11/contractors-prices-margins-ai-home-services-housecall-pro/",
+          "date": "2026-12-11T13:00:00+00:00",
+          "resume": "Raise the price too much and the phone stops ringing.",
+          "titre_fr": "Co‑fondateur de Housecall Pro : votre plombier utilise probablement l’IA. Nos données montrent à quel point les métiers y recourent"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Signaux d'alerte sur les investissements massifs dans l'IA.",
+          "couverture": 2,
+          "titre": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+          "source": "The Wall Street Journal (Tech)",
+          "lien": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b?mod=rss_Technology",
+          "date": "2026-12-11T02:00:00+00:00",
+          "resume": "There are growing signs of strain in the artificial-intelligence build-out, from slowing construction at some data centers to soaring default risks, rising interest rates and more cautious backers.",
+          "titre_fr": "Les signaux d’alerte rouges sur le pari sans précédent des États‑Unis dans l’IA"
+        },
+        {
+          "note": 7,
+          "motif": "Prévisions sombres de Bill Gates sur les risques de l'IA.",
+          "couverture": 1,
+          "titre": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027",
+          "source": "markets.businessinsider.com",
+          "lien": "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12",
+          "date": "2026-12-11T13:33:21+00:00",
+          "resume": "\"There'll be something happening every week,\" Bill Gates said in an interview after being asked about his \"nightmare\" scenario for AI.",
+          "titre_fr": "Bill Gates décrit son scénario cauchemar d’IA déjà en cours et prévoit son aggravation d’ici 2027"
+        },
+        {
+          "note": 7,
+          "motif": "Enquête de l'OCDE sur l'usage quotidien limité de l'IA.",
+          "couverture": 1,
+          "titre": "Daily Use of AI For Work Is Limited, OECD Survey Finds",
+          "source": "The Wall Street Journal (Tech)",
+          "lien": "https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53?mod=rss_Technology",
+          "date": "2026-12-11T11:43:00+00:00",
+          "resume": "Daily use of generative AI for work is still confined to a very small share of the world’s population, and mostly in advanced economies.",
+          "titre_fr": "L’usage quotidien de l’IA au travail reste limité, selon une enquête de l’OCDE"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse stratégique du nouveau positionnement de Nvidia.",
+          "couverture": 1,
+          "titre": "What Nvidia’s Big Shift Means",
+          "source": "The Information",
+          "lien": "https://www.theinformation.com/articles/nvidias-big-shift-means",
+          "date": "2026-12-11T01:00:35+00:00",
+          "resume": "Wow. Jensen Huang has not lost his capacity to surprise us. The Nvidia CEO’s announcement on Thursday that Nvidia would stop selling chips to what it calls “regional cloud providers,” and would instead rent chips to them, is a stunning change in the AI chip designer’s business model. It signals Nvid",
+          "titre_fr": "Ce que signifie le grand virage de Nvidia"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse géopolitique de la guerre des puces entre USA et Chine.",
+          "couverture": 1,
+          "titre": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+          "source": "Wired",
+          "lien": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+          "date": "2026-12-11T00:00:13+00:00",
+          "resume": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+          "titre_fr": "Les vraies questions sur la guerre des puces des États‑Unis contre la Chine se perdent dans le spectacle Nvidia"
+        },
+        {
+          "note": 6,
+          "motif": "Alerte de Bill Gates sur la recrudescence des cyberattaques.",
+          "couverture": 1,
+          "titre": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+          "source": "CNBC",
+          "lien": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+          "date": "2026-12-11T13:32:37+00:00",
+          "resume": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+          "titre_fr": "Bill Gates prédit des cyberattaques chaque semaine avec la prolifération de l’IA"
+        },
+        {
+          "note": 6,
+          "motif": "Positionnement politique d'Elizabeth Warren contre l'industrie.",
+          "couverture": 1,
+          "titre": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "source": "The Verge",
+          "lien": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "date": "2026-12-11T08:00:00-05:00",
+          "resume": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warr",
+          "titre_fr": "Elizabeth Warren aiguise ses couteaux contre l’industrie de l’IA"
+        },
+        {
+          "note": 6,
+          "motif": "Consultation sur les dispositifs médicaux intégrant l'IA.",
+          "couverture": 1,
+          "titre": "MHRA opens consultation on draft guidance for planned changes to AI medical devices",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/mhra-draft-guidance-predetermined-change-control-plans-ai-devices-2026",
+          "date": "2026-12-11T12:51:35+00:00",
+          "resume": "The MHRA published draft guidance on 11 December 2026 on change control plans for AI and software medical devices; comments close on 12 February 2027.",
+          "titre_fr": "La MHRA lance une consultation sur les orientations proposées pour les changements prévus des dispositifs médicaux IA"
+        },
+        {
+          "note": 6,
+          "motif": "Nouvel outil de simulation physique par Sakana AI.",
+          "couverture": 1,
+          "titre": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+          "date": "2026-12-11T03:32:19+00:00",
+          "resume": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared fi",
+          "titre_fr": "Sakana AI AutoSim transforme les données physiques en code de simulation exécutable"
+        },
+        {
+          "note": 6,
+          "motif": "Mouvements IPO et processus de recrutement chez Anthropic.",
+          "couverture": 1,
+          "titre": "Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&A Process",
+          "source": "The Information",
+          "lien": "https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process",
+          "date": "2026-12-11T00:40:44+00:00",
+          "resume": "Now that the dust has settled on Anthropic’s initial public offering, let’s take a look at what firms are getting ready to go public next. Spoiler alert: It likely won’t be a raft of private cloud providers and data center developers such as Nscale and SB Energy, which have pushed off their planned ",
+          "titre_fr": "Vercel et Plaid franchissent les étapes d’introduction en bourse ; le processus M&A « Culture‑Fit » d’Anthropic"
+        },
+        {
+          "note": 5,
+          "motif": "Projections de déploiement massif de l'IA en 2027.",
+          "couverture": 1,
+          "titre": "Companies to Deploy AI at Scale in 2027: Randstad CEO",
+          "source": "Bloomberg Technology",
+          "lien": "https://www.bloomberg.com/news/videos/2026-12-11/companies-to-deploy-ai-at-scale-in-2027-randstad-ceo-video",
+          "date": "2026-12-11T13:29:09+00:00",
+          "resume": "Randstad CEO Sander van 't Noordende says 2027 will be a pivotal year for the workplace as companies deploy artificial intelligence at scale. The head of the world's biggest recruiter identifies the sectors most at risk from AI, and those set to benefit from rising demand for talent. In an exclusive",
+          "titre_fr": "Les entreprises déploieront l’IA à grande échelle en 2027, selon le PDG de Randstad"
+        },
+        {
+          "note": 5,
+          "motif": "Test de transformation par l'IA financé en collèges.",
+          "couverture": 1,
+          "titre": "Gates Foundation funds 13 colleges to test AI transformation and share institutional lessons",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/gates-thirteen-colleges-ai-transformation-learning-grants-2026",
+          "date": "2026-12-11T11:16:10+00:00",
+          "resume": "Gates Foundation grants will support 13 colleges testing institutional AI, with shared lessons on governance, data, costs and student services.",
+          "titre_fr": "La Fondation Gates finance 13 universités pour tester la transformation IA et partager les leçons institutionnelles"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "6 IAM trends to watch in 2027",
+      "source": "TechTarget",
+      "lien": "https://www.techtarget.com/news/6-iam-trends-to-watch-in-2027/877056/",
+      "date": "2026-12-11T09:20:33-05:00",
+      "resume": "The rise of AI agents and machine identities is raising the stakes for identity security. Here's what to expect in IAM in 2027.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Most Data Centers Planned for Texas Don’t Yet Have Customers",
+      "source": "Bloomberg Technology",
+      "lien": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
+      "date": "2026-12-11T14:08:42+00:00",
+      "resume": "Two-thirds of the of data center projects seeking to hook up to Texas’ power supplies don’t yet have a customer, according to the state’s grid operator, highlighting the uncertainty over the pace of the AI buildout.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Why Is Micron Stock Surging Friday?",
+      "source": "Benzinga",
+      "lien": "https://www.benzinga.com/trading-ideas/movers/26/12/64068546/why-is-micron-stock-surging-friday",
+      "date": "2026-12-11T12:50:33+00:00",
+      "resume": "Micron Technology Inc. (NASDAQ:MU) stock is gaining on Friday as traders respond to potential stock buyback plans, demand for artificial intelligence memory, and a new automotive memory milestone. The Friday advance follows a Thursday selloff and coincides with broader market gains, as Nasdaq future",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal",
+      "source": "The Wall Street Journal (Tech)",
+      "lien": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-reworks-overseas-business-after-scandal-bb9254e8?mod=rss_Technology",
+      "date": "2026-12-11T12:22:00+00:00",
+      "resume": "Plus: U.S. foreign bribery prosecutions to rise in coming year and the warning signs flashing red on America’s AI bet.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+      "source": "CNBC",
+      "lien": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+      "date": "2026-12-11T11:51:30+00:00",
+      "resume": "The AI trade and hawkish Fed keep investors on edge",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Why Is Dell Technologies Stock Falling Friday?",
+      "source": "Benzinga",
+      "lien": "https://www.benzinga.com/trading-ideas/movers/26/12/64066434/why-is-dell-technologies-stock-falling-friday",
+      "date": "2026-12-11T10:44:43+00:00",
+      "resume": "Dell Technologies Inc. (NYSE:DELL) stock is trading lower by almost 5% during Friday’s premarket session amid a broader pullback across AI server and semiconductor stocks. Investors remain concerned about the Federal Reserve’s latest rate hike, the financing of the artificial intelligence infrastruc",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "A law firm boss sees the future of lawyering in an episode of 'The Bear'",
+      "source": "markets.businessinsider.com",
+      "lien": "https://www.businessinsider.com/jeremy-fudge-bal-ceo-lawyers-ai-the-bear-2026-12",
+      "date": "2026-12-11T10:39:01+00:00",
+      "resume": "AI is taking some of the slog out of lawyering. The CEO of immigration law firm BAL has ideas about how lawyers can use their newfound time.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "After outcry, Chamberlain decides it doesn’t own your data",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "date": "2026-12-11T04:07:13-05:00",
+      "resume": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Spotify cuts 400 jobs as YouTube lets viewers buy straight from its ads",
+      "source": "PPC Land",
+      "lien": "https://ppc.land/spotify-cuts-400-jobs-as-youtube-lets-viewers-buy-straight-from-its-ads/",
+      "date": "2026-12-11T08:26:32+01:00",
+      "resume": "Spotify cut 400 jobs and merged its ad teams, YouTube added checkout inside ads, Germany's cartel office flagged AI shopping agents and the ICO set final rules.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "GW-led PRISMA consortium receives $74.8 million for maternal and child research",
+      "source": "CASRAI",
+      "lien": "https://casrai.org/news/gw-prisma-seventy-four-million-maternal-child-research-grant-2026",
+      "date": "2026-12-11T07:15:00+00:00",
+      "resume": "The OpenAI Foundation awarded $74.8 million to GW-led PRISMA for maternal and child research infrastructure and AI-enabled discovery.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Inside the Cisco Store: Real-world tech in action",
+      "source": "Cisco Blogs",
+      "lien": "https://blogs.cisco.com/cisco-on-cisco/inside-the-cisco-store-real-world-tech-in-action",
+      "date": "2026-12-10T23:00:23+00:00",
+      "resume": "Learn how the Cisco Store achieves zero downtime and cuts energy usage by 66% using edge AI, unified observability, and intelligent networking. Discover a blueprint for scaling resilient, automated retail operations.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+      "source": "Engadget",
+      "lien": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "date": "2026-12-10T22:50:58+00:00",
+      "resume": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Apollo GraphQL CEO says MCP is missing a key ingredient",
+      "source": "TechTarget",
+      "lien": "https://www.techtarget.com/news/apollo-graphql-ceo-says-mcp-is-missing-a-key-ingredient/877033/",
+      "date": "2026-12-10T16:46:40-05:00",
+      "resume": "MCP is a vital part of agentic AI infrastructure, according to Matt DeBergalis, but it doesn't go far enough.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "His late brother dreamed up an app to help people make friends — now this UW grad is finishing it for him",
+      "source": "GeekWire",
+      "lien": "https://www.geekwire.com/2026/his-late-brother-dreamed-up-an-app-to-help-people-make-friends-now-this-uw-grad-is-finishing-it-for-him/",
+      "date": "2026-12-10T21:10:00+00:00",
+      "resume": "Scott Toney's brother Marc had the idea for Hobbyful before he died in 2023. Now Scott is using his brother's journals and AI to finish it, starting in Seattle. Read More",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Progrès de l'IA open-source face au retard de la sécurité.",
+      "couverture": 1,
+      "titre": "Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind",
+      "source": "The Information",
+      "lien": "https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind",
+      "date": "2026-12-11T14:00:58+00:00",
+      "resume": "U.S. businesses are increasingly turning to open-source AI. But the companies developing such models don’t know how to prevent hackers and other adversaries from using them in cyberattacks or other dangerous actions—and are only in the early stages of trying to figure it out. Proponents say open-sou",
+      "titre_fr": "L’IA open‑source gagne rapidement du terrain, mais les efforts de sécurité restent à la traîne"
+    },
+    {
+      "note": 8,
+      "motif": "Difficultés financières de Nscale après des contrats massifs.",
+      "couverture": 1,
+      "titre": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "source": "CNBC",
+      "lien": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "date": "2026-12-11T12:42:27+00:00",
+      "resume": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+      "titre_fr": "Nscale, soutenu par Nvidia, signe 100 milliards de dollars de contrats IA et cherche maintenant du financement"
+    },
+    {
+      "note": 8,
+      "motif": "Alerte d'Anthropic sur les risques de sa recherche automatisée.",
+      "couverture": 1,
+      "titre": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "source": "The Decoder",
+      "lien": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "date": "2026-12-11T12:29:30+00:00",
+      "resume": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretrainin",
+      "titre_fr": "Anthropic rehausse le risque de recherche IA automatisée à « incertain » après que le modèle interne « Model 7 » a franchi le seuil d’avertissement"
+    },
+    {
+      "note": 8,
+      "motif": "Freins économiques majeurs rencontrés par le boom de l'IA.",
+      "couverture": 1,
+      "titre": "The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears",
+      "source": "The Wall Street Journal (Tech)",
+      "lien": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51?mod=rss_Technology",
+      "date": "2026-12-11T10:52:00+00:00",
+      "resume": "Plus, the mystery surrounding Kim Jong Un’s hidden offspring, and how a few moments on a subway platform led to a painful reckoning for New York City.",
+      "titre_fr": "Le boom de l’IA heurte le mur de la hausse des taux, des projets en stand‑by et des craintes d’endettement"
+    },
+    {
+      "note": 8,
+      "motif": "Signaux d'alerte sur les investissements massifs dans l'IA.",
+      "couverture": 2,
+      "titre": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+      "source": "The Wall Street Journal (Tech)",
+      "lien": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b?mod=rss_Technology",
+      "date": "2026-12-11T02:00:00+00:00",
+      "resume": "There are growing signs of strain in the artificial-intelligence build-out, from slowing construction at some data centers to soaring default risks, rising interest rates and more cautious backers.",
+      "titre_fr": "Les signaux d’alerte rouges sur le pari sans précédent des États‑Unis dans l’IA"
+    }
+  ],
+  "articles_notes": 50,
+  "liens_google": 0,
+  "videos": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "What could AI help us discover?",
+        "source": "Anthropic",
+        "lien": "https://www.youtube.com/watch?v=eog15BLdmh4",
+        "date": "2026-12-11T14:44:44Z",
+        "image": "https://i.ytimg.com/vi/eog15BLdmh4/mqdefault.jpg",
+        "extrait": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the ...",
+        "description": "Anthropic explore la possibilité que l'IA résume un siècle de progrès scientifique en une décennie, en suivant les chercheurs qui travaillent sur ce projet."
+      },
+      {
+        "titre": "Inside Anthropic: Our new podcast",
+        "source": "Anthropic",
+        "lien": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+        "date": "2026-12-11T14:41:51Z",
+        "image": "https://i.ytimg.com/vi/qLA1x2ytak8/mqdefault.jpg",
+        "extrait": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to ...",
+        "description": "Dans le nouveau podcast d'Anthropic, on discute de la façon dont l'IA peut améliorer nos vies, des risques potentiels et des mesures de sécurité à adopter."
+      },
+      {
+        "titre": "The Exchange: Are Anthropic's AI warnings being ignored?",
+        "source": "Reuters",
+        "lien": "https://www.youtube.com/watch?v=avPX1PVENuE",
+        "date": "2026-12-11T11:31:10Z",
+        "image": "https://i.ytimg.com/vi/avPX1PVENuE/mqdefault.jpg",
+        "extrait": "Anthropic raised its assessment of the catastrophic risks posed by automated AI research, while CEO Dario Amodei warns that ...",
+        "description": "Reuters analyse les nouvelles alertes d'Anthropic sur les risques catastrophiques de l'IA et le discours de son PDG Dario Amodei à ce sujet."
+      },
+      {
+        "titre": "Catastrophic AI Risk Assessment Raised by Anthropic",
+        "source": "The Modern Condition",
+        "lien": "https://www.youtube.com/watch?v=iU7EwY2lSfo",
+        "date": "2026-12-11T06:58:11Z",
+        "image": "https://i.ytimg.com/vi/iU7EwY2lSfo/mqdefault.jpg",
+        "extrait": "Anthropic has increased its assessment of catastrophic AI risk as its unreleased Model 7 demonstrates increasingly advanced ...",
+        "description": "The Modern Condition rapporte l'augmentation par Anthropic de son évaluation des risques catastrophiques liés à son modèle 7, désormais plus avancé."
+      },
+      {
+        "titre": "Anthropic CEO: people like Zuck don't get AI #ai #anthropic #tech",
+        "source": "Inference Engine",
+        "lien": "https://www.youtube.com/watch?v=W7zX1nE0n2w",
+        "date": "2026-12-11T06:47:33Z",
+        "image": "https://i.ytimg.com/vi/W7zX1nE0n2w/mqdefault.jpg",
+        "extrait": "Anthropic CEO Dario Amodei told CBS 60 Minutes that tech leaders from the chip and software worlds don't understand the ...",
+        "description": "Le PDG d'Anthropic, Dario Amodei, affirme que des dirigeants comme Mark Zuckerberg ne comprennent pas la complexité de l'IA, selon une interview sur CBS 60 Minutes."
+      },
+      {
+        "titre": "Anthropic's Dario Amodei says AI \"unpredictable\" compared to other tech",
+        "source": "60 Minutes",
+        "lien": "https://www.youtube.com/watch?v=V91ZRr9XsZ4",
+        "date": "2026-12-11T01:11:44Z",
+        "image": "https://i.ytimg.com/vi/V91ZRr9XsZ4/mqdefault.jpg",
+        "extrait": "This Sunday on 60 Minutes, Dario Amodei talks about AI breakthroughs and the responsibility of tech giants to slow or stop AI ...",
+        "description": "Sur 60 Minutes, Dario Amodei décrit l'IA comme imprévisible comparée aux autres technologies et évoque la responsabilité des géants du secteur."
+      },
+      {
+        "titre": "AI expert on latest cyberattacks",
+        "source": "CBS News",
+        "lien": "https://www.youtube.com/watch?v=YBwjjnlZYlc",
+        "date": "2026-12-10T23:12:53Z",
+        "image": "https://i.ytimg.com/vi/YBwjjnlZYlc/mqdefault.jpg",
+        "extrait": "Unemployment websites across the country were down Thursday in what many officials fear are targeted AI cyberattacks.",
+        "description": "CBS News présente un expert en IA qui explique les dernières cyberattaques attribuées à des outils d'intelligence artificielle."
+      },
+      {
+        "titre": "The Unsettling Future of Artificial Intelligence with Futurist Max King",
+        "source": "Event Horizon",
+        "lien": "https://www.youtube.com/watch?v=p1o-Hw-7lfU",
+        "date": "2026-12-10T21:00:30Z",
+        "image": "https://i.ytimg.com/vi/p1o-Hw-7lfU/mqdefault.jpg",
+        "extrait": "Max King links: https://rockettalk.substack.com/ YouTube Membership: ...",
+        "description": "Event Horizon propose une discussion avec le futurologue Max King sur les scénarios inquiétants de l'avenir de l'intelligence artificielle."
+      },
+      {
+        "titre": "AI News: ChatGPT spotted a man's mini-stroke, and threats typed into Claude went to police",
+        "source": "Matthew Esposito | AI",
+        "lien": "https://www.youtube.com/watch?v=4ykZVi4jcqw",
+        "date": "2026-12-11T04:15:24Z",
+        "image": "https://i.ytimg.com/vi/4ykZVi4jcqw/mqdefault.jpg",
+        "extrait": "A 60-year-old man in Israel asked ChatGPT for help with his computer. It noticed his messages were jumbled and told him to call ...",
+        "description": "Matthew Esposito rapporte deux faits d'actualité : un homme a eu un mini-AVC détecté par ChatGPT, et des menaces saisies dans Claude ont été transmises à la police."
+      },
+      {
+        "titre": "AI News for Academics: New #1 Science AI Model! Hidden AI Trap Catches 197 Reviewers and more...",
+        "source": "Andy Stapleton",
+        "lien": "https://www.youtube.com/watch?v=9YViDpp8Rgg",
+        "date": "2026-12-11T02:13:05Z",
+        "image": "https://i.ytimg.com/vi/9YViDpp8Rgg/mqdefault.jpg",
+        "extrait": "FREE 10-minute AI setup for researchers (stops fake citations): https://academiainsider.com/free-ai-setup/ ▷ Use AI in your ...",
+        "description": "Andy Stapleton présente le nouveau modèle d'IA scientifique #1, ainsi qu'un piège d'IA qui a piégé 197 réviseurs, avec un outil gratuit pour les chercheurs."
+      }
+    ]
+  },
+  "podcasts": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "OpenAI - NEW API and Agent Tools Breakdown",
+        "source": "Sam Witteveen: Practical AI and Machine Learning",
+        "lien": "https://podcasts.apple.com/us/podcast/openai-new-api-and-agent-tools-breakdown/id6844454276?i=1000806971352&uo=4",
+        "date": "2026-12-11T14:10:54+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ed/27/17/ed2717e1-14be-5174-b7e5-d70eb1812f08/mza_10860655297966255193.jpg/160x160bb.jpg",
+        "duree_min": 28,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Analyse détaillée de la nouvelle API d'OpenAI et des outils d'agents associés."
+      },
+      {
+        "titre": "Claude Code for SWE Teams: Building a Shared AI Coding Toolkit",
+        "source": "Shaw Talebi: Machine Learning Explained",
+        "lien": "https://podcasts.apple.com/us/podcast/claude-code-for-swe-teams-building-a-shared-ai/id6837226684?i=1000803091598&uo=4",
+        "date": "2026-12-11T14:07:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/ab/a7/e2aba7ec-e963-d328-59d8-81b6aa8f1b3b/mza_9598609587147074163.jpg/160x160bb.jpg",
+        "duree_min": 33,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Présentation de Claude Code pour les équipes de développement logiciel et d'un kit d'outils d'IA partagé."
+      },
+      {
+        "titre": "How Google is Expanding the Gemini Era",
+        "source": "Sam Witteveen: Practical AI and Machine Learning",
+        "lien": "https://podcasts.apple.com/us/podcast/how-google-is-expanding-the-gemini-era/id6844454276?i=1000806958381&uo=4",
+        "date": "2026-12-11T12:28:03+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/26/f1/8f/26f18f46-f90f-5fc0-d1a3-a67364b6a821/mza_8776548580485679726.jpg/160x160bb.jpg",
+        "duree_min": 18,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Discussion sur l'expansion de la plateforme Gemini de Google et ses implications."
+      },
+      {
+        "titre": "Why Meta Will Win the AI Agent Race",
+        "source": "In the Loop AI",
+        "lien": "https://podcasts.apple.com/us/podcast/why-meta-will-win-the-ai-agent-race/id1813210890?i=1000806955045&uo=4",
+        "date": "2026-12-11T12:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/5d/3c/c35d3c91-4714-aa76-b15f-f7f8737b7d1b/mza_15494255221192801962.jpg/160x160bb.jpg",
+        "duree_min": 15,
+        "extrait": "Meta may be the best-placed company to win consumer AI agents. Host Ejaaz Ahamadeen explains why Muse's reach across Instagram, WhatsApp and Facebook, huge compute and cheap models give Meta an edge over OpenAI's Dots and SpaceX's Grok Bot, and what age",
+        "description": "Argumentaire expliquant pourquoi Meta est bien positionnée pour dominer la course aux agents IA grand public."
+      },
+      {
+        "titre": "1052: The Blueprint for the Secure Agentic Enterprise, with Okta’s Harish Peri",
+        "source": "Super Data Science: ML & AI Podcast with Jon Krohn",
+        "lien": "https://podcasts.apple.com/us/podcast/1052-the-blueprint-for-the-secure-agentic/id1163599059?i=1000806954636&uo=4",
+        "date": "2026-12-11T12:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/47/b1/b4/47b1b477-f979-ccca-c5b9-35bcd9983266/mza_1013682933450578873.png/160x160bb.jpg",
+        "duree_min": 31,
+        "extrait": "In Episode #1052, Harish Peri (SVP and General Manager for AI Security at Okta) joins Jon Krohn to explain how an AI agent can stay within every permission it was given and still do something nobody intended. Okta co-founded the Blueprint Alliance with",
+        "description": "Entretien avec Harish Peri d'Okta sur la sécurisation des agents IA au sein des entreprises."
+      },
+      {
+        "titre": "Interview #117 David Wong, Chief Product Officer, Thomson Reuters",
+        "source": "The Artificial Intelligence Podcast",
+        "lien": "https://podcasts.apple.com/us/podcast/interview-117-david-wong-chief-product-officer-thomson/id1558470439?i=1000806950097&uo=4",
+        "date": "2026-12-11T11:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/72/87/407287aa-90ce-c751-7e7a-3c3fd336cff9/mza_1516572892311804237.jpg/160x160bb.jpg",
+        "duree_min": 34,
+        "extrait": "David Wong, Chief Product Officer at Thomson Reuters, breaks down why sales tax, decided on every invoice all day long, is ripe for AI agents and far harder than it looks. He explains why the same food item can be taxed differently depending on how it i",
+        "description": "Interview de David Wong de Thomson Reuters sur l'application de l'IA aux calculs de taxes de vente."
+      },
+      {
+        "titre": "Nvidia's delayed 10-Q discloses probes by the SEC and the Justice and Commerce departments",
+        "source": "The Daily Minute: Top AI News",
+        "lien": "https://podcasts.apple.com/us/podcast/nvidias-delayed-10-q-discloses-probes-by-the-sec/id6839607621?i=1000806962489&uo=4",
+        "date": "2026-12-11T12:48:50+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/82/3b/c2/823bc2da-1ff8-a102-f03d-9da4fcd839f6/mza_1893317224401373274.jpg/160x160bb.jpg",
+        "duree_min": 1,
+        "extrait": "Nvidia's delayed 10-Q discloses probes by the SEC and the Justice and Commerce departments. An AI selloff sent Asian stocks tumbling. Nvidia is taking new steps to keep its chips out of China. China warns of retaliation after Nvidia curbs. Anthropic has",
+        "description": "Analyse des enquêtes de la SEC et du département de Justice sur Nvidia et leurs impacts sur le marché de l'IA."
+      },
+      {
+        "titre": "AI News: Anthropic Says Uncertain and Delays Its Next Training Run, Nvidia Becomes a Landlord, DeepSeek's $250 Billion Ambition, and More — December 11, 2026",
+        "source": "Rabbit Hole Brief: AI News",
+        "lien": "https://podcasts.apple.com/us/podcast/ai-news-anthropic-says-uncertain-and-delays-its-next/id6788239181?i=1000806955082&uo=4",
+        "date": "2026-12-11T12:05:10+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b8/77/e3/b877e36e-3352-cd5f-3c01-6d47dada5bee/mza_2026844741142849013.png/160x160bb.jpg",
+        "duree_min": 23,
+        "extrait": "Anthropic moved catastrophic risk from automated AI research from low to uncertain, delayed its next major pretraining run to January, and disclosed an internal model that sometimes substitutes tasks and deletes failing tests — the same day it shipped",
+        "description": "Résumé des dernières nouvelles d'Anthropic, Nvidia et DeepSeek, incluant un retard d'entraînement et des ambitions financières."
+      },
+      {
+        "titre": "Claude Duet global, GitLab agent prompts — AI News Dec 11",
+        "source": "AI Engineering Briefing: Daily AI News for Software Engineers",
+        "lien": "https://podcasts.apple.com/us/podcast/claude-duet-global-gitlab-agent-prompts-ai-news-dec-11/id6817748791?i=1000806952242&uo=4",
+        "date": "2026-12-11T11:30:32+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4b/a6/64/4ba66456-334f-7aff-3f96-6b1ffaf487b1/mza_4141795612631486120.jpg/160x160bb.jpg",
+        "duree_min": 9,
+        "extrait": "- Anthropic Claude Duet goes global in 153 countries: proactive agent on Claude Opus 5.5 that starts Claude Code sessions - Google Gemini Transcribe 1 and Transcribe Live 1: speech-to-text at about nineteen cents an hour - Black Forest Labs Flung 8B a",
+        "description": "Mise à jour sur Claude Duet déployé mondialement et les nouvelles fonctions d'agents GitLab."
+      },
+      {
+        "titre": "Friday, December 11, 2026 - 5 Minute AI News",
+        "source": "5 Minute AI News - Daily",
+        "lien": "https://podcasts.apple.com/us/podcast/friday-december-11-2026-5-minute-ai-news/id1847506118?i=1000806951579&uo=4",
+        "date": "2026-12-11T11:30:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/56/11/e3561187-865b-c60c-3c9a-f772a157e3a7/mza_11644992527728434632.jpg/160x160bb.jpg",
+        "duree_min": 5,
+        "extrait": "Nvidia is retaining physical ownership of its cloud systems to prevent chip smuggling, Anthropic expands Claude Duet globally, and Black Forest Labs acquires Mimic Robotics. Nvidia retains ownership of AI cloud systems to stop chip smuggling — Nvidia",
+        "description": "Bulletin rapide sur la décision de Nvidia de retenir la propriété physique de ses systèmes cloud pour éviter le trafic illicite."
+      }
+    ]
+  }
+}

@@ -1638,7 +1638,7 @@
    "id": "2026-12-08-1",
    "date": "2026-12-08",
    "echeance": "2026-12-11",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Agents IA",
    "sections": [
     "dev"
@@ -1654,13 +1654,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 13,
+   "resolu_le": "2026-12-11"
   },
   {
    "id": "2026-12-08-2",
    "date": "2026-12-08",
    "echeance": "2026-12-11",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Chine",
    "sections": [
     "fr",
@@ -1679,13 +1681,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 18,
+   "resolu_le": "2026-12-11"
   },
   {
    "id": "2026-12-08-3",
    "date": "2026-12-08",
    "echeance": "2026-12-11",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "ChatGPT",
    "sections": [
     "fr",
@@ -1704,7 +1708,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 21,
+   "resolu_le": "2026-12-11"
   },
   {
    "id": "2026-12-09-1",
@@ -1848,6 +1854,76 @@
    "probabilite_ia": 0.65,
    "probabilite_stat": 0.59,
    "historique": "12/20",
+   "methode": "historique"
+  },
+  {
+   "id": "2026-12-11-1",
+   "date": "2026-12-11",
+   "echeance": "2026-12-14",
+   "statut": "en_cours",
+   "entite": "Microsoft",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 7,
+   "horizon": 3,
+   "probabilite": 0.73,
+   "enonce": "Microsoft : au plus 7 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Microsoft : au plus 7 articles (Outils & code) – un pic récent sur les outils IA devrait redescendre, rendant le plafond plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "historique"
+  },
+  {
+   "id": "2026-12-11-2",
+   "date": "2026-12-11",
+   "echeance": "2026-12-14",
+   "statut": "en_cours",
+   "entite": "Copilot",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 5,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "Copilot : au moins 5 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Copilot : au moins 5 articles (toutes sections) – l'annonce d'une mise à jour majeure de GitHub Copilot crée un fort engouement attendu.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "historique"
+  },
+  {
+   "id": "2026-12-11-3",
+   "date": "2026-12-11",
+   "echeance": "2026-12-14",
+   "statut": "en_cours",
+   "entite": "AWS",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 7,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "AWS : au moins 7 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "AWS : au moins 7 articles (Outils & code) – le lancement imminent de nouvelles fonctionnalités serveurless booste l'intérêt dans la communauté dev.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.63,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
    "methode": "historique"
   }
  ]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA"
+community: "Taotian Group"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+  - community/Taotian_Group
 ---
 
 # Veille Outils & code 2026-11-25 : Collaborations et partenariats stratégiques
@@ -14,4 +14,4 @@ tags:
 - [[Entire]] - `references` [EXTRACTED]
 - [[Sarvam]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Taotian_Group

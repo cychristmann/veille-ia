@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-21"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Gemini_4_Hydrogen
 ---
 
 # Veille Outils & code 2026-11-15 (T4)
@@ -14,4 +14,4 @@ tags:
 - [[AWS Emulator]] - `references` [EXTRACTED]
 - [[Amazon SageMaker Canvas]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen

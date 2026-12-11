@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-24 (T4)"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T4
+  - community/FBI
 ---
 
 # Crystal Typhoon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4
+#graphify/concept #graphify/EXTRACTED #community/FBI

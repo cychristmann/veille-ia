@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-26 : Éthique et société
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[CircleCI Smarter Testing]] - concept - veilles/veille-ia-dev-2026-12-06-t5.md
-- [[Veille Outils & code 2026-12-06  Autres articles]] - document - veilles/veille-ia-dev-2026-12-06-t5.md
+- [[Airtable]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t1.md"
 type: "document"
-community: "Siemens"
+community: "US Legislation on AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/US_Legislation_on_AI
 ---
 
 # Veille France 2026-12-03 : Industrie et compétitivité européenne
@@ -18,4 +18,4 @@ tags:
 - [[Mistral AI]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Siemens
+#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI

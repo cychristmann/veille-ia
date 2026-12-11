@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "document"
-community: "Veille France 2026-12-06 : Sécurité et chiffrement"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06__Sécurité_et_chiffrement
+  - community/NSA
 ---
 
 # Dossier: Cyberattaques massives assistées par IA
@@ -16,4 +16,4 @@ tags:
 - [[FBI]] - `references` [EXTRACTED]
 - [[US Department of Labor]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06__Sécurité_et_chiffrement
+#graphify/document #graphify/EXTRACTED #community/NSA

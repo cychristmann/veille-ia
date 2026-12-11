@@ -28,18 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Fable 5.2_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
 - 1 edge to [[_COMMUNITY_MCP]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA_1]]
 
 ## Top bridge nodes
 - [[Datasette]] - degree 13, connects to 7 communities

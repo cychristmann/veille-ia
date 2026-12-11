@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t6.md"
 type: "document"
-community: "Nemotron 3 Nano"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # 恒生科指六连跌，市场忧AI投入侵蚀现金流｜市场观察
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-18  Impact sociétal et perception]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

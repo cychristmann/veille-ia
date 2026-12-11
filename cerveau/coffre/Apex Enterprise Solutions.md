@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Alibaba"
+community: "Discovery Loop"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Discovery_Loop
 ---
 
 # Apex Enterprise Solutions
@@ -14,4 +14,4 @@ tags:
 - [[Alibaba]] - `references` [EXTRACTED]
 - [[US Department of Commerce]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-3.md"
 type: "concept"
-community: "Thales"
+community: "T-Head"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Thales
+  - community/T-Head
 ---
 
 # HypAIRion
@@ -14,4 +14,4 @@ tags:
 - [[Ministère des Forces armées]] - `references` [INFERRED]
 - [[Mirage 2000D]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Thales
+#graphify/concept #graphify/INFERRED #community/T-Head

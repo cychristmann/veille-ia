@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-23 : Matériel & puissance de calcul IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Brave]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[NEAR AI]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[Veille États-Unis 2026-11-09  Autres articles]] - document - veilles/veille-ia-us-2026-11-09-t6.md
+- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
+- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
+- [[Russie]] - concept - dossiers/2026-11-25-1.md
+- [[États-Unis]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,4 +24,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-09  Autres articles]] - degree 3, connects to 1 community
+- [[États-Unis]] - degree 3, connects to 1 community

@@ -4,12 +4,12 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-10 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-11 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
     "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-04"
+    "reprise_refusee": "2026-12-11"
    },
    "KDnuggets": {
     "depuis": "2026-12-09",
@@ -20,14 +20,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-10 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-11 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-10 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-11 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -550,29 +550,79 @@
    "motif": "score 78.7/100 sur 5 nuits, contre 81.9 avant (-3.2 ; gain exigé : +2.0)",
    "raison": "L'expérience sur les candidats aux États-Unis a dégradé le score global, la modification est donc annulée.",
    "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-11",
+   "action": "adopter",
+   "section": "us",
+   "source": "PPC Land",
+   "motif": "5 article(s) retenu(s) en 7 nuits d'essai, 9 écarté(s), 0 panne(s)",
+   "raison": "Adopter PPC Land aux États‑Unis, il a déjà fourni des articles pertinents.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-11",
+   "action": "adopter",
+   "section": "fr",
+   "source": "NeoTeo",
+   "motif": "12 article(s) retenu(s) en 7 nuits d'essai, 6 écarté(s), 0 panne(s)",
+   "raison": "Adopter NeoTeo en France, les résultats sont satisfaisants.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-11",
+   "action": "garder_reglage",
+   "section": "fr",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score 81.5/100 sur 5 nuits, contre 78.3 avant (+3.2 ; gain exigé : +2.0)",
+   "raison": "Conserver le réglage candidats ×1.8 en France, le score a dépassé le gain exigé.",
+   "resultat": "réglage gardé"
+  },
+  {
+   "date": "2026-12-11",
+   "action": "experimenter",
+   "section": "us",
+   "source": "part de Google Actualités 1.0 → 0.8",
+   "motif": "score actuel 80.8/100",
+   "raison": "Réduire la part de Google Actualités à 0.8 améliore le taux de liens directs.",
+   "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-11",
+   "action": "decouvrir",
+   "section": "toutes",
+   "source": "nouveaux médias",
+   "motif": "dernière recherche il y a 7 jours",
+   "raison": "Découvrir de nouveaux médias pour diversifier les sources, surtout en Chine.",
+   "resultat": "mis à l'essai : The Register (Outils & code), Nieman Journalism Lab (États-Unis)"
+  },
+  {
+   "date": "2026-12-11",
+   "action": "relancer",
+   "section": "cn",
+   "source": "section Chine",
+   "motif": "seulement 20 articles sur 50 (en panne : Google Actualités)",
+   "raison": "Relancer la veille Chine pour atteindre les 50 articles manquants.",
+   "resultat": "22 articles après relance (encore en panne : Google Actualités)"
   }
  ],
  "essais": {
   "us": {
-   "PPC Land": {
-    "depuis": "2026-12-04",
-    "domaine": "ppc.land",
-    "raison": "24 articles IA sur 79 (≈30 %) avec un focus clair sur l'IA appliquée au marketing/tech, source fiable."
+   "Nieman Journalism Lab": {
+    "depuis": "2026-12-11",
+    "domaine": "niemanlab.org",
+    "raison": "Nieman Journalism Lab est une référence académique en journalisme, avec 10 articles IA sur 26, très pertinent pour la veille."
    }
   },
-  "fr": {
-   "NeoTeo": {
-    "depuis": "2026-12-04",
-    "domaine": "neoteo.com",
-    "raison": "12 articles IA sur 50 (24 %) avec des titres clairement centrés IA, média francophone sérieux et spécialisé."
+  "dev": {
+   "The Register": {
+    "depuis": "2026-12-11",
+    "domaine": "theregister.com",
+    "raison": "10 articles IA sur 50 (20 %) avec un ton technique et analytique, source reconnue dans le domaine tech."
    }
   }
  },
  "lecons": [
-  {
-   "date": "2026-11-20",
-   "texte": "Pour les sections où les liens directs sont très faibles, réduire la dépendance à Google Actualités et chercher davantage de sources directes améliore la qualité des références."
-  },
   {
    "date": "2026-11-21",
    "texte": "Pour les sections où les liens directs sont très faibles, comme la Chine, il faut diversifier rapidement les sources et réduire la dépendance aux agrégateurs afin d'augmenter la proportion de liens directs."
@@ -608,9 +658,13 @@
   {
    "date": "2026-12-09",
    "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
+  },
+  {
+   "date": "2026-12-11",
+   "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
   }
  ],
- "derniere_decouverte": "2026-12-04",
+ "derniere_decouverte": "2026-12-11",
  "reglages": {
   "cn": {
    "part_google": 0.8,
@@ -622,7 +676,7 @@
    "marge": 1.8
   },
   "us": {
-   "part_google": 1.0,
+   "part_google": 0.8,
    "heures_min": 24,
    "marge": 1.5
   },
@@ -633,15 +687,6 @@
   }
  },
  "experiences": {
-  "fr": {
-   "param": "marge",
-   "avant": 1.5,
-   "apres": 1.8,
-   "base": 78.3,
-   "seuil": 2.0,
-   "depuis": "2026-12-06",
-   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en France devrait améliorer la diversité des sources et le taux de liens directs."
-  },
   "dev": {
    "param": "marge",
    "avant": 1.5,
@@ -659,6 +704,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-09",
    "hypothese": "Réduire la part de Google Actualités à 0.8 pour la Chine devrait augmenter le pourcentage de liens directs sans perdre de pertinence."
+  },
+  "us": {
+   "param": "part_google",
+   "avant": 1.0,
+   "apres": 0.8,
+   "base": 80.8,
+   "seuil": 2.0,
+   "depuis": "2026-12-11",
+   "hypothese": "Réduire la part de Google Actualités à 0.8 améliore le taux de liens directs."
   }
  },
  "experiences_passees": [
@@ -773,6 +827,19 @@
    "fin": "2026-12-10",
    "score_apres": 78.7,
    "verdict": "annule"
+  },
+  {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 78.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-06",
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en France devrait améliorer la diversité des sources et le taux de liens directs.",
+   "section": "fr",
+   "fin": "2026-12-11",
+   "score_apres": 81.5,
+   "verdict": "garde"
   }
  ],
  "sections_passees": [

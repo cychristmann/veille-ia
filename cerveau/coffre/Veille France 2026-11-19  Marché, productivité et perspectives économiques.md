@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t5.md"
 type: "document"
-community: "Dossier : Vers un cadre mondial de sécurité de l’IA"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+  - community/NSA_National_Security_Agency
 ---
 
 # Veille France 2026-11-19 : Marché, productivité et perspectives économiques
@@ -18,4 +18,4 @@ tags:
 - [[Recrutement en IA]] - `references` [EXTRACTED]
 - [[Startups IA azuréennes]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+#graphify/document #graphify/EXTRACTED #community/NSA_National_Security_Agency

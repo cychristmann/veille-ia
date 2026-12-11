@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Veille France 2026-11-25"
+community: "Neo4j"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Neo4j
 ---
 
 # Neo4j
@@ -18,4 +18,4 @@ tags:
 - [[Haystack 3.0]] - `references` [EXTRACTED]
 - [[Salesforce]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/concept #graphify/EXTRACTED #community/Neo4j

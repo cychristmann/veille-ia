@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0077.md"
 type: "document"
-community: "Microsoft"
+community: "Claude"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Claude
 ---
 
 # Feuilleton: Débat international et alertes sur le contrôle et les risques de perte de contrôle de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Microsoft
+#graphify/document #graphify/EXTRACTED #community/Claude

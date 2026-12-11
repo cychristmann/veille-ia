@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0017.md"
+source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "concept"
-community: "Discovery Loop"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/Copilot
 ---
 
 # CLARA
@@ -14,4 +14,4 @@ tags:
 - [[Bioreactors]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-13  Applications & Outils IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/Copilot

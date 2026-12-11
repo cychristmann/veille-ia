@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t3.md"
 type: "concept"
-community: "Dossier: L'IA menace la cryptographie"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # AWS Budgets
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IAM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

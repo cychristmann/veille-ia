@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "Veille Outils & code 2026-11-21 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/Veille_Outils__code_2026-11-21__Autres_articles
 ---
 
 # Veille Outils & code 2026-11-21 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Autres_articles

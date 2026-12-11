@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Veille France 2026-12-06"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/Jensen_Huang
 ---
 
 # Comité de stabilité financière (FSB)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

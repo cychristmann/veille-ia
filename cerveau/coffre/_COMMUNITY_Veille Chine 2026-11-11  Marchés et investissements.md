@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Veille Chine 2026-11-11 : Marchés et investissements
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-11__Marchés_et_investissements
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-11  Marchés et investissements]] - degree 6, connects to 2 communities

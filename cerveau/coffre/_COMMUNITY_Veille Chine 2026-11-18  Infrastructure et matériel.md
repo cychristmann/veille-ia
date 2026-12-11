@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Veille Chine 2026-11-18 : Infrastructure et matériel
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Dario Amodei (Anthropic)]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Entire Git Forge：面向编码智能体重构 Git 协作方式]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - document - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[智能体 AI 架构：当前挑战与未来机遇]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 3 communities
+- [[Dario Amodei (Anthropic)]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-3.md"
 type: "code"
-community: "Veille France 2026-12-05"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # YouTube
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - `references` [EXTRACTED]
 - [[Waleed Diab]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

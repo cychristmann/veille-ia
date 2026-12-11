@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t3.md"
 type: "concept"
-community: "DeepMind"
+community: "OpenRouter"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/OpenRouter
 ---
 
 # JPMorgan Chase
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/OpenRouter

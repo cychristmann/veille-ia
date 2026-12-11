@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Financement et marché"
+community: "T-Head"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Financement_et_marché
+  - community/T-Head
 ---
 
 # Emmanuel Macron
@@ -25,6 +25,7 @@ tags:
 - [[Veille France 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10  IA militaire et défense]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[École de guerre]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché
+#graphify/concept #graphify/EXTRACTED #community/T-Head

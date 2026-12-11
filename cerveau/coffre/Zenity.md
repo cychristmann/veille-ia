@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0074.md"
+source_file: "veilles/veille-ia-sec-2026-12-11-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "Libertify"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Libertify
 ---
 
 # Zenity
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[F5]] - `references` [EXTRACTED]
 - [[Feuilleton F5 rachète Zenity]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-11 T1]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Libertify

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t2.md"
 type: "document"
-community: "NVIDIA MPS"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/AI_Act
 ---
 
 # Veille France 2026-12-09 : Régulation et gouvernance
@@ -19,4 +19,4 @@ tags:
 - [[Gravitee]] - `references` [EXTRACTED]
 - [[Stack Overflow]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/document #graphify/EXTRACTED #community/AI_Act

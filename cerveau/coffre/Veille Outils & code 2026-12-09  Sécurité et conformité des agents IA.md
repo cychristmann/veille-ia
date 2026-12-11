@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
+#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
-- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
+- [[Git]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Veille Chine 2026-12-11 Productivité et coûts IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 

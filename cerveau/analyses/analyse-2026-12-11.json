@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-11",
+ "analyses": [
+  {
+   "signal": "montée",
+   "titre": "AWS intensifie la gouvernance et la sécurité des agents IA",
+   "constat": "Le 10 décembre 2026, AWS a publié trois notes liées à ses outils d’agents IA : une fonctionnalité d’insights continus dans Amazon Bedrock AgentCore pour suivre les échecs d’agents (AWS Machine Learning), un prototype de gouvernance avec des passeports signés pour valider les actions des agents (Superpower Daily et AWS Machine Learning), et l’extension de la suite Continuum avec des outils de sécurité pour détecter les paquets malveillants et tracer les agents (IT Brief Australia).",
+   "pourquoi": "Ces annonces montrent qu’AWS mise sur la maîtrise des risques liés aux agents IA, un enjeu crucial pour les entreprises qui déploient ces technologies à grande échelle. La gouvernance renforcée et les capacités de réponse aux incidents sont susceptibles d’accroître la confiance des clients et d’élargir l’adoption d’AWS Bedrock.",
+   "a_surveiller": "L’évolution de l’adoption d’AgentCore et des outils de sécurité Continuum chez les clients AWS, ainsi que les retours d’expérience sur les passeports d’approbation.",
+   "entites": [
+    "AWS"
+   ],
+   "sources": [
+    {
+     "titre": "On the home turf of AWS and Azure, HP pitches a way around runaway AI cloud bills",
+     "lien": "https://www.geekwire.com/2026/on-the-home-turf-of-aws-and-azure-hp-pitches-a-way-around-runaway-ai-cloud-bills/",
+     "source": "GeekWire"
+    },
+    {
+     "titre": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+     "lien": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+     "source": "AWS Machine Learning"
+    },
+    {
+     "titre": "Hyland and AWS build a prototype to enforce approvals before AI agents act",
+     "lien": "https://superpowerdaily.com/posts/hyland-and-aws-build-a-prototype-to-enforce-approvals-before-ai-agents-act",
+     "source": "Superpower Daily"
+    },
+    {
+     "titre": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+     "lien": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+     "source": "AWS Machine Learning"
+    },
+    {
+     "titre": "AWS expands Continuum with AI agent security tools",
+     "lien": "https://itbrief.com.au/story/aws-expands-continuum-with-ai-agent-security-tools",
+     "source": "IT Brief Australia"
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Leboncoin intégré aux assistants IA d'OpenAI et Meta",
+   "constat": "Le 11 décembre 2026, le JDN rapporte que Leboncoin est désormais accessible depuis Dots, l'assistant personnel d'OpenAI, ainsi que Muse, celui de Meta. Benjamin Retourné, chief product officer de Leboncoin, décrit le serveur MCP qui ouvre les 96 millions d'annonces du site (JDN).",
+   "pourquoi": "Cette intégration marque la première fois que Leboncoin et OpenAI apparaissent conjointement dans un même article, indiquant une convergence des plateformes de petites annonces avec les agents IA. Cela pourrait accroître la visibilité des annonces et transformer la façon dont les utilisateurs interagissent avec le marché en ligne via des assistants conversationnels.",
+   "a_surveiller": "Observer les retours des utilisateurs et les éventuels partenariats supplémentaires entre Leboncoin et d'autres assistants IA dans les semaines à venir.",
+   "entites": [
+    "Leboncoin",
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "titre": "\"Leboncoin doit devenir la plateforme préférée des agents IA\"",
+     "lien": "https://www.journaldunet.com/intelligence-artificielle/1560199-nous-voulons-que-leboncoin-devienne-la-plateforme-preferee-des-agents-ia/",
+     "source": "JDN"
+    }
+   ]
+  },
+  {
+   "signal": "déclin",
+   "titre": "Absence de nouvelles d'Altman malgré un discours sur les startups IA",
+   "constat": "Le 7 décembre 2026, Sam Altman a déclaré que les startups composées de trois fondateurs et d’une flotte d’agents IA offrent un aperçu de l’économie future (markets.businessinsider.com, Brief IA, IT之家). Aucun article n’a été publié les deux jours suivants, ce qui explique la chute à zéro des notes de veille sur Altman.",
+   "pourquoi": "Cette absence de couverture suggère un ralentissement de l'attention médiatique autour d'Altman, malgré la pertinence de son propos sur les modèles d’entreprise basés sur l'IA. Le signal de déclin pourrait indiquer une moindre visibilité publique ou un manque d'événements majeurs à relayer.",
+   "a_surveiller": "Surveiller les publications des prochains jours pour détecter un éventuel regain d'intérêt ou de nouvelles interventions d'Altman.",
+   "entites": [
+    "Sam Altman"
+   ],
+   "sources": [
+    {
+     "titre": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
+     "lien": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
+     "source": "markets.businessinsider.com"
+    },
+    {
+     "titre": "Sam Altman anticipe une économie portée par les agents IA",
+     "lien": "https://www.briefia.fr/article/sam-altman-anticipe-une-economie-portee-par-les-agents-ia",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态",
+     "lien": "https://www.ithome.com/1/037/997.htm",
+     "source": "IT之家"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

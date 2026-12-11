@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-28 : Infrastructure et calcul"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

@@ -1,34 +1,22 @@
 ---
 type: community
-members: 21
+members: 9
 ---
 
 # Discovery Loop
 
-**Members:** 21 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Adobe MAX 2026]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Bioreactors]] - concept - feuilletons/f-0017.md
-- [[CAA]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[CLARA]] - concept - feuilletons/f-0017.md
-- [[Daft Punk]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[DeepL Aure]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[ECHO]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[GTA VI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Google DeepMind Hurricane Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Japanese Bias in AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Kick]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Krea]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[LEGO]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[MiniMax Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Mozart AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Ogilvy]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[Palo]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Project Screen Test]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Project Sight Span]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Veille Chine 2026-11-11  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Veille France 2026-11-13  Applications & Outils IA]] - document - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
+- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
+- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
+- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hugging Face]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
+- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
+- [[Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +26,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_Trump Administration]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-13  Applications & Outils IA]] - degree 10, connects to 1 community
+- [[Hugging Face]] - degree 14, connects to 7 communities
+- [[AI Cyberattack]] - degree 7, connects to 5 communities
+- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[Nvidia envisage d'acheter Hugging Face]] - degree 2, connects to 1 community

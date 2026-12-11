@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t3.md"
 type: "concept"
-community: "LlamaFactory"
+community: "Lumbra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LlamaFactory
+  - community/Lumbra
 ---
 
 # Citrini
 
-#graphify/concept #graphify/EXTRACTED #community/LlamaFactory
+#graphify/concept #graphify/EXTRACTED #community/Lumbra

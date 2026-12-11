@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "document"
-community: "YouTube"
+community: "Veille Chine 2026-11-30 : Outils et plateformes IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
@@ -21,4 +21,4 @@ tags:
 - [[iFlytek (科大讯飞)]] - `references` [EXTRACTED]
 - [[openKylin]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/YouTube
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA

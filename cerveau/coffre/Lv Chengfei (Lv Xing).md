@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t5.md"
 type: "concept"
-community: "AWS credsd daemon"
+community: "TSMC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_credsd_daemon
+  - community/TSMC
 ---
 
 # Lv Chengfei (Lv Xing)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Taotian Group]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon
+#graphify/concept #graphify/EXTRACTED #community/TSMC

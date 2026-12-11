@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - `references` [EXTRACTED]
 - [[Yinka Omole]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

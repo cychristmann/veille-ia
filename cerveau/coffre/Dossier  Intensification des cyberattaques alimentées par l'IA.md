@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "document"
-community: "IBM"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Amazon
 ---
 
 # Dossier : Intensification des cyberattaques alimentées par l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Office fédéral de la cybersécurité (OFCS)]] - `references` [EXTRACTED]
 - [[RevueTech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/Amazon

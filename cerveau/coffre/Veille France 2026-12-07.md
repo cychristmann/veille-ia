@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
 type: "document"
-community: "Veille France 2026-12-07"
+community: "HM Treasury"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-07
+  - community/HM_Treasury
 ---
 
 # Veille France 2026-12-07
@@ -22,4 +22,4 @@ tags:
 - [[Taylor Finley]] - `references` [EXTRACTED]
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-07
+#graphify/document #graphify/EXTRACTED #community/HM_Treasury

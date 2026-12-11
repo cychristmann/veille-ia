@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t1.md"
 type: "document"
-community: "Storm-3358"
+community: "Veille Chine 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Storm-3358
+  - community/Veille_Chine_2026-11-22
 ---
 
 # Veille Chine 2026-11-29: Agents et plateformes IA
@@ -14,4 +14,4 @@ tags:
 - [[Chatterfly]] - `references` [EXTRACTED]
 - [[teamai-cli]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Storm-3358
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-22

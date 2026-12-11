@@ -12,5 +12,7 @@ tags:
 
 ## Connections
 - [[Gemini]] - `references` [EXTRACTED]
+- [[Google]] - `references` [INFERRED]
+- [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Gemini

@@ -31,15 +31,15 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-11]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28]]
+- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
 - 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 - 1 edge to [[_COMMUNITY_Doubao]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
 - [[DeepSeek]] - degree 14, connects to 8 communities

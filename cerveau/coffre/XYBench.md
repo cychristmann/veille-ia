@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-13 : Industrie et fabrication"
+community: "Veille Outils & code 2026-12-07 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+  - community/Veille_Outils__code_2026-12-07__Autres_articles
 ---
 
 # XYBench
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-14  Bibliothèques, outils et releases open‑source]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Industrie_et_fabrication
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07__Autres_articles

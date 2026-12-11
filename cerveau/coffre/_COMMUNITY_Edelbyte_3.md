@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ramp]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
+- [[Crypto Briefing]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

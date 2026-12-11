@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-11-10  Régulation et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-11-10-t3.md
-- [[复旦发展研究院]] - concept - veilles/veille-ia-cn-2026-11-10-t3.md
+- [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - document - feuilletons/f-0038.md
+- [[Puces photoniques]] - concept - feuilletons/f-0038.md
 
 ## Live Query (requires Dataview plugin)
 

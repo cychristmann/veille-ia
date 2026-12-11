@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t3.md"
 type: "concept"
-community: "Veille France 2026-12-06"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/Technical_Marking
 ---
 
 # Inkling 2 Mini
@@ -15,4 +15,4 @@ tags:
 - [[Ollama]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

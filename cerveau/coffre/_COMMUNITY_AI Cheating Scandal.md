@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
-- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Nubia]] - concept - veilles/veille-ia-fr-2026-11-12-t5.md
+- [[Veille France 2026-11-12  Produits grand public et IA générative]] - document - veilles/veille-ia-fr-2026-11-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 

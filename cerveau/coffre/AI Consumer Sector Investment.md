@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # AI Consumer Sector Investment
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-28]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

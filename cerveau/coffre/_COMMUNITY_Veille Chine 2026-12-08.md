@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_Doubao]]
 
 ## Top bridge nodes

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

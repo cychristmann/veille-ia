@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "SAP"
+community: "Ant"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Ant
 ---
 
 # LingSante
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ant]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Ant

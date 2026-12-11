@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
-- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[Archon]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

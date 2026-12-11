@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Dossier : IA générative : un nouveau vecteur de menaces nucléaires
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
-- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
-- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
-- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
+- [[DOJ]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Getty Images]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Gov. Abigail Spanberger]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Stability AI]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - document - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +26,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_NSA]]
 
 ## Top bridge nodes
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - degree 4, connects to 1 community
+- [[DOJ]] - degree 3, connects to 1 community

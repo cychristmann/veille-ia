@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[datasette-cluster-map]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[datasette-leaflet]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[Risques et dysfonctionnements liés à l'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t6.md
+- [[Veille France 2026-11-20  Autres articles]] - document - veilles/veille-ia-fr-2026-11-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

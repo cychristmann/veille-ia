@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AWS Nitro Sandboxes]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Electron]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[F.A.S.T. AI Coding Copilot]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Obsidian Skills]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[OpenCrawl]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Orca]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[PyTorch GreenLight]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[RADAR]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
-- [[Stacktrace]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Storage Lens]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[T3 Code]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Veille Outils & code 2026-11-29]] - document - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Verified Garbage]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[AWS Emulator]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[AWS Quick]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Agent Toolkit for AWS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[CentralSquare Technologies]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[ClawDOS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Eclipse]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Gemini Computer Use]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Mastra]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Meta Ads]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Nemotron-Labs-Sigma]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +32,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_JPMorgan]]
-- 2 edges to [[_COMMUNITY_Datasette]]
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_AI Gateway]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_MCP]]
+- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_AI Agents]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Claude Meetings_1]]
+- 1 edge to [[_COMMUNITY_Ogletree Deakins Doubles Down on AI Training for First-Years]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_FBI_1]]
+- 1 edge to [[_COMMUNITY_Devin]]
+- 1 edge to [[_COMMUNITY_Perplexity_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 8 communities
-- [[T3 Code]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 8 communities
+- [[AWS Emulator]] - degree 8, connects to 5 communities
+- [[AWS Quick]] - degree 6, connects to 3 communities
+- [[Meta TLX]] - degree 2, connects to 1 community
+- [[CentralSquare Technologies]] - degree 2, connects to 1 community

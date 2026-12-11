@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t5.md"
 type: "document"
-community: "FBI"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-12-02
 ---
 
 # Veille Chine 2026-11-13 : Applications et services IA
@@ -17,4 +17,4 @@ tags:
 - [[Orphan AI Agents Management]] - `references` [EXTRACTED]
 - [[PPIO OpenDesign]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

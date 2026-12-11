@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/Jensen_Huang
 ---
 
 # Federal Reserve
@@ -20,4 +20,4 @@ tags:
 - [[Risques financiers liés à l'IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

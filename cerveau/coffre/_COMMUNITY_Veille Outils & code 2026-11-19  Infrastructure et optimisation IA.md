@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # Veille Outils & code 2026-11-19 : Infrastructure et optimisation IA
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
+- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
+- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
+- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
+- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
+- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
+- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
+- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Claude_2]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
-- [[DaisyRose-27B]] - degree 3, connects to 2 communities
-- [[Foundry IQ]] - degree 3, connects to 2 communities
+- [[ICAID]] - degree 13, connects to 4 communities
+- [[OTAN]] - degree 2, connects to 1 community

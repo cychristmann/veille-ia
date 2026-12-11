@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille France 2026-11-30 : Usages sociétaux et éthiques
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Epita]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[France Tourisme Tech]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Institut national pour l’évaluation et la sécurité de l’intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Meta AI Data Center (Louisiana)]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Veille France 2026-12-10]] - document - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Virage AI]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
+- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
+- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
+- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +24,6 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Sécurité et chiffrement]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-10]] - degree 9, connects to 5 communities
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities

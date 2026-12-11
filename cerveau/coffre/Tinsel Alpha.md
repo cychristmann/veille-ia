@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t2.md"
 type: "concept"
-community: "AI Gateway"
+community: "MCP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Gateway
+  - community/MCP
 ---
 
 # Tinsel Alpha
@@ -14,4 +14,4 @@ tags:
 - [[AI Gateway]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Gateway
+#graphify/concept #graphify/EXTRACTED #community/MCP

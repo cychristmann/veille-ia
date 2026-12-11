@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t1.md"
 type: "document"
-community: "Thales"
+community: "T-Head"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Thales
+  - community/T-Head
 ---
 
 # Veille France 2026-12-10 : IA militaire et défense
@@ -14,4 +14,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Thales]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Thales
+#graphify/document #graphify/EXTRACTED #community/T-Head

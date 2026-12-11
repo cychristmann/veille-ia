@@ -1,37 +1,33 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Agorapulse]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Archie]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +35,20 @@ members: 24
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-22
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 8 communities
+- [[Archie]] - degree 3, connects to 1 community
+- [[DGX Spark]] - degree 2, connects to 1 community
+- [[Picsart Platform]] - degree 2, connects to 1 community

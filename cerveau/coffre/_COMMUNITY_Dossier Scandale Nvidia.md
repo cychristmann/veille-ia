@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[LLM Training]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 

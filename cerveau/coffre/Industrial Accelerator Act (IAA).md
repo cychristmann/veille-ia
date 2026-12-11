@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "NVIDIA"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Industrial Accelerator Act (IAA)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

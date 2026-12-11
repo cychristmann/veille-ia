@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Veille France 2026-12-10  Régulation, gouvernance et souveraineté]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Trump_Administration

@@ -1,30 +1,25 @@
 ---
 type: community
-members: 17
+members: 12
 ---
 
 # Veille Outils & code 2026-11-21
 
-**Members:** 17 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AWS Emulator]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Agent Toolkit for AWS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Agorapulse]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Archie]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[ClawDOS]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Eclipse]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Gemini Computer Use]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Mastra]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Nemotron-Labs-Sigma]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Smithy API Models]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Tamekoshi]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Veille Outils & code 2026-11-15 (T4)]] - document - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Veille Outils & code 2026-11-21]] - document - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[WiCi Infer]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Bharat Semi]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Feuilleton Alibaba dévoile le modèle de base Qwen4-Max]] - document - feuilletons/f-0026.md
+- [[Hy4 flash]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
+- [[IA dans la santé]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[MotrixSim1.0]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
+- [[Qwen4-Max]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Veille Chine 2026-11-16  Modèles et fondations]] - document - veilles/veille-ia-cn-2026-11-16-t1.md
+- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - document - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Veille France 2026-11-28  Santé et médecine]] - document - veilles/veille-ia-fr-2026-11-28-t4.md
+- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Vercel]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,24 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
-- 3 edges to [[_COMMUNITY_Adobe MAX 2026]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Devin]]
-- 1 edge to [[_COMMUNITY_Perplexity]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 1 edge to [[_COMMUNITY_AWS Quick]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_2]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-21]] - degree 23, connects to 9 communities
-- [[AWS Emulator]] - degree 8, connects to 4 communities
-- [[Archie]] - degree 3, connects to 1 community
-- [[Amazon SageMaker Canvas]] - degree 3, connects to 1 community
-- [[Meta TLX]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
+- [[Vercel]] - degree 3, connects to 2 communities
+- [[Hy4 flash]] - degree 3, connects to 2 communities
+- [[Qwen4-Max]] - degree 6, connects to 1 community
+- [[Veille France 2026-11-28  Santé et médecine]] - degree 2, connects to 1 community

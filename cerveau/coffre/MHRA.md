@@ -1,16 +1,17 @@
 ---
 source_file: "dossiers/2026-12-06-2.md"
 type: "concept"
-community: "AI Ethics, Security and Regulation"
+community: "Veille États-Unis 2026-12-11 T6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Ethics_Security_and_Regulation
+  - community/Veille_États-Unis_2026-12-11_T6
 ---
 
 # MHRA
 
 ## Connections
 - [[AdvanceGxP]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t4.md"
 type: "concept"
-community: "ONU"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ONU
+  - community/Veille_France_2026-11-10
 ---
 
 # IA et relation humaine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-25  Société, éthique et éducation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ONU
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10

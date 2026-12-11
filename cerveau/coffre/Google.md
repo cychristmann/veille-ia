@@ -1,9 +1,9 @@
 ---
-source_file: "dossiers/2026-11-18-2.md"
-type: "concept"
+source_file: "dossiers/2026-12-02-2.md"
+type: "code"
 community: "Google"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Google
 ---
@@ -18,7 +18,6 @@ tags:
 - [[Agent Compute Engine]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[American Medical Association (AMA)]] - `references` [EXTRACTED]
-- [[Chaîne TV générée par IA]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
 - [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
@@ -32,6 +31,7 @@ tags:
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[Gemini API]] - `references` [EXTRACTED]
+- [[Gemini in Chrome]] - `references` [INFERRED]
 - [[Google AI Plus]] - `references` [INFERRED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Google Search]] - `references` [EXTRACTED]
@@ -78,5 +78,6 @@ tags:
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-11 T5]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/code #graphify/EXTRACTED #community/Google

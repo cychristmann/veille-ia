@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Veille France 2026-11-09 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[2026人工智能与产业数字化创新论坛在博鳌举行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[META接近与Crux AI达成数十亿美元芯片租赁协议]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Nvidia servers hit US$3m in China’s grey market as US closes loopholes]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - document - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[人工智能赋能中小企业全国行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,13 +23,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-11-09__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 3 communities
-- [[Claude Opus 4.8]] - degree 2, connects to 1 community

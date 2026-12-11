@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Veille Chine 2026-11-15 : IA industrielle et technologique
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Blue Origin]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[CESE]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[IAB]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[Rebellions]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[SK Hynix]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Shanghai Universities]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[Veille Chine 2026-11-15  IA industrielle et technologique]] - document - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[Veille France 2026-12-08  Industrie & Infrastructure]] - document - veilles/veille-ia-fr-2026-12-08-t2.md
+- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,21 +20,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Claude_1]]
-- 2 edges to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Marchés financiers et investissements IA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-15  IA industrielle et technologique]] - degree 8, connects to 6 communities
-- [[Veille France 2026-12-08  Industrie & Infrastructure]] - degree 8, connects to 4 communities
-- [[SK Hynix]] - degree 6, connects to 3 communities
-- [[Blue Origin]] - degree 3, connects to 2 communities
-- [[Rebellions]] - degree 2, connects to 1 community

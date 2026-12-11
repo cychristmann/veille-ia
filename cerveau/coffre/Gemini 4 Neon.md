@@ -11,14 +11,14 @@ tags:
 # Gemini 4 Neon
 
 ## Connections
-- [[AA Coding Agent]] - `cites` [EXTRACTED]
+- [[AA Coding Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Antigravity]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Darren Mowry]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [EXTRACTED]
-- [[GPT-6.2 Sol]] - `references` [EXTRACTED]
+- [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
-- [[Opus 5.5]] - `references` [EXTRACTED]
+- [[Opus 5.5]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]

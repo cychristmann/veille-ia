@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Military Integration]] - concept - feuilletons/f-0078.md
-- [[Mirage 2000]] - concept - feuilletons/f-0078.md
+- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
+- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
 
 ## Live Query (requires Dataview plugin)
 

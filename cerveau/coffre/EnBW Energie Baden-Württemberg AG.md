@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Feuilleton : Nouvelle génération de puces IA fonctionnant avec des ondes de lumière"
+community: "EnBW Energie Baden-Württemberg AG"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+  - community/EnBW_Energie_Baden-Württemberg_AG
 ---
 
 # EnBW Energie Baden-Württemberg AG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE Cognigy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Nouvelle_génération_de_puces_IA_fonctionnant_avec_des_ondes_de_lumière
+#graphify/concept #graphify/EXTRACTED #community/EnBW_Energie_Baden-Württemberg_AG

@@ -1,23 +1,34 @@
 ---
 type: community
-members: 10
+members: 21
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 10 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
-- [[Autorités chinoises]] - concept - veilles/veille-ia-fr-2026-12-05-t4.md
-- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
-- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
-- [[Federal Reserve]] - concept - feuilletons/f-0021.md
-- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
-- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
-- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
-- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
-- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
+- [[AWS Nitro Sandboxes]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Electron]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[F.A.S.T. AI Coding Copilot]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[MaxText]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[OCRia-nano-1]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Obsidian Skills]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[OpenCrawl]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Orca]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[PyTorch GreenLight]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[RADAR]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Stacktrace]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Storage Lens]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[T3 Code]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[Veille Outils & code 2026-11-29]] - document - veilles/veille-ia-dev-2026-11-29-t2.md
+- [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[Verified Garbage]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t6.md
+- [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-06_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Market Volatility]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Régulation et gouvernance]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 2 edges to [[_COMMUNITY_MCP]]
+- 2 edges to [[_COMMUNITY_Datasette]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
 
 ## Top bridge nodes
-- [[Federal Reserve]] - degree 8, connects to 3 communities
-- [[Autorités chinoises]] - degree 3, connects to 1 community
-- [[Banque Centrale Européenne (BCE)]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 7 communities
+- [[T3 Code]] - degree 2, connects to 1 community
+- [[llm.asm]] - degree 2, connects to 1 community

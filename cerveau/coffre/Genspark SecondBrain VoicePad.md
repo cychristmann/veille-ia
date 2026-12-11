@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t6.md"
 type: "concept"
-community: "MiniMax"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # Genspark SecondBrain VoicePad
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-11-24  Applications et produits IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MiniMax
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

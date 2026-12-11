@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "document"
-community: "Top AI Tools to Learn in 2027, Ranked by Return on Your Time"
+community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
+  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
 ---
 
 # Veille Outils & code 2026-11-21 : Plateformes et intégrations IA
 
-#graphify/document #graphify/EXTRACTED #community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences

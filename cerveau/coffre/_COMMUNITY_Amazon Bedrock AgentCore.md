@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Amazon Bedrock AgentCore
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Le Monde Pixels]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - degree 6, connects to 1 community
+- [[Veille France 2026-12-08]] - degree 3, connects to 1 community

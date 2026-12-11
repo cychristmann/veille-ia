@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "EVA-Bench"
+community: "Veille États-Unis 2026-11-14 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EVA-Bench
+  - community/Veille_États-Unis_2026-11-14__Autres_articles
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/EVA-Bench
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles

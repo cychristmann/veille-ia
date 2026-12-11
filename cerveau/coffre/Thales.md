@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t1.md"
 type: "concept"
-community: "Thales"
+community: "T-Head"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Thales
+  - community/T-Head
 ---
 
 # Thales
@@ -15,4 +15,4 @@ tags:
 - [[Tactical Route Planner]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10  IA militaire et défense]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Thales
+#graphify/concept #graphify/EXTRACTED #community/T-Head

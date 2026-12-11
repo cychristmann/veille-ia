@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Hypothèse_de_Riemann
 ---
 
 # Fable 5.2
@@ -22,4 +22,4 @@ tags:
 - [[Rubin Observatory]] - `references` [EXTRACTED]
 - [[Télescope TESS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # HPE
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Cohere Transcribe 2]] - concept - veilles/veille-ia-dev-2026-12-08-t6.md
+- [[AI算力需求驱动高端覆铜板扩产潮]] - concept - veilles/veille-ia-cn-2026-12-07-t4.md
+- [[Veille Chine 2026-12-07  Infrastructure et puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 

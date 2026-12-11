@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # Feng Ji
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-28  Régulation, politique et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "Veille Outils & code 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Veille_Outils__code_2026-11-20
 ---
 
 # Perplexity Orchestrator API
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20

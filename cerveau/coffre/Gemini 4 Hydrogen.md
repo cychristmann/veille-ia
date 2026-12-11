@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
-type: "code"
-community: "Veille Outils & code 2026-11-12"
+source_file: "feuilletons/f-0010.md"
+type: "concept"
+community: "Gemini 4 Hydrogen"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12
+  - community/Gemini_4_Hydrogen
 ---
 
 # Gemini 4 Hydrogen
@@ -19,10 +19,11 @@ tags:
 - [[Gemini 4 Argon]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Google Antigravity Orchestrator]] - `references` [EXTRACTED]
+- [[Google Maps]] - `references` [INFERRED]
 - [[Veille France 2026-11-13  Applications & Outils IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - `references` [EXTRACTED]
 - [[llm-gemini]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen

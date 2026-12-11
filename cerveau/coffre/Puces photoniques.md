@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "concept"
-community: "NIO"
+community: "Caixin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NIO
+  - community/Caixin
 ---
 
 # Puces photoniques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Nouvelle génération de puces IA fonctionnant avec des ondes de lumière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NIO
+#graphify/concept #graphify/EXTRACTED #community/Caixin

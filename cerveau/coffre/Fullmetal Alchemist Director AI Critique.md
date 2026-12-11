@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t5.md"
 type: "concept"
-community: "People's Bank of China (PBOC)"
+community: "Microduck Obstacle Avoidance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Peoples_Bank_of_China_PBOC
+  - community/Microduck_Obstacle_Avoidance
 ---
 
 # Fullmetal Alchemist Director AI Critique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-22  Controverses et réactions publiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Peoples_Bank_of_China_PBOC
+#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t6.md"
 type: "document"
-community: "Claude"
+community: "Veille États-Unis 2026-11-17 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_États-Unis_2026-11-17__Autres_articles
 ---
 
 # Veille États-Unis 2026-11-29
@@ -26,4 +26,4 @@ tags:
 - [[SK AI Ecosystem]] - `references` [EXTRACTED]
 - [[South Korea Physical AI Strategy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles

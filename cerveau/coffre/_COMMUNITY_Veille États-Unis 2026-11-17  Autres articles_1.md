@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-17__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
-- [[Varlock]] - degree 2, connects to 1 community

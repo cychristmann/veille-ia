@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Veille Outils & code 2026-11-14 : Autres articles
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Beyond Human Labs]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[DeepSeek Harness]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[LobsterAI 3.0]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[NetEase Youdao]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Nvidia Vera Rubin AI Systems]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[RISC-V Processors]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Veille Chine 2026-12-11  Écosystèmes, modèles et puces IA]] - document - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Yan Shuicheng]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-23]] - degree 13, connects to 1 community
+- [[Veille Chine 2026-12-11  Écosystèmes, modèles et puces IA]] - degree 6, connects to 1 community

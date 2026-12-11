@@ -1,17 +1,20 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "Meta"
+community: "Muse"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Muse
 ---
 
 # Muse
 
 ## Connections
 - [[ALL Accor]] - `references` [EXTRACTED]
+- [[Adobe]] - `references` [EXTRACTED]
+- [[HubSpot]] - `references` [EXTRACTED]
+- [[Leboncoin]] - `references` [EXTRACTED]
 - [[Meta]] - `conceptually_related_to` [EXTRACTED]
 - [[Meta]] - `conceptually_related_to` [INFERRED]
 - [[Meta]] - `references` [EXTRACTED]
@@ -24,4 +27,4 @@ tags:
 - [[Veille France 2026-12-08  Agents IA & Applications]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Muse

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Your Algorithm"
+community: "DERM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Your_Algorithm
+  - community/DERM
 ---
 
 # CSIRT européens
 
-#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm
+#graphify/concept #graphify/EXTRACTED #community/DERM

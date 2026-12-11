@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Cursor
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[Feuilleton Projet de loi américain pour l'enregistrement des utilisateurs d'outils d'IA chinois open source]] - document - feuilletons/f-0079.md
-- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[US Congress]] - concept - veilles/veille-ia-cn-2026-12-04-t6.md
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
+- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[US Congress]] - degree 7, connects to 2 communities
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community
+- [[MiniMax]] - degree 11, connects to 8 communities

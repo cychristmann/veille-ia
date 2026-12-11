@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t1.md"
 type: "concept"
-community: "Claude Meetings"
+community: "Veille France 2026-11-28 : Société et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Meetings
+  - community/Veille_France_2026-11-28__Société_et_politique
 ---
 
 # Un diplômé de Princeton se heurte au mur de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-28  Société et politique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Meetings
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Société_et_politique

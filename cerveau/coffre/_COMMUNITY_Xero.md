@@ -1,0 +1,18 @@
+---
+type: community
+members: 1
+---
+
+# Xero
+
+**Members:** 1 nodes
+
+## Members
+- [[Xero]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Xero
+SORT file.name ASC
+```

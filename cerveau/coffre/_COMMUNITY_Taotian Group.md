@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Festival IA Pau]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Pangram]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Veille France 2026-12-01  Impact sociétal et culturel]] - document - veilles/veille-ia-fr-2026-12-01-t4.md
+- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 

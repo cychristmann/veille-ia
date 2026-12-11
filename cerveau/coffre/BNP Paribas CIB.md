@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Amazon"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Hypothèse_de_Riemann
 ---
 
 # BNP Paribas CIB
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Gemini Spark]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

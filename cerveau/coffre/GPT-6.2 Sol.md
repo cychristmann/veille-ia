@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
 community: "Copilot"
 tags:
@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Copilot]] - `conceptually_related_to` [EXTRACTED]
-- [[Gemini 4 Neon]] - `references` [EXTRACTED]
+- [[Gemini 4 Neon]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Opus 5.5]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-18]] - `references` [EXTRACTED]

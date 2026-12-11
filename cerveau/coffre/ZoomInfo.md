@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "concept"
-community: "People's Bank of China (PBOC)"
+community: "Qualified"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Peoples_Bank_of_China_PBOC
+  - community/Qualified
 ---
 
 # ZoomInfo
@@ -14,4 +14,4 @@ tags:
 - [[GTM.AI API]] - `references` [EXTRACTED]
 - [[Qualified]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Peoples_Bank_of_China_PBOC
+#graphify/concept #graphify/EXTRACTED #community/Qualified

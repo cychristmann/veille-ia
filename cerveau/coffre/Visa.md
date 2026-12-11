@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "ChatGPT"
+community: "JPMorgan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/JPMorgan
 ---
 
 # Visa
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/JPMorgan

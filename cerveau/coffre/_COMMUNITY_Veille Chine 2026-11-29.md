@@ -31,9 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Cursor_2]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
 - 1 edge to [[_COMMUNITY_Copilot_1]]
 
 ## Top bridge nodes

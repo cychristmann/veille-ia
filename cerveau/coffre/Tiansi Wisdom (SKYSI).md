@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "Veille France 2026-11-29 : Société, éducation et sensibilisation"
+community: "E310 Starcore Pro AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
+  - community/E310_Starcore_Pro_AI
 ---
 
 # Tiansi Wisdom (SKYSI)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[E310 Starcore Pro AI]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
+#graphify/concept #graphify/EXTRACTED #community/E310_Starcore_Pro_AI

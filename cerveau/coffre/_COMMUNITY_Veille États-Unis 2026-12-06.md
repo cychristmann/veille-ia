@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Veille États-Unis 2026-12-06
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AI Stocks]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[AI4.5 Chip]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[IONOS]] - concept - dossiers/2026-11-27-2.md
-- [[Marvell]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[NSF]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Puces photoniques IA]] - concept - dossiers/2026-11-27-2.md
-- [[Q.ANT]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Tesla]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Tower Semiconductor]] - concept - dossiers/2026-11-27-2.md
-- [[Veille États-Unis 2026-12-06]] - document - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Discovery Loop]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Data Centers]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-06]] - degree 11, connects to 7 communities
-- [[Tesla]] - degree 4, connects to 2 communities
-- [[Q.ANT]] - degree 3, connects to 1 community
-- [[Marvell]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
+- [[Mozilla]] - degree 3, connects to 1 community

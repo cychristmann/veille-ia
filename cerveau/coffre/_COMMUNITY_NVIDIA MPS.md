@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +23,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 3 communities
-- [[Banque centrale européenne]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 3 communities

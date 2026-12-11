@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "document"
-community: "Storm-3358"
+community: "Veille Chine 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Storm-3358
+  - community/Veille_Chine_2026-11-22
 ---
 
 # Veille Chine 2026-11-22
@@ -15,4 +15,4 @@ tags:
 - [[Chatterfly]] - `references` [EXTRACTED]
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Storm-3358
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-22

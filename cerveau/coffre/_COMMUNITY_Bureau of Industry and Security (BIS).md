@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
-- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[Modèles d'IA et Benchmarks]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
+- [[Veille Chine 2026-12-09  Modèles et performances]] - document - veilles/veille-ia-cn-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 

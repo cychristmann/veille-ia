@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Hypothèse_de_Riemann
 ---
 
 # Mathlib
@@ -14,4 +14,4 @@ tags:
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
+community: "Veille Chine 2026-12-05 : IA dans les médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
 ---
 
 # Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles
@@ -17,4 +17,4 @@ tags:
 - [[从模型创新到临床获益：全球医学AI专家齐聚上海]] - `references` [EXTRACTED]
 - [[抖音生活服务推出“豆糕”AI经营一体机]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias

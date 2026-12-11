@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "GPT-6 Luna"
+community: "Bigger coding-agent patches don’t prove over-editing, study finds"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Luna
+  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
 ---
 
 # CNRS
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna
+#graphify/concept #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds

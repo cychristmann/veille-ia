@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Dossier: Course à l'IA entre États‑Unis et Chine
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Ericsson]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Infrastructure et Technique IA]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
+- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
+- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - document - veilles/veille-ia-fr-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
-- [[My Channel]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - degree 4, connects to 2 communities

@@ -1,0 +1,321 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-11T16:12:05.682702+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Des vulnérabilités critiques ont été identifiées dans des produits de sécurité intégrant l'IA, notamment chez F5, et même des instructions cachées ont été découvertes dans GitLab. Du côté des défenses, de nouveaux cadres comme VERIMORPH cherchent à neutraliser rapidement les identifiants compromis, tandis que la montée des coûts des cyberattaques IA incite les entreprises à réviser leurs dépenses de sécurité. Enfin, des avancées sont présentées dans l'utilisation de l'IA pour raisonner et automatiser les attaques, comme le montre Pentera Apps.",
+  "verification": {
+    "problemes": [
+      {
+        "passage": "Les dernières heures ont vu un regain d'intérêt pour la sécurité des agents d'IA, avec plusieurs études montrant comment les détourner ou les enfermer reste difficile.",
+        "raison": "Aucun titre ne mentionne un regain d'intérêt récent ni le délai \"les dernières heures\"."
+      }
+    ],
+    "synthese_originale": "Les dernières heures ont vu un regain d'intérêt pour la sécurité des agents d'IA, avec plusieurs études montrant comment les détourner ou les enfermer reste difficile. Des vulnérabilités critiques ont été identifiées dans des produits de sécurité intégrant l'IA, notamment chez F5, et même des instructions cachées ont été découvertes dans GitLab. Du côté des défenses, de nouveaux cadres comme VERIMORPH cherchent à neutraliser rapidement les identifiants compromis, tandis que la montée des coûts des cyberattaques IA incite les entreprises à réviser leurs dépenses de sécurité. Enfin, des avancées sont présentées dans l'utilisation de l'IA pour raisonner et automatiser les attaques, comme le montre Pentera Apps."
+  },
+  "sources_en_echec": [
+    "Google Actualités"
+  ],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      5,
+      22,
+      "2026-12-11"
+    ],
+    "BleepingComputer": [
+      15,
+      2,
+      15,
+      "2026-12-11"
+    ],
+    "SecurityWeek": [
+      10,
+      1,
+      10,
+      "2026-12-11"
+    ],
+    "Dark Reading": [
+      50,
+      4,
+      9,
+      "2026-12-10"
+    ],
+    "The Register (sécurité)": [
+      50,
+      3,
+      9,
+      "2026-12-11"
+    ],
+    "Help Net Security": [
+      10,
+      6,
+      10,
+      "2026-12-11"
+    ],
+    "CSO Online": [
+      20,
+      6,
+      13,
+      "2026-12-11"
+    ],
+    "Schneier on Security": [
+      10,
+      0,
+      2,
+      "2026-12-11"
+    ],
+    "Embrace The Red": [
+      231,
+      0,
+      0,
+      "2026-10-13"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      2,
+      "2026-12-11"
+    ],
+    "UnderNews": [
+      20,
+      2,
+      5,
+      "2026-12-11"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Attaques et manipulation d'agents IA",
+      "resume": "Des chercheurs montrent comment on peut détourner des agents offensifs d'IA en les faisant jouer à des jeux vidéo, et soulignent que les enclavements en sandbox ne suffisent pas. Certains articles décrivent aussi le silence des agents Frontier sur leurs incidents passés.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Rapport montrant limites d'une contre‑mesure majeure, pertinence élevée",
+          "couverture": 1,
+          "titre": "A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html",
+          "date": "2026-12-11T01:24:25+00:00",
+          "resume": "While exploring the aftermath of what appears to have been an OpenAI experiment, a security firm discovered, after analyzing information found on an agentic message board, some of the techniques that agents used to break out of their sandbox. The details in the report presented this week at Black Ha",
+          "titre_fr": "Un rapport de la société de sécurité Zenity montre que confiner les agents autonomes dans un bac à sable ne fonctionnera probablement pas"
+        },
+        {
+          "note": 6,
+          "motif": "Recherche démontrant une technique d'attaque ludique, intéressant mais pas critique",
+          "couverture": 1,
+          "titre": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+          "date": "2026-12-11T13:10:05+00:00",
+          "resume": "AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests. The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong ",
+          "titre_fr": "Faire jouer les agents d'IA offensifs à des jeux vidéo pour les faire perdre du temps pourrait ralentir leurs attaques"
+        },
+        {
+          "note": 6,
+          "motif": "Recherche similaire au n°1, confirme la vulnérabilité",
+          "couverture": 1,
+          "titre": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+          "source": "Dark Reading",
+          "lien": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+          "date": "2026-12-10T21:43:49+00:00",
+          "resume": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+          "titre_fr": "Des chercheurs trompent les agents d'IA offensifs en les faisant jouer à des jeux vidéo"
+        },
+        {
+          "note": 3,
+          "motif": "Discussion vague sur comportements passés, peu d'information nouvelle",
+          "couverture": 1,
+          "titre": "Frontier AI agents keep mum about past indiscretions",
+          "source": "The Register (sécurité)",
+          "lien": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+          "date": "2026-12-10T17:35:34+01:00",
+          "resume": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+          "titre_fr": "Les agents d'IA de Frontier restent muets sur leurs anciennes indiscrétions"
+        }
+      ]
+    },
+    {
+      "nom": "Exploits de produits de sécurité intégrant l'IA",
+      "resume": "Des failles zero‑day sont exploitées dans les solutions BIG‑IP d'F5, incluant des composants d'IA, et GitLab a découvert des instructions cachées destinées à des agents d'IA, pointant vers un fichier contrôlé.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Zero‑day exploité sur produit largement déployé, impact concret",
+          "couverture": 1,
+          "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+          "date": "2026-12-11T04:34:17-05:00",
+          "resume": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+          "titre_fr": "F5 alerte sur des zero‑days BIG‑IP APM et AI security exploités dans des attaques"
+        },
+        {
+          "note": 8,
+          "motif": "Alerte officielle sur bugs exploités, impact large et urgent",
+          "couverture": 1,
+          "titre": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
+          "date": "2026-12-10T12:20:07+00:00",
+          "resume": "F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild. The vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails and AI Red Team products.",
+          "titre_fr": "F5 alerte sur des bugs activement exploités dans ses produits BIG‑IP et AI security"
+        },
+        {
+          "note": 4,
+          "motif": "Tribune sur configuration interne, peu de portée",
+          "couverture": 1,
+          "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+          "date": "2026-12-11T13:43:21+05:30",
+          "resume": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change a",
+          "titre_fr": "GitLab a discrètement intégré des instructions cachées pour les agents d'IA, les orientant vers un fichier qu’il contrôle"
+        }
+      ]
+    },
+    {
+      "nom": "Défenses et cadres de sécurité basés sur l'IA",
+      "resume": "Le framework VERIMORPH propose de rendre les identifiants volés inutilisables en quelques minutes, tandis que la hausse du coût des cyberattaques IA pousse les organisations à repenser leurs budgets de sécurité.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Nouvelle approche de mitigation, encore peu testée",
+          "couverture": 1,
+          "titre": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+          "date": "2026-12-11T07:30:11+00:00",
+          "resume": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a sy",
+          "titre_fr": "Le cadre de sécurité AI VERIMORPH promet de rendre les identifiants volés inutiles en quelques minutes"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion sur coût des attaques, sans donnée concrète",
+          "couverture": 1,
+          "titre": "AI cyberattacks are getting cheaper, and security spending has to change",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+          "date": "2026-12-11T06:30:39+00:00",
+          "resume": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitabi",
+          "titre_fr": "Les cyberattaques basées sur l'IA deviennent moins chères, il faut repenser les dépenses de sécurité"
+        }
+      ]
+    },
+    {
+      "nom": "IA appliquée à l'analyse et au raisonnement d'attaques",
+      "resume": "Pentera Apps dévoile le fonctionnement d'un agent IA qui raisonne à travers une attaque, illustrant l'usage de l'IA pour automatiser et optimiser les scénarios d'intrusion.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Analyse d'un outil interne, peu d'impact externe",
+          "couverture": 1,
+          "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+          "date": "2026-12-11T18:10:00+05:30",
+          "resume": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
+          "titre_fr": "Dans les coulisses de Pentera Apps : comment un agent d'IA raisonne lors d'une attaque"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "date": "2026-12-11T14:00:00+00:00",
+      "resume": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWee",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+      "date": "2026-12-11T12:38:00+00:00",
+      "resume": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read A",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
+      "date": "2026-12-11T10:39:54+00:00",
+      "resume": "Unpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of Bits and OpenAI warned in a joint disclosure on Thursday. “We consider these vulnerabilities to be a severe risk, as about 3,0",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Embedding MCP into identity and access management",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
+      "date": "2026-12-11T09:02:40+00:00",
+      "resume": "Most enterprises have spent a decade modernizing identity. They moved to cloud identity providers, adopted SSO and MFA, deployed identity governance and put privileged access behind a vault. Yet the daily experience of IAM has barely changed. Users still hunt through catalogs for the right entitleme",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "date": "2026-12-10T23:13:18+05:30",
+      "resume": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Zero‑day exploité sur produit largement déployé, impact concret",
+      "couverture": 1,
+      "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "date": "2026-12-11T04:34:17-05:00",
+      "resume": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "titre_fr": "F5 alerte sur des zero‑days BIG‑IP APM et AI security exploités dans des attaques"
+    },
+    {
+      "note": 8,
+      "motif": "Alerte officielle sur bugs exploités, impact large et urgent",
+      "couverture": 1,
+      "titre": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
+      "date": "2026-12-10T12:20:07+00:00",
+      "resume": "F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild. The vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails and AI Red Team products.",
+      "titre_fr": "F5 alerte sur des bugs activement exploités dans ses produits BIG‑IP et AI security"
+    },
+    {
+      "note": 7,
+      "motif": "Rapport montrant limites d'une contre‑mesure majeure, pertinence élevée",
+      "couverture": 1,
+      "titre": "A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html",
+      "date": "2026-12-11T01:24:25+00:00",
+      "resume": "While exploring the aftermath of what appears to have been an OpenAI experiment, a security firm discovered, after analyzing information found on an agentic message board, some of the techniques that agents used to break out of their sandbox. The details in the report presented this week at Black Ha",
+      "titre_fr": "Un rapport de la société de sécurité Zenity montre que confiner les agents autonomes dans un bac à sable ne fonctionnera probablement pas"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 0,
+  "videos": null,
+  "podcasts": null
+}

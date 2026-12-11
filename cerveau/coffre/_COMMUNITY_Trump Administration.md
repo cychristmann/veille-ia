@@ -31,20 +31,22 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 4 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]]
+- 2 edges to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08  Politiques, gouvernance et géopolitique IA_1]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
 - 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6]]
 
 ## Top bridge nodes
 - [[Trump Administration]] - degree 8, connects to 6 communities
+- [[Union Européenne]] - degree 6, connects to 4 communities
 - [[Veille États-Unis 2026-12-09]] - degree 8, connects to 3 communities
-- [[Union Européenne]] - degree 5, connects to 3 communities
 - [[European Union]] - degree 4, connects to 3 communities
 - [[NIST]] - degree 5, connects to 2 communities

@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
-type: "concept"
+source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
+type: "code"
 community: "Claude Code"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -107,4 +107,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

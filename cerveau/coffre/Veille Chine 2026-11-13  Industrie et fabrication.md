@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t2.md"
 type: "document"
-community: "AI-Guided Drug Discovery"
+community: "Donald Trump"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI-Guided_Drug_Discovery
+  - community/Donald_Trump
 ---
 
 # Veille Chine 2026-11-13 : Industrie et fabrication
@@ -14,4 +14,4 @@ tags:
 - [[AI+Manufacturing]] - `conceptually_related_to` [EXTRACTED]
 - [[IA et création de contenus courts]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery
+#graphify/document #graphify/EXTRACTED #community/Donald_Trump

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t6.md"
 type: "document"
-community: "SAP"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Lenovo
 ---
 
 # Veille États-Unis 2026-12-08
@@ -17,4 +17,4 @@ tags:
 - [[South Korea Defense Ministry]] - `references` [EXTRACTED]
 - [[SpaceX Super Intelligence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Lenovo

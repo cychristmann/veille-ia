@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "document"
-community: "AI-Guided Drug Discovery"
+community: "Veille Chine 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI-Guided_Drug_Discovery
+  - community/Veille_Chine_2026-11-16
 ---
 
 # Veille États-Unis 2026-11-08 : Perception publique et sociétale
@@ -15,4 +15,4 @@ tags:
 - [[tech-insider.org]] - `cites` [EXTRACTED]
 - [[vr.org]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-16

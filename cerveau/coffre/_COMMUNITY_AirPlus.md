@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AirPlus
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
-- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

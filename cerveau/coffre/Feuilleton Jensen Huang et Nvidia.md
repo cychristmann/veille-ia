@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "document"
-community: "Qwen-Audio-3.1-Live"
+community: "Investing.com"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen-Audio-31-Live
+  - community/Investingcom
 ---
 
 # Feuilleton: Jensen Huang et Nvidia
 
-#graphify/document #graphify/EXTRACTED #community/Qwen-Audio-31-Live
+#graphify/document #graphify/EXTRACTED #community/Investingcom

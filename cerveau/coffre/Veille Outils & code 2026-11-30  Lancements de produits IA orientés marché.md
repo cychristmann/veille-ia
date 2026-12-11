@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t5.md"
 type: "document"
-community: "Bureau of Industry and Security (BIS)"
+community: "CVE-2025-3248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bureau_of_Industry_and_Security_BIS
+  - community/CVE-2025-3248
 ---
 
 # Veille Outils & code 2026-11-30 : Lancements de produits IA orientés marché
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Parallel AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bureau_of_Industry_and_Security_BIS
+#graphify/document #graphify/EXTRACTED #community/CVE-2025-3248

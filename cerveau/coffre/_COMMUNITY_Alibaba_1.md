@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
-- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
-- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
-- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
-- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
-- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
-- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Coca-Cola Europacific Partners]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Employment Hero]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Fabrex]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[NEO AI]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Rex (AI Agent)]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[VMFS USA]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - document - veilles/veille-ia-us-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Han Won-seok]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - degree 5, connects to 1 community

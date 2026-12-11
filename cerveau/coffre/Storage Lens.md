@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-21"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Storage Lens
@@ -14,4 +14,4 @@ tags:
 - [[Electron]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

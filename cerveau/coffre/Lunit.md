@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Technical Marking"
+community: "Cailianshe"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Cailianshe
 ---
 
 # Lunit
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[M42]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Cailianshe

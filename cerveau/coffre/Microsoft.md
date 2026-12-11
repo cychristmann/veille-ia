@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "concept"
-community: "Microsoft"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Claude
 ---
 
 # Microsoft
@@ -51,6 +51,7 @@ tags:
 - [[Nvidia HGX B300]] - `references` [EXTRACTED]
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[Salesforce in Copilot]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
@@ -67,6 +68,7 @@ tags:
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - `references` [EXTRACTED]
@@ -84,4 +86,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Claude

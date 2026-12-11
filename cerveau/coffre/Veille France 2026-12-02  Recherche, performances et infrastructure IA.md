@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t5.md"
 type: "document"
-community: "Trust3 AI"
+community: "Arm"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Arm
 ---
 
 # Veille France 2026-12-02 : Recherche, performances et infrastructure IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Police Nationale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Trust3_AI
+#graphify/document #graphify/EXTRACTED #community/Arm

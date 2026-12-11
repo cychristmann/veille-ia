@@ -1,29 +1,23 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # GPT-6 Astra
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Business Hub]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
-- [[Feuilleton Anthropic supprime Claude Dispatch]] - document - feuilletons/f-0053.md
-- [[GPT-6 Astra]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[LLM Evaluation]] - concept - veilles/veille-ia-dev-2026-11-22-t4.md
-- [[MCP (Model Context Protocol) Servers]] - concept - veilles/veille-ia-dev-2026-12-06-t4.md
-- [[Martin Cid Magazine]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Numerama]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Shield]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
-- [[Surge]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Ubuntu]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille France 2026-11-19]] - document - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille Outils & code 2026-11-12  Coût, tokenomics et optimisation]] - document - veilles/veille-ia-dev-2026-11-12-t3.md
-- [[Veille Outils & code 2026-11-22 (t4)]] - document - veilles/veille-ia-dev-2026-11-22-t4.md
-- [[Veille Outils & code 2026-11-27 (T4)]] - document - veilles/veille-ia-dev-2026-11-27-t4.md
-- [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - document - veilles/veille-ia-dev-2026-12-06-t4.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,27 +25,3 @@ members: 16
 TABLE source_file, type FROM #community/GPT-6_Astra
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 4 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_Copilot_1]]
-- 2 edges to [[_COMMUNITY_Fable 5.2_1]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-
-## Top bridge nodes
-- [[GPT-6 Astra]] - degree 17, connects to 9 communities
-- [[Veille France 2026-11-19]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-11-27 (T4)]] - degree 4, connects to 3 communities
-- [[Martin Cid Magazine]] - degree 4, connects to 2 communities
-- [[Business Hub]] - degree 3, connects to 2 communities

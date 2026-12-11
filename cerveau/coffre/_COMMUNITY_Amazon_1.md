@@ -1,24 +1,27 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Amazon
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Arthur Mensch]] - concept - feuilletons/f-0022.md
-- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
-- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Mistral AI]] - concept - feuilletons/f-0062.md
-- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
-- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
-- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
-- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
-- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[ElevenLabs]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Threat Intelligence Group]] - concept - veilles/veille-ia-us-2026-11-18-t5.md
+- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
+- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - document - veilles/veille-ia-us-2026-11-17-t3.md
+- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,21 +31,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Siemens]]
+- 3 edges to [[_COMMUNITY_Google]]
 - 2 edges to [[_COMMUNITY_Claude_1]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Claude_2]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_AI Transparency Initiative]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Marché, productivité et perspectives économiques]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]]
 
 ## Top bridge nodes
-- [[Mistral AI]] - degree 17, connects to 9 communities
-- [[Arthur Mensch]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community
+- [[IBM]] - degree 9, connects to 5 communities
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 2 communities
+- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - degree 4, connects to 2 communities
+- [[NCSC]] - degree 2, connects to 1 community
+- [[Threat Intelligence Group]] - degree 2, connects to 1 community

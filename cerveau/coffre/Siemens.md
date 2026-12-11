@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Siemens"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/US_Legislation_on_AI
 ---
 
 # Siemens
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2026-12-01  Industrie et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Siemens
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

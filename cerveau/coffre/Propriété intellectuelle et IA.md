@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "concept"
-community: "CVS Health"
+community: "IA militaire"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CVS_Health
+  - community/IA_militaire
 ---
 
 # Propriété intellectuelle et IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVS_Health
+#graphify/concept #graphify/EXTRACTED #community/IA_militaire

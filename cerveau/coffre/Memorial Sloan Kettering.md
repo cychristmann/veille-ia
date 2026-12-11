@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t1.md"
 type: "concept"
-community: "DeepMind"
+community: "NVIDIA MPS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/NVIDIA_MPS
 ---
 
 # Memorial Sloan Kettering
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Noetik]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA_MPS

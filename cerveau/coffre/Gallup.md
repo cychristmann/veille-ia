@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t4.md"
 type: "concept"
-community: "Amazon"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Hypothèse_de_Riemann
 ---
 
 # Gallup
@@ -14,4 +14,4 @@ tags:
 - [[Digital Wellness Lab]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-18 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

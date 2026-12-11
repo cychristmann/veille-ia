@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Microduck Obstacle Avoidance
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Fullmetal Alchemist Director AI Critique]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
+- [[Nicalis removes AI music from The Binding of Isaac]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
+- [[Veille États-Unis 2026-11-22  Controverses et réactions publiques]] - document - veilles/veille-ia-us-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "document"
-community: "Veille France 2026-12-06"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/Jensen_Huang
 ---
 
 # Dossier: Risques systémiques de l’IA pour la stabilité financière
@@ -19,4 +19,4 @@ tags:
 - [[leconomistemaghrebin.com]] - `cites` [EXTRACTED]
 - [[zonebourse.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

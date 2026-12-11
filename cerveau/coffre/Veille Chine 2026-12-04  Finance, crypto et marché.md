@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t2.md"
 type: "document"
-community: "Hugging Face Transformers"
+community: "Blue J"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/Blue_J
 ---
 
 # Veille Chine 2026-12-04 : Finance, crypto et marché
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/document #graphify/EXTRACTED #community/Blue_J

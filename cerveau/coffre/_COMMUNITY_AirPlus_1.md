@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # AirPlus
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AirPlus]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

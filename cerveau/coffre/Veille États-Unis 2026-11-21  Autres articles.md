@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t7.md"
 type: "document"
-community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+  - community/Cursor
 ---
 
 # Veille États-Unis 2026-11-21 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[MONAI Label]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Cursor

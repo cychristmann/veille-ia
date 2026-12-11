@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-02"
+community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
 ---
 
 # Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome
@@ -17,4 +17,4 @@ tags:
 - [[Qwen]] - `cites` [EXTRACTED]
 - [[Uber's Secure AI Framework]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years

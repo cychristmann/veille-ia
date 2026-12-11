@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-09-t6.md"
-type: "concept"
-community: "Meta"
+source_file: "feuilletons/f-0076.md"
+type: "code"
+community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 ---
 
 # SailPoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises

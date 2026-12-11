@@ -1,31 +1,26 @@
 ---
 type: community
-members: 18
+members: 13
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 18 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[La Tribune]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Maddyness]] - concept - feuilletons/f-0022.md
+- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 2 edges to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_AWS Quick]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Technical Marking_1]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_1]]
+- 1 edge to [[_COMMUNITY_TSMC]]
+- 1 edge to [[_COMMUNITY_Perplexity_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 8 communities
-- [[DGX Spark]] - degree 2, connects to 1 community
-- [[Picsart Platform]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-27]] - degree 22, connects to 11 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t6.md"
 type: "concept"
-community: "Apple"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # Agent IA Apple
@@ -14,4 +14,4 @@ tags:
 - [[Apple]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

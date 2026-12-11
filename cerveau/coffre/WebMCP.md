@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-07-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-07 : Autres articles"
+community: "AI Automation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07__Autres_articles
+  - community/AI_Automation
 ---
 
 # WebMCP
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-07  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/AI_Automation

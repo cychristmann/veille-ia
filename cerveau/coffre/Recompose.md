@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Claude"
+community: "Huawei"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Claude
+  - community/Huawei
 ---
 
 # Recompose
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Samsung]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Claude
+#graphify/concept #graphify/INFERRED #community/Huawei

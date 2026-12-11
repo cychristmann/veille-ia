@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Robin Li"
+community: "Context Studio"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Robin_Li
+  - community/Context_Studio
 ---
 
 # Context Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Starburst]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Robin_Li
+#graphify/concept #graphify/INFERRED #community/Context_Studio

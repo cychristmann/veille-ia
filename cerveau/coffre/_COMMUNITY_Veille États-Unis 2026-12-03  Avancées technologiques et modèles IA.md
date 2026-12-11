@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Agent Human Approval Threshold]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[Canva GPU Rental Strategy]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[Meta-Crux AI TPU Deal]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[OpenAI-SpaceX Cursor Agreement]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[Step 5]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - document - veilles/veille-ia-us-2026-12-03-t3.md
+- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +22,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Datasette]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - degree 6, connects to 1 community

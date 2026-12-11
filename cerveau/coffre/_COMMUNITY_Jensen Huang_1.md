@@ -1,25 +1,31 @@
 ---
 type: community
-members: 12
+members: 18
 ---
 
 # Jensen Huang
 
-**Members:** 12 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
-- [[Feuilleton  Xpeng ouvre l’écosystème IA physique]] - document - feuilletons/f-0049.md
-- [[Physical AI Ecosystem]] - concept - feuilletons/f-0049.md
-- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Turing Architecture]] - concept - feuilletons/f-0049.md
-- [[VLA]] - concept - feuilletons/f-0049.md
-- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Xpeng]] - concept - feuilletons/f-0049.md
+- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
+- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_何小鹏]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
 
 ## Top bridge nodes
-- [[Xpeng]] - degree 9, connects to 2 communities
-- [[VLA]] - degree 6, connects to 1 community
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
+- [[Géopolitique de l'IA]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community

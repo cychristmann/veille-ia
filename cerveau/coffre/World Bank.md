@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Applications industrielles"
+community: "Traficom (Finland)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
+  - community/Traficom_Finland
 ---
 
 # World Bank
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles
+#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland

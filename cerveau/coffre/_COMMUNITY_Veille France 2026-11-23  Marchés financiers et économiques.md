@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cyber Resilience Act]] - concept - dossiers/2026-12-04-3.md
+- [[Callhome]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 

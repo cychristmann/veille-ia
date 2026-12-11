@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "concept"
-community: "Microduck Obstacle Avoidance"
+community: "Veille Outils & code 2026-12-03 : Modèles et performances des LLM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
 ---
 
 # StepFun Step 5
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM

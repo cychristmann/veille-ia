@@ -11,6 +11,7 @@ tags:
 # Anthropic
 
 ## Connections
+- [[AI Act]] - `references` [EXTRACTED]
 - [[AI Cyberattack]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
 - [[AI Market Volatility]] - `conceptually_related_to` [INFERRED]
@@ -30,6 +31,7 @@ tags:
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Dispatch]] - `references` [EXTRACTED]
+- [[Claude Duet]] - `references` [EXTRACTED]
 - [[Claude Meetings]] - `references` [INFERRED]
 - [[Claude Sheet]] - `references` [EXTRACTED]
 - [[Claude Ship]] - `references` [EXTRACTED]
@@ -39,7 +41,7 @@ tags:
 - [[Cryptographie post-quantique]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptography Security]] - `references` [EXTRACTED]
-- [[Dario Amodei]] - `conceptually_related_to` [INFERRED]
+- [[Dario Amodei]] - `conceptually_related_to` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 - [[Donald Trump]] - `references` [EXTRACTED]
 - [[Dossier  Débat international sur le ralentissement de l’IA]] - `references` [EXTRACTED]
@@ -176,6 +178,8 @@ tags:
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-11  Régulation et gouvernance]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 

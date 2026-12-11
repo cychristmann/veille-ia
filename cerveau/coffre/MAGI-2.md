@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "concept"
-community: "CVS Health"
+community: "Veille Chine 2026-11-25 : Recherche et Développement en IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CVS_Health
+  - community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
 ---
 
 # MAGI-2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVS_Health
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA

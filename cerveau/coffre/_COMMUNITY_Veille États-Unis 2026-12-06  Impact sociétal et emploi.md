@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[AI in Healthcare]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Impact of AI on Labor Market]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Robert Kiyosaki]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - document - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Caterpillar]] - concept - veilles/veille-ia-us-2026-12-10-t2.md
+- [[Nscale]] - concept - dossiers/2026-11-19-3.md
+- [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - document - veilles/veille-ia-us-2026-12-10-t2.md
+- [[Veille États-Unis 2026-12-11  Marchés, financement et enjeux économiques]] - document - veilles/veille-ia-us-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community
+- [[Nscale]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - degree 2, connects to 1 community

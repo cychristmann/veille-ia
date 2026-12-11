@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "document"
-community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
+community: "Bigger coding-agent patches don’t prove over-editing, study finds"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
 ---
 
 # Feuilleton: Snowflake lance Cortex IA générative
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+#graphify/document #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-12-t2.md"
-type: "concept"
-community: "Meta"
+source_file: "feuilletons/f-0076.md"
+type: "code"
+community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 ---
 
 # Amazon Bedrock AgentCore
@@ -13,8 +13,10 @@ tags:
 ## Connections
 - [[AWS]] - `references` [EXTRACTED]
 - [[Amazon ElastiCache]] - `shares_data_with` [EXTRACTED]
+- [[Databox Genie]] - `references` [EXTRACTED]
 - [[Duco]] - `references` [EXTRACTED]
 - [[Hyland]] - `references` [EXTRACTED]
+- [[Jamf Agentic AI Assistant]] - `references` [EXTRACTED]
 - [[SWARM]] - `references` [EXTRACTED]
 - [[SailPoint]] - `references` [EXTRACTED]
 - [[Strands Box]] - `references` [EXTRACTED]
@@ -23,5 +25,6 @@ tags:
 - [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-18]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises

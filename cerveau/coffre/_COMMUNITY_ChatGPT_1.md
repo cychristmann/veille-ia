@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # ChatGPT
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Community Impact]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Daily Herald]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Federal News Network]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Inside Global Tech]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[News 5 Cleveland WEWS]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-09-t1.md
+- [[Cloudflare]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Cloudflare Search for Agents]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Harvey C. Jones]] - concept - dossiers/2026-11-12-1.md
+- [[Nebius]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Pfizer]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Synopsys]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Veille États-Unis 2026-12-09  Investissements et marchés]] - document - veilles/veille-ia-us-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,14 @@ members: 6
 TABLE source_file, type FROM #community/ChatGPT
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_NSA]]
+
+## Top bridge nodes
+- [[Cloudflare]] - degree 5, connects to 2 communities
+- [[Nebius]] - degree 3, connects to 1 community
+- [[Harvey C. Jones]] - degree 2, connects to 1 community

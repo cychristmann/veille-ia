@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-06"
+community: "Veille France 2026-11-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-06
+  - community/Veille_France_2026-11-15
 ---
 
 # AReno
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-15

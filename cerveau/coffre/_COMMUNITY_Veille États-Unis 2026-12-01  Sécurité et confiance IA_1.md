@@ -1,16 +1,24 @@
 ---
 type: community
-members: 3
+members: 11
 ---
 
 # Veille États-Unis 2026-12-01 : Sécurité et confiance IA
 
-**Members:** 3 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Inference Proofs]] - concept - veilles/veille-ia-us-2026-12-01-t3.md
-- [[Lucid Computing]] - concept - veilles/veille-ia-us-2026-12-01-t3.md
-- [[Veille États-Unis 2026-12-01  Sécurité et confiance IA]] - document - veilles/veille-ia-us-2026-12-01-t3.md
+- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[datasette-graphql]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,8 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Sécurité et confiance IA]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
+- [[NightFalcon]] - degree 3, connects to 1 community

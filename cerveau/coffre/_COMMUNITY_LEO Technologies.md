@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[PRISM Benchmark]] - concept - veilles/veille-ia-dev-2026-12-04-t5.md
-- [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - document - veilles/veille-ia-dev-2026-12-04-t5.md
+- [[AI Military Integration]] - concept - feuilletons/f-0078.md
+- [[Mirage 2000]] - concept - feuilletons/f-0078.md
 
 ## Live Query (requires Dataview plugin)
 

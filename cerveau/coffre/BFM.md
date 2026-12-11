@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
+source_file: "veilles/veille-ia-fr-2026-11-25-t2.md"
 type: "concept"
-community: "Alibaba"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Technical_Marking
 ---
 
 # BFM
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-25  Santé, médecine et recherche]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

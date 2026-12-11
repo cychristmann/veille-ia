@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t5.md"
 type: "document"
-community: "Adobe MAX 2026"
+community: "AI Agents"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/AI_Agents
 ---
 
 # Veille Outils & code 2026-11-22 (t5)
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `cites` [EXTRACTED]
 - [[Formal Verification]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/document #graphify/EXTRACTED #community/AI_Agents

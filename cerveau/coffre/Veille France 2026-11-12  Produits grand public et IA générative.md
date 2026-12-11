@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t5.md"
 type: "document"
-community: "CSIRT européens"
+community: "AI Cheating Scandal"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CSIRT_européens
+  - community/AI_Cheating_Scandal
 ---
 
 # Veille France 2026-11-12 : Produits grand public et IA générative
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nubia]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CSIRT_européens
+#graphify/document #graphify/EXTRACTED #community/AI_Cheating_Scandal

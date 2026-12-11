@@ -1,34 +1,37 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-09-t2.md"
+source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/AI_Act
 ---
 
 # AI Act
 
 ## Connections
 - [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - `cites` [EXTRACTED]
+- [[Anthropic]] - `references` [EXTRACTED]
 - [[Arthur Mensch]] - `references` [EXTRACTED]
 - [[Article 27]] - `references` [EXTRACTED]
 - [[Article 50]] - `references` [EXTRACTED]
 - [[Article 50]] - `references` [EXTRACTED]
 - [[Code of Practice on Transparency of AI-Generated Content]] - `references` [EXTRACTED]
+- [[Commission européenne]] - `references` [EXTRACTED]
 - [[Cyber-risques]] - `conceptually_related_to` [EXTRACTED]
 - [[Digital Omnibus on AI]] - `references` [INFERRED]
 - [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `references` [INFERRED]
-- [[Feuilleton Mise à jour de l'AI Act]] - `references` [EXTRACTED]
 - [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - `references` [EXTRACTED]
 - [[Formal]] - `conceptually_related_to` [INFERRED]
 - [[Journaldunet]] - `references` [EXTRACTED]
 - [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - `cites` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
+- [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

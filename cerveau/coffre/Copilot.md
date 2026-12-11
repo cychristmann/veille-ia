@@ -42,5 +42,6 @@ tags:
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-10 (T3)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-28-t3.md"
+source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
 community: "MCP"
 tags:

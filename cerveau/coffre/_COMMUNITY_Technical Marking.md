@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Technical Marking
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
+- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Claude Duet]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Luciole LLM]] - code - veilles/veille-ia-dev-2026-12-11-t7.md
+- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille France 2026-12-11  Agents IA et applications grand public]] - document - veilles/veille-ia-fr-2026-12-11-t3.md
+- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - document - veilles/veille-ia-dev-2026-12-11-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +26,15 @@ members: 10
 TABLE source_file, type FROM #community/Technical_Marking
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+
+## Top bridge nodes
+- [[Claude Duet]] - degree 4, connects to 2 communities
+- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
+- [[Nimble]] - degree 2, connects to 1 community

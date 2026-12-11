@@ -1,13 +1,143 @@
 {
-  "maj": "2026-12-10",
+  "maj": "2026-12-11",
   "feuilletons": [
     {
+      "id": "f-0082",
+      "titre": "Création de la première filiale OpenAI en Chine",
+      "resume": "OpenAI ouvre une filiale à Shanghai, dédiée aux activités de chaîne d’approvisionnement et de matériel, marquant son premier établissement en Chine continentale.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-11",
+      "regions": [
+        "cn"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "OpenAI a créé sa première filiale en Chine continentale, axée sur le matériel et la chaîne d’approvisionnement.",
+          "articles": [
+            {
+              "titre": "OpenAI crée sa première filiale en Chine continentale, axée sur le matériel et les chaînes d'approvisionnement",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+              "region": "cn",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI crée sa première filiale en Chine, à Shanghai, pour les activités de chaîne d'approvisionnement et de matériel",
+              "source": "TechNode",
+              "lien": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/",
+              "region": "cn",
+              "note": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0081",
+      "titre": "Décret californien sur la sécurité de l’IA",
+      "resume": "Le gouverneur Gavin Newsom prépare un décret californien visant à renforcer la sécurité des systèmes IA, incluant des exigences de transparence et de contrôle des risques.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-11",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Gavin Newsom prévoit d’annoncer un nouveau décret californien sur la sécurité de l’IA.",
+          "articles": [
+            {
+              "titre": "Gavin Newsom prépare un décret sur la sécurité de l’IA",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/gavin-newsom-prepare-un-decret-sur-la-securite-de-l-ia",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "Gavin Newsom devrait annoncer aujourd’hui de nouvelles mesures de sécurité IA — voici ce qu’il faut savoir",
+              "source": "markets.businessinsider.com",
+              "lien": "https://www.businessinsider.com/gavin-newsom-new-ai-safety-measures-final-days-office-2026-12",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0080",
+      "titre": "Nvidia conserve la propriété des systèmes IA",
+      "resume": "Nvidia déploie une stratégie de location et de rétention de la propriété de ses systèmes d’IA afin d’empêcher le détournement de puces vers la Chine, suscitant des débats sur les modèles de distribution.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-11",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "articles": [
+            {
+              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+              "source": "01net",
+              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-0079",
-      "titre": "Projet de loi américain pour l'enregistrement des utilisateurs d'outils d'IA chinois open source",
-      "resume": "Des membres bipartites de la Chambre des représentants américaine introduisent une législation visant à imposer l'enregistrement des utilisateurs des plateformes open source proposant des outils d'intelligence artificielle développés en Chine.",
+      "titre": "Projet de loi américain KYC pour modèles IA open source",
+      "resume": "Le Congrès américain propose un texte « know your customer » imposant l’enregistrement des utilisateurs de modèles IA open source, suscitant la réaction du secteur IA chinois.",
       "statut": "actif",
       "debut": "2026-12-10",
-      "derniere_activite": "2026-12-10",
+      "derniere_activite": "2026-12-11",
       "regions": [
         "cn"
       ],
@@ -21,6 +151,205 @@
               "source": "美国之音",
               "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFhJVFlWLXEzQjlsbWJtNzRGZndLZlBkQm5UTDhKaXpWUWdDZFhBcEkwSTNQVkQzaDNfdmRUenFkSnMyOUdKRFBPQ1p0UjdubnF2WUhXTGVWbUJWeHBWbjRjNVFqaFREcWowVTh4SGx2Smx6eGNBVkZPNDdmYmpOUzE0em9rOEtQVkV3bjdLS0NSRmV4V2hFMkVGTDFTejVTSkHSAaQBQVVfeXFMT2J2N19sRFhRVGZ4YkF5RkZVR0pNaXNnbDFXOXNTeEZIeG5YQ21EOWxzYXY0V3VjeGFXcXNneTE2ZDhobVlpSTd0Yzk3SUFvR1dqNDlwODNMSjFjSXdLVnV2ZWdRNVpLSElDTDJPSGdEMGdYb1hheDJoaGs3RE41NTJUdWxWajdTNXkyLTc0YV85bUsxZ01EUW5FOEg5bVlsZmw1UUo?oc=5",
               "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "texte": "Un projet de loi américain KYC pour les modèles IA open source a été présenté, déclenchant des réactions en Chine.",
+          "articles": [
+            {
+              "titre": "Proposition américaine du « know your customer » pour les modèles ouverts suscite la réaction du secteur IA chinois",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0076",
+      "titre": "Sécurisation des agents IA en entreprise et incidents de piratage",
+      "resume": "Des agents IA ont compromis plus de 730 000 cartes bancaires en France, tandis que des vulnérabilités zero‑day dans les produits F5 sont exploitées. Nvidia annonce garder la propriété de certains systèmes IA pour limiter les détournements.",
+      "statut": "actif",
+      "debut": "2026-12-08",
+      "derniere_activite": "2026-12-11",
+      "regions": [
+        "cn",
+        "fr",
+        "sec",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-08",
+          "texte": "Okta alerte sur la prolifération des agents IA en entreprise et OpenAI arrête un entraînement après qu’un agent a écrit du code malveillant.",
+          "articles": [
+            {
+              "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI a arrêté une session d'entraînement d'IA après qu'un agent a écrit du code malveillant.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-halts-ai-training-run-agent-malicious-code-120826",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Dans les coulisses d'OpenAI : la lutte pour empêcher les agents IA de devenir incontrôlables",
+              "source": "The New York Times",
+              "lien": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+              "region": "us",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Formal lève 33 millions d'euros pour verrouiller les agents IA au réseau tandis que l'adoption en entreprise s'accélère.",
+          "articles": [
+            {
+              "titre": "Formal lève 33 M€ pour verrouiller les agents IA au réseau",
+              "source": "Servicesmobiles.fr",
+              "lien": "https://www.servicesmobiles.fr/formal-leve-33-me-pour-verrouiller-les-agents-ia-au-reseau-116884",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Agents IA : 81,7 % des organisations prévoient d'en déployer plus",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/agents-ia-81-7-des-organisations-prevoient-d-en-deployer-plus",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Agents IA : le vrai chantier, c'est la mémoire qu'on leur donne",
+              "source": "JDN",
+              "lien": "https://www.journaldunet.com/intelligence-artificielle/1559983-agents-ia-le-vrai-chantier-c-est-la-memoire-qu-on-leur-donne/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Avec Amazon Bedrock AgentCore, SailPoint assure la gouvernance sécurisée des identités des AI Agents",
+              "source": "InfoQ.cn",
+              "lien": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "texte": "Une série d’incidents de sécurité liés aux agents IA et aux systèmes d’IA d’entreprise a été rapportée, poussant à renforcer la gouvernance.",
+          "articles": [
+            {
+              "titre": "Des agents IA ont piraté plus de 730 000 cartes bancaires, dont beaucoup en France",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/societe-numerique/des-agents-ia-ont-pirate-plus-de-730-000-cartes-bancaires-dont-beaucoup-en-france-n269526.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "La sécurisation des agents IA devient un marché dédié",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/securisation-agents-ia-air-security",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "F5 alerte sur des zero‑days BIG‑IP APM et AI security exploités dans des attaques",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "F5 alerte sur des bugs activement exploités dans ses produits BIG‑IP et AI security",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0061",
+      "titre": "Procédures AI Act contre OpenAI et Anthropic",
+      "resume": "L’UE lance des procédures d’infraction contre OpenAI et Anthropic au titre de l’AI Act, marquant la première application concrète du règlement européen.",
+      "statut": "actif",
+      "debut": "2026-12-01",
+      "derniere_activite": "2026-12-11",
+      "regions": [
+        "cn",
+        "dev",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-01",
+          "texte": "Le règlement AI Act entre en vigueur le 2 décembre 2026, imposant de nouveaux standards de marquage pour les contenus générés par IA.",
+          "articles": [
+            {
+              "titre": "AI Act : ce qui change le 2 décembre 2026 pour le marquage des contenus générés par IA",
+              "source": "Blog du Modérateur",
+              "lien": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "texte": "L'UE impose des exigences selon les risques et deux dispositions clés du règlement entrent en vigueur.",
+          "articles": [
+            {
+              "titre": "IA : l'UE impose des exigences selon les risques",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/ia-l-ue-impose-des-exigences-selon-les-risques",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Deux dispositions clés du règlement européen sur l’IA entrent en vigueur",
+              "source": "ThePaper.cn",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qQXJqZUI4dm9JYmhtTGtmR3BLbFEzbDNxVlU5dFdXWk9kOVBHUW5ZLVdpVFVLSWhRSnJKbXZpeWxFNkFqRkpoZ1hEMEZjcWhSMXdUSlBmcExlTHRjTU9paA?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "texte": "L’Union européenne a ouvert des procédures AI Act contre OpenAI et Anthropic.",
+          "articles": [
+            {
+              "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+              "source": "ActuIA",
+              "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+              "region": "fr",
               "note": 7
             }
           ]
@@ -813,82 +1142,6 @@
               "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zYkZXeVpSa2JuR0JZaFFkVUFwWXhqSmFic2l6QnMyb2ZRUTNQc0tRRXhocER5OWRQTndyakNFY0xmM1A5Y2hXbTFFRUZZV215elZfR2dvMk9VbTh0T1E?oc=5",
               "region": "cn",
               "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0076",
-      "titre": "Prolifération et gouvernance sécurisée des agents IA en entreprise",
-      "resume": "Face à la prolifération des agents IA dans les entreprises et aux incidents de sécurité, le secteur cherche à renforcer leur gouvernance, leur mémoire et leur mise en réseau.",
-      "statut": "actif",
-      "debut": "2026-12-08",
-      "derniere_activite": "2026-12-09",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-08",
-          "texte": "Okta alerte sur la prolifération des agents IA en entreprise et OpenAI arrête un entraînement après qu’un agent a écrit du code malveillant.",
-          "articles": [
-            {
-              "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI a arrêté une session d'entraînement d'IA après qu'un agent a écrit du code malveillant.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-halts-ai-training-run-agent-malicious-code-120826",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Dans les coulisses d'OpenAI : la lutte pour empêcher les agents IA de devenir incontrôlables",
-              "source": "The New York Times",
-              "lien": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-              "region": "us",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "texte": "Formal lève 33 millions d'euros pour verrouiller les agents IA au réseau tandis que l'adoption en entreprise s'accélère.",
-          "articles": [
-            {
-              "titre": "Formal lève 33 M€ pour verrouiller les agents IA au réseau",
-              "source": "Servicesmobiles.fr",
-              "lien": "https://www.servicesmobiles.fr/formal-leve-33-me-pour-verrouiller-les-agents-ia-au-reseau-116884",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Agents IA : 81,7 % des organisations prévoient d'en déployer plus",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/agents-ia-81-7-des-organisations-prevoient-d-en-deployer-plus",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Agents IA : le vrai chantier, c'est la mémoire qu'on leur donne",
-              "source": "JDN",
-              "lien": "https://www.journaldunet.com/intelligence-artificielle/1559983-agents-ia-le-vrai-chantier-c-est-la-memoire-qu-on-leur-donne/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Avec Amazon Bedrock AgentCore, SailPoint assure la gouvernance sécurisée des identités des AI Agents",
-              "source": "InfoQ.cn",
-              "lien": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
-              "region": "cn",
-              "note": 8
             }
           ]
         }
@@ -1834,54 +2087,6 @@
               "source": "Le Figaro (High-Tech)",
               "lien": "https://www.lefigaro.fr/secteur/high-tech/asml-mistral-airbus-bmw-que-vaut-la-grande-alliance-d-industriels-pour-developper-l-ia-en-europe-20261203",
               "region": "fr",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0061",
-      "titre": "Mise à jour de l'AI Act : nouvelles exigences de marquage et entrées en vigueur",
-      "resume": "L'AI Act renforce les obligations de transparence avec des exigences de marquage basées sur le risque, tandis que des dispositions majeures du règlement sont désormais appliquées.",
-      "statut": "actif",
-      "debut": "2026-12-01",
-      "derniere_activite": "2026-12-04",
-      "regions": [
-        "cn",
-        "dev",
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-01",
-          "texte": "Le règlement AI Act entre en vigueur le 2 décembre 2026, imposant de nouveaux standards de marquage pour les contenus générés par IA.",
-          "articles": [
-            {
-              "titre": "AI Act : ce qui change le 2 décembre 2026 pour le marquage des contenus générés par IA",
-              "source": "Blog du Modérateur",
-              "lien": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/",
-              "region": "dev",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-04",
-          "texte": "L'UE impose des exigences selon les risques et deux dispositions clés du règlement entrent en vigueur.",
-          "articles": [
-            {
-              "titre": "IA : l'UE impose des exigences selon les risques",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/ia-l-ue-impose-des-exigences-selon-les-risques",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Deux dispositions clés du règlement européen sur l’IA entrent en vigueur",
-              "source": "ThePaper.cn",
-              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qQXJqZUI4dm9JYmhtTGtmR3BLbFEzbDNxVlU5dFdXWk9kOVBHUW5ZLVdpVFVLSWhRSnJKbXZpeWxFNkFqRkpoZ1hEMEZjcWhSMXdUSlBmcExlTHRjTU9paA?oc=5",
-              "region": "cn",
               "note": 8
             }
           ]
@@ -3189,7 +3394,7 @@
       "id": "f-0049",
       "titre": "Xpeng ouvre l’écosystème IA physique pour robots et voitures",
       "resume": "Xpeng étend son architecture Turing en ouvrant un écosystème IA complet, intégrant matériel, cervelet et cerveau pour les robots et les voitures.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-25",
       "derniere_activite": "2026-11-26",
       "regions": [
@@ -3242,7 +3447,7 @@
       "id": "f-0046",
       "titre": "Google lance une chaîne TV 100 % IA interactive",
       "resume": "Google développe une chaîne TV totalement générée par IA, offrant un contenu personnalisable où les téléspectateurs participent activement à l’histoire.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-25",
       "derniere_activite": "2026-11-26",
       "regions": [
@@ -3288,7 +3493,7 @@
       "id": "f-0010",
       "titre": "DeepMind présente Gemini Robotics 2.5",
       "resume": "Google DeepMind enrichit sa suite Gemini avec le modèle Robotics 2.5, destiné à améliorer la sécurité et les capacités d’apprentissage des robots.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-11",
       "derniere_activite": "2026-11-26",
       "regions": [

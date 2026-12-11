@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-10-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-10-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-17"
+community: "Veille Outils & code 2026-12-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17
+  - community/Veille_Outils__code_2026-12-10
 ---
 
 # Veille Outils & code 2026-12-10
@@ -18,4 +18,4 @@ tags:
 - [[Olmo]] - `references` [EXTRACTED]
 - [[OpenMed]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10

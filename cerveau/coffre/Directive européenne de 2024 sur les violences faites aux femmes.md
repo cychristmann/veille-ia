@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-2.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : Applications sectorielles de l'IA"
+community: "Commission LIBE"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
+  - community/Commission_LIBE
 ---
 
 # Directive européenne de 2024 sur les violences faites aux femmes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Omnibus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Commission_LIBE

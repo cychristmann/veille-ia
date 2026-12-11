@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
-- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[NIO]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[手机新浪网]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

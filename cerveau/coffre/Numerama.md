@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
-type: "concept"
+source_file: "feuilletons/f-0053.md"
+type: "document"
 community: "GPT-6 Astra"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
   - community/GPT-6_Astra
 ---
@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Feuilleton Anthropic supprime Claude Dispatch]] - `cites` [EXTRACTED]
+- [[Projet de loi américain KYC pour modèles IA]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

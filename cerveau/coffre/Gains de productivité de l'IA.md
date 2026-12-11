@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t5.md"
 type: "concept"
-community: "Dossier : Vers un cadre mondial de sécurité de l’IA"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+  - community/NSA_National_Security_Agency
 ---
 
 # Gains de productivité de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Elon Musk
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
-- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Elon Musk]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Grok]] - code - dossiers/2026-12-02-2.md
+- [[Pingtouge (T-Head)]] - concept - veilles/veille-ia-cn-2026-11-11-t5.md
+- [[Veille Chine 2026-11-11]] - document - veilles/veille-ia-cn-2026-11-11-t5.md
+- [[xAI]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +22,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 3 edges to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Commission LIBE]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Perplexity_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Infrastructure et matériel]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06  Impact sociétal et emploi]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
 
 ## Top bridge nodes
-- [[KAIST]] - degree 2, connects to 1 community
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community
+- [[Elon Musk]] - degree 13, connects to 10 communities
+- [[Grok]] - degree 9, connects to 6 communities
+- [[xAI]] - degree 5, connects to 2 communities

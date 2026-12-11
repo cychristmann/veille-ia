@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t2.md"
 type: "concept"
-community: "NVIDIA MPS"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/AI_Act
 ---
 
 # CSE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

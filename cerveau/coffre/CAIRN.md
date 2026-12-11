@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "veille technologique chinoise"
+community: "248 Ventures"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/veille_technologique_chinoise
+  - community/248_Ventures
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/veille_technologique_chinoise
+#graphify/concept #graphify/EXTRACTED #community/248_Ventures

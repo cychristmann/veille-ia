@@ -1,41 +1,24 @@
 ---
 type: community
-members: 28
+members: 11
 ---
 
 # Veille France 2026-12-06
 
-**Members:** 28 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[DeepSeek AI Risk Management Policy]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[DeepSeek Flash]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Ergo]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Gemma 4]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[MedGemma 2]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Nemotron]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Veille Chine 2026-12-04  Recherche, modèles et technologies avancées]] - document - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - document - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[openJiuwen]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[AI信贷链条先绷紧：债市信号如何传导到科技股估值]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[“AI股神”167页内部信曝光：A社之外，皆为输家]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[中青视线｜每分钟报价最低100元，警惕AI仿冒名人带货视频批量定制]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[杨光：AI元年，中国隐形冠军的必答题已经到来]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[海外AI资本开支预期下修，会不会打断大基金概念的国内传导链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓三个月后，25岁“AI股神“交出167页投资人信]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[美股AI风向变了：软件硬件？]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,19 +26,3 @@ members: 28
 TABLE source_file, type FROM #community/Veille_France_2026-12-06
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-
-## Top bridge nodes
-- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
-- [[Nemotron]] - degree 3, connects to 2 communities
-- [[MedGemma 2]] - degree 5, connects to 1 community
-- [[Ergo]] - degree 2, connects to 1 community
-- [[DeepSeek Flash]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t4.md"
 type: "document"
-community: "Gemini Spark"
+community: "Triche par IA en Corée du Sud, les examens sous haute tension"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_Spark
+  - community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension
 ---
 
 # Veille États-Unis 2026-11-09 (Applications)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Elvis Presley]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_Spark
+#graphify/document #graphify/EXTRACTED #community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension

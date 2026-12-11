@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-26-2.md"
-type: "concept"
-community: "Alibaba"
+source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
+type: "code"
+community: "Discovery Loop"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Discovery_Loop
 ---
 
 # US Department of Commerce
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/code #graphify/EXTRACTED #community/Discovery_Loop

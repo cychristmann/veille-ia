@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t1.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "ARPA-H"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/ARPA-H
 ---
 
 # AI in Urban Governance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-02 Gouvernance et services publics]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/ARPA-H

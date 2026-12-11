@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # AI Market Volatility
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Market Volatility]] - concept - veilles/veille-ia-us-2026-11-26-t2.md
-- [[Impact économique de l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
-- [[Inquiétudes sur la dette liée à l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
-- [[Veille États-Unis 2026-11-25  Impact économique et marchés]] - document - veilles/veille-ia-us-2026-11-25-t1.md
-- [[Veille États-Unis 2026-11-26  Impact économique et marché]] - document - veilles/veille-ia-us-2026-11-26-t2.md
+- [[A2UI]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[AI Context Flow]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Agents Office]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Freehand]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Kibo]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[LiteLLM]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[MIRACL Vision]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Nemotron 3.5 Embed 8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[OPA Rego]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Podium 0.4]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Qwen3-VL-Embedding-8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Veille Outils & code 2026-12-07]] - document - veilles/veille-ia-dev-2026-12-07-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +29,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_MCP]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[AI Market Volatility]] - degree 5, connects to 3 communities
+- [[Veille Outils & code 2026-12-07]] - degree 26, connects to 13 communities
+- [[Agents Office]] - degree 2, connects to 1 community

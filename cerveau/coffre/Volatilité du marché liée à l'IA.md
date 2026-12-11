@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t6.md"
 type: "concept"
-community: "Microsoft"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Microsoft
+  - community/Claude
 ---
 
 # Volatilité du marché liée à l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-21  Autres articles]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Microsoft
+#graphify/concept #graphify/INFERRED #community/Claude

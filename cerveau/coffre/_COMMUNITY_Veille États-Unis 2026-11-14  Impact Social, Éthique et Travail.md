@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS credsd daemon]] - concept - veilles/veille-ia-dev-2026-12-05-t6.md
-- [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - document - veilles/veille-ia-dev-2026-12-05-t6.md
+- [[ARC Mesh]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[ArcForge]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

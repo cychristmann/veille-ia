@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[AI Transparency Initiative]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Charte municipale sur l'utilisation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Dinan (Municipality)]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Veille France 2026-11-21  Politique & gouvernance]] - document - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[PLC Malware]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
+- [[Qi Xiangdong]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
+- [[Salon Community]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
+- [[Veille Chine 2026-12-10  Sécurité, éthique et risques]] - document - veilles/veille-ia-cn-2026-12-10-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,12 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/AI_Transparency_Initiative
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-
-## Top bridge nodes
-- [[AI Transparency Initiative]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-21  Politique & gouvernance]] - degree 3, connects to 1 community

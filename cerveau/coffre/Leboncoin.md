@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-03-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Muse"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Muse
 ---
 
 # Leboncoin
 
 ## Connections
+- [[Muse]] - `references` [EXTRACTED]
 - [[dots]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Muse

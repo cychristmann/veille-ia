@@ -1,18 +1,22 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # FBI
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[Artex (IA Tool)]] - concept - dossiers/2026-12-05-2.md
 - [[CIA]] - concept - dossiers/2026-12-05-2.md
+- [[Chine]] - concept - dossiers/2026-12-05-2.md
 - [[Cryptographic Vulnerabilities]] - concept - veilles/veille-ia-us-2026-12-06-t1.md
 - [[Dossier Intensification des cyberattaques assistées par IA]] - document - dossiers/2026-12-05-2.md
 - [[FBI]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
+- [[Feuilleton Création de la première filiale OpenAI en Chine]] - document - feuilletons/f-0082.md
+- [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - document - feuilletons/f-0048.md
+- [[Feuilleton Nvidia conserve la propriété des systèmes IA]] - document - feuilletons/f-0080.md
 - [[Jacek Rozenek]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
 - [[National Crime Information Center]] - concept - dossiers/2026-12-05-2.md
 - [[Notetaker]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
@@ -35,24 +39,24 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 2 edges to [[_COMMUNITY_NSA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-06  Sécurité et chiffrement]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
+- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_NSA]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_FBI_1]]
 - 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Cursor_2]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_2]]
 - 1 edge to [[_COMMUNITY_Cursor_1]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-09]] - degree 9, connects to 7 communities
 - [[FBI]] - degree 12, connects to 5 communities
+- [[Chine]] - degree 7, connects to 3 communities
 - [[Cryptographic Vulnerabilities]] - degree 3, connects to 2 communities
 - [[Veille États-Unis 2026-12-06  Sécurité et cryptographie]] - degree 3, connects to 2 communities
-- [[Artex (IA Tool)]] - degree 5, connects to 1 community

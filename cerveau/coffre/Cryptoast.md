@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-15"
+community: "Veille Chine 2026-11-30 : Outils et plateformes IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
 ---
 
 # Cryptoast
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic IPO]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA

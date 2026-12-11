@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-12"
+community: "Gemini 4 Hydrogen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12
+  - community/Gemini_4_Hydrogen
 ---
 
 # Gemini 4 Carbon
@@ -13,10 +13,10 @@ tags:
 ## Connections
 - [[Antigravity]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [EXTRACTED]
-- [[GPT-6.1 Sol]] - `references` [EXTRACTED]
+- [[GPT-6.1 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
-- [[MathArena]] - `cites` [EXTRACTED]
+- [[MathArena]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen

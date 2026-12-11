@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[InvestAI]] - concept - dossiers/2026-11-19-3.md
+- [[Feuilleton Nouvelles régulations européennes sur les deepfakes]] - document - feuilletons/f-0063.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
 type: "concept"
-community: "Jensen Huang"
+community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
 ---
 
 # Jensen Huang
@@ -20,6 +20,8 @@ tags:
 - [[Senate Banking Committee]] - `references` [EXTRACTED]
 - [[US Congress]] - `conceptually_related_to` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
+- [[US House of Representatives]] - `references` [EXTRACTED]
+- [[US Senate]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Marché financier et investissements IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
@@ -38,4 +40,4 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles

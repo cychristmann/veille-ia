@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA
+  - community/ASML
 ---
 
 # ASRock Industrial
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/ASML

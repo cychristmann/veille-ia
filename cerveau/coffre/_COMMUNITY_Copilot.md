@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Copilot
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
-- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
-- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Adobe MAX 2026]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Bioreactors]] - concept - feuilletons/f-0017.md
+- [[CAA]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[CLARA]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Daft Punk]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[DeepL Aure]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[ECHO]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[GTA VI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Google DeepMind Hurricane Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Japanese Bias in AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Kick]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Krea]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[LEGO]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[MiniMax Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Mozart AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Ogilvy]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[Palo]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Project Screen Test]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Project Sight Span]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[Veille Chine 2026-11-11  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-11-t3.md
+- [[Veille France 2026-11-13  Applications & Outils IA]] - document - veilles/veille-ia-fr-2026-11-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community
+- [[Veille France 2026-11-13  Applications & Outils IA]] - degree 10, connects to 1 community

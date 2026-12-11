@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "document"
-community: "Discovery Loop"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/SAP
 ---
 
 # Veille États-Unis 2026-12-03
@@ -34,4 +34,4 @@ tags:
 - [[UNESCO]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/document #graphify/EXTRACTED #community/SAP

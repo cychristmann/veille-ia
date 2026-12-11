@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-26 : Éthique et société"
+community: "CVE-2025-3248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
+  - community/CVE-2025-3248
 ---
 
 # Veille Outils & code 2026-12-06 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CircleCI Smarter Testing]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société
+#graphify/document #graphify/EXTRACTED #community/CVE-2025-3248

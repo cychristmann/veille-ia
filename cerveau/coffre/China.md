@@ -11,7 +11,6 @@ tags:
 # China
 
 ## Connections
-- [[AI Standards]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `shares_data_with` [EXTRACTED]
 - [[OpenRouter]] - `references` [EXTRACTED]

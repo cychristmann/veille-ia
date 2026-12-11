@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-09"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Veille Outils & code 2026-12-09
@@ -28,4 +28,4 @@ tags:
 - [[Zscaler AI agent security tools]] - `references` [EXTRACTED]
 - [[theCloaq]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

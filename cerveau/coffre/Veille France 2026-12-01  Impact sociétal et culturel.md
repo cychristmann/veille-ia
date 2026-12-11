@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t4.md"
 type: "document"
-community: "Taotian Group"
+community: "Craig Federighi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Taotian_Group
+  - community/Craig_Federighi
 ---
 
 # Veille France 2026-12-01 : Impact sociétal et culturel
@@ -14,4 +14,4 @@ tags:
 - [[Festival IA Pau]] - `references` [EXTRACTED]
 - [[Pangram]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Taotian_Group
+#graphify/document #graphify/EXTRACTED #community/Craig_Federighi

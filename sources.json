@@ -38,7 +38,8 @@
       "TechTarget": "https://www.techtarget.com/feeds/news/",
       "Crypto Briefing": "https://cryptobriefing.com/feed/",
       "Superpower Daily": "https://superpowerdaily.com/rss.xml",
-      "PPC Land": "https://ppc.land/rss/"
+      "PPC Land": "https://ppc.land/rss/",
+      "Nieman Journalism Lab": "https://www.niemanlab.org/feed/"
     },
     "cn": {
       "InfoQ.cn": "https://www.infoq.cn/feed",
@@ -57,8 +58,10 @@
       "KDnuggets": "https://www.kdnuggets.com/comments/feed",
       "01net": "https://www.01net.it/feed/",
       "NeoTeo": "https://www.neoteo.com/es/feed",
-      "Superpower Daily": "https://superpowerdaily.com/rss.xml"
-    }
+      "Superpower Daily": "https://superpowerdaily.com/rss.xml",
+      "The Register": "https://www.theregister.com/feed"
+    },
+    "sec": {}
   },
   "propositions": [
     {
@@ -170,24 +173,6 @@
     },
     {
       "region": "dev",
-      "nom": "The Register",
-      "site": "https://www.theregister.com",
-      "domaine": "theregister.com",
-      "apparitions": 4,
-      "flux": "https://www.theregister.com/feed",
-      "articles_72h": 50,
-      "articles_ia_72h": 10,
-      "exemples": [
-        "The token factory never sleeps",
-        "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-        "India’s government ponders cradle to grave AI oversight"
-      ],
-      "categorie": "média tech",
-      "raison": "10 articles IA sur 50 (20 %) avec un ton technique et analytique, source reconnue dans le domaine tech.",
-      "trouvee_le": "2026-11-27T09:33+01:00"
-    },
-    {
-      "region": "dev",
       "nom": "Tech Times",
       "site": "https://www.techtimes.com",
       "domaine": "techtimes.com",
@@ -256,24 +241,6 @@
       ],
       "categorie": "média économique",
       "raison": "NBC News, média américain sérieux, publie 3 articles IA sur 21, apportant des perspectives économiques et politiques.",
-      "trouvee_le": "2026-12-04T02:14+01:00"
-    },
-    {
-      "region": "us",
-      "nom": "Nieman Journalism Lab",
-      "site": "https://www.niemanlab.org",
-      "domaine": "niemanlab.org",
-      "apparitions": 3,
-      "flux": "https://www.niemanlab.org/feed/",
-      "articles_72h": 26,
-      "articles_ia_72h": 10,
-      "exemples": [
-        "Amid the AI slop, newsrooms will embrace the weird and authentically local",
-        "Journalism escapes the AI subsidy trap",
-        "Own the immaculate bit"
-      ],
-      "categorie": "blog/newsletter",
-      "raison": "Nieman Journalism Lab est une référence académique en journalisme, avec 10 articles IA sur 26, très pertinent pour la veille.",
       "trouvee_le": "2026-12-04T02:14+01:00"
     },
     {

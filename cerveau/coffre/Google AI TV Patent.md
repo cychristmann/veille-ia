@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-25 : Régulation, éthique et société"
+community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
 ---
 
 # Google AI TV Patent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-25  Médias, divertissement et communication]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles

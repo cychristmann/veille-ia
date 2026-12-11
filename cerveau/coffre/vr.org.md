@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "concept"
-community: "AI-Guided Drug Discovery"
+community: "Veille Chine 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI-Guided_Drug_Discovery
+  - community/Veille_Chine_2026-11-16
 ---
 
 # vr.org
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-16

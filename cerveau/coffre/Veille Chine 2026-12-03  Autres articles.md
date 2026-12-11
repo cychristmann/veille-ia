@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t6.md"
 type: "document"
-community: "Veille France 2026-12-05"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Veille_France_2026-12-05
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Veille Chine 2026-12-03 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Régulation de l'IA]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Veille_France_2026-12-05
+#graphify/document #graphify/INFERRED #community/Veille_Outils__code_2026-11-22

@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Chine 2026-11-29 : IA appliquée à la santé, à l’éducation et aux services publics
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[12月首批，广东启动“AI智能体应用师人才培训计划”]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[广西开展婴幼儿食品抽查 从源头使用AI监管质量]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[聚焦AI赋能文艺评论：市评协携手四川轻化工大学培养新媒体创作人才]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[蔚来开始用AI改造自己，这笔经济账怎么算？]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

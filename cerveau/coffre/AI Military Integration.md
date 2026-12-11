@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0078.md"
 type: "concept"
-community: "DATAW.AI"
+community: "LEO Technologies"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DATAWAI
+  - community/LEO_Technologies
 ---
 
 # AI Military Integration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mirage 2000]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DATAWAI
+#graphify/concept #graphify/EXTRACTED #community/LEO_Technologies

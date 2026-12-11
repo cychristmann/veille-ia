@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t4.md"
 type: "document"
-community: "Adobe MAX 2026"
+community: "AI Agents"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/AI_Agents
 ---
 
 # Veille États-Unis 2026-12-07 : Applications industrielles & sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[Kia]] - `references` [EXTRACTED]
 - [[Milliman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/document #graphify/EXTRACTED #community/AI_Agents

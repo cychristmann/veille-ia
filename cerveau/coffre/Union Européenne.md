@@ -11,6 +11,7 @@ tags:
 # Union Européenne
 
 ## Connections
+- [[AI Act]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Deepfakes]] - `references` [EXTRACTED]
 - [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]

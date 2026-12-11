@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-17-t3.md"
 type: "document"
-community: "Datasette"
+community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
 ---
 
 # Veille France 2026-11-17
@@ -23,7 +23,7 @@ tags:
 - [[Dell]] - `references` [EXTRACTED]
 - [[ElevenLabs]] - `references` [EXTRACTED]
 - [[Goldman Sachs]] - `references` [EXTRACTED]
-- [[Google Maps (Gemini integration)]] - `references` [EXTRACTED]
+- [[Google Maps]] - `references` [EXTRACTED]
 - [[Google Project Zero]] - `references` [EXTRACTED]
 - [[Instinct (AI Agent)]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[Samsung One UI 9.5]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA

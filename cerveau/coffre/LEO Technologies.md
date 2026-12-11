@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
-community: "Arm"
+community: "AI Safety"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arm
+  - community/AI_Safety
 ---
 
 # LEO Technologies
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Verus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arm
+#graphify/concept #graphify/EXTRACTED #community/AI_Safety

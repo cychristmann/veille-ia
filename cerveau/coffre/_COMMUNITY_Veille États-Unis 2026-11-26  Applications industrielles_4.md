@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-11-27  Environnement, énergie et applications physiques]] - document - veilles/veille-ia-cn-2026-11-27-t7.md
+- [[Dossier L'IA menace la cryptographie]] - document - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 

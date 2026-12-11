@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "document"
-community: "Veille France 2026-12-06"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/Cursor
 ---
 
 # Veille Chine 2026-12-04 : Recherche, modèles et technologies avancées
@@ -15,4 +15,4 @@ tags:
 - [[MedGemma 2]] - `references` [EXTRACTED]
 - [[openJiuwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/document #graphify/EXTRACTED #community/Cursor

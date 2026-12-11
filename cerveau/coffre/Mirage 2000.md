@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0078.md"
 type: "concept"
-community: "DATAW.AI"
+community: "LEO Technologies"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DATAWAI
+  - community/LEO_Technologies
 ---
 
 # Mirage 2000
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Military Integration]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DATAWAI
+#graphify/concept #graphify/EXTRACTED #community/LEO_Technologies

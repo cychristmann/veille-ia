@@ -29,11 +29,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Meta_1]]
+- 2 edges to [[_COMMUNITY_Meta]]
 - 2 edges to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Libertify]]
-- 1 edge to [[_COMMUNITY_Robin Li]]
-- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28  Éducation et institutions]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
 - 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes

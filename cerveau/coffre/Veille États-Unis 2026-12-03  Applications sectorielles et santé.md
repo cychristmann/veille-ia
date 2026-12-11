@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t4.md"
 type: "document"
-community: "Microduck Obstacle Avoidance"
+community: "CVS Health"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/CVS_Health
 ---
 
 # Veille États-Unis 2026-12-03 : Applications sectorielles et santé
@@ -14,4 +14,4 @@ tags:
 - [[ERIS2]] - `references` [EXTRACTED]
 - [[Novo Nordisk Autonomous AI Lab]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/document #graphify/EXTRACTED #community/CVS_Health
