@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Veille Outils & code 2026-11-15
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Cegedim EB6 Datacenter]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Dürr Dental VistaSoft 4.0]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Essai de dépistage du cancer du sein assisté par l'IA (NHS)]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Free Traduction Live]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Gemini voix d'assistant sur mesure]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Genspark SecondBrain VoicePad]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[Google Search assistant personnel]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[OptimPharma]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Perplexity Monitor API]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[PulseLife assistant IA urgences Lyon]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Snowflake agents IA autonomes]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Unreal Engine 6]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[Veille France 2026-11-24  Applications et produits IA]] - document - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Veille Outils & code 2026-11-23]] - document - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Devin]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Applications et produits IA]] - degree 11, connects to 1 community
-- [[Veille Outils & code 2026-11-23]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-13]] - degree 17, connects to 8 communities

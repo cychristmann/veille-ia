@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "Veille France 2026-11-24"
+community: "ICEBERG 2.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/ICEBERG_20
 ---
 
 # Granite Docling V2
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/concept #graphify/EXTRACTED #community/ICEBERG_20

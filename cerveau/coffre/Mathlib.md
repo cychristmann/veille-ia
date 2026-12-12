@@ -1,17 +1,17 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # Mathlib
 
 ## Connections
-- [[Hypothèse de Riemann]] - `references` [EXTRACTED]
+- [[Lean (logiciel)]] - `conceptually_related_to` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

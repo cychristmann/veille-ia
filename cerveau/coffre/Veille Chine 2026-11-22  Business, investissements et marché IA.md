@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t2.md"
 type: "document"
-community: "MCP"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP
+  - community/Amazon
 ---
 
 # Veille Chine 2026-11-22 : Business, investissements et marché IA
@@ -15,4 +15,4 @@ tags:
 - [[Decart]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP
+#graphify/document #graphify/EXTRACTED #community/Amazon

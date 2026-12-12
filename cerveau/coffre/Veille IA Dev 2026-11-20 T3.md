@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Amazon SageMaker]] - `references` [EXTRACTED]
-- [[Gemini]] - `references` [EXTRACTED]
+- [[Google]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Ploy AI Gateway]] - `references` [EXTRACTED]
 - [[Supermicro]] - `references` [EXTRACTED]

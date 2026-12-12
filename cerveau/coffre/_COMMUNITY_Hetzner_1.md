@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

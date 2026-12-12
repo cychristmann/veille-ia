@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t6.md"
 type: "concept"
-community: "Jensen Huang"
+community: "RTX Spark"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/RTX_Spark
 ---
 
 # Géopolitique de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/RTX_Spark

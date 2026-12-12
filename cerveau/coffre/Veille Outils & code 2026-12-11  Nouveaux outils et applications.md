@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t7.md"
 type: "document"
-community: "Technical Marking"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/NSA
 ---
 
 # Veille Outils & code 2026-12-11 : Nouveaux outils et applications
 
 ## Connections
 - [[Claude Duet]] - `references` [EXTRACTED]
-- [[Luciole LLM]] - `references` [EXTRACTED]
+- [[LLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Marking
+#graphify/document #graphify/EXTRACTED #community/NSA

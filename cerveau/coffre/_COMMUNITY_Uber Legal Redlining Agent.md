@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Uber Legal Redlining Agent
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[LangGraph]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[OpenSearch]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Portfolio Agents]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[Redis]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Uber Legal Redlining Agent]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +20,3 @@ members: 4
 TABLE source_file, type FROM #community/Uber_Legal_Redlining_Agent
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_SAP]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "document"
-community: "Feuilleton : OpenAI voit son chiffre d’affaires annuel à 50 milliards"
+community: "AWS"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__OpenAI_voit_son_chiffre_daffaires_annuel_à_50_milliards
+  - community/AWS
 ---
 
 # Veille Chine 2026-12-05 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Mengyuan AI]] - `references` [EXTRACTED]
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__OpenAI_voit_son_chiffre_daffaires_annuel_à_50_milliards
+#graphify/document #graphify/EXTRACTED #community/AWS

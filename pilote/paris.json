@@ -1716,7 +1716,7 @@
    "id": "2026-12-09-1",
    "date": "2026-12-09",
    "echeance": "2026-12-12",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Claude",
    "sections": [
     "dev"
@@ -1732,13 +1732,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 11,
+   "resolu_le": "2026-12-12"
   },
   {
    "id": "2026-12-09-2",
    "date": "2026-12-09",
    "echeance": "2026-12-12",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "GitHub",
    "sections": [
     "fr",
@@ -1757,13 +1759,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 16,
+   "resolu_le": "2026-12-12"
   },
   {
    "id": "2026-12-09-3",
    "date": "2026-12-09",
    "echeance": "2026-12-12",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "NSA",
    "sections": [
     "fr",
@@ -1782,7 +1786,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 0,
+   "resolu_le": "2026-12-12"
   },
   {
    "id": "2026-12-10-1",
@@ -1925,6 +1931,76 @@
    "probabilite_stat": 0.64,
    "historique": "13/20",
    "methode": "historique"
+  },
+  {
+   "id": "2026-12-12-1",
+   "date": "2026-12-12",
+   "echeance": "2026-12-15",
+   "statut": "en_cours",
+   "entite": "Agents IA",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.66,
+   "enonce": "Agents IA : au moins 4 articles (France) sur les 3 prochains jours",
+   "raisonnement": "Les articles sur les Agents IA en France ont fortement décollé cette semaine (11, 13, 13, 12, 9, 10, 10) puis commencent à redescendre, je prévois que le pic se stabilisera autour de 4‑7 articles dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-12-2",
+   "date": "2026-12-12",
+   "echeance": "2026-12-15",
+   "statut": "en_cours",
+   "entite": "Amazon",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 11,
+   "horizon": 3,
+   "probabilite": 0.65,
+   "enonce": "Amazon : au plus 11 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Amazon montre une tendance haussière constante dans toutes les sections (4, 2, 5, 7, 7, 7, 5) et un lancement de nouveaux services cloud prévu la semaine prochaine, ce qui devrait pousser le nombre d'articles au-dessus de 9.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-12-3",
+   "date": "2026-12-12",
+   "echeance": "2026-12-15",
+   "statut": "en_cours",
+   "entite": "GitHub",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 13,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "GitHub : au plus 13 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "GitHub en Outils & code a déjà atteint 13‑14 articles récemment et la sortie d’une mise à jour majeure de Copilot crée un plafond probable : il est plus probable que le total reste « au plus » 13 articles que de dépasser ce seuil.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
   }
  ]
 }

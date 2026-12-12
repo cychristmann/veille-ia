@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Bloomberg Technology]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +29,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-17__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27_1]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 2 communities
-- [[The Korea Herald]] - degree 2, connects to 1 community

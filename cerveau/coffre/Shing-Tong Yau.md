@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # Shing-Tong Yau
 
 ## Connections
-- [[Hypothèse de Riemann]] - `references` [EXTRACTED]
+- [[Hypothèse de Riemann]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

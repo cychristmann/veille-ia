@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06 : Impact sociétal et emploi"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+  - community/Elon_Musk
 ---
 
 # Nscale
@@ -17,4 +17,4 @@ tags:
 - [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Marchés, financement et enjeux économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

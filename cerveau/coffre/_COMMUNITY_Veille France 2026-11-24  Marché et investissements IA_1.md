@@ -1,19 +1,26 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Veille France 2026-11-24 : Marché et investissements IA
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[ASML Holding]] - concept - feuilletons/f-0044.md
-- [[Carmignac]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[Hewlett-Packard Enterprise]] - concept - veilles/veille-ia-us-2026-12-10-t2.md
-- [[PulseLife]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[Sunway]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[Veille France 2026-11-24  Marché et investissements IA]] - document - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[AI证明了黎曼猜想？一份只有机器能读懂的证明，意义何在]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[AI遭遇血洗！英伟达蒸发18万亿，AI盛宴要落幕了吗？]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[All in AI，产业再造——中欧创业营15期正式启航]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Anthropic上市是AI的明斯基时刻]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[A股奇迹日！超150只个股涨停，物理AI板块全天强势]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - document - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[“AI赋能·电商助农”花都区2026年数字农业直播（短视频）技能竞赛]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[亚太市场周一全线走弱，全球AI交易继续挤泡沫]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[北汽产投刘培龙：AI热潮之下，盲目出手往往铩羽而归]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[大摩重算Meta(META.US)这本账：AI投入推高费用]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,16 +28,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-24__Marché_et_investissements_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
-
-## Top bridge nodes
-- [[Hewlett-Packard Enterprise]] - degree 5, connects to 3 communities
-- [[Veille France 2026-11-24  Marché et investissements IA]] - degree 6, connects to 2 communities
-- [[ASML Holding]] - degree 2, connects to 1 community
-- [[Sunway]] - degree 2, connects to 1 community

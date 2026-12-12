@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Veille Chine 2026-11-29"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Veille_France_2026-11-10
 ---
 
 # ThePaper.cn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "concept"
-community: "Kairos Materials"
+community: "Ringleader"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kairos_Materials
+  - community/Ringleader
 ---
 
 # Kairos Materials
 
-#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials
+#graphify/concept #graphify/EXTRACTED #community/Ringleader

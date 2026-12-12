@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t5.md"
 type: "document"
-community: "Datasette"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Veille_Chine_2026-12-02
 ---
 
 # Veille Outils & code 2026-12-03 : Nouveaux outils et applications multimodales
@@ -16,4 +16,4 @@ tags:
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini Live API]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

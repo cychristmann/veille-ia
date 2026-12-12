@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t5.md"
 type: "document"
-community: "Orange"
+community: "AWS Greenlight"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Orange
+  - community/AWS_Greenlight
 ---
 
 # Veille Outils & code 2026-11-24 (t5)
@@ -15,4 +15,4 @@ tags:
 - [[GLM-5.4]] - `references` [EXTRACTED]
 - [[termix_ai]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Orange
+#graphify/document #graphify/EXTRACTED #community/AWS_Greenlight

@@ -1,9 +1,9 @@
 ---
-source_file: "dossiers/2026-12-02-2.md"
-type: "code"
+source_file: "veilles/veille-ia-us-2026-11-27-t3.md"
+type: "concept"
 community: "Google"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Google
 ---
@@ -18,6 +18,7 @@ tags:
 - [[Agent Compute Engine]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[American Medical Association (AMA)]] - `references` [EXTRACTED]
+- [[Chrome]] - `references` [INFERRED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
 - [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
@@ -25,7 +26,7 @@ tags:
 - [[DeepMind]] - `references` [INFERRED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
-- [[Feuilleton Google lance une chaîne TV 100 % IA interactive]] - `references` [EXTRACTED]
+- [[Feuilleton 0046]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
@@ -63,11 +64,13 @@ tags:
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10  IA dans la société et le quotidien]] - `references` [EXTRACTED]
+- [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Économie, Marchés et Investissements]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Enjeux sociétaux et perception du public]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Applications et outils IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - `cites` [EXTRACTED]
@@ -79,5 +82,6 @@ tags:
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T5]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Google

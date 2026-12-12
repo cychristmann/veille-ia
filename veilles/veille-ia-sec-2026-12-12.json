@@ -1,0 +1,380 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-12T15:51:25.385734+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Les dernières heures ont vu une intensification de l'usage de l'IA par les cybercriminels, notamment via des modèles comme ARTEX pour extraire des clés et des zero‑days ciblant des solutions AI‑security. En parallèle, les défenseurs développent des agents IA capables de raisonner comme des attaquants afin de renforcer les tests de pénétration. Des initiatives institutionnelles, comme le partenariat entre le UAE Cybersecurity Council et Proofpoint, ainsi que des appels à la régulation, témoignent d'une prise de conscience croissante des risques. Enfin, l'IA s'étend au monitoring des infrastructures, offrant de nouvelles capacités de détection, même si ces avancées restent à encadrer pour éviter de nouveaux vecteurs d'attaque.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont vu une intensification de l'usage de l'IA par les cybercriminels, notamment via des modèles comme ARTEX pour extraire des clés et des zero‑days ciblant des solutions AI‑security. En parallèle, les défenseurs développent des agents IA capables de raisonner comme des attaquants afin de renforcer les tests de pénétration. Des initiatives institutionnelles, comme le partenariat entre le UAE Cybersecurity Council et Proofpoint, ainsi que des appels à la régulation, témoignent d'une prise de conscience croissante des risques. Enfin, l'IA s'étend au monitoring des infrastructures, offrant de nouvelles capacités de détection, même si ces avancées restent à encadrer pour éviter de nouveaux vecteurs d'attaque."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      4,
+      19,
+      "2026-12-12"
+    ],
+    "BleepingComputer": [
+      15,
+      2,
+      15,
+      "2026-12-12"
+    ],
+    "SecurityWeek": [
+      10,
+      2,
+      10,
+      "2026-12-12"
+    ],
+    "Dark Reading": [
+      50,
+      1,
+      7,
+      "2026-12-11"
+    ],
+    "The Register (sécurité)": [
+      50,
+      2,
+      8,
+      "2026-12-11"
+    ],
+    "Help Net Security": [
+      10,
+      6,
+      10,
+      "2026-12-11"
+    ],
+    "CSO Online": [
+      20,
+      3,
+      9,
+      "2026-12-11"
+    ],
+    "Schneier on Security": [
+      10,
+      0,
+      2,
+      "2026-12-11"
+    ],
+    "Embrace The Red": [
+      231,
+      0,
+      0,
+      "2026-10-13"
+    ],
+    "ZATAZ": [
+      10,
+      1,
+      6,
+      "2026-12-12"
+    ],
+    "UnderNews": [
+      20,
+      0,
+      3,
+      "2026-12-11"
+    ],
+    "Google Actualités": [
+      100,
+      37,
+      37,
+      "2026-12-12"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Exploitation d'IA par les attaquants",
+      "resume": "Plusieurs articles décrivent comment des cybercriminels utilisent l'IA pour mener des attaques : usage d'ARTEX AI pour récupérer des clés ASP.NET, chasse assistée par IA qui pousse les primes de bug bounty, cyberattaques assistées par IA, et techniques pour détourner les agents offensifs en les faisant jouer à des jeux vidéo. On signale également des zero‑days AI‑security exploités dans des attaques contre les produits BIG‑IP.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Nouvelle technique d'attaque IA ciblant ASP.NET, risque réel",
+          "couverture": 1,
+          "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "date": "2026-12-12T15:40:06+05:30",
+          "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' ",
+          "titre_fr": "Les hackers de NemesIIS utilisent l'IA ARTEX pour rechercher des clés ASP.NET susceptibles de préserver l'accès après correctif"
+        },
+        {
+          "note": 8,
+          "motif": "Zero‑day AI exploité, impact majeur et couvert par plusieurs médias",
+          "couverture": 2,
+          "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+          "date": "2026-12-11T04:34:17-05:00",
+          "resume": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+          "titre_fr": "F5 alerte sur des zero‑days BIG‑IP APM et de sécurité de l'IA exploités dans des attaques"
+        },
+        {
+          "note": 6,
+          "motif": "Bounty élevé montre intérêt, mais focus sur plateforme plutôt que IA pure",
+          "couverture": 1,
+          "titre": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+          "date": "2026-12-12T10:06:50+00:00",
+          "resume": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+          "titre_fr": "La chasse assistée par l'IA pousse les primes du programme de bugs de GitHub à près d'un million de dollars"
+        },
+        {
+          "note": 6,
+          "motif": "Vulnérabilité interne liée à IA, pertinence pour développeurs",
+          "couverture": 1,
+          "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+          "date": "2026-12-11T13:43:21+05:30",
+          "resume": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change a",
+          "titre_fr": "GitLab a discrètement intégré des instructions cachées pour les agents IA, les dirigeant vers un fichier qu’il contrôle"
+        },
+        {
+          "note": 5,
+          "motif": "Article en français, mention d'attaque IA, peu de détails techniques",
+          "couverture": 1,
+          "titre": "Cyberattaques assistées par l’IA : la piste Artex",
+          "source": "ZATAZ",
+          "lien": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+          "date": "2026-12-11T15:18:45+00:00",
+          "resume": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .",
+          "titre_fr": "Cyberattaques assistées par l’IA : la piste Artex"
+        },
+        {
+          "note": 5,
+          "motif": "Recherche originale, mais application pratique limitée pour le moment",
+          "couverture": 1,
+          "titre": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+          "date": "2026-12-11T13:10:05+00:00",
+          "resume": "AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests. The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong ",
+          "titre_fr": "Faire perdre du temps aux agents offensifs d'IA en les faisant jouer à des jeux vidéo pourrait ralentir leurs attaques"
+        }
+      ]
+    },
+    {
+      "nom": "Agents IA défensifs et raisonnement",
+      "resume": "Un article explore le fonctionnement interne d'un agent IA dédié à la simulation d'attaques, montrant comment il raisonne pour planifier et exécuter des scénarios d'intrusion, illustrant l'usage de l'IA comme outil de défense proactive.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Framework AI anti‑vol, solution concrète avec impact potentiel",
+          "couverture": 1,
+          "titre": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+          "date": "2026-12-11T07:30:11+00:00",
+          "resume": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a sy",
+          "titre_fr": "Le cadre de sécurité AI VERIMORPH promet de rendre les identifiants volés inutilisables en quelques minutes"
+        },
+        {
+          "note": 6,
+          "motif": "Analyse d'un agent IA d'attaque, intéressant pour les spécialistes",
+          "couverture": 1,
+          "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+          "date": "2026-12-11T18:10:00+05:30",
+          "resume": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
+          "titre_fr": "Dans les coulisses de Pentera Apps : comment un agent IA raisonne face à une attaque"
+        }
+      ]
+    },
+    {
+      "nom": "Initiatives, collaborations et régulation de la sécurité IA",
+      "resume": "Le Conseil de cybersécurité des Émirats arabes unis s'associe à Proofpoint pour renforcer la sécurité de l'IA, tandis qu'un autre article souligne les risques de sécurité liés à l'IA, décrivant une fenêtre de danger grandissante qui nécessite des réponses réglementaires et sectorielles.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Collaboration stratégique, impact sur sécurité IA mais couverture limitée",
+          "couverture": 1,
+          "titre": "UAE Cybersecurity Council, Proofpoint announce strategic collaboration to strengthen AI security",
+          "source": "Emirates 24|7",
+          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVW15RTBvMjh4QTJSOFdGQ25Mcm5CcVpqZzlJY2dBY0RBV2RxcGtKQTd1V3gzeEtMeHR0LWVLNDlHMnJzSXVmSEZ3MGRzWGVMWUNwNzUzUXdveTI0eXFMVnZRcWxkcUNySmxyLVloanhkaExnNTlITXdnd1dWYTZISG9Dbms4TWJTYXg1eTRjRWRKdTc3Y3JNUXdoQi1FVGV0SFlxbG8zM2d5bXA1TmxWLUtwVnA5emZRYzBDNlRxSVFpSVhYUHBGalMwcGTSAecBQVVfeXFMUGRSd0FPdUJqVF9nbU40a1lzRDVQU1hEaE1sVmdkZmZ6cGF3RXRyZ3pjX3dObVZFQUFxT0ZpcTJ3ODcyZkp5TGM1RmdWbUFIX0RMTzdpSjUtaHpSVjgzeEVDVV9Ba1BKbUtJUDN6VXk3eXRWYlpZV0ptZ0REeVJqcTZBWDZHaXRFXzhsNnRDazRkNk1zUkRuV3VHWWI0bVpaYVp2aEtLWXhZVzE4R1JiN0N0ZnUwNGFkZGVRWWFIc2hHczRsWHhtbngya245MWJkcXhtbTlrWlVFakdudnVxRXZlZHROZEU0?oc=5",
+          "date": "2026-12-12T13:14:00+00:00",
+          "resume": "",
+          "titre_fr": "UAE Cybersecurity Council et Proofpoint annoncent une collaboration stratégique pour renforcer la sécurité de l'IA"
+        },
+        {
+          "note": 4,
+          "motif": "Tribune d'opinion sur risques, peu de faits concrets",
+          "couverture": 1,
+          "titre": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+          "source": "WIRED",
+          "lien": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+          "date": "2026-12-12T13:00:00+00:00",
+          "resume": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+          "titre_fr": "Les risques de sécurité liés à l'IA ont créé une « fenêtre de danger » qui se referme"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "date": "2026-12-12T09:10:19-05:00",
+      "resume": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus",
+      "source": "Yahoo Finance",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/nvidia-scandal-puts-cisco-stock-130907789.html",
+      "date": "2026-12-12T13:09:07+00:00",
+      "resume": "AI hardware exports to China are suddenly under a harsh spotlight, and the Nvidia-Megaspeed scandal has turned a technical compliance issue into a front-page story. That kind of shock can reroute ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "date": "2026-12-11T22:14:28+01:00",
+      "resume": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "date": "2026-12-11T14:00:00+00:00",
+      "resume": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWee",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+      "date": "2026-12-11T12:38:00+00:00",
+      "resume": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read A",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
+      "date": "2026-12-11T10:39:54+00:00",
+      "resume": "Unpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of Bits and OpenAI warned in a joint disclosure on Thursday. “We consider these vulnerabilities to be a severe risk, as about 3,0",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Embedding MCP into identity and access management",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
+      "date": "2026-12-11T09:02:40+00:00",
+      "resume": "Most enterprises have spent a decade modernizing identity. They moved to cloud identity providers, adopted SSO and MFA, deployed identity governance and put privileged access behind a vault. Yet the daily experience of IAM has barely changed. Users still hunt through catalogs for the right entitleme",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "date": "2026-12-10T23:13:18+05:30",
+      "resume": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+      "source": "FedScoop",
+      "lien": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "date": "2026-12-11T22:02:25+00:00",
+      "resume": "The national security presidential memorandum, which President Donald Trump signed Friday, includes directives to increase federal agencies’ use of AI for cybersecurity, explore possible grant ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "S: Platform momentum and improving efficiency support growth, as AI security needs rise",
+      "source": "TradingView",
+      "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQX0VyelRReHVlaVA2cjhhUDlULWZCNWd5M2dCM0VDbTNYZHd4RTF5TkMxYlRLUWVkMWRNWXVQNVJhY0JHYnI0S0hDaXVtd0hvLW5LRE02MldBLWZrV0NFOW14Y3RXaUItc2pBdkx1ZElMU0lrNHgzVGR0M2F5MGdoclhWWHhHWjFPVDZURnFBQ2JBSjA4dUUteXBSSDRGMXh3eDhmSnVzbWgwOUhGNkVSaWg0a0hnNDNBXzJ1ejFENWkwbzB3ZHluenBrb3BrVDBhR3dvVEc3SWdoS2Y5ZW5nVTA5blRKY2NFMjRwcm1hZ3FrOUNrb0xMdjVDWkFFN1M5Tmc?oc=5",
+      "date": "2026-12-10T22:02:13+00:00",
+      "resume": "",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Nouvelle technique d'attaque IA ciblant ASP.NET, risque réel",
+      "couverture": 1,
+      "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "date": "2026-12-12T15:40:06+05:30",
+      "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' ",
+      "titre_fr": "Les hackers de NemesIIS utilisent l'IA ARTEX pour rechercher des clés ASP.NET susceptibles de préserver l'accès après correctif"
+    },
+    {
+      "note": 8,
+      "motif": "Zero‑day AI exploité, impact majeur et couvert par plusieurs médias",
+      "couverture": 2,
+      "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "date": "2026-12-11T04:34:17-05:00",
+      "resume": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "titre_fr": "F5 alerte sur des zero‑days BIG‑IP APM et de sécurité de l'IA exploités dans des attaques"
+    },
+    {
+      "note": 7,
+      "motif": "Collaboration stratégique, impact sur sécurité IA mais couverture limitée",
+      "couverture": 1,
+      "titre": "UAE Cybersecurity Council, Proofpoint announce strategic collaboration to strengthen AI security",
+      "source": "Emirates 24|7",
+      "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVW15RTBvMjh4QTJSOFdGQ25Mcm5CcVpqZzlJY2dBY0RBV2RxcGtKQTd1V3gzeEtMeHR0LWVLNDlHMnJzSXVmSEZ3MGRzWGVMWUNwNzUzUXdveTI0eXFMVnZRcWxkcUNySmxyLVloanhkaExnNTlITXdnd1dWYTZISG9Dbms4TWJTYXg1eTRjRWRKdTc3Y3JNUXdoQi1FVGV0SFlxbG8zM2d5bXA1TmxWLUtwVnA5emZRYzBDNlRxSVFpSVhYUHBGalMwcGTSAecBQVVfeXFMUGRSd0FPdUJqVF9nbU40a1lzRDVQU1hEaE1sVmdkZmZ6cGF3RXRyZ3pjX3dObVZFQUFxT0ZpcTJ3ODcyZkp5TGM1RmdWbUFIX0RMTzdpSjUtaHpSVjgzeEVDVV9Ba1BKbUtJUDN6VXk3eXRWYlpZV0ptZ0REeVJqcTZBWDZHaXRFXzhsNnRDazRkNk1zUkRuV3VHWWI0bVpaYVp2aEtLWXhZVzE4R1JiN0N0ZnUwNGFkZGVRWWFIc2hHczRsWHhtbngya245MWJkcXhtbTlrWlVFakdudnVxRXZlZHROZEU0?oc=5",
+      "date": "2026-12-12T13:14:00+00:00",
+      "resume": "",
+      "titre_fr": "UAE Cybersecurity Council et Proofpoint annoncent une collaboration stratégique pour renforcer la sécurité de l'IA"
+    },
+    {
+      "note": 7,
+      "motif": "Framework AI anti‑vol, solution concrète avec impact potentiel",
+      "couverture": 1,
+      "titre": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+      "date": "2026-12-11T07:30:11+00:00",
+      "resume": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a sy",
+      "titre_fr": "Le cadre de sécurité AI VERIMORPH promet de rendre les identifiants volés inutilisables en quelques minutes"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 1,
+  "videos": null,
+  "podcasts": null
+}

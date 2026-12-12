@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
-- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
+- [[IA dans l'enseignement supérieur]] - concept - veilles/veille-ia-cn-2026-11-13-t1.md
+- [[Veille Chine 2026-11-13  Éducation et formation]] - document - veilles/veille-ia-cn-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 

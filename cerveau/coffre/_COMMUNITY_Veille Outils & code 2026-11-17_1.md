@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
+- [[Feuilleton  L'IA bouleverse les mathématiques avec de nouvelles percées]] - document - feuilletons/f-0036.md
+- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Lean (logiciel)]] - concept - feuilletons/f-0036.md
+- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
+- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
+- [[Mathlib]] - concept - feuilletons/f-0036.md
+- [[NSA (National Security Agency)]] - concept - feuilletons/f-0067.md
+- [[P-256]] - concept - dossiers/2026-12-12-2.md
+- [[RSA]] - concept - dossiers/2026-11-28-2.md
+- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
+- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[X25519]] - concept - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 3 edges to [[_COMMUNITY_NSA_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
 
 ## Top bridge nodes
-- [[Agent IA Apple]] - degree 2, connects to 1 community
+- [[Hypothèse de Riemann]] - degree 10, connects to 3 communities
+- [[P-256]] - degree 3, connects to 2 communities
+- [[NSA (National Security Agency)]] - degree 7, connects to 1 community
+- [[ML-DSA-87]] - degree 2, connects to 1 community
+- [[ML-KEM-1024]] - degree 2, connects to 1 community

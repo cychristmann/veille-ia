@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Gemini Neon]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
+- [[Kalray]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -30,12 +30,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA MPS]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t1.md"
 type: "concept"
-community: "Uber Legal Redlining Agent"
+community: "HM Treasury"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Uber_Legal_Redlining_Agent
+  - community/HM_Treasury
 ---
 
 # HM Treasury
@@ -15,4 +15,4 @@ tags:
 - [[Harriet Rees]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Uber_Legal_Redlining_Agent
+#graphify/concept #graphify/EXTRACTED #community/HM_Treasury

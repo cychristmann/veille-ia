@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Technical Marking
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Science et vie]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - document - dossiers/2026-12-01-1.md
+- [[Article 50]] - concept - dossiers/2026-11-17-1.md
+- [[JDN]] - concept - feuilletons/f-0022.md
+- [[Midjourney]] - concept - dossiers/2026-12-04-2.md
+- [[Technical Marking]] - concept - dossiers/2026-12-04-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
+- 2 edges to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
-- [[BFM]] - degree 5, connects to 1 community
-- [[Ouest-France]] - degree 2, connects to 1 community
-- [[Science et vie]] - degree 2, connects to 1 community
+- [[Technical Marking]] - degree 6, connects to 4 communities
+- [[Article 50]] - degree 5, connects to 1 community

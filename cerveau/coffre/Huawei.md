@@ -11,6 +11,8 @@ tags:
 # Huawei
 
 ## Connections
+- [[2026 Ascend Open Source Software Conference]] - `references` [EXTRACTED]
+- [[Ascend (昇腾)]] - `references` [EXTRACTED]
 - [[HarmonyOS]] - `references` [EXTRACTED]
 - [[Huawei Xingmang]] - `references` [EXTRACTED]
 - [[IT之家]] - `cites` [EXTRACTED]
@@ -25,7 +27,9 @@ tags:
 - [[Veille Chine 2026-11-18  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-18  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
+- [[Zhang Xiwei]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Huawei

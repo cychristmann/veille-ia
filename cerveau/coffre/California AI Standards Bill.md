@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t1.md"
 type: "concept"
-community: "Robin Li"
+community: "Veille États-Unis 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Veille_États-Unis_2026-12-07
 ---
 
 # California AI Standards Bill
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Robin_Li
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07

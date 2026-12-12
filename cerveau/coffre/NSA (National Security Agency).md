@@ -1,16 +1,17 @@
 ---
-source_file: "dossiers/2026-12-04-1.md"
+source_file: "feuilletons/f-0067.md"
 type: "concept"
-community: "Claude"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # NSA (National Security Agency)
 
 ## Connections
+- [[Cryptographie post-quantique]] - `references` [EXTRACTED]
 - [[ML-DSA-87]] - `references` [EXTRACTED]
 - [[ML-KEM-1024]] - `references` [EXTRACTED]
 - [[NIST]] - `references` [EXTRACTED]
@@ -18,4 +19,4 @@ tags:
 - [[RSA]] - `references` [EXTRACTED]
 - [[X25519]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

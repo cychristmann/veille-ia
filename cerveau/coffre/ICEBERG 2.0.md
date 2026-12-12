@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "ICEBERG 2.0"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICEBERG_20
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # ICEBERG 2.0
 
-#graphify/concept #graphify/EXTRACTED #community/ICEBERG_20
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

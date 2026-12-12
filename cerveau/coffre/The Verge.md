@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08  Autres articles]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/SpaceX

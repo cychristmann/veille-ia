@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
 ---
 
 # Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA
@@ -17,4 +17,4 @@ tags:
 - [[HAS (Haute Autorité de Santé)]] - `references` [EXTRACTED]
 - [[ONU]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA

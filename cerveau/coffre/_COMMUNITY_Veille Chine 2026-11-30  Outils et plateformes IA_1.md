@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Ant Group Lingbo Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Anthropic IPO]] - concept - dossiers/2026-11-19-1.md
-- [[Cryptoast]] - concept - dossiers/2026-11-20-3.md
-- [[Dr. Hendrik Leber]] - concept - dossiers/2026-11-19-1.md
-- [[France 24]] - concept - dossiers/2026-11-20-3.md
-- [[Lenovo AI Servers]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Moneyvox]] - concept - dossiers/2026-11-20-3.md
-- [[Qwen AI Hardware]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[RFI]] - concept - dossiers/2026-11-20-3.md
-- [[SEC]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[Veille Chine 2026-11-19  Autres articles]] - document - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Wired]] - concept - dossiers/2026-11-19-1.md
+- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA_1]]
-- 1 edge to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AWS Greenlight]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
 
 ## Top bridge nodes
-- [[Anthropic IPO]] - degree 12, connects to 3 communities
-- [[SEC]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 5 communities
+- [[Varlock]] - degree 2, connects to 1 community

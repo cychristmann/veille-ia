@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t3.md"
 type: "document"
-community: "Amazon"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Veille États-Unis 2026-11-10 : Agents IA et plateformes
@@ -14,4 +14,4 @@ tags:
 - [[IBM]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

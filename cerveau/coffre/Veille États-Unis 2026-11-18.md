@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t6.md"
 type: "document"
-community: "Data Centers"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Data_Centers
+  - community/Amazon
 ---
 
 # Veille États-Unis 2026-11-18
@@ -23,4 +23,4 @@ tags:
 - [[U-M School of Information]] - `references` [EXTRACTED]
 - [[Wolters Kluwer]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Data_Centers
+#graphify/document #graphify/EXTRACTED #community/Amazon

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Veille Chine 2026-11-29
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[2027款深蓝L07 AI激光版]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
@@ -15,6 +15,7 @@ members: 14
 - [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Veille Chine 2026-12-12  IA dans l’éducation et la formation]] - document - veilles/veille-ia-cn-2026-12-12-t2.md
 - [[Zhang Chaoyang]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[“一带一路”能源合作伙伴关系]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
 - [[中文在线]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
@@ -32,9 +33,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-29]] - degree 15, connects to 4 communities
+- [[Peking University]] - degree 4, connects to 1 community

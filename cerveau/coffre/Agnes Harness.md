@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t4.md"
 type: "code"
-community: "DeepMind"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # Agnes Harness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DeepMind
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

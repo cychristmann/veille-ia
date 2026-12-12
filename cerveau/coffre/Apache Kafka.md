@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Propriété intellectuelle et IA"
+community: "Impact sociétal de l'IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/Impact_sociétal_de_lIA
 ---
 
 # Apache Kafka
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KubeMQ]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/code #graphify/EXTRACTED #community/Impact_sociétal_de_lIA

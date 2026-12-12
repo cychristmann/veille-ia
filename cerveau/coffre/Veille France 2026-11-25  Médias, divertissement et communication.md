@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
+community: "CASRAI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+  - community/CASRAI
 ---
 
 # Veille France 2026-11-25 : Médias, divertissement et communication
@@ -17,4 +17,4 @@ tags:
 - [[Google AI TV Patent]] - `references` [EXTRACTED]
 - [[Meta Instagram Muse]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+#graphify/document #graphify/EXTRACTED #community/CASRAI

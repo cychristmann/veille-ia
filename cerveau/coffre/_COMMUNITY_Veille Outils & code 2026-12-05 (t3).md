@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Outils & code 2026-12-05 (t3)
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Ghostty]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Mitchell Hashimoto]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Rex]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Veille Outils & code 2026-12-05 (t3)]] - document - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[LLM Training]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,11 +20,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-05_t3
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t3)]] - degree 5, connects to 3 communities

@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # IBM
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Adversa AI AIDR platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Arduino]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
+- [[Blitzy]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Copado Agentia Headless]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Databricks]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
+- [[Daybreak]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Ergo (Amazon)]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Microsoft Freehand Framework]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Momentic AI Platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Perplexity]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[RawTrail]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Veille Outils & code 2026-12-09]] - document - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - document - veilles/veille-ia-us-2026-11-14-t3.md
+- [[Zscaler AI agent security tools]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[theCloaq]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +32,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 5 communities
-- [[Vibe Coding]] - degree 4, connects to 1 community
-- [[MAI Code 2]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 6 communities
+- [[Perplexity]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - degree 4, connects to 1 community
+- [[Databricks]] - degree 2, connects to 1 community
+- [[RawTrail]] - degree 2, connects to 1 community

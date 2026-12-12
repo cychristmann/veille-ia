@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-03 : Modèles et performances des LLM"
+community: "Veille France 2026-12-01 : Impact sociétal et culturel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
 ---
 
 # StepFun Step 5
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "concept"
-community: "Beijing University of Posts and Telecommunications"
+community: "Agent Investigations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_University_of_Posts_and_Telecommunications
+  - community/Agent_Investigations
 ---
 
 # Projet de loi KYC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Congrès américain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications
+#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations

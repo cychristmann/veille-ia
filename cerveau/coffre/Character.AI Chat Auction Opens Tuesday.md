@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t4.md"
 type: "document"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Character.AI Chat Auction Opens Tuesday
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "concept"
-community: "Cursor"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Veille_Chine_2026-11-29
 ---
 
 # MedGemma 2
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

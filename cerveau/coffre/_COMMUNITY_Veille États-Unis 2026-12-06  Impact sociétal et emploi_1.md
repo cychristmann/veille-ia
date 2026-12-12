@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community

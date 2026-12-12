@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t3.md"
 type: "document"
-community: "ONU"
+community: "AMD"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ONU
+  - community/AMD
 ---
 
 # Veille Chine 2026-12-10
@@ -19,4 +19,4 @@ tags:
 - [[McKinsey AI Report]] - `references` [EXTRACTED]
 - [[Muse]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ONU
+#graphify/document #graphify/EXTRACTED #community/AMD

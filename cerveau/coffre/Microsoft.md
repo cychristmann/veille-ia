@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "concept"
-community: "Claude"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Microsoft
@@ -34,7 +34,7 @@ tags:
 - [[Dynamics 365]] - `references` [EXTRACTED]
 - [[Enterprise AI Agent Platform]] - `references` [EXTRACTED]
 - [[Feuilleton  Microsoft transforme Copilot en système d’exploitation du travail]] - `references` [EXTRACTED]
-- [[Feuilleton Débat international et alertes sur le contrôle et les risques de perte de contrôle de l’IA]] - `references` [EXTRACTED]
+- [[Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Microsoft impulsa standards ouverts]] - `conceptually_related_to` [EXTRACTED]
 - [[Foundry IQ]] - `references` [EXTRACTED]
 - [[IBM]] - `conceptually_related_to` [EXTRACTED]
@@ -50,8 +50,8 @@ tags:
 - [[Neuralese]] - `conceptually_related_to` [EXTRACTED]
 - [[Nvidia HGX B300]] - `references` [EXTRACTED]
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
-- [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Playwright CLI]] - `references` [EXTRACTED]
 - [[Salesforce in Copilot]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
@@ -81,9 +81,10 @@ tags:
 - [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 - [[Windows 11]] - `implements` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

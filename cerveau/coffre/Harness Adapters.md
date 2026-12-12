@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Discovery Loop"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/DeepMind
 ---
 
 # Harness Adapters
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

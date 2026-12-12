@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "document"
-community: "Bigger coding-agent patches don’t prove over-editing, study finds"
+community: "Trust3 AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+  - community/Trust3_AI
 ---
 
 # Feuilleton: Snowflake lance Cortex IA générative
 
-#graphify/document #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+#graphify/document #graphify/EXTRACTED #community/Trust3_AI

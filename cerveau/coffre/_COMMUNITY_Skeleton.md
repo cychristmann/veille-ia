@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
+- [[Feuilleton  Procédures AI Act contre OpenAI et Anthropic]] - document - feuilletons/f-0061.md
 
 ## Live Query (requires Dataview plugin)
 

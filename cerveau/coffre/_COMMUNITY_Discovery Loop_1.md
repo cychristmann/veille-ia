@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
-- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
-- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
-- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
-- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Hugging Face]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
-- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
-- [[Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
+- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,22 +24,3 @@ members: 9
 TABLE source_file, type FROM #community/Discovery_Loop
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
-- 1 edge to [[_COMMUNITY_Trump Administration]]
-- 1 edge to [[_COMMUNITY_Technical Marking]]
-
-## Top bridge nodes
-- [[Hugging Face]] - degree 14, connects to 7 communities
-- [[AI Cyberattack]] - degree 7, connects to 5 communities
-- [[July 2026 AI Incident]] - degree 2, connects to 1 community
-- [[Nvidia envisage d'acheter Hugging Face]] - degree 2, connects to 1 community

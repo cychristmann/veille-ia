@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "OpenRouter"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenRouter
+  - community/DeepMind
 ---
 
 # OpenRouter
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenRouter
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

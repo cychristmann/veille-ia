@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "Feuilleton : Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA
 ---
 
 # Quartz en Français
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA

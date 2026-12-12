@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-3.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "LeftToSolve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/LeftToSolve
 ---
 
 # OEIS
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LeftToSolve]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/LeftToSolve

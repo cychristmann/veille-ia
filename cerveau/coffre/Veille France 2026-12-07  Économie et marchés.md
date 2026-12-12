@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "document"
-community: "Veille France 2026-12-07 : Économie et marchés"
+community: "Veille États-Unis 2026-12-05 : Sécurité et menaces liées à l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-07__Économie_et_marchés
+  - community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA
 ---
 
 # Veille France 2026-12-07 : Économie et marchés
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-07__Économie_et_marchés
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA

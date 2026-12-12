@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-12-06 : Infrastructure, déploiement et monitoring"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring
+  - community/Qwen4-35B-A3B
 ---
 
 # Veille Outils & code 2026-12-11 : Infrastructure, puces et passerelles
@@ -14,4 +14,4 @@ tags:
 - [[Qualcomm Firewheel]] - `references` [EXTRACTED]
 - [[sqlite-utils]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring
+#graphify/document #graphify/EXTRACTED #community/Qwen4-35B-A3B

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-25 : Recherche et Développement en IA"
+community: "E310 Starcore Pro AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
+  - community/E310_Starcore_Pro_AI
 ---
 
 # MAGI-2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
+#graphify/concept #graphify/EXTRACTED #community/E310_Starcore_Pro_AI

@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Veille Chine 2026-11-25 : Recherche et Développement en IA
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Brave]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[NEAR AI]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
-- [[Veille États-Unis 2026-11-09  Autres articles]] - document - veilles/veille-ia-us-2026-11-09-t6.md
+- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-09  Autres articles]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

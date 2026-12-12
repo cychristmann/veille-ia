@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Régulation et législation"
+community: "AI-Guided Drug Discovery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+  - community/AI-Guided_Drug_Discovery
 ---
 
 # New York court AI bill
@@ -14,4 +14,4 @@ tags:
 - [[Michelle Hinchey]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28  Régulation et législation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery

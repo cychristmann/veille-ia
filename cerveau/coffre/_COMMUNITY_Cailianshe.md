@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Cailianshe
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Lunit]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[M42]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
 
 ## Live Query (requires Dataview plugin)
 

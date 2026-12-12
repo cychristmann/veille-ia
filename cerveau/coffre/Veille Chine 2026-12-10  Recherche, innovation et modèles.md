@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t4.md"
 type: "document"
-community: "Gemini"
+community: "Discovery Loop"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Discovery_Loop
 ---
 
 # Veille Chine 2026-12-10 : Recherche, innovation et modèles
@@ -20,4 +20,4 @@ tags:
 - [[Wangyu Group]] - `references` [EXTRACTED]
 - [[Yelp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Discovery_Loop

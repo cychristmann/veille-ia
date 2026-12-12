@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-3.md"
 type: "concept"
-community: "ASML"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Claude
 ---
 
 # DGA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Rennes]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Claude

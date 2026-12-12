@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Adoption IA en entreprise]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Afep-Medef]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Chine  78 normes internationales IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Google-Agent]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[IA et relation humaine]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Impact IA sur l'information locale]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Protection des données personnelles avec IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Veille France 2026-11-25  Société, éthique et éducation]] - document - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +23,9 @@ members: 8
 TABLE source_file, type FROM #community/Veille_France_2026-11-10
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+
+## Top bridge nodes
+- [[京报网]] - degree 2, connects to 1 community

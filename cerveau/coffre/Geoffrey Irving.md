@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-29-1.md"
 type: "concept"
-community: "Qwen-Audio-3.1-Live"
+community: "Investing.com"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen-Audio-31-Live
+  - community/Investingcom
 ---
 
 # Geoffrey Irving
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen-Audio-31-Live
+#graphify/concept #graphify/EXTRACTED #community/Investingcom

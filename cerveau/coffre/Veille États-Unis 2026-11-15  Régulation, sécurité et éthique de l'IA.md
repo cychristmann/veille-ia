@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t5.md"
 type: "document"
-community: "Veille France 2026-11-25"
+community: "Technical Marking"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Technical_Marking
 ---
 
 # Veille États-Unis 2026-11-15 : Régulation, sécurité et éthique de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI Foundation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/document #graphify/EXTRACTED #community/Technical_Marking

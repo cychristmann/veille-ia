@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Lenovo
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[SpaceX AI Unit]] - concept - feuilletons/f-0068.md
-- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Ericsson]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Infrastructure et Technique IA]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
+- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
+- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - document - veilles/veille-ia-fr-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community
-- [[SpaceX AI Unit]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - degree 4, connects to 2 communities

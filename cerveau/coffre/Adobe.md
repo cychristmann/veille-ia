@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
+source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
 community: "Muse"
 tags:

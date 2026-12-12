@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-1.md"
 type: "concept"
-community: "Claude"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Copilot Code
@@ -14,4 +14,4 @@ tags:
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27

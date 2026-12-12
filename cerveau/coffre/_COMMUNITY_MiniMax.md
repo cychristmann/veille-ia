@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # MiniMax
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[18 Jobs ‘A Recession Can’t Kill & Artificial Intelligence Can’t Take’]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[A Layman Thinks About AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[AI roadmap for ecology foundation models, Nov 2026]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Barzilay and Collins Win the 2026 Pritzker Prize for AI in Science Research Excellence]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[CEO Talks Rémy Baume on Using Customer Insights and AI to Drive Growth at Printemps]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Future of AI brain models sparks debate]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[How AI Security Models Are Redefining Banking Resilience]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Japan's Atlas raises $626K for relationship-building AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[LightSite AI Reports Gaps in Website Answers to AI Agent Requests]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta Expands Instagram AI Age Checks Worldwide]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta's AI Bot Won’t Revolutionize Your Finances]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Microsoft's $5,899 AI Laptop Is Here, and You Should Absolutely Not Buy It]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[PODCAST Anthropic heads for the ultimate AI benchmark]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[US and China are failing the same AI race, only differently]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Veille États-Unis 2026-11-12]] - document - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Blackstone]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +29,22 @@ members: 16
 TABLE source_file, type FROM #community/MiniMax
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_MCP_1]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
+- [[Crux]] - degree 4, connects to 2 communities
+- [[Senate Banking Committee]] - degree 3, connects to 1 community
+- [[UNESCO]] - degree 3, connects to 1 community
+- [[Blackstone]] - degree 3, connects to 1 community

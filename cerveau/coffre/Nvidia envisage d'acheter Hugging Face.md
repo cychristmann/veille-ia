@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0066.md"
 type: "document"
-community: "Discovery Loop"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/DeepMind
 ---
 
 # Nvidia envisage d'acheter Hugging Face
@@ -14,4 +14,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/document #graphify/EXTRACTED #community/DeepMind

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "document"
-community: "DeepMind"
+community: "Datasette"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Datasette
 ---
 
 # Veille Chine 2026-12-07
@@ -23,4 +23,4 @@ tags:
 - [[VLAI Robotics]] - `references` [EXTRACTED]
 - [[Xiaomi AI Glasses Pro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/Datasette

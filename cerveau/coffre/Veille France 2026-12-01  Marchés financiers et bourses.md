@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+  - community/Jensen_Huang
 ---
 
 # Veille France 2026-12-01 : Marchés financiers et bourses
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

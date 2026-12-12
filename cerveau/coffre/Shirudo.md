@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "concept"
-community: "Shirudo"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/Veille_Chine_2026-12-02
 ---
 
 # Shirudo
@@ -22,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shirudo
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Propriété intellectuelle et IA]] - concept - veilles/veille-ia-cn-2026-12-03-t5.md
-- [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - document - veilles/veille-ia-cn-2026-12-03-t5.md
+- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 

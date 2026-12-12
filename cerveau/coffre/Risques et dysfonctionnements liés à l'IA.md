@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t6.md"
 type: "concept"
-community: "Enterprise RAG Systems"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Enterprise_RAG_Systems
+  - community/Gouvernement_chinois
 ---
 
 # Risques et dysfonctionnements liés à l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-20  Autres articles]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Enterprise_RAG_Systems
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

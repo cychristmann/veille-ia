@@ -1,28 +1,36 @@
 ---
 type: community
-members: 15
+members: 23
 ---
 
 # Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA
 
-**Members:** 15 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Amazon AI Trap for Hackers]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Amazon Alexa (Shopping)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Apple Connected Glasses]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Apple Mac AI Agents]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Box]] - concept - veilles/veille-ia-fr-2026-11-17-t1.md
-- [[Cyberattaque Crédit Mutuel Arkéa]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Cécile Pierrot]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[DORA 2025 Report]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Google Project Zero]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Instinct (AI Agent)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Olala mini]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[António Guterres]] - concept - feuilletons/f-0043.md
+- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
+- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[HPCwire]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
+- [[Inria]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Israel Aerospace Industries]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
+- [[ONU]] - concept - dossiers/2026-11-24-1.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[SeoulTech Researchers Develop Smarter Way to Handle Tokens in Long-Context AI]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[United Nations]] - concept - veilles/veille-ia-us-2026-12-09-t1.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Veille États-Unis 2026-11-24]] - document - veilles/veille-ia-us-2026-11-24-t5.md
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,18 +40,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-17]] - degree 23, connects to 8 communities
-- [[Mubadala]] - degree 3, connects to 2 communities
-- [[Olala mini]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
+- [[PANAME]] - degree 4, connects to 1 community
+- [[United Nations]] - degree 3, connects to 1 community

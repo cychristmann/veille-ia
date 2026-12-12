@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t1.md"
 type: "document"
-community: "Robin Li"
+community: "Veille États-Unis 2026-12-07"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Veille_États-Unis_2026-12-07
 ---
 
 # Veille États-Unis 2026-12-07
@@ -16,4 +16,4 @@ tags:
 - [[Hoel and Aguirre Paper on AI Accountability]] - `references` [EXTRACTED]
 - [[NSA AI-powered Cryptography Restrictions]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Robin_Li
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07

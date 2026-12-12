@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t4.md"
 type: "code"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Delaware Proposal"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Delaware_Proposal
 ---
 
 # DERM
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/code #graphify/EXTRACTED #community/Delaware_Proposal

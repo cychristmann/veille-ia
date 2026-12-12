@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t4.md"
 type: "concept"
-community: "Craig Federighi"
+community: "Qwen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Craig_Federighi
+  - community/Qwen
 ---
 
 # Pangram
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-01  Impact sociétal et culturel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Craig_Federighi
+#graphify/concept #graphify/EXTRACTED #community/Qwen

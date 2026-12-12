@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Bland
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Bland]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Tofu-1]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 

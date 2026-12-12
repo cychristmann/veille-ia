@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "Feuilleton : Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA
 ---
 
 # Justine Cassell
@@ -14,4 +14,4 @@ tags:
 - [[INRIA Paris]] - `references` [EXTRACTED]
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Git]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Veille Chine 2026-12-11 Productivité et coûts IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - document - feuilletons/f-0023.md
+- [[IA militaire]] - concept - feuilletons/f-0023.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
 type: "code"
-community: "Devin"
+community: "Veille États-Unis 2026-11-27 : Applications industrielles et technologiques"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
 ---
 
 # Cognition
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Devin
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques

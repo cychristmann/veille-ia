@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-14 : Autres articles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Cyber Shield]] - concept - dossiers/2026-11-18-2.md
+- [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
+- [[银河通用 (Galaxy General)]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

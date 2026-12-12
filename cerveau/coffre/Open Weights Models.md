@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t2.md"
 type: "concept"
-community: "HM Treasury"
+community: "Mistral"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/HM_Treasury
+  - community/Mistral
 ---
 
 # Open Weights Models
@@ -14,4 +14,4 @@ tags:
 - [[DeepSeek]] - `conceptually_related_to` [INFERRED]
 - [[Mistral]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/HM_Treasury
+#graphify/concept #graphify/INFERRED #community/Mistral

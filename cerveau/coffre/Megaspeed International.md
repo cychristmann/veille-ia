@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Discovery Loop"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/NVIDIA
 ---
 
 # Megaspeed International
@@ -15,4 +15,4 @@ tags:
 - [[Rubin]] - `references` [INFERRED]
 - [[US Department of Commerce]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

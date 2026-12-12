@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t2.md"
 type: "document"
-community: "Claude Meetings"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Meetings
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # Veille Outils & code 2026-11-17
@@ -28,4 +28,4 @@ tags:
 - [[Vercel]] - `references` [EXTRACTED]
 - [[datasette-maplibre]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Meetings
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

@@ -1,27 +1,49 @@
 ---
 type: community
-members: 14
+members: 36
 ---
 
 # SAP
 
-**Members:** 14 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Blackstone]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[AI Transformation]] - concept - feuilletons/f-0050.md
+- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[AdvanceGxP]] - concept - dossiers/2026-12-06-2.md
+- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
+- [[Elizabeth Warren]] - concept - veilles/veille-ia-fr-2026-12-10-t2.md
+- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
+- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Gates Foundation]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
+- [[Google Gemini Pricing Increase]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
+- [[Le Monde Pixels]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[MHRA]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
+- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Randstad]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[SAP]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Sana Bouyahia]] - concept - dossiers/2026-12-06-2.md
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
+- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Veille France 2026-12-10  Régulation, gouvernance et souveraineté]] - document - veilles/veille-ia-fr-2026-12-10-t2.md
+- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Veille États-Unis 2026-12-11 T6]] - document - veilles/veille-ia-us-2026-12-11-t6.md
+- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
+- [[ZDNet]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,20 +53,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Uber Legal Redlining Agent]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_2]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Sécurité et chiffrement]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
-- [[Crux]] - degree 4, connects to 2 communities
-- [[Senate Banking Committee]] - degree 3, connects to 1 community
-- [[UNESCO]] - degree 3, connects to 1 community
-- [[Blackstone]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-11 T6]] - degree 8, connects to 3 communities
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 3 communities
+- [[SAP]] - degree 8, connects to 2 communities
+- [[Elizabeth Warren]] - degree 3, connects to 1 community
+- [[Proposition de loi Darcos]] - degree 2, connects to 1 community

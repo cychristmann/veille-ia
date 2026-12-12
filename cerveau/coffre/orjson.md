@@ -1,0 +1,16 @@
+---
+source_file: "veilles/veille-ia-dev-2026-12-12-t3.md"
+type: "concept"
+community: "ARPA-H"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/ARPA-H
+---
+
+# orjson
+
+## Connections
+- [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/ARPA-H

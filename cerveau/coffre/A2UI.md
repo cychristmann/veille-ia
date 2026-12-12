@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-07-t3.md"
 type: "concept"
-community: "AI Market Volatility"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Market_Volatility
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # A2UI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

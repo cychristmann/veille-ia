@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille France 2026-12-01 : Impact sociétal et culturel
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Culture Numérique]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
-- [[Tongji University (同济大学)]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
-- [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - document - veilles/veille-ia-cn-2026-11-24-t5.md
+- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

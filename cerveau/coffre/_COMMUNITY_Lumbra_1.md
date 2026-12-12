@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Citrini]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[NCCN]] - code - veilles/veille-ia-us-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Gouvernement Canadien]] - concept - veilles/veille-ia-fr-2026-12-02-t4.md
-- [[Veille France 2026-12-02  Régulation, éthique et sécurité de l'IA]] - document - veilles/veille-ia-fr-2026-12-02-t4.md
+- [[Alpamayo 2 Edge]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[DRIVE Thor]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[US Congress]] - code - feuilletons/f-0001.md
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community
+- [[US Congress]] - degree 7, connects to 2 communities
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community

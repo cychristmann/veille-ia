@@ -1,29 +1,22 @@
 ---
 type: community
-members: 16
+members: 9
 ---
 
 # Veille Outils & code 2026-12-09
 
-**Members:** 16 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Cortex]] - concept - feuilletons/f-0013.md
-- [[Feuilleton Snowflake lance des agents IA autonomes pour les entreprises]] - document - feuilletons/f-0042.md
-- [[Gemini Decisions]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Snowflake]] - concept - feuilletons/f-0013.md
-- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +26,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-12]] - degree 14, connects to 3 communities
-- [[Gemini Decisions]] - degree 3, connects to 1 community
-- [[Snowflake]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 8 communities
+- [[VS Code]] - degree 3, connects to 2 communities
+- [[Duco]] - degree 2, connects to 1 community
+- [[Tokendoctor]] - degree 2, connects to 1 community

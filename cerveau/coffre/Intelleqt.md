@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "concept"
-community: "ABB"
+community: "Veille États-Unis 2026-12-06 : Impact sociétal et emploi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ABB
+  - community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
 ---
 
 # Intelleqt
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ABB]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ABB
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi

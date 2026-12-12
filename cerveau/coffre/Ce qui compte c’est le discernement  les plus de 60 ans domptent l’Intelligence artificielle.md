@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t1.md"
 type: "concept"
-community: "Veille France 2026-11-28 : Société et politique"
+community: "Veille France 2026-11-26 : Recherche, innovation et futur de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Société_et_politique
+  - community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
 ---
 
 # Ce qui compte c’est le discernement : les plus de 60 ans domptent l’Intelligence artificielle
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-28  Société et politique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Société_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA

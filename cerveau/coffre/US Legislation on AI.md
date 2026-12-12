@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
+source_file: "veilles/veille-ia-cn-2026-12-10-t2.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Neo4j"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Neo4j
 ---
 
 # US Legislation on AI
@@ -15,12 +15,12 @@ tags:
 - [[Département du Commerce]] - `references` [EXTRACTED]
 - [[GitHub]] - `references` [EXTRACTED]
 - [[House Energy and Commerce Committee]] - `references` [EXTRACTED]
-- [[Hugging Face]] - `conceptually_related_to` [EXTRACTED]
+- [[Hugging Face]] - `references` [EXTRACTED]
 - [[John Moolenaar]] - `references` [EXTRACTED]
 - [[Josh Gottheimer]] - `references` [EXTRACTED]
 - [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - `cites` [EXTRACTED]
 - [[US bill targets anonymous access to foreign AI hacking tools]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - `references` [EXTRACTED]
-- [[Veille Chine 2026-12-11]] - `references` [EXTRACTED]
+- [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Neo4j

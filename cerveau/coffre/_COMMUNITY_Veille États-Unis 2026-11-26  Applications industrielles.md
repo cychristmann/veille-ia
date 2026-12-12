@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Gemini Spark]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[Agentic Commerce Measurement]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[NIQ and Similarweb]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
 
 ## Live Query (requires Dataview plugin)
 

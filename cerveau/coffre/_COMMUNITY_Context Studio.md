@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Context Studio]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Starburst]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Amazon EC2 P6-B200]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Odyssey]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

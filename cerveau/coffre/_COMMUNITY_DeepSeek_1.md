@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # DeepSeek
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Berkeley Researchers]] - concept - dossiers/2026-12-09-1.md
-- [[Cato Networks]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
-- [[Neuralese]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
-- [[Veille France 2026-12-11  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-11-t4.md
+- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +20,3 @@ members: 4
 TABLE source_file, type FROM #community/DeepSeek
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude_1]]
-
-## Top bridge nodes
-- [[Neuralese]] - degree 3, connects to 1 community

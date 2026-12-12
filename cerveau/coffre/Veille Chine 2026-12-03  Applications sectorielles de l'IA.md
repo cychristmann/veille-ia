@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t2.md"
 type: "document"
-community: "Veille France 2026-11-16"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16
+  - community/ChatGPT
 ---
 
 # Veille Chine 2026-12-03 : Applications sectorielles de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Project Solas]] - `references` [EXTRACTED]
 - [[Stripe AI Acquisition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t2.md"
 type: "concept"
-community: "Trump Administration"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trump_Administration
+  - community/SAP
 ---
 
 # Elizabeth Warren
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trump_Administration
+#graphify/concept #graphify/EXTRACTED #community/SAP

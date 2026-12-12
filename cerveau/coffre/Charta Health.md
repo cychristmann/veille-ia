@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t2.md"
 type: "concept"
-community: "WSJ"
+community: "UK ICO"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/UK_ICO
 ---
 
 # Charta Health
 
-#graphify/concept #graphify/EXTRACTED #community/WSJ
+#graphify/concept #graphify/EXTRACTED #community/UK_ICO

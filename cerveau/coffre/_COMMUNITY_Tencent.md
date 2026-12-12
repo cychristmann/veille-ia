@@ -1,14 +1,15 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Tencent
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
 - [[DFly2]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Hunyuan (IA)]] - concept - feuilletons/f-0036.md
 - [[Hunyuan AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 - [[IA-native Strategy]] - concept - dossiers/2026-11-12-2.md
 - [[LG Energy Solution]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
@@ -28,17 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-14  IA industrielle et infrastructure]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 - 1 edge to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
-- 1 edge to [[_COMMUNITY_MCP_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
+- 1 edge to [[_COMMUNITY_Claude_4]]
 
 ## Top bridge nodes
-- [[Tencent]] - degree 16, connects to 9 communities
+- [[Tencent]] - degree 18, connects to 10 communities
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-16"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # Veille Outils & code 2026-11-16
@@ -15,11 +15,11 @@ tags:
 - [[Claude Meetings]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
-- [[Daybreak]] - `references` [EXTRACTED]
 - [[Geni-Code]] - `references` [EXTRACTED]
 - [[GraphRAG]] - `references` [EXTRACTED]
 - [[Nota]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[Vibe Coding]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

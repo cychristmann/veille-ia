@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "concept"
-community: "SAP"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/MiniMax
 ---
 
 # Crux
@@ -16,4 +16,4 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

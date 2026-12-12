@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Sécurisation des agents IA en entreprise et incidents de piratage]] - document - feuilletons/f-0076.md
+- [[Feuilleton Tencent mobilise la moitié de son personnel pour une poussée IA-native]] - document - feuilletons/f-0014.md
 
 ## Live Query (requires Dataview plugin)
 

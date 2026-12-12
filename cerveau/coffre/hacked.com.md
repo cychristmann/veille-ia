@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/NSA
 ---
 
 # hacked.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/NSA

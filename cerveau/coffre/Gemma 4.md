@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "concept"
-community: "Gemma 4"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/NSA
 ---
 
 # Gemma 4
@@ -16,4 +16,4 @@ tags:
 - [[MedGemma 2]] - `references` [EXTRACTED]
 - [[Nimble]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemma_4
+#graphify/concept #graphify/EXTRACTED #community/NSA

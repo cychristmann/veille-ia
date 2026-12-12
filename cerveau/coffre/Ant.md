@@ -13,7 +13,9 @@ tags:
 ## Connections
 - [[LingSante]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-12]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23]] - `references` [EXTRACTED]
-- [[Xiaomi AI Glasses Pro]] - `references` [EXTRACTED]
+- [[Xiaomi]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Ant

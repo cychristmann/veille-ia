@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +25,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-06
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
-- [[Andrej Karpathy]] - degree 5, connects to 1 community

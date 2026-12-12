@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[2026 Damo Award]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[5th AI & Future Media Innovation Competition]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[AI + Natural Resources]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[No. 1 Department Store]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Southern Finance Forum]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Veille Chine 2026-12-05  IA dans les médias]] - document - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-05__IA_dans_les_médias
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude]]
+
+## Top bridge nodes
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community

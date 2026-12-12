@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
+community: "Bigger coding-agent patches don’t prove over-editing, study finds"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
 ---
 
 # Cyber Resilience Act
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t2.md"
 type: "concept"
-community: "AI Literacy"
+community: "Arm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Literacy
+  - community/Arm
 ---
 
 # AI Literacy
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Literacy
+#graphify/concept #graphify/EXTRACTED #community/Arm

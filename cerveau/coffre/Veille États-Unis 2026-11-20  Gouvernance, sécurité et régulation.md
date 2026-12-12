@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-20 : Gouvernance, sécurité et régulation"
+community: "Veille Chine 2026-11-25 : Recherche et Développement en IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation
+  - community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
 ---
 
 # Veille États-Unis 2026-11-20 : Gouvernance, sécurité et régulation
@@ -14,4 +14,4 @@ tags:
 - [[AI Governance and Security]] - `conceptually_related_to` [EXTRACTED]
 - [[Trahan AI Safety Framework]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA

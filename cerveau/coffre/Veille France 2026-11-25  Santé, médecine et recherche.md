@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t2.md"
 type: "document"
-community: "Technical Marking"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Qwen4-35B-A3B
 ---
 
 # Veille France 2026-11-25 : Santé, médecine et recherche
@@ -19,4 +19,4 @@ tags:
 - [[Presse Agence]] - `cites` [EXTRACTED]
 - [[Science et vie]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Marking
+#graphify/document #graphify/EXTRACTED #community/Qwen4-35B-A3B

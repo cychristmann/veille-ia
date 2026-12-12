@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t6.md"
 type: "concept"
-community: "Claude"
+community: "Veille Chine 2026-11-27"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Claude
+  - community/Veille_Chine_2026-11-27
 ---
 
 # Volatilité du marché liée à l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-21  Autres articles]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Claude
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-27

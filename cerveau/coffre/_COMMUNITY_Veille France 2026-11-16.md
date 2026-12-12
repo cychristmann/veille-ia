@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AI Urban Governance Initiative]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[NSA Warning on AI and Encryption]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Netskope Skylight AI]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[PBOC AI Policy Evaluation]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Project Solas]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Stripe AI Acquisition]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Veille Chine 2026-12-03  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[SpaceX AI Unit]] - concept - feuilletons/f-0068.md
+- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +22,10 @@ members: 7
 TABLE source_file, type FROM #community/Veille_France_2026-11-16
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community
+- [[SpaceX AI Unit]] - degree 2, connects to 1 community

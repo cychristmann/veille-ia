@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t4.md"
 type: "document"
-community: "Nemotron 3 Nano"
+community: "Saft"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/Saft
 ---
 
 # Veille Chine 2026-11-14 : Éthique, sécurité et réglementation IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics, Security and Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/document #graphify/EXTRACTED #community/Saft

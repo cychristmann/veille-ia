@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t4.md"
 type: "document"
-community: "Veille France 2026-11-10 : Financement, marchés et IPO"
+community: "Veille Chine 2026-11-15 : IA industrielle et technologique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+  - community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
 ---
 
 # Hackers Compromise 24 Check Point Management Servers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique

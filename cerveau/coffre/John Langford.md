@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA"
+community: "Microduck Obstacle Avoidance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+  - community/Microduck_Obstacle_Avoidance
 ---
 
 # John Langford
@@ -14,4 +14,4 @@ tags:
 - [[AI Impact on Finance and Markets]] - `conceptually_related_to` [INFERRED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance

@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[AWS Transform]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
-- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Cognition]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Devin]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[Feuilleton Cognition valorisée à 78 milliards $]] - document - feuilletons/f-0069.md
-- [[OpenComputer]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
-- [[SWE-2.1]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Show HN Interactive model benchmarks from routing real development work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,16 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Libertify]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
 
 ## Top bridge nodes
-- [[Devin]] - degree 7, connects to 3 communities
-- [[Cognition]] - degree 5, connects to 2 communities
-- [[Code-driven AI illustrations beat image models for editable design work]] - degree 3, connects to 1 community
-- [[OpenComputer]] - degree 2, connects to 1 community
+- [[RISC-V]] - degree 3, connects to 1 community

@@ -17,6 +17,6 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Suno]] - `references` [EXTRACTED]
-- [[University of Science and Technology of China (中国科大)]] - `references` [EXTRACTED]
+- [[University of Science and Technology of China]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation

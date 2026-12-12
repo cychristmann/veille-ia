@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Veille Outils & code 2026-11-14 : Autres articles
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Beyond Human Labs]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[DeepSeek Harness]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[LobsterAI 3.0]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[NetEase Youdao]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Nvidia Vera Rubin AI Systems]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[RISC-V Processors]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Veille Chine 2026-12-11  Écosystèmes, modèles et puces IA]] - document - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Yan Shuicheng]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Agent Skills]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[CopilotKit OpenBot]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-11  Écosystèmes, modèles et puces IA]] - degree 6, connects to 1 community
+- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 3 communities
+- [[Agent Skills]] - degree 4, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t5.md"
 type: "concept"
-community: "PRISM Benchmark"
+community: "Dossier: L'IA menace la cryptographie"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/PRISM_Benchmark
+  - community/Dossier_LIA_menace_la_cryptographie
 ---
 
 # PRISM Benchmark
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/PRISM_Benchmark
+#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie

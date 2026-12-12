@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-20-1.md"
+source_file: "feuilletons/f-0035.md"
 type: "concept"
 community: "Apple"
 tags:
@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
+- [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[Apple]] - `references` [EXTRACTED]
 - [[ChatGPT]] - `conceptually_related_to` [EXTRACTED]
 - [[Google Assistant]] - `conceptually_related_to` [EXTRACTED]

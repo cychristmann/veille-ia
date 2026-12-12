@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-04-t1.md"
+source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "document"
-community: "Libertify"
+community: "Storm-3358"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Storm-3358
 ---
 
 # Veille États-Unis 2026-12-04
@@ -28,4 +28,4 @@ tags:
 - [[Resolvd]] - `references` [EXTRACTED]
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Libertify
+#graphify/document #graphify/EXTRACTED #community/Storm-3358

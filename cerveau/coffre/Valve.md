@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Steam"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Steam
 ---
 
 # Valve
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Steam]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Steam

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Department of Energy (DOE)"
+community: "LLM 0.37.3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Department_of_Energy_DOE
+  - community/LLM_0373
 ---
 
 # US Legislation on AI Insurance Refusals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Department_of_Energy_DOE
+#graphify/concept #graphify/EXTRACTED #community/LLM_0373

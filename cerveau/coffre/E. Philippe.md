@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Technical Marking"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Qwen4-35B-A3B
 ---
 
 # E. Philippe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BFM]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B

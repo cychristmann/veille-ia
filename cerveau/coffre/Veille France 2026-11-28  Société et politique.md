@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t1.md"
 type: "document"
-community: "Veille France 2026-11-28 : Société et politique"
+community: "Veille France 2026-11-26 : Recherche, innovation et futur de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Société_et_politique
+  - community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
 ---
 
 # Veille France 2026-11-28 : Société et politique
@@ -19,4 +19,4 @@ tags:
 - [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - `cites` [EXTRACTED]
 - [[Un diplômé de Princeton se heurte au mur de l’IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Société_et_politique
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA

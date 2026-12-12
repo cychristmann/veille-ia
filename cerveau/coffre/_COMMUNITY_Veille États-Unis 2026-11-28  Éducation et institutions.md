@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille États-Unis 2026-11-28 : Éducation et institutions
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Embodied AI (具身智能)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
-- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +20,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-
-## Top bridge nodes
-- [[Robin Li]] - degree 6, connects to 1 community

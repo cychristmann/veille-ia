@@ -13,6 +13,6 @@ tags:
 ## Connections
 - [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
 - [[Apple AI Agent]] - `references` [EXTRACTED]
-- [[Gemini]] - `references` [EXTRACTED]
+- [[Google]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Apple

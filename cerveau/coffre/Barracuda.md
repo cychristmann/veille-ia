@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t2.md"
 type: "concept"
-community: "altspark Inc."
+community: "Barracuda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/altspark_Inc
+  - community/Barracuda
 ---
 
 # Barracuda
 
-#graphify/concept #graphify/EXTRACTED #community/altspark_Inc
+#graphify/concept #graphify/EXTRACTED #community/Barracuda

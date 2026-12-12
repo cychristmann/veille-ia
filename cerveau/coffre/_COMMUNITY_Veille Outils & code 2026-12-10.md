@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Outils & code 2026-12-10
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
 - [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[Google Cloud TPUs]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
 - [[H2O.ai]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
 - [[MFlashKV]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
 - [[Nemotron Models]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
 - [[Olmo]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
 - [[OpenMed]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Veille Outils & code 2026-12-10]] - document - veilles/veille-ia-dev-2026-12-10-t2.md
+- [[Veille Outils & code 2026-12-10]] - document - veilles/veille-ia-dev-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 
 ## Top bridge nodes

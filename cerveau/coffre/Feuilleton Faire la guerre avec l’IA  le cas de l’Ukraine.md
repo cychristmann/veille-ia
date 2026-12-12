@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0027.md"
 type: "document"
-community: "DATAW.AI"
+community: "Dictator (Telegram Assistant)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DATAWAI
+  - community/Dictator_Telegram_Assistant
 ---
 
 # Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA dans le conflit ukrainien]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DATAWAI
+#graphify/document #graphify/EXTRACTED #community/Dictator_Telegram_Assistant

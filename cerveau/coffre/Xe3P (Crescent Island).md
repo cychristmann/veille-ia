@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-2.md"
 type: "concept"
-community: "ASML"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/AMD
 ---
 
 # Xe3P (Crescent Island)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/AMD

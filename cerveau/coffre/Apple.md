@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-15-t1.md"
+source_file: "veilles/veille-ia-cn-2026-11-21-t5.md"
 type: "concept"
 community: "Apple"
 tags:
@@ -11,14 +11,16 @@ tags:
 # Apple
 
 ## Connections
-- [[Agent IA Apple]] - `references` [EXTRACTED]
-- [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
+- [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon]] - `conceptually_related_to` [INFERRED]
 - [[App Store for AI Agents]] - `references` [EXTRACTED]
+- [[Apple AI Agent]] - `conceptually_related_to` [INFERRED]
 - [[Apple AI Agent]] - `references` [EXTRACTED]
+- [[Apple at Work Event]] - `references` [EXTRACTED]
+- [[Autorité coréenne (KFTC)]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
-- [[Feuilleton Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `references` [EXTRACTED]
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]
 - [[HomeView 27.2.1]] - `references` [EXTRACTED]
 - [[Logic Pro]] - `references` [EXTRACTED]
@@ -34,6 +36,7 @@ tags:
 - [[Talkie]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-21]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-11  Dispositifs et edge AI]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10  Sécurité, risques et éthique]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -47,5 +50,6 @@ tags:
 - [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Apple

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Autres articles"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Autres_articles
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Suez
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

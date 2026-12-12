@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "document"
-community: "JPMorgan"
+community: "NVIDIA MPS"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/NVIDIA_MPS
 ---
 
 # Veille États-Unis 2026-11-23 : Marchés et investissements IA
@@ -19,4 +19,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/JPMorgan
+#graphify/document #graphify/EXTRACTED #community/NVIDIA_MPS

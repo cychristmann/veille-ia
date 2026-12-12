@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # RTX Spark
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Blackwell GPU]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[Grace CPU]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[RTX Spark]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude_3]]
 
 ## Top bridge nodes
-- [[RTX Spark]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
+- [[Géopolitique de l'IA]] - degree 3, connects to 1 community

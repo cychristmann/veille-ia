@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
+community: "Hugging Face Transformers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+  - community/Hugging_Face_Transformers
 ---
 
 # Claude Sheets
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers

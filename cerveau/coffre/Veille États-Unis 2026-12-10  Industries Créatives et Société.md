@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-11 : Marchés et investissements"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
+  - community/Veille_France_2026-12-11
 ---
 
 # Veille États-Unis 2026-12-10 : Industries Créatives et Société
@@ -21,4 +21,4 @@ tags:
 - [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - `references` [EXTRACTED]
 - [[What does David Fincher's use of AI mean for the film industry]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

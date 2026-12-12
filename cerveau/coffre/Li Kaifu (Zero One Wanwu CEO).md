@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "concept"
-community: "DeepMind"
+community: "Datasette"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Datasette
 ---
 
 # Li Kaifu (Zero One Wanwu CEO)
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-07]] - `references` [EXTRACTED]
 - [[Zero One Wanwu]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Datasette

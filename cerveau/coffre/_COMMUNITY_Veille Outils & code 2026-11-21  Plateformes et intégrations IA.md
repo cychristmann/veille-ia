@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Stop Dirty Data Centers]] - concept - dossiers/2026-11-28-3.md
+- [[Notebookcheck.fr]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

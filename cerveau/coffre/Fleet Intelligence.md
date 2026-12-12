@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-2.md"
 type: "concept"
-community: "Discovery Loop"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/NVIDIA
 ---
 
 # Fleet Intelligence
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Rubin]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

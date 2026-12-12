@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0022.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Mistral_AI
 ---
 
 # Arthur Mensch
@@ -15,4 +15,4 @@ tags:
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

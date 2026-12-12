@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "concept"
-community: "Veille France 2026-11-25"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Technical_Marking
 ---
 
 # Kottke.org
@@ -14,4 +14,4 @@ tags:
 - [[Kurzgesagt]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

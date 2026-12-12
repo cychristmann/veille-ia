@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-1.md"
 type: "concept"
-community: "WAIC 2026"
+community: "DATAW.AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WAIC_2026
+  - community/DATAWAI
 ---
 
 # John Ternus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Craig Federighi]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/WAIC_2026
+#graphify/concept #graphify/EXTRACTED #community/DATAWAI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t5.md"
 type: "concept"
-community: "ASML"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/AMD
 ---
 
 # ASRock Industrial
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/AMD

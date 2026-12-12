@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # AMD
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Agentic Ecommerce Commons]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Google Samsung Smart Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Huawei Star River AI]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Kunlun Wanwei SkyAudio]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[McKinsey AI Report]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-10]] - document - veilles/veille-ia-cn-2026-12-10-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Muse]]
 
 ## Top bridge nodes
-- [[AI Data Platform]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-10]] - degree 7, connects to 1 community
+- [[AI Glasses]] - degree 3, connects to 1 community

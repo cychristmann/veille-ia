@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-12  IA en santé et sciences de la vie]] - document - veilles/veille-ia-us-2026-11-12-t5.md
+- [[DERM]] - code - veilles/veille-ia-us-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

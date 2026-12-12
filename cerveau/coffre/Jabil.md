@@ -1,0 +1,16 @@
+---
+source_file: "veilles/veille-ia-us-2026-12-12-t2.md"
+type: "concept"
+community: "AMD"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/AMD
+---
+
+# Jabil
+
+## Connections
+- [[Veille États-Unis 2026-12-12 T2]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/AMD

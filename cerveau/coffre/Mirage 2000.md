@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0078.md"
 type: "concept"
-community: "LEO Technologies"
+community: "AI Military Integration"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LEO_Technologies
+  - community/AI_Military_Integration
 ---
 
 # Mirage 2000
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Military Integration]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LEO_Technologies
+#graphify/concept #graphify/EXTRACTED #community/AI_Military_Integration

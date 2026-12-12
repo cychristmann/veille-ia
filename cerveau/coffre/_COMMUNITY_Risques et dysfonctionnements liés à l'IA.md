@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Claude Meetings
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Claude Meetings]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Adoption IA en entreprise]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Afep-Medef]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Chine  78 normes internationales IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Google-Agent]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[IA et relation humaine]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Impact IA sur l'information locale]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Protection des données personnelles avec IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Veille France 2026-11-25  Société, éthique et éducation]] - document - veilles/veille-ia-fr-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,15 +23,3 @@ members: 5
 TABLE source_file, type FROM #community/Claude_Meetings
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
-
-## Top bridge nodes
-- [[Claude Meetings]] - degree 4, connects to 3 communities
-- [[Veille Outils & code 2026-11-13 (T6)]] - degree 4, connects to 1 community
-- [[Amplitude Wave]] - degree 2, connects to 1 community

@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Cursor]] - `references` [EXTRACTED]
-- [[Kimi Flash Model]] - `conceptually_related_to` [INFERRED]
+- [[Kimi Flash]] - `references` [EXTRACTED]
 - [[Kimi K2.5]] - `references` [EXTRACTED]
 - [[Kimi for Science Research Program]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Culture, médias et divertissement]] - `references` [EXTRACTED]

@@ -15,7 +15,7 @@ members: 11
 - [[ChangXin Memory Technologies (长鑫科技)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
 - [[MEOMURU]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
 - [[Suno]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
-- [[University of Science and Technology of China (中国科大)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
+- [[University of Science and Technology of China]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
 - [[Veille Chine 2026-11-15  Autres articles]] - document - veilles/veille-ia-cn-2026-11-15-t7.md
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - document - veilles/veille-ia-cn-2026-11-17-t3.md
 - [[Xiaopeng G9]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
@@ -28,13 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Storm-3358]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28  Éducation et institutions]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
+- 1 edge to [[_COMMUNITY_Robin Li]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
 - 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - degree 7, connects to 3 communities

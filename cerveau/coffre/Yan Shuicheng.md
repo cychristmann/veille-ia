@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-14 : Autres articles"
+community: "MCP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14__Autres_articles
+  - community/MCP
 ---
 
 # Yan Shuicheng
 
 ## Connections
-- [[Veille Chine 2026-12-11  Écosystèmes, modèles et puces IA]] - `references` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
+- [[Harness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/MCP

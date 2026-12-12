@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0069.md"
 type: "document"
-community: "Devin"
+community: "Veille États-Unis 2026-11-27 : Applications industrielles et technologiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
 ---
 
 # Feuilleton: Cognition valorisée à 78 milliards $
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cognition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Devin
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques

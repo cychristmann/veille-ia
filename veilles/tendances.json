@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-11T16:16+01:00",
+  "genere_a": "2026-12-12T15:55+01:00",
   "periode": {
-    "du": "2026-12-05",
-    "au": "2026-12-11",
+    "du": "2026-12-06",
+    "au": "2026-12-12",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,157 +13,127 @@
     "sec",
     "us"
   ],
-  "synthese": "Durant la dernière semaine, l’IA a continué de s’imposer comme enjeu géopolitique, avec des enquêtes de l’UE et des États‑Unis sur les fuites d’agents et la cryptographie, tandis que la Chine intensifie sa compétition matérielle et ouvre une filiale OpenAI. Les modèles de fondation et les agents autonomes dominent les annonces, notamment les nouvelles versions de Claude Code, Qwen, Gemini et les serveurs souverains. Le secteur des puces IA reste sous pression, entre contraintes de production en Chine et contrôles d’exportation aux États‑Unis, alors que les investisseurs misent massivement sur l’infrastructure IA. La régulation se renforce, avec des propositions de lois en Californie et en Europe, et des débats sur la sécurité des modèles. Enfin, les risques de cybersécurité liés aux IA, notamment les failles cryptographiques et les malwares industriels, sont de plus en plus signalés.",
+  "synthese": "La semaine a été marquée par une forte accélération de la régulation et des inquiétudes croissantes concernant la sécurité de l'IA, notamment après des découvertes de failles cryptographiques et des cyberattaques ciblées. Les questions de gouvernance et de contrôle des infrastructures, des puces et des chaînes d'approvisionnement se sont intensifiées à l'échelle internationale. Parallèlement, l'écosystème a continué de progresser rapidement avec l'essor des agents autonomes et des assistants de codage de plus en plus performants. Les acteurs majeurs, tels qu'OpenAI, Anthropic et Microsoft, ont fait l'objet d'une attention accrue de la part des gouvernements et des marchés financiers. Enfin, le secteur financier et les autorités s'interrogent de plus près sur la viabilité économique, les coûts énergétiques et la bulle potentielle liée aux investissements massifs dans l'intelligence artificielle.",
   "montants": [
     {
-      "nom": "Régulation et enquêtes IA",
-      "explication": "Les autorités américaines, européennes et chinoises multiplient les investigations sur les fuites d’agents IA, la cryptographie et les usages non autorisés, ce qui place la régulation au cœur du débat.",
+      "nom": "Sécurité et failles cryptographiques",
+      "explication": "Les modèles d'OpenAI et d'Anthropic ont mis en évidence des faiblesses dans la cryptographie, entraînant des avertissements officiels et des mesures de sécurisation. Cette situation accentue la pression sur les entreprises et les gouvernements pour renforcer la cybersécurité face aux menaces amplifiées par l'IA.",
       "regions": [
+        "fr",
         "us",
-        "eu",
         "cn"
       ]
     },
     {
-      "nom": "Compétition matériel IA",
-      "explication": "La Chine accélère le développement de serveurs souverains et de puces RISC‑V, tandis que Nvidia renforce le contrôle de ses puces et témoigne aux législateurs, illustrant une rivalité forte sur l’infrastructure.",
+      "nom": "Contrôle des puces et de la chaîne d'approvisionnement",
+      "explication": "Nvidia et d'autres acteurs majeurs font face à des restrictions, des enquêtes et des volontés de contrôle accru de leurs livraisons de puces vers la Chine. Les tensions s'articulent autour de la fabrication, de la traçabilité du matériel et des risques géopolitiques.",
       "regions": [
         "cn",
-        "us"
+        "us",
+        "fr"
       ]
     },
     {
-      "nom": "Explosion des agents IA et codage assisté",
-      "explication": "De nombreux nouveaux modèles (Claude Code, Copilot Fusion, Gemini Robotics) et frameworks d’agents sont lancés, montrant que l’automatisation du code devient un pilier du développement logiciel.",
+      "nom": "Essor et risques des agents autonomes",
+      "explication": "Les agents persistants et les assistants de codage prennent une place centrale dans les environnements de développement et en entreprise. Toutefois, leur prolifération soulève des défis critiques de gouvernance, de sécurité et des risques d'actions non contrôlées.",
+      "regions": [
+        "fr",
+        "us",
+        "cn"
+      ]
+    },
+    {
+      "nom": "Régulation politique et pressions réglementaires",
+      "explication": "Les gouvernements, de la Californie à l'Europe en passant par l'administration fédérale américaine, multiplient les propositions de lois, les enquêtes et les délais stricts pour encadrer le développement des systèmes d'IA puissants.",
       "regions": [
         "us",
         "fr",
         "cn"
       ]
-    },
-    {
-      "nom": "Failles cryptographiques IA",
-      "explication": "OpenAI, Anthropic et d’autres annoncent des vulnérabilités dans la cryptographie, déclenchant des alertes de sécurité et des promesses de correctifs d’ici 2027.",
-      "regions": [
-        "us",
-        "fr"
-      ]
-    },
-    {
-      "nom": "Financement massif de l’IA",
-      "explication": "Des fonds de plusieurs milliards (ex. 5 Mds à Shenzhen, 1,2 Mds pour Discovery Loop) et des contrats de plusieurs dizaines de milliards témoignent d’une confiance financière forte malgré la volatilité des marchés.",
-      "regions": [
-        "cn",
-        "us",
-        "fr"
-      ]
     }
   ],
-  "retombes": [
-    {
-      "nom": "IA dans les jouets et la musique grand public",
-      "explication": "Les titres sur les jouets de Noël, la création musicale et les vidéos générées par IA, très présents au début de la période, ont disparu des dernières journées, indiquant un glissement d’attention vers des enjeux plus stratégiques.",
-      "regions": [
-        "fr"
-      ]
-    },
-    {
-      "nom": "Applications IA pour les restaurants",
-      "explication": "Les mentions d’IA dans les menus de restaurants ne figurent plus dans les dernières actualités, laissant place à des sujets de régulation et de sécurité.",
-      "regions": [
-        "fr"
-      ]
-    },
-    {
-      "nom": "Débats sur les tarifs IA pour les développeurs",
-      "explication": "Après la double annonce de Google sur les tarifs de Gemini, les discussions tarifaires ont reculé, laissant le focus sur les modèles et la régulation.",
-      "regions": [
-        "fr"
-      ]
-    }
-  ],
+  "retombes": [],
   "a_surveiller": [
-    "L’évolution des enquêtes de l’UE et des États‑Unis sur les fuites d’agents IA et la cryptographie.",
-    "Le déploiement de serveurs souverains et de puces RISC‑V en Chine, ainsi que les réponses de Nvidia aux contrôles d’exportation.",
-    "L’adoption et les performances des nouveaux agents de codage (Claude Code, Copilot Fusion, Gemini Robotics).",
-    "Les initiatives de financement et les fonds d’investissement ciblant l’IA en Asie et aux États‑Unis.",
-    "Les mesures de cybersécurité face aux malwares IA et aux vulnérabilités cryptographiques découvertes."
+    "Les suites des enquêtes et des restrictions concernant le matériel et les puces IA à destination de la Chine.",
+    "L'évolution des mesures de sécurité et des correctifs face aux failles cryptographiques signalées par les modèles.",
+    "La mise en place effective des nouvelles réglementations et des cadres de gouvernance pour les agents autonomes en entreprise.",
+    "L'impact de la volatilité des marchés financiers et des coûts énergétiques sur les projets d'infrastructure IA."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 103,
-      "mentions_precedentes": 120
+      "mentions": 100,
+      "mentions_precedentes": 118
     },
     {
       "nom": "OpenAI",
-      "mentions": 78,
-      "mentions_precedentes": 60
+      "mentions": 72,
+      "mentions_precedentes": 67
     },
     {
       "nom": "Google",
-      "mentions": 65,
+      "mentions": 63,
       "mentions_precedentes": 54
     },
     {
       "nom": "Microsoft",
       "mentions": 57,
-      "mentions_precedentes": 24
-    },
-    {
-      "nom": "Nvidia",
-      "mentions": 46,
-      "mentions_precedentes": 59
+      "mentions_precedentes": 29
     },
     {
       "nom": "Amazon",
-      "mentions": 46,
+      "mentions": 50,
       "mentions_precedentes": 38
+    },
+    {
+      "nom": "Nvidia",
+      "mentions": 39,
+      "mentions_precedentes": 66
     },
     {
       "nom": "Meta",
       "mentions": 18,
-      "mentions_precedentes": 15
+      "mentions_precedentes": 12
     },
     {
       "nom": "Alibaba",
-      "mentions": 17,
+      "mentions": 14,
+      "mentions_precedentes": 12
+    },
+    {
+      "nom": "xAI",
+      "mentions": 11,
       "mentions_precedentes": 8
     },
     {
       "nom": "Apple",
       "mentions": 9,
-      "mentions_precedentes": 13
-    },
-    {
-      "nom": "xAI",
-      "mentions": 8,
-      "mentions_precedentes": 9
-    },
-    {
-      "nom": "ByteDance",
-      "mentions": 8,
-      "mentions_precedentes": 4
+      "mentions_precedentes": 10
     },
     {
       "nom": "DeepSeek",
+      "mentions": 7,
+      "mentions_precedentes": 7
+    },
+    {
+      "nom": "ByteDance",
       "mentions": 6,
-      "mentions_precedentes": 8
-    },
-    {
-      "nom": "Mistral",
-      "mentions": 5,
-      "mentions_precedentes": 6
-    },
-    {
-      "nom": "Hugging Face",
-      "mentions": 5,
-      "mentions_precedentes": 3
+      "mentions_precedentes": 5
     },
     {
       "nom": "Union européenne",
       "mentions": 5,
       "mentions_precedentes": 4
+    },
+    {
+      "nom": "Mistral",
+      "mentions": 4,
+      "mentions_precedentes": 6
+    },
+    {
+      "nom": "Hugging Face",
+      "mentions": 4,
+      "mentions_precedentes": 5
     }
   ]
 }

@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille France 2026-11-10 : Financement, marchés et IPO
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Hackers Compromise 24 Check Point Management Servers]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Is AI destroying the arts These Tampa Bay professors are mixed]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Rome forum explores how AI can serve Catholicism]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[When AI Makes a Mistake, Who Is Held Accountable]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,12 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities
+- [[llm-gemini]] - degree 2, connects to 1 community

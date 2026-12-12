@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "document"
-community: "Dossier: Course à l'IA entre États‑Unis et Chine"
+community: "ASML"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine
+  - community/ASML
 ---
 
 # Veille Outils & code 2026-12-08
@@ -21,4 +21,4 @@ tags:
 - [[Emergent]] - `references` [EXTRACTED]
 - [[Prelude 9B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine
+#graphify/document #graphify/EXTRACTED #community/ASML

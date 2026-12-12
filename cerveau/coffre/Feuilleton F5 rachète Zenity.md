@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0074.md"
 type: "document"
-community: "Libertify"
+community: "Storm-3358"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Storm-3358
 ---
 
 # Feuilleton: F5 rachète Zenity
@@ -14,4 +14,4 @@ tags:
 - [[F5]] - `references` [EXTRACTED]
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Libertify
+#graphify/document #graphify/EXTRACTED #community/Storm-3358

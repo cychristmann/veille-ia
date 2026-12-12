@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-11-17 (T4)"
+community: "Veille États-Unis 2026-11-27 : Sécurité et cybermenaces"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T4
+  - community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
 ---
 
 # Veille États-Unis 2026-11-27 : Sécurité et cybermenaces
@@ -14,4 +14,4 @@ tags:
 - [[European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure]] - `references` [EXTRACTED]
 - [[Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T4
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces

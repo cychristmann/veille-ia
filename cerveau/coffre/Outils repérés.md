@@ -4,42 +4,28 @@
 > modifie pas. Pour noter tes essais, crée ta propre note (elle ne sera jamais effacée)
 > et mets un lien vers l'outil, par exemple `[[Cursor]]` : ta note apparaîtra sur sa fiche.
 
-Mise à jour : 11/12 · 387 outils · 17 nouveaux depuis hier.
+Mise à jour : 12/12 · 391 outils · 10 nouveaux depuis hier.
 
 ## Nouveaux depuis hier
 
 Les mieux notés d'abord.
 
-- **[[AWS Glue Data Catalog|AWS Glue Data Catalog]]** · 1 article · vu le 10/12 · meilleure note 7/10
-  - Dernier : [Amazon SageMaker AI annonce désormais son intégration avec le catalogue de données AWS Glue et le contexte AWS](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/) — AWS Machine Learning, 10/12
-- **[[Claude Duet|Claude Duet]]** · 2 articles · vu le 11/12 · meilleure note 7/10
-  - Dernier : [Anthropic lance officiellement Claude Duet dans plus de 150 pays sans liste d’attente](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/) — The Decoder, 11/12
-- **[[Olmo|Olmo]]** · 1 article · vu le 10/12 · meilleure note 7/10
-  - Dernier : [Entraîner le prochain Olmo avec les TPU de Google Cloud](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face, 10/12
-- **[[Amazon IVS|Amazon IVS]]** · 1 article · vu le 11/12 · meilleure note 6/10
-  - Dernier : [Construire des agents vocaux conversationnels sur WebRTC avec Amazon IVS](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/) — AWS Machine Learning, 11/12
-- **[[Claude Enterprise|Claude Enterprise]]** · 1 article · vu le 10/12 · meilleure note 6/10
-  - Dernier : [Anthropic rend le tableau de bord de sécurité de Claude Enterprise disponible en général](https://superpowerdaily.com/posts/anthropic-moves-claude-enterprise-s-security-dashboard-to-general-availability) — Superpower Daily, 10/12
-- **[[CoreStory V3 Cloud|CoreStory V3 Cloud]]** · 1 article · vu le 10/12 · meilleure note 6/10
-  - Dernier : [CoreStory V3 Cloud donne aux agents de codage IA les règles métier derrière le code d’entreprise, où que les équipes travaillent](https://finance.yahoo.com/technology/ai/articles/corestory-v3-cloud-gives-ai-164800794.html) — The Joplin Globe, 10/12
+- **[[Claude Duet|Claude Duet]]** · 3 articles · vu du 11/12 au 12/12 · meilleure note 7/10
+  - Dernier : [Claude Duet](https://www.producthunt.com/products/claude) — Product Hunt, 12/12
+- **[[Amazon IVS|Amazon IVS]]** · 2 articles · vu du 11/12 au 12/12 · meilleure note 6/10
+  - Dernier : [Construire des agents vocaux conversationnels sur WebRTC avec Amazon IVS](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/) — AWS Machine Learning, 12/12
 - **[[Flung 8B|Flung 8B]]** · 1 article · vu le 11/12 · meilleure note 6/10
   - Dernier : [Black Forest Labs publie Flung 8B, son premier modèle linguistique construit avec la technique d’image Flux](https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/) — The Decoder, 11/12
-- **[[GitHub Desktop|GitHub Desktop]]** · 1 article · vu le 10/12 · meilleure note 6/10
-  - Dernier : [GitHub Desktop 4.0 : commits assistés par Copilot et par compte](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/) — GitHub Changelog, 10/12
-- **[[H2O.ai|H2O.ai]]** · 1 article · vu le 10/12 · meilleure note 6/10
-  - Dernier : [Le projet open source d’H2O.ai dépasse les 60 millions de téléchargements avec H2O‑3, H2O Wave et ses modèles ouverts](https://www.01net.it/h2o-ai-open-source-passes-60-million-downloads-across-h2o-3-h2o-wave-and-its-open-models/) — 01net, 10/12
-- **[[Gemini Transcribe|Gemini Transcribe]]** · 2 articles · vu du 10/12 au 11/12 · meilleure note 5/10
-  - Dernier : [Google lance Gemini Transcribe 1 et Gemini Transcribe Live 1 à moindre coût et avec moins d’erreurs](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/) — The Decoder, 11/12
-- **[[MFlashKV|MFlashKV]]** · 1 article · vu le 10/12 · meilleure note 5/10
-  - Dernier : [MiniMax‑AI/MFlashKV : accès direct aux SSD NVMe pour les noyaux d’accélérateurs](https://news.lavx.hu/article/minimax-ai-mflashkv-direct-nvme-ssd-access-for-accelerator-kernels-2026-12-10) — news.lavx.hu, 10/12
-- **[[Neural Hive|Neural Hive]]** · 1 article · vu le 10/12 · meilleure note 5/10
-  - Dernier : [Neural Hive lance un programme partenaire pour transformer les maisons solaires en réseau d’inférence IA](https://www.01net.it/neural-hive-launches-partner-program-to-turn-solar-homes-into-an-ai-inference-network/) — 01net, 10/12
+- **[[GPT-6.3 Astra|GPT-6.3 Astra]]** · 5 articles · vu le 12/12 · meilleure note 6/10
+  - Dernier : [Le plugin Datasette‑graphql ajoute la construction de requêtes assistée par IA avec Datasette Agent](https://news.lavx.hu/article/datasette-graphql-plugin-adds-ai-assisted-query-building-with-datasette-agent) — news.lavx.hu, 12/12
+- **[[orjson|orjson]]** · 3 articles · vu du 11/12 au 12/12 · meilleure note 6/10
+  - Dernier : [Vulnérabilités critiques non corrigées dans orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) — Simon Willison, 12/12
+- **[[Qwen-SVG|Qwen-SVG]]** · 1 article · vu le 12/12 · meilleure note 6/10
+  - Dernier : [Qwen présente Qwen-SVG, une proposition de graphiques éditables en SVG](https://www.neoteo.com/es/qwen-presenta-qwen-svg-una-propuesta-de-graficos-editables-en-svg) — NeoTeo, 12/12
+- **[[Sakana AI AutoSim|Sakana AI AutoSim]]** · 2 articles · vu du 11/12 au 12/12 · meilleure note 6/10
+  - Dernier : [Sakana AI AutoSim transforme les données physiques en code de simulation exécutable](https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/) — MarkTechPost, 12/12
 - **[[OpenFace|OpenFace]]** · 1 article · vu le 11/12 · meilleure note 5/10
   - Dernier : [OpenFace – une archive permanente pour les modèles IA open source](https://openface.co/) — Hacker News, 11/12
-- **[[OpenMed|OpenMed]]** · 1 article · vu le 10/12 · meilleure note 5/10
-  - Dernier : [Les 123 modèles NER médicaux d’OpenMed atteignent 12 M de téléchargements : classement de chaque détecteur d’entités cliniques](https://hackernoon.com/openmeds-123-medical-ner-models-pull-12m-downloads-every-clinical-entity-detector-ranked?source=rss) — HackerNoon, 10/12
-- **[[Sakana AI AutoSim|Sakana AI AutoSim]]** · 1 article · vu le 11/12 · meilleure note 5/10
-  - Dernier : [Sakana AI AutoSim transforme les données physiques en code de simulation exécutable](https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/) — MarkTechPost, 11/12
 - **[[ZAYA1.5-8B-Diffusion|ZAYA1.5-8B-Diffusion]]** · 1 article · vu le 11/12 · meilleure note 5/10
   - Dernier : [Zyphra publie ZAYA1.5-8B-Diffusion : un LLM diffusion MoE auto‑spéculatif avec 1,3 M de paramètres actifs et un décodage jusqu’à 2,1 fois plus rapide](https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/) — MarkTechPost, 11/12
 - **[[sqlite-utils|sqlite-utils]]** · 2 articles · vu le 11/12 · meilleure note 3/10
@@ -49,52 +35,50 @@ Les mieux notés d'abord.
 
 Du plus cité au moins cité.
 
-- **[[Claude|Claude]]** · 324 articles · vu du 12/11 au 11/12 · meilleure note 8/10
-  - Dernier : [Anthropic lance officiellement Claude Duet dans plus de 150 pays sans liste d’attente](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/) — The Decoder, 11/12
-- **[[Claude Code|Claude Code]]** · 203 articles · vu du 12/11 au 11/12 · meilleure note 8/10
-  - Dernier : [Adieu Claude Code ? Mes premiers pas avec Mistral Vibe](https://hackernoon.com/goodbye-claude-code-my-first-steps-with-mistral-vibe?source=rss) — HackerNoon, 11/12
-- **[[Copilot|Copilot]]** · 72 articles · vu du 12/11 au 11/12 · meilleure note 9/10
-  - Dernier : [Appel d’outil programmatique dans GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) — GitHub Changelog, 11/12
-- **[[Gemini|Gemini]]** · 67 articles · vu du 12/11 au 11/12 · meilleure note 9/10
-  - Dernier : [Google lance Gemini Transcribe 1 et Gemini Transcribe Live 1 à moindre coût et avec moins d’erreurs](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/) — The Decoder, 11/12
-- **[[Codex|Codex]]** · 55 articles · vu du 12/11 au 09/12 · meilleure note 8/10
-  - Dernier : [OpenAI crée une usine de performance IA pour garder ChatGPT rapide](https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 09/12
-- **[[MCP|MCP]]** · 52 articles · vu du 12/11 au 10/12 · meilleure note 9/10
-  - Dernier : [Rencontre avec le gagnant du hackathon : pousser les agents IA au‑delà du cloud grâce à la passerelle visuelle MCP](https://hackernoon.com/meet-the-hackathon-winner-taking-ai-agents-beyond-the-cloud-with-visual-mcp-gateway?source=rss) — HackerNoon, 10/12
-- **[[Cursor|Cursor]]** · 41 articles · vu du 12/11 au 08/12 · meilleure note 7/10
-  - Dernier : Fidélité de Cursor vs GitHub Copilot : 12 étapes, 65 minutes — shattered.io, 08/12
-- **[[Bedrock|Bedrock]]** · 36 articles · vu du 12/11 au 11/12 · meilleure note 8/10
-  - Dernier : [Comment Jamf a construit un assistant IA agentique avec Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) — AWS Machine Learning, 11/12
-- **[[Qwen|Qwen]]** · 31 articles · vu du 15/11 au 08/12 · meilleure note 8/10
-  - Dernier : [Co‑localiser l’inférence et l’entraînement LLM sur les mêmes GPU partagés avec NVIDIA MPS](https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/) — Towards Data Science, 08/12
-- **[[Vibe Coding|Vibe Coding]]** · 29 articles · vu du 12/11 au 11/12 · meilleure note 7/10
-  - Dernier : [Dans les coulisses de Lovable : l’ingénierie de la machine de codage Vibe de 13 milliards de dollars – Spécial Latent Space × Syntax.fm](https://latent.space/p/lovable/) — Latent Space, 11/12
-- **[[Datasette|Datasette]]** · 23 articles · vu du 15/11 au 08/12 · meilleure note 7/10
-  - Dernier : [L’outil LLM CLI avec raisonnement, points d’accès OpenAI et intégration à Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) — Simon Willison, 08/12
-- **[[Amazon Bedrock AgentCore|Amazon Bedrock AgentCore]]** · 18 articles · vu du 12/11 au 11/12 · meilleure note 8/10
-  - Dernier : [Comment Jamf a construit un assistant IA agentique avec Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) — AWS Machine Learning, 11/12
+- **[[Claude|Claude]]** · 329 articles · vu du 12/11 au 12/12 · meilleure note 8/10
+  - Dernier : Wiz Dev Companion intègre des analyses de sécurité dans Claude Code, Cursor, Copilot et Codex — OpenTools, 12/12
+- **[[Claude Code|Claude Code]]** · 206 articles · vu du 12/11 au 12/12 · meilleure note 8/10
+  - Dernier : Wiz Dev Companion intègre des analyses de sécurité dans Claude Code, Cursor, Copilot et Codex — OpenTools, 12/12
+- **[[Copilot|Copilot]]** · 77 articles · vu du 12/11 au 12/12 · meilleure note 9/10
+  - Dernier : Wiz Dev Companion intègre des analyses de sécurité dans Claude Code, Cursor, Copilot et Codex — OpenTools, 12/12
+- **[[Codex|Codex]]** · 57 articles · vu du 12/11 au 12/12 · meilleure note 8/10
+  - Dernier : Wiz Dev Companion intègre des analyses de sécurité dans Claude Code, Cursor, Copilot et Codex — OpenTools, 12/12
+- **[[MCP|MCP]]** · 53 articles · vu du 12/11 au 12/12 · meilleure note 9/10
+  - Dernier : 10 compétences, plugins et serveurs MCP pour booster Claude Code — KDnuggets, 12/12
+- **[[Cursor|Cursor]]** · 42 articles · vu du 12/11 au 12/12 · meilleure note 7/10
+  - Dernier : Wiz Dev Companion intègre des analyses de sécurité dans Claude Code, Cursor, Copilot et Codex — OpenTools, 12/12
+- **[[Bedrock|Bedrock]]** · 39 articles · vu du 12/11 au 12/12 · meilleure note 8/10
+  - Dernier : [Comment Jamf a construit un assistant IA agentique avec Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) — AWS Machine Learning, 12/12
+- **[[Qwen|Qwen]]** · 32 articles · vu du 15/11 au 12/12 · meilleure note 8/10
+  - Dernier : [Qwen présente Qwen-SVG, une proposition de graphiques éditables en SVG](https://www.neoteo.com/es/qwen-presenta-qwen-svg-una-propuesta-de-graficos-editables-en-svg) — NeoTeo, 12/12
+- **[[Vibe Coding|Vibe Coding]]** · 30 articles · vu du 12/11 au 12/12 · meilleure note 7/10
+  - Dernier : [Dans les coulisses de Lovable : ingénierie de la machine de codage Vibe de 13 milliards de dollars — Spécial Latent Space × Syntax.fm](https://latent.space/p/lovable/) — Latent Space, 12/12
+- **[[Datasette|Datasette]]** · 24 articles · vu du 15/11 au 12/12 · meilleure note 7/10
+  - Dernier : [Le plugin Datasette‑graphql ajoute la construction de requêtes assistée par IA avec Datasette Agent](https://news.lavx.hu/article/datasette-graphql-plugin-adds-ai-assisted-query-building-with-datasette-agent) — news.lavx.hu, 12/12
+- **[[Amazon Bedrock AgentCore|Amazon Bedrock AgentCore]]** · 20 articles · vu du 12/11 au 12/12 · meilleure note 8/10
+  - Dernier : [Comment Jamf a construit un assistant IA agentique avec Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) — AWS Machine Learning, 12/12
+- **[[Linux|Linux]]** · 16 articles · vu du 12/11 au 12/12 · meilleure note 8/10
+  - Dernier : [FreeDroid : un agent de codage IA 100 % sur l’appareil et un poste de travail Alpine Linux pour Android](https://dev.to/ygunasekhar72ops/freedroid-a-100-on-device-ai-coding-agent-alpine-linux-workbench-for-android-clf) — dev.to, 12/12
 - **[[AI Gateway|AI Gateway]]** · 15 articles · vu du 16/11 au 09/12 · meilleure note 9/10
   - Dernier : [Gemini Nano Banana 3 disponible maintenant sur AI Gateway](https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway) — Vercel, 09/12
 - **[[Azure|Azure]]** · 14 articles · vu du 12/11 au 06/12 · meilleure note 9/10
   - Dernier : [Microsoft rend Foundry Local et GitHub Enterprise Local généralement disponibles sur Azure Local lors d'Ignite 2026](https://news.lavx.hu/article/microsoft-makes-foundry-local-and-github-enterprise-local-generally-available-on-azure-local-at-ignite-2026) — news.lavx.hu, 06/12
 - **[[Claude Opus|Claude Opus]]** · 14 articles · vu du 15/11 au 11/12 · meilleure note 7/10
   - Dernier : [Anthropic lance officiellement Claude Duet dans plus de 150 pays sans liste d’attente](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/) — The Decoder, 11/12
-- **[[Linux|Linux]]** · 14 articles · vu du 12/11 au 11/12 · meilleure note 8/10
-  - Dernier : [Construire des agents vocaux conversationnels sur WebRTC avec Amazon IVS](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/) — AWS Machine Learning, 11/12
 - **[[Gemini 4 Hydrogen|Gemini 4 Hydrogen]]** · 13 articles · vu du 12/11 au 17/11 · meilleure note 8/10
   - Dernier : [Gemini 4 Hydrogen de Google transforme le choix du modèle en décision de routage](https://devops.com/googles-gemini-4-hydrogen-turns-model-choice-into-a-routing-decision) — DevOps.com, 17/11
+- **[[OpenCode|OpenCode]]** · 13 articles · vu du 19/11 au 12/12 · meilleure note 6/10
+  - Dernier : Qu’est‑ce que OpenCode ? L’agent de codage IA gratuit et open‑source expliqué — Fello AI, 12/12
 - **[[Rust|Rust]]** · 13 articles · vu du 19/11 au 06/12 · meilleure note 7/10
   - Dernier : [Vos agents de codage IA stockent vos clés .env en texte clair — j'ai donc créé un nettoyeur Rust de 1,8 Go/s](https://dev.to/rmrfenjoyer163/your-ai-coding-agents-store-your-env-keys-in-plaintext-so-i-built-a-18-gbs-rust-scrubber-27g5) — dev.to, 06/12
 - **[[Amazon SageMaker|Amazon SageMaker]]** · 12 articles · vu du 14/11 au 10/12 · meilleure note 8/10
   - Dernier : [Amazon SageMaker AI annonce désormais son intégration avec le catalogue de données AWS Glue et le contexte AWS](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/) — AWS Machine Learning, 10/12
-- **[[OpenCode|OpenCode]]** · 12 articles · vu du 19/11 au 10/12 · meilleure note 6/10
-  - Dernier : [Microsoft détaille la campagne ClickFix qui arme l’agent OpenCode IA avec de faux CAPTCHAs](https://news.lavx.hu/article/microsoft-details-clickfix-campaign-that-weaponizes-opencode-ai-agent-through-fake-captchas) — news.lavx.hu, 10/12
+- **[[Nemotron|Nemotron]]** · 12 articles · vu du 21/11 au 12/12 · meilleure note 7/10
+  - Dernier : [Les données ouvertes derrière les modèles Nemotron](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face, 12/12
 - **[[DeepSeek|DeepSeek]]** · 11 articles · vu du 13/11 au 08/12 · meilleure note 8/10
   - Dernier : [DeepSeek‑V3.2 atteint 13,5 M de téléchargements : 61 modèles ouverts de plus de 100 M](https://hackernoon.com/deepseek-v32-pulls-135m-downloads-61-open-weight-models-over-100b?source=rss) — HackerNoon, 08/12
 - **[[Gemini 4 Neon|Gemini 4 Neon]]** · 11 articles · vu du 19/11 au 01/12 · meilleure note 7/10
   - Dernier : [GPT‑6.2 Sol vs. Gemini 4 Neon pour le codage dans Codex et Antigravity](https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/) — Towards Data Science, 01/12
-- **[[Nemotron|Nemotron]]** · 11 articles · vu du 21/11 au 11/12 · meilleure note 7/10
-  - Dernier : [Les données ouvertes derrière les modèles Nemotron](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face, 11/12
 - **[[Perplexity|Perplexity]]** · 11 articles · vu du 14/11 au 09/12 · meilleure note 6/10
   - Dernier : Perplexity utilise OpenAI Codex et GPT‑6 pour créer et sécuriser sa plateforme d’agents — MLQ.ai, 09/12
 - **[[Foundry|Foundry]]** · 10 articles · vu du 19/11 au 08/12 · meilleure note 9/10
@@ -107,6 +91,8 @@ Du plus cité au moins cité.
   - Dernier : [OpenAI et SpaceX signent un accord pour garder les modèles GPT‑6 sur la plateforme de codage rebaptisée Grok Build](https://devops.com/openai-spacex-strike-deal-to-keep-gpt-6-models-on-rebranded-grok-build-coding-platform) — DevOps.com, 04/12
 - **[[Copilot Fusion|Copilot Fusion]]** · 8 articles · vu du 05/12 au 09/12 · meilleure note 8/10
   - Dernier : [Copilot Fusion : numéro 1 parmi les agents de codage, à un tiers du prix](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog, 09/12
+- **[[Datasette Agent|Datasette Agent]]** · 8 articles · vu du 24/11 au 12/12 · meilleure note 6/10
+  - Dernier : [Le plugin Datasette‑graphql ajoute la construction de requêtes assistée par IA avec Datasette Agent](https://news.lavx.hu/article/datasette-graphql-plugin-adds-ai-assisted-query-building-with-datasette-agent) — news.lavx.hu, 12/12
 - **[[Fireworks|Fireworks]]** · 8 articles · vu du 15/11 au 20/11 · meilleure note 7/10
   - Dernier : [Pas « si », mais « comment » : répondre aux incidents de sécurité à l’ère des attaquants IA](https://www.marktechpost.com/2026/11/19/ai-security-incident-response-playbook-2026/) — MarkTechPost, 20/11
 - **[[Lean|Lean]]** · 8 articles · vu du 22/11 au 08/12 · meilleure note 8/10
@@ -115,10 +101,10 @@ Du plus cité au moins cité.
   - Dernier : [Vercel permet à Claude Code et Codex d’appeler des modèles d’image, d’extraction et de scoring sans clé API](https://thenewstack.io/vercel-mcp-inference-tools/) — The New Stack, 04/12
 - **[[AWS Emulator|AWS Emulator]]** · 7 articles · vu du 12/11 au 21/11 · meilleure note 8/10
   - Dernier : [AWS propose un émulateur local gratuit d’AWS entièrement créé par des agents](https://www.infoq.com/news/2026/11/aws-emulator-local-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 21/11
-- **[[Datasette Agent|Datasette Agent]]** · 7 articles · vu du 24/11 au 07/12 · meilleure note 6/10
-  - Dernier : [Agent Datasette – assistant IA pour analyser des données SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent/) — Simon Willison, 07/12
 - **[[FileMaker|FileMaker]]** · 7 articles · vu du 02/12 au 03/12 · meilleure note 6/10
   - Dernier : [Vous pouvez désormais créer des applications avec des agents de codage IA dans FileMaker Pro](https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/) — 9to5Mac, 03/12
+- **[[MCP Servers|MCP Servers]]** · 7 articles · vu du 19/11 au 12/12 · meilleure note 8/10
+  - Dernier : 10 compétences, plugins et serveurs MCP pour booster Claude Code — KDnuggets, 12/12
 - **[[SWARM|SWARM]]** · 7 articles · vu du 12/11 au 11/12 · meilleure note 7/10
   - Dernier : [Essaims, solos, forums et Artifactory : quand est‑il utile de laisser un essaim dialoguer ?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face, 11/12
 - **[[Code Mode|Code Mode]]** · 6 articles · vu du 18/11 au 29/11 · meilleure note 7/10
@@ -129,14 +115,16 @@ Du plus cité au moins cité.
   - Dernier : [Agent Datasette – assistant IA pour analyser des données SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent/) — Simon Willison, 07/12
 - **[[KERNEL|KERNEL]]** · 6 articles · vu du 22/11 au 02/12 · meilleure note 7/10
   - Dernier : [KERNEL lève 60 millions de dollars lors d’un tour de financement de série B mené par Lightspeed pour créer l’infrastructure de référence qui permettra aux agents IA d’utiliser Internet](https://www.01net.it/riassunto-kernel-raccoglie-60-milioni-di-dollari-in-un-round-di-finanziamento-di-serie-b-guidato-da-lightspeed-per-realizzare-il-miglior-livello-infrastrutturale-che-consentira-agli-agenti-ia-di-util/) — 01net, 02/12
-- **[[MCP Servers|MCP Servers]]** · 6 articles · vu du 19/11 au 04/12 · meilleure note 8/10
-  - Dernier : [Connectez Azure DevOps, Trello, Cypress et d’autres outils à Copilot](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/) — GitHub Changelog, 04/12
 - **[[Nano Banana|Nano Banana]]** · 6 articles · vu du 29/11 au 09/12 · meilleure note 7/10
   - Dernier : [Nano Banana 3, le nouveau modèle de génération d’images de Google, intègre un système de calques](https://www.blogdumoderateur.com/nano-banana-3-nouveau-modele-generation-images-google/) — Blog du Modérateur, 09/12
+- **[[SQLite|SQLite]]** · 6 articles · vu du 17/11 au 12/12 · meilleure note 6/10
+  - Dernier : [Le plugin Datasette‑graphql ajoute la construction de requêtes assistée par IA avec Datasette Agent](https://news.lavx.hu/article/datasette-graphql-plugin-adds-ai-assisted-query-building-with-datasette-agent) — news.lavx.hu, 12/12
 - **[[CircleCI|CircleCI]]** · 5 articles · vu du 24/11 au 06/12 · meilleure note 7/10
   - Dernier : [CircleCI étend Smarter Testing pour réduire les coûts CI/CD et accélérer le développement piloté par l’IA](https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 06/12
 - **[[Claude API|Claude API]]** · 5 articles · vu du 12/11 au 06/12 · meilleure note 7/10
   - Dernier : [Vos pauses café peuvent faire grimper votre facture Claude API — Anthropic explique pourquoi](https://thenewstack.io/claude-prompt-cache-costs/) — The New Stack, 06/12
+- **[[GitHub Copilot CLI|GitHub Copilot CLI]]** · 5 articles · vu du 29/11 au 12/12 · meilleure note 5/10
+  - Dernier : [Appel d’outil programmatique dans GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) — GitHub Changelog, 12/12
 - **[[Grok Build|Grok Build]]** · 5 articles · vu du 01/12 au 04/12 · meilleure note 7/10
   - Dernier : [OpenAI et SpaceX signent un accord pour garder les modèles GPT‑6 sur la plateforme de codage rebaptisée Grok Build](https://devops.com/openai-spacex-strike-deal-to-keep-gpt-6-models-on-rebranded-grok-build-coding-platform) — DevOps.com, 04/12
 - **[[Llama|Llama]]** · 5 articles · vu du 14/11 au 30/11 · meilleure note 7/10
@@ -145,24 +133,24 @@ Du plus cité au moins cité.
   - Dernier : [Cursor trace une extension Claude Code malveillante à une faille tierce](https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach) — Dark Reading, 18/11
 - **[[MiniMax|MiniMax]]** · 5 articles · vu du 05/12 au 10/12 · meilleure note 6/10
   - Dernier : [MiniMax‑AI/MFlashKV : accès direct aux SSD NVMe pour les noyaux d’accélérateurs](https://news.lavx.hu/article/minimax-ai-mflashkv-direct-nvme-ssd-access-for-accelerator-kernels-2026-12-10) — news.lavx.hu, 10/12
-- **[[SQLite|SQLite]]** · 5 articles · vu du 17/11 au 11/12 · meilleure note 6/10
-  - Dernier : [Migrations sqlite-utils, pour appliquer de façon répétable des changements de schéma à une base SQLite (Jour 10 d’Advent)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) — Simon Willison, 11/12
+- **[[Ollama|Ollama]]** · 5 articles · vu du 14/11 au 12/12 · meilleure note 8/10
+  - Dernier : [Luciole – le LLM ouvert qui parle français](https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal) — Korben, 12/12
 - **[[VS Code|VS Code]]** · 5 articles · vu du 12/11 au 06/12 · meilleure note 8/10
   - Dernier : [GitHub Copilot dans VS Code, version de novembre 2026](https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/) — GitHub Changelog, 06/12
 - **[[Azure HorizonDB|Azure HorizonDB]]** · 4 articles · vu du 26/11 au 06/12 · meilleure note 9/10
   - Dernier : [Azure HorizonDB passe en disponibilité générale avec recherche vectorielle et fonctions IA intégrées à PostgreSQL](https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 06/12
 - **[[DualEntry Accounting AI Benchmark|DualEntry Accounting AI Benchmark]]** · 4 articles · vu du 06/12 au 07/12 · meilleure note 7/10
   - Dernier : [Qwen4‑35B‑A3B d’Alibaba : le modèle le moins cher du benchmark DualEntry Accounting AI, égalant Claude Sonnet 5.5 à 1/167 du coût](https://www.01net.it/alibabas-qwen4-35b-a3b-is-the-cheapest-model-on-the-dualentry-accounting-ai-benchmark-matching-claude-sonnet-5-5-at-1-167th-of-the-cost/) — 01net, 07/12
+- **[[Firefox|Firefox]]** · 4 articles · vu du 27/11 au 12/12 · meilleure note 8/10
+  - Dernier : [Comment Mozilla a utilisé GPT‑6 Cyber pour déceler 146 bugs dans Firefox](https://openai.com/business/customer-stories/mozilla-firefox-security) — OpenAI, 12/12
 - **[[Gemini Decisions API|Gemini Decisions API]]** · 4 articles · vu du 12/11 au 09/12 · meilleure note 8/10
   - Dernier : [L’API Gemini Decisions répond aux questions multimodales en millisecondes sans générer de texte](https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 09/12
-- **[[GitHub Copilot CLI|GitHub Copilot CLI]]** · 4 articles · vu du 29/11 au 11/12 · meilleure note 5/10
-  - Dernier : [Appel d’outil programmatique dans GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) — GitHub Changelog, 11/12
 - **[[Inkling 2 Mini|Inkling 2 Mini]]** · 4 articles · vu du 21/11 au 26/11 · meilleure note 6/10
   - Dernier : [Hill‑climbing Inkling 2 : inférence mini sur un RTX PRO 6000](https://huggingface.co/blog/inkling-2-mini-inference-hillclimb) — Hugging Face, 26/11
 - **[[Messages API|Messages API]]** · 4 articles · vu du 26/11 au 29/11 · meilleure note 6/10
   - Dernier : [La réécriture en Rust d'Anthropic montre où se situe le vrai travail dans les migrations pilotées par l'IA](https://devops.com/anthropics-rust-rewrite-shows-where-the-real-work-in-ai-driven-migrations-lives) — DevOps.com, 29/11
-- **[[Ollama|Ollama]]** · 4 articles · vu du 14/11 au 11/12 · meilleure note 8/10
-  - Dernier : [Luciole – le LLM ouvert qui parle français](https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal) — Korben, 11/12
+- **[[Nemotron Models|Nemotron Models]]** · 4 articles · vu du 04/12 au 12/12 · meilleure note 7/10
+  - Dernier : [Les données ouvertes derrière les modèles Nemotron](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face, 12/12
 - **[[Qwen4-35B-A3B|Qwen4-35B-A3B]]** · 4 articles · vu du 05/12 au 07/12 · meilleure note 7/10
   - Dernier : [Qwen4‑35B‑A3B d’Alibaba : le modèle le moins cher du benchmark DualEntry Accounting AI, égalant Claude Sonnet 5.5 à 1/167 du coût](https://www.01net.it/alibabas-qwen4-35b-a3b-is-the-cheapest-model-on-the-dualentry-accounting-ai-benchmark-matching-claude-sonnet-5-5-at-1-167th-of-the-cost/) — 01net, 07/12
 - **[[SGLang|SGLang]]** · 4 articles · vu du 12/11 au 27/11 · meilleure note 8/10
@@ -189,8 +177,6 @@ Du plus cité au moins cité.
   - Dernier : [Les agents de codage IA ont besoin d’un environnement sûr ; Eclipse construit le bac à sable qui leur est destiné](https://www.infoworld.com/article/4251051/ai-coding-agents-need-a-safe-place-to-work-eclipse-is-building-the-sandbox-to-give-it-to-them.html) — InfoWorld, 21/11
 - **[[FileMaker Pro|FileMaker Pro]]** · 3 articles · vu du 02/12 au 03/12 · meilleure note 6/10
   - Dernier : [Vous pouvez désormais créer des applications avec des agents de codage IA dans FileMaker Pro](https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/) — 9to5Mac, 03/12
-- **[[Firefox|Firefox]]** · 3 articles · vu du 27/11 au 01/12 · meilleure note 8/10
-  - Dernier : [Raspberry Pi passe à des images OS quotidiennes et supprime les navigateurs préinstallés pour contrer l’accélération des exploits de vulnérabilités](https://news.lavx.hu/article/raspberry-pi-shifts-to-daily-os-images-drops-preinstalled-browsers-to-counter-accelerating-vulnerability-exploits) — news.lavx.hu, 01/12
 - **[[Flint|Flint]]** · 3 articles · vu du 02/12 au 03/12 · meilleure note 7/10
   - Dernier : Flint 1.1 : les erreurs de l’outil Claude Code tombent à 0,1 % en une passe — OrcaRouter, 03/12
 - **[[Foundry IQ|Foundry IQ]]** · 3 articles · vu du 19/11 au 21/11 · meilleure note 6/10
@@ -199,10 +185,14 @@ Du plus cité au moins cité.
   - Dernier : [Comment évaluer les coûts des GitHub Actions face à la sécurité des runners](https://devops.com/how-to-weigh-github-actions-costs-against-runner-security) — DevOps.com, 26/11
 - **[[GitHub Enterprise Server|GitHub Enterprise Server]]** · 3 articles · vu du 14/11 au 20/11 · meilleure note 5/10
   - Dernier : [L’application GitHub Copilot intègre Azure DevOps en prévisualisation publique](https://www.technobezz.com/news/github-copilot-app-azure-devops-public-preview) — Technobezz, 20/11
+- **[[GitLab|GitLab]]** · 3 articles · vu du 20/11 au 12/12 · meilleure note 7/10
+  - Dernier : GitLab 19.6 étend le développement agentique avec la gouvernance du Model Context Protocol — TechGig, 12/12
 - **[[groundcover|groundcover]]** · 3 articles · vu du 19/11 au 21/11 · meilleure note 5/10
   - Dernier : [groundcover ajoute un espace de travail d’observabilité pour favoriser la collaboration avec les agents IA](https://devops.com/groundcover-adds-observability-workspace-to-foster-collaboration-with-ai-agents) — DevOps.com, 21/11
 - **[[Harness Adapters|Harness Adapters]]** · 3 articles · vu du 21/11 au 08/12 · meilleure note 6/10
   - Dernier : [Adaptateurs Harness pour tous, dès maintenant !](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face, 08/12
+- **[[Inspect|Inspect]]** · 3 articles · vu du 01/12 au 12/12 · meilleure note 8/10
+  - Dernier : [HKUDS/Game‑Anything : transformer des objectifs d’apprentissage en jeux de navigateur jouables](https://news.lavx.hu/article/hkuds-game-anything-turns-learning-goals-into-playable-browser-games-2026-12-12) — news.lavx.hu, 12/12
 - **[[Laminar|Laminar]]** · 3 articles · vu du 25/11 au 03/12 · meilleure note 8/10
   - Dernier : [Le CTO de Ramp fusionne des centaines de pull requests grâce à un agent de codage IA](https://news.lavx.hu/article/ramp-s-cto-merges-hundreds-of-pull-requests-with-an-ai-coding-agent) — news.lavx.hu, 03/12
 - **[[Legora|Legora]]** · 3 articles · vu du 20/11 au 22/11 · meilleure note 6/10
@@ -211,16 +201,18 @@ Du plus cité au moins cité.
   - Dernier : [Guide du praticien : 6 modèles d’architecture IA pour l’entreprise](https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/) — Towards Data Science, 07/12
 - **[[llm.asm|llm.asm]]** · 3 articles · vu du 26/11 au 30/11 · meilleure note 5/10
   - Dernier : [alesha-pro/llm.asm : Exécute des modèles de langage près du matériel](https://news.lavx.hu/article/alesha-pro-llm-asm-runs-language-models-close-to-the-hardware-2026-11-30) — news.lavx.hu, 30/11
+- **[[Lovable|Lovable]]** · 3 articles · vu du 05/12 au 12/12 · meilleure note 6/10
+  - Dernier : [Dans les coulisses de Lovable : ingénierie de la machine de codage Vibe de 13 milliards de dollars — Spécial Latent Space × Syntax.fm](https://latent.space/p/lovable/) — Latent Space, 12/12
 - **[[Mistral Vibe|Mistral Vibe]]** · 3 articles · vu du 06/12 au 11/12 · meilleure note 5/10
   - Dernier : [Adieu Claude Code ? Mes premiers pas avec Mistral Vibe](https://hackernoon.com/goodbye-claude-code-my-first-steps-with-mistral-vibe?source=rss) — HackerNoon, 11/12
 - **[[Nemotron 3.5|Nemotron 3.5]]** · 3 articles · vu du 26/11 au 07/12 · meilleure note 7/10
   - Dernier : [Nemotron 3.5 contre Qwen : quel avantage NVIDIA met‑en avant dans la récupération visuelle de documents](https://www.neoteo.com/es/nemotron-35-frente-a-qwen-que-mide-la-ventaja-que-nvidia-comunica-en-recuperacion-visual-de-documentos) — NeoTeo, 07/12
-- **[[Nemotron Models|Nemotron Models]]** · 3 articles · vu du 04/12 au 11/12 · meilleure note 7/10
-  - Dernier : [Les données ouvertes derrière les modèles Nemotron](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face, 11/12
 - **[[Nota|Nota]]** · 3 articles · vu le 16/11 · meilleure note 5/10
   - Dernier : Nota de Corée du Sud cible les réseaux air‑gapped des banques avec un outil de codage IA, augmentant le débit GPU jusqu’à 95 % — BigGo Finance, 16/11
 - **[[Opus 5.6|Opus 5.6]]** · 3 articles · vu du 26/11 au 30/11 · meilleure note 7/10
   - Dernier : Claude Opus 5.6 : état, test de routage et date de sortie | AgentsPulse — GitHub, 30/11
+- **[[Polars|Polars]]** · 3 articles · vu du 25/11 au 12/12 · meilleure note 6/10
+  - Dernier : [Présentation : pas seulement I/O — utiliser Async/Await pour la planification computationnelle](https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 12/12
 - **[[PR Steward|PR Steward]]** · 3 articles · vu du 24/11 au 06/12 · meilleure note 7/10
   - Dernier : Claude Ship expliqué : revue de code, steward de PR et approbations Claude, et coût des approbations de PR par Claude — OpenTools, 06/12
 - **[[Rubin|Rubin]]** · 3 articles · vu du 17/11 au 03/12 · meilleure note 8/10
@@ -281,6 +273,8 @@ Du plus cité au moins cité.
   - Dernier : [TechBeat : la bibliothèque de compétences Cuttlefish.MD met en œuvre 2 806 compétences d’agents vérifiées par licence (10/12/2026)](https://hackernoon.com/12-10-2026-techbeat?source=rss) — HackerNoon, 10/12
 - **[[DaisyRose-27B|DaisyRose-27B]]** · 2 articles · vu du 19/11 au 21/11 · meilleure note 7/10
   - Dernier : [RadixArk déploie DaisyRose-27B, modèle de codage agentique 27 B entraîné uniquement par apprentissage par renforcement](https://www.marktechpost.com/2026/11/20/radixark-daisyrose-27b-agentic-model/) — MarkTechPost, 21/11
+- **[[datasette-graphql|datasette-graphql]]** · 2 articles · vu du 04/12 au 12/12 · meilleure note 6/10
+  - Dernier : [Le plugin Datasette‑graphql ajoute la construction de requêtes assistée par IA avec Datasette Agent](https://news.lavx.hu/article/datasette-graphql-plugin-adds-ai-assisted-query-building-with-datasette-agent) — news.lavx.hu, 12/12
 - **[[datasette-leaflet|datasette-leaflet]]** · 2 articles · vu le 15/11 · meilleure note 5/10
   - Dernier : [datasette-cluster-map 0.19](https://simonwillison.net/2026/Nov/13/datasette-cluster-map/) — Simon Willison, 15/11
 - **[[DFly2|DFly2]]** · 2 articles · vu du 27/11 au 28/11 · meilleure note 7/10
@@ -295,10 +289,14 @@ Du plus cité au moins cité.
   - Dernier : [API Nano Banana 3 pour entreprises : accès via Google Cloud, exigences et tarifs](https://www.neoteo.com/es/nano-banana-3-api-para-empresas-acceso-por-google-cloud-requisitos-y-precios) — NeoTeo, 09/12
 - **[[Gemini Live API|Gemini Live API]]** · 2 articles · vu du 02/12 au 03/12 · meilleure note 6/10
   - Dernier : [Google annonce Gemini 4 Live après la fuite](https://www.neoteo.com/es/google-anuncia-gemini-4-live-tras-la-filtracion) — NeoTeo, 03/12
-- **[[GitLab|GitLab]]** · 2 articles · vu du 20/11 au 11/12 · meilleure note 7/10
-  - Dernier : [GitLab 19.6 étend le développement agentique avec une meilleure gouvernance IA et une sécurité automatisée](https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 11/12
+- **[[Gemini Transcribe|Gemini Transcribe]]** · 2 articles · vu du 10/12 au 11/12 · meilleure note 5/10
+  - Dernier : [Google lance Gemini Transcribe 1 et Gemini Transcribe Live 1 à moindre coût et avec moins d’erreurs](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/) — The Decoder, 11/12
 - **[[GLM-5.4|GLM-5.4]]** · 2 articles · vu du 23/11 au 24/11 · meilleure note 7/10
   - Dernier : [GLM‑5.4 : vers un codage généralisé avec notre premier Loop Transformer](https://simonwillison.net/2026/Nov/23/glm-54/) — Simon Willison, 24/11
+- **[[Google Cloud TPUs|Google Cloud TPUs]]** · 2 articles · vu du 10/12 au 12/12 · meilleure note 7/10
+  - Dernier : [Entraîner le futur Olmo avec les TPU de Google Cloud](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face, 12/12
+- **[[GPT-6 Cyber|GPT-6 Cyber]]** · 2 articles · vu du 16/11 au 12/12 · meilleure note 5/10
+  - Dernier : [Comment Mozilla a utilisé GPT‑6 Cyber pour déceler 146 bugs dans Firefox](https://openai.com/business/customer-stories/mozilla-firefox-security) — OpenAI, 12/12
 - **[[Gradio|Gradio]]** · 2 articles · vu du 05/12 au 06/12 · meilleure note 5/10
   - Dernier : [Construisez un chatbot PDF pour votre site avec Gradio et Hugging Face ZeroGPU](https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/) — Towards Data Science, 06/12
 - **[[Granite 4.1|Granite 4.1]]** · 2 articles · vu du 12/11 au 13/11 · meilleure note 7/10
@@ -313,12 +311,12 @@ Du plus cité au moins cité.
   - Dernier : [Sakana AI présente HilbNets, un cadre unifié d’apprentissage géométrique profond](https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/) — MarkTechPost, 07/12
 - **[[Hugging Face ZeroGPU|Hugging Face ZeroGPU]]** · 2 articles · vu du 05/12 au 06/12 · meilleure note 5/10
   - Dernier : [Construisez un chatbot PDF pour votre site avec Gradio et Hugging Face ZeroGPU](https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/) — Towards Data Science, 06/12
-- **[[Inspect|Inspect]]** · 2 articles · vu du 01/12 au 03/12 · meilleure note 8/10
-  - Dernier : [Le CTO de Ramp fusionne des centaines de pull requests grâce à un agent de codage IA](https://news.lavx.hu/article/ramp-s-cto-merges-hundreds-of-pull-requests-with-an-ai-coding-agent) — news.lavx.hu, 03/12
 - **[[Kimi-K2.6|Kimi-K2.6]]** · 2 articles · vu du 20/11 au 21/11 · meilleure note 7/10
   - Dernier : [Meta FAIR Self‑Improving Memory atteint 56,0 sur le benchmark d’apprentissage continu](https://www.marktechpost.com/2026/11/19/meta-fair-self-improving-memory-harness-distillation/) — MarkTechPost, 21/11
 - **[[Kong|Kong]]** · 2 articles · vu du 19/11 au 20/11 · meilleure note 6/10
   - Dernier : [Les 13 meilleurs passerelles d’agents en 2026 pour MCP, A2A et le trafic LLM : Kong, Bifrost, AgentCore, Arcade](https://www.marktechpost.com/2026/11/19/best-agent-gateways-2026/) — MarkTechPost, 20/11
+- **[[LangGraph|LangGraph]]** · 2 articles · vu du 17/11 au 12/12 · meilleure note 7/10
+  - Dernier : [Une équipe d’agents IA qui analyse un portefeuille : systèmes multi‑agents avec LangGraph](https://dev.to/abdelkhaleq_samili_bcaf90/a-team-of-ai-agents-that-analyses-a-portfolio-multi-agent-systems-with-langgraph-2c15) — dev.to, 12/12
 - **[[LLM Inference|LLM Inference]]** · 2 articles · vu du 07/12 au 08/12 · meilleure note 6/10
   - Dernier : [Co‑localiser l’inférence et l’entraînement LLM sur les mêmes GPU partagés avec NVIDIA MPS](https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/) — Towards Data Science, 08/12
 - **[[LLM Training|LLM Training]]** · 2 articles · vu du 29/11 au 30/11 · meilleure note 8/10
@@ -327,14 +325,12 @@ Du plus cité au moins cité.
   - Dernier : [llm-gemini 0.38](https://simonwillison.net/2026/Nov/18/llm-gemini/) — Simon Willison, 19/11
 - **[[LLMON|LLMON]]** · 2 articles · vu du 12/11 au 13/11 · meilleure note 7/10
   - Dernier : [LLMON : un langage de balisage natif LLM, désormais disponible dans Granite 4.1 3B et 8B](https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite) — Hugging Face, 13/11
-- **[[Lovable|Lovable]]** · 2 articles · vu du 05/12 au 11/12 · meilleure note 6/10
-  - Dernier : [Dans les coulisses de Lovable : l’ingénierie de la machine de codage Vibe de 13 milliards de dollars – Spécial Latent Space × Syntax.fm](https://latent.space/p/lovable/) — Latent Space, 11/12
 - **[[MaxText|MaxText]]** · 2 articles · vu du 29/11 au 30/11 · meilleure note 8/10
   - Dernier : [Google améliore son cadre d’entraînement open source MaxText pour l’entraînement à long contexte](https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 30/11
-- **[[Microsoft Agent Framework|Microsoft Agent Framework]]** · 2 articles · vu le 20/11 · meilleure note 4/10
-  - Dernier : [Wiz relie la compromission du package Microsoft Agent Framework à la certification du pipeline de diffusion](https://siliconangle.com/2026/11/19/wiz-ties-microsoft-agent-framework-package-compromise-to-release-pipeline-certificate/) — SiliconANGLE, 20/11
 - **[[Mistral Small 4|Mistral Small 4]]** · 2 articles · vu du 27/11 au 28/11 · meilleure note 8/10
   - Dernier : [Mozilla s’associe à Mistral pour intégrer des modèles IA à poids ouvert dans la fenêtre intelligente de Firefox](https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 28/11
+- **[[Molmo 3|Molmo 3]]** · 2 articles · vu du 04/12 au 12/12 · meilleure note 8/10
+  - Dernier : [Molmo 3 apporte une compréhension spatiale 3D open‑source aux modèles de vision compacts](https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/) — The Decoder, 12/12
 - **[[Namazu Small|Namazu Small]]** · 2 articles · vu du 27/11 au 28/11 · meilleure note 7/10
   - Dernier : [Sakana AI lance Namazu Small, un modèle 30 B basé sur Nemotron 3 Nano](https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/) — MarkTechPost, 28/11
 - **[[Nemotron 3 Nano|Nemotron 3 Nano]]** · 2 articles · vu du 27/11 au 28/11 · meilleure note 7/10
@@ -349,6 +345,8 @@ Du plus cité au moins cité.
   - Dernier : [Obsidian Skills - Laissez votre agent IA ranger vos notes](https://korben.info/obsidian-skills-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal) — Korben, 29/11
 - **[[OCRia-nano-1|OCRia-nano-1]]** · 2 articles · vu du 29/11 au 30/11 · meilleure note 7/10
   - Dernier : [LlamaIndex publie OCRia‑nano‑1 : modèle OCR de 8,1 M paramètres pour CPU](https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/) — MarkTechPost, 30/11
+- **[[Olmo|Olmo]]** · 2 articles · vu du 10/12 au 12/12 · meilleure note 7/10
+  - Dernier : [Entraîner le futur Olmo avec les TPU de Google Cloud](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face, 12/12
 - **[[OpenBot 1.0|OpenBot 1.0]]** · 2 articles · vu du 12/11 au 13/11 · meilleure note 7/10
   - Dernier : [CopilotKit publie OpenBot 1.0 : un collègue IA auto‑hébergeable sous licence MIT avec gouvernance intégrée](https://www.marktechpost.com/2026/11/12/copilotkit-openbot-1-0-open-source-ai-coworker/) — MarkTechPost, 13/11
 - **[[OpenEuroLLM|OpenEuroLLM]]** · 2 articles · vu du 08/12 au 09/12 · meilleure note 6/10
@@ -437,6 +435,8 @@ Du plus cité au moins cité.
   - Dernier : [Quel est le coût d’une session d’agent IA ? À l’intérieur de la nouvelle visibilité des coûts d’AWS AgentCore](https://dev.to/_bd591a1907f9af94491a9/what-does-an-ai-agent-session-cost-inside-aws-agentcores-new-cost-visibility-1ip7) — dev.to, 03/12
 - **[[AWS DevOps Agent|AWS DevOps Agent]]** · 1 article · vu le 04/12 · meilleure note 6/10
   - Dernier : [AWS étend la portée de l’agent DevOps IA à l’ensemble des opérations IT](https://devops.com/aws-extends-reach-of-devops-ai-agent-to-all-of-it-operations) — DevOps.com, 04/12
+- **[[AWS Glue Data Catalog|AWS Glue Data Catalog]]** · 1 article · vu le 10/12 · meilleure note 7/10
+  - Dernier : [Amazon SageMaker AI annonce désormais son intégration avec le catalogue de données AWS Glue et le contexte AWS](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/) — AWS Machine Learning, 10/12
 - **[[AWS Quick and Kiro|AWS Quick and Kiro]]** · 1 article · vu le 06/12 · meilleure note 4/10
   - Dernier : [Surveillez l’usage et l’adoption d’AWS Quick et Kiro dans votre organisation](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/) — AWS Machine Learning, 06/12
 - **[[AWS Transform|AWS Transform]]** · 1 article · vu le 03/12 · meilleure note 6/10
@@ -465,6 +465,8 @@ Du plus cité au moins cité.
   - Dernier : Compétence d'optimisation d'inférence : Ajustement du LLM Claude Code — explainx.ai, 22/11
 - **[[Claude Data|Claude Data]]** · 1 article · vu le 12/11 · meilleure note 4/10
   - Dernier : [Anthropic dévoile Claude Sheets, Claude Whiteboards et Claude Data : ce qu’il faut savoir](https://www.blogdumoderateur.com/anthropic-claude-sheets-whiteboards-data/) — Blog du Modérateur, 12/11
+- **[[Claude Enterprise|Claude Enterprise]]** · 1 article · vu le 10/12 · meilleure note 6/10
+  - Dernier : [Anthropic rend le tableau de bord de sécurité de Claude Enterprise disponible en général](https://superpowerdaily.com/posts/anthropic-moves-claude-enterprise-s-security-dashboard-to-general-availability) — Superpower Daily, 10/12
 - **[[Claude for Manufacturing|Claude for Manufacturing]]** · 1 article · vu le 14/11 · meilleure note 6/10
   - Dernier : [Claude for Manufacturing d’Anthropic intègre directement l’IA aux logiciels d’usine pour automatiser les flux de travail industriels](https://the-decoder.com/anthropics-claude-for-manufacturing-plugs-ai-directly-into-factory-software-to-automate-industrial-workflows/) — The Decoder, 14/11
 - **[[Claude Haiku 4.5|Claude Haiku 4.5]]** · 1 article · vu le 26/11 · meilleure note 6/10
@@ -485,6 +487,8 @@ Du plus cité au moins cité.
   - Dernier : [Earshot : reconnaissance vocale qui reste sur votre appareil](https://simonwillison.net/2026/Dec/8/earshot/) — Simon Willison, 09/12
 - **[[CoReMem|CoReMem]]** · 1 article · vu le 15/11 · meilleure note 6/10
   - Dernier : CoReMem, préprint qui introduit la mémoire internalisant le coût pour les agents de codage — CASRAI, 15/11
+- **[[CoreStory V3 Cloud|CoreStory V3 Cloud]]** · 1 article · vu le 10/12 · meilleure note 6/10
+  - Dernier : [CoreStory V3 Cloud donne aux agents de codage IA les règles métier derrière le code d’entreprise, où que les équipes travaillent](https://finance.yahoo.com/technology/ai/articles/corestory-v3-cloud-gives-ai-164800794.html) — The Joplin Globe, 10/12
 - **[[CrewAI|CrewAI]]** · 1 article · vu le 09/12 · meilleure note 4/10
   - Dernier : [Neo4j met en avant l’élan de l’IA](https://www.01net.it/neo4j-showcases-ai-momentum/) — 01net, 09/12
 - **[[Cypress|Cypress]]** · 1 article · vu le 04/12 · meilleure note 6/10
@@ -497,8 +501,6 @@ Du plus cité au moins cité.
   - Dernier : [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) — Simon Willison, 29/11
 - **[[datasette-cluster-map|datasette-cluster-map]]** · 1 article · vu le 15/11 · meilleure note 5/10
   - Dernier : [datasette-cluster-map 0.19](https://simonwillison.net/2026/Nov/13/datasette-cluster-map/) — Simon Willison, 15/11
-- **[[datasette-graphql|datasette-graphql]]** · 1 article · vu le 04/12 · meilleure note 3/10
-  - Dernier : [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) — Simon Willison, 04/12
 - **[[datasette-maplibre|datasette-maplibre]]** · 1 article · vu le 17/11 · meilleure note 3/10
   - Dernier : [datasette‑maplibre 0.1a0](https://simonwillison.net/2026/Nov/15/datasette-maplibre/) — Simon Willison, 17/11
 - **[[datasette-vega|datasette-vega]]** · 1 article · vu le 15/11 · meilleure note 5/10
@@ -551,6 +553,8 @@ Du plus cité au moins cité.
   - Dernier : Claude Code et Codex ont réduit les coûts de modèle de 12,5 % et 13,9 % respectivement, avec GitHits dans un nouveau benchmark ouvert — IT Business Net, 08/12
 - **[[GitHub Code Scanning|GitHub Code Scanning]]** · 1 article · vu le 14/11 · meilleure note 5/10
   - Dernier : [Gestion du scan IA des dépôts via l’API REST](https://github.blog/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api) — GitHub Changelog, 14/11
+- **[[GitHub Desktop|GitHub Desktop]]** · 1 article · vu le 10/12 · meilleure note 6/10
+  - Dernier : [GitHub Desktop 4.0 : commits assistés par Copilot et par compte](https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/) — GitHub Changelog, 10/12
 - **[[gitroots|gitroots]]** · 1 article · vu le 22/11 · meilleure note 4/10
   - Dernier : [gitroots](https://www.producthunt.com/products/gitroots) — Product Hunt, 22/11
 - **[[Glifa|Glifa]]** · 1 article · vu le 06/12 · meilleure note 4/10
@@ -569,6 +573,8 @@ Du plus cité au moins cité.
   - Dernier : [Guide du praticien des 6 motifs Agentic GraphRAG](https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/) — Towards Data Science, 16/11
 - **[[GTM.AI API|GTM.AI API]]** · 1 article · vu le 21/11 · meilleure note 4/10
   - Dernier : [Qualified améliore son intégration ZoomInfo via l’API GTM.AI, apportant des données d’entreprise et de contacts vérifiées à Piper](https://www.01net.it/qualified-upgrades-its-zoominfo-integration-to-the-gtm-ai-api-bringing-verified-company-and-contact-data-to-piper/) — 01net, 21/11
+- **[[H2O.ai|H2O.ai]]** · 1 article · vu le 10/12 · meilleure note 6/10
+  - Dernier : [Le projet open source d’H2O.ai dépasse les 60 millions de téléchargements avec H2O‑3, H2O Wave et ses modèles ouverts](https://www.01net.it/h2o-ai-open-source-passes-60-million-downloads-across-h2o-3-h2o-wave-and-its-open-models/) — 01net, 10/12
 - **[[Haiku 5.5|Haiku 5.5]]** · 1 article · vu le 08/12 · meilleure note 6/10
   - Dernier : Claude Code 2.1.339 ajoute Haiku 5.5 sur Bedrock, Vertex et Foundry — Meteora Web, 08/12
 - **[[Hammerspace|Hammerspace]]** · 1 article · vu le 01/12 · meilleure note 7/10
@@ -601,8 +607,6 @@ Du plus cité au moins cité.
   - Dernier : [Résumé : les commerçants d’Adyen peuvent désormais proposer Klarna à la caisse avec un agent IA](https://www.01net.it/riassunto-i-commercianti-di-adyen-ora-possono-offrire-klarna-alla-cassa-con-agente-ai/) — 01net, 23/11
 - **[[KubeMQ|KubeMQ]]** · 1 article · vu le 09/12 · meilleure note 4/10
   - Dernier : [Newsletter HackerNoon : migration d’Apache Kafka vers KubeMQ avec l’aide de l’IA (08/12/2026)](https://hackernoon.com/12-8-2026-newsletter?source=rss) — HackerNoon, 09/12
-- **[[LangGraph|LangGraph]]** · 1 article · vu le 17/11 · meilleure note 7/10
-  - Dernier : [L’agent juridique d’Uber réduit de 20 % le temps d’examen des contrats grâce aux règles et au RAG](https://www.infoq.com/news/2026/11/uber-legal-redlining-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 17/11
 - **[[LiquidCodec|LiquidCodec]]** · 1 article · vu le 13/11 · meilleure note 5/10
   - Dernier : [Liquid AI lance LiquidCodec, un codec audio en streaming de 74 M paramètres](https://www.marktechpost.com/2026/11/12/liquid-ai-liquidcodec-streaming-audio-codec/) — MarkTechPost, 13/11
 - **[[ListingGenie AI|ListingGenie AI]]** · 1 article · vu le 26/11 · meilleure note 5/10
@@ -621,10 +625,10 @@ Du plus cité au moins cité.
   - Dernier : Mastra – Framework d’agents IA TypeScript, orchestration de workflows et observabilité — Quasa.io, 21/11
 - **[[Memorilla|Memorilla]]** · 1 article · vu le 15/11 · meilleure note 7/10
   - Dernier : [Recherche de Stanford open‑source Memorilla, un module de mémoire latente pour les LLM gelés](https://www.marktechpost.com/2026/11/14/stanford-memorilla-memory-system-16-memory-tokens/) — MarkTechPost, 15/11
+- **[[MFlashKV|MFlashKV]]** · 1 article · vu le 10/12 · meilleure note 5/10
+  - Dernier : [MiniMax‑AI/MFlashKV : accès direct aux SSD NVMe pour les noyaux d’accélérateurs](https://news.lavx.hu/article/minimax-ai-mflashkv-direct-nvme-ssd-access-for-accelerator-kernels-2026-12-10) — news.lavx.hu, 10/12
 - **[[MIRACL Vision|MIRACL Vision]]** · 1 article · vu le 07/12 · meilleure note 5/10
   - Dernier : [Nemotron 3.5 contre Qwen : quel avantage NVIDIA met‑en avant dans la récupération visuelle de documents](https://www.neoteo.com/es/nemotron-35-frente-a-qwen-que-mide-la-ventaja-que-nvidia-comunica-en-recuperacion-visual-de-documentos) — NeoTeo, 07/12
-- **[[Molmo 3|Molmo 3]]** · 1 article · vu le 04/12 · meilleure note 6/10
-  - Dernier : [Molmo 3 : apporter la compréhension 3D et l’ancrage à un modèle vision‑langage open](https://huggingface.co/blog/allenai/molmo3) — Hugging Face, 04/12
 - **[[MolmoWeb 2|MolmoWeb 2]]** · 1 article · vu le 02/12 · meilleure note 5/10
   - Dernier : [Présentation de MolmoWeb 2 : faire progresser les agents visuels web ouverts grâce à l’apprentissage par renforcement](https://huggingface.co/blog/allenai/molmoweb2) — Hugging Face, 02/12
 - **[[n8n|n8n]]** · 1 article · vu le 19/11 · meilleure note 4/10
@@ -637,6 +641,8 @@ Du plus cité au moins cité.
   - Dernier : [NVIDIA AI publie Nemotron‑Labs‑Sigma, modèle de diffusion continue avec 14 checkpoints à 3 B/8 B](https://www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model/) — MarkTechPost, 21/11
 - **[[Neo4j|Neo4j]]** · 1 article · vu le 09/12 · meilleure note 4/10
   - Dernier : [Neo4j met en avant l’élan de l’IA](https://www.01net.it/neo4j-showcases-ai-momentum/) — 01net, 09/12
+- **[[Neural Hive|Neural Hive]]** · 1 article · vu le 10/12 · meilleure note 5/10
+  - Dernier : [Neural Hive lance un programme partenaire pour transformer les maisons solaires en réseau d’inférence IA](https://www.01net.it/neural-hive-launches-partner-program-to-turn-solar-homes-into-an-ai-inference-network/) — 01net, 10/12
 - **[[NightFalcon|NightFalcon]]** · 1 article · vu le 04/12 · meilleure note 7/10
   - Dernier : [Intuit et OpenAI créent NightFalcon pour sécuriser les flux de travail complexes](https://openai.com/business/customer-stories/intuit) — OpenAI, 04/12
 - **[[Nimble|Nimble]]** · 1 article · vu le 14/11 · meilleure note 5/10
@@ -653,6 +659,8 @@ Du plus cité au moins cité.
   - Dernier : [Show HN : OpenComputer – une alternative open source à Devin](https://github.com/diggerhq/opencomputer) — Hacker News, 21/11
 - **[[OpenCrawl|OpenCrawl]]** · 1 article · vu le 29/11 · meilleure note 4/10
   - Dernier : [OpenCrawl](https://www.producthunt.com/products/opencrawl) — Product Hunt, 29/11
+- **[[OpenMed|OpenMed]]** · 1 article · vu le 10/12 · meilleure note 5/10
+  - Dernier : [Les 123 modèles NER médicaux d’OpenMed atteignent 12 M de téléchargements : classement de chaque détecteur d’entités cliniques](https://hackernoon.com/openmeds-123-medical-ner-models-pull-12m-downloads-every-clinical-entity-detector-ranked?source=rss) — HackerNoon, 10/12
 - **[[OpenSearch|OpenSearch]]** · 1 article · vu le 17/11 · meilleure note 7/10
   - Dernier : [L’agent juridique d’Uber réduit de 20 % le temps d’examen des contrats grâce aux règles et au RAG](https://www.infoq.com/news/2026/11/uber-legal-redlining-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) — InfoQ, 17/11
 - **[[Orca|Orca]]** · 1 article · vu le 29/11 · meilleure note 5/10

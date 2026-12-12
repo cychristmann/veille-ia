@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-15 : IA industrielle et technologique"
+community: "无界进化 (INFevo)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
+  - community/无界进化_INFevo
 ---
 
 # Veille Chine 2026-11-16 : Culture, consommation et divertissement
@@ -14,4 +14,4 @@ tags:
 - [[华为小艺AI]] - `references` [EXTRACTED]
 - [[无界进化 (INFevo)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
+#graphify/document #graphify/EXTRACTED #community/无界进化_INFevo

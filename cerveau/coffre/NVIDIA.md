@@ -43,6 +43,7 @@ tags:
 - [[Dossier Course à l'IA entre États‑Unis et Chine]] - `references` [EXTRACTED]
 - [[Dossier Scandale Nvidia]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `conceptually_related_to` [EXTRACTED]
+- [[Feuilleton  Escalade des cyberattaques assistées par IA et réponses gouvernementales]] - `references` [EXTRACTED]
 - [[Feuilleton Les États-Unis désignent Nvidia parmi les champions nationaux de l’IA]] - `references` [EXTRACTED]
 - [[Feuilleton Nvidia conserve la propriété des systèmes IA]] - `references` [EXTRACTED]
 - [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `references` [EXTRACTED]
@@ -93,6 +94,7 @@ tags:
 - [[Projet Kessel]] - `references` [EXTRACTED]
 - [[RTX Spark]] - `references` [EXTRACTED]
 - [[Restrictions américaines sur les puces IA]] - `references` [EXTRACTED]
+- [[Rivian]] - `references` [EXTRACTED]
 - [[Rubin]] - `references` [EXTRACTED]
 - [[SMIC]] - `conceptually_related_to` [INFERRED]
 - [[SpaceX]] - `conceptually_related_to` [INFERRED]
@@ -184,6 +186,7 @@ tags:
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
+- [[Vera Rubin AI systems]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 

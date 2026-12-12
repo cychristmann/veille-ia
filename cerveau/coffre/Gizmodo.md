@@ -1,16 +1,17 @@
 ---
-source_file: "dossiers/2026-12-03-2.md"
-type: "concept"
-community: "NVIDIA"
+source_file: "feuilletons/f-0035.md"
+type: "document"
+community: "Feuilleton : Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA
 ---
 
 # Gizmodo
 
 ## Connections
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `cites` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/document #graphify/EXTRACTED #community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA

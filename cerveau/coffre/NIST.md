@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "concept"
-community: "Trump Administration"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trump_Administration
+  - community/NSA
 ---
 
 # NIST
@@ -14,7 +14,8 @@ tags:
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `references` [EXTRACTED]
 - [[ML-KEM]] - `references` [INFERRED]
 - [[NSA (National Security Agency)]] - `references` [EXTRACTED]
+- [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trump_Administration
+#graphify/concept #graphify/EXTRACTED #community/NSA

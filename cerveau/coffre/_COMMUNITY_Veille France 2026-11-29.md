@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Veille France 2026-11-29
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Interim Measures for the Management of Generative AI Services]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - document - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Veille Chine 2026-11-28  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[中国新闻网]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[华尔街见闻]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[证券之星]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[闲鱼]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Neo4j]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-29]] - degree 5, connects to 1 community
+- [[IT之家]] - degree 4, connects to 2 communities
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - degree 5, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28"
+community: "Veille Outils & code 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28
+  - community/Veille_Outils__code_2026-12-01
 ---
 
 # Azure AI Gateway Reaches General Availability
@@ -14,4 +14,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-01

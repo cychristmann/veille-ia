@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
+source_file: "dossiers/2026-11-23-1.md"
 type: "concept"
-community: "Discovery Loop"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/DeepMind
 ---
 
 # Hugging Face
@@ -23,7 +23,7 @@ tags:
 - [[Nvidia envisage d'acheter Hugging Face]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenRouter]] - `conceptually_related_to` [EXTRACTED]
-- [[US Legislation on AI]] - `conceptually_related_to` [EXTRACTED]
+- [[US Legislation on AI]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

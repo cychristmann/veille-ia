@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Autres articles"
+community: "How to Test LLM State Tracking With a StateBench-Style Deployment Log"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Autres_articles
+  - community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log
 ---
 
 # Gusto
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/How_to_Test_LLM_State_Tracking_With_a_StateBench-Style_Deployment_Log

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[VERIMORPH]] - concept - veilles/veille-ia-sec-2026-12-11-t3.md
-- [[Veille Sécurité IA 2026-12-11 T3]] - document - veilles/veille-ia-sec-2026-12-11-t3.md
+- [[Cohere Transcript 2 Nano]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Earshot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

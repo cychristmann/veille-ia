@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t2.md"
 type: "document"
-community: "Bureau of Industry and Security (BIS)"
+community: "EnBW Energie Baden-Württemberg AG"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bureau_of_Industry_and_Security_BIS
+  - community/EnBW_Energie_Baden-Württemberg_AG
 ---
 
 # Veille Chine 2026-12-09 : Modèles et performances
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Modèles d'IA et Benchmarks]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bureau_of_Industry_and_Security_BIS
+#graphify/document #graphify/EXTRACTED #community/EnBW_Energie_Baden-Württemberg_AG

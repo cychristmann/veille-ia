@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS AI productivity tools]] - concept - veilles/veille-ia-dev-2026-12-01-t3.md
-- [[Veille Outils & code 2026-12-01  Infrastructure et plateformes cloud IA]] - document - veilles/veille-ia-dev-2026-12-01-t3.md
+- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 

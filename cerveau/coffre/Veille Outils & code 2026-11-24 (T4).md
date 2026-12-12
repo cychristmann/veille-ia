@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-12"
+community: "Veille France 2026-11-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12
+  - community/Veille_France_2026-11-13
 ---
 
 # Veille Outils & code 2026-11-24 (T4)
@@ -20,4 +20,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI and Cisco Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-13

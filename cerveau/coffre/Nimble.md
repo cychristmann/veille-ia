@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t6.md"
 type: "concept"
-community: "Technical Marking"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/NSA
 ---
 
 # Nimble
@@ -14,4 +14,4 @@ tags:
 - [[Gemma 4]] - `shares_data_with` [EXTRACTED]
 - [[Ollama]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/NSA

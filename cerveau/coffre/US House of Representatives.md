@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+  - community/Jensen_Huang
 ---
 
 # US House of Representatives
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Jensen Huang]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

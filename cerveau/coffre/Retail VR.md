@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t5.md"
 type: "concept"
-community: "Corée du Sud : démission du ministre de l'Education après un scandale de triche à l'IA"
+community: "Agent Investigations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA
+  - community/Agent_Investigations
 ---
 
 # Retail VR
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-13  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations

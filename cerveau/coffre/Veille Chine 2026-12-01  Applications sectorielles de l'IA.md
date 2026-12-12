@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-01-t4.md"
 type: "document"
-community: "ONU"
+community: "AMD"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ONU
+  - community/AMD
 ---
 
 # Veille Chine 2026-12-01 : Applications sectorielles de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ONU
+#graphify/document #graphify/EXTRACTED #community/AMD

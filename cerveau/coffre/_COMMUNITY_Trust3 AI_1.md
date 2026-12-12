@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[每日经济新闻]] - concept - feuilletons/f-0051.md
+- [[Veille Chine 2026-11-12]] - document - veilles/veille-ia-cn-2026-11-12-t8.md
 
 ## Live Query (requires Dataview plugin)
 

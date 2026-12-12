@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-11-t1.md"
 type: "document"
-community: "Libertify"
+community: "Storm-3358"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Storm-3358
 ---
 
 # Veille Sécurité IA 2026-12-11 T1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Libertify
+#graphify/document #graphify/EXTRACTED #community/Storm-3358

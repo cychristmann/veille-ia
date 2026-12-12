@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Veille États-Unis 2026-12-01 : Sécurité et confiance IA
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[ANSSI]] - concept - dossiers/2026-11-14-1.md
-- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Inria]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[lemagit.fr]] - concept - dossiers/2026-11-14-1.md
+- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[FreeDroid]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[GPT-6.3 Astra]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[Gemini 4 Argon]] - concept - feuilletons/f-0010.md
+- [[HKUDSGame-Anything]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
+- [[Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Qwen-SVG]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
+- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Veille Outils & code 2026-12-12]] - document - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[aiXcoder Open-Sources aiXdecision-4B]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Sécurité et chiffrement]]
+- 2 edges to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community
-- [[ANSSI]] - degree 3, connects to 1 community
+- [[GPT-6.3 Astra]] - degree 4, connects to 2 communities
+- [[Gemini 4 Argon]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community
+- [[Molmo 3]] - degree 4, connects to 1 community

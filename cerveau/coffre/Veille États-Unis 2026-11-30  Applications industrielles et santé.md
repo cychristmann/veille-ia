@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
 ---
 
 # Veille États-Unis 2026-11-30 : Applications industrielles et santé
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé

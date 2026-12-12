@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-19 : Infrastructure et optimisation IA"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-19__Infrastructure_et_optimisation_IA
+  - community/Claude
 ---
 
 # ICAID
@@ -25,4 +25,4 @@ tags:
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 - [[boursorama.com]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-19__Infrastructure_et_optimisation_IA
+#graphify/concept #graphify/EXTRACTED #community/Claude

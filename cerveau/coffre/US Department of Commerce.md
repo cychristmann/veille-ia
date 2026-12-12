@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
 type: "code"
-community: "Discovery Loop"
+community: "NVIDIA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/NVIDIA
 ---
 
 # US Department of Commerce
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/code #graphify/EXTRACTED #community/NVIDIA

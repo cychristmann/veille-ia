@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-28 : Infrastructure et calcul"
+community: "Top AI Tools to Learn in 2027, Ranked by Return on Your Time"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+  - community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
 ---
 
 # Sysdig
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+#graphify/concept #graphify/EXTRACTED #community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Veille_France_2026-11-12
 ---
 
 # Google AI Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini Decisions]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12

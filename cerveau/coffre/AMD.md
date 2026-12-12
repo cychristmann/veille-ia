@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t1.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Applications grand public"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Applications_grand_public
+  - community/AMD
 ---
 
 # AMD
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - `references` [EXTRACTED]
 - [[David Tepper]] - `references` [EXTRACTED]
+- [[Feuilleton 0038]] - `references` [EXTRACTED]
 - [[Li Feifei]] - `references` [EXTRACTED]
 - [[Neysa Networks]] - `references` [EXTRACTED]
 - [[Unsloth]] - `conceptually_related_to` [INFERRED]
@@ -21,5 +22,6 @@ tags:
 - [[Veille Chine 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-12 T2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Applications_grand_public
+#graphify/concept #graphify/EXTRACTED #community/AMD

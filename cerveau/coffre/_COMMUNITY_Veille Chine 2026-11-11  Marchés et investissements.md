@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Veille Chine 2026-11-11 : Marchés et investissements
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Elior]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Libertify]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Motherbrain]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Nicalis]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[The Binding of Isaac]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Ubisoft]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Vallourec]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Worldline]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +24,14 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-11__Marchés_et_investissements
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+
+## Top bridge nodes
+- [[Ubisoft]] - degree 5, connects to 2 communities
+- [[Libertify]] - degree 5, connects to 1 community
+- [[The Binding of Isaac]] - degree 2, connects to 1 community

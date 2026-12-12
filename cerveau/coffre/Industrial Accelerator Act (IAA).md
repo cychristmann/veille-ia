@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
 ---
 
 # Industrial Accelerator Act (IAA)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t7.md"
 type: "document"
-community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Veille États-Unis 2026-11-14 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "concept"
-community: "Exploitation Agent"
+community: "DERM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exploitation_Agent
+  - community/DERM
 ---
 
 # AI Cheating Scandal
 
-#graphify/concept #graphify/EXTRACTED #community/Exploitation_Agent
+#graphify/concept #graphify/EXTRACTED #community/DERM

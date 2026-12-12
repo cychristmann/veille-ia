@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agent Investigations]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[groundcover]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[LLM 0.37.3]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[SQLite]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

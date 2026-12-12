@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Impact sociétal et économique"
+community: "Han Won-seok"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+  - community/Han_Won-seok
 ---
 
 # Han Won-seok
@@ -15,4 +15,4 @@ tags:
 - [[Suneung Exam]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+#graphify/concept #graphify/EXTRACTED #community/Han_Won-seok

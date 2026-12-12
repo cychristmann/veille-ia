@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0059.md"
 type: "document"
-community: "Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA
+  - community/Amazon
 ---
 
 # Barron's
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Amazon lève 13 milliards]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-29__Applications_sectorielles_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Amazon

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t3.md"
 type: "document"
-community: "Technical Marking"
+community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
 ---
 
 # Veille France 2026-12-11 : Agents IA et applications grand public
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Duet]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Marking
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA

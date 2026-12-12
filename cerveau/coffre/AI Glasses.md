@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t3.md"
 type: "concept"
-community: "ONU"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ONU
+  - community/AMD
 ---
 
 # AI Glasses
@@ -15,4 +15,4 @@ tags:
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-10]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ONU
+#graphify/concept #graphify/EXTRACTED #community/AMD

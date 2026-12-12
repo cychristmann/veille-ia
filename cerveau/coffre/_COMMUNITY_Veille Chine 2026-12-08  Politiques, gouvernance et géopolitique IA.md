@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-12-08  Politiques, gouvernance et géopolitique IA]] - document - veilles/veille-ia-cn-2026-12-08-t4.md
-- [[中方是否同意协同放缓AI发展步伐？外交部回应]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
-- [[英国央行发布人工智能联盟报告]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
+- [[ERIS2]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
+- [[Novo Nordisk Autonomous AI Lab]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
+- [[Veille États-Unis 2026-12-03  Applications sectorielles et santé]] - document - veilles/veille-ia-us-2026-12-03-t4.md
 
 ## Live Query (requires Dataview plugin)
 

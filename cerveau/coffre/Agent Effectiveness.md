@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Agent Effectiveness"
+community: "institut national de recherche numérique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Effectiveness
+  - community/institut_national_de_recherche_numérique
 ---
 
 # Agent Effectiveness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Effectiveness
+#graphify/concept #graphify/EXTRACTED #community/institut_national_de_recherche_numérique

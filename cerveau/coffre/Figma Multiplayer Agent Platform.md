@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t4.md"
 type: "concept"
-community: "UK Regulators"
+community: "Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_Regulators
+  - community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
 ---
 
 # Figma Multiplayer Agent Platform
 
-#graphify/concept #graphify/EXTRACTED #community/UK_Regulators
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques

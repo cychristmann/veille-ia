@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "document"
-community: "Jensen Huang"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Federal_Reserve
 ---
 
 # Feuilleton: L'IA en tête des risques pour la stabilité financière
@@ -14,4 +14,4 @@ tags:
 - [[Federal Reserve]] - `references` [EXTRACTED]
 - [[Risques financiers liés à l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

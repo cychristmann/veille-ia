@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t1.md"
 type: "document"
-community: "Verda"
+community: "Veille États-Unis 2026-11-11 : Éducation et formation à l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Verda
+  - community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
 ---
 
 # Veille Chine 2026-11-22 : Normes et architectures IA
 
-#graphify/document #graphify/EXTRACTED #community/Verda
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA

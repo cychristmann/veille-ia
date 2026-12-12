@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
-- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
-- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
-- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
+- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 1 community
-- [[llm-gemini]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 1 community
+- [[Central Economic Work Conference]] - degree 3, connects to 1 community

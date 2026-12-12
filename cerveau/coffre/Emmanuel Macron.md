@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "T-Head"
+community: "Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
 ---
 
 # Emmanuel Macron
@@ -28,4 +28,4 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[École de guerre]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/T-Head
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA

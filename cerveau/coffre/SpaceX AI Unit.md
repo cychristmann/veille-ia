@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0068.md"
 type: "concept"
-community: "Lenovo"
+community: "Veille France 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Veille_France_2026-11-16
 ---
 
 # SpaceX AI Unit
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[The New York Times]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16

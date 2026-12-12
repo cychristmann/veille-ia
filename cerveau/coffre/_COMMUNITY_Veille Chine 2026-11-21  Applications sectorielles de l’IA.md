@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Jen Easterly]] - concept - feuilletons/f-0077.md
+- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community
+- [[Jen Easterly]] - degree 3, connects to 1 community

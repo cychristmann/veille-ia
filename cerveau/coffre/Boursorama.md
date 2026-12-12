@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t4.md"
 type: "concept"
-community: "AI Act"
+community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
 ---
 
 # Boursorama
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "altspark Inc."
+community: "Charta Health"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/altspark_Inc
+  - community/Charta_Health
 ---
 
 # Hermes Agent
 
-#graphify/concept #graphify/EXTRACTED #community/altspark_Inc
+#graphify/concept #graphify/EXTRACTED #community/Charta_Health

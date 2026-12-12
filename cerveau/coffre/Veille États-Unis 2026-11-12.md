@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t7.md"
 type: "document"
-community: "MiniMax"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # Veille États-Unis 2026-11-12
@@ -27,4 +27,4 @@ tags:
 - [[PODCAST Anthropic heads for the ultimate AI benchmark]] - `cites` [EXTRACTED]
 - [[US and China are failing the same AI race, only differently]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MiniMax
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

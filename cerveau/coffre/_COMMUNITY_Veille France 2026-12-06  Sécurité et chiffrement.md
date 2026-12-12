@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Veille France 2026-12-06 : Sécurité et chiffrement
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[António Guterres]] - concept - feuilletons/f-0043.md
-- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
-- [[ONU]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
+- [[AI-assisted Cybersecurity Threats]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Bill Gates]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[Cyberattaques assistées par IA]] - concept - feuilletons/f-0030.md
+- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - document - feuilletons/f-0030.md
+- [[MI6]] - concept - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[Relevé AWS du 3 décembre 2026]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[US Department of Labor]] - concept - feuilletons/f-0030.md
+- [[US Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-06-t2.md
+- [[Veille États-Unis 2026-12-10]] - document - veilles/veille-ia-us-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08  Politiques, gouvernance et géopolitique IA_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Anthropic IPO]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
+- 1 edge to [[_COMMUNITY_SAP]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
-- [[António Guterres]] - degree 4, connects to 1 community
-- [[ONU]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
+- [[Cyberattaques assistées par IA]] - degree 5, connects to 3 communities
+- [[Bill Gates]] - degree 5, connects to 2 communities
+- [[US Department of Labor]] - degree 3, connects to 1 community

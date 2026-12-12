@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
+source_file: "veilles/veille-ia-dev-2026-12-12-t2.md"
 type: "concept"
-community: "Technical Marking"
+community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
 ---
 
 # Claude Duet
@@ -16,4 +16,4 @@ tags:
 - [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA

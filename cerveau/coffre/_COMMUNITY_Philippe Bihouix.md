@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Agent Investigations]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[groundcover]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

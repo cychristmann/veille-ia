@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t2.md"
 type: "concept"
-community: "Libertify"
+community: "Storm-3358"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Storm-3358
 ---
 
 # Microsoft 365 Copilot
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Libertify
+#graphify/concept #graphify/EXTRACTED #community/Storm-3358

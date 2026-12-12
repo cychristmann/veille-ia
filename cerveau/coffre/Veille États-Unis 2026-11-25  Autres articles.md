@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Veille_Chine_2026-12-01
 ---
 
 # Veille États-Unis 2026-11-25 : Autres articles
@@ -24,4 +24,4 @@ tags:
 - [[The downside of AI for investment analysis]] - `cites` [EXTRACTED]
 - [[Will We Learn to Trust AI Agents]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

@@ -29,8 +29,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
+- [[Lovable]] - degree 4, connects to 1 community
 - [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 1 community

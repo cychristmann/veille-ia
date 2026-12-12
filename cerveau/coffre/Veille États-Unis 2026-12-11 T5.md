@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-21 : Applications sectorielles de l’IA"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # Veille États-Unis 2026-12-11 T5
@@ -17,4 +17,4 @@ tags:
 - [[Ivy AI]] - `references` [EXTRACTED]
 - [[Nigeria AI Border System]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

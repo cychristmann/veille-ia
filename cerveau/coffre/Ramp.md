@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Recherche et santé"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Recherche_et_santé
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Ramp
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Recherche_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

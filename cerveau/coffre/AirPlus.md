@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Arm"
+community: "AirPlus"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arm
+  - community/AirPlus
 ---
 
 # AirPlus
 
-#graphify/concept #graphify/EXTRACTED #community/Arm
+#graphify/concept #graphify/EXTRACTED #community/AirPlus

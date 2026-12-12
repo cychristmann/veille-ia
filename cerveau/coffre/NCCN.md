@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "NCCN"
+community: "Lumbra"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NCCN
+  - community/Lumbra
 ---
 
 # NCCN
 
-#graphify/code #graphify/EXTRACTED #community/NCCN
+#graphify/code #graphify/EXTRACTED #community/Lumbra

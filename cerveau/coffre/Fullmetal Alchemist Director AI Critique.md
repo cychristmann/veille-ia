@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t5.md"
 type: "concept"
-community: "Microduck Obstacle Avoidance"
+community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
 ---
 
 # Fullmetal Alchemist Director AI Critique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-22  Controverses et réactions publiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités

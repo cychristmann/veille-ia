@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "document"
-community: "Investing.com"
+community: "Lumbra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Investingcom
+  - community/Lumbra
 ---
 
 # Feuilleton: Jensen Huang et Nvidia
 
-#graphify/document #graphify/EXTRACTED #community/Investingcom
+#graphify/document #graphify/EXTRACTED #community/Lumbra

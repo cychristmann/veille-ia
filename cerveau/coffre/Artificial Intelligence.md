@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t2.md"
 type: "concept"
-community: "NSA"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Artificial Intelligence
@@ -14,4 +14,4 @@ tags:
 - [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
 - [[DoorDash]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

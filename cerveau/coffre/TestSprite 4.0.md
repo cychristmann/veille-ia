@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t1.md"
 type: "concept"
-community: "Claude Code"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_Chine_2026-12-02
 ---
 
 # TestSprite 4.0
@@ -15,4 +15,4 @@ tags:
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

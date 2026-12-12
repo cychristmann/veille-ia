@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-20"
+community: "Veille France 2026-11-24 : Marché et investissements IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-20
+  - community/Veille_France_2026-11-24__Marché_et_investissements_IA
 ---
 
 # Maia 300
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Azure]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24__Marché_et_investissements_IA

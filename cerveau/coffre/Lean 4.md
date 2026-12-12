@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Hypothèse de Riemann"
+community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 ---
 
 # Lean 4
@@ -20,4 +20,4 @@ tags:
 - [[Mathlib]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "concept"
-community: "Trump Administration"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trump_Administration
+  - community/NSA
 ---
 
 # ML-KEM
@@ -14,4 +14,4 @@ tags:
 - [[NIST]] - `references` [INFERRED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trump_Administration
+#graphify/concept #graphify/EXTRACTED #community/NSA

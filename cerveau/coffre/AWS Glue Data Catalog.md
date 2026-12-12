@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t4.md"
 type: "concept"
-community: "Technical Marking"
+community: "Veille Outils & code 2026-12-10 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_Outils__code_2026-12-10_T4
 ---
 
 # AWS Glue Data Catalog
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon SageMaker AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10_T4

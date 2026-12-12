@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-21 : Plateformes et intégrations IA"
+community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA
+  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
 ---
 
 # Hai
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé

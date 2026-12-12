@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t5.md"
 type: "concept"
-community: "Orange"
+community: "AWS Greenlight"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Orange
+  - community/AWS_Greenlight
 ---
 
 # GLM-5.4
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-24 (t5)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Orange
+#graphify/concept #graphify/EXTRACTED #community/AWS_Greenlight

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "code"
-community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
+community: "Veille Outils & code 2026-12-03 T7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+  - community/Veille_Outils__code_2026-12-03_T7
 ---
 
 # US Congress
@@ -19,4 +19,4 @@ tags:
 - [[Terence Tao]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-10  Chips & Infrastructure]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03_T7

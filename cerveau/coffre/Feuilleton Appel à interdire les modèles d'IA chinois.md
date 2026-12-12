@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0037.md"
 type: "document"
-community: "Claude"
+community: "AI Market Volatility"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/AI_Market_Volatility
 ---
 
 # Feuilleton: Appel à interdire les modèles d'IA chinois
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anadolu Ajansı]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/AI_Market_Volatility

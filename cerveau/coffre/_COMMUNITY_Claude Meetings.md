@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Claude Meetings
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
+- [[Ascend (昇腾)]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[GLM]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Kimi]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Telecom Star]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[iFlytek Spark]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,21 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B_1]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 9 communities
-- [[VS Code]] - degree 3, connects to 2 communities
-- [[Duco]] - degree 2, connects to 1 community
-- [[Tokendoctor]] - degree 2, connects to 1 community
+- [[MiniMax]] - degree 12, connects to 7 communities
+- [[Ascend (昇腾)]] - degree 7, connects to 2 communities
+- [[Kimi]] - degree 2, connects to 1 community

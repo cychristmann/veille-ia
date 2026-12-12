@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
 type: "concept"
-community: "MCP"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MCP
+  - community/Amazon
 ---
 
 # Decart
@@ -18,4 +18,4 @@ tags:
 - [[Trainium3]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MCP
+#graphify/concept #graphify/EXTRACTED #community/Amazon

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "Veille IA US 2026-12-03 T2"
+community: "Hugging Face Transformers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T2
+  - community/Hugging_Face_Transformers
 ---
 
 # Ripik.ai
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t1.md"
 type: "document"
-community: "Trump Administration"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trump_Administration
+  - community/NSA
 ---
 
 # Veille États-Unis 2026-12-09
@@ -20,4 +20,4 @@ tags:
 - [[NIST]] - `references` [EXTRACTED]
 - [[United Nations]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Trump_Administration
+#graphify/document #graphify/EXTRACTED #community/NSA

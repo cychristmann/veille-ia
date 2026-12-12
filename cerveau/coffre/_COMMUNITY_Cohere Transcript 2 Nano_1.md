@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Cohere Transcript 2 Nano]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Earshot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Rhea1 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[SiPearl]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

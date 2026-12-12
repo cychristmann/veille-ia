@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-06 : Impact sociétal et emploi"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+  - community/Elon_Musk
 ---
 
 # Veille États-Unis 2026-12-10 : Infrastructures et Énergie
@@ -14,4 +14,4 @@ tags:
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[Nscale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

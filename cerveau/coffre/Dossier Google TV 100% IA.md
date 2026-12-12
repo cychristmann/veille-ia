@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-2.md"
 type: "document"
-community: "Dossier: Google TV 100% IA"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/SAP
 ---
 
 # Dossier: Google TV 100% IA
@@ -15,4 +15,4 @@ tags:
 - [[Proposition de loi Darcos]] - `references` [EXTRACTED]
 - [[Wavestone]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/document #graphify/EXTRACTED #community/SAP

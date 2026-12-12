@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - document - feuilletons/f-0064.md
-- [[US Legislation on AI Insurance Refusals]] - concept - feuilletons/f-0064.md
+- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
 
 ## Live Query (requires Dataview plugin)
 

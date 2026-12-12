@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/AI_Governance
 ---
 
 # AI Governance
@@ -21,4 +21,4 @@ tags:
 - [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

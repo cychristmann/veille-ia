@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t5.md"
 type: "concept"
-community: "Sam Altman"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Claude
 ---
 
 # Sam Altman
 
 ## Connections
-- [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
+- [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/Claude

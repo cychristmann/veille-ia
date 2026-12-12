@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t5.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "Veille Outils & code 2026-12-05 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/Veille_Outils__code_2026-12-05__Autres_articles
 ---
 
 # Tongji University (同济大学)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05__Autres_articles

@@ -16,6 +16,7 @@ tags:
 - [[Cypress]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
+- [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[GitHub Enterprise Server]] - `conceptually_related_to` [EXTRACTED]
@@ -43,5 +44,6 @@ tags:
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-10 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

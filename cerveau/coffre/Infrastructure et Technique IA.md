@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t2.md"
 type: "concept"
-community: "Dossier: Course à l'IA entre États‑Unis et Chine"
+community: "Lenovo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine
+  - community/Lenovo
 ---
 
 # Infrastructure et Technique IA
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine
+#graphify/concept #graphify/EXTRACTED #community/Lenovo

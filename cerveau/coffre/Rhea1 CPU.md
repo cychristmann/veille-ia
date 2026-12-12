@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "Rhea1 CPU"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Rhea1_CPU
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # Rhea1 CPU
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SiPearl]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Rhea1_CPU
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

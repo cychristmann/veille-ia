@@ -1,21 +1,21 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Anthropic
 
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
+- [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Cyberattack]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
 - [[AI Market Volatility]] - `conceptually_related_to` [INFERRED]
-- [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic Claude Controversy]] - `references` [EXTRACTED]
 - [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - `references` [EXTRACTED]
 - [[Anthropic IPO]] - `conceptually_related_to` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[Claude Whiteboards]] - `references` [EXTRACTED]
 - [[Commission européenne]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptographic Vulnerabilities]] - `conceptually_related_to` [EXTRACTED]
-- [[Cryptographie post-quantique]] - `conceptually_related_to` [EXTRACTED]
+- [[Cryptographie post-quantique]] - `conceptually_related_to` [INFERRED]
 - [[Cryptography]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptography Security]] - `references` [EXTRACTED]
 - [[Dario Amodei]] - `conceptually_related_to` [EXTRACTED]
@@ -56,10 +56,9 @@ tags:
 - [[Fable 5.2 & Mythos 5.2]] - `references` [EXTRACTED]
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
 - [[Feuilleton  Protestations et tensions autour d'Anthropic après son IPO]] - `references` [EXTRACTED]
-- [[Feuilleton  Renforcement de la sécurité IA après faiblesses cryptographiques]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust, réduit de 70 % la consommation CPU]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic supprime Claude Dispatch]] - `references` [EXTRACTED]
-- [[Feuilleton Débat international et alertes sur le contrôle et les risques de perte de contrôle de l’IA]] - `references` [EXTRACTED]
+- [[Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute après la chute des sociétés liées à l'IA]] - `references` [EXTRACTED]
 - [[Goldman Sachs]] - `conceptually_related_to` [INFERRED]
@@ -85,7 +84,7 @@ tags:
 - [[Nscale]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]
-- [[P-256]] - `references` [INFERRED]
+- [[P-256]] - `references` [EXTRACTED]
 - [[Pause opérationnelle (Claude)]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
@@ -152,6 +151,7 @@ tags:
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-12  Sécurité & Cybermenaces]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
@@ -183,4 +183,4 @@ tags:
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t2.md"
 type: "code"
-community: "ASML"
+community: "AMD"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ASML
+  - community/AMD
 ---
 
 # Foxconn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16 (Industrie)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ASML
+#graphify/code #graphify/EXTRACTED #community/AMD

@@ -11,7 +11,7 @@ tags:
 # SAP
 
 ## Connections
-- [[Feuilleton SAP prévoit de supprimer au moins 10 000 postes dans son virage IA]] - `references` [EXTRACTED]
+- [[Feuilleton 0050]] - `references` [EXTRACTED]
 - [[Next]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]

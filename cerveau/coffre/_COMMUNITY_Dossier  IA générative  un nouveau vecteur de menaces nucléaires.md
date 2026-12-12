@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Dossier : IA générative : un nouveau vecteur de menaces nucléaires
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[DOJ]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
-- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Getty Images]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
-- [[Gov. Abigail Spanberger]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
-- [[Stability AI]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
-- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - document - veilles/veille-ia-us-2026-12-10-t3.md
-- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
+- [[AI Xiangban]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Changcheng Life]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[CrowdStrike AI Attack Report]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Hong Kong AI Hub Strategy]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Japan AI Adoption Targets]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[NATO Encryption Risk]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[OPC Entrepreneurship Model]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[US vs China AI Ecosystem Comparison]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Veille Chine 2026-12-08]] - document - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Zhike]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_2]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - degree 4, connects to 1 community
-- [[DOJ]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-08]] - degree 10, connects to 2 communities

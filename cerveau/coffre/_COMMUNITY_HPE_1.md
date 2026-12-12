@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hugging Face Transformers]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Veille Chine 2026-12-12  Gouvernance, éthique et régulation de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-07-t2.md"
 type: "concept"
 community: "MCP"
 tags:
@@ -18,6 +18,7 @@ tags:
 - [[Code Mode]] - `references` [INFERRED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Datasette]] - `implements` [EXTRACTED]
+- [[Harness]] - `references` [EXTRACTED]
 - [[MoEngage Merlin AI]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T5)]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-19 : Infrastructure et optimisation IA"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-11-19__Infrastructure_et_optimisation_IA
+  - community/Claude
 ---
 
 # CERT-FR
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ICAID]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-19__Infrastructure_et_optimisation_IA
+#graphify/concept #graphify/INFERRED #community/Claude

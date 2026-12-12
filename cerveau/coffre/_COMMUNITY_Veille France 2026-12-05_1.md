@@ -1,23 +1,29 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # Veille France 2026-12-05
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Bioengineer.org]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Help Net Security]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Jalopnik]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Korea Biomedical Review]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Oncodaily]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[South China Morning Post]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Guardian (IA)]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Japan Times]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Veille États-Unis 2026-11-08  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-17-t4.md
+- [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[Claude Apps]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Claude Ship]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[GPTZero]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[GitHub]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[PR Steward]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[RTX 3050]] - concept - veilles/veille-ia-cn-2026-12-03-t1.md
+- [[San José State University]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[SkatterBencher]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Veille France 2026-12-05]] - document - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[daa International]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +33,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
+- 5 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Neo4j]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17_1]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - degree 7, connects to 1 community
-- [[Veille États-Unis 2026-11-08  Applications sectorielles]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-05]] - degree 19, connects to 8 communities
+- [[Claude Ship]] - degree 12, connects to 5 communities
+- [[GitHub]] - degree 4, connects to 2 communities
+- [[SkatterBencher]] - degree 4, connects to 2 communities
+- [[daa International]] - degree 3, connects to 1 community

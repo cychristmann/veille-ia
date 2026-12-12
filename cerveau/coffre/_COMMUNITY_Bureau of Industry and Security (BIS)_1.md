@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CVE-2025-3248]] - concept - dossiers/2026-11-21-1.md
-- [[JadePuffer]] - concept - dossiers/2026-11-21-1.md
+- [[Bristol Myers Squibb (BMS)]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Medra]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 

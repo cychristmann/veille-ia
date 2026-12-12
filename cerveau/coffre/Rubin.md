@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0076.md"
-type: "code"
-community: "Discovery Loop"
+source_file: "dossiers/2026-11-20-2.md"
+type: "concept"
+community: "NVIDIA"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/NVIDIA
 ---
 
 # Rubin
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17 (T3)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

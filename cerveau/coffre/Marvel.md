@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Veille France 2026-11-28 : Autres articles"
+community: "Kong"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Autres_articles
+  - community/Kong
 ---
 
 # Marvel
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Kong

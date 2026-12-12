@@ -11,6 +11,7 @@ tags:
 # xAI
 
 ## Connections
+- [[247 Wall St.]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `conceptually_related_to` [INFERRED]
 - [[Epochal]] - `references` [EXTRACTED]
 - [[Grok]] - `conceptually_related_to` [INFERRED]

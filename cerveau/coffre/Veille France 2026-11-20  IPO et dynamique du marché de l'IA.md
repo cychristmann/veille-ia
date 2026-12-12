@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
 type: "document"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/SpaceX
 ---
 
 # Veille France 2026-11-20 : IPO et dynamique du marché de l'IA
@@ -23,4 +23,4 @@ tags:
 - [[Les Echos]] - `cites` [EXTRACTED]
 - [[Zonebourse]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/document #graphify/EXTRACTED #community/SpaceX

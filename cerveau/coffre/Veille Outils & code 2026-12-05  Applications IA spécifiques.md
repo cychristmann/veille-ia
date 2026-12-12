@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-18 : Recherche et modèles"
+community: "CVE-2025-3248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Recherche_et_modèles
+  - community/CVE-2025-3248
 ---
 
 # Veille Outils & code 2026-12-05 : Applications IA spécifiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AWS credsd daemon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Recherche_et_modèles
+#graphify/document #graphify/EXTRACTED #community/CVE-2025-3248

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-11-t5.md"
+source_file: "dossiers/2026-12-11-1.md"
 type: "concept"
-community: "Aolian (Shanghai) Supply Chain Management"
+community: "OpenRouter"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aolian_Shanghai_Supply_Chain_Management
+  - community/OpenRouter
 ---
 
 # Aolian (Shanghai) Supply Chain Management
@@ -18,4 +18,4 @@ tags:
 - [[Stephen Anthony Bonovich]] - `references` [EXTRACTED]
 - [[io Products]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management
+#graphify/concept #graphify/EXTRACTED #community/OpenRouter

@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-11 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-12 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -20,14 +20,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-11 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-12 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-11 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-12 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -604,6 +604,24 @@
    "motif": "seulement 20 articles sur 50 (en panne : Google Actualités)",
    "raison": "Relancer la veille Chine pour atteindre les 50 articles manquants.",
    "resultat": "22 articles après relance (encore en panne : Google Actualités)"
+  },
+  {
+   "date": "2026-12-12",
+   "action": "garder_reglage",
+   "section": "dev",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score 80.5/100 sur 5 nuits, contre 77.9 avant (+2.6 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "réglage gardé"
+  },
+  {
+   "date": "2026-12-12",
+   "action": "experimenter",
+   "section": "fr",
+   "source": "candidats soumis à l'IA (× 50) 1.8 → 2.1",
+   "motif": "score actuel 80.9/100",
+   "raison": "Augmenter les candidats soumis à l'IA (×50) à 2.1 pour la France devrait lever le taux de liens directs et améliorer le score global.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -683,19 +701,10 @@
   "fr": {
    "part_google": 1.0,
    "heures_min": 24,
-   "marge": 1.8
+   "marge": 2.1
   }
  },
  "experiences": {
-  "dev": {
-   "param": "marge",
-   "avant": 1.5,
-   "apres": 1.8,
-   "base": 77.9,
-   "seuil": 2.0,
-   "depuis": "2026-12-07",
-   "hypothese": "Expérimenter une hausse du facteur de candidats soumis à l'IA (×1.5 → ×1.8) dans Outils & code exploite le quota Groq disponible et devrait améliorer le score global, notamment les liens directs."
-  },
   "cn": {
    "param": "part_google",
    "avant": 1.0,
@@ -713,6 +722,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-11",
    "hypothese": "Réduire la part de Google Actualités à 0.8 améliore le taux de liens directs."
+  },
+  "fr": {
+   "param": "marge",
+   "avant": 1.8,
+   "apres": 2.1,
+   "base": 80.9,
+   "seuil": 2.0,
+   "depuis": "2026-12-12",
+   "hypothese": "Augmenter les candidats soumis à l'IA (×50) à 2.1 pour la France devrait lever le taux de liens directs et améliorer le score global."
   }
  },
  "experiences_passees": [
@@ -839,6 +857,19 @@
    "section": "fr",
    "fin": "2026-12-11",
    "score_apres": 81.5,
+   "verdict": "garde"
+  },
+  {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 77.9,
+   "seuil": 2.0,
+   "depuis": "2026-12-07",
+   "hypothese": "Expérimenter une hausse du facteur de candidats soumis à l'IA (×1.5 → ×1.8) dans Outils & code exploite le quota Groq disponible et devrait améliorer le score global, notamment les liens directs.",
+   "section": "dev",
+   "fin": "2026-12-12",
+   "score_apres": 80.5,
    "verdict": "garde"
   }
  ],

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-1.md"
 type: "concept"
-community: "Aolian (Shanghai) Supply Chain Management"
+community: "OpenRouter"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aolian_Shanghai_Supply_Chain_Management
+  - community/OpenRouter
 ---
 
 # Stephen Anthony Bonovich
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aolian (Shanghai) Supply Chain Management]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management
+#graphify/concept #graphify/EXTRACTED #community/OpenRouter

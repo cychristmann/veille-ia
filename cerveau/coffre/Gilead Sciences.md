@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "AI Literacy Framework (2026 Edition)"
+community: "Hetzner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Literacy_Framework_2026_Edition
+  - community/Hetzner
 ---
 
 # Gilead Sciences
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Genesis Molecular AI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Literacy_Framework_2026_Edition
+#graphify/code #graphify/EXTRACTED #community/Hetzner

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Congrès américain]] - concept - feuilletons/f-0079.md
+- [[Projet de loi KYC]] - concept - feuilletons/f-0079.md
 
 ## Live Query (requires Dataview plugin)
 

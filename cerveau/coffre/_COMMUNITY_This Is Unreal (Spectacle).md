@@ -1,16 +1,20 @@
 ---
 type: community
-members: 3
+members: 7
 ---
 
 # This Is Unreal (Spectacle)
 
-**Members:** 3 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Liz Santoro]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Pierre Godard]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[This Is Unreal (Spectacle)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude_2]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_CASRAI_1]]
 
 ## Top bridge nodes
-- [[This Is Unreal (Spectacle)]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 2 communities
+- [[Pony.ai]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 18
 ---
 
 # Veille Outils & code 2026-11-15
 
-**Members:** 13 nodes
+**Members:** 18 nodes
 
 ## Members
 - [[Claude Fable]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
@@ -13,14 +13,19 @@ members: 13
 - [[CoReMem]] - concept - veilles/veille-ia-dev-2026-11-15-t3.md
 - [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
 - [[DuckLake]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 - [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 - [[NVIDIA NeMo Switchyard]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 - [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
 - [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
 - [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
 - [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
 - [[datasette-vega]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,19 +35,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Copilot_1]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 4 edges to [[_COMMUNITY_Copilot]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_AWS Greenlight]]
+- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]]
 - 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 6 communities
 - [[Veille Outils & code 2026-11-14]] - degree 10, connects to 6 communities
+- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 6 communities
+- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 5 communities
 - [[NVIDIA NeMo Switchyard]] - degree 3, connects to 1 community

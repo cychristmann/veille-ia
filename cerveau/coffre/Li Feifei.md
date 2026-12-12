@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t5.md"
 type: "code"
-community: "Veille France 2026-11-22 : Applications grand public"
+community: "AMD"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Applications_grand_public
+  - community/AMD
 ---
 
 # Li Feifei
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AMD]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-22__Applications_grand_public
+#graphify/code #graphify/EXTRACTED #community/AMD

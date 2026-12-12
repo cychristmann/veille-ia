@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t5.md"
 type: "document"
-community: "Jensen Huang"
+community: "RTX Spark"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/RTX_Spark
 ---
 
 # Veille Chine 2026-12-06 : Applications sectorielles IA
@@ -14,4 +14,4 @@ tags:
 - [[Applications sectorielles de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Événements et compétitions IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/RTX_Spark

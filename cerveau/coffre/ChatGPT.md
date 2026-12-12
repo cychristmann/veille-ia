@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-28-t5.md"
-type: "concept"
-community: "ChatGPT"
+source_file: "feuilletons/f-0019.md"
+type: "code"
+community: "Veille France 2026-12-05"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_France_2026-12-05
 ---
 
 # ChatGPT
@@ -18,6 +18,7 @@ tags:
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[ChatGPT Wallet]] - `references` [EXTRACTED]
 - [[Dossier L’IA comme solution à la pénurie de compétences]] - `conceptually_related_to` [EXTRACTED]
+- [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 - [[Mastercard]] - `references` [EXTRACTED]
 - [[Minor Hotels]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
@@ -37,4 +38,4 @@ tags:
 - [[Veille États-Unis 2026-12-10  Santé et Médecine]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-05

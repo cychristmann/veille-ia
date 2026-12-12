@@ -9,7 +9,7 @@ members: 10
 
 ## Members
 - [[ALL Accor]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Adobe]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 - [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
 - [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
 - [[HubSpot]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
@@ -30,16 +30,16 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Meta]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_ONU]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Salesforce]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_AWS Greenlight]]
 
 ## Top bridge nodes
 - [[Muse]] - degree 15, connects to 8 communities

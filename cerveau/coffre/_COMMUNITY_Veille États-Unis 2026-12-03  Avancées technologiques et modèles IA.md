@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +22,9 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[InfoQ.cn]] - degree 2, connects to 1 community

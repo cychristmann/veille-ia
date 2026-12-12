@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t5.md"
 type: "document"
-community: "Dossier : Effondrement du boom IA et crise des data-centers"
+community: "Veille France 2026-11-24 : Marché et investissements IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+  - community/Veille_France_2026-11-24__Marché_et_investissements_IA
 ---
 
 # Veille Chine 2026-11-23 : Politiques, tendances et perspectives sectorielles IA
@@ -24,4 +24,4 @@ tags:
 - [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - `references` [EXTRACTED]
 - [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24__Marché_et_investissements_IA

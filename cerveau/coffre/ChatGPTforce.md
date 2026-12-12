@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t1.md"
 type: "concept"
-community: "Salesforce"
+community: "AWS Greenlight"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/AWS_Greenlight
 ---
 
 # ChatGPTforce
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-08  Agents IA & Applications]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-02]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Salesforce
+#graphify/concept #graphify/EXTRACTED #community/AWS_Greenlight
