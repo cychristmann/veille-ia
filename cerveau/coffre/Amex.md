@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "Veille France 2026-12-05"
+community: "ChatGPT"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/ChatGPT
 ---
 
 # Amex
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Veille Outils & code 2026-12-04 : Nouveaux modèles et fondations IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Veille_Outils__code_2026-12-04__Nouveaux_modèles_et_fondations_IA
 ---
 
 # Gemini 4 Argon
@@ -16,4 +16,4 @@ tags:
 - [[Molmo 3]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Nouveaux_modèles_et_fondations_IA

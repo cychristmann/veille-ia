@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "concept"
-community: "AWS"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/IBM
 ---
 
 # Bilibili AI Open Source Pioneer Program
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/IBM

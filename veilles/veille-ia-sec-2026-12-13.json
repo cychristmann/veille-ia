@@ -1,0 +1,348 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-13T14:23:35.407276+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Les récentes heures ont été marquées par une prise de conscience accrue des risques liés à l'intelligence artificielle dans la cybersécurité. De nombreuses entreprises, notamment à Hong Kong, ont lancé des programmes de scans de sécurité IA pour évaluer leurs vulnérabilités. Les chercheurs et dirigeants mettent en garde contre les menaces spécifiques aux agents IA, qui accélèrent les intrusions et posent des risques de swarm. Parallèlement, des attaques exploitant l'IA, comme celles basées sur le modèle ARTEX, continuent de cibler des infrastructures critiques. Enfin, les solutions de défense assistées par l'IA, notamment la chasse automatisée, gagnent en importance, tandis que les débats réglementaires s'intensifient autour de la protection des données personnelles face à ces nouvelles menaces.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les récentes heures ont été marquées par une prise de conscience accrue des risques liés à l'intelligence artificielle dans la cybersécurité. De nombreuses entreprises, notamment à Hong Kong, ont lancé des programmes de scans de sécurité IA pour évaluer leurs vulnérabilités. Les chercheurs et dirigeants mettent en garde contre les menaces spécifiques aux agents IA, qui accélèrent les intrusions et posent des risques de swarm. Parallèlement, des attaques exploitant l'IA, comme celles basées sur le modèle ARTEX, continuent de cibler des infrastructures critiques. Enfin, les solutions de défense assistées par l'IA, notamment la chasse automatisée, gagnent en importance, tandis que les débats réglementaires s'intensifient autour de la protection des données personnelles face à ces nouvelles menaces."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      1,
+      7,
+      "2026-12-13"
+    ],
+    "BleepingComputer": [
+      15,
+      2,
+      10,
+      "2026-12-12"
+    ],
+    "SecurityWeek": [
+      10,
+      2,
+      5,
+      "2026-12-12"
+    ],
+    "Dark Reading": [
+      50,
+      0,
+      3,
+      "2026-12-11"
+    ],
+    "The Register (sécurité)": [
+      50,
+      1,
+      5,
+      "2026-12-11"
+    ],
+    "Help Net Security": [
+      10,
+      1,
+      1,
+      "2026-12-13"
+    ],
+    "CSO Online": [
+      20,
+      0,
+      0,
+      "2026-12-11"
+    ],
+    "Schneier on Security": [
+      10,
+      0,
+      1,
+      "2026-12-11"
+    ],
+    "Embrace The Red": [
+      231,
+      0,
+      0,
+      "2026-10-13"
+    ],
+    "ZATAZ": [
+      10,
+      2,
+      6,
+      "2026-12-13"
+    ],
+    "UnderNews": [
+      20,
+      0,
+      1,
+      "2026-12-11"
+    ],
+    "Google Actualités": [
+      100,
+      16,
+      16,
+      "2026-12-13"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Scans et audits de sécurité IA",
+      "resume": "Des dizaines de sociétés, surtout à Hong Kong, commandent des analyses de sécurité basées sur l'IA pour identifier leurs faiblesses et établir des inventaires cryptographiques.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Demande importante d'analyses de sécurité IA, mais peu de détails techniques",
+          "couverture": 1,
+          "titre": "About 600 firms apply for AI security scans after spate of Hong Kong cyber incidents",
+          "source": "联合早报",
+          "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWVVN0JhWXgxNG55TnBYTUFpbWl1eE4wYmdaTkRRbV9ad2FjZUdvRXE3cUpLWG1RN3VDcWhGT3VQbnlEMXI5QUN3R1d0UFdiOGh2c05jR0tDOW9veDlvbkRwYmVuejMxVjdSbEZ0MWZYb09zSkh6N1lDeExoTjZpcVdWQmt1UnFfNlZrUS1iTWN5MGZ0LWNDSHlZTFJEYWo0UEVpWnkycE5Cc0lxVzluSjM4MmRmVEd6?oc=5",
+          "date": "2026-12-13T05:18:22+00:00",
+          "resume": "",
+          "titre_fr": "Environ 600 entreprises demandent des analyses de sécurité IA après une série d’incidents cyber à Hong Kong"
+        },
+        {
+          "note": 5,
+          "motif": "Même sujet que 4, couverture locale, impact limité",
+          "couverture": 1,
+          "titre": "Almost 600 firms apply for AI security scans as departments build cryptographic inventories",
+          "source": "The Standard (HK)",
+          "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjFFSUFXSHZjVnh6bEVyQjJpbUthcVpCcHM1LWlVNGd2WC1adWZhR0cyYjNkLUFHWmstWjQ5d1RNbmRvV29EeEp0aHdQNzVTRTVJbkJoQVZhSlF1bXhGX3ExTXF0VDl4emc4aDNrNlc3Y21aclF0Z09rd2pUejBWZmxqSnd3OUJGZ1BjXzc0MUl5TnBlcjBnb09GLXZseTZNMWtOQnpYUkJLS2J0ZVFfOXJzVFl6SU9zdVpFdFZsU2Q3WVMwdmhfRUJEM0kxZkpPTF96OGpzclNOQQ?oc=5",
+          "date": "2026-12-13T03:12:18+00:00",
+          "resume": "",
+          "titre_fr": "Près de 600 entreprises demandent des analyses de sécurité IA tandis que les services bâtissent des inventaires cryptographiques"
+        },
+        {
+          "note": 4,
+          "motif": "Discussion politique, peu d'éléments techniques concrets",
+          "couverture": 1,
+          "titre": "AI Security Clearance Talks Put Foreign-Born Researchers in Focus",
+          "source": "immigration-analytics.com",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0NTYk9FVk1uM2U5c0JieGtmbExpNlZGUUlCSy1xZG5nenBBbThnZUdZcW5EeTR5WV9wSTI0bGpLRFgySy1KdTc5VllRS29wc0ttNnJuOU1LVGJwVXEwWUJCY2YwS3l3LU5UT3JyNjZ5XzJ2b21KLTVZV0FwbWQ1cjRURnBWelJTTHRPaXZBM2o?oc=5",
+          "date": "2026-12-12T19:49:52+00:00",
+          "resume": "",
+          "titre_fr": "Les discussions sur les habilitations de sécurité IA ciblent les chercheurs d'origine étrangère"
+        }
+      ]
+    },
+    {
+      "nom": "Risques liés aux agents IA",
+      "resume": "Le CEO de Teleport évoque les dangers des agents autonomes, tandis que la France signale une nouvelle cyberattaque où l'IA a accéléré les intrusions au ministère des Finances.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Attaque réelle au Ministère des Finances, IA accélère l'intrusion",
+          "couverture": 1,
+          "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+          "source": "ZATAZ",
+          "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+          "date": "2026-12-13T07:32:24+00:00",
+          "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
+          "titre_fr": "Nouvelle cyberattaque au Ministère des Finances, l’IA accélère les intrusions"
+        },
+        {
+          "note": 5,
+          "motif": "Tribune sur risques d'agent swarm, peu de faits concrets",
+          "couverture": 1,
+          "titre": "Agentic AI Security: Teleport CEO on Agent Swarm Risks",
+          "source": "Cyber Magazine",
+          "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmVVdnlMSVJkTW0yWkJIRjE2MUh1VGhlUlh2d2ttQmc1aUxORko2Vm95N3BaaVVEaWg2OVpFUS1PajJUeTBRaDdYWGlDYkFkSjVUMjVUUGFaVHJ3TUdDbzRWUFdJUUtoOXhBSmNNa3hQOGRmWnI3aVVUU2puZ0owdWRVZlR4Z19feUUwMQ?oc=5",
+          "date": "2026-12-13T09:00:00+00:00",
+          "resume": "",
+          "titre_fr": "Sécurité de l'IA agentique : le PDG de Teleport sur les risques des essaims d'agents"
+        }
+      ]
+    },
+    {
+      "nom": "Attaques alimentées par l'IA",
+      "resume": "Des cybercriminels utilisent l'IA, notamment le modèle ARTEX, pour rechercher des clés ASP.NET et mener des attaques, comme le montre le cas de NemesIIS et d'autres pistes d'attaque assistées par l'IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Utilisation d'IA Artex pour voler des clés ASP.NET, preuve d'attaque ciblée",
+          "couverture": 1,
+          "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "date": "2026-12-12T15:40:06+05:30",
+          "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' ",
+          "titre_fr": "Les hackers de NemesIIS utilisent l'IA ARTEX pour rechercher des clés ASP.NET susceptibles de préserver l'accès après correctif"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse de la même piste Artex, renforce l'importance du cas",
+          "couverture": 1,
+          "titre": "Cyberattaques assistées par l’IA : la piste Artex",
+          "source": "ZATAZ",
+          "lien": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+          "date": "2026-12-11T15:18:45+00:00",
+          "resume": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .",
+          "titre_fr": "Cyberattaques assistées par l’IA : la piste Artex"
+        },
+        {
+          "note": 6,
+          "motif": "Recherche originale sur disruption d'attaques IA via jeux, intérêt pratique",
+          "couverture": 1,
+          "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+          "date": "2026-12-12T10:16:54-05:00",
+          "resume": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+          "titre_fr": "Les cyberattaques alimentées par l'IA peuvent être interrompues par Tetris et Breakout"
+        }
+      ]
+    },
+    {
+      "nom": "Défenses et chasse assistées par l'IA",
+      "resume": "L'IA est mise à profit pour la chasse aux vulnérabilités, rapprochant les paiements de programmes de bug bounty de près d'un million de dollars, illustrant l'efficacité des solutions d'analyse automatisée.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Bug bounty IA‑assisted, montre valeur économique et technique",
+          "couverture": 1,
+          "titre": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+          "date": "2026-12-12T10:06:50+00:00",
+          "resume": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+          "titre_fr": "La chasse assistée par l'IA pousse les récompenses du programme de bugs de GitHub près du million de dollars"
+        }
+      ]
+    },
+    {
+      "nom": "Régulation et enjeux de sécurité IA",
+      "resume": "Les inquiétudes autour de la sécurité de l'IA poussent à repenser la protection des données personnelles, soulignant la nécessité de cadres réglementaires adaptés.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Nouvelle orientation réglementaire sur la protection des données personnelles",
+          "couverture": 1,
+          "titre": "AI security fears drive push to overhaul how personal data is protected",
+          "source": "RFI",
+          "lien": "https://ca.news.yahoo.com/ai-security-fears-drive-push-111437784.html",
+          "date": "2026-12-13T11:14:37+00:00",
+          "resume": "Cybersecurity authorities in the United States and Europe are calling for a rapid overhaul of the technology that protects everything from bank details to private messages – as artificial ...",
+          "titre_fr": "Les craintes liées à la sécurité de l'IA stimulent la refonte de la protection des données personnelles"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "MARK-TO-MARKET: Will AI reshape the legacy of Bitcoin?",
+      "source": "The Quad-City Times",
+      "lien": "https://qctimes.com/news/local/business/article_0b8ab465-43e6-4641-8651-a19359a0da87.html",
+      "date": "2026-12-13T12:00:00+00:00",
+      "resume": "AI-driven security concerns and major exchange hacks have fueled investor worries about cryptocurrency safety and Bitcoin’s steep decline.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+      "date": "2026-12-13T09:00:12+00:00",
+      "resume": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Secur",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "date": "2026-12-12T09:10:19-05:00",
+      "resume": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "date": "2026-12-11T22:14:28+01:00",
+      "resume": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "date": "2026-12-11T14:00:00+00:00",
+      "resume": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWee",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Attaque réelle au Ministère des Finances, IA accélère l'intrusion",
+      "couverture": 1,
+      "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+      "date": "2026-12-13T07:32:24+00:00",
+      "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
+      "titre_fr": "Nouvelle cyberattaque au Ministère des Finances, l’IA accélère les intrusions"
+    },
+    {
+      "note": 8,
+      "motif": "Utilisation d'IA Artex pour voler des clés ASP.NET, preuve d'attaque ciblée",
+      "couverture": 1,
+      "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "date": "2026-12-12T15:40:06+05:30",
+      "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' ",
+      "titre_fr": "Les hackers de NemesIIS utilisent l'IA ARTEX pour rechercher des clés ASP.NET susceptibles de préserver l'accès après correctif"
+    },
+    {
+      "note": 7,
+      "motif": "Nouvelle orientation réglementaire sur la protection des données personnelles",
+      "couverture": 1,
+      "titre": "AI security fears drive push to overhaul how personal data is protected",
+      "source": "RFI",
+      "lien": "https://ca.news.yahoo.com/ai-security-fears-drive-push-111437784.html",
+      "date": "2026-12-13T11:14:37+00:00",
+      "resume": "Cybersecurity authorities in the United States and Europe are calling for a rapid overhaul of the technology that protects everything from bank details to private messages – as artificial ...",
+      "titre_fr": "Les craintes liées à la sécurité de l'IA stimulent la refonte de la protection des données personnelles"
+    },
+    {
+      "note": 7,
+      "motif": "Bug bounty IA‑assisted, montre valeur économique et technique",
+      "couverture": 1,
+      "titre": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "date": "2026-12-12T10:06:50+00:00",
+      "resume": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+      "titre_fr": "La chasse assistée par l'IA pousse les récompenses du programme de bugs de GitHub près du million de dollars"
+    },
+    {
+      "note": 7,
+      "motif": "Analyse de la même piste Artex, renforce l'importance du cas",
+      "couverture": 1,
+      "titre": "Cyberattaques assistées par l’IA : la piste Artex",
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+      "date": "2026-12-11T15:18:45+00:00",
+      "resume": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .",
+      "titre_fr": "Cyberattaques assistées par l’IA : la piste Artex"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 4,
+  "videos": null,
+  "podcasts": null
+}

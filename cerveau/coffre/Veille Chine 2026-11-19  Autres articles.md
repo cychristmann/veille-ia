@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t6.md"
 type: "document"
-community: "Anthropic IPO"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Anthropic_IPO
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Veille Chine 2026-11-19 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[Lenovo AI Servers]] - `references` [EXTRACTED]
 - [[Qwen AI Hardware]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Anthropic_IPO
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

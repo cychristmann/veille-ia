@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "concept"
-community: "Datasette"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Zero One Wanwu
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Li Kaifu (Zero One Wanwu CEO)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

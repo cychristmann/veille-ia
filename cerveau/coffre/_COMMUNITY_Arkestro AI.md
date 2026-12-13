@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
-- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
-- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

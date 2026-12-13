@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Polars]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[Veille États-Unis 2026-11-26  Applications industrielles]] - document - veilles/veille-ia-us-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "GPT-6 Luna"
+community: "MarkTechPost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Luna
+  - community/MarkTechPost
 ---
 
 # Deepfake Risks
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna
+#graphify/concept #graphify/EXTRACTED #community/MarkTechPost

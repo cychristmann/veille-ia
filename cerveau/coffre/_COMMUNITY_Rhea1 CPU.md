@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[NIO]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
-- [[手机新浪网]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - document - feuilletons/f-0023.md
+- [[IA militaire]] - concept - feuilletons/f-0023.md
 
 ## Live Query (requires Dataview plugin)
 

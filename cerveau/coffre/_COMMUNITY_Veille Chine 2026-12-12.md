@@ -31,11 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
 - 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_Doubao]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-12]] - degree 13, connects to 3 communities

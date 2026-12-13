@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "document"
-community: "Salesforce"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Gemini
 ---
 
 # claimsjournal.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Drones IA Seneca AX-1]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce
+#graphify/document #graphify/EXTRACTED #community/Gemini

@@ -11,6 +11,7 @@ tags:
 # datasette-graphql
 
 ## Connections
+- [[Datasette]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

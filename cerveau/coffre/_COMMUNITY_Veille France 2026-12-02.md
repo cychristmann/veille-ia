@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[CISA Warning on Agentic Offensive Frameworks]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[EU AI Act Nudification Ban]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Microsoft CyberStrikeAI ISP Breach]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[NSA Post-Quantum Cryptography Advisory]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Patients Before Algorithms Act]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Veille États-Unis 2026-12-02  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-02-t1.md
+- [[AI Impact on E-commerce]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Black Friday AI Usage]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[GTA VI AI Porting Challenges]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Google AI TV Patent]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Meta Instagram Muse]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Veille France 2026-11-25  Médias, divertissement et communication]] - document - veilles/veille-ia-fr-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

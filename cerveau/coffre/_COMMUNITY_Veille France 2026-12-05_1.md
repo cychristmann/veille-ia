@@ -1,16 +1,19 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Veille France 2026-12-05
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
+- [[Astrolabe Studio]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 - [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
 - [[Claude Apps]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Claude Opus]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 - [[Claude Ship]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Claude Trading Skills]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 - [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
 - [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
@@ -23,6 +26,8 @@ members: 16
 - [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
 - [[Veille France 2026-12-05]] - document - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
+- [[Veille Outils & code 2026-11-30]] - document - veilles/veille-ia-dev-2026-11-30-t1.md
+- [[Work Louder]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 - [[daa International]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 
 ## Live Query (requires Dataview plugin)
@@ -33,24 +38,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 7 edges to [[_COMMUNITY_Claude Code_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 2 edges to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Neo4j]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17_1]]
-- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_Claude_2]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Neon]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_YouTube]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-05]] - degree 19, connects to 8 communities
 - [[Claude Ship]] - degree 12, connects to 5 communities
 - [[GitHub]] - degree 4, connects to 2 communities
 - [[SkatterBencher]] - degree 4, connects to 2 communities
-- [[daa International]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-30]] - degree 6, connects to 1 community

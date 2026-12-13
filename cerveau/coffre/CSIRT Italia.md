@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-30-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/IBM
 ---
 
 # CSIRT Italia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/concept #graphify/EXTRACTED #community/IBM

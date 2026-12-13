@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[ISOIEC 420012026]] - concept - veilles/veille-ia-fr-2026-12-09-t3.md
-- [[Vantea SMART]] - concept - veilles/veille-ia-fr-2026-12-09-t3.md
+- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
 
 ## Live Query (requires Dataview plugin)
 

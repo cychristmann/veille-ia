@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
 community: "DeepMind"
 tags:
@@ -17,12 +17,12 @@ tags:
 - [[Gemini 4 Argon]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
-- [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[Gemini Decisions]] - `references` [EXTRACTED]
 - [[Gemini Robotics 2.5]] - `references` [EXTRACTED]
 - [[Google]] - `references` [INFERRED]
 - [[Google]] - `references` [INFERRED]
 - [[Neel Nanda]] - `references` [EXTRACTED]
+- [[Neon]] - `references` [EXTRACTED]
 - [[Shane Legg]] - `references` [EXTRACTED]
 - [[Signal]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]

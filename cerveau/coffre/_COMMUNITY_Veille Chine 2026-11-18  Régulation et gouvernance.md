@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-11-18 : Régulation et gouvernance
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Business Adoption]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Overland AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Positron AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - document - veilles/veille-ia-us-2026-12-08-t5.md
+- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 

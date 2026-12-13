@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t1.md"
 type: "concept"
-community: "Veille France 2026-12-06 : Sécurité et chiffrement"
+community: "Cyberattaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06__Sécurité_et_chiffrement
+  - community/Cyberattaques_assistées_par_IA
 ---
 
 # US Unemployment Systems
@@ -14,4 +14,4 @@ tags:
 - [[AI-assisted Cybersecurity Threats]] - `conceptually_related_to` [EXTRACTED]
 - [[US Department of Labor]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06__Sécurité_et_chiffrement
+#graphify/concept #graphify/EXTRACTED #community/Cyberattaques_assistées_par_IA

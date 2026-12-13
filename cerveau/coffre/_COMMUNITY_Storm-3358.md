@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[F5]] - concept - feuilletons/f-0074.md
-- [[Feuilleton  Escalade des cyberattaques assistées par IA et réponses gouvernementales]] - document - feuilletons/f-0076.md
-- [[Feuilleton F5 rachète Zenity]] - document - feuilletons/f-0074.md
-- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Veille Sécurité IA 2026-12-11 T1]] - document - veilles/veille-ia-sec-2026-12-11-t1.md
-- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Zenity]] - concept - veilles/veille-ia-sec-2026-12-11-t1.md
+- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Issue artifacts]] - concept - veilles/veille-ia-dev-2026-12-12-t4.md
+- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Mistral Vibe]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Sakana AI AutoSim]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
+- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - document - veilles/veille-ia-dev-2026-12-12-t4.md
+- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,19 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Datasette]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 9 communities
-- [[Feuilleton  Escalade des cyberattaques assistées par IA et réponses gouvernementales]] - degree 4, connects to 3 communities
-- [[Microsoft 365 Copilot]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - degree 4, connects to 1 community
+- [[Sakana AI AutoSim]] - degree 2, connects to 1 community

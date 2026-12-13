@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Neo4j
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
-- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
-- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
-- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
-- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
-- [[US Legislation on AI]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
-- [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - document - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[skills.sh]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[智东西]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[雷峰网]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Artificial Intelligence]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[Bitcoin]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Cryptography]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
+- [[DoorDash]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
+- [[Dossier Pression de la NSA pour la cryptographie post-quantique]] - document - dossiers/2026-12-03-1.md
+- [[Interdiction UE des deepfakes sexuels]] - concept - veilles/veille-ia-fr-2026-12-03-t2.md
+- [[National Cyber Security Centre (NCSC)]] - concept - dossiers/2026-12-03-1.md
+- [[National Security Agency (NSA)]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
+- [[Office of the National Cyber Director]] - concept - dossiers/2026-12-03-1.md
+- [[Veille France 2026-12-03  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-29]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 2 edges to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
-- [[US Legislation on AI]] - degree 11, connects to 4 communities
-- [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - degree 4, connects to 2 communities
+- [[National Security Agency (NSA)]] - degree 8, connects to 3 communities
+- [[Cryptography]] - degree 6, connects to 3 communities
+- [[DoorDash]] - degree 3, connects to 2 communities
+- [[Veille France 2026-12-03  Régulation et législation]] - degree 3, connects to 1 community
+- [[Bitcoin]] - degree 2, connects to 1 community

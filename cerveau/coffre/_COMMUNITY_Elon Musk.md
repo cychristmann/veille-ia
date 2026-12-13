@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Elon Musk
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Adyen]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Bitdefender]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Dragos]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Klarna]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[NordLayer]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[RunPod]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Together AI]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - document - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[Jacek Rozenek]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Notetaker]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
+- [[Notion]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Notion AI]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
+- [[ORONI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - document - veilles/veille-ia-fr-2026-11-10-t4.md
+- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - document - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Veille France 2026-12-09]] - document - veilles/veille-ia-fr-2026-12-09-t4.md
+- [[Yann Le Cun]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Cursor]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - degree 9, connects to 2 communities
+- [[Veille France 2026-12-09]] - degree 9, connects to 8 communities
+- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - degree 5, connects to 1 community
+- [[Notion]] - degree 5, connects to 1 community
+- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - degree 2, connects to 1 community

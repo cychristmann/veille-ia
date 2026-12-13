@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Qwen
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AWS Lambda]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Canva]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[ClickFix Campaign]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
-- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[GitHub Copilot CLI]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
-- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[OpenCode]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
-- [[Qwen]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Thinking Machines Lab]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
-- [[Unsloth Desktop]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Veille Outils & code 2026-11-30  Autres articles]] - document - veilles/veille-ia-dev-2026-11-30-t6.md
+- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,29 +26,3 @@ members: 14
 TABLE source_file, type FROM #community/Qwen
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_2]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_MCP]]
-
-## Top bridge nodes
-- [[Qwen]] - degree 14, connects to 8 communities
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
-- [[OpenCode]] - degree 5, connects to 2 communities
-- [[ClickFix Campaign]] - degree 3, connects to 2 communities
-- [[Foundry IQ]] - degree 3, connects to 2 communities

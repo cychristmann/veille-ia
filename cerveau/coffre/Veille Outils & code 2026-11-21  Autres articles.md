@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Veille Outils & code 2026-11-21 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

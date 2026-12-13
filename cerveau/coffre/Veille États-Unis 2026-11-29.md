@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t6.md"
 type: "document"
-community: "US Legislation on AI"
+community: "Veille France 2026-12-09 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
 ---
 
 # Veille États-Unis 2026-11-29
@@ -26,4 +26,4 @@ tags:
 - [[SK AI Ecosystem]] - `references` [EXTRACTED]
 - [[South Korea Physical AI Strategy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance

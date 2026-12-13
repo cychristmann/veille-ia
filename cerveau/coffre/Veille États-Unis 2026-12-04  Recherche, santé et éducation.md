@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "document"
-community: "Technical Marking"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Veille États-Unis 2026-12-04 : Recherche, santé et éducation
@@ -20,4 +20,4 @@ tags:
 - [[Phys.org]] - `references` [EXTRACTED]
 - [[Times Higher Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Marking
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

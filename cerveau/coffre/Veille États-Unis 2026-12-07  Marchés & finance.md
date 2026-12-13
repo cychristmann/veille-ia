@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t2.md"
 type: "document"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Samsung"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Samsung
 ---
 
 # Veille États-Unis 2026-12-07 : Marchés & finance
@@ -22,4 +22,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/document #graphify/EXTRACTED #community/Samsung

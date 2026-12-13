@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[AI Infrastructure]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
-- [[Moore Threads]] - concept - dossiers/2026-11-15-1.md
+- [[Moore Threads]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
 - [[Thunderobot (雷神)]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
 - [[Veille Chine 2026-11-20  Industrie & Fabrication]] - document - veilles/veille-ia-cn-2026-11-20-t1.md
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - document - veilles/veille-ia-cn-2026-11-24-t4.md
@@ -25,7 +25,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_AI Governance]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - degree 4, connects to 1 community

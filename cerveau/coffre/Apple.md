@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-21-t5.md"
-type: "concept"
+source_file: "dossiers/2026-12-02-2.md"
+type: "code"
 community: "Apple"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Apple
 ---
@@ -51,5 +51,6 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/code #graphify/EXTRACTED #community/Apple

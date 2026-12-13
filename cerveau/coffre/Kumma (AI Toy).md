@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Veille Chine 2026-12-05 : IA dans les médias"
+community: "Dossier : Jouets dotés de chatbots IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
+  - community/Dossier__Jouets_dotés_de_chatbots_IA
 ---
 
 # Kumma (AI Toy)
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Jouets dotés de chatbots IA]] - `references` [EXTRACTED]
 - [[GPT-4o]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA

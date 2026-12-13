@@ -11,6 +11,7 @@ tags:
 # Nuvacore
 
 ## Connections
+- [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA

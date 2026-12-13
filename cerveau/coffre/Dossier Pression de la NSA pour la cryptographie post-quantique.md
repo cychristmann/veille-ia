@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-06"
+community: "Neo4j"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/Neo4j
 ---
 
 # Dossier: Pression de la NSA pour la cryptographie post-quantique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/document #graphify/EXTRACTED #community/Neo4j

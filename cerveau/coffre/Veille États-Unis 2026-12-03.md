@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "document"
-community: "MiniMax"
+community: "AMD"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/AMD
 ---
 
 # Veille États-Unis 2026-12-03
@@ -34,4 +34,4 @@ tags:
 - [[UNESCO]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MiniMax
+#graphify/document #graphify/EXTRACTED #community/AMD

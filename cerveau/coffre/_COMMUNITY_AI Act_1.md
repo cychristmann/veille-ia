@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # AI Act
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Act]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
-- [[Article 27]] - concept - dossiers/2026-11-17-1.md
-- [[Code of Practice on Transparency of AI-Generated Content]] - document - dossiers/2026-12-01-1.md
-- [[Consultation publique]] - concept - dossiers/2026-11-17-1.md
-- [[Digital Omnibus on AI]] - document - dossiers/2026-12-01-1.md
-- [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - document - feuilletons/f-0022.md
-- [[Journaldunet]] - concept - dossiers/2026-11-17-1.md
-- [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - document - dossiers/2026-12-01-1.md
+- [[Arthur Mensch]] - concept - feuilletons/f-0022.md
+- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
+- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Mistral AI]] - concept - feuilletons/f-0062.md
+- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
+- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
+- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
+- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,16 +28,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Mistral AI]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
-- 2 edges to [[_COMMUNITY_Technical Marking_1]]
-- 2 edges to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 2 edges to [[_COMMUNITY_Samsung]]
+- 2 edges to [[_COMMUNITY_AWS]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-15]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Dossier Risques systémiques de l’IA pour la stabilité financière]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_RTX Spark]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
 
 ## Top bridge nodes
-- [[AI Act]] - degree 22, connects to 10 communities
+- [[Mistral AI]] - degree 17, connects to 8 communities
+- [[Arthur Mensch]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community

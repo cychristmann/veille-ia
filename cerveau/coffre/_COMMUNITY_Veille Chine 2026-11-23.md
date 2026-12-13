@@ -30,9 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Apple]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
 - 1 edge to [[_COMMUNITY_Tencent]]
 
 ## Top bridge nodes

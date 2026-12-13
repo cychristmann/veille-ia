@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t1.md"
 type: "code"
-community: "MCP"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCP
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # AI Gateway
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCP
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

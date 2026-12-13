@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
+source_file: "feuilletons/f-0083.md"
 type: "concept"
-community: "Salesforce"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Gemini
 ---
 
 # Foro3D
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Salesforce
+#graphify/concept #graphify/EXTRACTED #community/Gemini

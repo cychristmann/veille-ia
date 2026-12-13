@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "Wuhan University of Science and Technology"
+community: "Trust3 AI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Trust3_AI
 ---
 
 # Trust3 AI
 
-#graphify/code #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/code #graphify/EXTRACTED #community/Trust3_AI

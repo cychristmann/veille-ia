@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
-type: "concept"
+source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
+type: "code"
 community: "Claude Code"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -24,10 +24,10 @@ tags:
 - [[Capitec]] - `references` [EXTRACTED]
 - [[CentralSquare Technologies]] - `references` [EXTRACTED]
 - [[Chasseurs d'essaim]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [INFERRED]
 - [[Claude Enterprise]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Ship]] - `conceptually_related_to` [INFERRED]
+- [[Codex]] - `conceptually_related_to` [EXTRACTED]
 - [[De faux skills Claude Code installent sous Windows un malware]] - `references` [EXTRACTED]
 - [[Eclipse Enclave]] - `references` [EXTRACTED]
 - [[Figma]] - `references` [EXTRACTED]
@@ -102,10 +102,12 @@ tags:
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-10 (T3)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-13  Agents et assistants de codage]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0014.md"
 type: "document"
-community: "Veille États-Unis 2026-11-11 : Éducation et formation à l'IA"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Feuilleton: Tencent mobilise la moitié de son personnel pour une poussée IA-native
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

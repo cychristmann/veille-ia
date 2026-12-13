@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Autres articles"
+community: "Glifa"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Autres_articles
+  - community/Glifa
 ---
 
 # Telia
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Glifa

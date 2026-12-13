@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
+source_file: "veilles/veille-ia-fr-2026-12-03-t4.md"
 type: "document"
-community: "AI Market Volatility"
+community: "MCP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Market_Volatility
+  - community/MCP
 ---
 
 # Veille France 2026-12-03
@@ -28,4 +28,4 @@ tags:
 - [[Zonebourse]] - `cites` [EXTRACTED]
 - [[tmgm.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Market_Volatility
+#graphify/document #graphify/EXTRACTED #community/MCP

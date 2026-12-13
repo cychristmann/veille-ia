@@ -1,33 +1,26 @@
 ---
 type: community
-members: 20
+members: 13
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 20 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Agent Compute Engine]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-11-22-t1.md
-- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[AI can help moms. It can’t replace the village]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Asia’s stock markets dive as doubts swirl over AI boom]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Bond investors see junk-grade risk in Anthropic]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Crypto talent will return ‘when AI implodes,’ Arthur Hayes says]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[How Will AI Shake Up Your Growth Strategy]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Is an ‘A.I. Agent’ Coming for Our Sourdough Starter]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Opinion  America Hits the Brakes on AI]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Rural Nebraska’s AI boom comes with side of skepticism]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Students Say They Don’t Use AI in ‘Harmful’ Ways]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[The Morning Risk Report China’s AI Firms Are Hooked on Nvidia Chips]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[The downside of AI for investment analysis]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Veille États-Unis 2026-11-25  Autres articles]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Will We Learn to Trust AI Agents]] - document - veilles/veille-ia-us-2026-11-25-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,22 +28,3 @@ members: 20
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-22
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]]
-- 1 edge to [[_COMMUNITY_NSA]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 7 communities
-- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - degree 3, connects to 2 communities
-- [[Agent Compute Engine]] - degree 3, connects to 1 community
-- [[Meta TLX]] - degree 2, connects to 1 community
-- [[DGX Spark]] - degree 2, connects to 1 community

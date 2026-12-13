@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - degree 2, connects to 1 community

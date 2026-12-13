@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-11-21"
+community: "Veille France 2026-11-30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Veille_France_2026-11-30
 ---
 
 # Veille France 2026-11-30
 
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
-- [[ARTEX]] - `references` [EXTRACTED]
+- [[Artex]] - `references` [EXTRACTED]
 - [[Auchan teste l’IA en hypermarché]] - `references` [EXTRACTED]
 - [[Banque centrale européenne]] - `references` [EXTRACTED]
 - [[Conjecture de Poincaré]] - `references` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-30

@@ -1,29 +1,24 @@
 ---
 type: community
-members: 16
+members: 11
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 16 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
-- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Samsara]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
-- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
-- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Ash a leading Physical AI model]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[Datasette]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[Datasette Apps]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[GLM-5.4]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[LLM CLI]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - document - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[datasette-auth-atproto]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[datasette-graphql]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[termix_ai]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,18 +28,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
-- 1 edge to [[_COMMUNITY_Muse]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Neon]]
+- 1 edge to [[_COMMUNITY_MCP]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26]] - degree 13, connects to 6 communities
-- [[ANSM]] - degree 6, connects to 3 communities
-- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community
+- [[Datasette]] - degree 17, connects to 12 communities
+- [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - degree 3, connects to 1 community
+- [[datasette-graphql]] - degree 2, connects to 1 community

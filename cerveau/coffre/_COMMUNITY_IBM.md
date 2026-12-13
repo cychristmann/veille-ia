@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # IBM
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Adversa AI AIDR platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Arduino]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Blitzy]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Copado Agentia Headless]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Databricks]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Daybreak]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Ergo (Amazon)]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Microsoft Freehand Framework]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Momentic AI Platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Perplexity]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[RawTrail]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Veille Outils & code 2026-12-09]] - document - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - document - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Zscaler AI agent security tools]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[theCloaq]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,21 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 6 communities
-- [[Perplexity]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - degree 4, connects to 1 community
-- [[Databricks]] - degree 2, connects to 1 community
-- [[RawTrail]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
+source_file: "veilles/veille-ia-us-2026-12-13-t2.md"
 type: "concept"
-community: "Discovery Loop"
+community: "Broadcom"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/Broadcom
 ---
 
 # Alphabet
@@ -14,5 +14,6 @@ tags:
 - [[David Tepper]] - `references` [EXTRACTED]
 - [[Discovery Loop]] - `references` [EXTRACTED]
 - [[EU Competition Authorities]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/Broadcom

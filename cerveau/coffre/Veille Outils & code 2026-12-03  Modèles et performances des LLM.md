@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "document"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
 ---
 
 # Veille Outils & code 2026-12-03 : Modèles et performances des LLM
@@ -15,4 +15,4 @@ tags:
 - [[StepFun Step 5]] - `references` [EXTRACTED]
 - [[Ultralytics VLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA

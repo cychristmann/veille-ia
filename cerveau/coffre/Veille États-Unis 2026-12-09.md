@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t1.md"
 type: "document"
-community: "NSA"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/DeepMind
 ---
 
 # Veille États-Unis 2026-12-09
@@ -20,4 +20,4 @@ tags:
 - [[NIST]] - `references` [EXTRACTED]
 - [[United Nations]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/DeepMind

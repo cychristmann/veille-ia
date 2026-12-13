@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Your Algorithm
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude BugHunter]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Nemotron 3.5 Super VL]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[NextLM]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 

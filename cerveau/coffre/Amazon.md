@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[AWS]] - `references` [EXTRACTED]
+- [[AWS Quick]] - `references` [EXTRACTED]
 - [[AgentCore Gateway]] - `references` [EXTRACTED]
 - [[Alexa]] - `references` [EXTRACTED]
 - [[Amazon Bedrock Trusted Access API]] - `conceptually_related_to` [EXTRACTED]
@@ -50,5 +51,7 @@ tags:
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Commerce, Consommation et Fêtes]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Amazon

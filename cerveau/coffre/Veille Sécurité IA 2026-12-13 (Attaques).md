@@ -1,0 +1,17 @@
+---
+source_file: "veilles/veille-ia-sec-2026-12-13-t3.md"
+type: "document"
+community: "Artex"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Artex
+---
+
+# Veille Sécurité IA 2026-12-13 (Attaques)
+
+## Connections
+- [[Artex]] - `references` [EXTRACTED]
+- [[NemesIIS Flaw]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Artex

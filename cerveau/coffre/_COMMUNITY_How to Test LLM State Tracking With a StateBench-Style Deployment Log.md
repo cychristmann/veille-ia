@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Gusto]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Feuilleton  Renforcement de la sécurité IA après nouvelles failles cryptographiques]] - document - feuilletons/f-0067.md
 
 ## Live Query (requires Dataview plugin)
 

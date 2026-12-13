@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t1.md"
 type: "document"
-community: "Claude"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/ICAID
 ---
 
 # Veille États-Unis 2026-12-01 : Régulation et politique
@@ -17,4 +17,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/ICAID

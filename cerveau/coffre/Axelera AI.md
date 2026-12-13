@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "battle.training"
+community: "Axelera AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/battletraining
+  - community/Axelera_AI
 ---
 
 # Axelera AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Europa AIPU]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/battletraining
+#graphify/concept #graphify/EXTRACTED #community/Axelera_AI

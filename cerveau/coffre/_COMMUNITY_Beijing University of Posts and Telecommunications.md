@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Enterprise RAG Systems]] - concept - veilles/veille-ia-dev-2026-11-16-t5.md
-- [[Veille Outils & code 2026-11-16  Recherche, méthodologies et analyses d’agents IA]] - document - veilles/veille-ia-dev-2026-11-16-t5.md
+- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

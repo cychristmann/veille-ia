@@ -8,7 +8,7 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[Cursor]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
+- [[Cursor]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
 - [[Fireworks]] - concept - veilles/veille-ia-dev-2026-11-18-t3.md
 - [[Fireworks AI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
 - [[Jira]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
@@ -39,26 +39,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude Code]]
+- 7 edges to [[_COMMUNITY_Claude Code_1]]
 - 3 edges to [[_COMMUNITY_SpaceX]]
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
 
 ## Top bridge nodes
-- [[Cursor]] - degree 28, connects to 11 communities
+- [[Cursor]] - degree 28, connects to 10 communities
 - [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
 - [[Obsidian]] - degree 5, connects to 4 communities
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - degree 5, connects to 1 community

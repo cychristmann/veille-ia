@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-08-t5.md"
 type: "concept"
-community: "Dossier : IA générative : un nouveau vecteur de menaces nucléaires"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Japan AI Adoption Targets
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-08]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

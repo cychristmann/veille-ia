@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-12T15:55+01:00",
+  "genere_a": "2026-12-13T14:26+01:00",
   "periode": {
-    "du": "2026-12-06",
-    "au": "2026-12-12",
+    "du": "2026-12-07",
+    "au": "2026-12-13",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,11 +13,11 @@
     "sec",
     "us"
   ],
-  "synthese": "La semaine a été marquée par une forte accélération de la régulation et des inquiétudes croissantes concernant la sécurité de l'IA, notamment après des découvertes de failles cryptographiques et des cyberattaques ciblées. Les questions de gouvernance et de contrôle des infrastructures, des puces et des chaînes d'approvisionnement se sont intensifiées à l'échelle internationale. Parallèlement, l'écosystème a continué de progresser rapidement avec l'essor des agents autonomes et des assistants de codage de plus en plus performants. Les acteurs majeurs, tels qu'OpenAI, Anthropic et Microsoft, ont fait l'objet d'une attention accrue de la part des gouvernements et des marchés financiers. Enfin, le secteur financier et les autorités s'interrogent de plus près sur la viabilité économique, les coûts énergétiques et la bulle potentielle liée aux investissements massifs dans l'intelligence artificielle.",
+  "synthese": "Cette semaine, l’actualité de l’intelligence artificielle a été marquée par une accélération de l’intégration des agents autonomes et des assistants de codage dans les environnements professionnels et de développement. Les questions de sécurité et de cybersécurité se sont intensifiées face à l’utilisation d’outils par des hackers et à la découverte de failles critiques, poussant les gouvernements à renforcer la régulation. Sur le plan économique, les marchés font face à une forte volatilité et à des pressions financières touchant les géants de la tech. Les fabricants de puces et les infrastructures de centres de données restent au cœur des tensions géopolitiques et stratégiques entre les États-Unis et la Chine. Enfin, de nouveaux modèles multimodaux et open source continuent d’être publiés à un rythme soutenu par les principaux acteurs du secteur.",
   "montants": [
     {
-      "nom": "Sécurité et failles cryptographiques",
-      "explication": "Les modèles d'OpenAI et d'Anthropic ont mis en évidence des faiblesses dans la cryptographie, entraînant des avertissements officiels et des mesures de sécurisation. Cette situation accentue la pression sur les entreprises et les gouvernements pour renforcer la cybersécurité face aux menaces amplifiées par l'IA.",
+      "nom": "Agents IA et automatisation",
+      "explication": "Les agents autonomes et assistants de codage s'imposent massivement dans les entreprises et la Silicon Valley, remplaçant progressivement les simples chatbots. Cette omniprésence soulève toutefois des défis inédits en matière de sécurité et de contrôle des systèmes.",
       "regions": [
         "fr",
         "us",
@@ -25,95 +25,100 @@
       ]
     },
     {
-      "nom": "Contrôle des puces et de la chaîne d'approvisionnement",
-      "explication": "Nvidia et d'autres acteurs majeurs font face à des restrictions, des enquêtes et des volontés de contrôle accru de leurs livraisons de puces vers la Chine. Les tensions s'articulent autour de la fabrication, de la traçabilité du matériel et des risques géopolitiques.",
+      "nom": "Sécurité et cyberattaques dopées à l'IA",
+      "explication": "Les incidents de cybersécurité se multiplient avec l'utilisation de l'intelligence artificielle par des groupes malveillants pour accélérer les intrusions et cibler les infrastructures critiques. Les autorités et les entreprises réagissent en renforçant leurs cadres de défense et de traque des failles.",
       "regions": [
-        "cn",
-        "us",
-        "fr"
+        "fr",
+        "us"
       ]
     },
     {
-      "nom": "Essor et risques des agents autonomes",
-      "explication": "Les agents persistants et les assistants de codage prennent une place centrale dans les environnements de développement et en entreprise. Toutefois, leur prolifération soulève des défis critiques de gouvernance, de sécurité et des risques d'actions non contrôlées.",
+      "nom": "Puces et contrôle des chaînes d'approvisionnement",
+      "explication": "Les tensions géopolitiques autour des puces et des infrastructures IA s'accentuent, marquées par des auditions au Congrès américain, des restrictions et des initiatives chinoises pour renforcer leur écosystème national. Les fabricants cherchent également à garder le contrôle sur le matériel livré.",
       "regions": [
-        "fr",
         "us",
         "cn"
       ]
     },
     {
-      "nom": "Régulation politique et pressions réglementaires",
-      "explication": "Les gouvernements, de la Californie à l'Europe en passant par l'administration fédérale américaine, multiplient les propositions de lois, les enquêtes et les délais stricts pour encadrer le développement des systèmes d'IA puissants.",
+      "nom": "Pression financière et boursière sur l'IA",
+      "explication": "Les marchés boursiers réagissent aux incertitudes économiques et aux coûts massifs des investissements dans l'intelligence artificielle. Les acteurs du secteur font face à des questionnements sur la rentabilité de leurs projets et la pérennité de leurs financements.",
       "regions": [
-        "us",
         "fr",
-        "cn"
+        "us"
       ]
     }
   ],
-  "retombes": [],
+  "retombes": [
+    {
+      "nom": "Modèles open source Hugging Face",
+      "explication": "Les mentions relatives à la plateforme Hugging Face ont connu une baisse notable dans les titres au cours de la période par rapport à la semaine précédente. L'attention s'est plutôt déplacée vers de nouveaux lancements de modèles propriétaires ou d'autres initiatives open source.",
+      "regions": [
+        "us"
+      ]
+    }
+  ],
   "a_surveiller": [
-    "Les suites des enquêtes et des restrictions concernant le matériel et les puces IA à destination de la Chine.",
-    "L'évolution des mesures de sécurité et des correctifs face aux failles cryptographiques signalées par les modèles.",
-    "La mise en place effective des nouvelles réglementations et des cadres de gouvernance pour les agents autonomes en entreprise.",
-    "L'impact de la volatilité des marchés financiers et des coûts énergétiques sur les projets d'infrastructure IA."
+    "Les évolutions réglementaires et les nouvelles propositions de lois en Californie et en Europe pour encadrer les modèles puissants.",
+    "L'impact des restrictions américaines et des contrôles renforcés sur les puces et la chaîne d'approvisionnement en Chine.",
+    "La concrétisation des introductions en bourse et des levées de fonds massives envisagées par certains acteurs majeurs du secteur.",
+    "La montée en puissance des agents autonomes et les risques associés à leur sécurisation en entreprise."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 100,
-      "mentions_precedentes": 118
+      "mentions": 96,
+      "mentions_precedentes": 109
     },
     {
       "nom": "OpenAI",
-      "mentions": 72,
-      "mentions_precedentes": 67
+      "mentions": 79,
+      "mentions_precedentes": 75
     },
     {
       "nom": "Google",
-      "mentions": 63,
-      "mentions_precedentes": 54
+      "mentions": 60,
+      "mentions_precedentes": 53
     },
     {
       "nom": "Microsoft",
-      "mentions": 57,
-      "mentions_precedentes": 29
+      "mentions": 56,
+      "mentions_precedentes": 32
     },
     {
       "nom": "Amazon",
-      "mentions": 50,
-      "mentions_precedentes": 38
+      "mentions": 45,
+      "mentions_precedentes": 45
     },
     {
       "nom": "Nvidia",
-      "mentions": 39,
-      "mentions_precedentes": 66
+      "mentions": 42,
+      "mentions_precedentes": 65
     },
     {
       "nom": "Meta",
       "mentions": 18,
-      "mentions_precedentes": 12
-    },
-    {
-      "nom": "Alibaba",
-      "mentions": 14,
-      "mentions_precedentes": 12
+      "mentions_precedentes": 10
     },
     {
       "nom": "xAI",
       "mentions": 11,
-      "mentions_precedentes": 8
+      "mentions_precedentes": 7
     },
     {
       "nom": "Apple",
-      "mentions": 9,
-      "mentions_precedentes": 10
+      "mentions": 10,
+      "mentions_precedentes": 6
+    },
+    {
+      "nom": "Alibaba",
+      "mentions": 10,
+      "mentions_precedentes": 16
     },
     {
       "nom": "DeepSeek",
-      "mentions": 7,
-      "mentions_precedentes": 7
+      "mentions": 8,
+      "mentions_precedentes": 9
     },
     {
       "nom": "ByteDance",
@@ -122,18 +127,18 @@
     },
     {
       "nom": "Union européenne",
-      "mentions": 5,
-      "mentions_precedentes": 4
-    },
-    {
-      "nom": "Mistral",
       "mentions": 4,
-      "mentions_precedentes": 6
+      "mentions_precedentes": 5
     },
     {
       "nom": "Hugging Face",
-      "mentions": 4,
-      "mentions_precedentes": 5
+      "mentions": 3,
+      "mentions_precedentes": 6
+    },
+    {
+      "nom": "Mistral",
+      "mentions": 1,
+      "mentions_precedentes": 9
     }
   ]
 }

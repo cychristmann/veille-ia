@@ -1,17 +1,18 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
 type: "concept"
-community: "Claude Meetings"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Meetings
+  - community/Ascend
 ---
 
 # Kimi
 
 ## Connections
-- [[Ascend (昇腾)]] - `references` [EXTRACTED]
+- [[Ascend]] - `references` [EXTRACTED]
 - [[Doubao]] - `references` [EXTRACTED]
+- [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Meetings
+#graphify/concept #graphify/EXTRACTED #community/Ascend

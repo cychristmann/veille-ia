@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "Qwen-Audio-3.1-Live"
+community: "nouveau modèle Gemini Neon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen-Audio-31-Live
+  - community/nouveau_modèle_Gemini_Neon
 ---
 
 # La Corée du Sud va durcir les sanctions pour triche aux examens avec des lunettes connectées
 
-#graphify/document #graphify/EXTRACTED #community/Qwen-Audio-31-Live
+#graphify/document #graphify/EXTRACTED #community/nouveau_modèle_Gemini_Neon

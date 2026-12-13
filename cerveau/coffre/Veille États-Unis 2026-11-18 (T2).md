@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t2.md"
 type: "document"
-community: "AMD"
+community: "CoreWeave"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/CoreWeave
 ---
 
 # Veille États-Unis 2026-11-18 (T2)
@@ -16,4 +16,4 @@ tags:
 - [[JPMorgan]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/CoreWeave

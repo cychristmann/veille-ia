@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "Salesforce"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Gemini
 ---
 
 # Feuilleton: Microsoft impulsa standards ouverts
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce
+#graphify/document #graphify/EXTRACTED #community/Gemini

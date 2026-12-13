@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[INSEE AI usage statistics 2026]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Jen Easterly cyber mobilization]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Microsoft AI regulation proposals]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Trump 90-day federal cyber vulnerability assessment]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Veille France 2026-12-12  Régulation & Politiques]] - document - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 

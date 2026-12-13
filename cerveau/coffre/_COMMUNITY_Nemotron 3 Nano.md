@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Nemotron 3 Nano
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Deploying AI into Workplaces What Leaders Need to Know]] - document - veilles/veille-ia-us-2026-11-16-t3.md
-- [[Veille États-Unis 2026-11-16  Éducation, formation et environnement professionnel]] - document - veilles/veille-ia-us-2026-11-16-t3.md
+- [[HPE AI Governance Tools]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[ScyllaDB]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - document - veilles/veille-ia-dev-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 

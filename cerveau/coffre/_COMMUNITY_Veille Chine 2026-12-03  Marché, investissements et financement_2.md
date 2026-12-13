@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-26  Applications industrielles]] - document - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
 
 ## Live Query (requires Dataview plugin)
 

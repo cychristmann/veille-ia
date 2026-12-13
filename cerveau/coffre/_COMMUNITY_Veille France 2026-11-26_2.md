@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Cursor Claude Code Extension Incident]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[FireworksAI Hack]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[Google Chubby]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[Uber's Secure AI Framework]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
-- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - document - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +24,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-26
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - degree 5, connects to 2 communities

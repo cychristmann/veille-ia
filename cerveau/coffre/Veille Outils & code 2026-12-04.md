@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "document"
-community: "Veille France 2026-11-26"
+community: "Veille États-Unis 2026-11-19 : Financement et mouvements de marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché
 ---
 
 # Veille Outils & code 2026-12-04
@@ -27,4 +27,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[datasette-graphql]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché

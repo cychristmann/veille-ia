@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Gouvernement chinois
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AWS AgentCore]] - concept - veilles/veille-ia-dev-2026-12-03-t4.md
-- [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - document - veilles/veille-ia-dev-2026-12-03-t4.md
+- [[OpenAI DNS Sandbox Escape]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[Veille Outils & code 2026-12-11  Sécurité et vulnérabilités des IA]] - document - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[orjson Vulnerabilities]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

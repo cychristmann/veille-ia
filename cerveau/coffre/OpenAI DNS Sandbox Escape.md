@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t4.md"
 type: "concept"
-community: "Muse"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Gouvernement_chinois
 ---
 
 # OpenAI DNS Sandbox Escape
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-11  Sécurité et vulnérabilités des IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Muse
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

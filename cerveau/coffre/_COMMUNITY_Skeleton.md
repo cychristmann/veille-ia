@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Procédures AI Act contre OpenAI et Anthropic]] - document - feuilletons/f-0061.md
+- [[Affaire de triche IA au baccalauréat sud‑coréen  le ministre de l’Éducation démissionne]] - document - dossiers/2026-11-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

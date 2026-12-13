@@ -1,28 +1,25 @@
 ---
 type: community
-members: 15
+members: 12
 ---
 
 # US Legislation on AI
 
-**Members:** 15 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
+- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
+- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
+- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
+- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
+- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
+- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
+- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
+- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
+- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
+- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
+- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +27,12 @@ members: 15
 TABLE source_file, type FROM #community/US_Legislation_on_AI
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-05  IA dans les médias]]
+
+## Top bridge nodes
+- [[US Legislation on AI]] - degree 11, connects to 4 communities

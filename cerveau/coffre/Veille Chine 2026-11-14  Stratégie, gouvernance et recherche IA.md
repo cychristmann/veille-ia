@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t1.md"
 type: "document"
-community: "Veille France 2026-11-09 : Applications sociétales et culturelles de l’IA"
+community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
+  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
 ---
 
 # Veille Chine 2026-11-14 : Stratégie, gouvernance et recherche IA
@@ -18,4 +18,4 @@ tags:
 - [[腾讯闭门会比喻被误读为裁员50%]] - `references` [EXTRACTED]
 - [[让人工智能技术潜力更好转化为生产率增长]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t6.md"
 type: "document"
-community: "RTX Spark"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/RTX_Spark
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # Veille France 2026-11-19 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Réglementation de l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/RTX_Spark
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

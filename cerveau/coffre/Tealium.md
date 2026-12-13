@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "concept"
-community: "MiniMax"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/AMD
 ---
 
 # Tealium
@@ -14,4 +14,4 @@ tags:
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MiniMax
+#graphify/concept #graphify/EXTRACTED #community/AMD

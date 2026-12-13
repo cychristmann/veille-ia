@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-14 : Autres articles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Louis Perez]] - code - veilles/veille-ia-fr-2026-11-09-t3.md
+- [[Agent Investigations]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[groundcover]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

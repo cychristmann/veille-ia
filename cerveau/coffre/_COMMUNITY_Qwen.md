@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Qwen
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Agent Gateways]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
-- [[Howl.Link]] - document - feuilletons/f-0032.md
-- [[Kimi Code]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
-- [[Microsoft Agent Framework]] - concept - feuilletons/f-0032.md
-- [[OX Security]] - document - feuilletons/f-0032.md
-- [[Perplexity Orchestrator API]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[The Hacker News]] - document - feuilletons/f-0032.md
-- [[The New Stack]] - document - feuilletons/f-0032.md
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - document - veilles/veille-ia-dev-2026-11-18-t3.md
-- [[Veille Outils & code 2026-11-20]] - document - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[wiz.io]] - document - feuilletons/f-0032.md
+- [[AWS Lambda]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Canva]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Cursor Claude Code Extension Incident]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[ETA0-27B]] - concept - veilles/veille-ia-dev-2026-12-13-t2.md
+- [[FireworksAI Hack]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Google Chubby]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Laminar]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Qwen]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Thinking Machines Lab]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Uber's Secure AI Framework]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Unsloth Desktop]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - document - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Veille Outils & code 2026-11-25]] - document - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Veille Outils & code 2026-11-30  Autres articles]] - document - veilles/veille-ia-dev-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,22 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_MCP]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-20]] - degree 11, connects to 7 communities
-- [[Perplexity Orchestrator API]] - degree 5, connects to 4 communities
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - degree 4, connects to 3 communities
-- [[Microsoft Agent Framework]] - degree 5, connects to 2 communities
+- [[Qwen]] - degree 15, connects to 8 communities
+- [[Veille Outils & code 2026-11-25]] - degree 4, connects to 2 communities
+- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - degree 5, connects to 1 community
+- [[Laminar]] - degree 3, connects to 1 community
+- [[Canva]] - degree 2, connects to 1 community

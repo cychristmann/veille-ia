@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "document"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/DeepSeek
 ---
 
 # Dossier : Alliance européenne pour une IA souveraine
@@ -16,4 +16,4 @@ tags:
 - [[Nokia projette une gigafactory]] - `cites` [EXTRACTED]
 - [[OVHcloud  infrastructure IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

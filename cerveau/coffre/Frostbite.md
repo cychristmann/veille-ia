@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+  - community/Robin_Li
 ---
 
 # Frostbite
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Architect Labs]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

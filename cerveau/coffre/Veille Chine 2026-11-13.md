@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-11-15"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/SAP
 ---
 
 # Veille Chine 2026-11-13
@@ -29,4 +29,4 @@ tags:
 - [[Unisound]] - `references` [EXTRACTED]
 - [[Zhipu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/document #graphify/EXTRACTED #community/SAP

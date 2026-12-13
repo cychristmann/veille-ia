@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t2.md"
 type: "concept"
-community: "Dossier: Failles de chiffrement révélées par les IA"
+community: "Veille États-Unis 2026-11-27 : Sécurité et cybermenaces"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
+  - community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
 ---
 
 # JinJing XinNeng (01783)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces

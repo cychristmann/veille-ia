@@ -1,21 +1,28 @@
 ---
 type: community
-members: 8
+members: 15
 ---
 
 # RTX Spark
 
-**Members:** 8 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude_3]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
-- [[Géopolitique de l'IA]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
+- [[Mozilla]] - degree 3, connects to 1 community
+- [[ZAYA1.5 Diffusion]] - degree 2, connects to 1 community

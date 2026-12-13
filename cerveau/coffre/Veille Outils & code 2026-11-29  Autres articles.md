@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Veille Outils & code 2026-11-29 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

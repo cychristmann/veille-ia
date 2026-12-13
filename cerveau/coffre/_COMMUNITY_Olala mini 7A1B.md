@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[OVGcloud]] - concept - dossiers/2026-12-11-3.md
-- [[Olala mini 7A1B]] - concept - dossiers/2026-12-11-3.md
+- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 

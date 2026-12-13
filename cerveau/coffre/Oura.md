@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-09-t4.md"
+source_file: "veilles/veille-ia-us-2026-12-13-t7.md"
 type: "concept"
-community: "Zhao Liying"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zhao_Liying
+  - community/YouTube
 ---
 
 # Oura
 
 ## Connections
 - [[ARPA-H]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Régulation, Entreprises et Adoption]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Zhao_Liying
+#graphify/concept #graphify/EXTRACTED #community/YouTube

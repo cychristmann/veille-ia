@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "NCCN"
+community: "Suncly"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NCCN
+  - community/Suncly
 ---
 
 # Airtable
 
-#graphify/concept #graphify/EXTRACTED #community/NCCN
+#graphify/concept #graphify/EXTRACTED #community/Suncly

@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Veille France 2026-11-21 : Applications industrielles & produits
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Amazon Bedrock AgentCore]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
-- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
-- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[SailPoint]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
-- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
-- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
+- [[China]] - concept - dossiers/2026-11-28-3.md
+- [[Donald Trump]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
+- [[Orbital AI Infrastructure]] - concept - dossiers/2026-11-13-3.md
+- [[Pékin]] - concept - dossiers/2026-11-12-1.md
+- [[USA]] - concept - dossiers/2026-11-28-3.md
+- [[United States]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
+- [[World AI Cooperation Organization (WAICO)]] - concept - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Amazon Bedrock AgentCore]] - degree 15, connects to 6 communities
+- [[Donald Trump]] - degree 5, connects to 4 communities
+- [[China]] - degree 7, connects to 2 communities
+- [[Orbital AI Infrastructure]] - degree 3, connects to 2 communities
+- [[Megaspeed]] - degree 3, connects to 1 community
+- [[Alice Huang]] - degree 3, connects to 1 community

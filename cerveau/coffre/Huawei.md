@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[2026 Ascend Open Source Software Conference]] - `references` [EXTRACTED]
-- [[Ascend (昇腾)]] - `references` [EXTRACTED]
+- [[Ascend]] - `references` [EXTRACTED]
 - [[HarmonyOS]] - `references` [EXTRACTED]
 - [[Huawei Xingmang]] - `references` [EXTRACTED]
 - [[IT之家]] - `cites` [EXTRACTED]

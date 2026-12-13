@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t4.md"
 type: "concept"
-community: "AWS"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/IBM
 ---
 
 # Zu Jun
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nengke Technology]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/IBM

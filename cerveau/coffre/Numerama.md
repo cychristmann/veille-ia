@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0053.md"
-type: "document"
-community: "Projet de loi américain KYC pour modèles IA"
+source_file: "feuilletons/f-0077.md"
+type: "concept"
+community: "GPT-6 Astra"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
+  - community/GPT-6_Astra
 ---
 
 # Numerama
@@ -16,4 +16,4 @@ tags:
 - [[Projet de loi américain KYC pour modèles IA]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

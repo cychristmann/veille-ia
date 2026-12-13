@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - document - feuilletons/f-0064.md
-- [[US Legislation on AI Insurance Refusals]] - concept - feuilletons/f-0064.md
+- [[Bristol Myers Squibb (BMS)]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Medra]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 

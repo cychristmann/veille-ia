@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-21  Plateformes et intégrations IA]] - document - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
+- [[银河通用 (Galaxy General)]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # Veille Outils & code 2026-12-10 (T4)
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +25,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-10_T4
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NSA]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-10 (T4)]] - degree 3, connects to 1 community

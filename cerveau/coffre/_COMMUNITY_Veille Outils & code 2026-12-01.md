@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Veille Outils & code 2026-12-01
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
+- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
+- [[Feuilleton  L'IA bouleverse les mathématiques avec de nouvelles percées]] - document - feuilletons/f-0036.md
+- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Lean (logiciel)]] - concept - feuilletons/f-0036.md
+- [[Mathlib]] - concept - feuilletons/f-0036.md
+- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
+- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
+- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
 
 ## Top bridge nodes
-- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
-- [[Dan Ives]] - degree 2, connects to 1 community
-- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
-- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community
+- [[Hypothèse de Riemann]] - degree 10, connects to 4 communities
+- [[Mathlib]] - degree 2, connects to 1 community
+- [[Isabelle Gallagher]] - degree 2, connects to 1 community

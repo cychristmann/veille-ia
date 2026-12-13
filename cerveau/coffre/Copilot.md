@@ -17,13 +17,14 @@ tags:
 - [[GPT-6 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
+- [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
-- [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[GitHub Enterprise Server]] - `conceptually_related_to` [EXTRACTED]
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
 - [[MCP]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP) Server]] - `references` [EXTRACTED]
+- [[Neon]] - `references` [EXTRACTED]
 - [[Raspberry Pi 5]] - `references` [INFERRED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[Trello]] - `references` [EXTRACTED]
@@ -45,5 +46,7 @@ tags:
 - [[Veille Outils & code 2026-12-10 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

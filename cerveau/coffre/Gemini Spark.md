@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "LocalAI"
+community: "Edelbyte"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/Edelbyte
 ---
 
 # Gemini Spark
 
-#graphify/concept #graphify/EXTRACTED #community/LocalAI
+#graphify/concept #graphify/EXTRACTED #community/Edelbyte

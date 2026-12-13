@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t1.md"
 type: "concept"
-community: "Veille France 2026-12-12 : Régulation & Politiques"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12__Régulation__Politiques
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # Microsoft AI regulation proposals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-12  Régulation & Politiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-12__Régulation__Politiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

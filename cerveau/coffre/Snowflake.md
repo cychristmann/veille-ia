@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "concept"
-community: "Veille France 2026-11-12"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12
+  - community/Mistral_AI
 ---
 
 # Snowflake
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

@@ -1,26 +1,32 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Veille France 2026-11-24 : Marché et investissements IA
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AI证明了黎曼猜想？一份只有机器能读懂的证明，意义何在]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[AI遭遇血洗！英伟达蒸发18万亿，AI盛宴要落幕了吗？]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[All in AI，产业再造——中欧创业营15期正式启航]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Anthropic上市是AI的明斯基时刻]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[A股奇迹日！超150只个股涨停，物理AI板块全天强势]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - document - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[“AI赋能·电商助农”花都区2026年数字农业直播（短视频）技能竞赛]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[亚太市场周一全线走弱，全球AI交易继续挤泡沫]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[北汽产投刘培龙：AI热潮之下，盲目出手往往铩羽而归]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[大摩重算Meta(META.US)这本账：AI投入推高费用]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[AI“暖男”专坑阿姨，50多人被骗！快提醒长辈]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[AI编程工具烧钱真相：1700美元账单背后的成本控制指南]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[AI趋势速写：推理成本骤降、多模态操作与Agent落地]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[Token都花在哪儿了？OpenRouter最新报告揭示AI账单变化]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[Veille Chine 2026-12-13]] - document - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[WAICY]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[东亚银行]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[以AI赋能健康传播，湖南这场年会培育“品牌医生”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[北大附中]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[华东师大]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[四川农业大学]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[对AI极度悲观？大摩相信“最坏情景”已不会发生了]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[对话密码学研究者王更：AI带来的冲击像“海啸”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[湖北：AI赋能电网筑牢“寒战”防线]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[章庆元]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[边看边答，还会挑开口时机，首个流式视频理解模型发布]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[金山办公]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[香港WAIC当楼宇开始思考：AI正在重构一栋楼的价值]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +34,11 @@ members: 13
 TABLE source_file, type FROM #community/Veille_France_2026-11-24__Marché_et_investissements_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-13]] - degree 20, connects to 3 communities

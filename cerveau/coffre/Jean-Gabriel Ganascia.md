@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Claude"
+community: "Veille France 2026-11-15"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Claude
+  - community/Veille_France_2026-11-15
 ---
 
 # Jean-Gabriel Ganascia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Débats à Saint-Tropez]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Claude
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-15

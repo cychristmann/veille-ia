@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "document"
-community: "AWS"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS
+  - community/IBM
 ---
 
 # Veille Chine 2026-12-05 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Mengyuan AI]] - `references` [EXTRACTED]
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS
+#graphify/document #graphify/EXTRACTED #community/IBM

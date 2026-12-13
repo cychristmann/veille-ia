@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "concept"
-community: "AWS AI productivity tools"
+community: "Bureau of Industry and Security (BIS)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AI_productivity_tools
+  - community/Bureau_of_Industry_and_Security_BIS
 ---
 
 # Central South University
@@ -14,4 +14,4 @@ tags:
 - [[Academic Misconduct]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Recherche et Éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AI_productivity_tools
+#graphify/concept #graphify/EXTRACTED #community/Bureau_of_Industry_and_Security_BIS

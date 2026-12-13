@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
-- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
+- [[Amazon EC2 P6-B200]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Odyssey]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

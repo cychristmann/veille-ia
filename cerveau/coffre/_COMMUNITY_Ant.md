@@ -28,11 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
 
 ## Top bridge nodes
 - [[Ant]] - degree 6, connects to 2 communities

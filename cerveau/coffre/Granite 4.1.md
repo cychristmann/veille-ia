@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
 type: "code"
-community: "Veille France 2026-11-10 : Financement, marchés et IPO"
+community: "Veille Chine 2026-11-15 : IA industrielle et technologique"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+  - community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
 ---
 
 # Granite 4.1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LLMON]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique

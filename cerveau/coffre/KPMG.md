@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t6.md"
 type: "concept"
-community: "NSA"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/DeepMind
 ---
 
 # KPMG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

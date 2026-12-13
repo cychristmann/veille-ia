@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Central South University
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
-- [[Intelligence Artificielle]] - concept - feuilletons/f-0047.md
-- [[LibreOffice]] - concept - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +20,12 @@ members: 3
 TABLE source_file, type FROM #community/Central_South_University
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
+- [[Uber]] - degree 2, connects to 1 community

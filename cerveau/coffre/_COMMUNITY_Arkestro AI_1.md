@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Arkestro AI
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Lv Chengfei (Lv Xing)]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Taotian Group]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Veille Chine 2026-11-27  Éducation, recherche et société]] - document - veilles/veille-ia-cn-2026-11-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 

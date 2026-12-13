@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
+type: "concept"
 community: "SpaceX"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -33,6 +33,7 @@ tags:
 - [[Project Starmind]] - `references` [EXTRACTED]
 - [[Projet Kessel]] - `conceptually_related_to` [EXTRACTED]
 - [[SpaceXAI]] - `references` [EXTRACTED]
+- [[Starmind]] - `references` [EXTRACTED]
 - [[Starmind Project]] - `references` [EXTRACTED]
 - [[Starship]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
@@ -50,5 +51,6 @@ tags:
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

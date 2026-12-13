@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Apple
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Bharat Semi]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[Feuilleton Alibaba dévoile le modèle de base Qwen4-Max]] - document - feuilletons/f-0026.md
-- [[Hy4 flash]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[IA dans la santé]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[MotrixSim1.0]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Qwen4-Max]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[Veille Chine 2026-11-16  Modèles et fondations]] - document - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - document - veilles/veille-ia-fr-2026-11-16-t4.md
-- [[Veille France 2026-11-28  Santé et médecine]] - document - veilles/veille-ia-fr-2026-11-28-t4.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Vercel]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
+- [[Europe]] - concept - feuilletons/f-0078.md
+- [[French Army]] - concept - feuilletons/f-0078.md
+- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
+- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
+- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Tactical Route Planner]] - concept - dossiers/2026-12-10-3.md
+- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,18 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Samsung]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_MCP_1]]
+- 1 edge to [[_COMMUNITY_AI Act]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
-- [[Vercel]] - degree 3, connects to 2 communities
-- [[Hy4 flash]] - degree 3, connects to 2 communities
-- [[Qwen4-Max]] - degree 6, connects to 1 community
-- [[Veille France 2026-11-28  Santé et médecine]] - degree 2, connects to 1 community
+- [[Emmanuel Macron]] - degree 16, connects to 9 communities

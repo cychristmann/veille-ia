@@ -1,24 +1,18 @@
 ---
 type: community
-members: 11
+members: 5
 ---
 
 # Veille Chine 2026-11-17
 
-**Members:** 11 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI 新业态纳税]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[Google Cloud]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Industrial AI]] - concept - veilles/veille-ia-cn-2026-11-17-t1.md
-- [[Kinexys]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling Image 4.0]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Pedestal AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Veille Chine 2026-11-17]] - document - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[Veille Chine 2026-11-18  Financement et marché]] - document - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[苹果手机 AI 功能]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
-- [[识渊科技]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
+- [[Franklin Templeton]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[JPMorgan Chase]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[United Airlines]] - concept - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - document - veilles/veille-ia-us-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-17]] - degree 11, connects to 6 communities
-- [[Kinexys]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - degree 5, connects to 2 communities
+- [[United Airlines]] - degree 3, connects to 1 community

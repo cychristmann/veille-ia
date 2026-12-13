@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille France 2026-11-30 : Usages sociétaux et éthiques
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anne Josiane Kouam]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[IA agentique  de l'artisanat du code à l'industrialisation souveraine]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Lumo (Proton)]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Samsung QuickStar]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
+- [[iFlytek (科大讯飞)]] - degree 2, connects to 1 community

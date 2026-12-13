@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Chine 2026-11-12 : Anthropic et concurrence
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
-- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
-- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
-- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
-- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
+- [[AI转型与碳硅能力——“非凡2026”调研报告]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[DoorDash AI Agent]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[JioHotstar AI Coding Agent Study]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[Veille Chine 2026-11-27  Agents et applications métier]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[猎聘招聘智能体Lily]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[生成式人工智能零售业全景深化白皮书（2026）]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

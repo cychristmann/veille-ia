@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "ChatGPT Wallet"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/ChatGPT_Wallet
 ---
 
 # Veille Outils & code 2026-12-12
@@ -19,4 +19,4 @@ tags:
 - [[Qwen-SVG]] - `references` [EXTRACTED]
 - [[aiXcoder Open-Sources aiXdecision-4B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/document #graphify/EXTRACTED #community/ChatGPT_Wallet

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-11"
+community: "Datasette"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11
+  - community/Datasette
 ---
 
 # Model 7
@@ -15,4 +15,4 @@ tags:
 - [[Veille Outils & code 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Sécurité, risques et usages malveillants]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Datasette

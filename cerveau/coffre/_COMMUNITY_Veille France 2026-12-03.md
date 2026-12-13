@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Veille France 2026-12-03
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI in Health and Wellness]] - concept - veilles/veille-ia-us-2026-11-20-t2.md
-- [[Veille États-Unis 2026-11-20  Applications santé et bien‑être]] - document - veilles/veille-ia-us-2026-11-20-t2.md
+- [[GPT-6 Cyber]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - document - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[orjson]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

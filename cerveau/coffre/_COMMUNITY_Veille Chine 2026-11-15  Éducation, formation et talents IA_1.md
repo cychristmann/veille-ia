@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI-Guided Drug Discovery]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Enamine]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[NamuICT]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
 
 ## Live Query (requires Dataview plugin)
 

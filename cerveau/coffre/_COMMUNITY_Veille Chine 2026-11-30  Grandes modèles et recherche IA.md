@@ -1,14 +1,13 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Veille Chine 2026-11-30 : Grandes modèles et recherche IA
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[DPC Ireland]] - concept - dossiers/2026-12-08-3.md
 - [[Emi]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
 - [[TikTok]] - code - dossiers/2026-12-08-3.md
 - [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
@@ -25,16 +24,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Meta]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Meta]]
 - 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-20]] - degree 9, connects to 6 communities
-- [[DPC Ireland]] - degree 3, connects to 2 communities
 - [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community
+- [[TikTok]] - degree 3, connects to 1 community

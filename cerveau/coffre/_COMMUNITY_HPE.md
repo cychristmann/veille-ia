@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # HPE
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[DORA]] - concept - dossiers/2026-12-04-3.md
+- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 

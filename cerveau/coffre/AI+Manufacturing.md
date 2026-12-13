@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t2.md"
 type: "concept"
-community: "AWS credsd daemon"
+community: "ARPA-H"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_credsd_daemon
+  - community/ARPA-H
 ---
 
 # AI+Manufacturing
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13  Industrie et fabrication]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon
+#graphify/concept #graphify/EXTRACTED #community/ARPA-H

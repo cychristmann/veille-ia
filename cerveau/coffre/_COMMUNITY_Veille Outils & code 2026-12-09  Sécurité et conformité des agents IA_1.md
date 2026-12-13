@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-09  Sécurité et conformité des agents IA]] - document - veilles/veille-ia-dev-2026-12-09-t4.md
+- [[Marvel]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 

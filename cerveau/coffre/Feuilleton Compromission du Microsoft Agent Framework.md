@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Qwen"
+community: "Feuilleton: Compromission du Microsoft Agent Framework"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
 ---
 
 # Feuilleton: Compromission du Microsoft Agent Framework
@@ -19,4 +19,4 @@ tags:
 - [[The New Stack]] - `cites` [EXTRACTED]
 - [[wiz.io]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework

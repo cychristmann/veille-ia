@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Bureau of Industry and Security (BIS)]] - concept - dossiers/2026-11-29-3.md
-- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
+- [[AI Security Regulation]] - concept - veilles/veille-ia-sec-2026-12-13-t5.md
+- [[Veille Sécurité IA 2026-12-13 (T5)]] - document - veilles/veille-ia-sec-2026-12-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

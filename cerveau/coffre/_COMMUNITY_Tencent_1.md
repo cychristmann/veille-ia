@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Tencent
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +21,9 @@ members: 3
 TABLE source_file, type FROM #community/Tencent
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude_1]]
+
+## Top bridge nodes
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community

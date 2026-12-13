@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Affaire de triche IA au baccalauréat sud‑coréen  le ministre de l’Éducation démissionne]] - document - dossiers/2026-11-22-2.md
+- [[Pentera Apps]] - concept - veilles/veille-ia-sec-2026-12-11-t4.md
+- [[Veille Sécurité IA 2026-12-11 T4]] - document - veilles/veille-ia-sec-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Recherche et santé"
+community: "Graph Neural Networks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Recherche_et_santé
+  - community/Graph_Neural_Networks
 ---
 
 # Graph Neural Networks
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Recherche_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Graph_Neural_Networks

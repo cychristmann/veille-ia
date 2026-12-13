@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t1.md"
 type: "document"
-community: "IBM"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/DeepMind
 ---
 
 # Veille Outils & code 2026-12-09
@@ -28,4 +28,4 @@ tags:
 - [[Zscaler AI agent security tools]] - `references` [EXTRACTED]
 - [[theCloaq]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/DeepMind

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "Anthropic IPO"
+community: "Cyberattaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Anthropic_IPO
+  - community/Cyberattaques_assistées_par_IA
 ---
 
 # CGI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Anthropic_IPO
+#graphify/concept #graphify/EXTRACTED #community/Cyberattaques_assistées_par_IA

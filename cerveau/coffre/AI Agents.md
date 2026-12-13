@@ -1,20 +1,20 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "Veille Outils & code 2026-11-22"
+community: "AI Agents"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/AI_Agents
 ---
 
 # AI Agents
 
 ## Connections
-- [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[Agent Substrate]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [EXTRACTED]
+- [[Artex]] - `conceptually_related_to` [EXTRACTED]
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/code #graphify/EXTRACTED #community/AI_Agents

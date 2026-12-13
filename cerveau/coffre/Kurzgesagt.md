@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "concept"
-community: "Technical Marking"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Kurzgesagt
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Kottke.org]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t1.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Recherche, innovation et futur de l’IA"
+community: "Veille Outils & code 2026-12-03 T7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
+  - community/Veille_Outils__code_2026-12-03_T7
 ---
 
 # L’IA a appris ma manière de faire, comme un stagiaire
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-28  Société et politique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03_T7

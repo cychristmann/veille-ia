@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17 (T4)"
+community: "Veille Chine 2026-11-26 : Autres articles"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-11-17_T4
+  - community/Veille_Chine_2026-11-26__Autres_articles
 ---
 
 # FBI AI Threat Reports
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16  Sécurité, éthique et marché financier]] - `cites` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-17_T4
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-26__Autres_articles

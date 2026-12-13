@@ -15,6 +15,7 @@ tags:
 - [[Alibaba]] - `references` [EXTRACTED]
 - [[Canva]] - `references` [EXTRACTED]
 - [[DaisyRose-27B]] - `references` [EXTRACTED]
+- [[ETA0-27B]] - `references` [EXTRACTED]
 - [[Laminar]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Qwen4-35B-A3B]] - `conceptually_related_to` [EXTRACTED]

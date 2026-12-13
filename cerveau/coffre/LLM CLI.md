@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t2.md"
 type: "concept"
-community: "Datasette"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Veille_France_2026-11-26
 ---
 
 # LLM CLI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Datasette]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

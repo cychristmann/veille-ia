@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t4.md"
 type: "concept"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "Veille France 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/Veille_France_2026-12-07
 ---
 
 # Does AI Coding Make Secrets Sprawl Worse in CI/CD Pipelines?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-07

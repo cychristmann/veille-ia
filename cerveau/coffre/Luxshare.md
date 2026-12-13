@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-1.md"
 type: "concept"
-community: "OpenRouter"
+community: "Aolian (Shanghai) Supply Chain Management"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenRouter
+  - community/Aolian_Shanghai_Supply_Chain_Management
 ---
 
 # Luxshare
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aolian (Shanghai) Supply Chain Management]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenRouter
+#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management

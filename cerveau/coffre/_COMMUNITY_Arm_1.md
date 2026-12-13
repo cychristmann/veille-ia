@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # Arm
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Literacy]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

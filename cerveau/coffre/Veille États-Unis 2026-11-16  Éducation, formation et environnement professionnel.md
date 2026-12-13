@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t3.md"
 type: "document"
-community: "Nemotron 3 Nano"
+community: "LEO Technologies"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/LEO_Technologies
 ---
 
 # Veille États-Unis 2026-11-16 : Éducation, formation et environnement professionnel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Deploying AI into Workplaces What Leaders Need to Know]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/document #graphify/EXTRACTED #community/LEO_Technologies

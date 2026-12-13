@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0028.md"
 type: "document"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "Artex"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Artex
 ---
 
 # Feuilleton: L’outil de piratage IA ARTEX survit après suppression sur GitHub
 
 ## Connections
-- [[ARTEX]] - `references` [EXTRACTED]
+- [[Artex]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/document #graphify/EXTRACTED #community/Artex

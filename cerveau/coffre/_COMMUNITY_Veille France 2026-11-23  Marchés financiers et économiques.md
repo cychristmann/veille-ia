@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Archon]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
+- [[How to Test LLM State Tracking With a StateBench-Style Deployment Log]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

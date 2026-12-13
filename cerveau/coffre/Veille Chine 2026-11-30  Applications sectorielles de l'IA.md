@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t5.md"
 type: "document"
-community: "Veille France 2026-11-10"
+community: "Feuilleton: Débat intensifié sur le contrôle et les risques de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10
+  - community/Feuilleton_Débat_intensifié_sur_le_contrôle_et_les_risques_de_lIA
 ---
 
 # Veille Chine 2026-11-30 : Applications sectorielles de l'IA
@@ -19,4 +19,4 @@ tags:
 - [[至顶网]] - `cites` [EXTRACTED]
 - [[西藏自治区科学技术厅]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Débat_intensifié_sur_le_contrôle_et_les_risques_de_lIA

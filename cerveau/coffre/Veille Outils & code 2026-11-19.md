@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t2.md"
 type: "document"
-community: "Copilot"
+community: "Neon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Neon
 ---
 
 # Veille Outils & code 2026-11-19
@@ -13,6 +13,6 @@ tags:
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
-- [[Gemini 4 Neon]] - `references` [EXTRACTED]
+- [[Neon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Neon

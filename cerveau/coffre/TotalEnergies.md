@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Saft"
+community: "Agent Investigations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Saft
+  - community/Agent_Investigations
 ---
 
 # TotalEnergies
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Saft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Saft
+#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Veille France 2026-12-06 : Sécurité et chiffrement"
+community: "Cyberattaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06__Sécurité_et_chiffrement
+  - community/Cyberattaques_assistées_par_IA
 ---
 
 # Feuilleton : Intensification des cyberattaques et exfiltrations de données assistées par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cyberattaques assistées par IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06__Sécurité_et_chiffrement
+#graphify/document #graphify/EXTRACTED #community/Cyberattaques_assistées_par_IA

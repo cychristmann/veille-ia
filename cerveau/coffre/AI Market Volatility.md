@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t2.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Claude_Code
 ---
 
 # AI Market Volatility
@@ -17,4 +17,4 @@ tags:
 - [[Veille États-Unis 2026-11-25  Impact économique et marchés]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26  Impact économique et marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

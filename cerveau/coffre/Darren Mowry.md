@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "Copilot"
+community: "Neon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Neon
 ---
 
 # Darren Mowry
 
 ## Connections
-- [[Gemini 4 Neon]] - `references` [EXTRACTED]
+- [[Neon]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/Neon

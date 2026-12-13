@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t4.md"
 type: "concept"
-community: "Zhao Liying"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zhao_Liying
+  - community/YouTube
 ---
 
 # ARPA-H
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Oura]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Zhao_Liying
+#graphify/concept #graphify/EXTRACTED #community/YouTube

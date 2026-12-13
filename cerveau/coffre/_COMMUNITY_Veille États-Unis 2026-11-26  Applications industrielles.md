@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agentic Commerce Measurement]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[NIQ and Similarweb]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Elvis Presley]] - concept - veilles/veille-ia-us-2026-11-09-t4.md
+- [[Veille États-Unis 2026-11-09 (Applications)]] - document - veilles/veille-ia-us-2026-11-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 

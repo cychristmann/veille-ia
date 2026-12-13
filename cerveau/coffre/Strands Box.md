@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Amazon Bedrock AgentCore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Amazon_Bedrock_AgentCore
 ---
 
 # Strands Box
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/code #graphify/EXTRACTED #community/Amazon_Bedrock_AgentCore

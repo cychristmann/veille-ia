@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Chine 2026-11-28 : Infrastructure et calcul
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Caixin]] - concept - feuilletons/f-0021.md
+- [[battle.training]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[reyxnal-vector]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

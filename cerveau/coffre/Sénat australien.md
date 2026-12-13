@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-1.md"
 type: "concept"
-community: "Claude"
+community: "Samsung"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Samsung
 ---
 
 # Sénat australien
@@ -14,4 +14,4 @@ tags:
 - [[Dario Amodei]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Samsung

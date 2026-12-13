@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "SpaceX"
+community: "Veille France 2026-11-21 : Applications industrielles & produits"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_France_2026-11-21__Applications_industrielles__produits
 ---
 
 # China
@@ -19,4 +19,4 @@ tags:
 - [[United States]] - `conceptually_related_to` [EXTRACTED]
 - [[World AI Cooperation Organization (WAICO)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits

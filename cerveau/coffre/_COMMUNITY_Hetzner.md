@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Genesis Molecular AI]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Gilead Sciences]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
+- [[Xi Jinping]] - concept - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,31 +1,32 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Copilot
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AA Coding Agent]] - concept - feuilletons/f-0010.md
 - [[AI HAT+ 2]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[Azure DevOps]] - code - veilles/veille-ia-dev-2026-12-04-t1.md
+- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
 - [[Copilot]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
 - [[Cypress]] - code - veilles/veille-ia-dev-2026-12-04-t1.md
-- [[Darren Mowry]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[GPT-6.2 Sol]] - concept - feuilletons/f-0010.md
-- [[Gemini 4 Neon]] - concept - feuilletons/f-0010.md
 - [[GitHub Code Scanning]] - concept - veilles/veille-ia-dev-2026-11-14-t5.md
 - [[GitHub Enterprise Server]] - concept - veilles/veille-ia-dev-2026-11-14-t5.md
 - [[Model Context Protocol (MCP) Server]] - concept - veilles/veille-ia-dev-2026-12-04-t1.md
-- [[Opus 5.5]] - concept - feuilletons/f-0010.md
+- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
 - [[Raspberry Pi 5]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
-- [[Shengquan Group]] - concept - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
 - [[Trello]] - code - veilles/veille-ia-dev-2026-12-04-t1.md
-- [[Veille Chine 2026-11-11  Technologie et infrastructure]] - document - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
 - [[Veille Outils & code 2026-11-14  Gestion et gouvernance du code IA]] - document - veilles/veille-ia-dev-2026-11-14-t5.md
-- [[Veille Outils & code 2026-11-19]] - document - veilles/veille-ia-dev-2026-11-19-t2.md
+- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[datasette-maplibre]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,38 +36,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 4 edges to [[_COMMUNITY_DeepMind]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-01_1]]
-- 2 edges to [[_COMMUNITY_GPT-6 Astra]]
-- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
+- 3 edges to [[_COMMUNITY_Neon]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
+- 2 edges to [[_COMMUNITY_Claude Code_1]]
+- 2 edges to [[_COMMUNITY_Storm-3358]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_MCP]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Technical Marking_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Amazon Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Qwen4-Max]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[Copilot]] - degree 34, connects to 19 communities
-- [[Gemini 4 Neon]] - degree 14, connects to 7 communities
-- [[Opus 5.5]] - degree 7, connects to 4 communities
-- [[GPT-6.2 Sol]] - degree 7, connects to 4 communities
-- [[Veille Outils & code 2026-11-19]] - degree 3, connects to 1 community
+- [[Copilot]] - degree 37, connects to 21 communities
+- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 8 communities
+- [[VS Code]] - degree 3, connects to 1 community
+- [[datasette-maplibre]] - degree 2, connects to 1 community
+- [[Tokendoctor]] - degree 2, connects to 1 community

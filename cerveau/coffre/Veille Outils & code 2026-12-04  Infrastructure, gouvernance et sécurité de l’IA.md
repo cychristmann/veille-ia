@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA"
+community: "Nemotron 3 Nano"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+  - community/Nemotron_3_Nano
 ---
 
 # Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA
@@ -14,4 +14,4 @@ tags:
 - [[HPE AI Governance Tools]] - `references` [EXTRACTED]
 - [[ScyllaDB]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Nemotron_3_Nano

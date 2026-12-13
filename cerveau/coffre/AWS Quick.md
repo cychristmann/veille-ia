@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
-type: "concept"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
+type: "code"
+community: "Veille Outils & code 2026-11-16"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # AWS Quick
 
 ## Connections
+- [[Amazon]] - `references` [EXTRACTED]
 - [[CentralSquare Technologies]] - `references` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]
 - [[Meta Ads]] - `conceptually_related_to` [EXTRACTED]
@@ -18,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

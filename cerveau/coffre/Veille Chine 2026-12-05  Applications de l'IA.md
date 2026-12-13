@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t3.md"
 type: "document"
-community: "AWS"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS
+  - community/IBM
 ---
 
 # Veille Chine 2026-12-05 : Applications de l'IA
@@ -14,4 +14,4 @@ tags:
 - [[Doubao AI Colleague]] - `references` [EXTRACTED]
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS
+#graphify/document #graphify/EXTRACTED #community/IBM

@@ -1794,7 +1794,7 @@
    "id": "2026-12-10-1",
    "date": "2026-12-10",
    "echeance": "2026-12-13",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "NVIDIA",
    "sections": [
     "us"
@@ -1810,13 +1810,15 @@
    "probabilite_ia": 0.7,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 11,
+   "resolu_le": "2026-12-13"
   },
   {
    "id": "2026-12-10-2",
    "date": "2026-12-10",
    "echeance": "2026-12-13",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Google",
    "sections": [
     "fr",
@@ -1835,13 +1837,15 @@
    "probabilite_ia": 0.65,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 21,
+   "resolu_le": "2026-12-13"
   },
   {
    "id": "2026-12-10-3",
    "date": "2026-12-10",
    "echeance": "2026-12-13",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "AI Agents",
    "sections": [
     "fr",
@@ -1860,7 +1864,9 @@
    "probabilite_ia": 0.65,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 12,
+   "resolu_le": "2026-12-13"
   },
   {
    "id": "2026-12-11-1",
@@ -2000,6 +2006,76 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-13-1",
+   "date": "2026-12-13",
+   "echeance": "2026-12-16",
+   "statut": "en_cours",
+   "entite": "Anthropic",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 31,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "Anthropic : au moins 31 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Anthropic a récemment annoncé un partenariat majeur en Europe, ce qui devrait booster les mentions dans toutes les sections pendant les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-13-2",
+   "date": "2026-12-13",
+   "echeance": "2026-12-16",
+   "statut": "en_cours",
+   "entite": "Google",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "Google : au plus 8 articles (France) sur les 3 prochains jours",
+   "raisonnement": "Après le pic de couverture de Google en France la semaine dernière, l'intérêt semble retomber, rendant le plafond de 8 articles très plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.58,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-13-3",
+   "date": "2026-12-13",
+   "echeance": "2026-12-16",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Gemini a lancé une nouvelle API pour les développeurs, ce qui devrait générer au moins 4 mentions dans les outils & code dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
    "methode": "melange"
   }
  ]

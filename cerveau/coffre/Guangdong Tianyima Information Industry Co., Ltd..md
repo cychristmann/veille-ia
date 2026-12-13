@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Infrastructure et matériel"
+community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Infrastructure_et_matériel
+  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
 ---
 
 # Guangdong Tianyima Information Industry Co., Ltd.
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-18  Infrastructure et matériel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Infrastructure_et_matériel
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation

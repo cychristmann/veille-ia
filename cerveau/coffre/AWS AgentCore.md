@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t4.md"
 type: "concept"
-community: "Gouvernement chinois"
+community: "Rongshu Investment"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gouvernement_chinois
+  - community/Rongshu_Investment
 ---
 
 # AWS AgentCore
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois
+#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment

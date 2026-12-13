@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Philippe Bihouix"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Philippe_Bihouix
 ---
 
 # US Legislation on AI Insurance Refusals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix

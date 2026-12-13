@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t4.md"
 type: "concept"
-community: "Dell"
+community: "Veille France 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dell
+  - community/Veille_France_2026-12-06
 ---
 
 # Hugging Face Security Incident
@@ -14,4 +14,4 @@ tags:
 - [[Raspberry Pi OS Security]] - `conceptually_related_to` [INFERRED]
 - [[Veille Outils & code 2026-12-01  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dell
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06

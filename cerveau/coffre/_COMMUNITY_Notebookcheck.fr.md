@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Notebookcheck.fr
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[servicesmobiles.fr]] - document - dossiers/2026-11-30-2.md
+- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
 
 ## Live Query (requires Dataview plugin)
 

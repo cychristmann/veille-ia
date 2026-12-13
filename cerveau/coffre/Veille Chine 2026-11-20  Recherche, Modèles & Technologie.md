@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Veille Outils & code 2026-12-04 : Nouveaux modèles et fondations IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Veille_Outils__code_2026-12-04__Nouveaux_modèles_et_fondations_IA
 ---
 
 # Veille Chine 2026-11-20 : Recherche, Modèles & Technologie
@@ -16,4 +16,4 @@ tags:
 - [[Dalian University AI Platform]] - `references` [EXTRACTED]
 - [[Gemini 4 Argon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Nouveaux_modèles_et_fondations_IA

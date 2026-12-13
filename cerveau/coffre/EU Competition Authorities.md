@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-2.md"
 type: "concept"
-community: "Discovery Loop"
+community: "Broadcom"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/Broadcom
 ---
 
 # EU Competition Authorities
@@ -14,4 +14,4 @@ tags:
 - [[Alphabet]] - `references` [EXTRACTED]
 - [[Digital Markets Act]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/Broadcom

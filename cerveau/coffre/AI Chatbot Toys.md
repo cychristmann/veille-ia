@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0045.md"
 type: "concept"
-community: "AI Chatbot Toys"
+community: "NCCN"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Chatbot_Toys
+  - community/NCCN
 ---
 
 # AI Chatbot Toys
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Chatbot_Toys
+#graphify/concept #graphify/EXTRACTED #community/NCCN

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
+source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
 type: "concept"
 community: "DeepSeek"
 tags:
@@ -11,16 +11,24 @@ tags:
 # DeepSeek
 
 ## Connections
-- [[Ascend (昇腾)]] - `references` [EXTRACTED]
+- [[Ascend]] - `references` [EXTRACTED]
+- [[CATL]] - `references` [EXTRACTED]
+- [[DeepSeek Flash]] - `references` [EXTRACTED]
+- [[DeepSeek V4 Pro]] - `references` [EXTRACTED]
+- [[Dossier DeepSeek IPO 2026]] - `references` [EXTRACTED]
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Département de la Sécurité intérieure (USA)]] - `references` [EXTRACTED]
+- [[Feuilleton La pépite chinoise DeepSeek vise une entrée en bourse]] - `references` [EXTRACTED]
+- [[Feuilleton Nvidia et les contrôles stricts de puces face aux stratégies chinoises]] - `references` [EXTRACTED]
 - [[LobsterAI 3.0]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[Open Weights Models]] - `conceptually_related_to` [INFERRED]
 - [[R1 Model]] - `references` [EXTRACTED]
+- [[Tencent]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-21  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Sécurité, cybersécurité et infrastructure IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-25]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
@@ -28,5 +36,6 @@ tags:
 - [[Veille États-Unis 2026-11-21  Régulation & Géopolitique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28]] - `references` [EXTRACTED]
 - [[Yan Shuicheng]] - `references` [EXTRACTED]
+- [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/DeepSeek

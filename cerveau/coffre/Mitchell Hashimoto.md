@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-29 : IA appliquée à la santé, à l’éducation et aux services publics"
+community: "Veille États-Unis 2026-11-30 : Éthique, société et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics
+  - community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation
 ---
 
 # Mitchell Hashimoto
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ghostty]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation

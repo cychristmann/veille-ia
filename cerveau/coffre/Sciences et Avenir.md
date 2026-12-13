@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "Claude Data"
+community: "Veille États-Unis 2026-12-07 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Data
+  - community/Veille_États-Unis_2026-12-07__Autres_articles
 ---
 
 # Sciences et Avenir
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Data
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Autres_articles

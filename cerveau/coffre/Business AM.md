@@ -1,16 +1,13 @@
 ---
-source_file: "feuilletons/f-0058.md"
+source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "Feuilleton : Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA"
+community: "Veille France 2026-11-28 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA
+  - community/Veille_France_2026-11-28__Autres_articles
 ---
 
 # Business AM
 
-## Connections
-- [[Feuilleton  OpenAI voit son chiffre d’affaires annuel à 50 milliards]] - `cites` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles

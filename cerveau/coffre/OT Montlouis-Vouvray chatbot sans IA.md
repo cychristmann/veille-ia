@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t5.md"
 type: "concept"
-community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+  - community/Veille_Chine_2026-12-02
 ---
 
 # OT Montlouis-Vouvray chatbot sans IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

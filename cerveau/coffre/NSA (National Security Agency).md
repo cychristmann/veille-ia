@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0067.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17
+  - community/NSA_National_Security_Agency
 ---
 
 # NSA (National Security Agency)
@@ -19,4 +19,4 @@ tags:
 - [[RSA]] - `references` [EXTRACTED]
 - [[X25519]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

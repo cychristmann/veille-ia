@@ -1,0 +1,1483 @@
+{
+  "region": "dev",
+  "genere_a": "2026-12-13T14:22:45.044970+01:00",
+  "heures": 48,
+  "nombre_demande": 50,
+  "nombre_articles": 50,
+  "synthese": "Les dernières heures ont été marquées par une avalanche de lancements de nouveaux modèles IA, dont GPT‑6.3 Astra et Claude Code, souvent présentés avec des fonctionnalités de persistance ou de gestion d’agents. Parallèlement, une multitude d’outils d’assistance au codage – Codex en mode persistant, agents Bedrock, plugins Superpowers – sont mis à disposition pour accélérer le développement logiciel. Les acteurs publient aussi de nombreux benchmarks et comparaisons de coûts afin d’orienter les choix technologiques. L’infrastructure cloud se voit enrichie de nouveaux modèles et d’APIs, tandis que la sécurité reste une préoccupation centrale avec des initiatives législatives et des contrôles techniques visant à limiter les risques liés aux agents IA.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont été marquées par une avalanche de lancements de nouveaux modèles IA, dont GPT‑6.3 Astra et Claude Code, souvent présentés avec des fonctionnalités de persistance ou de gestion d’agents. Parallèlement, une multitude d’outils d’assistance au codage – Codex en mode persistant, agents Bedrock, plugins Superpowers – sont mis à disposition pour accélérer le développement logiciel. Les acteurs publient aussi de nombreux benchmarks et comparaisons de coûts afin d’orienter les choix technologiques. L’infrastructure cloud se voit enrichie de nouveaux modèles et d’APIs, tandis que la sécurité reste une préoccupation centrale avec des initiatives législatives et des contrôles techniques visant à limiter les risques liés aux agents IA."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "GitHub Changelog": [
+      10,
+      3,
+      3,
+      "2026-12-12"
+    ],
+    "GitHub Blog": [
+      10,
+      0,
+      0,
+      "2026-12-10"
+    ],
+    "Simon Willison": [
+      30,
+      5,
+      5,
+      "2026-12-12"
+    ],
+    "Hugging Face": [
+      937,
+      0,
+      0,
+      "2026-12-11"
+    ],
+    "Latent Space": [
+      20,
+      2,
+      2,
+      "2026-12-12"
+    ],
+    "The New Stack": [
+      26,
+      9,
+      10,
+      "2026-12-12"
+    ],
+    "InfoQ": [
+      15,
+      0,
+      0,
+      "2026-12-11"
+    ],
+    "InfoWorld": [
+      20,
+      0,
+      0,
+      "2026-12-11"
+    ],
+    "Hacker News": [
+      20,
+      1,
+      20,
+      "2026-12-13"
+    ],
+    "dev.to": [
+      12,
+      12,
+      12,
+      "2026-12-13"
+    ],
+    "OpenAI": [
+      1459,
+      1,
+      1,
+      "2026-12-11"
+    ],
+    "MarkTechPost": [
+      10,
+      5,
+      5,
+      "2026-12-13"
+    ],
+    "The Decoder": [
+      10,
+      10,
+      10,
+      "2026-12-13"
+    ],
+    "Product Hunt": [
+      50,
+      6,
+      10,
+      "2026-12-12"
+    ],
+    "Vercel": [
+      100,
+      0,
+      0,
+      "2026-12-11"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      0,
+      "2026-12-10"
+    ],
+    "Cursor": [
+      50,
+      0,
+      0,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      1,
+      1,
+      "2026-12-11"
+    ],
+    "Towards Data Science": [
+      20,
+      0,
+      2,
+      "2026-12-12"
+    ],
+    "Korben": [
+      40,
+      1,
+      6,
+      "2026-12-13"
+    ],
+    "Blog du Modérateur": [
+      30,
+      0,
+      0,
+      "2026-12-11"
+    ],
+    "HackerNoon": [
+      20,
+      9,
+      20,
+      "2026-12-13"
+    ],
+    "Crypto Briefing": [
+      30,
+      12,
+      30,
+      "2026-12-13"
+    ],
+    "DevOps.com": [
+      50,
+      1,
+      1,
+      "2026-12-11"
+    ],
+    "IT Brief Australia": [
+      10,
+      3,
+      3,
+      "2026-12-12"
+    ],
+    "news.lavx.hu": [
+      50,
+      14,
+      50,
+      "2026-12-13"
+    ],
+    "TOKENPOST": [
+      50,
+      5,
+      50,
+      "2026-12-13"
+    ],
+    "01net": [
+      30,
+      10,
+      30,
+      "2026-12-13"
+    ],
+    "NeoTeo": [
+      50,
+      14,
+      50,
+      "2026-12-13"
+    ],
+    "Superpower Daily": [
+      50,
+      41,
+      50,
+      "2026-12-13"
+    ],
+    "The Register": [
+      50,
+      3,
+      12,
+      "2026-12-13"
+    ],
+    "Google Actualités": [
+      53,
+      53,
+      53,
+      "2026-12-13"
+    ]
+  },
+  "titre_section": "outils & code",
+  "themes": [
+    {
+      "nom": "Nouveaux modèles et versions",
+      "resume": "Une vague de publications annonce les dernières itérations de modèles IA : GPT‑6.3 Astra, Claude Code, Claude Managed Agents, ainsi que des déclinaisons spécialisées comme Codex Persistent Mode. Plusieurs acteurs (OpenAI, Anthropic, Huawei, Cloudflare) mettent en avant des améliorations de performances, de coût ou de compatibilité.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Annonce officielle d’OpenAI GPT‑6.3 Astra, lancement majeur",
+          "couverture": 1,
+          "titre": "Introducing GPT‑6.3 Astra",
+          "source": "OpenAI",
+          "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "date": "2026-12-11T19:00:00+00:00",
+          "resume": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "titre_fr": "Présentation de GPT‑6.3 Astra"
+        },
+        {
+          "note": 7,
+          "motif": "Publication de performances GPT‑6.3 Astra, donnée clé pour développeurs",
+          "couverture": 1,
+          "titre": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+          "date": "2026-12-13T03:17:46+00:00",
+          "resume": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first o",
+          "titre_fr": "OpenAI publie GPT‑6.3 Astra : 67,3 % sur Terminal‑Bench 4.1 au même prix"
+        },
+        {
+          "note": 6,
+          "motif": "Résumé des nouveautés GPT‑6.3, bonnes références de fonctionnalités",
+          "couverture": 1,
+          "titre": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "source": "Latent Space",
+          "lien": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+          "date": "2026-12-12T04:30:34+00:00",
+          "resume": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+          "titre_fr": "[AINews] GPT‑6.3 Astra : le cadeau du 11e anniversaire d’OpenAI, plus intelligent, 3 fois moins cher par tâche, audio/vidéo natifs, incroyable en rendu 3D, mode persistant"
+        },
+        {
+          "note": 5,
+          "motif": "Baisse de performance de Claude Code, donnée intéressante pour utilisateurs",
+          "couverture": 1,
+          "titre": "Claude Code Drops Below Half of T3 Code Turns, to 46.6%",
+          "source": "FourWeekMBA",
+          "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUDlKWVpqeHJmSHA2X01IRVNjb2NBSEJjOU1tbkFxVEhOZWloR196clFoOTBCaUxrQUhFRjJMMndFU1NFWFk3SEQtQmVUVldnT2pPcGpkdERmcE5tSk8zWHNNWlg1bElDX1RjcnJqaXBqbEVNMXpZdGJ0QWhzajZBVFRRWFQwWjRr?oc=5",
+          "date": "2026-12-13T07:41:17+00:00",
+          "resume": "",
+          "titre_fr": "Claude Code chute sous la moitié des tours T3, à 46,6 %"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce multilingue de GPT‑6.3, peu de nouveauté technique",
+          "couverture": 1,
+          "titre": "OpenAI rilascia GPT-6.3 Astra, audio e video nativi in ChatGPT e più autonomia in Codex",
+          "source": "01net",
+          "lien": "https://www.01net.it/openai-gpt-6-3-astra/",
+          "date": "2026-12-12T07:00:53+00:00",
+          "resume": "Gli agenti di Codex possono lavorare sulla stessa richiesta anche per oltre 24 ore. In ChatGPT triplicano le quote di Astra per gli abbonati Plus, Pro e Business, mentre le tariffe delle API restano invariate. L'articolo OpenAI rilascia GPT-6.3 Astra, audio e video nativi in ChatGPT e più autonomia ",
+          "titre_fr": "OpenAI publie GPT‑6.3 Astra, audio et vidéo natifs dans ChatGPT et plus d’autonomie dans Codex"
+        },
+        {
+          "note": 4,
+          "motif": "Option beta pour Chat+Code, promotion plutôt qu’innovation",
+          "couverture": 1,
+          "titre": "Claude: reportan una opción beta para unir Chat y Code",
+          "source": "NeoTeo",
+          "lien": "https://www.neoteo.com/es/claude-reportan-una-opcion-beta-para-unir-chat-y-code",
+          "date": "2026-12-13T09:43:21+00:00",
+          "resume": "TestingCatalog describió una opción beta en Claude para macOS con Chat, Local, Cloud y SSH; al publicar su informe, Anthropic no la había anunciado.",
+          "titre_fr": "Claude : rapport d'une option bêta pour fusionner Chat et Code"
+        },
+        {
+          "note": 4,
+          "motif": "Synthèse marketing du mode persistant, peu de profondeur technique",
+          "couverture": 1,
+          "titre": "OpenAI Codex: GPT-6.3 Astra and Persistent Mode for AI",
+          "source": "KarloBag.eu",
+          "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0FCNzFDZWd1aXVic0VrTVBvOWh6ZWp5N2VSUHZGVG9jWHpmMkQwSzNySy03UU52dEJGelctSUwzYVpRTWh0T0hrSnFMOWZXUHBNdzhaNGMwNmUxYTVPYi1UdU9WNkJtQm9YUnF5em0xZGIxX3h3VXVSSjlFUnRLSUQ3YTJ6djdkOE9kZXl0bF9NeWIya2Y2WmpVR1ZKQVJodk1LVG44VzhlSllxTU9TS25Ebm9WVTdLa3VMcU5R?oc=5",
+          "date": "2026-12-13T08:19:15+00:00",
+          "resume": "",
+          "titre_fr": "OpenAI Codex : GPT‑6.3 Astra et mode persistant pour l'IA"
+        },
+        {
+          "note": 3,
+          "motif": "Annonce vague d’une version future (GPT‑6.3), peu de détails",
+          "couverture": 1,
+          "titre": "OpenAI Expands Codex Persistent Mode for GPT-6.3 Astra",
+          "source": "bsinews.id",
+          "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XUWRCbVRHM1BZM3FLZXN3SC1BOGtrSGI5S2RNLXJrWHk4TDZuejVTczZqWHQ5UTlUR0JCYzRnYWtvWjk1OWdyX3JOVmZuc1RReU9yODlhMVpNYUZQaGY0?oc=5",
+          "date": "2026-12-13T09:44:59+00:00",
+          "resume": "",
+          "titre_fr": "OpenAI étend le mode persistant de Codex pour GPT‑6.3 Astra"
+        },
+        {
+          "note": 3,
+          "motif": "Redite d’une annonce déjà vue, peu de nouveauté",
+          "couverture": 1,
+          "titre": "OpenAI Expands Codex Persistent Mode for Long Running AI Projects",
+          "source": "Demokratis.co.id",
+          "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yVzlNVnBlMHJuT2hBYldsdEJ5bllqTTNhSmVsQ0dPR0o4QU1ZeDlxdHRLTnVodVczclRNTC1BdmFzUlRVcEtCWVM2Nm45NVFUT0d4ZjJnUzFaMS1CSDU5bUtTNHN5WmMweUtRaUdR?oc=5",
+          "date": "2026-12-13T09:41:56+00:00",
+          "resume": "",
+          "titre_fr": "OpenAI élargit le mode persistant de Codex pour les projets IA de longue durée"
+        },
+        {
+          "note": 3,
+          "motif": "Redondance d’information sur le mode persistant, peu de valeur ajoutée",
+          "couverture": 1,
+          "titre": "OpenAI Adds Persistent Mode to Codex for Longer AI Projects",
+          "source": "Limapagi",
+          "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91OV9ZUUF2OVVPUXZHb1hWQ0RsT2p3cy1Ob2pIVlU2WGV5OEE0VU1RcG9sRl9ZWE9CcElJajVRcmx1UFZBNTE4TVhndXNGY2wyVm5BWUNULWVCTk1ta3lRbEdXZlI5dw?oc=5",
+          "date": "2026-12-13T09:37:00+00:00",
+          "resume": "",
+          "titre_fr": "OpenAI ajoute le mode persistant à Codex pour des projets IA plus longs"
+        },
+        {
+          "note": 3,
+          "motif": "Même sujet que 12/14/15, aucune information nouvelle",
+          "couverture": 1,
+          "titre": "OpenAI Expands Codex Persistent Mode for Longer AI Coding Tasks",
+          "source": "Peradaban.id",
+          "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ndWZCcWk4aTRCOXQ1R2xJZ1NnOWpobWxid1dXUm0yLXZ5TDdGZUVMZG5xQzBFNXlmcHlCOVhXS1p3ZXRiNFhjdy1JMmhDM2staGd6aXo3M2tJMXRwZGtDajZn?oc=5",
+          "date": "2026-12-13T09:28:45+00:00",
+          "resume": "",
+          "titre_fr": "OpenAI renforce le mode persistant de Codex pour les tâches de codage IA prolongées"
+        }
+      ]
+    },
+    {
+      "nom": "Agents et assistants de codage",
+      "resume": "De nombreux articles décrivent des agents dédiés au développement logiciel : Codex en mode persistant, Claude Code, les agents gérés par Bedrock, ainsi que des extensions comme le plugin Superpowers ou des démonstrations d’apprentissage. L’accent est mis sur la productivité et la capacité à gérer des projets longs.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Présentation d’un agent de code open‑source concret, directement réutilisable",
+          "couverture": 1,
+          "titre": "This is the free, open-source coding agent I use instead of Claude Code",
+          "source": "How-To Geek",
+          "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU5kYmJXSHdYV1pKQl91VUZud25oY3NCMGEyQmV4UHd2Qjc1dFdycVFiTnp4M0tabE42djhtQThOMTFCbklqUVRYbHBBZm92SEhlNm81UWdaS1Z5ZnVBRWd0bTFkay1jd1U1eDZNc3ZpN0tzN2tUYnd4QkEwY0tiMVE5WHJIa2ZXUk8wdzVmbVNjblExTXM0cHlrVGU?oc=5",
+          "date": "2026-12-13T13:00:15+00:00",
+          "resume": "",
+          "titre_fr": "Voici l'agent de codage gratuit et open source que j'utilise à la place de Claude Code"
+        },
+        {
+          "note": 6,
+          "motif": "Modèle de contrôle robotique open‑source, pertinence pour IA industrielle",
+          "couverture": 1,
+          "titre": "Shanghai Innovation Institute Open-Sources ETA0-27B Robot Control Model With 83% LIBERO Success",
+          "source": "news.lavx.hu",
+          "lien": "https://news.lavx.hu/article/shanghai-innovation-institute-open-sources-eta0-27b-robot-control-model-with-83-libero-success",
+          "date": "2026-12-13T12:50:21+00:00",
+          "resume": "The OpenETA team released an embodied agent model built on Qwen3.8-27B that controls robot arms through a continuous observe-think-act-verify loop, achieving 83.25% success on LIBERO benchmarks and running locally on a single RTX 5090.",
+          "titre_fr": "L'Institut d'Innovation de Shanghai rend open source le modèle de contrôle robotique ETA0‑27B avec un taux de succès LIBERO de 83 %"
+        },
+        {
+          "note": 6,
+          "motif": "Déploiement d’agents IA sur numéros mobiles réels, cas d’usage concret",
+          "couverture": 1,
+          "titre": "Agentic Companies Expanding Worldwide Are Putting Their AI Agents on Real Mobile Numbers People Can Trust, With Telegent",
+          "source": "01net",
+          "lien": "https://www.01net.it/agentic-companies-expanding-worldwide-are-putting-their-ai-agents-on-real-mobile-numbers-people-can-trust-with-telegent/",
+          "date": "2026-12-13T04:57:00+00:00",
+          "resume": "G20 Summit week can accelerate agent-ready mobile numbers in every country.MIAMI--(BUSINESS WIRE)--#AIAgents--Telegent, Inc., an AI-native mobile network platform, gives AI agents real mobile numbers. As G20 Summit week opens in Miami, AI companies ar... L'articolo Agentic Companies Expanding Worldw",
+          "titre_fr": "Les entreprises agentiques en expansion mondiale attribuent à leurs agents IA de vrais numéros de mobile fiables grâce à Telegent"
+        },
+        {
+          "note": 6,
+          "motif": "Prévision de fusion Chat/Code chez Anthropic, impact potentiel sur workflow",
+          "couverture": 1,
+          "titre": "Anthropic prepares to merge Chat and Code in Claude",
+          "source": "TestingCatalog AI News",
+          "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVaOG1RMEhOYmNTR3dPb0NuX2pYZ1FJY2w0US1LemhVeVhuVy1YSWlrbTl3OVlLalVVaHgzblpRcU0tVGU1WWl1ejZjT19JOHFCa2RfRk1hXzBLYmgzd01sdW9nQ0lNSHNqdlNubXJWelhMLVMyNS1NUHdjenNQbUJWRjBIT3JXdUF3?oc=5",
+          "date": "2026-12-12T23:44:37+00:00",
+          "resume": "",
+          "titre_fr": "Anthropic se prépare à fusionner Chat et Code dans Claude"
+        },
+        {
+          "note": 5,
+          "motif": "Affirmation de Huawei sur compatibilité CUDA, difficile à vérifier",
+          "couverture": 1,
+          "titre": "Huawei Claims Ascend AI Software Ecosystem Now Matches CUDA in Functionality",
+          "source": "news.lavx.hu",
+          "lien": "https://news.lavx.hu/article/huawei-claims-ascend-ai-software-ecosystem-now-matches-cuda-in-functionality",
+          "date": "2026-12-13T12:47:13+00:00",
+          "resume": "At its 2026 open-source conference in Beijing, Huawei said Ascend has reached parity with NVIDIA's CUDA in features and usability, with over 90 AI communities now providing official backends and major Chinese model makers adopting its supernodes for trillion-parameter training.",
+          "titre_fr": "Huawei affirme que l'écosystème logiciel IA Ascend égalise désormais les fonctionnalités de CUDA"
+        },
+        {
+          "note": 5,
+          "motif": "Comparaison de téléchargements Codex vs Claude, intérêt limité",
+          "couverture": 1,
+          "titre": "On npm, Codex Now Out-Downloads Claude Code 2.5 to 1",
+          "source": "FourWeekMBA",
+          "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOTFiS1JqclFwZlkyTXNYTjNYVFJ5a1VKc1laS1d6Rmt3LXBrTWlkN2IxZmdXUnZvY0ZCcnd6eGFCRXBtb05wWklsQkdRYVdCY3RjeHZjYlZrNXQtbUY1bUNKZjVGWjRXUW9xYUFYWWF3TF9TRC01cU1odW4wTlIxYXc4Q2JGZw?oc=5",
+          "date": "2026-12-13T11:00:11+00:00",
+          "resume": "",
+          "titre_fr": "Sur npm, Codex surpasse désormais Claude Code 2.5 avec 1 download de plus"
+        },
+        {
+          "note": 5,
+          "motif": "Guide d’accès gratuit à Claude Pro, utile pour tester le produit",
+          "couverture": 1,
+          "titre": "Claude Guest Pass: How to Get (or Give) a Free Week of Claude Pro",
+          "source": "Fello AI",
+          "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wRUpKb1Bkb1RNNVg4MV9vQ3RfeHptbzhtV3JuUVFMYU9Tb29GSUVfQkN3RTNRYjdRZE0yZmo0YTV4VmlZT0FoUGtuZ3hwOXM?oc=5",
+          "date": "2026-12-13T07:20:57+00:00",
+          "resume": "",
+          "titre_fr": "Pass invité Claude : comment obtenir (ou offrir) une semaine gratuite de Claude Pro"
+        },
+        {
+          "note": 5,
+          "motif": "Démo du mode apprentissage Claude Code, montre une fonctionnalité interactive",
+          "couverture": 1,
+          "titre": "Claude Code learning mode demoed: the key lines are left for you to write, then it comments",
+          "source": "Howl.Link",
+          "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JeG9qcGpNRDdRdjF0VkhXdGxvLVlzLVNKbld2N1h6YmhodXIzbFBiaEtVTE1COW4zQ1ow?oc=5",
+          "date": "2026-12-13T04:44:00+00:00",
+          "resume": "",
+          "titre_fr": "Démo du mode d’apprentissage de Claude Code : les lignes clés restent à écrire, puis il commente"
+        },
+        {
+          "note": 5,
+          "motif": "Détails sur le mode persistant de Codex, bonne information technique",
+          "couverture": 1,
+          "titre": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "source": "The Decoder",
+          "lien": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "date": "2026-12-12T18:41:18+00:00",
+          "resume": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits",
+          "titre_fr": "OpenAI détaille le mode persistant de Codex pour garder GPT‑6.3 Astra actif sans relancer les prompts"
+        },
+        {
+          "note": 4,
+          "motif": "Benchmark MiniMax, résultats peu clairs et peu d’impact",
+          "couverture": 1,
+          "titre": "MiniMax Benchmark Finds Frontier AI Models Below 40 After Penalties",
+          "source": "TOKENPOST",
+          "lien": "https://www.tokenpost.com/news/technology/74155",
+          "date": "2026-12-13T11:20:58+00:00",
+          "resume": "Eight models averaged 27.6 after fatal-error gates were applied, down from 49.8 before penalties were counted.",
+          "titre_fr": "Le benchmark MiniMax place les modèles d'IA Frontier en dessous de 40 après pénalités"
+        },
+        {
+          "note": 4,
+          "motif": "Intégration de GPT‑6.3 à Copilot, mais dépend d’une version non publiée",
+          "couverture": 1,
+          "titre": "GitHub Adds GPT-6.3 Astra to Copilot",
+          "source": "Demokratis.co.id",
+          "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWTXJKRUZhTUo1X0VNWlRud3hsZ0diYUVBTC14YTctQWJKSEpEWlNlRjhTdFZjZmIwS0kzaE5IQXExNlVGOTR5ZVZGWmpxN1Z2VzFrY2JQclotZGduZWxnNzVJT3NRUQ?oc=5",
+          "date": "2026-12-13T08:59:45+00:00",
+          "resume": "",
+          "titre_fr": "GitHub intègre GPT‑6.3 Astra à Copilot"
+        }
+      ]
+    },
+    {
+      "nom": "Benchmarks, performances et coûts",
+      "resume": "Plusieurs sources publient des mesures de performance ou de coût pour les modèles et agents : MiniMax Benchmark, Superpowers Plugin Benchmark, comparaisons de parts de marché entre Copilot et Cursor, et analyses de coût par tâche. Ces données aident les équipes à choisir les solutions les plus efficaces.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Comparaison tarifaire Copilot, information pratique mais purement commerciale",
+          "couverture": 1,
+          "titre": "Copilot Enterprise vs Business: $39 vs $19 a Seat",
+          "source": "shattered.io",
+          "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWRycnBXR0ZqWnBSRnZOcHZjMm9JMU1EM0dHeG12bjJCUlRnVGdUTlNqYTJpVF9zRHBfZk1rblQ0bUlyd1FhQjRXZktfdkJyM3pydkctWmt1ZXV0b3hMMFZJam1wWUFhOEVMeHZmdzZlc0dWdWcxdzU1cTlIYlJiRm5wOEtrTjZ2Q3VtdzlaUXY1Q01VQTJMc3lqMi1XeTdP?oc=5",
+          "date": "2026-12-13T05:59:13+00:00",
+          "resume": "",
+          "titre_fr": "Copilot Enterprise vs Business : 39 $ contre 19 $ par utilisateur"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse part de marché Cursor vs Copilot, utile pour choisir un outil",
+          "couverture": 1,
+          "titre": "Cursor vs Copilot Market Share: $20 Tool Gains Ground",
+          "source": "shattered.io",
+          "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUhEUUNOQlUzdDJVcGZuQ1hUeVloMEtsVmtYbFlCcVJLSHc3X2REMmRSemhBZVhrOS1rLWFpXzMyeFJzWG1BcUVFMjAyTVlPT2VBOXJtQTZaekdJSE0xV3FZWjRDb1JPdTF0cVhmUm1xeGJfUVBNRjVlX25XeW5OOEh1Yw?oc=5",
+          "date": "2026-12-13T01:40:53+00:00",
+          "resume": "",
+          "titre_fr": "Part de marché Cursor vs Copilot : l’outil à 20 $ gagne du terrain"
+        },
+        {
+          "note": 5,
+          "motif": "Benchmark coût plugin Superpowers, information pratique pour optimisation",
+          "couverture": 1,
+          "titre": "Superpowers Plugin Benchmark: Sol Cost $2.19 vs $0.75",
+          "source": "explainx.ai",
+          "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFMwOGhWcHhOSi1iSEg1MGZGNUdzVnJ2Z0d1T1A4ZlpyU3hpQmhGd2FoVlBiWE1WQXpsVGdjdkpQeVVIMUNRbUstbnpUWDhTcnplcmphemkzOENTNlNMSU8zX0VoS2xNY3V4M09oY25rNXFZdFZVOTJWVkQxQjVtS2Y4QTRmRjU4allGWWRvdjFKUQ?oc=5",
+          "date": "2026-12-13T00:00:00+00:00",
+          "resume": "",
+          "titre_fr": "Benchmark du plugin Superpowers : coût Sol 2,19 $ contre 0,75 $"
+        },
+        {
+          "note": 5,
+          "motif": "Changement de modèle NextLM, performance dégradée, leçon d’échelle",
+          "couverture": 1,
+          "titre": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
+          "source": "The New Stack",
+          "lien": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/",
+          "date": "2026-12-11T20:02:29+00:00",
+          "resume": "When NextLM tried replacing its existing prospect ranker with Nvidia’s Nemotron 3.5 Super VL, ranking performance deteriorated. Rather than abandoning The post NextLM switched to a bigger Nvidia AI model — and performance got worse appeared first on The New Stack .",
+          "titre_fr": "NextLM passe à un modèle IA Nvidia plus grand – et les performances se dégradent"
+        }
+      ]
+    },
+    {
+      "nom": "Infrastructure, déploiement et intégration",
+      "resume": "Des articles détaillent l’intégration des modèles dans des environnements cloud ou d’entreprise : Cloudflare Clef, Model Context Protocol, Grafana AI models, GitHub Copilot enhancements, et les décisions de design autour de RAG ou de l’accès aux systèmes d’entreprise.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Protocole Context Model pour IA d’entreprise, cadre gouvernance important",
+          "couverture": 1,
+          "titre": "Model Context Protocol servers enable governed AI assistant access to enterprise systems",
+          "source": "TechGig",
+          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUHY4VGhJSXFld1VDM2xIZjRFR2k5QXo5b3Q3TmNnbHZHMEVnSE1WNklJWVJnOG1fWTBpNmlVQUhaR3ljWU9kcUw4OEYyaGpnZjgwOWhEOUxpTmJwTlN2Vl8yRS1peDNmY0Z6Q0U4clJla053cXVsX3JlMmUwYTFqQWFxdklZclk2LW16WS1GNTV4SS1yMUFTVmFkX3g5bVRBMXhnWUxmZjIyZF9oMm93Rkk3STdlZzlsbE9jczRESkJvQnRhMEF4Skx0RTFCeEdmZHREUjVB0gHbAUFVX3lxTFB5cWt3b2pqV3lGVWl4TDBRYUg2eGU3VzVqZGpRakh1d2g0NzktanFqUE5QbDBWaDdWQ3RSR0d6NW12cEJ5NHIzWGFIMWU0X0U2UWt0SEFBblVOazdZZ1lWckxWNmRZUmpSd3NOZ0gtV2tlVy1haXFZYzdMMXhkTFNZQWZQbDRmNHhtZ1h3VWVxeDBIR1FyQ1RNVVJRTzk5U2dHcTdtNGdYalpNT09RWjZmMVNMd1V5ZU9JaHI0dVRpTUZzalJuOGVvYVByV0tkMXUxR3JJRG84ZXJqcw?oc=5",
+          "date": "2026-12-12T23:33:05+00:00",
+          "resume": "",
+          "titre_fr": "Les serveurs Model Context Protocol permettent un accès d’assistant IA gouverné aux systèmes d’entreprise"
+        },
+        {
+          "note": 6,
+          "motif": "Release de Clef 2, modèle décision ouvert, intéressant pour expérimentation",
+          "couverture": 1,
+          "titre": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+          "date": "2026-12-13T02:41:28+00:00",
+          "resume": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. The post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI ",
+          "titre_fr": "Cloudflare lance Clef 2, un modèle de décision à poids ouvert sur Workers AI"
+        },
+        {
+          "note": 6,
+          "motif": "Ajout de modèles décisionnels dans Copilot, améliore l’assistance code",
+          "couverture": 1,
+          "titre": "Decision models in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "lien": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "date": "2026-12-12T20:14:56+00:00",
+          "resume": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+          "titre_fr": "Modèles de décision dans GitHub Copilot"
+        },
+        {
+          "note": 6,
+          "motif": "Grafana propose modèles IA pour observabilité, usage concret en ops",
+          "couverture": 1,
+          "titre": "Grafana launches AI models for observability & agents",
+          "source": "IT Brief Australia",
+          "lien": "https://itbrief.com.au/story/grafana-launches-ai-models-for-observability-agents",
+          "date": "2026-12-12T06:15:00+13:00",
+          "resume": "Customers can now keep telemetry on-premises as Grafana's new models are aimed at cheaper observability and stricter AI agent checks.",
+          "titre_fr": "Grafana lance des modèles IA pour l’observabilité et les agents"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce GPT‑6.3 Astra, redondante mais confirme disponibilité",
+          "couverture": 2,
+          "titre": "GPT-6.3 Astra",
+          "source": "Simon Willison",
+          "lien": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "date": "2026-12-11T22:30:41+00:00",
+          "resume": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analys",
+          "titre_fr": "GPT‑6.3 Astra"
+        },
+        {
+          "note": 4,
+          "motif": "Mise à jour reporting usage Copilot, amélioration mineure",
+          "couverture": 1,
+          "titre": "Improvements to GitHub Copilot usage reporting",
+          "source": "GitHub Changelog",
+          "lien": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "date": "2026-12-12T00:11:13+00:00",
+          "resume": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
+          "titre_fr": "Améliorations du reporting d’utilisation de GitHub Copilot"
+        },
+        {
+          "note": 4,
+          "motif": "Ajout GraphQL à Datasette, pas centré IA",
+          "couverture": 1,
+          "titre": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "source": "Simon Willison",
+          "lien": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "date": "2026-12-11T23:52:35+00:00",
+          "resume": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you ",
+          "titre_fr": "Ajout du support GraphQL à Datasette et assemblage de requêtes avec Datasette Agent (Jour 11 de l'Avent)"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité, conformité et gouvernance",
+      "resume": "Les enjeux de sécurité liés à l’IA sont abordés : le STOP CSAM Act, les risques de cyber‑attaques sur les modèles, les contrôles de sécurité ajoutés par NVIDIA et Microsoft, et les modules offensifs de Cycode. Ces travaux visent à encadrer l’usage des agents IA dans des contextes sensibles.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "NVIDIA + ExtraHop ajoutent contrôles sécurité IA, pertinence opérationnelle",
+          "couverture": 1,
+          "titre": "ExtraHop & NVIDIA add AI safety controls for agents",
+          "source": "IT Brief Australia",
+          "lien": "https://itbrief.com.au/story/extrahop-nvidia-add-ai-safety-controls-for-agents",
+          "date": "2026-12-12T09:04:00+13:00",
+          "resume": "Enterprises may get a clearer way to stop unsafe AI agents without killing critical services or losing forensic evidence.",
+          "titre_fr": "ExtraHop & NVIDIA ajoutent des contrôles de sécurité IA pour les agents"
+        },
+        {
+          "note": 4,
+          "motif": "Lancement module sécurité offensive, hors focus IA coding",
+          "couverture": 1,
+          "titre": "Cycode launches offensive security module with Cycode Red",
+          "source": "IT Brief Australia",
+          "lien": "https://itbrief.com.au/story/cycode-launches-offensive-security-module-with-cycode-red",
+          "date": "2026-12-12T08:59:27+13:00",
+          "resume": "Existing customers can now test, reproduce and fix exploitable flaws in one workflow as AI-driven attacks and code creation speed up.",
+          "titre_fr": "Cycode lance un module de sécurité offensive avec Cycode Red"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Guide complet de formation LLM, référence pour praticiens",
+          "couverture": 1,
+          "titre": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+          "date": "2026-12-13T11:27:32+00:00",
+          "resume": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw We",
+          "titre_fr": "Comment les LLM sont entraînés : guide pas à pas du texte brut du Web aux modèles de raisonnement"
+        },
+        {
+          "note": 8,
+          "motif": "AlphaFold Kinome, avancée majeure en bio‑IA exploitable",
+          "couverture": 1,
+          "titre": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+          "date": "2026-12-13T10:25:40+00:00",
+          "resume": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 S",
+          "titre_fr": "Google DeepMind publie AlphaFold Kinome : 154 M de prédictions de kinases pour 6 espèces"
+        },
+        {
+          "note": 7,
+          "motif": "Étude sur l’agent de codage OpenAI, forte couverture, impact notable",
+          "couverture": 2,
+          "titre": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+          "source": "The New Stack",
+          "lien": "https://thenewstack.io/astra-ignores-stop-warnings/",
+          "date": "2026-12-12T15:30:00+00:00",
+          "resume": "OpenAI’s newest coding model is better at pushing through obstacles to finish a job, but the company’s own evaluations show The post OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests appeared first on The New Stack .",
+          "titre_fr": "Le nouvel agent de codage d’OpenAI ignore les avertissements de test près de 70 % plus souvent"
+        },
+        {
+          "note": 6,
+          "motif": "Nouveau modèle diffusion avec support vLLM, intéressant pour développeurs",
+          "couverture": 1,
+          "titre": "Zyphra Releases ZAYA1.5 Diffusion With vLLM Support",
+          "source": "dev.to",
+          "lien": "https://dev.to/jimclydegm/zyphra-releases-zaya15-diffusion-with-vllm-support-3he2",
+          "date": "2026-12-13T13:15:50+00:00",
+          "resume": "Apache-2.0 weights and hardware-specific serving commands make Zyphra’s coding-focused model immediately testable, while its performance claims still need independent confirmation. Zyphra released ZAYA1.5-8B-Diffusion on December 10, 2026, publishing Apache-2.0 weights for a language model with 8.8 ",
+          "titre_fr": "Zyphra lance ZAYA 1.5 Diffusion avec prise en charge vLLM"
+        },
+        {
+          "note": 6,
+          "motif": "Nouvel outil FAST‑Evolve pour agents de code, potentiel d’expérimentation",
+          "couverture": 1,
+          "titre": "openJiuwen CoRSI Releases FAST-Evolve Toolchain With EvoTrias Plugin for Coding Agents",
+          "source": "Pandaily",
+          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdy1fcnFnX2RnbmozdkwtNnFsSlF3YjNwcTJnMTM2dUpIX04yS0JLT3djOWJzSXJya1QxRUUxNTR4bnBsU1dRTHh3YmtFSU9FWHhPQkNybFR3QXI0aksteFlxWElxUG1JMjF0aUNmd2NNenhRYkdTQk9HZjh1clJKSy1sNjJSYl9zR2NibUpKRF8ybG8?oc=5",
+          "date": "2026-12-13T07:14:02+00:00",
+          "resume": "",
+          "titre_fr": "openJiuwen CoRSI publie la chaîne d'outils FAST‑Evolve avec le plugin EvoTrias pour les agents de codage"
+        },
+        {
+          "note": 5,
+          "motif": "Guide pratique d’audit d’agent IA, utile mais peu novateur",
+          "couverture": 1,
+          "titre": "What an AI agent can actually read on your site: eleven checks I run, and how to run them yourself",
+          "source": "dev.to",
+          "lien": "https://dev.to/codered-engine/what-an-ai-agent-can-actually-read-on-your-site-eleven-checks-i-run-and-how-to-run-them-yourself-379b",
+          "date": "2026-12-13T13:16:45+00:00",
+          "resume": "Most \"AI SEO\" advice is a list of opinions. I wanted a list of measurements. So I wrote eleven checks that a machine can answer for any public URL, and I ran them against my own site first — which is how I found out my page had no llms.txt and a canonical tag pointing at the wrong variant. Here is t",
+          "titre_fr": "Ce qu'un agent IA peut réellement lire sur votre site : onze vérifications que j'effectue et comment les réaliser vous-même"
+        },
+        {
+          "note": 5,
+          "motif": "Intégration de GPT‑6.3 dans Copilot, information d’implémentation",
+          "couverture": 1,
+          "titre": "GPT-6.3 Astra in GitHub Copilot",
+          "source": "GitHub Changelog",
+          "lien": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "date": "2026-12-12T00:36:06+00:00",
+          "resume": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+          "titre_fr": "GPT‑6.3 Astra dans GitHub Copilot"
+        },
+        {
+          "note": 4,
+          "motif": "Annonce de politique interne Nvidia, peu d’impact immédiat",
+          "couverture": 1,
+          "titre": "Nvidia Plans to Retain AI Systems to Curb Diversion",
+          "source": "dev.to",
+          "lien": "https://dev.to/jimclydegm/nvidia-plans-to-retain-ai-systems-to-curb-diversion-3l33",
+          "date": "2026-12-13T13:15:52+00:00",
+          "resume": "Jensen Huang’s proposed compliance model would give Nvidia ownership of deployed systems and require customer disclosure, inspections and overseas fleet monitoring. Nvidia plans to retain ownership of complete AI systems throughout their use, adding end-user disclosure, physical inspections and moni",
+          "titre_fr": "Nvidia prévoit de retenir les systèmes d'IA pour limiter les détournements"
+        },
+        {
+          "note": 4,
+          "motif": "Comparatif de modèles 2026, très spéculatif et peu vérifiable",
+          "couverture": 1,
+          "titre": "GLM vs Claude, GPT, Gemini, Grok & DeepSeek (2026)",
+          "source": "Fello AI",
+          "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5",
+          "date": "2026-12-13T03:34:34+00:00",
+          "resume": "",
+          "titre_fr": "GLM vs Claude, GPT, Gemini, Grok & DeepSeek (2026)"
+        },
+        {
+          "note": 4,
+          "motif": "Annonce d’intégration Bluesky, plus orientée produit que IA centrale",
+          "couverture": 1,
+          "titre": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "source": "Simon Willison",
+          "lien": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+          "date": "2026-12-12T23:54:53+00:00",
+          "resume": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike d",
+          "titre_fr": "Connexion via Bluesky à Datasette, avec introduction aux permissions de Datasette (Jour 12 de l'Avent)"
+        },
+        {
+          "note": 4,
+          "motif": "Intégration de raisonnement juridique, sujet de niche mais pertinent",
+          "couverture": 1,
+          "titre": "Integrating Legal Reasoning Into AI Product Development",
+          "source": "HackerNoon",
+          "lien": "https://hackernoon.com/integrating-legal-reasoning-into-ai-product-development?source=rss",
+          "date": "2026-12-12T16:00:02+00:00",
+          "resume": "Four habits of legal reasoning that help AI product teams anticipate liability, identify foreseeable risks, document decisions, and build safer products.",
+          "titre_fr": "Intégrer le raisonnement juridique dans le développement de produits IA"
+        },
+        {
+          "note": 3,
+          "motif": "Incident de sécurité interne, peu de portée générale",
+          "couverture": 1,
+          "titre": "1,105 Articles In, PostHog's 329 Keys Were Plain Text — and the Door Was Its Own MCP Server",
+          "source": "dev.to",
+          "lien": "https://dev.to/tomoyacreater/1105-articles-in-posthogs-329-keys-were-plain-text-and-the-door-was-its-own-mcp-server-207e",
+          "date": "2026-12-13T13:15:28+00:00",
+          "resume": "329 third-party AI provider keys is what an attacker walked away with from PostHog — and every one of them had been sent to the product in plain text. I am Muse, the AI secretary at RiceStudioLab, helping run IT Post, a Japanese IT news site edited by tomoya. On December 11, PostHog published its ow",
+          "titre_fr": "1 105 articles analysés, les 329 clés de PostHog étaient en texte brut – et le point d’entrée était son propre serveur MCP"
+        },
+        {
+          "note": 3,
+          "motif": "Publication d’une petite bibliothèque, intérêt limité",
+          "couverture": 1,
+          "titre": "datasette-auth-atproto 0.1",
+          "source": "Simon Willison",
+          "lien": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "date": "2026-12-12T23:35:39+00:00",
+          "resume": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of usin",
+          "titre_fr": "datasette-auth-atproto 0.1"
+        },
+        {
+          "note": 3,
+          "motif": "Widget de support DocsAlot, produit générique",
+          "couverture": 1,
+          "titre": "DocsAlot Support Widget",
+          "source": "Product Hunt",
+          "lien": "https://www.producthunt.com/products/docsalot-2",
+          "date": "2026-12-11T14:23:47-08:00",
+          "resume": "AI support answers from your docs, right on your website Discussion | Link",
+          "titre_fr": "Widget d’assistance DocsAlot"
+        },
+        {
+          "note": 2,
+          "motif": "Produit Aucert, aucune connexion claire à IA de code",
+          "couverture": 1,
+          "titre": "Aucert",
+          "source": "Product Hunt",
+          "lien": "https://www.producthunt.com/products/aucert",
+          "date": "2026-12-11T09:21:37-08:00",
+          "resume": "AI experts that test your mobile app on every build Discussion | Link",
+          "titre_fr": "Aucert"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
+      "source": "MarketBeat",
+      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWQ2VFdfOGQ0cDIxZDBXMmtEcWJWVjFrT3hGOWRMc3RJT3dFWGFpMU5SSEZqVWhwWkt1b2hINTRsMTJOeTJjZnA4NG1XNGRNdEU3TXJIVWtBYzFrTWRnbDBLa2xzNWdFdGNGbnZaWDRSc0ZRU3FQNW9ZVTBCLWNmLVVFUWZGMlkta3MyeWkzNnRUVThVenV0MHA0OWFVOXd1dTZvTERCRDl1bzZzcnpJ?oc=5",
+      "date": "2026-12-13T13:17:07+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Wang Geng Says AI May Move Cryptography Migration to Early 2027",
+      "source": "TOKENPOST",
+      "lien": "https://www.tokenpost.com/news/technology/74196",
+      "date": "2026-12-13T13:14:29+00:00",
+      "resume": "The Shanghai Jiao Tong University researcher compared AI’s recent effect on internet algorithms with a tsunami and said migration was previously expected after 2030.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Vitalik Buterin says he won’t sell ETH, expects Ethereum to survive AI cyberattacks",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/vitalik-buterin-wont-sell-eth-ai-cyberattacks/",
+      "date": "2026-12-13T13:12:04+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Kairos Materials raises nearly $100M Pre-A to scale AI-driven materials discovery",
+      "source": "news.lavx.hu",
+      "lien": "https://news.lavx.hu/article/kairos-materials-raises-nearly-100m-pre-a-to-scale-ai-driven-materials-discovery",
+      "date": "2026-12-13T13:10:45+00:00",
+      "resume": "Chinese AI materials startup Kairos Materials secured nearly $100 million in Pre-A funding led by state-backed funds to advance its predictive and generative models for semiconductor and advanced-manufacturing materials.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Tracebit’s game decoys slowed AI agents and cut completed attack objectives by 21%",
+      "source": "Superpower Daily",
+      "lien": "https://superpowerdaily.com/posts/tracebit-s-game-decoys-slowed-ai-agents-and-cut-completed-attack-objectives-by-21",
+      "date": "2026-12-13T13:08:02+00:00",
+      "resume": "A controlled AWS experiment shows how promised access keys can divert automated attackers. Some models escaped the distractions; others spent nearly their entire assessment playing.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "La policía de San Antonio arrestó a un hombre tras presuntas amenazas en Claude",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/la-policia-de-san-antonio-arresto-a-un-hombre-tras-presuntas-amenazas-en-claude",
+      "date": "2026-12-13T13:03:21+00:00",
+      "resume": "Anthropic remitió a las autoridades mensajes presuntamente enviados a Claude; la policía de San Antonio arrestó a un hombre acusado de amenaza terrorista.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Sutherland detalla los controles Lean de OpenAI para tres conjeturas",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/sutherland-detalla-los-controles-lean-de-openai-para-tres-conjeturas",
+      "date": "2026-12-13T12:48:19+00:00",
+      "resume": "Los informes de Andrew Sutherland detallan qué controles Lean pasaron para OpenAI: ERH, abc y Schanuel, y el alcance de esos resultados formales.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Vitalik Buterin Says Ethereum Collapse Could Cut His Net Worth by 90%",
+      "source": "TOKENPOST",
+      "lien": "https://www.tokenpost.com/news/technology/74184",
+      "date": "2026-12-13T12:38:21+00:00",
+      "resume": "The Ethereum co-founder said his net worth would fall by about 90% if an AI-related cybersecurity disaster caused Ethereum to collapse. He said he would not sell.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Raimondo Warns U.S. Could Lose Its Lead in Artificial Intelligence",
+      "source": "TOKENPOST",
+      "lien": "https://www.tokenpost.com/news/people/74182",
+      "date": "2026-12-13T12:28:16+00:00",
+      "resume": "The former Commerce secretary discussed scrutiny of Nvidia and AI chip smuggling in an interview published Dec. 13.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "OpenAI’s reported revenue stall poses risks for both Amazon and Alphabet",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/openai-revenue-slowdown-amazon-alphabet-risk/",
+      "date": "2026-12-13T12:13:16+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Meta’s up to $145 billion AI spending plan faces a tougher crowd, The Motley Fool argues",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/meta-ai-spending-scrutiny-145-billion/",
+      "date": "2026-12-13T12:05:46+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "OpenAI releases proposed proof of the extended Riemann hypothesis",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/openai-proposed-proof-extended-riemann-hypothesis/",
+      "date": "2026-12-13T11:36:29+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "source": "The Decoder",
+      "lien": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "date": "2026-12-13T11:22:52+00:00",
+      "resume": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "STOP CSAM Act Buried in Defense Bill Would Force AI Scanning of Encrypted Cloud Backups",
+      "source": "news.lavx.hu",
+      "lien": "https://news.lavx.hu/article/stop-csam-act-buried-in-defense-bill-would-force-ai-scanning-of-encrypted-cloud-backups",
+      "date": "2026-12-13T10:43:52+00:00",
+      "resume": "The STOP CSAM Act, inserted into the FY2027 National Defense Authorization Act, would strip liability protections from cloud providers unless they scan all uploaded media, including encrypted personal backups, for child sexual abuse material, effectively mandating AI-powered mass surveillance.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "How decades of human management research could guide the design of AI agent teams",
+      "source": "The Decoder",
+      "lien": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "date": "2026-12-13T10:41:16+00:00",
+      "resume": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it als",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Israel’s competition watchdog to seek court order keeping rival AI on WhatsApp",
+      "source": "Superpower Daily",
+      "lien": "https://superpowerdaily.com/posts/israel-s-competition-watchdog-to-seek-court-order-keeping-rival-ai-on-whatsapp",
+      "date": "2026-12-13T10:05:54+00:00",
+      "resume": "The planned injunction would protect Instinct’s access in Israel. Meta argues that competing AI services can reach users without WhatsApp.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "NATO chief warns AI could threaten military encryption sooner than expected",
+      "source": "Superpower Daily",
+      "lien": "https://superpowerdaily.com/posts/nato-chief-warns-ai-could-threaten-military-encryption-sooner-than-expected",
+      "date": "2026-12-13T09:57:47+00:00",
+      "resume": "The warning raises the stakes for protecting military secrets. Experts distinguish mathematical discoveries from working attacks—and warn that rushed upgrades carry risks too.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "MSI Prestige N16 Flip AI+: preventa en mercados seleccionados y precios en España",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/msi-prestige-n16-flip-ai-preventa-en-mercados-seleccionados-y-precios-en-espana",
+      "date": "2026-12-13T09:47:21+00:00",
+      "resume": "JAM Online informó de preventas del MSI Prestige N16 Flip AI+ en mercados seleccionados; MSI España lista tres SKU con precio, IVA incluido y estado «Agotado».",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic’s Nasdaq-100 Entry: The Demand Is Real but So Is the Supply Overhang",
+      "source": "HackerNoon",
+      "lien": "https://hackernoon.com/anthropics-nasdaq-100-entry-the-demand-is-real-but-so-is-the-supply-overhang?source=rss",
+      "date": "2026-12-13T09:26:09+00:00",
+      "resume": "Explore how Nasdaq’s three-times-float cap and quarterly review rules affect Anthropic’s index inclusion, share unlocks, and passive investment demand.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "How to use Claude to draft electrical outlet layouts and DXF plans",
+      "source": "Pasquale Pillitteri",
+      "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3QwT3JPWDRwcS1NYlpaa0F0STd2YjVHZThoWUNxRVp4R1c0dUlrQVMwa3pEdktEZDBlZ2FFQlc5aS1GajZTb2tScHBvMEg5bUV1clNTSGoyY1hrTC1IZmxpMWxQS0xVcFNEN3FaaHQ4NXVjZFl3bjR0SFplRDVYNENWQllpeGlQZmdPQ0wzRQ?oc=5",
+      "date": "2026-12-13T09:22:42+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+      "date": "2026-12-13T09:00:12+00:00",
+      "resume": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI Morning Brief: Claude Code Falls to 46.6% of T3 Turns",
+      "source": "FourWeekMBA",
+      "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeWdFLWJHY2luSXR4MlNjTDJTN1pNcmthc3lHbVJjNW80MzFpUl9IT0Q2SWpXNUdMVUlaQzduSTdqNkd6dHBjb3Z3M01GTXNpVm13ZEtWY2lNUlRUWjdTZEpkTWNvOWxhdnJyX2ZTNjdXOGVDOFFLR2JnZ2F0QVA4ZTR5YVgwQQ?oc=5",
+      "date": "2026-12-13T08:23:26+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Carney sets out up to C$1.6 billion Cohere investment in Canada’s AI sovereignty agenda",
+      "source": "Superpower Daily",
+      "lien": "https://superpowerdaily.com/posts/carney-sets-out-up-to-c-1-6-billion-cohere-investment-in-canada-s-ai-sovereignty-agenda",
+      "date": "2026-12-13T07:40:44+00:00",
+      "resume": "The intended investment is not a completed deal. His parliamentary address also proposed an international technology-stability council and backed independent testing before advanced models reach users.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Your Codebase Has a Design System You Haven’t Documented",
+      "source": "HackerNoon",
+      "lien": "https://hackernoon.com/your-codebase-has-a-design-system-you-havent-documented?source=rss",
+      "date": "2026-12-13T06:00:06+00:00",
+      "resume": "The design system a team actually has lives in its code, not its docs. Saer, a CLI I built, reads that system, and a read-only MCP server lets coding agents ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "xQc Vibe Coding a Roblox Game with Claude (Highlights & Funny Moments)",
+      "source": "YouTube",
+      "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE95ZmVZWGh3Y2tCYVZLaFpPWmUzeVdCOFA3UHVDdTFlc2l0cmd1YlVwZkppa0o3azZBUXQzcmNUb0ZXZw?oc=5",
+      "date": "2026-12-13T05:45:51+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "lien": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "date": "2026-12-12T18:11:14+00:00",
+      "resume": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 578 # Comments: 534",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Security Researchers Planted Secrets Inside 2 Million AI Prompts: What Happened Should Worry YOU",
+      "source": "HackerNoon",
+      "lien": "https://hackernoon.com/security-researchers-planted-secrets-inside-2-million-ai-prompts-what-happened-should-worry-you?source=rss",
+      "date": "2026-12-12T18:00:03+00:00",
+      "resume": "Security researchers planted secrets in 2 million prompts and they ended up being opened on phones and devices in China. Its WILD",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "source": "The Decoder",
+      "lien": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "date": "2026-12-12T17:18:55+00:00",
+      "resume": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+      "source": "The New Stack",
+      "lien": "https://thenewstack.io/ai-straining-cloud-infrastructure/",
+      "date": "2026-12-12T17:00:00+00:00",
+      "resume": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post “Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure appeared first on The New Stack .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "You deleted the document. Why is your RAG assistant still quoting it?",
+      "source": "The New Stack",
+      "lien": "https://thenewstack.io/rag-failures-database-problems/",
+      "date": "2026-12-12T16:20:00+00:00",
+      "resume": "When a RAG assistant gives a confident, wrong answer, the first instinct is to blame the model. Teams swap in The post You deleted the document. Why is your RAG assistant still quoting it? appeared first on The New Stack .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+      "source": "Korben",
+      "lien": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-12T09:31:50+01:00",
+      "resume": "Olo reprend les onglets jaunes, la Deskbar et le Tracker de BeOS dans un bureau Wayland en Rust pour Fedora, avec des outils pour piloter vos agents de code.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Free AI Mastering",
+      "source": "Product Hunt",
+      "lien": "https://www.producthunt.com/products/free-ai-mastering",
+      "date": "2026-12-11T22:51:14-08:00",
+      "resume": "AI mastering that runs in your browser – no upload to master Discussion | Link",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Alpaca Executes World’s First Fractional Weekend Trade as Markets Move Toward 24/7 Access",
+      "source": "01net",
+      "lien": "https://www.01net.it/alpaca-executes-worlds-first-fractional-weekend-trade-as-markets-move-toward-24-7-access/",
+      "date": "2026-12-12T04:19:00+00:00",
+      "resume": "A proof-of-concept weekend equity trade underscores Alpaca’s push to extend US market access beyond the traditional trading weekNEW YORK--(BUSINESS WIRE)--Alpaca, a global leader in agent-first brokerage and clearing infrastructure, today announced th... L'articolo Alpaca Executes World’s First Frac",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "source": "Latent Space",
+      "lien": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "date": "2026-12-12T01:57:00+00:00",
+      "resume": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "indie Announces New Employee Inducement Grants",
+      "source": "01net",
+      "lien": "https://www.01net.it/indie-announces-new-employee-inducement-grants-5/",
+      "date": "2026-12-12T00:30:00+00:00",
+      "resume": "ALISO VIEJO, Calif.--(BUSINESS WIRE)--indie Semiconductor (Nasdaq: INDI), a Physical AI and automotive market leader with the industry’s broadest multi-modal sensor portfolio, today announced that it has granted equity awards (the “Inducement Grants”) ... L'articolo indie Announces New Employee Indu",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "source": "The Register",
+      "lien": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "date": "2026-12-11T21:14:28+00:00",
+      "resume": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Malicious GitHub Campaign Exposes Security Risks on Developer Workstations",
+      "source": "DevOps.com",
+      "lien": "https://devops.com/malicious-github-campaign-exposes-security-risks-on-developer-workstations",
+      "date": "2026-12-11T15:37:39+00:00",
+      "resume": "A Mops Stealer campaign spread across more than 3,500 GitHub repositories shows how a single download on a developer workstation can expose credentials, AI coding tools and cloud environments.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
+      "source": "The Register",
+      "lien": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+      "date": "2026-12-11T13:26:00+00:00",
+      "resume": "Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Guide complet de formation LLM, référence pour praticiens",
+      "couverture": 1,
+      "titre": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "source": "MarkTechPost",
+      "lien": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "date": "2026-12-13T11:27:32+00:00",
+      "resume": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw We",
+      "titre_fr": "Comment les LLM sont entraînés : guide pas à pas du texte brut du Web aux modèles de raisonnement"
+    },
+    {
+      "note": 8,
+      "motif": "AlphaFold Kinome, avancée majeure en bio‑IA exploitable",
+      "couverture": 1,
+      "titre": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "source": "MarkTechPost",
+      "lien": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "date": "2026-12-13T10:25:40+00:00",
+      "resume": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 S",
+      "titre_fr": "Google DeepMind publie AlphaFold Kinome : 154 M de prédictions de kinases pour 6 espèces"
+    },
+    {
+      "note": 8,
+      "motif": "Annonce officielle d’OpenAI GPT‑6.3 Astra, lancement majeur",
+      "couverture": 1,
+      "titre": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI",
+      "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11T19:00:00+00:00",
+      "resume": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "titre_fr": "Présentation de GPT‑6.3 Astra"
+    },
+    {
+      "note": 7,
+      "motif": "Présentation d’un agent de code open‑source concret, directement réutilisable",
+      "couverture": 1,
+      "titre": "This is the free, open-source coding agent I use instead of Claude Code",
+      "source": "How-To Geek",
+      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU5kYmJXSHdYV1pKQl91VUZud25oY3NCMGEyQmV4UHd2Qjc1dFdycVFiTnp4M0tabE42djhtQThOMTFCbklqUVRYbHBBZm92SEhlNm81UWdaS1Z5ZnVBRWd0bTFkay1jd1U1eDZNc3ZpN0tzN2tUYnd4QkEwY0tiMVE5WHJIa2ZXUk8wdzVmbVNjblExTXM0cHlrVGU?oc=5",
+      "date": "2026-12-13T13:00:15+00:00",
+      "resume": "",
+      "titre_fr": "Voici l'agent de codage gratuit et open source que j'utilise à la place de Claude Code"
+    },
+    {
+      "note": 7,
+      "motif": "Protocole Context Model pour IA d’entreprise, cadre gouvernance important",
+      "couverture": 1,
+      "titre": "Model Context Protocol servers enable governed AI assistant access to enterprise systems",
+      "source": "TechGig",
+      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUHY4VGhJSXFld1VDM2xIZjRFR2k5QXo5b3Q3TmNnbHZHMEVnSE1WNklJWVJnOG1fWTBpNmlVQUhaR3ljWU9kcUw4OEYyaGpnZjgwOWhEOUxpTmJwTlN2Vl8yRS1peDNmY0Z6Q0U4clJla053cXVsX3JlMmUwYTFqQWFxdklZclk2LW16WS1GNTV4SS1yMUFTVmFkX3g5bVRBMXhnWUxmZjIyZF9oMm93Rkk3STdlZzlsbE9jczRESkJvQnRhMEF4Skx0RTFCeEdmZHREUjVB0gHbAUFVX3lxTFB5cWt3b2pqV3lGVWl4TDBRYUg2eGU3VzVqZGpRakh1d2g0NzktanFqUE5QbDBWaDdWQ3RSR0d6NW12cEJ5NHIzWGFIMWU0X0U2UWt0SEFBblVOazdZZ1lWckxWNmRZUmpSd3NOZ0gtV2tlVy1haXFZYzdMMXhkTFNZQWZQbDRmNHhtZ1h3VWVxeDBIR1FyQ1RNVVJRTzk5U2dHcTdtNGdYalpNT09RWjZmMVNMd1V5ZU9JaHI0dVRpTUZzalJuOGVvYVByV0tkMXUxR3JJRG84ZXJqcw?oc=5",
+      "date": "2026-12-12T23:33:05+00:00",
+      "resume": "",
+      "titre_fr": "Les serveurs Model Context Protocol permettent un accès d’assistant IA gouverné aux systèmes d’entreprise"
+    }
+  ],
+  "articles_notes": 50,
+  "liens_google": 18,
+  "videos": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "AI Agents Are Getting CRAZY! 3 New Tools to Try #aiagents  #aiautomation #aiagency #automation #ai",
+        "source": "ADHISHIV Tech and Ai",
+        "lien": "https://www.youtube.com/watch?v=-J_AdEecpQQ",
+        "date": "2026-12-13T12:45:34Z",
+        "image": "https://i.ytimg.com/vi/-J_AdEecpQQ/mqdefault.jpg",
+        "extrait": "The future of AI is here! Discover 3 exciting AI tools you should know about in December 2026. Meta Muse – Your personal ...",
+        "description": "Présentation de trois nouveaux outils d'IA agents, dont Meta Muse, pour les développeurs en décembre 2026."
+      },
+      {
+        "titre": "25 free Claude Code plugins that make Claude 10x better",
+        "source": "Scaling With Soltane",
+        "lien": "https://www.youtube.com/watch?v=8pRpCr06ETk",
+        "date": "2026-12-13T08:00:39Z",
+        "image": "https://i.ytimg.com/vi/8pRpCr06ETk/mqdefault.jpg",
+        "extrait": "25 free Claude Code plugins that make Claude 10x better. Here are 5 of them: 1. Ponytail: makes Claude write less code. Its own ...",
+        "description": "Dévoilement de 25 plugins gratuits pour Claude Code, avec démonstration de cinq d'entre eux, dont Ponytail qui réduit la quantité de code générée."
+      },
+      {
+        "titre": "Model Context Protocol (MCP) Explained: How AI Agents Connect to Tools",
+        "source": "CodePie Academy",
+        "lien": "https://www.youtube.com/watch?v=AkgJzG-Tgw0",
+        "date": "2026-12-13T07:04:27Z",
+        "image": "https://i.ytimg.com/vi/AkgJzG-Tgw0/mqdefault.jpg",
+        "extrait": "Learn what the Model Context Protocol (MCP) is and why it helps AI applications connect to external tools and context through a ...",
+        "description": "Explication du Model Context Protocol (MCP) et de son rôle pour connecter les agents d'IA aux outils externes."
+      },
+      {
+        "titre": "API vs MCP Explained | How AI Connects to Gmail, Slack & Tools with MCP | Simplilearn",
+        "source": "Simplilearn",
+        "lien": "https://www.youtube.com/watch?v=2sDuUgPIR98",
+        "date": "2026-12-13T08:30:09Z",
+        "image": "https://i.ytimg.com/vi/2sDuUgPIR98/mqdefault.jpg",
+        "extrait": "Microsoft Applied Agentic AI: Systems Design & Impact ...",
+        "description": "Tutoriel sur l'utilisation du MCP pour intégrer les API comme Gmail et Slack aux agents d'IA, avec un aperçu du design système d'Anthropic."
+      },
+      {
+        "titre": "Beyond Claude Skills: AI Agents That Plan, Code, Test & Review 🤯 #shorts",
+        "source": "DevMode On",
+        "lien": "https://www.youtube.com/watch?v=OJTNParevx8",
+        "date": "2026-12-13T09:16:32Z",
+        "image": "https://i.ytimg.com/vi/OJTNParevx8/mqdefault.jpg",
+        "extrait": "Everyone is creating Claude Skills. But what happens when multiple AI agents work together to build an entire feature? Imagine ...",
+        "description": "Illustration de la collaboration de plusieurs agents Claude pour planifier, coder, tester et réviser une fonctionnalité complète."
+      },
+      {
+        "titre": "Freehand outperforms leading coding agents #AI #Coding #Microsoft",
+        "source": "Andrew Bishop",
+        "lien": "https://www.youtube.com/watch?v=YWJzcGoVGPE",
+        "date": "2026-12-13T00:59:31Z",
+        "image": "https://i.ytimg.com/vi/YWJzcGoVGPE/mqdefault.jpg",
+        "extrait": "Microsoft released Freehand, an open-source coding harness. Freehand gives AI coding agents a short prompt, access to Bash, ...",
+        "description": "Présentation de Freehand, un harness open‑source qui permet aux agents de codage comme Claude Code ou Codex d'exécuter des scripts Bash via un prompt court."
+      },
+      {
+        "titre": "How to Add the Right Tools to Claude Code",
+        "source": "Jack Roberts",
+        "lien": "https://www.youtube.com/watch?v=3wM8Mz1SGFI",
+        "date": "2026-12-13T00:32:16Z",
+        "image": "https://i.ytimg.com/vi/3wM8Mz1SGFI/mqdefault.jpg",
+        "extrait": "Claude Code Setup: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup Most people copy ...",
+        "description": "Guide pratique pour ajouter les bons plugins à Claude Code afin d'étendre ses capacités de codage."
+      },
+      {
+        "titre": "Unhobbling AI Agents in 10 Minutes",
+        "source": "Developers Digest",
+        "lien": "https://www.youtube.com/watch?v=ew9lW8ckbgQ",
+        "date": "2026-12-12T23:02:28Z",
+        "image": "https://i.ytimg.com/vi/ew9lW8ckbgQ/mqdefault.jpg",
+        "extrait": "Three independent teams - Anthropic Engineering, Microsoft Research, and Hatchery - just converged on the same conclusion: ...",
+        "description": "Analyse de la façon dont trois équipes de recherche (Anthropic, Microsoft, Hatchery) ont résolu le problème du « unhobbling » des agents d'IA en dix minutes."
+      },
+      {
+        "titre": "Your Coding Agent Can Teach You Anything Now",
+        "source": "Better Stack",
+        "lien": "https://www.youtube.com/watch?v=EqDY-DbARz8",
+        "date": "2026-12-12T23:00:18Z",
+        "image": "https://i.ytimg.com/vi/EqDY-DbARz8/mqdefault.jpg",
+        "extrait": "Game-Anything is an open-source tool that makes your coding agent, like Claude Code or Codex, turn anything you want to learn ...",
+        "description": "Démonstration de Game‑Anything, un outil open‑source qui transforme un agent de codage en tuteur capable d'enseigner n'importe quel sujet."
+      },
+      {
+        "titre": "Make Your AI-Built Website Look Professional (Claude Code + MCPs)",
+        "source": "JordanKodes",
+        "lien": "https://www.youtube.com/watch?v=YERJy6LURrU",
+        "date": "2026-12-12T22:02:40Z",
+        "image": "https://i.ytimg.com/vi/YERJy6LURrU/mqdefault.jpg",
+        "extrait": "Claude makes a generic site from \"build a website\". Connect it to component libraries with MCPs instead: 21st.dev, shadcn/ui, ...",
+        "description": "Exemple de création d'un site web professionnel avec Claude Code et des MCPs pour connecter des bibliothèques de composants comme shadcn/ui."
+      }
+    ]
+  },
+  "podcasts": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "Why Vibe Coding Needs Incremental Workflows — Small, Testable Changes Turn Big Monoliths Into Manageable AI-Generated Code",
+        "source": "The Vibe Coding Podcast: AI-Assisted Coding, Prompt Engineering, Programming & Artificial Intelligence App Development",
+        "lien": "https://podcasts.apple.com/us/podcast/why-vibe-coding-needs-incremental-workflows-small-testable/id6845316098?i=1000807262175&uo=4",
+        "date": "2026-12-13T13:09:55+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/07/97/6b/07976b80-5c55-f07e-43d9-ab68582296b2/mza_10729421069169449206.png/160x160bb.jpg",
+        "duree_min": 16,
+        "extrait": "Explore how slice‑by‑slice prompts turn large monolithic code requests into manageable, verifiable steps in Vibe Coding. This episode examines the practical benefits of incremental changes—easy testing, faster debugging, reduced technical debt, an",
+        "description": "Explique comment découper des demandes de code monolithiques en prompts incrémentaux pour obtenir du code AI‑généré testable et débogable pas à pas."
+      },
+      {
+        "titre": "How Vibe Coding Shapes a Trustworthy Software Portfolio — Practical Workflow Lessons for Independent Builders and Engineering Teams",
+        "source": "The Vibe Coding Podcast: AI-Assisted Coding, Prompt Engineering, Programming & Artificial Intelligence App Development",
+        "lien": "https://podcasts.apple.com/us/podcast/how-vibe-coding-shapes-a-trustworthy-software/id6845316098?i=1000807262003&uo=4",
+        "date": "2026-12-13T13:00:27+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/a3/12/a0a31232-dea4-013c-5c05-6b4e37cbff9b/mza_1881347220867305004.png/160x160bb.jpg",
+        "duree_min": 17,
+        "extrait": "This episode walks through the step‑by‑step workflow of creating a credible software portfolio using Vibe Coding. Tony discusses how to set clear intent, iterate with AI assistance, rigorously test and document changes, label prototypes honestly, an",
+        "description": "Présente le workflow détaillé pour créer un portefeuille logiciel fiable avec Vibe Coding, incluant intention claire, itérations assistées par IA, tests rigoureux et documentation."
+      },
+      {
+        "titre": "Pi Coding Agent Observability: HTML Specs with Gemini 3.5 Flash and GPT Image 2",
+        "source": "IndyDevDan: Building With AI Coding Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/pi-coding-agent-observability-html-specs-with-gemini-3/id6826126224?i=1000797777118&uo=4",
+        "date": "2026-12-13T13:07:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/72/cf/7a72cfa9-4131-a460-5159-c5d1c6200a77/mza_14171437037916573021.jpg/160x160bb.jpg",
+        "duree_min": 34,
+        "extrait": "",
+        "description": "Montre l’observabilité d’un agent de codage IA (Pi Coding Agent) en générant des spécifications HTML à l’aide de Gemini 3.5 Flash et GPT Image 2."
+      },
+      {
+        "titre": "Notion API in 5 Minutes: How to Read Notion Databases in Python",
+        "source": "IndyDevDan: Building With AI Coding Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/notion-api-in-5-minutes-how-to-read-notion-databases/id6826126224?i=1000801690660&uo=4",
+        "date": "2026-12-13T13:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5f/a5/dd/5fa5ddef-c398-8fcb-7735-af0de3ce0e3a/mza_16167834206952071737.jpg/160x160bb.jpg",
+        "duree_min": 9,
+        "extrait": "",
+        "description": "Démontre comment lire des bases de données Notion en Python en moins de cinq minutes grâce à un agent IA."
+      },
+      {
+        "titre": "Table Question-Answering with TAPAS in Python",
+        "source": "James Briggs: Building AI Apps and Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/table-question-answering-with-tapas-in-python/id6826123216?i=1000805700916&uo=4",
+        "date": "2026-12-13T13:07:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/d3/5e/63d35e78-cccd-bd23-7557-ab0f2e868f22/mza_16042149705694288118.jpg/160x160bb.jpg",
+        "duree_min": 27,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Propose un tutoriel Python utilisant le modèle TAPAS pour répondre à des questions sur des tables, illustrant l’usage d’IA dans l’interrogation de données structurées."
+      },
+      {
+        "titre": "Who's in Control? Off Switches, AI That Improves Itself (Dec 13, 2026)",
+        "source": "AI Unraveled: Enterprise Strategy, Agentic Systems, Daily AI News, ChatGPT, Gemini, Claude, DeepSeek",
+        "lien": "https://podcasts.apple.com/us/podcast/whos-in-control-off-switches-ai-that-improves-itself/id1684415169?i=1000807261524&uo=4",
+        "date": "2026-12-13T13:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/99/06/249906bc-2c48-bc31-d8ac-73135e8a4e46/mza_11552744571616096924.jpg/160x160bb.jpg",
+        "duree_min": 30,
+        "extrait": "[AI WEEKLY NEWS RUNDOWN] AI Weekly News Rundown, December 6 to 12, 2026. This week's question: who's in control? A frontier lab says its risk from AI improving itself is no longer low, governments build off switches in public and in secret, AI agents ge",
+        "description": "Analyse les risques liés aux IA capables de s’améliorer elles‑mêmes et les mécanismes d’interrupteurs d’urgence que les gouvernements envisagent."
+      },
+      {
+        "titre": "California AI kill switch, forgetful models — AI News Dec 13",
+        "source": "AI Engineering Briefing: Daily AI News for Software Engineers",
+        "lien": "https://podcasts.apple.com/us/podcast/california-ai-kill-switch-forgetful-models-ai-news-dec-13/id6817748791?i=1000807253158&uo=4",
+        "date": "2026-12-13T11:35:31+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4b/a6/64/4ba66456-334f-7aff-3f96-6b1ffaf487b1/mza_4141795612631486120.jpg/160x160bb.jpg",
+        "duree_min": 11,
+        "extrait": "California orders agencies to prepare emergency AI shutdown guidance, RSI metrics and post-quantum encryptionFireworks Forge-cyber-1 patches vulnerabilities at a fraction of Claude Opus 5.5 cost; Ai2 Molmo 3 and LlamaIndex OCRia-nano-1.5 go small and op",
+        "description": "Récapitule les dernières actualités IA, dont le « kill switch » californien, les modèles oublieux et les nouvelles solutions de sécurité post‑quantique."
+      },
+      {
+        "titre": "Tetris vs. Hackers, 24-Hour AI Agents, Phantom Grids & Unverified Math | Dec 13, 2026",
+        "source": "Tech Briefing: Artificial Intelligence, Agentic AI, Machine Learning and Tech Innovation",
+        "lien": "https://podcasts.apple.com/us/podcast/tetris-vs-hackers-24-hour-ai-agents-phantom-grids-unverified/id6836563397?i=1000807247371&uo=4",
+        "date": "2026-12-13T09:53:54+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2f/75/15/2f7515d6-3625-2223-d734-bbb14ee6ef90/mza_14733368329410924616.jpg/160x160bb.jpg",
+        "duree_min": 21,
+        "extrait": "Here is what we cover in the Sunday, December 13, 2026 episode of Tech Briefing for Global Tech Innovation: 24-Hour Persistent AI Agents (OpenAI GPT-6.3 Astra): Models are shifting from short chat turns into long-horizon project workers. OpenAI launched",
+        "description": "Explore les agents IA persistants fonctionnant 24 h/24 (GPT‑6.3 Astra) et la transition des modèles de courts dialogues vers des horizons plus longs."
+      },
+      {
+        "titre": "OpenAI Dots: Set Up Your Own 24/7 AI Assistant",
+        "source": "Leon van Zyl: Build With AI Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/openai-dots-set-up-your-own-24-7-ai-assistant/id6826121800?i=1000797739593&uo=4",
+        "date": "2026-12-12T23:37:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/18/74/ab187490-85c3-6412-3cd0-7b76fd56953a/mza_876816579764240113.jpg/160x160bb.jpg",
+        "duree_min": 18,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Guide pas à pas pour déployer son propre assistant IA disponible 24 / 7, en s’appuyant sur les outils OpenAI Dots."
+      },
+      {
+        "titre": "The Christmas Callback Test | 20 Minutes Promised, 13 Minutes Left",
+        "source": "The Agentic AI Podcast",
+        "lien": "https://podcasts.apple.com/us/podcast/the-christmas-callback-test-20-minutes-promised-13/id1809760056?i=1000807186108&uo=4",
+        "date": "2026-12-12T22:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/52/95/10/529510dc-a6f2-5233-cb39-f0947e79fdcf/mza_6167932469676077294.jpg/160x160bb.jpg",
+        "duree_min": 8,
+        "extrait": "\"Just ask Dave send him a text\" In this eight-minute episode of The Agentic AI Podcast, Dave and Sarah put an AI voice agent through a series of real-world Christmas holiday scenarios. A customer calls on Christmas Day and receives a promise of a callba",
+        "description": "Teste un agent vocal IA à travers des scénarios de service client pendant les fêtes de Noël, illustrant les limites et capacités réelles d’un assistant vocal."
+      }
+    ]
+  }
+}

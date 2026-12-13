@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-12-05-2.md"
+source_file: "feuilletons/f-0067.md"
 type: "concept"
 community: "FBI"
 tags:
@@ -11,8 +11,8 @@ tags:
 # FBI
 
 ## Connections
-- [[ARTEX]] - `references` [EXTRACTED]
-- [[ARTEX]] - `references` [EXTRACTED]
+- [[Artex]] - `references` [EXTRACTED]
+- [[Artex]] - `references` [EXTRACTED]
 - [[Artex (IA Tool)]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptographic Vulnerabilities]] - `conceptually_related_to` [EXTRACTED]
 - [[Cryptographie post-quantique]] - `references` [EXTRACTED]

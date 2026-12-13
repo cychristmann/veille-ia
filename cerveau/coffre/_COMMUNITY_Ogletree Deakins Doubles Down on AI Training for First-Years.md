@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Ogletree Deakins Doubles Down on AI Training for First-Years
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Faire la guerre avec l’IA  Pour l’Ukraine, un cas de conscience moral et politique]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[Gemini 4 Hydrogène]] - concept - veilles/veille-ia-fr-2026-11-16-t6.md
-- [[Kitesurf  Cloudflare libère le code source de son navigateur pour agents IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[La IA generativa divide a los desarrolladores]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[OT Montlouis-Vouvray chatbot sans IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[SambaNova associe les GPU Intel au SN50]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
-- [[Veille France 2026-11-16]] - document - veilles/veille-ia-fr-2026-11-16-t6.md
-- [[Wotton Kearney déploie l’IA juridique Harvey]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-16]] - degree 8, connects to 1 community
+- [[RISC-V]] - degree 3, connects to 1 community

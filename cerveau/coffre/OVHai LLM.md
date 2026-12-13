@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
+community: "Veille Chine 2026-11-13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+  - community/Veille_Chine_2026-11-13
 ---
 
 # OVHai LLM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OVHcloud]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13

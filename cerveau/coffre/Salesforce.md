@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
-type: "concept"
-community: "Salesforce"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
+community: "Veille Chine 2026-11-29 : IA appliquée à la santé, à l’éducation et aux services publics"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics
 ---
 
 # Salesforce
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Salesforce
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_appliquée_à_la_santé_à_léducation_et_aux_services_publics

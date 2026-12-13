@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
-- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[datasette-graphql]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Artex]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
-- [[NightFalcon]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-26]] - degree 13, connects to 7 communities

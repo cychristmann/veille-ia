@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t6.md"
 type: "document"
-community: "SAP"
+community: "Veille États-Unis 2026-12-11 T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_États-Unis_2026-12-11_T6
 ---
 
 # Veille États-Unis 2026-12-11 T6
@@ -20,4 +20,4 @@ tags:
 - [[Randstad]] - `references` [EXTRACTED]
 - [[Sakana AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6

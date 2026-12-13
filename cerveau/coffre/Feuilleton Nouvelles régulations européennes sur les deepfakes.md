@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
+community: "Feuilleton: Nouvelles régulations européennes sur les deepfakes"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+  - community/Feuilleton_Nouvelles_régulations_européennes_sur_les_deepfakes
 ---
 
 # Feuilleton: Nouvelles régulations européennes sur les deepfakes
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Nouvelles_régulations_européennes_sur_les_deepfakes

@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Gemini
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Bernie Sanders]] - concept - veilles/veille-ia-us-2026-12-02-t4.md
-- [[Epoch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Figma Weave]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Gemini API]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini Notebook]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Gemini in Chrome]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Google Traduction]] - concept - veilles/veille-ia-fr-2026-12-02-t6.md
-- [[Lian]] - concept - veilles/veille-ia-us-2026-11-29-t3.md
-- [[Nano Banana]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - document - veilles/veille-ia-us-2026-11-29-t3.md
-- [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - document - veilles/veille-ia-us-2026-11-29-t4.md
-- [[Veille États-Unis 2026-12-02  Autres articles]] - document - veilles/veille-ia-us-2026-12-02-t4.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Foro3D]] - concept - feuilletons/f-0083.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,26 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_MCP]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Anthropic IPO]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_IBM]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Technical Marking_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_MCP_1]]
 
 ## Top bridge nodes
-- [[Gemini]] - degree 11, connects to 4 communities
-- [[Nano Banana]] - degree 7, connects to 4 communities
-- [[Veille États-Unis 2026-12-02  Autres articles]] - degree 6, connects to 4 communities
-- [[Gemini in Chrome]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - degree 3, connects to 1 community
+- [[Foro3D]] - degree 4, connects to 2 communities
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

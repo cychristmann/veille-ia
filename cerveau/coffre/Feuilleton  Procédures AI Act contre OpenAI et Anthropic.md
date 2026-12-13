@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0061.md"
 type: "document"
-community: "Skeleton"
+community: "Glifa"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skeleton
+  - community/Glifa
 ---
 
 # Feuilleton : Procédures AI Act contre OpenAI et Anthropic
 
-#graphify/document #graphify/EXTRACTED #community/Skeleton
+#graphify/document #graphify/EXTRACTED #community/Glifa

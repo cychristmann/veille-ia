@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "RTX Spark"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/RTX_Spark
 ---
 
 # Mistral Small 4
@@ -14,4 +14,4 @@ tags:
 - [[Firefox]] - `references` [EXTRACTED]
 - [[Mozilla]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/RTX_Spark

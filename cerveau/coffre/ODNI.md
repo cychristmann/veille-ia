@@ -1,16 +1,16 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "Artex"
 tags:
   - graphify/concept
   - graphify/AMBIGUOUS
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Artex
 ---
 
 # ODNI
 
 ## Connections
-- [[ARTEX]] - `references` [AMBIGUOUS]
+- [[Artex]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/concept #graphify/AMBIGUOUS #community/Artex

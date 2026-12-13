@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Mistral AI"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/AWS
 ---
 
 # Alliance européenne de l'IA industrielle
@@ -19,4 +19,4 @@ tags:
 - [[Siemens]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-02  Initiatives industrielles et européennes autour de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/AWS

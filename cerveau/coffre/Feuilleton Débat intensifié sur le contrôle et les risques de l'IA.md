@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0077.md"
 type: "document"
-community: "SpaceX"
+community: "Feuilleton: Débat intensifié sur le contrôle et les risques de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Feuilleton_Débat_intensifié_sur_le_contrôle_et_les_risques_de_lIA
 ---
 
 # Feuilleton: Débat intensifié sur le contrôle et les risques de l'IA
@@ -27,4 +27,4 @@ tags:
 - [[东方财富网]] - `cites` [EXTRACTED]
 - [[京报网]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SpaceX
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Débat_intensifié_sur_le_contrôle_et_les_risques_de_lIA

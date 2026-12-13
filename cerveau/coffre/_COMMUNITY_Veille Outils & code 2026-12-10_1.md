@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Outils & code 2026-12-10
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Qwen-Audio-3.1-Live]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[IA dans l'enseignement supérieur]] - concept - veilles/veille-ia-cn-2026-11-13-t1.md
+- [[Veille Chine 2026-11-13  Éducation et formation]] - document - veilles/veille-ia-cn-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 

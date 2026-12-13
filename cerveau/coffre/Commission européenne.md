@@ -12,8 +12,8 @@ tags:
 
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
-- [[ARTEX]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
+- [[Artex]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-07  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]

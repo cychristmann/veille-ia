@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t1.md"
 type: "concept"
-community: "Apple"
+community: "Qwen4-Max"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Qwen4-Max
 ---
 
 # Hy4 flash
@@ -15,4 +15,4 @@ tags:
 - [[Tencent]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-16  Modèles et fondations]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-Max

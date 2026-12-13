@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t1.md"
 type: "document"
-community: "Projet de loi américain KYC pour modèles IA"
+community: "Veille France 2026-11-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
+  - community/Veille_France_2026-11-13
 ---
 
 # Veille Chine 2026-11-15 : Contenu et divertissement IA
@@ -15,4 +15,4 @@ tags:
 - [[Sanxingdui Future Past]] - `references` [EXTRACTED]
 - [[投资界]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-13

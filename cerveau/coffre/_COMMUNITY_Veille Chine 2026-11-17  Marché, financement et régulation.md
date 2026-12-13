@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Veille Chine 2026-11-17 : Marché, financement et régulation
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Market Trends]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[Apollo Go (萝卜快跑)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Apple HomeView]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
-- [[Baidu]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[ChangXin Memory Technologies (长鑫科技)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[MEOMURU]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
-- [[Suno]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
-- [[University of Science and Technology of China]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[Veille Chine 2026-11-15  Autres articles]] - document - veilles/veille-ia-cn-2026-11-15-t7.md
-- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - document - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[Xiaopeng G9]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
+- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Chine]] - concept - dossiers/2026-12-05-2.md
+- [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - document - feuilletons/f-0048.md
+- [[Gemini Robotics 2.5]] - concept - feuilletons/f-0010.md
+- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
-- 1 edge to [[_COMMUNITY_Robin Li]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - degree 7, connects to 3 communities
-- [[AI Market Trends]] - degree 6, connects to 3 communities
-- [[Baidu]] - degree 5, connects to 2 communities
-- [[Suno]] - degree 5, connects to 1 community
-- [[Veille Chine 2026-11-15  Autres articles]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-12-06]] - degree 6, connects to 2 communities
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
+- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
+- [[China Telecom]] - degree 3, connects to 1 community
+- [[Chine]] - degree 3, connects to 1 community

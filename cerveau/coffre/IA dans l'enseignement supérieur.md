@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t1.md"
 type: "concept"
-community: "Bureau of Industry and Security (BIS)"
+community: "Veille Outils & code 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bureau_of_Industry_and_Security_BIS
+  - community/Veille_Outils__code_2026-12-10
 ---
 
 # IA dans l'enseignement supérieur
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13  Éducation et formation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bureau_of_Industry_and_Security_BIS
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10

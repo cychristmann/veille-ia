@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # 无界进化 (INFevo)
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
-- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[2026 Damo Award]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[5th AI & Future Media Innovation Competition]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[AI + Natural Resources]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[No. 1 Department Store]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Southern Finance Forum]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Veille Chine 2026-12-05  IA dans les médias]] - document - veilles/veille-ia-cn-2026-12-05-t5.md
 
 ## Live Query (requires Dataview plugin)
 

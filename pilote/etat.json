@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-12 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-13 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -20,14 +20,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-12 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-13 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-12 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-13 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -622,6 +622,15 @@
    "motif": "score actuel 80.9/100",
    "raison": "Augmenter les candidats soumis à l'IA (×50) à 2.1 pour la France devrait lever le taux de liens directs et améliorer le score global.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-13",
+   "action": "experimenter",
+   "section": "dev",
+   "source": "candidats soumis à l'IA (× 50) 1.8 → 2.1",
+   "motif": "score actuel 79.8/100",
+   "raison": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -691,7 +700,7 @@
   },
   "dev": {
    "part_google": 0.35,
-   "marge": 1.8
+   "marge": 2.1
   },
   "us": {
    "part_google": 0.8,
@@ -731,6 +740,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-12",
    "hypothese": "Augmenter les candidats soumis à l'IA (×50) à 2.1 pour la France devrait lever le taux de liens directs et améliorer le score global."
+  },
+  "dev": {
+   "param": "marge",
+   "avant": 1.8,
+   "apres": 2.1,
+   "base": 79.8,
+   "seuil": 2.0,
+   "depuis": "2026-12-13",
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine."
   }
  },
  "experiences_passees": [

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0083.md"
 type: "document"
-community: "Salesforce"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Gemini
 ---
 
 # Feuilleton: Déploiement de drones IA Seneca AX‑1
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `cites` [EXTRACTED]
 - [[Seneca AX-1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce
+#graphify/document #graphify/EXTRACTED #community/Gemini

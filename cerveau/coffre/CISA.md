@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-1.md"
 type: "concept"
-community: "Anthropic IPO"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Anthropic_IPO
+  - community/NSA
 ---
 
 # CISA
@@ -18,4 +18,4 @@ tags:
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 - [[Wired]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Anthropic_IPO
+#graphify/concept #graphify/EXTRACTED #community/NSA

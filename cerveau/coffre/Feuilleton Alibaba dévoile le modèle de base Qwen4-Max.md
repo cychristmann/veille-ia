@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0026.md"
 type: "document"
-community: "Apple"
+community: "Qwen4-Max"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Qwen4-Max
 ---
 
 # Feuilleton: Alibaba dévoile le modèle de base Qwen4-Max
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Qwen4-Max]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Qwen4-Max

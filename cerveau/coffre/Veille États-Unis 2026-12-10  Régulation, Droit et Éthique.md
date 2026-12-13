@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-09"
+community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-09
+  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
 ---
 
 # Veille États-Unis 2026-12-10 : Régulation, Droit et Éthique
@@ -16,4 +16,4 @@ tags:
 - [[Gov. Abigail Spanberger]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-09
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie

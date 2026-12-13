@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05"
+community: "RTX Spark"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/RTX_Spark
 ---
 
 # Veille Outils & code 2026-11-27
@@ -26,4 +26,4 @@ tags:
 - [[nexos.ai]] - `references` [EXTRACTED]
 - [[vLLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/RTX_Spark

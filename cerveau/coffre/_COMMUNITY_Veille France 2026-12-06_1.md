@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Veille France 2026-12-06
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Dell]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-06]] - degree 8, connects to 1 community
+- [[AI Data Platform]] - degree 2, connects to 1 community

@@ -36,27 +36,28 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Muse]]
-- 3 edges to [[_COMMUNITY_Apple]]
-- 3 edges to [[_COMMUNITY_MiniMax]]
+- 3 edges to [[_COMMUNITY_AMD]]
+- 3 edges to [[_COMMUNITY_Apple_2]]
 - 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+- 2 edges to [[_COMMUNITY_Broadcom]]
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 1 edge to [[_COMMUNITY_Commission LIBE]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
 - 1 edge to [[_COMMUNITY_Comité d'experts français]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06  Impact sociétal et emploi]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Sécurité & cryptographie]]
 
 ## Top bridge nodes
-- [[Meta]] - degree 37, connects to 16 communities
+- [[Meta]] - degree 38, connects to 18 communities
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 3 communities
 - [[Oracle]] - degree 4, connects to 2 communities
 - [[Michael Burry]] - degree 3, connects to 1 community

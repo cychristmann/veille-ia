@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
 type: "code"
-community: "NVIDIA"
+community: "Rubin"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Rubin
 ---
 
 # US Department of Commerce
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NVIDIA
+#graphify/code #graphify/EXTRACTED #community/Rubin

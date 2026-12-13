@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-12-08  Politiques, gouvernance et géopolitique IA]] - document - veilles/veille-ia-cn-2026-12-08-t4.md
-- [[中方是否同意协同放缓AI发展步伐？外交部回应]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
-- [[英国央行发布人工智能联盟报告]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
+- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
+- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
+- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # CircleCI Smarter Testing
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CircleCI Smarter Testing]] - concept - veilles/veille-ia-dev-2026-12-06-t5.md
-- [[Veille Outils & code 2026-12-06  Autres articles]] - document - veilles/veille-ia-dev-2026-12-06-t5.md
+- [[Veille Chine 2026-12-08  Politiques, gouvernance et géopolitique IA]] - document - veilles/veille-ia-cn-2026-12-08-t4.md
+- [[中方是否同意协同放缓AI发展步伐？外交部回应]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
+- [[英国央行发布人工智能联盟报告]] - concept - veilles/veille-ia-cn-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 

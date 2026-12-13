@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "code"
-community: "Veille Outils & code 2026-12-03 T7"
+community: "US Congress"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03_T7
+  - community/US_Congress
 ---
 
 # US Congress
@@ -19,4 +19,4 @@ tags:
 - [[Terence Tao]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-10  Chips & Infrastructure]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03_T7
+#graphify/code #graphify/EXTRACTED #community/US_Congress

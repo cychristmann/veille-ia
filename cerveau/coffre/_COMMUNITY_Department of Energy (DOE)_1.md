@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Joyoung]] - concept - veilles/veille-ia-cn-2026-11-27-t6.md
-- [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - document - veilles/veille-ia-cn-2026-11-27-t6.md
+- [[AI in Health and Wellness]] - concept - veilles/veille-ia-us-2026-11-20-t2.md
+- [[Veille États-Unis 2026-11-20  Applications santé et bien‑être]] - document - veilles/veille-ia-us-2026-11-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

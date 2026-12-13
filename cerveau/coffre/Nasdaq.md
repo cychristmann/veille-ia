@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0003.md"
+source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Nasdaq
@@ -13,8 +13,7 @@ tags:
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Anthropic IPO]] - `references` [EXTRACTED]
-- [[IPO d'Anthropic]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

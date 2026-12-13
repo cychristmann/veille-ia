@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t1.md"
 type: "concept"
-community: "Claude Meetings"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Meetings
+  - community/Qwen4-35B-A3B
 ---
 
 # Yan Junjie
@@ -14,4 +14,4 @@ tags:
 - [[MiniMax]] - `conceptually_related_to` [EXTRACTED]
 - [[MiniMax H3 Model]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Meetings
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B

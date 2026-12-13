@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
-- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
+- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
+- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
+- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
 - 1 edge to [[_COMMUNITY_SpaceX_1]]
 
 ## Top bridge nodes
-- [[京报网]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-10]] - degree 8, connects to 4 communities
+- [[Orange]] - degree 4, connects to 1 community
+- [[Nokia]] - degree 4, connects to 1 community
+- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
+- [[Neysa Networks]] - degree 2, connects to 1 community

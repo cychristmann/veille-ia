@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
 type: "document"
-community: "Anthropic IPO"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Anthropic_IPO
+  - community/NSA
 ---
 
 # Veille États-Unis 2026-12-12 : Sécurité, risques et éthique
@@ -17,4 +17,4 @@ tags:
 - [[Superpower Daily]] - `cites` [EXTRACTED]
 - [[Wired]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Anthropic_IPO
+#graphify/document #graphify/EXTRACTED #community/NSA

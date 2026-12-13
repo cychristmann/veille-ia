@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-2.md"
 type: "document"
-community: "Dossier : Effondrement du boom IA et crise des data-centers"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage ? »
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Effondrement du boom IA et crise des data-centers]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Qwen4-35B-A3B
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
-- [[Science et vie]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
+- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 2 edges to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
 
 ## Top bridge nodes
-- [[BFM]] - degree 5, connects to 1 community
-- [[Ouest-France]] - degree 2, connects to 1 community
-- [[Science et vie]] - degree 2, connects to 1 community
+- [[MiniMax]] - degree 13, connects to 7 communities

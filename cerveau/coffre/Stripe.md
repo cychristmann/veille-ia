@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t1.md"
 type: "code"
-community: "Veille France 2026-12-05"
+community: "ChatGPT"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/ChatGPT
 ---
 
 # Stripe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic Commerce Protocol]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

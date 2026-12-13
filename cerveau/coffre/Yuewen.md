@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
 type: "concept"
-community: "Devin"
+community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
 ---
 
 # Yuewen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-19  Applications industrielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Devin
+#graphify/concept #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years

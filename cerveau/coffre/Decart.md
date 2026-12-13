@@ -17,5 +17,6 @@ tags:
 - [[Sequoia Capital]] - `references` [EXTRACTED]
 - [[Trainium3]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Amazon

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
 type: "document"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "Veille Outils & code 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # Veille Outils & code 2026-11-13 (T6)
@@ -16,4 +16,4 @@ tags:
 - [[Brave Search API]] - `references` [EXTRACTED]
 - [[Claude Meetings]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

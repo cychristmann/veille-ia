@@ -14,8 +14,8 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
-- [[Gemini 4 Neon]] - `references` [EXTRACTED]
 - [[Muse]] - `references` [EXTRACTED]
+- [[Neon]] - `references` [EXTRACTED]
 - [[Surge]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

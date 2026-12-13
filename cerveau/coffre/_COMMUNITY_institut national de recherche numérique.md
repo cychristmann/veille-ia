@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agent Effectiveness]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[DX]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Craig Federighi]] - concept - dossiers/2026-11-20-1.md
+- [[John Ternus]] - concept - dossiers/2026-11-20-1.md
 
 ## Live Query (requires Dataview plugin)
 

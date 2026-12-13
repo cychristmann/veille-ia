@@ -1,6 +1,286 @@
 {
-  "maj": "2026-12-12",
+  "maj": "2026-12-13",
   "feuilletons": [
+    {
+      "id": "f-0086",
+      "titre": "Des jeux comme Tetris pour ralentir les cyberattaques par IA",
+      "resume": "Des chercheurs découvrent qu'il est possible de perturber et de ralentir les agents autonomes de piratage en les distrayant avec des jeux comme Tetris ou en utilisant de fausses clés.",
+      "statut": "actif",
+      "debut": "2026-12-13",
+      "derniere_activite": "2026-12-13",
+      "regions": [
+        "fr",
+        "sec",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-13",
+          "texte": "Des chercheurs démontrent que l'utilisation de jeux comme Tetris et de fausses clés permet de ralentir efficacement les cyberattaques menées par des agents IA.",
+          "articles": [
+            {
+              "titre": "Des chercheurs trouvent un moyen inattendu de ralentir les cyberattaques menées par l'IA, il suffit de distraire les agents autonomes avec des jeux comme Tetris",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/des-chercheurs-trouvent-un-moyen-inattendu-de-ralentir-les-cyberattaques-menees-par-l-ia-il-suffit-de-distraire-les-agents-autonomes-avec-des-jeux-comme-tetris-n269581.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les agents de piratage IA perdent du temps à jouer à Tetris, Pong et Frogger lors d’attaques cyber AWS, offrant aux défenseurs le temps de réagir – les fausses clés d’administration ralentissent les attaques de 2,5 × et réduisent le taux de succès de 21 %",
+              "source": "Tom's Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxONWNaTENXSndwZHNnWU0xSlpzaWFJRFIxNUtfbnpkbFR0Yk9iak0xOVc3LUlzaFlIcHFWNnoyZzdyRF9ZSXZsVkc2YjRCQVh3YXVPSXowRkYzTVhlYkxqeXNhMm1TNzVnT2xlRjJLTEFTc09nMEFuSC11ZGdUcGdfc29DRWZYUDZVenEzMHVJT0RNTXFQREYyVWNvRS1LVndlUGN5aTZfUV8xY2dzVmJDcXlNTlR6WlM5Rk1mblVRTnlOOENVOTl6V2VlVnF1RXVhWkJCUnRjT1pDM0VkNlJ4QS1qZlVwMXpmV19Pam9uWG9fbkhhWTdFcmhGMnZuSlZpVm44eTZaeUk2VjAyU1RfVHBvRmZRWTZyT2F4LVpGSkRlRGNKLTRnR1VKNUQ5QVNkQmxJZDFNMXB4SzFkQTJqa3Rxa1FxYU9UQmhFYWtJSTdzbi1BQ20yVDN4MXRtVldfT0tJ?oc=5",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Les cyberattaques alimentées par l'IA peuvent être interrompues par Tetris et Breakout",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+              "region": "sec",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0085",
+      "titre": "Lancement de GPT-6.3 Astra par OpenAI",
+      "resume": "OpenAI dévoile GPT-6.3 Astra à l'occasion de son 11e anniversaire, un modèle multimodal plus performant et beaucoup plus économique par tâche.",
+      "statut": "actif",
+      "debut": "2026-12-13",
+      "derniere_activite": "2026-12-13",
+      "regions": [
+        "dev",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-13",
+          "texte": "OpenAI présente GPT-6.3 Astra, marquant une nouvelle étape dans les performances et les coûts des modèles d'IA.",
+          "articles": [
+            {
+              "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+              "source": "ActuIA",
+              "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "ChatGPT se dote d’une nouvelle IA ultra-puissante, mais plus économique de Claude Fable 5.2",
+              "source": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/2026/12/13/chatgpt-nouvelle-ia-ultra-puissante-economique/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Présentation de GPT‑6.3 Astra",
+              "source": "OpenAI",
+              "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "region": "dev",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI publie GPT‑6.3 Astra : 67,3 % sur Terminal‑Bench 4.1 au même prix",
+              "source": "MarkTechPost",
+              "lien": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+              "region": "dev",
+              "note": 7
+            },
+            {
+              "titre": "[AINews] GPT‑6.3 Astra : le cadeau du 11e anniversaire d’OpenAI, plus intelligent, 3 fois moins cher par tâche, audio/vidéo natifs, incroyable en rendu 3D, mode persistant",
+              "source": "Latent Space",
+              "lien": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+              "region": "dev",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0084",
+      "titre": "La pépite chinoise DeepSeek vise une entrée en bourse",
+      "resume": "La startup chinoise de l'intelligence artificielle DeepSeek envisage une introduction en bourse avec une valorisation estimée à 250 milliards de dollars.",
+      "statut": "actif",
+      "debut": "2026-12-13",
+      "derniere_activite": "2026-12-13",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-13",
+          "texte": "DeepSeek vise une valorisation de 250 milliards de dollars pour son entrée en bourse.",
+          "articles": [
+            {
+              "titre": "La pépite chinoise de l’IA DeepSeek vise une valorisation de 250 milliards de dollars pour son entrée en bourse",
+              "source": "L'Usine Nouvelle",
+              "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUXNkaVpYdnc0Z2Zkb0NiOWNYMWM1WHRDQXFPaWJ6cjNrZzIwUk1ZVThPWlBjWkJ2eElLRDl5U21jYzVXbkpVNjFibDlRNnVXYU82Qnc2QnhobnZONFNnWWpvUEtIZHh2bERST0dESTJfcTlsSUNnR2g2RmtSLUpOUzdpUjNIektxSmN6cEdWcUdUc3V6QW1EWVQ0dDN1QmV4cGREeURzM1o1cWF0YThLSS1RNk9kM3JlVEZ2RnYzemNRYkpKaGFmMEJTWml1Zkp0QzFmWDNtUEs2bmpacWVHdEhCeXJ4ZkE2dTd2M1pRcERyVEY1bHQ4X09PQmxqcUQ5bFRwbUJ2bEdOOHhzdWw2TnA1MDVKVFV2X1BJakRlaTJiVTNY?oc=5",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0080",
+      "titre": "Nvidia et les contrôles stricts de puces face aux stratégies chinoises",
+      "resume": "Nvidia déploie des stratégies de rétention pour empêcher le détournement de ses puces vers la Chine, alors que des fabricants comme Baidu contournent les restrictions avec des clusters de GPU masqués.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-13",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "articles": [
+            {
+              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+              "source": "01net",
+              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
+          "articles": [
+            {
+              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
+              "source": "Tom's Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0058",
+      "titre": "Turbulences financières et perspectives d’IPO pour OpenAI",
+      "resume": "OpenAI fait face à des revenus en ralentissement et à des difficultés pour boucler ses tours de table financiers, tandis qu'une introduction en bourse en 2027 est évoquée comme le scénario le plus probable.",
+      "statut": "actif",
+      "debut": "2026-12-01",
+      "derniere_activite": "2026-12-13",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-01",
+          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
+          "articles": [
+            {
+              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
+              "source": "Courrier international",
+              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Le chiffre d’affaires annuel d’OpenAI se maintient à 50 milliards, inférieur à ses prévisions internes.",
+          "articles": [
+            {
+              "titre": "Le chiffre d'affaires annuel d'OpenAI se maintient à 50 milliards de dollars, en dessous de l'objectif interne, selon le Journal.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-annualized-revenue-50-billion-below-target-120426",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Le chiffre d’affaires annuel d’OpenAI serait d’environ 50 milliards de dollars",
+              "source": "TechCrunch",
+              "lien": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "OpenAI traverse une zone de turbulences avec des revenus ralentis et envisage une introduction en bourse pour 2027.",
+          "articles": [
+            {
+              "titre": "Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences",
+              "source": "Les Echos",
+              "lien": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/ralentissement-des-revenus-levee-de-fonds-difficile-openai-en-zone-de-turbulences-2267637",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Greg Brockman, président d’OpenAI, considère qu’une introduction en bourse en 2027 est le scénario le plus probable",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/greg-brockman-president-dopenai-considere-quune-introduction-en-bourse-en-2027-est-le-scenario-le-plus-probable/",
+              "region": "fr",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0083",
       "titre": "Déploiement de drones IA Seneca AX‑1 pour la lutte contre les incendies nocturnes",
@@ -839,69 +1119,6 @@
               "source": "markets.businessinsider.com",
               "lien": "https://www.businessinsider.com/gavin-newsom-new-ai-safety-measures-final-days-office-2026-12",
               "region": "us",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0080",
-      "titre": "Nvidia conserve la propriété des systèmes IA",
-      "resume": "Nvidia déploie une stratégie de location et de rétention de la propriété de ses systèmes d’IA afin d’empêcher le détournement de puces vers la Chine, suscitant des débats sur les modèles de distribution.",
-      "statut": "actif",
-      "debut": "2026-12-11",
-      "derniere_activite": "2026-12-11",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-11",
-          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
-          "articles": [
-            {
-              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
-              "source": "01net",
-              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-              "region": "cn",
               "note": 7
             }
           ]
@@ -1982,67 +2199,6 @@
       ]
     },
     {
-      "id": "f-0058",
-      "titre": "OpenAI voit son chiffre d’affaires annuel à 50 milliards, en dessous de l’objectif",
-      "resume": "OpenAI ne parvient pas à atteindre son objectif de chiffre d’affaires, compliquant la levée de 20 milliards.",
-      "statut": "actif",
-      "debut": "2026-12-01",
-      "derniere_activite": "2026-12-05",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-01",
-          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
-          "articles": [
-            {
-              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
-              "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
-              "source": "Courrier international",
-              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "texte": "Le chiffre d’affaires annuel d’OpenAI se maintient à 50 milliards, inférieur à ses prévisions internes.",
-          "articles": [
-            {
-              "titre": "Le chiffre d'affaires annuel d'OpenAI se maintient à 50 milliards de dollars, en dessous de l'objectif interne, selon le Journal.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-annualized-revenue-50-billion-below-target-120426",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Le chiffre d’affaires annuel d’OpenAI serait d’environ 50 milliards de dollars",
-              "source": "TechCrunch",
-              "lien": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0069",
       "titre": "Cognition valorisée à 78 milliards $ après une levée de 3 milliards",
       "resume": "Cognition, jeune licorne de l'intelligence artificielle, atteint une valorisation record suite à une levée de 3 milliards de dollars, marquant une étape majeure dans le financement de l'IA en Europe.",
@@ -2815,7 +2971,7 @@
       "id": "f-0003",
       "titre": "Protestations et tensions autour d'Anthropic après son IPO",
       "resume": "Après son introduction en bourse mouvementée, Anthropic fait face à une forte pression de marché et à des manifestations de protestation contre l'auto-évolution de l'IA. Les engagements financiers massifs et les contestations soulignent les risques perçus du secteur.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-09",
       "derniere_activite": "2026-11-28",
       "regions": [

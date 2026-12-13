@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Impact sociétal de l'IA
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

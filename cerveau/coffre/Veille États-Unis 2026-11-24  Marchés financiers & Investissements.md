@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t3.md"
 type: "document"
-community: "Veille France 2026-11-12"
+community: "Veille Chine 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12
+  - community/Veille_Chine_2026-11-17
 ---
 
 # Veille États-Unis 2026-11-24 : Marchés financiers & Investissements
@@ -17,4 +17,4 @@ tags:
 - [[Signal]] - `references` [EXTRACTED]
 - [[United Airlines]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17

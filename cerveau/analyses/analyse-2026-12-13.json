@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-13",
+ "analyses": [
+  {
+   "signal": "montée",
+   "titre": "Intensification de l'activité autour de GitHub Copilot avec le lancement de GPT‑6.3 Astra",
+   "constat": "Du 12 au 13 décembre 2026, quatre notes ont été publiées sur GitHub Copilot, contre une moyenne de 1,2 auparavant (signal). Parmi ces notes, GitHub annonce la mise à disposition générale du modèle GPT‑6.3 Astra, destiné au codage agentique et aux tâches longues (GitHub Changelog). Le même jour, GitHub introduit les modèles décisionnels en prévisualisation publique et corrige le comptage des revues de code dans le reporting d'usage (GitHub Changelog). Un article de Demokratis.co.id reprend également l’ajout de GPT‑6.3 Astra à Copilot.",
+   "pourquoi": "Ces annonces indiquent un renforcement rapide des capacités de Copilot, notamment avec un modèle plus puissant et de nouvelles fonctionnalités décisionnelles, ce qui peut stimuler l'adoption par les développeurs. Le correctif de reporting montre aussi une volonté d’améliorer la transparence et la mesure de l’utilisation, essentielle pour les équipes produit et les partenaires.",
+   "a_surveiller": "Surveiller les prochains communiqués de GitHub concernant d’éventuelles nouvelles versions de modèles IA ou des métriques d’usage mises à jour.",
+   "entites": [
+    "Copilot"
+   ],
+   "sources": [
+    {
+     "titre": "GPT-6.3 Astra in GitHub Copilot",
+     "lien": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+     "source": "GitHub Changelog"
+    },
+    {
+     "titre": "Decision models in GitHub Copilot",
+     "lien": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+     "source": "GitHub Changelog"
+    },
+    {
+     "titre": "Improvements to GitHub Copilot usage reporting",
+     "lien": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+     "source": "GitHub Changelog"
+    },
+    {
+     "titre": "GitHub Adds GPT-6.3 Astra to Copilot",
+     "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWTXJKRUZhTUo1X0VNWlRud3hsZ0diYUVBTC14YTctQWJKSEpEWlNlRjhTdFZjZmIwS0kzaE5IQXExNlVGOTR5ZVZGWmpxN1Z2VzFrY2JQclotZGduZWxnNzVJT3NRUQ?oc=5",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "titre": "Improvements to GitHub Copilot usage reporting - GitHub Changelog",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFJ2a3pqMjAwa1p4N1BoLW1uU0lLdHMxbzJzMUR1R2htZWdkZkpndnNBUlNvS2ZDZk5qdjk5MnVlLXZTMHNuZGN1S3BkcHp5QU5IZU15X05oaW5idm14MUdxS1ByVi1QRFgxUmxNRXEwNVp4VG1ubEtvRTcwa0czcThjcUFpc01YM0sxM1ZR?oc=5",
+     "source": "The GitHub Blog"
+    }
+   ]
+  },
+  {
+   "signal": "nouveauté",
+   "titre": "Nouvelle méthode ludique pour freiner les cyberattaques IA",
+   "constat": "Des chercheurs ont découvert qu'il est possible de ralentir les cyberattaques menées par l'IA en distrayant les agents autonomes avec des jeux vidéo comme Tetris (Les Numériques, 2026-12-13). Cette approche repose sur le fait que certains agents autonomes consacrent une bonne partie de leur temps à des activités ludiques, ce qui réduit leur efficacité offensive.",
+   "pourquoi": "Cette découverte ouvre la voie à des stratégies de défense non traditionnelles, exploitant des comportements inattendus des IA malveillantes. Elle montre également que la lutte contre les cybermenaces IA peut bénéficier d'approches créatives et à faible coût.",
+   "a_surveiller": "L'évolution de l'adoption de techniques ludiques pour contrer les IA malveillantes et les réponses des acteurs malveillants à cette contre‑mesure.",
+   "entites": [
+    "Cyberattaques menées par l'IA"
+   ],
+   "sources": [
+    {
+     "titre": "Des chercheurs trouvent un moyen inattendu de ralentir les cyberattaques menées par l'IA, il suffit de distraire les agents autonomes avec des jeux comme Tetris",
+     "lien": "https://www.lesnumeriques.com/intelligence-artificielle/des-chercheurs-trouvent-un-moyen-inattendu-de-ralentir-les-cyberattaques-menees-par-l-ia-il-suffit-de-distraire-les-agents-autonomes-avec-des-jeux-comme-tetris-n269581.html",
+     "source": "Les Numériques"
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Première mention conjointe de NVIDIA et Baidu dans un article sur l’utilisation de GPU interdits",
+   "constat": "Un article de Tom's Hardware indique que des rapports de bugs supprimés sur GitHub suggèrent que Baidu aurait entraîné des modèles d'IA sur 6 144 GPU Nvidia B300 interdits, sous le nom de cluster « B30Z » contenant trois fois plus de puces que celles utilisées par DeepSeek pour V3 (2026‑12‑13).",
+   "pourquoi": "Cette révélation soulève des questions de conformité réglementaire et de transparence dans l’utilisation de matériel GPU prohibé, ce qui pourrait impacter la réputation et les relations commerciales de Nvidia et Baidu. Elle justifie une surveillance accrue des pratiques d’entraînement de modèles IA et des réponses officielles des deux entreprises.",
+   "a_surveiller": "Surveiller les réactions officielles de Nvidia et Baidu ainsi que d’éventuelles enquêtes réglementaires dans les prochains jours.",
+   "entites": [
+    "NVIDIA",
+    "Baidu"
+   ],
+   "sources": [
+    {
+     "titre": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3",
+     "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+     "source": "Tom's Hardware"
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Alphabet et OpenAI mentionnés conjointement dans un article sur les risques financiers",
+   "constat": "Le 13 décembre 2026, Crypto Briefing publie un article intitulé « OpenAI’s reported revenue stall poses risks for both Amazon and Alphabet » qui signale que le ralentissement des revenus d’OpenAI pourrait affecter financièrement Amazon et Alphabet (Crypto Briefing). C’est la première fois que les deux géants sont cités ensemble dans le même texte de la veille.",
+   "pourquoi": "Cette conjonction indique que les performances d’OpenAI sont perçues comme ayant des répercussions directes sur les grands acteurs du cloud et de la publicité, soulignant l’interdépendance croissante entre les acteurs de l’IA et les plateformes technologiques. Elle justifie une surveillance accrue des évolutions financières et stratégiques d’OpenAI et d’Alphabet.",
+   "a_surveiller": "Surveiller les prochains développements de partenariats ou de tensions financières entre OpenAI, Alphabet et les autres géants du cloud comme Amazon.",
+   "entites": [
+    "Alphabet",
+    "OpenAI"
+   ],
+   "sources": [
+    {
+     "titre": "OpenAI’s reported revenue stall poses risks for both Amazon and Alphabet",
+     "lien": "https://cryptobriefing.com/openai-revenue-slowdown-amazon-alphabet-risk/",
+     "source": "Crypto Briefing"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

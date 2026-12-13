@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "document"
-community: "Veille France 2026-12-05 : IA industrielle et économique"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05__IA_industrielle_et_économique
+  - community/Claude_Code
 ---
 
 # Dossier : IA : risque systémique pour la stabilité financière
@@ -16,4 +16,4 @@ tags:
 - [[Federal Reserve]] - `references` [EXTRACTED]
 - [[Financial Stability Board (FSB)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05__IA_industrielle_et_économique
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

@@ -11,11 +11,14 @@ tags:
 # SAP
 
 ## Connections
+- [[ECC]] - `references` [EXTRACTED]
 - [[Feuilleton 0050]] - `references` [EXTRACTED]
 - [[Next]] - `cites` [EXTRACTED]
+- [[S4HANA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - `cites` [EXTRACTED]
 - [[ZDNet]] - `cites` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "document"
-community: "Salesforce"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Gemini
 ---
 
 # Dossier: Drones IA Seneca AX-1
@@ -17,4 +17,4 @@ tags:
 - [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - `cites` [EXTRACTED]
 - [[claimsjournal.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce
+#graphify/document #graphify/EXTRACTED #community/Gemini

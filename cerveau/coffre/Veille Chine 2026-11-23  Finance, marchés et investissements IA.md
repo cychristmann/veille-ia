@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "document"
-community: "AMD"
+community: "AWS Greenlight"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/AWS_Greenlight
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
@@ -20,4 +20,4 @@ tags:
 - [[科达利]] - `references` [EXTRACTED]
 - [[诺华 (Novartis)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/AWS_Greenlight

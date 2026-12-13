@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-29-3.md"
 type: "concept"
-community: "Department of Energy (DOE)"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Department_of_Energy_DOE
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # Jeffrey Kessler
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bureau of Industry and Security (BIS)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Department_of_Energy_DOE
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

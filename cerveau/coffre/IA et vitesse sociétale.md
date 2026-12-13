@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-17 : Autres articles"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Autres_articles
+  - community/Comité_dexperts_français
 ---
 
 # IA et vitesse sociétale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

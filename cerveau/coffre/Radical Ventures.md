@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-2.md"
 type: "concept"
-community: "Discovery Loop"
+community: "Veille Chine 2026-12-08 : Financement, investissement et marché IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/Veille_Chine_2026-12-08__Financement_investissement_et_marché_IA
 ---
 
 # Radical Ventures
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Discovery Loop]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08__Financement_investissement_et_marché_IA
