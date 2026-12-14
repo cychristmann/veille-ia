@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : IA industrielle & infrastructure"
+community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
+  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
 ---
 
 # Investing.com
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA

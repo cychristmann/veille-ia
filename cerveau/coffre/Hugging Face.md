@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-1.md"
 type: "concept"
-community: "DeepMind"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Mistral_AI
 ---
 
 # Hugging Face
@@ -26,4 +26,4 @@ tags:
 - [[US Legislation on AI]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

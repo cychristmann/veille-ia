@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hootsuite]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[techniques-ingenieur.fr]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

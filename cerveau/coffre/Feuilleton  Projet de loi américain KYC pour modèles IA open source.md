@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "document"
-community: "Bay Security"
+community: "Edelbyte"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/Edelbyte
 ---
 
 # Feuilleton : Projet de loi américain KYC pour modèles IA open source
 
-#graphify/document #graphify/EXTRACTED #community/Bay_Security
+#graphify/document #graphify/EXTRACTED #community/Edelbyte

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t3.md"
 type: "concept"
-community: "Veille France 2026-11-10"
+community: "Orange"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10
+  - community/Orange
 ---
 
 # Sosh
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Orange et Sosh super-apps]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10
+#graphify/concept #graphify/EXTRACTED #community/Orange

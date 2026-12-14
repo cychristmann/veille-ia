@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Olala mini 7A1B"
+community: "Department of Energy (DOE)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Olala_mini_7A1B
+  - community/Department_of_Energy_DOE
 ---
 
 # Cybersecurity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anglo-Eastern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Olala_mini_7A1B
+#graphify/concept #graphify/EXTRACTED #community/Department_of_Energy_DOE

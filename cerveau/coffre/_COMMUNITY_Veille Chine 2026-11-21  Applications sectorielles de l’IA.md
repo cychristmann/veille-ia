@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[George Hotz]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - document - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille Outils & code 2026-12-11  Infrastructure, puces et passerelles]] - document - veilles/veille-ia-dev-2026-12-11-t6.md
-- [[Xiaomi Leeds phone]] - concept - veilles/veille-ia-dev-2026-12-11-t6.md
-- [[sqlite-utils]] - code - veilles/veille-ia-dev-2026-12-11-t6.md
+- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +21,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08  Financement, investissement et marché IA_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - degree 5, connects to 2 communities
-- [[Qualcomm Firewheel]] - degree 4, connects to 1 community

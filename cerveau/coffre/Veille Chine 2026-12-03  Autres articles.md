@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t6.md"
 type: "document"
-community: "YouTube"
+community: "MCP"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/YouTube
+  - community/MCP
 ---
 
 # Veille Chine 2026-12-03 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Régulation de l'IA]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/YouTube
+#graphify/document #graphify/INFERRED #community/MCP

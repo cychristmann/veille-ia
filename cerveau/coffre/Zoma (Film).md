@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t4.md"
 type: "concept"
-community: "Veille France 2026-12-12"
+community: "AWS credsd daemon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12
+  - community/AWS_credsd_daemon
 ---
 
 # Zoma (Film)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-12
+#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon

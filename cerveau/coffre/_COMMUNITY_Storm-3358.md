@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Storm-3358
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Issue artifacts]] - concept - veilles/veille-ia-dev-2026-12-12-t4.md
-- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Mistral Vibe]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Sakana AI AutoSim]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - document - veilles/veille-ia-dev-2026-12-12-t4.md
-- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Formal]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_Datasette]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02  Économie, marché et compétitivité IA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - degree 4, connects to 1 community
-- [[Sakana AI AutoSim]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 2 communities
+- [[Formal]] - degree 4, connects to 2 communities
+- [[Banque centrale européenne]] - degree 2, connects to 1 community

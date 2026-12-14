@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "code"
-community: "Veille Outils & code 2026-11-17 (T4)"
+community: "Huawei Mate 90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T4
+  - community/Huawei_Mate_90
 ---
 
 # OSTA O1 Pro
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei Mate 90]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T4
+#graphify/code #graphify/EXTRACTED #community/Huawei_Mate_90

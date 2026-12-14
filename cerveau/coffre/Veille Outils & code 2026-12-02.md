@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "document"
-community: "Gemini 4 Hydrogen"
+community: "modèle artex"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/modèle_artex
 ---
 
 # Veille Outils & code 2026-12-02
@@ -27,4 +27,4 @@ tags:
 - [[MolmoWeb 2]] - `references` [EXTRACTED]
 - [[Varlock]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/document #graphify/EXTRACTED #community/modèle_artex

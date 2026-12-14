@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "Claude"
+community: "Microsoft"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Microsoft
 ---
 
 # Enterprise AI Agent Platform
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude
+#graphify/code #graphify/EXTRACTED #community/Microsoft

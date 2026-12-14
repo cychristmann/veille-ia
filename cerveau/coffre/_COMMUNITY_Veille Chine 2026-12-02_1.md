@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Veille Chine 2026-12-02
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Digital Services Act]] - concept - dossiers/2026-12-08-3.md
-- [[Dossier Impact des nouvelles régulations européennes]] - document - dossiers/2026-12-08-3.md
-- [[EU AI Act]] - concept - dossiers/2026-12-08-3.md
-- [[Gemini 4 Live Translate]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[NVIDIA GTC]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[PICO Space Pro]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[Qoder]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Quick BI]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[Veille Chine 2026-12-02]] - document - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[中旗股份]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[深圳华强]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[瀚海学堂]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[雅砻江公司]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[SpaceX AI Unit]] - concept - feuilletons/f-0068.md
+- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Commission LIBE]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20]]
+- 2 edges to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-02]] - degree 14, connects to 4 communities
-- [[Dossier Impact des nouvelles régulations européennes]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community
+- [[SpaceX AI Unit]] - degree 2, connects to 1 community

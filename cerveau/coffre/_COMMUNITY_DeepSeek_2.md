@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
-- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
-- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
-- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
-- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
+- [[Chey Tae-won]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[John Mulaney]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[Mark Zuckerberg]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[SK Group]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[Veille États-Unis 2026-11-15  Autres articles]] - document - veilles/veille-ia-us-2026-11-15-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,12 @@ members: 5
 TABLE source_file, type FROM #community/DeepSeek
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-15  Autres articles]] - degree 4, connects to 2 communities
+- [[John Mulaney]] - degree 3, connects to 1 community

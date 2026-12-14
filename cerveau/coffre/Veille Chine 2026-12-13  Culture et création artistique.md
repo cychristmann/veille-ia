@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t1.md"
 type: "document"
-community: "IA dans la production culturelle"
+community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IA_dans_la_production_culturelle
+  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
 ---
 
 # Veille Chine 2026-12-13 : Culture et création artistique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA dans la production culturelle]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IA_dans_la_production_culturelle
+#graphify/document #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA

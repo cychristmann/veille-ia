@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-01-t1.md"
 type: "document"
-community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+  - community/Veille_France_2026-11-12
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[虎嗅网]] - `cites` [EXTRACTED]
 - [[驱动之家]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12

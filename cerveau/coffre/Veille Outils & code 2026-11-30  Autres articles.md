@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t6.md"
 type: "document"
-community: "Qwen"
+community: "MCP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/MCP
 ---
 
 # Veille Outils & code 2026-11-30 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[MCP]] - `references` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/MCP

@@ -24,7 +24,6 @@ tags:
 - [[MedGemma 2]] - `references` [EXTRACTED]
 - [[MiniMax]] - `references` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
-- [[Qwen 4]] - `references` [EXTRACTED]
 - [[Qwen4-35B-A3B]] - `references` [EXTRACTED]
 - [[Tinsel Alpha]] - `references` [EXTRACTED]
 - [[VS Code]] - `references` [EXTRACTED]

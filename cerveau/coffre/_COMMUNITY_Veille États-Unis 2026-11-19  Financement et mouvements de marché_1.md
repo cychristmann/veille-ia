@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Veille États-Unis 2026-11-19 : Financement et mouvements de marché
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[LinkedIn]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_modèle artex]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities

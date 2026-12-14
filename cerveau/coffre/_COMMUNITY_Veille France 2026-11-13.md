@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Veille France 2026-11-13
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
-- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
-- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
-- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Discovery Loop]] - concept - feuilletons/f-0072.md
+- [[Feuilleton  Discovery Loop lève 1,2 milliard de dollars pour la science par l'IA]] - document - feuilletons/f-0072.md
+- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Sanxingdui Future Past]] - degree 2, connects to 1 community
+- [[Discovery Loop]] - degree 8, connects to 3 communities
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community

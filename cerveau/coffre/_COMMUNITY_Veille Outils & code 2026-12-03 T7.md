@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Un diplômé de Princeton se heurte au mur de l’IA]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +23,17 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-03_T7
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Mistral_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities

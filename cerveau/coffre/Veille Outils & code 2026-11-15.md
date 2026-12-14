@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t3.md"
 type: "document"
-community: "Lenovo"
+community: "Veille Outils & code 2026-11-14 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Veille_Outils__code_2026-11-14__Autres_articles
 ---
 
 # Veille Outils & code 2026-11-15
@@ -27,4 +27,4 @@ tags:
 - [[datasette-vega]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lenovo
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Autres_articles

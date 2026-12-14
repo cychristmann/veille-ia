@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Trust3 AI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
-- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Feuilleton f-0084]] - document - feuilletons/f-0084.md
 
 ## Live Query (requires Dataview plugin)
 

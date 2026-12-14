@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Ramp"
+community: "Odystoria"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ramp
+  - community/Odystoria
 ---
 
 # OLMoE-1B-7B-0125
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MoE Lightup]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ramp
+#graphify/concept #graphify/EXTRACTED #community/Odystoria

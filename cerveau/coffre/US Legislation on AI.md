@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-10-1.md"
+source_file: "veilles/veille-ia-cn-2026-12-10-t2.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # US Legislation on AI
@@ -23,4 +23,4 @@ tags:
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - `references` [EXTRACTED]
 - [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

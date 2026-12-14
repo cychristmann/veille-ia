@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
+community: "Veille États-Unis 2026-11-26 : Éthique et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
 ---
 
 # Archon
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société

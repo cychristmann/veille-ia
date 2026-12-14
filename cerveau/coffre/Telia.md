@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Glifa"
+community: "Veille Outils & code 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Glifa
+  - community/Veille_Outils__code_2026-12-10
 ---
 
 # Telia
 
-#graphify/concept #graphify/EXTRACTED #community/Glifa
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10

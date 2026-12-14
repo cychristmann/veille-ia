@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Veille Chine 2026-11-24 : Technologie, modèles et infrastructures"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Veille_Chine_2026-11-24__Technologie_modèles_et_infrastructures
 ---
 
 # Anthropic IPO
@@ -24,4 +24,4 @@ tags:
 - [[Veille Chine 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 - [[Wired]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Technologie_modèles_et_infrastructures

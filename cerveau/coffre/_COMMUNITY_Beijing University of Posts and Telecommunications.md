@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[ARC Mesh]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[ArcForge]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Feuilleton: Compromission du Microsoft Agent Framework
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
-- [[Howl.Link]] - document - feuilletons/f-0032.md
-- [[OX Security]] - document - feuilletons/f-0032.md
-- [[The Hacker News]] - document - feuilletons/f-0032.md
-- [[The New Stack]] - document - feuilletons/f-0032.md
-- [[wiz.io]] - document - feuilletons/f-0032.md
+- [[AI Didn’t Take Our Jobs. It Turned Them Into Checking]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Commentary Joe Brewer The wisdom AI can’t replace]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Dario Amodei Pledges Human Control of AI at Anthropic’s $83 IPO]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[From Film Sets to Animated Dramas How AI Is Reshaping Film Production]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Raleigh woman says company's AI agent confused her over rent. Now she's evicted.]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Veille États-Unis 2026-11-20  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[You tell AI everything. But who else is listening]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +23,3 @@ members: 7
 TABLE source_file, type FROM #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-
-## Top bridge nodes
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - degree 7, connects to 1 community

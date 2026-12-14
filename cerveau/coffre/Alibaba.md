@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
+source_file: "veilles/veille-ia-cn-2026-11-20-t1.md"
 type: "concept"
 community: "Alibaba"
 tags:
@@ -15,7 +15,6 @@ tags:
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[OPPO]] - `conceptually_related_to` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
-- [[Qwen4-Max]] - `references` [EXTRACTED]
 - [[RayNeo]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]

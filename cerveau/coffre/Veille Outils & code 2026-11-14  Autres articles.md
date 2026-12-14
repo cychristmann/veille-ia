@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Comité_dexperts_français
 ---
 
 # Veille Outils & code 2026-11-14 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Managed Agents]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français

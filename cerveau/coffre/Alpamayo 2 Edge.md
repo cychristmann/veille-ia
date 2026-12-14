@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "Dossier: L'IA menace la cryptographie"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/Alpamayo_2_Edge
 ---
 
 # Alpamayo 2 Edge
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DRIVE Thor]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge

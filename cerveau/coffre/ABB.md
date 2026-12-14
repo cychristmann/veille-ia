@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "concept"
-community: "Veille France 2026-11-19 : Applications sectorielles de l'IA"
+community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Applications_sectorielles_de_lIA
+  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
 ---
 
 # ABB
@@ -15,4 +15,4 @@ tags:
 - [[Intelleqt]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Applications_sectorielles_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions

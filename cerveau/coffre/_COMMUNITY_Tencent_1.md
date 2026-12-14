@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[AI Pollution]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Google AI Overviews]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Nvidia Chips]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Stellar Blade AI Controversy]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - document - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[WeChat Short Drama Rules]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Samsung]]
 
 ## Top bridge nodes
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - degree 6, connects to 1 community

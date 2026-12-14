@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-28-t4.md"
+source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
 community: "Google"
 tags:
@@ -45,6 +45,7 @@ tags:
 - [[Pixel 11 Pro]] - `references` [EXTRACTED]
 - [[Sergey Brin]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
+- [[Spirit]] - `references` [EXTRACTED]
 - [[TPU]] - `references` [EXTRACTED]
 - [[TPU 8i Max]] - `references` [EXTRACTED]
 - [[TPU 8tx]] - `references` [EXTRACTED]
@@ -65,6 +66,7 @@ tags:
 - [[Veille France 2026-12-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10  IA dans la société et le quotidien]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]

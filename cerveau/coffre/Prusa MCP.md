@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Claude"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/ChatGPT
 ---
 
 # Prusa MCP
@@ -15,4 +15,4 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[Prusa Research]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

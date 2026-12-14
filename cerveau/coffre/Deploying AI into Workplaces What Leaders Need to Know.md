@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t3.md"
 type: "document"
-community: "LEO Technologies"
+community: "Saft"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LEO_Technologies
+  - community/Saft
 ---
 
 # Deploying AI into Workplaces: What Leaders Need to Know
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16  Éducation, formation et environnement professionnel]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LEO_Technologies
+#graphify/document #graphify/EXTRACTED #community/Saft

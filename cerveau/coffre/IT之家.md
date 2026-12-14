@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
+source_file: "veilles/veille-ia-cn-2026-11-28-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "IT之家"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/IT之家
 ---
 
 # IT之家
@@ -14,6 +14,7 @@ tags:
 - [[Huawei]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Anthropic et concurrence]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - `cites` [EXTRACTED]
 - [[闲鱼]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/concept #graphify/EXTRACTED #community/IT之家

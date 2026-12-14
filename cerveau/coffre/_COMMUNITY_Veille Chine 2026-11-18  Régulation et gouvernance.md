@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille Chine 2026-11-18 : Régulation et gouvernance
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Veille Chine 2026-11-18  Régulation et gouvernance]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
+- [[「万字长文」大模型异步 RL 框架的设计与权衡：从 Staleness 控制谈起]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
+- [[惠誉：AI基础设施投资仍在扩大 商业化与投资回报待验证]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
+- [[证监会澄清监管要求基金公司上报全部产品AI敞口传闻]] - document - veilles/veille-ia-cn-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 

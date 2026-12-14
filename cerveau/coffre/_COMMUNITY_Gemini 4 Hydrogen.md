@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Gemini 4 Hydrogen
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t2.md
+- [[Adversa AI AIDR platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Artificial Analysis Coding Agent Index]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Blitzy]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Copado Agentia Headless]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Copilot Fusion]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Ergo (Amazon)]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Microsoft Freehand Framework]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Momentic AI Platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[RawTrail]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Veille Outils & code 2026-12-09]] - document - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Zscaler AI agent security tools]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[theCloaq]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_DeepSeek_1]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 1 edge to [[_COMMUNITY_Gemini_2]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
-- [[Varlock]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 6 communities
+- [[Copilot Fusion]] - degree 4, connects to 2 communities
+- [[RawTrail]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-07"
+community: "Veille États-Unis 2026-11-09 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07
+  - community/Veille_États-Unis_2026-11-09__Autres_articles
 ---
 
 # Veille États-Unis 2026-11-25 : IA dans la culture et les médias
@@ -17,4 +17,4 @@ tags:
 - [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - `cites` [EXTRACTED]
 - [[Tidal Will Delete 27 Million AI-Generated Tracks]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09__Autres_articles

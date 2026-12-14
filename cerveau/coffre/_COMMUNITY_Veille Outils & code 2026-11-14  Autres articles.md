@@ -1,37 +1,31 @@
 ---
 type: community
-members: 24
+members: 18
 ---
 
 # Veille Outils & code 2026-11-14 : Autres articles
 
-**Members:** 24 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
-- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
-- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Claude Fable]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[Claude for Manufacturing]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[CoReMem]] - concept - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[DeepSeek Coding Agent]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[DuckLake]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Google Modern Web Guidance 1.0]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[NVIDIA NeMo Switchyard]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[OpenFold3]] - concept - veilles/veille-ia-dev-2026-11-15-t2.md
+- [[Perplexity Decider v1.3]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Veille Outils & code 2026-11-14]] - document - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Veille Outils & code 2026-11-15]] - document - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Vercel UI SDK]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[datasette-vega]] - code - veilles/veille-ia-dev-2026-11-15-t3.md
+- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +33,25 @@ members: 24
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-14__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Copilot_1]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-15]] - degree 15, connects to 6 communities
+- [[Veille Outils & code 2026-11-14]] - degree 10, connects to 6 communities
+- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 6 communities
+- [[NVIDIA NeMo Switchyard]] - degree 3, connects to 1 community

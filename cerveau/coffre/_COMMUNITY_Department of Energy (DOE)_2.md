@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
-- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

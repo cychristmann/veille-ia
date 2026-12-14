@@ -12,8 +12,8 @@ tags:
 
 ## Connections
 - [[ANSSI]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Artex]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/NSA

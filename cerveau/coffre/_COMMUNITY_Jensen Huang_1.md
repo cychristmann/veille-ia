@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Jensen Huang
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Didn’t Take Our Jobs. It Turned Them Into Checking]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Commentary Joe Brewer The wisdom AI can’t replace]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Dario Amodei Pledges Human Control of AI at Anthropic’s $83 IPO]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[From Film Sets to Animated Dramas How AI Is Reshaping Film Production]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Raleigh woman says company's AI agent confused her over rent. Now she's evicted.]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Veille États-Unis 2026-11-20  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[You tell AI everything. But who else is listening]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[CircleCI]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[GitHub Issue Statuses and Repository Boards]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[Ladybird Browser]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[Netflix SDLC]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[OpenAI and Cisco Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[Veille Outils & code 2026-11-24 (T4)]] - document - veilles/veille-ia-dev-2026-11-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,16 @@ members: 8
 TABLE source_file, type FROM #community/Jensen_Huang
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Tencent_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Muse_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+
+## Top bridge nodes
+- [[CircleCI]] - degree 5, connects to 4 communities
+- [[Veille Outils & code 2026-11-24 (T4)]] - degree 8, connects to 3 communities

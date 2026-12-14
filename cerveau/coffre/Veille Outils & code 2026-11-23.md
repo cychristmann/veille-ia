@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "document"
-community: "Claude"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Comité_dexperts_français
 ---
 
 # Veille Outils & code 2026-11-23
@@ -16,4 +16,4 @@ tags:
 - [[Perplexity Monitor API]] - `references` [EXTRACTED]
 - [[Unreal Engine 6]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français

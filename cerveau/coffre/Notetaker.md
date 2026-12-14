@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t1.md"
 type: "code"
-community: "Elon Musk"
+community: "Datasette"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Datasette
 ---
 
 # Notetaker
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Notion]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Elon_Musk
+#graphify/code #graphify/EXTRACTED #community/Datasette

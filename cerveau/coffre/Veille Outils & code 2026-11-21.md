@@ -11,12 +11,12 @@ tags:
 # Veille Outils & code 2026-11-21
 
 ## Connections
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[AWS Emulator]] - `references` [EXTRACTED]
 - [[AWS Quick]] - `references` [EXTRACTED]
 - [[Agent Substrate]] - `references` [EXTRACTED]
 - [[Agent Toolkit for AWS]] - `references` [EXTRACTED]
 - [[Archie]] - `references` [EXTRACTED]
-- [[Artex]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[ClawDOS]] - `references` [EXTRACTED]
 - [[DaisyRose-27B]] - `references` [EXTRACTED]

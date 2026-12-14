@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
-community: "UK ICO"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Suncly
 
-#graphify/concept #graphify/EXTRACTED #community/UK_ICO
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

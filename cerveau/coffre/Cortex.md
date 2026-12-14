@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
+source_file: "feuilletons/f-0013.md"
 type: "concept"
-community: "Mistral AI"
+community: "Snowflake"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Snowflake
 ---
 
 # Cortex
@@ -14,4 +14,4 @@ tags:
 - [[Snowflake]] - `calls` [EXTRACTED]
 - [[Veille France 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Snowflake

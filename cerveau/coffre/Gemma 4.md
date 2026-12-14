@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Projet de loi américain KYC pour modèles IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
 ---
 
 # Gemma 4
@@ -16,4 +16,4 @@ tags:
 - [[MedGemma 2]] - `references` [EXTRACTED]
 - [[Nimble]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA

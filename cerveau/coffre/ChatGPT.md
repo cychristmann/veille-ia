@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-28-t5.md"
-type: "concept"
+source_file: "feuilletons/f-0019.md"
+type: "code"
 community: "ChatGPT"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/ChatGPT
 ---
@@ -19,7 +19,7 @@ tags:
 - [[ChatGPT Wallet]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Dossier L’IA comme solution à la pénurie de compétences]] - `conceptually_related_to` [EXTRACTED]
-- [[GPT-6.3 Astra]] - `references` [EXTRACTED]
+- [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[Leboncoin]] - `references` [EXTRACTED]
 - [[Mastercard]] - `references` [EXTRACTED]
 - [[Minor Hotels]] - `references` [EXTRACTED]
@@ -34,10 +34,11 @@ tags:
 - [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10  IA dans la société et le quotidien]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10  IA et économiefinance]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-14  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-10  Santé et Médecine]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

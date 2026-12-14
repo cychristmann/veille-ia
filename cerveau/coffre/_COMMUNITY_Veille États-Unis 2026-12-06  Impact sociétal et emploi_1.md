@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-14  IA industrielle et infrastructure]] - document - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[天神之眼系统]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[比亚迪辅助驾驶车型保有量超 419 万辆]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[浙江算力规模超198EFLOPS]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[百度智能云战略合作]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
+- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 

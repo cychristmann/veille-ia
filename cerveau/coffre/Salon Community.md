@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t5.md"
 type: "concept"
-community: "Bland"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bland
+  - community/Apple
 ---
 
 # Salon Community
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-10  Sécurité, éthique et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bland
+#graphify/concept #graphify/EXTRACTED #community/Apple

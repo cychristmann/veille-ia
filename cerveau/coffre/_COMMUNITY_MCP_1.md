@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # MCP
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
-- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Quartz en Français]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t4.md
-- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[A2a-gateway]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
+- [[AMI Labs]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Code Mode]] - concept - veilles/veille-ia-dev-2026-11-28-t4.md
+- [[JEPA Architecture]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[MCP]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[MoEngage Merlin AI]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Speculative Decoding]] - concept - veilles/veille-ia-dev-2026-11-28-t4.md
+- [[Veille Outils & code 2026-11-27 (T5)]] - document - veilles/veille-ia-dev-2026-11-27-t5.md
+- [[Veille Outils & code 2026-11-28]] - document - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Veille Outils & code 2026-11-28  Recherche et techniques avancées]] - document - veilles/veille-ia-dev-2026-11-28-t4.md
+- [[Veille Outils & code 2026-11-30  Autres articles]] - document - veilles/veille-ia-dev-2026-11-30-t6.md
+- [[iRemotech]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +29,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_3]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-03]] - degree 16, connects to 7 communities
-- [[Quartz en Français]] - degree 3, connects to 1 community
+- [[MCP]] - degree 16, connects to 9 communities
+- [[Veille Outils & code 2026-11-28]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-27 (T5)]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-30  Autres articles]] - degree 2, connects to 1 community

@@ -1,22 +1,30 @@
 ---
 type: community
-members: 9
+members: 17
 ---
 
 # DeepSeek
 
-**Members:** 9 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[ByteDance]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[RayNeo]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[梁汝波]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
-- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Cursor]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Haiku 5.5]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
 
 ## Top bridge nodes
-- [[RayNeo]] - degree 3, connects to 2 communities
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - degree 7, connects to 1 community
-- [[ByteDance]] - degree 4, connects to 1 community
-- [[JD.com]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 4 communities
+- [[Grok Build]] - degree 6, connects to 3 communities
+- [[NightFalcon]] - degree 3, connects to 1 community
+- [[Red Hat AI]] - degree 2, connects to 1 community

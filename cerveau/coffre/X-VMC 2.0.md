@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/DeepMind
 ---
 
 # X-VMC 2.0
@@ -14,4 +14,4 @@ tags:
 - [[Turing AI Co-driving]] - `references` [INFERRED]
 - [[Xpeng]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

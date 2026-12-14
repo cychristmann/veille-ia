@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t1.md"
 type: "concept"
-community: "Ternary Bonsai 2.5"
+community: "WSJ"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ternary_Bonsai_25
+  - community/WSJ
 ---
 
 # Ternary Bonsai 2.5
 
-#graphify/concept #graphify/EXTRACTED #community/Ternary_Bonsai_25
+#graphify/concept #graphify/EXTRACTED #community/WSJ

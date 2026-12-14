@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Community Impact]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Daily Herald]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Federal News Network]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Inside Global Tech]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[News 5 Cleveland WEWS]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-09-t1.md
+- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-23
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google_1]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community

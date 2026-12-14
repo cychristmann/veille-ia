@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille France 2026-12-05"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Copilot
 ---
 
 # Gemini 4 Carbon
@@ -18,5 +18,6 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[MathArena]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Copilot

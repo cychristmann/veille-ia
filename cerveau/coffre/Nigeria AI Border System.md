@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T5"
+community: "Veille Chine 2026-11-23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T5
+  - community/Veille_Chine_2026-11-23
 ---
 
 # Nigeria AI Border System
@@ -14,4 +14,4 @@ tags:
 - [[Eaton Zveare]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T5]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T5
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23

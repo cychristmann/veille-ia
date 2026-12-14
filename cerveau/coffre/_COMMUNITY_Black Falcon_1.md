@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Black Falcon]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Wan 4.0]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Beijing AI Agent Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t6.md
+- [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - document - veilles/veille-ia-cn-2026-12-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

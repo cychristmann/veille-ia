@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
+- [[Telegent]] - concept - veilles/veille-ia-dev-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

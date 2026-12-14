@@ -1,28 +1,35 @@
 ---
 type: community
-members: 15
+members: 22
 ---
 
 # Veille Chine 2026-11-20 : Régulation, Sécurité & Société
 
-**Members:** 15 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Feuilleton Lancement de GPT-6.3 Astra par OpenAI]] - document - feuilletons/f-0085.md
-- [[GPT-6.3 Astra]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[MCP Server]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Terminal-Bench 4.1]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Liz Santoro]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Pierre Godard]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[This Is Unreal (Spectacle)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,19 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Copilot]]
-- 3 edges to [[_COMMUNITY_Neon]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Claude Code_1]]
-- 2 edges to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_RTX Spark]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]]
-- 1 edge to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_IBM_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[GPT-6.3 Astra]] - degree 15, connects to 7 communities
-- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
-- [[Feuilleton Lancement de GPT-6.3 Astra par OpenAI]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-15]] - degree 18, connects to 5 communities

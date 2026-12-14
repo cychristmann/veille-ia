@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-11-18  Recherche et modèles]] - document - veilles/veille-ia-cn-2026-11-18-t5.md
-- [[三星电机与英伟达从基板到MLCC扩大AI零部件同盟]] - document - veilles/veille-ia-cn-2026-11-18-t5.md
+- [[Deletion Tuning]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
+- [[New York University]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 

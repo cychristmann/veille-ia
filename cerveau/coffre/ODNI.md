@@ -1,16 +1,16 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Artex"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/AMBIGUOUS
-  - community/Artex
+  - community/AI_Act
 ---
 
 # ODNI
 
 ## Connections
-- [[Artex]] - `references` [AMBIGUOUS]
+- [[ARTEX]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/Artex
+#graphify/concept #graphify/AMBIGUOUS #community/AI_Act

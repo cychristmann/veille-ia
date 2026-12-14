@@ -1,13 +1,16 @@
 ---
-source_file: "dossiers/2026-11-20-2.md"
-type: "document"
-community: "Agence du médicament"
+source_file: "feuilletons/f-0058.md"
+type: "concept"
+community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
 ---
 
 # Le Monde Informatique
 
-#graphify/document #graphify/EXTRACTED #community/Agence_du_médicament
+## Connections
+- [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA

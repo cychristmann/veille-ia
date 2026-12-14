@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "AI-Guided Drug Discovery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/AI-Guided_Drug_Discovery
 ---
 
 # AI-Guided Drug Discovery
@@ -14,4 +14,4 @@ tags:
 - [[Enamine]] - `references` [EXTRACTED]
 - [[NamuICT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery

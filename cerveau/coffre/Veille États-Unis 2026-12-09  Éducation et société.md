@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-09 : Éducation et société"
+community: "ChatGPT Wallet"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-09__Éducation_et_société
+  - community/ChatGPT_Wallet
 ---
 
 # Veille États-Unis 2026-12-09 : Éducation et société
@@ -18,4 +18,4 @@ tags:
 - [[AI is changing what it means to be educated. Schools need to catch up]] - `references` [EXTRACTED]
 - [[Impact of AI on Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09__Éducation_et_société
+#graphify/document #graphify/EXTRACTED #community/ChatGPT_Wallet

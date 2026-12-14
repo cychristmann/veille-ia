@@ -1,27 +1,19 @@
 ---
 type: community
-members: 14
+members: 6
 ---
 
 # Comité d'experts français
 
-**Members:** 14 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Amine Benyamina]] - concept - dossiers/2026-11-24-3.md
+- [[Comité d'experts français]] - concept - dossiers/2026-11-24-3.md
+- [[Raphaël Gaillard]] - concept - dossiers/2026-11-24-3.md
+- [[Shiptify]] - concept - veilles/veille-ia-fr-2026-11-24-t4.md
+- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - document - veilles/veille-ia-fr-2026-11-24-t4.md
+- [[eBay]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +21,11 @@ members: 14
 TABLE source_file, type FROM #community/Comité_dexperts_français
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Meta]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - degree 4, connects to 2 communities
+- [[Comité d'experts français]] - degree 4, connects to 1 community

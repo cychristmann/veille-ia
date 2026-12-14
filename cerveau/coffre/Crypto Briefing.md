@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "Veille Chine 2026-11-12"
+community: "LocalAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12
+  - community/LocalAI
 ---
 
 # Crypto Briefing
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/LocalAI

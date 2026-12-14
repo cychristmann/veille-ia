@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # AMD
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Blackstone]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Comité de stabilité financière (FSB)]] - concept - dossiers/2026-11-16-3.md
+- [[Cyber-risques]] - concept - dossiers/2026-11-16-3.md
+- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - document - dossiers/2026-11-16-3.md
+- [[Financement des data-centers]] - concept - dossiers/2026-11-16-3.md
+- [[Fonds Monétaire International (FMI)]] - concept - dossiers/2026-11-16-3.md
+- [[National Financial Regulatory Administration (China)]] - concept - dossiers/2026-11-16-3.md
+- [[Risque financier lié à l'IA]] - concept - dossiers/2026-11-16-3.md
+- [[Règlement DORA]] - concept - dossiers/2026-11-16-3.md
+- [[fr.businessam.be]] - document - dossiers/2026-11-16-3.md
+- [[leconomistemaghrebin.com]] - document - dossiers/2026-11-16-3.md
+- [[zonebourse.com]] - document - dossiers/2026-11-16-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,20 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 2 edges to [[_COMMUNITY_Federal Reserve]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Neo4j]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
-- [[Crux]] - degree 4, connects to 2 communities
-- [[Senate Banking Committee]] - degree 3, connects to 1 community
-- [[UNESCO]] - degree 3, connects to 1 community
-- [[Blackstone]] - degree 3, connects to 1 community
+- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - degree 7, connects to 1 community
+- [[Risque financier lié à l'IA]] - degree 5, connects to 1 community
+- [[Cyber-risques]] - degree 3, connects to 1 community

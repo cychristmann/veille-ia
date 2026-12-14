@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t5.md"
 type: "document"
-community: "CircleCI Smarter Testing"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CircleCI_Smarter_Testing
+  - community/Alibaba
 ---
 
 # Veille Outils & code 2026-12-06 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CircleCI Smarter Testing]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CircleCI_Smarter_Testing
+#graphify/document #graphify/EXTRACTED #community/Alibaba

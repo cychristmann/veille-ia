@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "concept"
-community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # numerama.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

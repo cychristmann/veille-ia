@@ -1,23 +1,29 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # ASML
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI Chips]] - concept - dossiers/2026-11-24-2.md
-- [[ASML]] - concept - feuilletons/f-0062.md
-- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
-- [[Rebellions]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[SK Hynix]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Terafab]] - concept - dossiers/2026-11-24-2.md
-- [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - document - veilles/veille-ia-cn-2026-12-07-t6.md
-- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
+- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,22 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Samsung]]
-- 2 edges to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
+- 3 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_1]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
+- 1 edge to [[_COMMUNITY_Cyberattaques assistées par IA]]
 
 ## Top bridge nodes
-- [[ASML]] - degree 14, connects to 8 communities
-- [[SK Hynix]] - degree 6, connects to 3 communities
-- [[SoftBank]] - degree 4, connects to 2 communities
-- [[Rebellions]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
+- [[Senate Banking Committee]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+  - community/Jensen_Huang
 ---
 
 # Veille États-Unis 2026-11-14 : Agents et Outils Technologiques
@@ -16,4 +16,4 @@ tags:
 - [[Grok]] - `references` [EXTRACTED]
 - [[Perplexity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

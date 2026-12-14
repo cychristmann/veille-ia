@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Veille France 2026-12-05
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Astrolabe Studio]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
-- [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Claude Apps]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Claude Opus]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
-- [[Claude Ship]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Claude Trading Skills]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
-- [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[GPTZero]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[GitHub]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[PR Steward]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[RTX 3050]] - concept - veilles/veille-ia-cn-2026-12-03-t1.md
-- [[San José State University]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[SkatterBencher]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Veille France 2026-12-05]] - document - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Veille Outils & code 2026-11-30]] - document - veilles/veille-ia-dev-2026-11-30-t1.md
-- [[Work Louder]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
-- [[daa International]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,26 +39,3 @@ members: 21
 TABLE source_file, type FROM #community/Veille_France_2026-12-05
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Claude Code_1]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Claude_2]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Neon]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_YouTube]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-05]] - degree 19, connects to 8 communities
-- [[Claude Ship]] - degree 12, connects to 5 communities
-- [[GitHub]] - degree 4, connects to 2 communities
-- [[SkatterBencher]] - degree 4, connects to 2 communities
-- [[Veille Outils & code 2026-11-30]] - degree 6, connects to 1 community

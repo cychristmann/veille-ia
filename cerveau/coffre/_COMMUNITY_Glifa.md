@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Procédures AI Act contre OpenAI et Anthropic]] - document - feuilletons/f-0061.md
+- [[每日经济新闻]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

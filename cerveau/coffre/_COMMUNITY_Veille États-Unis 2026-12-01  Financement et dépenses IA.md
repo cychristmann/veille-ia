@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Veille États-Unis 2026-12-01 : Financement et dépenses IA
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[ArkiaSuite]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Biolojic]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[College Board]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[GS Informatique]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Gartner]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Hut 8]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Lilly]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Nuvacore]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t7.md
-- [[Veille France 2026-12-13]] - document - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Veille États-Unis 2026-12-01  Autres articles]] - document - veilles/veille-ia-us-2026-12-01-t7.md
-- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - document - veilles/veille-ia-us-2026-12-01-t2.md
+- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,19 +26,3 @@ members: 12
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_SAP]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-13]] - degree 8, connects to 6 communities
-- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 2 communities
-- [[Gartner]] - degree 2, connects to 1 community
-- [[Veille États-Unis 2026-12-01  Autres articles]] - degree 2, connects to 1 community

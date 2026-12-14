@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-13-t1.md"
+source_file: "veilles/veille-ia-fr-2026-11-13-t3.md"
 type: "document"
-community: "AMD"
+community: "Han Won-seok"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Han_Won-seok
 ---
 
 # Veille France 2026-11-13
@@ -23,4 +23,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[xFusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/Han_Won-seok

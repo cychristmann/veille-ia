@@ -20,7 +20,7 @@ members: 23
 - [[HPCwire]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
 - [[Inria]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 - [[Israel Aerospace Industries]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
-- [[ONU]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[ONU]] - concept - dossiers/2026-11-24-1.md
 - [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
 - [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 - [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
@@ -40,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Trump Administration]]
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_NSA]]

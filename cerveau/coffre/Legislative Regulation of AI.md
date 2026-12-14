@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-1.md"
 type: "concept"
-community: "Claude"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Microsoft
 ---
 
 # Legislative Regulation of AI
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

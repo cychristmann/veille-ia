@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-13 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-14 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -20,14 +20,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-13 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-14 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-13 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-14 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -631,6 +631,15 @@
    "motif": "score actuel 79.8/100",
    "raison": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-14",
+   "action": "annuler_reglage",
+   "section": "cn",
+   "source": "part de Google Actualités 1.0 → 0.8",
+   "motif": "score 71.1/100 sur 5 nuits, contre 70.3 avant (+0.8 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
   }
  ],
  "essais": {
@@ -650,10 +659,6 @@
   }
  },
  "lecons": [
-  {
-   "date": "2026-11-21",
-   "texte": "Pour les sections où les liens directs sont très faibles, comme la Chine, il faut diversifier rapidement les sources et réduire la dépendance aux agrégateurs afin d'augmenter la proportion de liens directs."
-  },
   {
    "date": "2026-11-22",
    "texte": "Diversifier rapidement les sources chinoises et remplacer les médias en panne permet d'augmenter le taux de liens directs, ce qui améliore la qualité globale de la veille."
@@ -689,12 +694,16 @@
   {
    "date": "2026-12-11",
    "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
+  },
+  {
+   "date": "2026-12-14",
+   "texte": "Surveiller régulièrement le quota d'API utilisé évite de saturer les ressources et permet de planifier des ajustements avant qu'il ne devienne critique."
   }
  ],
  "derniere_decouverte": "2026-12-11",
  "reglages": {
   "cn": {
-   "part_google": 0.8,
+   "part_google": 1.0,
    "marge": 1.5,
    "garantie": 0.4
   },
@@ -714,15 +723,6 @@
   }
  },
  "experiences": {
-  "cn": {
-   "param": "part_google",
-   "avant": 1.0,
-   "apres": 0.8,
-   "base": 70.3,
-   "seuil": 2.0,
-   "depuis": "2026-12-09",
-   "hypothese": "Réduire la part de Google Actualités à 0.8 pour la Chine devrait augmenter le pourcentage de liens directs sans perdre de pertinence."
-  },
   "us": {
    "param": "part_google",
    "avant": 1.0,
@@ -889,6 +889,19 @@
    "fin": "2026-12-12",
    "score_apres": 80.5,
    "verdict": "garde"
+  },
+  {
+   "param": "part_google",
+   "avant": 1.0,
+   "apres": 0.8,
+   "base": 70.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-09",
+   "hypothese": "Réduire la part de Google Actualités à 0.8 pour la Chine devrait augmenter le pourcentage de liens directs sans perdre de pertinence.",
+   "section": "cn",
+   "fin": "2026-12-14",
+   "score_apres": 71.1,
+   "verdict": "annule"
   }
  ],
  "sections_passees": [

@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
+- [[Anthropic]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Autres articles]] - `references` [EXTRACTED]

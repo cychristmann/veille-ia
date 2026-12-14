@@ -1,28 +1,43 @@
 ---
 type: community
-members: 15
+members: 30
 ---
 
 # SAP
 
-**Members:** 15 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Feuilleton SMIC anticipe une pénurie de capacité IA jusqu’en 2028]] - document - feuilletons/f-0016.md
-- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SMIC]] - concept - veilles/veille-ia-fr-2026-11-15-t1.md
-- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[US Restrictions on AI Chips]] - concept - dossiers/2026-11-13-2.md
-- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille France 2026-11-15  Industrie & matériel]] - document - veilles/veille-ia-fr-2026-11-15-t1.md
-- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[AI Transformation]] - concept - feuilletons/f-0050.md
+- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
+- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
+- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
+- [[Google Gemini Pricing Increase]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
+- [[Le Monde Pixels]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
+- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[SAP]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
+- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
+- [[ZDNet]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,18 +47,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
-- 1 edge to [[_COMMUNITY_Ogletree Deakins Doubles Down on AI Training for First-Years]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-13]] - degree 17, connects to 8 communities
-- [[Veille France 2026-11-15  Industrie & matériel]] - degree 4, connects to 3 communities
-- [[SMIC]] - degree 5, connects to 1 community
-- [[US Restrictions on AI Chips]] - degree 2, connects to 1 community
+- [[SAP]] - degree 11, connects to 3 communities
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 3 communities
+- [[Sakana AI]] - degree 4, connects to 1 community
+- [[Proposition de loi Darcos]] - degree 2, connects to 1 community

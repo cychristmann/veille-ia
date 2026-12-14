@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t6.md"
 type: "document"
-community: "Comité d'experts français"
+community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
 ---
 
 # Veille France 2026-11-23
@@ -25,4 +25,4 @@ tags:
 - [[IA et vitesse sociétale]] - `references` [EXTRACTED]
 - [[TikTok IA Transparence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise

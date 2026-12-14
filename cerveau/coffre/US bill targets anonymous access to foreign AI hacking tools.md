@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "document"
-community: "US Legislation on AI"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # US bill targets anonymous access to foreign AI hacking tools
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislation on AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

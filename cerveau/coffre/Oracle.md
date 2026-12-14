@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
-type: "concept"
-community: "Meta"
+source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
+type: "code"
+community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
 ---
 
 # Oracle
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie

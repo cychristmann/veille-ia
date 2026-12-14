@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+  - community/ChatGPT
 ---
 
 # Veille États-Unis 2026-11-16
@@ -18,4 +18,4 @@ tags:
 - [[Modern Healthcare]] - `references` [EXTRACTED]
 - [[Technology Org]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

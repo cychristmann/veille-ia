@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
 type: "document"
-community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
+community: "Dell"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+  - community/Dell
 ---
 
 # Veille Chine 2026-11-19 : Applications industrielles
@@ -15,4 +15,4 @@ tags:
 - [[SeedRealtime 1.0]] - `references` [EXTRACTED]
 - [[Yuewen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+#graphify/document #graphify/EXTRACTED #community/Dell

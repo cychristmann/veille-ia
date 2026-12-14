@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-11  Éducation et formation à l'IA]] - document - veilles/veille-ia-us-2026-11-11-t5.md
+- [[Feuilleton f-0085]] - document - feuilletons/f-0085.md
 
 ## Live Query (requires Dataview plugin)
 

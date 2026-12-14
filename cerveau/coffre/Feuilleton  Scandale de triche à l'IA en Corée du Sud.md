@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0040.md"
 type: "document"
-community: "SpaceX"
+community: "Broadcom"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Broadcom
 ---
 
 # Feuilleton : Scandale de triche à l'IA en Corée du Sud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Scandale de triche à l'IA en Corée du Sud]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SpaceX
+#graphify/document #graphify/EXTRACTED #community/Broadcom

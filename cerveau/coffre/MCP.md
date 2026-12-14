@@ -18,7 +18,7 @@ tags:
 - [[Code Mode]] - `references` [INFERRED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Datasette]] - `implements` [EXTRACTED]
-- [[Harness]] - `references` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
 - [[MoEngage Merlin AI]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T5)]] - `references` [EXTRACTED]

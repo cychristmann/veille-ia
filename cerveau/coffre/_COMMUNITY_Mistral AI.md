@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Mistral AI
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Cortex]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Feuilleton 0042]] - document - feuilletons/f-0042.md
-- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Snowflake]] - concept - feuilletons/f-0013.md
-- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
+- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
+- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
+- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hugging Face]] - concept - dossiers/2026-11-23-1.md
+- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
+- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
+- [[Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +26,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06  Impact sociétal et emploi]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Trump Administration]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_IBM_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-12]] - degree 14, connects to 4 communities
-- [[Snowflake]] - degree 3, connects to 1 community
-- [[Feuilleton 0042]] - degree 2, connects to 1 community
+- [[Hugging Face]] - degree 14, connects to 7 communities
+- [[AI Cyberattack]] - degree 7, connects to 5 communities
+- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[Nvidia envisage d'acheter Hugging Face]] - degree 2, connects to 1 community

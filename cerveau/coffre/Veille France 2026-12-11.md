@@ -18,7 +18,7 @@ tags:
 - [[Commission européenne]] - `references` [EXTRACTED]
 - [[Dario Amodei]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
-- [[GPT-6 Astra]] - `cites` [EXTRACTED]
+- [[GPT-6.3 Astra]] - `cites` [EXTRACTED]
 - [[Gavin Newsom]] - `references` [EXTRACTED]
 - [[Gemini in Chrome]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]

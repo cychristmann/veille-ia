@@ -11,6 +11,7 @@ tags:
 # Claude Code
 
 ## Connections
+- [[AI Hulud]] - `references` [EXTRACTED]
 - [[AWS Aurora PostgreSQL]] - `conceptually_related_to` [INFERRED]
 - [[Agent Skills]] - `conceptually_related_to` [INFERRED]
 - [[Agents Office]] - `references` [EXTRACTED]
@@ -21,6 +22,7 @@ tags:
 - [[Astrolabe Studio]] - `references` [EXTRACTED]
 - [[CAM Software]] - `references` [EXTRACTED]
 - [[CROO Skill]] - `references` [EXTRACTED]
+- [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[Capitec]] - `references` [EXTRACTED]
 - [[CentralSquare Technologies]] - `references` [EXTRACTED]
 - [[Chasseurs d'essaim]] - `references` [EXTRACTED]
@@ -29,6 +31,7 @@ tags:
 - [[Claude Ship]] - `conceptually_related_to` [INFERRED]
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
 - [[De faux skills Claude Code installent sous Windows un malware]] - `references` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
 - [[Eclipse Enclave]] - `references` [EXTRACTED]
 - [[Figma]] - `references` [EXTRACTED]
 - [[FileMaker]] - `references` [EXTRACTED]
@@ -36,7 +39,6 @@ tags:
 - [[Flint]] - `references` [EXTRACTED]
 - [[GitHits]] - `references` [EXTRACTED]
 - [[Haiku 5.5]] - `references` [EXTRACTED]
-- [[Harness]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
 - [[Karpathy's Claude Code Maps 31 US Datasets]] - `references` [EXTRACTED]
@@ -104,7 +106,9 @@ tags:
 - [[Veille Outils & code 2026-12-10 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13  Agents et assistants de codage]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
+- [[Vite]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]

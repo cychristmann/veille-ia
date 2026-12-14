@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-11-16"
+community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
 ---
 
 # Veille Outils & code 2026-11-13 (T6)
@@ -16,4 +16,4 @@ tags:
 - [[Brave Search API]] - `references` [EXTRACTED]
 - [[Claude Meetings]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA

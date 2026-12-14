@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # US Congress
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[US Congress]] - code - feuilletons/f-0001.md
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Amazon SageMaker]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Ploy AI Gateway]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Supermicro]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[VAST AI OS]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[VAST Data]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Veille IA Dev 2026-11-20 T3]] - document - veilles/veille-ia-dev-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[US Congress]] - degree 7, connects to 2 communities
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community
+- [[Veille IA Dev 2026-11-20 T3]] - degree 5, connects to 2 communities
+- [[Supermicro]] - degree 4, connects to 1 community

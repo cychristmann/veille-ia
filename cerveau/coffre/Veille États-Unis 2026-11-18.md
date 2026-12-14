@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t6.md"
 type: "document"
-community: "Feuilleton : OpenAI voit son chiffre d’affaires annuel à 50 milliards"
+community: "Veille États-Unis 2026-11-19 : Financement et mouvements de marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__OpenAI_voit_son_chiffre_daffaires_annuel_à_50_milliards
+  - community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché
 ---
 
 # Veille États-Unis 2026-11-18
@@ -23,4 +23,4 @@ tags:
 - [[U-M School of Information]] - `references` [EXTRACTED]
 - [[Wolters Kluwer]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__OpenAI_voit_son_chiffre_daffaires_annuel_à_50_milliards
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché

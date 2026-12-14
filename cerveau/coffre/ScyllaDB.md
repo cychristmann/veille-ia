@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t4.md"
 type: "concept"
-community: "Nemotron 3 Nano"
+community: "AI in Health and Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/AI_in_Health_and_Medicine
 ---
 
 # ScyllaDB
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine

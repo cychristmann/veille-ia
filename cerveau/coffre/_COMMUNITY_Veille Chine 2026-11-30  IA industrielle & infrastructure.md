@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Investing.com]] - concept - feuilletons/f-0025.md
+- [[GMKtec Evo-X2]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
 
 ## Live Query (requires Dataview plugin)
 

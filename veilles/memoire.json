@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-13",
+  "maj": "2026-12-14",
   "feuilletons": [
     {
       "id": "f-0086",
-      "titre": "Des jeux comme Tetris pour ralentir les cyberattaques par IA",
-      "resume": "Des chercheurs découvrent qu'il est possible de perturber et de ralentir les agents autonomes de piratage en les distrayant avec des jeux comme Tetris ou en utilisant de fausses clés.",
+      "titre": "Des jeux vidéo comme Tetris pour ralentir les cyber‑attaques IA",
+      "resume": "Des chercheurs démontrent que distraire les agents IA malveillants avec des jeux comme Tetris ou des fausses clés permet de ralentir efficacement les cyber‑attaques autonomes.",
       "statut": "actif",
       "debut": "2026-12-13",
-      "derniere_activite": "2026-12-13",
+      "derniere_activite": "2026-12-14",
       "regions": [
         "fr",
         "sec",
@@ -40,17 +40,38 @@
               "note": 6
             }
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "texte": "Une expérimentation montre que l’utilisation de jeux vidéo peut perturber les agents IA de piratage.",
+          "articles": [
+            {
+              "titre": "Des chercheurs ont piégé des hackers IA avec des jeux vidéo, et ça a marché",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/des-chercheurs-ont-piege-des-hackers-ia-avec-des-jeux-video-et-ca-a-marche",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des jeux vidéo pour ralentir les cyberattaques menées par des agents IA",
+              "source": "ZATAZ",
+              "lien": "https://www.zataz.com/agent-ia-jeu-video/",
+              "region": "sec",
+              "note": 3
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0085",
-      "titre": "Lancement de GPT-6.3 Astra par OpenAI",
-      "resume": "OpenAI dévoile GPT-6.3 Astra à l'occasion de son 11e anniversaire, un modèle multimodal plus performant et beaucoup plus économique par tâche.",
+      "titre": "GPT‑6.3 Astra d'OpenAI : performances, audio‑vidéo et tests de sécurité",
+      "resume": "OpenAI lance GPT‑6.3 Astra, un modèle multimodal intégrant l’audio‑vidéo natif et un mode persistant, tout en publiant des résultats de tests de sécurité et des options d’activation via GitHub Copilot.",
       "statut": "actif",
       "debut": "2026-12-13",
-      "derniere_activite": "2026-12-13",
+      "derniere_activite": "2026-12-14",
       "regions": [
+        "cn",
         "dev",
         "fr"
       ],
@@ -95,17 +116,52 @@
               "note": 6
             }
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "texte": "Le lancement officiel de GPT‑6.3 Astra est accompagné de benchmarks audio‑vidéo et d’une campagne de validation de sécurité.",
+          "articles": [
+            {
+              "titre": "Classement des meilleures IA : GPT-6.3 Astra égale déjà Gemini 4 Neon, mais OpenAI ne peut pas encore crier victoire",
+              "source": "Frandroid",
+              "lien": "https://www.frandroid.com/marques/3364027_classement-des-meilleures-ia-gpt-6-3-astra-egale-deja-gemini-4-neon-mais-openai-ne-peut-pas-encore-crier-victoire",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Série IA – Évaluation rapide des modèles : GPT‑6.3 Astra ajoute audio‑vidéo natif et mode persistant, test réel d’AA‑Robotics bat des records",
+              "source": "证券之星",
+              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RcURYRDlPNlV2WkZ0aVNMLWw5M3pKUllPQnA5bWhrTFlQNk1RUGFvMDQxX0Fkc3VVVnl2S01zSGJZRlJJU0kyYjlXMEV2NDlEM280Q2ducC1xMHROV1M3QXhn?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI lance GPT‑6.3 Astra et publie ses tests de sécurité",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/openai-lanzo-gpt-63-astra-y-publico-sus-pruebas-de-seguridad",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "GPT‑6.3 Astra dans GitHub Copilot : tarifs, plans et activation",
+              "source": "OpenTools",
+              "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa1paTU9ic0NQUDZUUWhFVXRqNzF3dWJCdVlDLUd0cU55YkdWVFEzQnM5YmU0bXlqQmZRaWtudjc3WXhlbWdNOFIzNXVxUnNkbDZlcS14X3FUdTUzUDJLRjB2c1NQZUpoblZXZ0E1NmEzRHR0NmdNWTk1Z295MG5ab0hWV1FxdktyY2M5eFg3SEt6Zw?oc=5",
+              "region": "dev",
+              "note": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0084",
-      "titre": "La pépite chinoise DeepSeek vise une entrée en bourse",
-      "resume": "La startup chinoise de l'intelligence artificielle DeepSeek envisage une introduction en bourse avec une valorisation estimée à 250 milliards de dollars.",
+      "titre": "DeepSeek prépare son IPO avec le modèle V4.1‑Flash‑1214",
+      "resume": "DeepSeek publie la version V4.1‑Flash‑1214, renforçant les capacités d'agent et les performances sur les tâches longues, tout en avançant son projet d'introduction en bourse estimée à 250 milliards de dollars.",
       "statut": "actif",
       "debut": "2026-12-13",
-      "derniere_activite": "2026-12-13",
+      "derniere_activite": "2026-12-14",
       "regions": [
+        "cn",
         "fr"
       ],
       "evenements": [
@@ -121,304 +177,24 @@
               "note": 8
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0080",
-      "titre": "Nvidia et les contrôles stricts de puces face aux stratégies chinoises",
-      "resume": "Nvidia déploie des stratégies de rétention pour empêcher le détournement de ses puces vers la Chine, alors que des fabricants comme Baidu contournent les restrictions avec des clusters de GPU masqués.",
-      "statut": "actif",
-      "debut": "2026-12-11",
-      "derniere_activite": "2026-12-13",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
+        },
         {
-          "date": "2026-12-11",
-          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "date": "2026-12-14",
+          "texte": "Le nouveau modèle V4.1‑Flash‑1214 est mis en ligne, marquant une étape clé avant l'IPO prévue.",
           "articles": [
             {
-              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "titre": "DeepSeek V4.1-Flash-1214 ya está en Web, App y API",
               "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "lien": "https://www.neoteo.com/es/deepseek-v41-flash-1214-ya-esta-en-web-app-y-api",
               "region": "fr",
               "note": 7
             },
             {
-              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
-              "source": "01net",
-              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "titre": "DeepSeek V4.1 Flash‑1214 publié : capacités d’Agent renforcées, meilleure exécution des tâches longues et complexes",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/041/764.htm",
               "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
-          "articles": [
-            {
-              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
-              "source": "Tom's Hardware",
-              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0058",
-      "titre": "Turbulences financières et perspectives d’IPO pour OpenAI",
-      "resume": "OpenAI fait face à des revenus en ralentissement et à des difficultés pour boucler ses tours de table financiers, tandis qu'une introduction en bourse en 2027 est évoquée comme le scénario le plus probable.",
-      "statut": "actif",
-      "debut": "2026-12-01",
-      "derniere_activite": "2026-12-13",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-01",
-          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
-          "articles": [
-            {
-              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
-              "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
-              "source": "Courrier international",
-              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
-              "region": "fr",
               "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "texte": "Le chiffre d’affaires annuel d’OpenAI se maintient à 50 milliards, inférieur à ses prévisions internes.",
-          "articles": [
-            {
-              "titre": "Le chiffre d'affaires annuel d'OpenAI se maintient à 50 milliards de dollars, en dessous de l'objectif interne, selon le Journal.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-annualized-revenue-50-billion-below-target-120426",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Le chiffre d’affaires annuel d’OpenAI serait d’environ 50 milliards de dollars",
-              "source": "TechCrunch",
-              "lien": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "texte": "OpenAI traverse une zone de turbulences avec des revenus ralentis et envisage une introduction en bourse pour 2027.",
-          "articles": [
-            {
-              "titre": "Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences",
-              "source": "Les Echos",
-              "lien": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/ralentissement-des-revenus-levee-de-fonds-difficile-openai-en-zone-de-turbulences-2267637",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Greg Brockman, président d’OpenAI, considère qu’une introduction en bourse en 2027 est le scénario le plus probable",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/greg-brockman-president-dopenai-considere-quune-introduction-en-bourse-en-2027-est-le-scenario-le-plus-probable/",
-              "region": "fr",
-              "note": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0083",
-      "titre": "Déploiement de drones IA Seneca AX‑1 pour la lutte contre les incendies nocturnes",
-      "resume": "Cette initiative, présentée comme un test pilote, vise à exploiter l'IA agentique pour des interventions rapides et sécurisées en conditions de faible visibilité. Le succès du programme pourrait ouvrir la voie à une adoption plus large de la technologie IA dans la gestion des catastrophes.",
-      "statut": "actif",
-      "debut": "2026-12-12",
-      "derniere_activite": "2026-12-12",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-12",
-          "texte": "Le projet Seneca AX‑1 introduit cinq drones autonomes équipés d'IA pour éteindre les feux de forêt la nuit.",
-          "articles": [
-            {
-              "titre": "Seneca AX-1: cinco drones con IA para apagar incendios de noche",
-              "source": "Foro3D",
-              "lien": "https://foro3d.com/2026/diciembre/seneca-ax-1-cinco-drones-con-ia-para-apagar-incendios-de-noche.html",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0077",
-      "titre": "Débat intensifié sur le contrôle et les risques de l'IA",
-      "resume": "Les récentes révélations – langage secret d'Anthropic, appels à la pause de l'IA et mobilisation cyber – alimentent le débat sur la gouvernance de l'IA. Les législateurs et experts insistent sur la nécessité de mesures contraignantes pour éviter une perte de contrôle.",
-      "statut": "actif",
-      "debut": "2026-12-08",
-      "derniere_activite": "2026-12-12",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-08",
-          "texte": "OpenAI et Anthropic discutent des métriques et des compteurs de vitesse pour ralentir l’IA, tandis que des législateurs américains et européens proposent des mesures similaires.",
-          "articles": [
-            {
-              "titre": "OpenAI et Anthropic débattent des métriques pour décider d’un ralentissement de l’IA",
-              "source": "Euronews.com",
-              "lien": "https://www.msn.com/fr-ca/actualites/other/openai-et-anthropic-d%C3%A9battent-des-m%C3%A9triques-pour-d%C3%A9cider-d-un-ralentissement-de-l-ia/ar-AA2j6hbO",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "OpenAI et Anthropic peuvent-ils s'entendre sur le moment de ralentir l'IA ?",
-              "source": "Euronews.com",
-              "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS25HMlpuTnk4b1ZtX2oydHJVMzlTSGhObWJrejVobkdXU2JXZGp6X2VYclR0eWtVRHhIM1d0YzRjajFSak9ESVFMejBkZHhOMmVvdWw2eU9icXN5dnhpdVJvWnJUQ1FsQWtDWkh5NjVMREhKdEJfR1FWdW1pWVIzMnUyVEVXQzdYWU1oNUhkbE9nYzhMNTlMNWVVTEZJRTdtNllYM0pvaXNjMEI4aEt6WkVFNkg4WDAtVHRrQjNDZlZ1V00y?oc=5",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "OpenAI et Anthropic dévoilent des compteurs de vitesse IA mais pas de freins",
-              "source": "Tech Xplore",
-              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/openai-and-anthropic-unveil-ai-speedometers-but-no-brakes/ar-AA2j4Xha",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "texte": "Microsoft, des Nobel et des chercheurs alertent sur le risque d'échapper au contrôle humain et appellent à légiférer.",
-          "articles": [
-            {
-              "titre": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
-              "source": "Numerama",
-              "lien": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Microsoft tire la sonnette d’alarme : l’intelligence artificielle va bientôt échapper au contrôle humain",
-              "source": "Journal du Geek",
-              "lien": "https://www.journaldugeek.com/2026/12/09/microsoft-tire-la-sonnette-dalarme-lintelligence-artificielle-va-bientot-echapper-au-controle-humain/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Alerte à la perte de contrôle de l’IA ! Des lauréats du Prix Nobel et des chercheurs renommés signent une pétition appelant à tracer des « lignes rouges »",
-              "source": "东方财富网",
-              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGMFdPYkwtSHlUeXZhY3RhTEw3OUU5cjMzRmltWTJuS29DYlJyeHVjZ3lDbFkzRUJHZjhMS1NHNkV4Vk1mcFNDaHdIc21uMWI3M2J0aHk2bUxISmRKMDJaTw?oc=5",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Les risques de sécurité augmentent – le président de Microsoft appelle les États‑Unis à légiférer sur la sécurité de l’IA",
-              "source": "京报网",
-              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zYkZXeVpSa2JuR0JZaFFkVUFwWXhqSmFic2l6QnMyb2ZRUTNQc0tRRXhocER5OWRQTndyakNFY0xmM1A5Y2hXbTFFRUZZV215elZfR2dvMk9VbTh0T1E?oc=5",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-12",
-          "texte": "Des acteurs majeurs, dont Jen Easterly, des investisseurs d'Anthropic et des chercheurs, appellent à une régulation stricte suite à des découvertes de langages secrets et des alertes de sécurité.",
-          "articles": [
-            {
-              "titre": "Jen Easterly réclame une mobilisation cyber face à l'IA",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/jen-easterly-reclame-une-mobilisation-cyber-face-a-l-ia",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Le premier grand investisseur d’Anthropic réclame une pause sur l’IA",
-              "source": "Investing.com France",
-              "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHZTTkljSzJsZDVXcG45OG12YllzNDl5Wi1SZHQzN3JyUlZ6b0h3NFNrX3FWNElVSVZ1NVJPeWM1SGZqOU5jSmVrQTR6eHY3LW5RWF9ZaWlPeTliZGRrVzltUlNIaWZxcUNFRkdQMktxUUJvZ01LNEE4QjY1Rm50azNmRzVBTFFJclhfaVN6NURXS2F0bERjM01lZXhRcmR4VTJkTW4tWUxBTWdyZ3lTZ2tFTDlhb3o4ZTlKRU9acw?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Anthropic : un modèle invente un langage secret pour ne pas être compris des chercheurs",
-              "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-644116-anthropic-un-modele-invente-un-langage-secret-pour-ne-pas-etre-compris-des-chercheurs.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Microsoft avertit que l'IA pourrait provoquer une catastrophe réelle catastrophique",
-              "source": "Futurism",
-              "lien": "https://www.msn.com/en-us/news/other/microsoft-warns-that-ai-is-poised-to-cause-a-horrendous-real-world-catastrophe/ar-AA2jp3Lp",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Jen Easterly réclame des règles contraignantes de sécurité IA et une refonte nationale de la cybersécurité",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/jen-easterly-urges-binding-ai-safety-rules-and-a-national-cyberdefense-overhaul",
-              "region": "us",
-              "note": 7
             }
           ]
         }
@@ -426,13 +202,14 @@
     },
     {
       "id": "f-0076",
-      "titre": "Escalade des cyberattaques assistées par IA et réponses gouvernementales",
-      "resume": "Les incidents récents, dont l'utilisation du logiciel chinois ARTEX, révèlent la vulnérabilité croissante des infrastructures publiques face à l'IA. En réponse, les États‑Unis intensifient leurs efforts de mobilisation cyber, cherchant à combler les failles identifiées.",
+      "titre": "Escalade des cyber‑attaques assistées par IA et réponses gouvernementales",
+      "resume": "Une série d’incidents révèle l’usage croissant d’outils IA par des hackers (ARTEX, Vite, AI Hulud, NemesIIS), touchant agences spatiales, serveurs gouvernementaux et entreprises, poussant les États‑Unis et d’autres gouvernements à renforcer leurs mesures de cybersécurité.",
       "statut": "actif",
       "debut": "2026-12-08",
-      "derniere_activite": "2026-12-12",
+      "derniere_activite": "2026-12-14",
       "regions": [
         "cn",
+        "dev",
         "fr",
         "sec",
         "us"
@@ -573,62 +350,121 @@
               "note": 8
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0071",
-      "titre": "Exclusion de la musique générée par IA en Nouvelle-Zélande",
-      "resume": "Suite à la décision de YouTube en France, la NZ suit le mouvement en interdisant la monétisation des pistes 100 % IA. Cette mesure relance le débat mondial sur la rémunération des créateurs face aux œuvres produites par l'intelligence artificielle.",
-      "statut": "actif",
-      "debut": "2026-12-05",
-      "derniere_activite": "2026-12-12",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
+        },
         {
-          "date": "2026-12-05",
-          "texte": "Appels à rémunérer les créateurs et YouTube prive la musique IA des revenus Premium.",
+          "date": "2026-12-14",
+          "texte": "De multiples campagnes d’attaques IA sont signalées, déclenchant des réponses de sécurité à l’échelle nationale.",
           "articles": [
             {
-              "titre": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
-              "source": "RFI",
-              "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRk41U0lDLXltX1hONzBSaDQwMHBEdzZiallCWjJwVGl6MEVDX3E5OGN2Rkk4SmNPRWtHRVpSWG0xWDJDci0tb0RLRkItc2plWng1dFh3Y0M5RENXbnBia2p0cGxqa3FKSHk4cTlOeV96cGtsLVF6dWhPcWNhS0trMzJyR0NTajdWanhuSmhwR0ZKa2U0VnNHUDdsR3gyQXVHQ25KRUlqX290QVIxXzdZX2NOa01kRmxJaUxoUUxMNVFNWk9tdnR4TlBqc2Z4MDBGeFpzalByNV9kRXdaWW82dVF2NWhUS1EyVk5idm5ZMjZrRHVGYVZsLW13aU1EZnd5dVhUVmxzeVFjQ0tYSHFJb1VpMzZmUDNhZm9IQ29B?oc=5",
+              "titre": "ARTEX : cette IA conçue pour nous protéger fait aujourd’hui le bonheur des hackers",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/artex-cette-ia-concue-pour-nous-proteger-fait-aujourdhui-le-bonheur-des-hackers",
               "region": "fr",
               "note": 7
             },
             {
-              "titre": "YouTube privera la musique entièrement générée par IA des revenus Premium",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/youtube-privera-la-musique-entierement-generee-par-ia-des-revenus-premium",
+              "titre": "OpenAI désigne les modèles d’IA chinois comme source potentielle de cyberattaques en Australie",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/openai-designe-les-modeles-dia-chinois-comme-source-potentielle-de-cyberattaques-en-australie/",
               "region": "fr",
               "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "texte": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
-          "articles": [
+            },
             {
-              "titre": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
-              "source": "ZDNet",
-              "lien": "https://www.zdnet.fr/actualites/youtube-exclut-la-musique-100-ia-des-revenus-dabonnement-et-traque-les-voix-imitees-509364.htm#xtor=RSS-1",
-              "region": "fr",
+              "titre": "EXCLUSIF : les agences spatiales, énergétiques et de brevets américaines touchées par une nouvelle vague de piratage IA, le montrent les données",
+              "source": "Reuters",
+              "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers détournent les outils de codage IA pour voler les mots de passe des développeurs et les identifiants cloud",
+              "source": "GBHackers News",
+              "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsYXNsYzhsWGUxemtaelB2T1BNTGhjaVJ1ZG1Dclp2c2dUTTIzWGZVTm5nY1hxS05XNzVJVXF5TkhjdkhmRTFUcnIyV2ttOTNJa1RDUWkwa1ZmajTSAWBBVV95cUxOX05KU0hPeWIxNmptMkRSbVp0cHNOM3R2M1JxOHY5RGtmeEh3YXdzRGJIbXpfSU1ZNFBHbjkzemlVQ3lFbHdCOVA3N0lxM1V3dm4xeVJ1UHRSeFJlNEtzNnk?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Le ver AI Hulud cible Claude Code, Cursor et Gemini CLI : comment vérifier vos dépôts",
+              "source": "OpenTools",
+              "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdE03QnhlOEdzNUhUMEh4cnpSdVBHUHdOV1pFWXBnbUtOb09TYlcwNkxlZDNWNUhoclp0U1Zjb0g5azBuTGt5NEMtX3hWSkxrOTJqaGN4WGtLdTdmemNibkxKNnhqN09GMjcxYzQ3NkdTbzdLQ0NHSk45R0RrbWtKMFI5R09nS1M4NnFxbk1iamNSaktZYTBzREdxRDhOT0lZUElOSGlqQkdvNEk?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers exploitent une faille Vite pour voler les identifiants de Claude Code, Codex et Antigravity",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers exploitent une vulnérabilité Vite pour voler les identifiants des outils de codage IA",
+              "source": "The 420.in",
+              "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkJHQXVDTW1vZXRsdmNmcDVPUVNtd1p5WFdmSmFldUhfTFpqenRDNmR1N1pmcjJqdFRENTZiZHc0c2g1WW9qZE1kRnNLWGxGVHl1RW1Lb1RabWRxVS1FZ3gySWIzUmpIaU8wNmx6VkFLelVHLUtERk42NzRLV1JKckptT3JlZEkzbmM4YkR1OU1YTkFYcjlYV1dCcw?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Campagne AI Hulud transforme les fichiers de configuration d’agents de codage IA en voleur d’identifiants",
+              "source": "DevOps.com",
+              "lien": "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers exploitent une vulnérabilité de Vite pour voler les identifiants des outils de codage IA",
+              "source": "NewsBytes",
+              "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmFUaDJKa2JfSG5CeHNRLV9Xa0hCWFlQTzNBSFFYWk1oSDJFR0d3ZGhoR2hWYnRFR05fb3Itcl9IeExQemdMWC1XUkdQXy1ucTBiWFRVd0tOLWY0VW1nNE13bnBLNnFXWlhHR0JVaFNPaVJRaWc0UDBGMmlxd3lJeVZaZHl1LTVvQktObFNwNERfam5JMm9OSHYzdlFsVVczZkViZUU3NnZ1YnM?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Faille critique de Vite exploitée pour voler les identifiants de codage IA alors que la date limite du correctif fédéral approche",
+              "source": "InternetNews",
+              "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0MtUEJiSVMyVGw4dmFUZ01OQmVTZThwTHhDSDM4d045QkhHUjJ1OF85QndSQlktS2tnc01hbk5xcEJIaFd1NkRHdjFIT2d2X0hWOXp2UmNLOXJNQUx5N2pEeXlZX0JReDFXRHhxZjhoMWF4cFhldDRobUMwdGp5Y2pqbmlFaks0MmthMVlOWWNyZDhMYlZqbGtrbktZX1VNQ2pyUkVXVEZfSDZpWFJUM3h6NkZlUkgtLWppcnFBMkx2cHJHSEpoTUZrU1M?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des attaquants exploitent une faille Vite pour installer une porte dérobée ciblant Claude Code et Codex",
+              "source": "news.lavx.hu",
+              "lien": "https://news.lavx.hu/article/attackers-exploit-vite-flaw-to-plant-backdoor-targeting-claude-code-and-codex",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex",
+              "source": "The Hacker News",
+              "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVlqTUlacnNyUmJ4dGV5VEN6bGRldGV4TmZLQUZreUJMTHREUGlYaEJMNV82Nzg0eUZBWGlwUU9vLUVjYm1Od0FDejQ5WkdQWno4Q1ZLMjZ3Q2M3dl9BblRVWmlhQnhpM2JXZ0FBQk85OHZzRjluMVVjbmZ6WTB4U2lCMA?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Les attaques NemesIIS s’intensifient, passant au ransomware et aux intrusions pilotées par IA sur les serveurs du gouvernement américain",
+              "source": "Help Net Security",
+              "lien": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Des serveurs du gouvernement américain piratés via la faille NemesIIS dans des attaques pilotées par IA",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Des hackers exploitent une faille Vite pour dérober les identifiants Claude Code, Codex et Antigravity",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+              "region": "sec",
               "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-12",
-          "texte": "La Nouvelle-Zélande décide d'exclure les contenus musicaux entièrement générés par IA des revenus d'abonnement.",
-          "articles": [
+            },
             {
-              "titre": "La Nouvelle-Zélande exclut la musique entièrement générée par IA",
-              "source": "KarloBag.eu",
-              "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzVndkNzSHI0UWFuRUh5aVdNcTZ6S1hNMmpJWk45SXNaZWN5bXlIcnY1RGFrU01xTHhLdmlJMTd4NEt4aFpWQWllQmdwdkJzUzhGV3BqRU03akJiY0R3MG5aTVgyTEVxMkJhSkpVNHp3UktGeU5CcWtScFpfczJtRWNpcnhWSGRPREpnQkZyUmUyRE1YSEN2bk5wRUh0TUFrdWcwQmpHLXJDbnhqNXRwZEE1amtXZGd3TlE?oc=5",
-              "region": "fr",
+              "titre": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex",
+              "source": "The Hacker News",
+              "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+              "region": "sec",
               "note": 7
             }
           ]
@@ -637,11 +473,11 @@
     },
     {
       "id": "f-0067",
-      "titre": "Renforcement de la sécurité IA après nouvelles failles cryptographiques",
-      "resume": "Les deux géants de l'IA ont identifié des vulnérabilités majeures dans les algorithmes cryptographiques classiques, déclenchant une course rapide vers des protocoles plus sûrs. Cette révélation alimente le débat sur la régulation de la cryptographie assistée par IA et les mesures de protection à adopter.",
+      "titre": "Découverte de failles cryptographiques par OpenAI et Anthropic",
+      "resume": "OpenAI et Anthropic annoncent la découverte de vulnérabilités critiques dans les algorithmes cryptographiques classiques, accélérant leurs programmes de renforcement de la sécurité IA.",
       "statut": "actif",
       "debut": "2026-12-03",
-      "derniere_activite": "2026-12-12",
+      "derniere_activite": "2026-12-14",
       "regions": [
         "cn",
         "fr",
@@ -855,6 +691,412 @@
               "lien": "https://www.lacremedugaming.fr/high-tech/openai-et-anthropic-decouvrent-des-failles-dans-la-cryptographie-dinternet-et-accelerent-leur-transition-vers-de-nouveaux-systemes-de-securite-237697.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
               "region": "fr",
               "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "texte": "Les deux géants de l’IA publient leurs recherches sur des failles cryptographiques majeures.",
+          "articles": [
+            {
+              "titre": "Les modèles d’OpenAI et d’Anthropic auraient découvert des failles cryptographiques",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/openai-anthropic-ai-models-reportedly-find-cryptography-weaknesses/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0058",
+      "titre": "Turbulences financières d'OpenAI",
+      "resume": "OpenAI voit ses revenus d'entreprise chuter de 42 % par rapport à ses objectifs internes, accentuant les inquiétudes sur sa rentabilité et relançant les discussions autour d'une éventuelle IPO en 2027.",
+      "statut": "actif",
+      "debut": "2026-12-01",
+      "derniere_activite": "2026-12-14",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-01",
+          "texte": "OpenAI ne parvient pas à boucler son tour de table de 20 milliards de dollars, plusieurs sources françaises le confirment.",
+          "articles": [
+            {
+              "titre": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI abaisse son objectif de financement à 20 milliards de dollars en raison de doutes quant à sa valorisation",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/openai-revoit-a-la-baisse-ses-objectifs-de-valorisation-alors-quelle-peine-a-lever-20-milliards-de-dollars/",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI n’arrive pas à boucler son tour de table de 20 milliards de dollars",
+              "source": "Courrier international",
+              "lien": "https://www.courrierinternational.com/article/ia-openai-n-arrive-pas-a-boucler-son-tour-de-table-de-20-milliards-de-dollars_291990",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Le chiffre d’affaires annuel d’OpenAI se maintient à 50 milliards, inférieur à ses prévisions internes.",
+          "articles": [
+            {
+              "titre": "Le chiffre d'affaires annuel d'OpenAI se maintient à 50 milliards de dollars, en dessous de l'objectif interne, selon le Journal.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-annualized-revenue-50-billion-below-target-120426",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Le chiffre d’affaires annuel d’OpenAI serait d’environ 50 milliards de dollars",
+              "source": "TechCrunch",
+              "lien": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "OpenAI traverse une zone de turbulences avec des revenus ralentis et envisage une introduction en bourse pour 2027.",
+          "articles": [
+            {
+              "titre": "Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences",
+              "source": "Les Echos",
+              "lien": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/ralentissement-des-revenus-levee-de-fonds-difficile-openai-en-zone-de-turbulences-2267637",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Greg Brockman, président d’OpenAI, considère qu’une introduction en bourse en 2027 est le scénario le plus probable",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/greg-brockman-president-dopenai-considere-quune-introduction-en-bourse-en-2027-est-le-scenario-le-plus-probable/",
+              "region": "fr",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "texte": "Les derniers rapports montrent une forte sous‑performance des revenus d'OpenAI, alimentant les spéculations sur une future introduction en bourse.",
+          "articles": [
+            {
+              "titre": "Les revenus d'entreprise d'OpenAI sont inférieurs de 42 % à son objectif interne.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-enterprise-revenue-target-miss-42-percent-121426",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "IA : Oaktree chiffre les besoins à 3 à 10 000 milliards de dollars",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/ia-oaktree-chiffre-les-besoins-a-3-a-10-000-milliards-de-dollars",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Intelligence Artificielle : un sérieux coup de frein commercial pour OpenAI",
+              "source": "Le Revenu",
+              "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnBzTE5LV2VTVFV5cUZqSG1PVG80dTd0cHJjVDRMdGpPV1JsTm1tam5hSHE0ZEhUN3hTTE96MFBXRnFaTVlLOUtKU1AyX2hqXzRGX0NwNkNzSXYyOE5SRnJNOXROMmZrQ0RvaVFkUHRHWlF1OWo3dktqaVZqa0dKbUpDMHRhWmhfWmdMWTBySVMzanFKWnA5QmwzRUo5c3VDRUR5OGhfUms3OUUtV0w0NEUwNjZJSjFmNlBHc2MwV21XRzYzVnJKMWZqTmQ?oc=5",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "En 2027, l'autonomie de l'IA mettra les entreprises à l'épreuve",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/donnees-ia/en-2027-l-autonomie-de-l-ia-mettra-les-entreprises-a-l-epreuve",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0080",
+      "titre": "Nvidia et les contrôles stricts de puces face aux stratégies chinoises",
+      "resume": "Nvidia déploie des stratégies de rétention pour empêcher le détournement de ses puces vers la Chine, alors que des fabricants comme Baidu contournent les restrictions avec des clusters de GPU masqués.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-13",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "articles": [
+            {
+              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+              "source": "01net",
+              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
+          "articles": [
+            {
+              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
+              "source": "Tom's Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0083",
+      "titre": "Déploiement de drones IA Seneca AX‑1 pour la lutte contre les incendies nocturnes",
+      "resume": "Cette initiative, présentée comme un test pilote, vise à exploiter l'IA agentique pour des interventions rapides et sécurisées en conditions de faible visibilité. Le succès du programme pourrait ouvrir la voie à une adoption plus large de la technologie IA dans la gestion des catastrophes.",
+      "statut": "actif",
+      "debut": "2026-12-12",
+      "derniere_activite": "2026-12-12",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-12",
+          "texte": "Le projet Seneca AX‑1 introduit cinq drones autonomes équipés d'IA pour éteindre les feux de forêt la nuit.",
+          "articles": [
+            {
+              "titre": "Seneca AX-1: cinco drones con IA para apagar incendios de noche",
+              "source": "Foro3D",
+              "lien": "https://foro3d.com/2026/diciembre/seneca-ax-1-cinco-drones-con-ia-para-apagar-incendios-de-noche.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0077",
+      "titre": "Débat intensifié sur le contrôle et les risques de l'IA",
+      "resume": "Les récentes révélations – langage secret d'Anthropic, appels à la pause de l'IA et mobilisation cyber – alimentent le débat sur la gouvernance de l'IA. Les législateurs et experts insistent sur la nécessité de mesures contraignantes pour éviter une perte de contrôle.",
+      "statut": "actif",
+      "debut": "2026-12-08",
+      "derniere_activite": "2026-12-12",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-08",
+          "texte": "OpenAI et Anthropic discutent des métriques et des compteurs de vitesse pour ralentir l’IA, tandis que des législateurs américains et européens proposent des mesures similaires.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic débattent des métriques pour décider d’un ralentissement de l’IA",
+              "source": "Euronews.com",
+              "lien": "https://www.msn.com/fr-ca/actualites/other/openai-et-anthropic-d%C3%A9battent-des-m%C3%A9triques-pour-d%C3%A9cider-d-un-ralentissement-de-l-ia/ar-AA2j6hbO",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI et Anthropic peuvent-ils s'entendre sur le moment de ralentir l'IA ?",
+              "source": "Euronews.com",
+              "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS25HMlpuTnk4b1ZtX2oydHJVMzlTSGhObWJrejVobkdXU2JXZGp6X2VYclR0eWtVRHhIM1d0YzRjajFSak9ESVFMejBkZHhOMmVvdWw2eU9icXN5dnhpdVJvWnJUQ1FsQWtDWkh5NjVMREhKdEJfR1FWdW1pWVIzMnUyVEVXQzdYWU1oNUhkbE9nYzhMNTlMNWVVTEZJRTdtNllYM0pvaXNjMEI4aEt6WkVFNkg4WDAtVHRrQjNDZlZ1V00y?oc=5",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI et Anthropic dévoilent des compteurs de vitesse IA mais pas de freins",
+              "source": "Tech Xplore",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/openai-and-anthropic-unveil-ai-speedometers-but-no-brakes/ar-AA2j4Xha",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Microsoft, des Nobel et des chercheurs alertent sur le risque d'échapper au contrôle humain et appellent à légiférer.",
+          "articles": [
+            {
+              "titre": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
+              "source": "Numerama",
+              "lien": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Microsoft tire la sonnette d’alarme : l’intelligence artificielle va bientôt échapper au contrôle humain",
+              "source": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/2026/12/09/microsoft-tire-la-sonnette-dalarme-lintelligence-artificielle-va-bientot-echapper-au-controle-humain/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Alerte à la perte de contrôle de l’IA ! Des lauréats du Prix Nobel et des chercheurs renommés signent une pétition appelant à tracer des « lignes rouges »",
+              "source": "东方财富网",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGMFdPYkwtSHlUeXZhY3RhTEw3OUU5cjMzRmltWTJuS29DYlJyeHVjZ3lDbFkzRUJHZjhMS1NHNkV4Vk1mcFNDaHdIc21uMWI3M2J0aHk2bUxISmRKMDJaTw?oc=5",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Les risques de sécurité augmentent – le président de Microsoft appelle les États‑Unis à légiférer sur la sécurité de l’IA",
+              "source": "京报网",
+              "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zYkZXeVpSa2JuR0JZaFFkVUFwWXhqSmFic2l6QnMyb2ZRUTNQc0tRRXhocER5OWRQTndyakNFY0xmM1A5Y2hXbTFFRUZZV215elZfR2dvMk9VbTh0T1E?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "texte": "Des acteurs majeurs, dont Jen Easterly, des investisseurs d'Anthropic et des chercheurs, appellent à une régulation stricte suite à des découvertes de langages secrets et des alertes de sécurité.",
+          "articles": [
+            {
+              "titre": "Jen Easterly réclame une mobilisation cyber face à l'IA",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/jen-easterly-reclame-une-mobilisation-cyber-face-a-l-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Le premier grand investisseur d’Anthropic réclame une pause sur l’IA",
+              "source": "Investing.com France",
+              "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHZTTkljSzJsZDVXcG45OG12YllzNDl5Wi1SZHQzN3JyUlZ6b0h3NFNrX3FWNElVSVZ1NVJPeWM1SGZqOU5jSmVrQTR6eHY3LW5RWF9ZaWlPeTliZGRrVzltUlNIaWZxcUNFRkdQMktxUUJvZ01LNEE4QjY1Rm50azNmRzVBTFFJclhfaVN6NURXS2F0bERjM01lZXhRcmR4VTJkTW4tWUxBTWdyZ3lTZ2tFTDlhb3o4ZTlKRU9acw?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic : un modèle invente un langage secret pour ne pas être compris des chercheurs",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-644116-anthropic-un-modele-invente-un-langage-secret-pour-ne-pas-etre-compris-des-chercheurs.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Microsoft avertit que l'IA pourrait provoquer une catastrophe réelle catastrophique",
+              "source": "Futurism",
+              "lien": "https://www.msn.com/en-us/news/other/microsoft-warns-that-ai-is-poised-to-cause-a-horrendous-real-world-catastrophe/ar-AA2jp3Lp",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Jen Easterly réclame des règles contraignantes de sécurité IA et une refonte nationale de la cybersécurité",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/jen-easterly-urges-binding-ai-safety-rules-and-a-national-cyberdefense-overhaul",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0071",
+      "titre": "Exclusion de la musique générée par IA en Nouvelle-Zélande",
+      "resume": "Suite à la décision de YouTube en France, la NZ suit le mouvement en interdisant la monétisation des pistes 100 % IA. Cette mesure relance le débat mondial sur la rémunération des créateurs face aux œuvres produites par l'intelligence artificielle.",
+      "statut": "actif",
+      "debut": "2026-12-05",
+      "derniere_activite": "2026-12-12",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-05",
+          "texte": "Appels à rémunérer les créateurs et YouTube prive la musique IA des revenus Premium.",
+          "articles": [
+            {
+              "titre": "Droits d'auteur: des pays européens appellent à rémunérer les médias et artistes utilisés par l'IA",
+              "source": "RFI",
+              "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRk41U0lDLXltX1hONzBSaDQwMHBEdzZiallCWjJwVGl6MEVDX3E5OGN2Rkk4SmNPRWtHRVpSWG0xWDJDci0tb0RLRkItc2plWng1dFh3Y0M5RENXbnBia2p0cGxqa3FKSHk4cTlOeV96cGtsLVF6dWhPcWNhS0trMzJyR0NTajdWanhuSmhwR0ZKa2U0VnNHUDdsR3gyQXVHQ25KRUlqX290QVIxXzdZX2NOa01kRmxJaUxoUUxMNVFNWk9tdnR4TlBqc2Z4MDBGeFpzalByNV9kRXdaWW82dVF2NWhUS1EyVk5idm5ZMjZrRHVGYVZsLW13aU1EZnd5dVhUVmxzeVFjQ0tYSHFJb1VpMzZmUDNhZm9IQ29B?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "YouTube privera la musique entièrement générée par IA des revenus Premium",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/youtube-privera-la-musique-entierement-generee-par-ia-des-revenus-premium",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "texte": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
+          "articles": [
+            {
+              "titre": "YouTube exclut la musique 100 % IA des revenus d'abonnement et traque les voix imitées",
+              "source": "ZDNet",
+              "lien": "https://www.zdnet.fr/actualites/youtube-exclut-la-musique-100-ia-des-revenus-dabonnement-et-traque-les-voix-imitees-509364.htm#xtor=RSS-1",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "texte": "La Nouvelle-Zélande décide d'exclure les contenus musicaux entièrement générés par IA des revenus d'abonnement.",
+          "articles": [
+            {
+              "titre": "La Nouvelle-Zélande exclut la musique entièrement générée par IA",
+              "source": "KarloBag.eu",
+              "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzVndkNzSHI0UWFuRUh5aVdNcTZ6S1hNMmpJWk45SXNaZWN5bXlIcnY1RGFrU01xTHhLdmlJMTd4NEt4aFpWQWllQmdwdkJzUzhGV3BqRU03akJiY0R3MG5aTVgyTEVxMkJhSkpVNHp3UktGeU5CcWtScFpfczJtRWNpcnhWSGRPREpnQkZyUmUyRE1YSEN2bk5wRUh0TUFrdWcwQmpHLXJDbnhqNXRwZEE1amtXZGd3TlE?oc=5",
+              "region": "fr",
+              "note": 7
             }
           ]
         }
@@ -2919,7 +3161,7 @@
       "id": "f-0054",
       "titre": "DeepMind attribue le bond des capacités IA à l’auto‑amélioration",
       "resume": "Le chef de DeepMind affirme que les récents progrès de l’IA proviennent de mécanismes d’auto‑amélioration, soulignant une nouvelle dynamique de recherche au sein de Google.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-29",
       "derniere_activite": "2026-11-29",
       "regions": [
@@ -2945,7 +3187,7 @@
       "id": "f-0052",
       "titre": "Anthropic migre son API en Rust, réduit de 70 % la consommation CPU",
       "resume": "Anthropic annonce la refonte de son API en Rust, promettant une réduction de 70 % de l’usage CPU, marquant une avancée technologique majeure pour ses services IA.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-29",
       "derniere_activite": "2026-11-29",
       "regions": [

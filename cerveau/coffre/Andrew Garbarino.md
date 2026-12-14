@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-2.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Andrew Garbarino
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

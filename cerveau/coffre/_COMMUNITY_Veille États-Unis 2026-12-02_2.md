@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-11-22  Normes et architectures IA]] - document - veilles/veille-ia-cn-2026-11-22-t1.md
+- [[Microsoft’s Agent 365 tackles multicloud AI governance]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

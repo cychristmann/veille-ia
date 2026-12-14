@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0042.md"
 type: "document"
-community: "Mistral AI"
+community: "Snowflake"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Snowflake
 ---
 
 # Feuilleton 0042
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Snowflake

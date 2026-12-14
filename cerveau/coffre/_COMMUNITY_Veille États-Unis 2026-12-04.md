@@ -1,38 +1,24 @@
 ---
 type: community
-members: 25
+members: 11
 ---
 
 # Veille États-Unis 2026-12-04
 
-**Members:** 25 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Cloudflare]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Cloudflare Search for Agents]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Cognition]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[F5]] - concept - feuilletons/f-0074.md
-- [[Feuilleton Cognition valorisée à 78 milliards $]] - document - feuilletons/f-0069.md
-- [[Feuilleton F5 rachète Zenity]] - document - feuilletons/f-0074.md
-- [[Harvey C. Jones]] - concept - dossiers/2026-11-12-1.md
-- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Nebius]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
-- [[Pfizer]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
-- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[SWE-2.1]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Show HN Interactive model benchmarks from routing real development work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Synopsys]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Veille Sécurité IA 2026-12-11 T1]] - document - veilles/veille-ia-sec-2026-12-11-t1.md
-- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Veille États-Unis 2026-12-09  Investissements et marchés]] - document - veilles/veille-ia-us-2026-12-09-t2.md
-- [[Zenity]] - concept - veilles/veille-ia-sec-2026-12-11-t1.md
+- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,25 +26,3 @@ members: 25
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-04
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Neo4j]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Nano Banana]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 7 communities
-- [[Cognition]] - degree 5, connects to 2 communities
-- [[Cloudflare]] - degree 5, connects to 1 community
-- [[F5]] - degree 4, connects to 1 community
-- [[Nebius]] - degree 3, connects to 1 community

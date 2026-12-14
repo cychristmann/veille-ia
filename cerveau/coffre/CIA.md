@@ -11,7 +11,7 @@ tags:
 # CIA
 
 ## Connections
-- [[Artex]] - `references` [AMBIGUOUS]
+- [[ARTEX]] - `references` [AMBIGUOUS]
 - [[Artex (IA Tool)]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - `references` [EXTRACTED]
 

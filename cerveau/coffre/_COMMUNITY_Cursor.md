@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Cursor
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[Cursor]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
@@ -29,6 +29,7 @@ members: 22
 - [[Veille Outils & code 2026-11-13]] - document - veilles/veille-ia-dev-2026-11-13-t1.md
 - [[Veille Outils & code 2026-11-15  Sécurité des outils IA]] - document - veilles/veille-ia-dev-2026-11-15-t1.md
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - document - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Veille États-Unis 2026-11-21  Régulation & Géopolitique]] - document - veilles/veille-ia-us-2026-11-21-t2.md
 - [[os.neu]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
@@ -39,24 +40,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Claude Code_1]]
+- 7 edges to [[_COMMUNITY_Claude Code]]
 - 3 edges to [[_COMMUNITY_SpaceX]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 2 edges to [[_COMMUNITY_DeepSeek_1]]
 - 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_MCP]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_2]]
 - 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[Cursor]] - degree 28, connects to 10 communities
+- [[Cursor]] - degree 29, connects to 10 communities
 - [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
 - [[Obsidian]] - degree 5, connects to 4 communities
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - degree 5, connects to 1 community

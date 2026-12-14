@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Oku Dating Platform]] - concept - veilles/veille-ia-dev-2026-11-16-t6.md
-- [[Veille Outils & code 2026-11-16  Autres articles]] - document - veilles/veille-ia-dev-2026-11-16-t6.md
+- [[Nubia]] - concept - veilles/veille-ia-fr-2026-11-12-t5.md
+- [[Veille France 2026-11-12  Produits grand public et IA générative]] - document - veilles/veille-ia-fr-2026-11-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 

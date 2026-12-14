@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "code"
-community: "NVIDIA"
+community: "TSMC"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/TSMC
 ---
 
 # TSMC
@@ -18,4 +18,4 @@ tags:
 - [[Rivian]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NVIDIA
+#graphify/code #graphify/EXTRACTED #community/TSMC

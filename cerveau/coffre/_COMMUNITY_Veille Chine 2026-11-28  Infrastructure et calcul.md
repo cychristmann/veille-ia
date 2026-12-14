@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille Chine 2026-11-28 : Infrastructure et calcul
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[battle.training]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[reyxnal-vector]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Gemini Spark]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

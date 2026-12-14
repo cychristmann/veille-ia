@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Veille Outils & code 2026-12-05 (t3)
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Ghostty]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Mitchell Hashimoto]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Rex]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Veille Outils & code 2026-12-05 (t3)]] - document - veilles/veille-ia-dev-2026-12-05-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +19,11 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-05_t3
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-12-05 (t3)]] - degree 5, connects to 3 communities

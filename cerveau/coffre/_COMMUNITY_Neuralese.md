@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
 - [[Neuralese]] - degree 3, connects to 1 community

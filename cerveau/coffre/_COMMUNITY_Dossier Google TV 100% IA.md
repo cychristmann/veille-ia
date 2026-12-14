@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Dossier: Google TV 100% IA
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
-- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
-- [[Google Gemini Pricing Increase]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
-- [[Le Monde Pixels]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
-- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
-- [[ZDNet]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
+- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
+- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
+- [[France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
+- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
+- [[Sud global]] - concept - dossiers/2026-11-24-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
 
 ## Top bridge nodes
-- [[ZDNet]] - degree 3, connects to 1 community
-- [[Proposition de loi Darcos]] - degree 2, connects to 1 community
+- [[France]] - degree 4, connects to 2 communities

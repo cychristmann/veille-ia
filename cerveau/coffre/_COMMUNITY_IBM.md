@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # IBM
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
-- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
-- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 2 edges to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Tracebit]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community
+- [[Veille France 2026-11-30]] - degree 12, connects to 5 communities
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
+- [[IA agentique]] - degree 2, connects to 1 community
+- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

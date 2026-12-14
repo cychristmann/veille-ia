@@ -1,9 +1,9 @@
 ---
-source_file: "dossiers/2026-12-02-2.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
+type: "concept"
 community: "Apple"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Apple
 ---
@@ -23,6 +23,8 @@ tags:
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]
 - [[HomeView 27.2.1]] - `references` [EXTRACTED]
+- [[John Ternus]] - `references` [EXTRACTED]
+- [[John Ternus]] - `references` [EXTRACTED]
 - [[Logic Pro]] - `references` [EXTRACTED]
 - [[Meta]] - `conceptually_related_to` [INFERRED]
 - [[MiniMax]] - `references` [EXTRACTED]
@@ -37,6 +39,7 @@ tags:
 - [[Veille Chine 2026-11-21]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-11  Dispositifs et edge AI]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10  Sécurité, risques et éthique]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -53,4 +56,4 @@ tags:
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Apple

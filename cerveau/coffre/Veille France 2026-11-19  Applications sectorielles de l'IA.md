@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t2.md"
 type: "document"
-community: "Microduck Obstacle Avoidance"
+community: "Ascend"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Ascend
 ---
 
 # Veille France 2026-11-19 : Applications sectorielles de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Sanofi]] - `references` [EXTRACTED]
 - [[Soitec]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/document #graphify/EXTRACTED #community/Ascend

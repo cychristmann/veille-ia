@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t4.md"
 type: "concept"
-community: "Schneider Electric"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Schneider_Electric
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # Motivair
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Schneider Electric]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Schneider_Electric
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

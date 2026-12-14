@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t1.md"
 type: "concept"
-community: "Deploying AI into Workplaces: What Leaders Need to Know"
+community: "VERIMORPH"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+  - community/VERIMORPH
 ---
 
 # Japan's draft AI law
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-28  Régulation et législation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Deploying_AI_into_Workplaces_What_Leaders_Need_to_Know
+#graphify/concept #graphify/EXTRACTED #community/VERIMORPH

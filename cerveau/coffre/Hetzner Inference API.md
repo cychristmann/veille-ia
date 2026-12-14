@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Environnement, énergie et applications physiques"
+community: "Veille Chine 2026-11-28 : Infrastructure et calcul"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Environnement_énergie_et_applications_physiques
+  - community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
 ---
 
 # Hetzner Inference API
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hetzner]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Environnement_énergie_et_applications_physiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-28__Infrastructure_et_calcul

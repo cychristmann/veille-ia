@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t7.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-12 : Autres articles"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Autres_articles
+  - community/NSA_National_Security_Agency
 ---
 
 # OpenAI’s revenue grew 3% from October to November
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-12  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t3.md"
 type: "concept"
-community: "豆包工作 (Doubao Work)"
+community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/豆包工作_Doubao_Work
+  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
 ---
 
 # 豆包工作台 (Doubao Workbench)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[豆包工作 (Doubao Work)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/豆包工作_Doubao_Work
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale

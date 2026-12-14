@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "concept"
-community: "复旦发展研究院"
+community: "Veille Outils & code 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/复旦发展研究院
+  - community/Veille_Outils__code_2026-12-10
 ---
 
 # Propriété intellectuelle et IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/复旦发展研究院
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10

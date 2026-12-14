@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Veille États-Unis 2026-11-19 : Financement et mouvements de marché
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
-- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[AI Computing Power]] - concept - veilles/veille-ia-cn-2026-12-12-t4.md
+- [[Ant]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[LingSante]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[StudioX AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t4.md
+- [[Veille États-Unis 2026-11-23]] - document - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Visa Crypto Labs]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Xalgorix]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[蚂蚁灵影 (Ant Lingying)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Cursor]]
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_DeepMind_2]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
-- 1 edge to [[_COMMUNITY_Neon]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
-- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 4 communities
-- [[Grok Build]] - degree 6, connects to 3 communities
-- [[NightFalcon]] - degree 3, connects to 1 community
-- [[Red Hat AI]] - degree 2, connects to 1 community
+- [[Ant]] - degree 6, connects to 2 communities
+- [[Xiaomi]] - degree 3, connects to 1 community
+- [[Xiaomi AI Glasses Pro]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - degree 3, connects to 1 community

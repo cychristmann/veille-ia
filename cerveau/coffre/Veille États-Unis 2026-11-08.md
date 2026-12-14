@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t4.md"
 type: "document"
-community: "CoreWeave"
+community: "Veille France 2026-12-04 : Recherche, santé et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Veille_France_2026-12-04__Recherche_santé_et_société
 ---
 
 # Veille États-Unis 2026-11-08
@@ -17,4 +17,4 @@ tags:
 - [[Palantir]] - `references` [EXTRACTED]
 - [[Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CoreWeave
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04__Recherche_santé_et_société

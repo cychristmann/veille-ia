@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+source_file: "feuilletons/f-0085.md"
 type: "concept"
 community: "Copilot"
 tags:
@@ -16,13 +16,14 @@ tags:
 - [[Cypress]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
-- [[GPT-6.3 Astra]] - `references` [EXTRACTED]
+- [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
 - [[GitHub Enterprise Server]] - `conceptually_related_to` [EXTRACTED]
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
 - [[MCP]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
+- [[Microsoft Foundry plugin]] - `conceptually_related_to` [EXTRACTED]
 - [[Model Context Protocol (MCP) Server]] - `references` [EXTRACTED]
 - [[Neon]] - `references` [EXTRACTED]
 - [[Raspberry Pi 5]] - `references` [INFERRED]
@@ -48,5 +49,6 @@ tags:
 - [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

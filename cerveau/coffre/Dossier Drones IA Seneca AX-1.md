@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "document"
-community: "Gemini"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Veille_France_2026-11-25
 ---
 
 # Dossier: Drones IA Seneca AX-1
@@ -17,4 +17,4 @@ tags:
 - [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - `cites` [EXTRACTED]
 - [[claimsjournal.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25

@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Veille Outils & code 2026-12-05
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Gateway]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Agent 365]] - concept - veilles/veille-ia-dev-2026-11-28-t3.md
-- [[FLUX 3.1 Image]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
-- [[Google DeepMind AI Safety Paper]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
-- [[Gradio]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Hugging Face ZeroGPU]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Qwen 4]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
-- [[Tinsel Alpha]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - document - veilles/veille-ia-dev-2026-11-28-t3.md
-- [[Veille Outils & code 2026-12-05]] - document - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[nexos.ai AI Adoption Platform]] - concept - veilles/veille-ia-dev-2026-11-28-t3.md
+- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Nano Banana]]
-- 1 edge to [[_COMMUNITY_MCP]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 1 edge to [[_COMMUNITY_Samsung]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05]] - degree 17, connects to 8 communities
-- [[AI Gateway]] - degree 5, connects to 3 communities
+- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities

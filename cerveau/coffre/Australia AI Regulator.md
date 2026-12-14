@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t1.md"
 type: "concept"
-community: "Apple"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_France_2026-12-11
 ---
 
 # Australia AI Regulator
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-10  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

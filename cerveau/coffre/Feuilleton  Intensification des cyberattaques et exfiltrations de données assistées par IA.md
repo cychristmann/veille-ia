@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Cyberattaques assistées par IA"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cyberattaques_assistées_par_IA
+  - community/IBM
 ---
 
 # Feuilleton : Intensification des cyberattaques et exfiltrations de données assistées par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cyberattaques assistées par IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cyberattaques_assistées_par_IA
+#graphify/document #graphify/EXTRACTED #community/IBM

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t5.md"
 type: "document"
-community: "Dossier: L'IA menace la cryptographie"
+community: "Agent Investigations"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/Agent_Investigations
 ---
 
 # Veille France 2026-11-21 : Société & culture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Impact sociétal de l'IA]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/document #graphify/INFERRED #community/Agent_Investigations

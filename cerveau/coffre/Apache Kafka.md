@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Beijing University of Posts and Telecommunications"
+community: "LEO Technologies"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Beijing_University_of_Posts_and_Telecommunications
+  - community/LEO_Technologies
 ---
 
 # Apache Kafka
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KubeMQ]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications
+#graphify/code #graphify/EXTRACTED #community/LEO_Technologies

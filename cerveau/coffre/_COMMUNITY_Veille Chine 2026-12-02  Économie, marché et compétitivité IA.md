@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille Chine 2026-12-02 : Économie, marché et compétitivité IA
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[2026人工智能与产业数字化创新论坛在博鳌举行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[META接近与Crux AI达成数十亿美元芯片租赁协议]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Nvidia servers hit US$3m in China’s grey market as US closes loopholes]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - document - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[人工智能赋能中小企业全国行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
+- [[Dossier  Prolifération des agents IA en entreprise]] - document - dossiers/2026-12-08-1.md
+- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
+- [[Journal du Net]] - concept - dossiers/2026-12-09-2.md
+- [[Okta]] - concept - dossiers/2026-12-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,22 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_Commission européenne]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Mistral_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Technologie, modèles et infrastructures_1]]
+
+## Top bridge nodes
+- [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 4 communities
+- [[Boursorama]] - degree 4, connects to 3 communities
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 2 communities
+- [[Okta]] - degree 3, connects to 1 community
+- [[Journal du Net]] - degree 2, connects to 1 community

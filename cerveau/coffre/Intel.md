@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-11-t1.md"
+source_file: "dossiers/2026-11-24-2.md"
 type: "concept"
-community: "CoreWeave"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Intel
 ---
 
 # Intel
@@ -20,4 +20,4 @@ tags:
 - [[Xe3P (Crescent Island)]] - `references` [EXTRACTED]
 - [[Xeon 6+ (Clearwater Forest)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/Intel

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "document"
-community: "Veille Outils & code 2026-12-01"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-01
+  - community/Hypothèse_de_Riemann
 ---
 
 # Feuilleton : L'IA bouleverse les mathématiques avec de nouvelles percées
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hypothèse de Riemann]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-01
+#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann

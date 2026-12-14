@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # SAP
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[AI Transformation]] - concept - feuilletons/f-0050.md
-- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
-- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[SAP]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_3]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
 
 ## Top bridge nodes
-- [[SAP]] - degree 11, connects to 5 communities
+- [[IA dans le recrutement]] - degree 2, connects to 1 community

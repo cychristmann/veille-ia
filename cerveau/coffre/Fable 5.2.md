@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
+source_file: "feuilletons/f-0085.md"
 type: "concept"
-community: "Neon"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Neon
+  - community/GPT-63_Astra
 ---
 
 # Fable 5.2
@@ -22,5 +22,6 @@ tags:
 - [[Opus 5.5]] - `conceptually_related_to` [EXTRACTED]
 - [[Rubin Observatory]] - `references` [EXTRACTED]
 - [[Télescope TESS]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Neon
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

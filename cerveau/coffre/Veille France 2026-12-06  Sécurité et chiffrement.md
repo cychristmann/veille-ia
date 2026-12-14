@@ -11,8 +11,8 @@ tags:
 # Veille France 2026-12-06 : Sécurité et chiffrement
 
 ## Connections
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Artex]] - `references` [EXTRACTED]
 - [[Bill Gates]] - `references` [EXTRACTED]
 - [[MI6]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]

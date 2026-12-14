@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t6.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
 ---
 
 # IA et créativité
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t4.md"
 type: "document"
-community: "Nemotron 3 Nano"
+community: "AI in Health and Medicine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/AI_in_Health_and_Medicine
 ---
 
 # Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA
@@ -14,4 +14,4 @@ tags:
 - [[HPE AI Governance Tools]] - `references` [EXTRACTED]
 - [[ScyllaDB]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/document #graphify/EXTRACTED #community/AI_in_Health_and_Medicine

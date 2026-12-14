@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t1.md"
 type: "code"
-community: "Replit Agent"
+community: "LocalAI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Replit_Agent
+  - community/LocalAI
 ---
 
 # Replit Agent
 
-#graphify/code #graphify/EXTRACTED #community/Replit_Agent
+#graphify/code #graphify/EXTRACTED #community/LocalAI

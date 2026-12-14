@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-15 : IA industrielle et technologique"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Veille Outils & code 2026-11-13 (T5)
@@ -17,4 +17,4 @@ tags:
 - [[LiquidCodec]] - `references` [EXTRACTED]
 - [[llm-gemini]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

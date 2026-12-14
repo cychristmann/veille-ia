@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t2.md"
 type: "document"
-community: "Amazon IVS"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon_IVS
+  - community/Gemini
 ---
 
 # Veille Outils & code 2026-12-11 : Agents autonomes et assistants
@@ -14,4 +14,4 @@ tags:
 - [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Amazon IVS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon_IVS
+#graphify/document #graphify/EXTRACTED #community/Gemini

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Medical AI Model]] - concept - feuilletons/f-0057.md
+- [[Crypto Briefing]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

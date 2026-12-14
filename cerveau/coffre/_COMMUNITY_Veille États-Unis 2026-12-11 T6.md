@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille États-Unis 2026-12-11 T6
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AdvanceGxP]] - concept - dossiers/2026-12-06-2.md
-- [[Elizabeth Warren]] - concept - veilles/veille-ia-fr-2026-12-10-t2.md
-- [[Gates Foundation]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[MHRA]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[Randstad]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[Sana Bouyahia]] - concept - dossiers/2026-12-06-2.md
-- [[Veille France 2026-12-10  Régulation, gouvernance et souveraineté]] - document - veilles/veille-ia-fr-2026-12-10-t2.md
-- [[Veille États-Unis 2026-12-11 T6]] - document - veilles/veille-ia-us-2026-12-11-t6.md
+- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-11_T6
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-11 T6]] - degree 8, connects to 4 communities
-- [[Elizabeth Warren]] - degree 3, connects to 1 community
-- [[Veille France 2026-12-10  Régulation, gouvernance et souveraineté]] - degree 2, connects to 1 community

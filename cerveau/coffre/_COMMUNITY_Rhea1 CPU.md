@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - document - feuilletons/f-0023.md
-- [[IA militaire]] - concept - feuilletons/f-0023.md
+- [[Axelera AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Europa AIPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

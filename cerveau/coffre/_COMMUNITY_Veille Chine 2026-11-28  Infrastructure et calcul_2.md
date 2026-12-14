@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-11-28  Infrastructure et calcul]] - document - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[NCCN]] - code - veilles/veille-ia-us-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

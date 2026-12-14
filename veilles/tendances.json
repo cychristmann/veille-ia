@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-13T14:26+01:00",
+  "genere_a": "2026-12-14T15:08+01:00",
   "periode": {
-    "du": "2026-12-07",
-    "au": "2026-12-13",
+    "du": "2026-12-08",
+    "au": "2026-12-14",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,127 +13,166 @@
     "sec",
     "us"
   ],
-  "synthese": "Cette semaine, l’actualité de l’intelligence artificielle a été marquée par une accélération de l’intégration des agents autonomes et des assistants de codage dans les environnements professionnels et de développement. Les questions de sécurité et de cybersécurité se sont intensifiées face à l’utilisation d’outils par des hackers et à la découverte de failles critiques, poussant les gouvernements à renforcer la régulation. Sur le plan économique, les marchés font face à une forte volatilité et à des pressions financières touchant les géants de la tech. Les fabricants de puces et les infrastructures de centres de données restent au cœur des tensions géopolitiques et stratégiques entre les États-Unis et la Chine. Enfin, de nouveaux modèles multimodaux et open source continuent d’être publiés à un rythme soutenu par les principaux acteurs du secteur.",
+  "synthese": "Cette semaine, l'IA a continué de s'imposer comme moteur économique et stratégique. OpenAI a ouvert une filiale en Chine, renforçant la compétition sur les chaînes d'approvisionnement. Les géants chinois lancent des modèles 3D et DeepSeek V4.1, tandis que les acteurs occidentaux dévoilent GPT‑6.3 Astra. Les débats réglementaires s'intensifient aux États‑Unis et en Europe, avec des propositions de cadres de sécurité. Les cyberattaques ciblant les modèles et agents d'IA, notamment via les exploits NemesIIS et Vite, sont en hausse, soulevant des préoccupations de sécurité. Enfin, les puces IA restent un enjeu crucial, avec des tensions commerciales et des problèmes de production en Chine.",
   "montants": [
     {
-      "nom": "Agents IA et automatisation",
-      "explication": "Les agents autonomes et assistants de codage s'imposent massivement dans les entreprises et la Silicon Valley, remplaçant progressivement les simples chatbots. Cette omniprésence soulève toutefois des défis inédits en matière de sécurité et de contrôle des systèmes.",
+      "nom": "OpenAI en Chine",
+      "explication": "OpenAI a créé sa première filiale en Chine continentale, axée sur le matériel et les chaînes d'approvisionnement, marquant une expansion majeure sur le marché chinois.",
       "regions": [
-        "fr",
-        "us",
-        "cn"
-      ]
-    },
-    {
-      "nom": "Sécurité et cyberattaques dopées à l'IA",
-      "explication": "Les incidents de cybersécurité se multiplient avec l'utilisation de l'intelligence artificielle par des groupes malveillants pour accélérer les intrusions et cibler les infrastructures critiques. Les autorités et les entreprises réagissent en renforçant leurs cadres de défense et de traque des failles.",
-      "regions": [
-        "fr",
+        "cn",
         "us"
       ]
     },
     {
-      "nom": "Puces et contrôle des chaînes d'approvisionnement",
-      "explication": "Les tensions géopolitiques autour des puces et des infrastructures IA s'accentuent, marquées par des auditions au Congrès américain, des restrictions et des initiatives chinoises pour renforcer leur écosystème national. Les fabricants cherchent également à garder le contrôle sur le matériel livré.",
+      "nom": "DeepSeek V4.1",
+      "explication": "Le lancement de DeepSeek V4.1 Flash‑1214, avec des capacités d'agent renforcées, montre l'accélération des modèles chinois de grande taille.",
       "regions": [
-        "us",
         "cn"
       ]
     },
     {
-      "nom": "Pression financière et boursière sur l'IA",
-      "explication": "Les marchés boursiers réagissent aux incertitudes économiques et aux coûts massifs des investissements dans l'intelligence artificielle. Les acteurs du secteur font face à des questionnements sur la rentabilité de leurs projets et la pérennité de leurs financements.",
+      "nom": "GPT‑6.3 Astra",
+      "explication": "OpenAI a présenté GPT‑6.3 Astra, intégrant audio‑vidéo natif et mode persistant, renforçant la compétition sur les LLM de nouvelle génération.",
       "regions": [
-        "fr",
+        "us",
+        "fr"
+      ]
+    },
+    {
+      "nom": "Attaques IA (Nemesis, Vite)",
+      "explication": "Les hackers exploitent des failles IA (Nemesis, Vite) pour voler des identifiants et cibler des serveurs gouvernementaux, augmentant les risques de cybersécurité.",
+      "regions": [
+        "us",
+        "fr"
+      ]
+    },
+    {
+      "nom": "Régulation IA",
+      "explication": "Les débats législatifs s'intensifient aux États‑Unis et en Europe, avec des propositions de cadres de sécurité et de contrôle des modèles open‑source.",
+      "regions": [
+        "us",
+        "fr"
+      ]
+    },
+    {
+      "nom": "Puces IA et chaîne d'approvisionnement",
+      "explication": "Tensions autour des puces IA : Nvidia renforce le contrôle de sa chaîne, Jensen Huang témoigne aux États‑Unis, et la Chine anticipe des limites de production jusqu'en 2028.",
+      "regions": [
+        "cn",
         "us"
       ]
     }
   ],
   "retombes": [
     {
-      "nom": "Modèles open source Hugging Face",
-      "explication": "Les mentions relatives à la plateforme Hugging Face ont connu une baisse notable dans les titres au cours de la période par rapport à la semaine précédente. L'attention s'est plutôt déplacée vers de nouveaux lancements de modèles propriétaires ou d'autres initiatives open source.",
+      "nom": "Meta",
+      "explication": "Les mentions de Meta sont en forte baisse, passant de 18 à 7, indiquant un recul de son influence médiatique dans le domaine IA.",
       "regions": [
+        "fr",
         "us"
+      ]
+    },
+    {
+      "nom": "Hugging Face",
+      "explication": "Hugging Face voit son nombre de mentions diminuer de 6 à 3, suggérant une moindre visibilité récente.",
+      "regions": [
+        "fr",
+        "us"
+      ]
+    },
+    {
+      "nom": "Union européenne",
+      "explication": "Les références à l'Union européenne passent de 5 à 3, reflétant un désengagement temporaire des débats réglementaires européens.",
+      "regions": [
+        "fr",
+        "us"
+      ]
+    },
+    {
+      "nom": "Mistral",
+      "explication": "Mistral chute fortement, passant de 9 à 1 mention, montrant une quasi‑absence d'actualité autour de ce laboratoire français.",
+      "regions": [
+        "fr"
       ]
     }
   ],
   "a_surveiller": [
-    "Les évolutions réglementaires et les nouvelles propositions de lois en Californie et en Europe pour encadrer les modèles puissants.",
-    "L'impact des restrictions américaines et des contrôles renforcés sur les puces et la chaîne d'approvisionnement en Chine.",
-    "La concrétisation des introductions en bourse et des levées de fonds massives envisagées par certains acteurs majeurs du secteur.",
-    "La montée en puissance des agents autonomes et les risques associés à leur sécurisation en entreprise."
+    "L'impact de la filiale OpenAI en Chine sur la concurrence des chaînes d'approvisionnement IA.",
+    "L'évolution des modèles DeepSeek V4.1 et leur adoption dans les applications industrielles.",
+    "Les retombées des attaques NemesIIS et Vite sur la sécurité des agents IA et les réponses des fournisseurs.",
+    "Les prochains textes législatifs américains et européens concernant la régulation des modèles open‑source.",
+    "L'évolution des tensions commerciales autour des puces IA, notamment les témoignages de Nvidia aux États‑Unis."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 96,
-      "mentions_precedentes": 109
+      "mentions": 95,
+      "mentions_precedentes": 99
     },
     {
       "nom": "OpenAI",
-      "mentions": 79,
-      "mentions_precedentes": 75
+      "mentions": 90,
+      "mentions_precedentes": 76
     },
     {
       "nom": "Google",
-      "mentions": 60,
-      "mentions_precedentes": 53
+      "mentions": 62,
+      "mentions_precedentes": 54
     },
     {
       "nom": "Microsoft",
-      "mentions": 56,
-      "mentions_precedentes": 32
+      "mentions": 54,
+      "mentions_precedentes": 37
     },
     {
       "nom": "Amazon",
       "mentions": 45,
-      "mentions_precedentes": 45
+      "mentions_precedentes": 47
     },
     {
       "nom": "Nvidia",
-      "mentions": 42,
-      "mentions_precedentes": 65
+      "mentions": 43,
+      "mentions_precedentes": 58
     },
     {
       "nom": "Meta",
       "mentions": 18,
-      "mentions_precedentes": 10
+      "mentions_precedentes": 7
     },
     {
-      "nom": "xAI",
-      "mentions": 11,
+      "nom": "DeepSeek",
+      "mentions": 15,
       "mentions_precedentes": 7
     },
     {
       "nom": "Apple",
-      "mentions": 10,
-      "mentions_precedentes": 6
+      "mentions": 12,
+      "mentions_precedentes": 7
+    },
+    {
+      "nom": "xAI",
+      "mentions": 11,
+      "mentions_precedentes": 8
     },
     {
       "nom": "Alibaba",
-      "mentions": 10,
+      "mentions": 9,
       "mentions_precedentes": 16
     },
     {
-      "nom": "DeepSeek",
-      "mentions": 8,
-      "mentions_precedentes": 9
-    },
-    {
       "nom": "ByteDance",
-      "mentions": 6,
-      "mentions_precedentes": 5
-    },
-    {
-      "nom": "Union européenne",
-      "mentions": 4,
-      "mentions_precedentes": 5
+      "mentions": 8,
+      "mentions_precedentes": 4
     },
     {
       "nom": "Hugging Face",
       "mentions": 3,
       "mentions_precedentes": 6
+    },
+    {
+      "nom": "Union européenne",
+      "mentions": 3,
+      "mentions_precedentes": 5
     },
     {
       "nom": "Mistral",

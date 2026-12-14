@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Projet de loi américain KYC pour modèles IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
 ---
 
 # Veille Outils & code 2026-12-10 (T4)
@@ -15,4 +15,4 @@ tags:
 - [[Neural Hive]] - `references` [EXTRACTED]
 - [[Ollama]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA

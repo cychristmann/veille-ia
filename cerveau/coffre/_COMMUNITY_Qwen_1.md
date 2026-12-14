@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Qwen
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[AI Agent Human Approval Threshold]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
+- [[Canva GPU Rental Strategy]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
+- [[Gemini 4 Live]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
+- [[Gemini Live API]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[Meta-Crux AI TPU Deal]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
+- [[OpenAI-SpaceX Cursor Agreement]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
+- [[Step 5]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
+- [[Tau Voice v2]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
+- [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - document - veilles/veille-ia-dev-2026-12-03-t5.md
+- [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - document - veilles/veille-ia-us-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +25,13 @@ members: 11
 TABLE source_file, type FROM #community/Qwen
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+
+## Top bridge nodes
+- [[Gemini 4 Live]] - degree 6, connects to 2 communities
+- [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - degree 4, connects to 2 communities

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-26-t2.md"
+source_file: "veilles/veille-ia-fr-2026-11-26-t3.md"
 type: "document"
 community: "Veille France 2026-11-26"
 tags:
@@ -12,8 +12,8 @@ tags:
 
 ## Connections
 - [[ANSM]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Artex]] - `references` [EXTRACTED]
 - [[Centres antipoison]] - `references` [EXTRACTED]
 - [[Danone]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-20-t5.md"
+source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "concept"
 community: "Samsung"
 tags:

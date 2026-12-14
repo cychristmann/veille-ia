@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "concept"
-community: "AI in Health and Medicine"
+community: "datasette-cluster-map"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Medicine
+  - community/datasette-cluster-map
 ---
 
 # gBench
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine
+#graphify/concept #graphify/EXTRACTED #community/datasette-cluster-map

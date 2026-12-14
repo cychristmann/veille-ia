@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-3.md"
 type: "concept"
-community: "Projet de loi américain KYC pour modèles IA"
+community: "Veille Chine 2026-12-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
+  - community/Veille_Chine_2026-12-12
 ---
 
 # Projet de loi américain KYC pour modèles IA
@@ -16,4 +16,4 @@ tags:
 - [[Ryan Lee]] - `references` [EXTRACTED]
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-12

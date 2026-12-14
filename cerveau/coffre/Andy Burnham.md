@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t1.md"
 type: "concept"
-community: "YouTube"
+community: "Veille États-Unis 2026-12-13 : Société, Éducation et Culture"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Veille_États-Unis_2026-12-13__Société_Éducation_et_Culture
 ---
 
 # Andy Burnham
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Régulation, Entreprises et Adoption]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Société_Éducation_et_Culture

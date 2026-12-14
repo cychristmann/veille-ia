@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t6.md
+- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[Alpheva AI]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[Extended Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[LLM Training]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - document - veilles/veille-ia-us-2026-12-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-10]] - degree 8, connects to 4 communities
-- [[Orange]] - degree 4, connects to 1 community
-- [[Nokia]] - degree 4, connects to 1 community
-- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
-- [[Neysa Networks]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - degree 4, connects to 1 community
+- [[Extended Riemann Hypothesis]] - degree 2, connects to 1 community

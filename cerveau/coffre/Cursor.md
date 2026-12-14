@@ -11,6 +11,7 @@ tags:
 # Cursor
 
 ## Connections
+- [[AI Hulud]] - `references` [EXTRACTED]
 - [[FileMaker]] - `references` [EXTRACTED]
 - [[Fireworks]] - `references` [EXTRACTED]
 - [[Fireworks AI]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t6.md"
 type: "concept"
-community: "Veille Chine 2026-11-15 : IA industrielle et technologique"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Expo Cloud Simulators for AI Coding Agents
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__IA_industrielle_et_technologique
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

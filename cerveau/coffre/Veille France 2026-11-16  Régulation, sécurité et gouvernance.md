@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t1.md"
 type: "document"
-community: "Context Studio"
+community: "MIT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Context_Studio
+  - community/MIT
 ---
 
 # Veille France 2026-11-16 : Régulation, sécurité et gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[Arnaques à l’IA]] - `references` [EXTRACTED]
 - [[Cybersécurité et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Context_Studio
+#graphify/document #graphify/EXTRACTED #community/MIT

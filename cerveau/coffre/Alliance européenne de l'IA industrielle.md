@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "AWS"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Alliance européenne de l'IA industrielle
@@ -19,4 +19,4 @@ tags:
 - [[Siemens]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-02  Initiatives industrielles et européennes autour de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

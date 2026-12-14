@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Veille France 2026-11-12
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
+- [[DeepSeek V4.1-Flash-1214]] - concept - feuilletons/f-0084.md
+- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
+- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Neo4j]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09  Éducation et société]]
+- 1 edge to [[_COMMUNITY_IT之家]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities
+- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 2 communities
+- [[InfoQ.cn]] - degree 3, connects to 1 community
+- [[DeepSeek V4.1-Flash-1214]] - degree 2, connects to 1 community

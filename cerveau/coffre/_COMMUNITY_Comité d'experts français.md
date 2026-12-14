@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Comité d'experts français
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Amine Benyamina]] - concept - dossiers/2026-11-24-3.md
-- [[Comité d'experts français]] - concept - dossiers/2026-11-24-3.md
-- [[Raphaël Gaillard]] - concept - dossiers/2026-11-24-3.md
-- [[Shiptify]] - concept - veilles/veille-ia-fr-2026-11-24-t4.md
-- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - document - veilles/veille-ia-fr-2026-11-24-t4.md
-- [[eBay]] - concept - dossiers/2026-11-24-3.md
+- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
+- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[MCP Server]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - degree 4, connects to 2 communities
-- [[Comité d'experts français]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 5 communities
+- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
+- [[Codex Persistent Mode]] - degree 2, connects to 1 community

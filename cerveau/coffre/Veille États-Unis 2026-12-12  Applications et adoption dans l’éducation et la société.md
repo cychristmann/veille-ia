@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+  - community/ChatGPT
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
@@ -18,4 +18,4 @@ tags:
 - [[USA Today]] - `cites` [EXTRACTED]
 - [[Westborough Public Schools]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

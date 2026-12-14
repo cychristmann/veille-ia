@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Central South University
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[AI Fraud and Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[AI Market Dynamics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[AI Regulation and Ethics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[Veille Chine 2026-11-16]] - document - veilles/veille-ia-cn-2026-11-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Central_South_University
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
-- [[Uber]] - degree 2, connects to 1 community

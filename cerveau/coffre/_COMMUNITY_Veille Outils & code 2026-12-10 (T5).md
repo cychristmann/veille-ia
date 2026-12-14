@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Bizmatics Launches PrognoAI Suite]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Build generative AI apps with guardrails users can trust]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Embed security into AI applications from the first commit]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Veille Outils & code 2026-12-10 (T5)]] - document - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Where Rules, TFIDF, and Small Models Still Beat LLMs]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
+- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,11 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-10_T5
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 3 communities

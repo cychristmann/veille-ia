@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-26 : Autres articles"
+community: "AWS AI productivity tools"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Autres_articles
+  - community/AWS_AI_productivity_tools
 ---
 
 # ARTEX AI Hacking Tool
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16  Sécurité, éthique et marché financier]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/AWS_AI_productivity_tools

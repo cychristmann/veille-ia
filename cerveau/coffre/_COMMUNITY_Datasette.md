@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Datasette
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anthropic Risk Report (August)]] - document - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Flung 8B]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Grafana 27B o11y model]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Model 7]] - concept - veilles/veille-ia-us-2026-12-11-t4.md
-- [[NVIDIA AI Systems Ownership Strategy]] - concept - veilles/veille-ia-dev-2026-12-11-t8.md
-- [[OpenFace]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Polars AsyncAwait Scheduling]] - concept - veilles/veille-ia-dev-2026-12-11-t8.md
-- [[Runlayer]] - concept - veilles/veille-ia-us-2026-12-11-t4.md
-- [[Veille Outils & code 2026-12-11]] - document - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Veille États-Unis 2026-12-11  Sécurité, risques et usages malveillants]] - document - veilles/veille-ia-us-2026-12-11-t4.md
+- [[Jacek Rozenek]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Notetaker]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
+- [[Notion]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
+- [[Notion AI]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
+- [[ORONI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - document - veilles/veille-ia-fr-2026-11-10-t4.md
+- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - document - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Veille France 2026-12-09]] - document - veilles/veille-ia-fr-2026-12-09-t4.md
+- [[Yann Le Cun]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Storm-3358]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Cursor]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-11]] - degree 9, connects to 3 communities
-- [[NVIDIA AI Systems Ownership Strategy]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-09]] - degree 9, connects to 8 communities
+- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - degree 5, connects to 1 community
+- [[Notion]] - degree 5, connects to 1 community
+- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - degree 2, connects to 1 community

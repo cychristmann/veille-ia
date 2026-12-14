@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-25 : Culture, Loisirs et Sport
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Retail IA Agents]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[Risks of IA Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[SpaceX Satellite IA Project]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[Veille France 2026-11-26  Autres articles]] - document - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
 
 ## Live Query (requires Dataview plugin)
 

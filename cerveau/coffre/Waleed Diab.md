@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t4.md"
 type: "concept"
-community: "YouTube"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Gemini
 ---
 
 # Waleed Diab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Gemini

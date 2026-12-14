@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # HM Treasury
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
+- [[Data Centers]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
+- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
+- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
+- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Dossier  Effondrement du boom IA et crise des data-centers]]
+- 1 edge to [[_COMMUNITY_Samsung]]
+- 1 edge to [[_COMMUNITY_Cyberattaques assistées par IA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - degree 2, connects to 1 community
+- [[Data Centers]] - degree 6, connects to 2 communities
+- [[Boom de l'intelligence artificielle]] - degree 3, connects to 1 community

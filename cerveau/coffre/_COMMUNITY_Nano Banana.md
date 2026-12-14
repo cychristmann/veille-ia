@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Nano Banana
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Adobe Creative Cloud]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Adobe Firefly]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Figma Weave]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini API]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini Notebook]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Nano Banana]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[F5]] - concept - feuilletons/f-0074.md
+- [[Feuilleton F5 rachète Zenity]] - document - feuilletons/f-0074.md
+- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Veille Sécurité IA 2026-12-11 T1]] - document - veilles/veille-ia-sec-2026-12-11-t1.md
+- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t1.md
+- [[Zenity]] - concept - veilles/veille-ia-sec-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,17 +28,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_DeepMind_2]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T4)]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
+- 1 edge to [[_COMMUNITY_Cloudflare]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_MCP]]
 
 ## Top bridge nodes
-- [[Nano Banana]] - degree 7, connects to 3 communities
-- [[Adobe Creative Cloud]] - degree 5, connects to 3 communities
-- [[Gemini Notebook]] - degree 3, connects to 2 communities
-- [[Gemini API]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 9 communities
+- [[F5]] - degree 4, connects to 1 community
+- [[Microsoft 365 Copilot]] - degree 3, connects to 1 community

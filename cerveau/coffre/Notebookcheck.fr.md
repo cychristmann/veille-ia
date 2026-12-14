@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "Hugging Face Transformers"
+community: "Feuilleton: Nouvelles régulations européennes sur les deepfakes"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/Feuilleton_Nouvelles_régulations_européennes_sur_les_deepfakes
 ---
 
 # Notebookcheck.fr
 
-#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Nouvelles_régulations_européennes_sur_les_deepfakes

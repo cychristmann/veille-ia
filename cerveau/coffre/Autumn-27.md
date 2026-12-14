@@ -1,16 +1,16 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "Artex"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Artex
+  - community/AI_Act
 ---
 
 # Autumn-27
 
 ## Connections
-- [[Artex]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Artex
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

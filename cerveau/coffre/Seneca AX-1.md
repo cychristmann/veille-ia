@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0083.md"
 type: "concept"
-community: "Gemini"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Veille_France_2026-11-25
 ---
 
 # Seneca AX-1
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - `references` [EXTRACTED]
 - [[Seneca]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

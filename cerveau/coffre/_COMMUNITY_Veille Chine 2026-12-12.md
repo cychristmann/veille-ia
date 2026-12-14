@@ -1,19 +1,15 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Veille Chine 2026-12-12
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
 - [[Goke Microelectronics (国科微)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
 - [[ModelScope (魔搭社区)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[Tsinghua University]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of California, Berkeley]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of Hong Kong]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
 - [[Veille Chine 2026-12-12]] - document - veilles/veille-ia-cn-2026-12-12-t5.md
 - [[Yuanguang Software]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
 - [[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
@@ -31,12 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
+- 1 edge to [[_COMMUNITY_Shield AI]]
 - 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-12]] - degree 13, connects to 3 communities
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - degree 6, connects to 2 communities
+- [[Veille Chine 2026-12-12]] - degree 13, connects to 4 communities

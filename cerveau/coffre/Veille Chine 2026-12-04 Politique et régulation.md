@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "document"
-community: "Allspring Global Investments"
+community: "Arkestro AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Allspring_Global_Investments
+  - community/Arkestro_AI
 ---
 
 # Veille Chine 2026-12-04: Politique et régulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[People's Bank of China (PBOC)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Allspring_Global_Investments
+#graphify/document #graphify/EXTRACTED #community/Arkestro_AI

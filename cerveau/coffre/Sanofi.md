@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t2.md"
 type: "concept"
-community: "Microduck Obstacle Avoidance"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Ascend
 ---
 
 # Sanofi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-19  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/concept #graphify/EXTRACTED #community/Ascend

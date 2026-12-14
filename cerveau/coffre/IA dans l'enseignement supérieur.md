@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-10"
+community: "AI Ethics, Security and Regulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-10
+  - community/AI_Ethics_Security_and_Regulation
 ---
 
 # IA dans l'enseignement supérieur
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13  Éducation et formation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10
+#graphify/concept #graphify/EXTRACTED #community/AI_Ethics_Security_and_Regulation

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA"
+community: "Veille Chine 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+  - community/Veille_Chine_2026-11-17
 ---
 
 # Kling Image 4.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Kling AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17

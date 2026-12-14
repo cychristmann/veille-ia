@@ -1,0 +1,331 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-14T15:04:00.817936+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Cette veille montre une montée des attaques ciblant directement les modèles et agents d'IA, comme le bug Vite exploité pour voler des clés Claude Code et Codex, ainsi que les intrusions NemesIIS sur des serveurs gouvernementaux. Parallèlement, les acteurs institutionnels réagissent : le débat sur la « peur » de l'IA en sécurité, la création d'un secteur dédié aux risques IA, et les ordres présidentiels de révision de la cybersécurité face aux menaces alimentées par l'IA. Des solutions émergent, notamment le lancement d'Agent Identity Authority et l'idée d'utiliser des jeux vidéo pour ralentir les agents IA malveillants. Enfin, plusieurs voix critiquent la tendance à blâmer l'IA elle‑même plutôt qu'à renforcer les pratiques de sécurité.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Cette veille montre une montée des attaques ciblant directement les modèles et agents d'IA, comme le bug Vite exploité pour voler des clés Claude Code et Codex, ainsi que les intrusions NemesIIS sur des serveurs gouvernementaux. Parallèlement, les acteurs institutionnels réagissent : le débat sur la « peur » de l'IA en sécurité, la création d'un secteur dédié aux risques IA, et les ordres présidentiels de révision de la cybersécurité face aux menaces alimentées par l'IA. Des solutions émergent, notamment le lancement d'Agent Identity Authority et l'idée d'utiliser des jeux vidéo pour ralentir les agents IA malveillants. Enfin, plusieurs voix critiquent la tendance à blâmer l'IA elle‑même plutôt qu'à renforcer les pratiques de sécurité."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      2,
+      9,
+      "2026-12-14"
+    ],
+    "BleepingComputer": [
+      15,
+      2,
+      8,
+      "2026-12-14"
+    ],
+    "SecurityWeek": [
+      10,
+      2,
+      7,
+      "2026-12-14"
+    ],
+    "Dark Reading": [
+      50,
+      0,
+      0,
+      "2026-12-11"
+    ],
+    "The Register (sécurité)": [
+      50,
+      1,
+      5,
+      "2026-12-14"
+    ],
+    "Help Net Security": [
+      10,
+      4,
+      10,
+      "2026-12-14"
+    ],
+    "CSO Online": [
+      20,
+      3,
+      5,
+      "2026-12-14"
+    ],
+    "Schneier on Security": [
+      10,
+      1,
+      1,
+      "2026-12-14"
+    ],
+    "Embrace The Red": [
+      231,
+      0,
+      0,
+      "2026-10-13"
+    ],
+    "ZATAZ": [
+      10,
+      3,
+      6,
+      "2026-12-14"
+    ],
+    "UnderNews": [
+      20,
+      1,
+      1,
+      "2026-12-14"
+    ],
+    "Google Actualités": [
+      100,
+      27,
+      27,
+      "2026-12-14"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Exploits de failles affectant les modèles IA",
+      "resume": "Des vulnérabilités comme le bug Vite permettent aux hackers de dérober des identifiants de modèles d'IA (Claude Code, Codex). Ces incidents montrent que les failles logicielles peuvent être exploitées pour compromettre directement des actifs d'IA.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Exploitation d'une faille Vite ciblant des modèles IA spécifiques",
+          "couverture": 1,
+          "titre": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+          "date": "2026-12-14T11:56:10+00:00",
+          "resume": "Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity. The activity, uncovered by threat intelligence firm Lupovis, invo",
+          "titre_fr": "Des hackers exploitent une faille Vite pour dérober les identifiants Claude Code, Codex et Antigravity"
+        },
+        {
+          "note": 7,
+          "motif": "Exploitation d'une vulnérabilité Vite, impact sur modèles IA majeurs",
+          "couverture": 1,
+          "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+          "date": "2026-12-14T13:27:25+05:30",
+          "resume": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been",
+          "titre_fr": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex"
+        }
+      ]
+    },
+    {
+      "nom": "Attaques AI‑driven sur infrastructures gouvernementales",
+      "resume": "Les serveurs américains ont été compromis via la faille NemesIIS, illustrant l’usage de techniques d’intrusion alimentées par l’IA contre des cibles critiques. Ces attaques soulignent la vulnérabilité des systèmes publics face aux vecteurs AI‑driven.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Nouvelle escalade d'attaques AI‑driven sur serveurs gouvernementaux",
+          "couverture": 1,
+          "titre": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+          "date": "2026-12-14T12:18:45+00:00",
+          "resume": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infras",
+          "titre_fr": "Les attaques NemesIIS s’intensifient, passant au ransomware et aux intrusions pilotées par IA sur les serveurs du gouvernement américain"
+        },
+        {
+          "note": 8,
+          "motif": "Confirmation d'attaque NemesIIS sur serveurs US, fait concret",
+          "couverture": 1,
+          "titre": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+          "date": "2026-12-14T11:03:06+00:00",
+          "resume": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+          "titre_fr": "Des serveurs du gouvernement américain piratés via la faille NemesIIS dans des attaques pilotées par IA"
+        }
+      ]
+    },
+    {
+      "nom": "Régulation, perception et gouvernance de la sécurité IA",
+      "resume": "Le débat s’intensifie autour du « scaremongering » des CIO, de la naissance d’un secteur de risque IA, des ordres présidentiels de révision cyber et de la remise en cause du blâme de l’IA comme coupable. Ces articles reflètent la prise de conscience politique et stratégique de la sécurité IA.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Analyse d'opinion sur la peur des CIO, peu de faits concrets",
+          "couverture": 1,
+          "titre": "Enterprise hits and misses - are CIOs fed up with AI security scaremongering? Let's check the data - and get some advisory. Plus: a year end agentic challenge - where is the control, and the ROI?",
+          "source": "Diginomica",
+          "lien": "https://diginomica.com/enterprise-hits-and-misses-are-cios-fed-ai-security-scaremongering-lets-check-data-and-get-some",
+          "date": "2026-12-14T13:44:33+00:00",
+          "resume": "This week - the naughty list is ready, but should it include AI security fearmongering? We look at the data - and the calls to action. AI regulation is in the air, but will it stick? We've got one ...",
+          "titre_fr": "Succès et échecs en entreprise – les DSI en ont-ils assez des alarmismes sur la sécurité de l'IA ? Analyse des données et conseils. En plus : défi d’agents de fin d’année – où en est le contrôle et le ROI ?"
+        },
+        {
+          "note": 5,
+          "motif": "Émergence d'un marché, mais manque de faits concrets d'attaque",
+          "couverture": 1,
+          "titre": "There’s a multibillion-dollar industry emerging around AI risk. What do we call it?",
+          "source": "Technical.ly",
+          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmk3RTRTTFBHMkJEZGttZU5aSnZVTnUyZThTS0s4ZkprYTkxaVpaRUtlUkY0Mkl2NEU1RTVVMTZpSGVZQWVodjJ4ZGlVMnB0TUYxWFdfdDA2RTJuWTVpejBCN2xFUy1sRnpWVlFFN2cwYUtwOUw5VWE5VUQwTXQxeE9BM1JTSzQ?oc=5",
+          "date": "2026-12-14T11:32:47+00:00",
+          "resume": "",
+          "titre_fr": "Une industrie de plusieurs milliards de dollars se développe autour du risque IA : comment l’appeler ?"
+        },
+        {
+          "note": 5,
+          "motif": "Opinion sur la responsabilité de l'IA, aucune nouvelle technique",
+          "couverture": 2,
+          "titre": "Why blaming AI as ‘rogue’ is the wrong fix for AI security failures",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html",
+          "date": "2026-12-14T09:00:00+00:00",
+          "resume": "The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like “going rogue” brings a certain vividness to the description. But “ rogue AI ” is the wrong",
+          "titre_fr": "Blâmer l’IA comme « rebelle » n’est pas la bonne solution aux défaillances de sécurité de l’IA"
+        },
+        {
+          "note": 4,
+          "motif": "Tribune politique, pas d'événement technique direct",
+          "couverture": 1,
+          "titre": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+          "date": "2026-12-14T09:26:25+00:00",
+          "resume": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
+          "titre_fr": "Trump ordonne une revue de la cybersécurité fédérale alors que les attaques alimentées par l'IA touchent les États"
+        }
+      ]
+    },
+    {
+      "nom": "Produits et stratégies de sécurisation des agents IA",
+      "resume": "Saviynt propose une nouvelle Autorité d’Identité d’Agent pour protéger les agents IA, tandis que des chercheurs explorent l’usage de jeux vidéo pour ralentir les attaques menées par des agents IA. Ces initiatives visent à renforcer la défense contre les menaces spécifiques aux agents intelligents.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Lancement d'un produit de sécurité IA, promotionnel plutôt que incident",
+          "couverture": 1,
+          "titre": "Saviynt launches Agent Identity Authority to strengthen AI agent security",
+          "source": "varindia",
+          "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNTk3TV82bU9rMFpWWVBKbEJSTTVsaXpGelJnY19IVTlCQUVDWmJoM05wSWk5cmp5ejJycUJPQjlJSDFlZklpc0c0RUJ2Y25VX0xRd2dWR2cxREJOeENjSmg4V0hScUpabGwxTlJFQzM2LUFTR2xISUYwcmVJWG43Zm1wbGMxdVZJRlJsZ0swTHZETHhNYUc3b0hFb0hMWndlek1ISFln?oc=5",
+          "date": "2026-12-14T11:25:43+00:00",
+          "resume": "",
+          "titre_fr": "Saviynt lance Agent Identity Authority pour renforcer la sécurité des agents IA"
+        },
+        {
+          "note": 3,
+          "motif": "Concept ludique, peu d'impact réel sur la sécurité IA",
+          "couverture": 1,
+          "titre": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+          "source": "ZATAZ",
+          "lien": "https://www.zataz.com/agent-ia-jeu-video/",
+          "date": "2026-12-14T11:14:17+00:00",
+          "resume": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM .",
+          "titre_fr": "Des jeux vidéo pour ralentir les cyberattaques menées par des agents IA"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "date": "2026-12-14T18:46:08+05:30",
+      "resume": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+      "source": "Schneier on Security",
+      "lien": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+      "date": "2026-12-14T12:04:40+00:00",
+      "resume": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 191",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+      "date": "2026-12-14T09:27:11+00:00",
+      "resume": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur ZATAZ.COM .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Cybersécurité mobile : Zimperium identifie 12 techniques d’attaque à surveiller à l’approche de 2027",
+      "source": "UnderNews",
+      "lien": "https://www.undernews.fr/telephonie-phreaking-voip/cybersecurite-mobile-zimperium-identifie-12-techniques-dattaque-a-surveiller-a-lapproche-de-2027.html",
+      "date": "2026-12-14T08:32:39+00:00",
+      "resume": "Dans un nouveau rapport Zimperium décrypte la manière dont les attaques sur mobile menacent les identités professionnelles, les paiements des clients et les données sensibles des entreprises. Les points clés : L’IA accélère les attaques sur mobile. Les cybercriminels s’appuient sur l’IA pour concevo",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+      "date": "2026-12-14T08:10:25+00:00",
+      "resume": "LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage increasingly complex AI",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Nouvelle escalade d'attaques AI‑driven sur serveurs gouvernementaux",
+      "couverture": 1,
+      "titre": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+      "date": "2026-12-14T12:18:45+00:00",
+      "resume": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infras",
+      "titre_fr": "Les attaques NemesIIS s’intensifient, passant au ransomware et aux intrusions pilotées par IA sur les serveurs du gouvernement américain"
+    },
+    {
+      "note": 8,
+      "motif": "Confirmation d'attaque NemesIIS sur serveurs US, fait concret",
+      "couverture": 1,
+      "titre": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "date": "2026-12-14T11:03:06+00:00",
+      "resume": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+      "titre_fr": "Des serveurs du gouvernement américain piratés via la faille NemesIIS dans des attaques pilotées par IA"
+    },
+    {
+      "note": 7,
+      "motif": "Exploitation d'une faille Vite ciblant des modèles IA spécifiques",
+      "couverture": 1,
+      "titre": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+      "date": "2026-12-14T11:56:10+00:00",
+      "resume": "Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity. The activity, uncovered by threat intelligence firm Lupovis, invo",
+      "titre_fr": "Des hackers exploitent une faille Vite pour dérober les identifiants Claude Code, Codex et Antigravity"
+    },
+    {
+      "note": 7,
+      "motif": "Exploitation d'une vulnérabilité Vite, impact sur modèles IA majeurs",
+      "couverture": 1,
+      "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "date": "2026-12-14T13:27:25+05:30",
+      "resume": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been",
+      "titre_fr": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 2,
+  "videos": null,
+  "podcasts": null
+}

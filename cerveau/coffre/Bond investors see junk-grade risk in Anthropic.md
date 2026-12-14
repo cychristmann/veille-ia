@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Projet de loi américain KYC pour modèles IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
 ---
 
 # Bond investors see junk-grade risk in Anthropic
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA

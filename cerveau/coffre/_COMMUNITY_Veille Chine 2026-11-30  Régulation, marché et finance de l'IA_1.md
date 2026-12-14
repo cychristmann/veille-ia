@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[SpaceX AI Unit]] - concept - feuilletons/f-0068.md
-- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Coca-Cola Europacific Partners]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Employment Hero]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Fabrex]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[NEO AI]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Rex (AI Agent)]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[VMFS USA]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
+- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - document - veilles/veille-ia-us-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community
-- [[SpaceX AI Unit]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - degree 5, connects to 1 community

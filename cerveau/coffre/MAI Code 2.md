@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-19 : Infrastructure et Technologie IA"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-19__Infrastructure_et_Technologie_IA
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # MAI Code 2
@@ -14,4 +14,4 @@ tags:
 - [[Copilot]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-18]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Infrastructure_et_Technologie_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

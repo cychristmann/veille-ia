@@ -11,7 +11,7 @@ tags:
 # Veille France 2026-12-07
 
 ## Connections
-- [[Artex]] - `references` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[CIANum]] - `references` [EXTRACTED]
 - [[Figma]] - `references` [EXTRACTED]
 - [[Micron]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t7.md"
 type: "document"
-community: "Tencent"
+community: "Veille Chine 2026-11-23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Veille_Chine_2026-11-23
 ---
 
 # Veille États-Unis 2026-12-10 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - `references` [EXTRACTED]
 - [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23

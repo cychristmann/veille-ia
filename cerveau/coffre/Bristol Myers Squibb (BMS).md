@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t4.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Bristol Myers Squibb (BMS)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Bristol_Myers_Squibb_BMS
 ---
 
 # Bristol Myers Squibb (BMS)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Medra]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS

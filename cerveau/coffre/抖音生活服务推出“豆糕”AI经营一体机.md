@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-09"
+community: "Veille Chine 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-09
+  - community/Veille_Chine_2026-11-17
 ---
 
 # 抖音生活服务推出“豆糕”AI经营一体机
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17

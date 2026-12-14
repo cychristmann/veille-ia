@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t3.md"
 type: "concept"
-community: "Trust3 AI"
+community: "Axelera AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Axelera_AI
 ---
 
 # AI Literacy Framework (2026 Edition)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ministry of Education (China)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trust3_AI
+#graphify/concept #graphify/EXTRACTED #community/Axelera_AI

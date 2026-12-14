@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-12-t1.md"
 type: "concept"
-community: "MCP"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MCP
+  - community/DeepSeek
 ---
 
 # React 19
 
 ## Connections
-- [[Harness]] - `references` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MCP
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

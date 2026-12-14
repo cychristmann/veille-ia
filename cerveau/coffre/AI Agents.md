@@ -1,23 +1,28 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "AI Agents"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Veille_France_2026-12-05
 ---
 
 # AI Agents
 
 ## Connections
+- [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[Agent Substrate]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [EXTRACTED]
-- [[Artex]] - `conceptually_related_to` [EXTRACTED]
+- [[Breakout]] - `references` [EXTRACTED]
+- [[Cyber-attacks]] - `references` [EXTRACTED]
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
+- [[Frogger]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Pong]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
+- [[Tetris]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22 (t5)]] - `cites` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-12]] - `references` [EXTRACTED]
@@ -28,4 +33,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Agents
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-05

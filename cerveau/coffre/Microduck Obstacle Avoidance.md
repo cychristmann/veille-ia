@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Impact sociétal de l'IA"
+community: "IA militaire"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Impact_sociétal_de_lIA
+  - community/IA_militaire
 ---
 
 # Microduck Obstacle Avoidance
@@ -14,4 +14,4 @@ tags:
 - [[Isaac Lab]] - `references` [EXTRACTED]
 - [[Newton]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/IA_militaire

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "Veille France 2026-11-15"
+community: "ChatGPT Wallet"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15
+  - community/ChatGPT_Wallet
 ---
 
 # Mastercard
@@ -16,4 +16,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-15
+#graphify/code #graphify/EXTRACTED #community/ChatGPT_Wallet

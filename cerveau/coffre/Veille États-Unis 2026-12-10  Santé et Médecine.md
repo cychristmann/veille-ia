@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t4.md"
 type: "document"
-community: "Google"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google
+  - community/ChatGPT
 ---
 
 # Veille États-Unis 2026-12-10 : Santé et Médecine
@@ -15,4 +15,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[FDA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

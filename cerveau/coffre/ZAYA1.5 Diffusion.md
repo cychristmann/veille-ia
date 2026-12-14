@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "concept"
-community: "RTX Spark"
+community: "Veille Outils & code 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/RTX_Spark
+  - community/Veille_Outils__code_2026-11-27
 ---
 
 # ZAYA1.5 Diffusion
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
 - [[vLLM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/RTX_Spark
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27

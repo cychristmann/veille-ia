@@ -1,18 +1,17 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-01-t1.md"
+source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "ICAID"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Jensen_Huang
 ---
 
 # Greg Brockman
 
 ## Connections
-- [[Feuilleton Turbulences financières et perspectives d’IPO pour OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

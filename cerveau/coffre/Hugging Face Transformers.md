@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Hugging Face Transformers"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Hugging Face Transformers
 
-#graphify/code #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/code #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

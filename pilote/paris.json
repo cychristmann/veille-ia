@@ -1872,7 +1872,7 @@
    "id": "2026-12-11-1",
    "date": "2026-12-11",
    "echeance": "2026-12-14",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Microsoft",
    "sections": [
     "dev"
@@ -1888,13 +1888,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 2,
+   "resolu_le": "2026-12-14"
   },
   {
    "id": "2026-12-11-2",
    "date": "2026-12-11",
    "echeance": "2026-12-14",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Copilot",
    "sections": [
     "fr",
@@ -1914,13 +1916,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 16,
+   "resolu_le": "2026-12-14"
   },
   {
    "id": "2026-12-11-3",
    "date": "2026-12-11",
    "echeance": "2026-12-14",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "AWS",
    "sections": [
     "dev"
@@ -1936,7 +1940,9 @@
    "probabilite_ia": 0.63,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 3,
+   "resolu_le": "2026-12-14"
   },
   {
    "id": "2026-12-12-1",
@@ -2076,6 +2082,80 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.73,
    "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-14-1",
+   "date": "2026-12-14",
+   "echeance": "2026-12-17",
+   "statut": "en_cours",
+   "entite": "AI Agents",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 16,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "AI Agents : au moins 16 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "AI Agents a récemment annoncé un partenariat avec un grand fabricant, ce qui devrait pousser le nombre d'articles au-dessus du seuil avant de redescendre.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-14-2",
+   "date": "2026-12-14",
+   "echeance": "2026-12-17",
+   "statut": "en_cours",
+   "entite": "ChatGPT",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "ChatGPT : au plus 8 articles (France) sur les 3 prochains jours",
+   "raisonnement": "ChatGPT bénéficie d'une mise à jour majeure prévue la semaine prochaine, mais les médias ont déjà couvert le sujet, donc le total devrait rester sous le maximum de 8 articles en France.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.62,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-14-3",
+   "date": "2026-12-14",
+   "echeance": "2026-12-17",
+   "statut": "en_cours",
+   "entite": "Free",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 6,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "Free : au moins 6 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Copilot a connu un pic d'intérêt suite à l'annonce d'une intégration avec Microsoft Teams, mais l'engouement devrait se stabiliser, rendant le seuil minimum de 5 articles probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
    "methode": "melange"
   }
  ]

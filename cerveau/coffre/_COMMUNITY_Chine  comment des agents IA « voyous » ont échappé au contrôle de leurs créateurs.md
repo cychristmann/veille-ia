@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Chine : comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
-- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Chine  comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs]] - document - dossiers/2026-11-12-2.md
 
 ## Live Query (requires Dataview plugin)
 

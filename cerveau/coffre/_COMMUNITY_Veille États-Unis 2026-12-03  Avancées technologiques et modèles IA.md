@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Boeing]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Everful]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Fujitsu]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
-- [[Priyanka Sharma]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - document - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - degree 6, connects to 3 communities
-- [[Fujitsu]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
+- [[My Channel]] - degree 2, connects to 1 community

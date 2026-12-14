@@ -12,7 +12,7 @@ members: 11
 - [[Ascend]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 - [[CUDA]] - concept - dossiers/2026-11-30-2.md
 - [[GLM]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[Kimi]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Kimi]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
 - [[LongCat-2.5]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 - [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 - [[Telecom Star]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
@@ -28,11 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 - 2 edges to [[_COMMUNITY_DeepSeek]]
-- 2 edges to [[_COMMUNITY_Qwen4-35B-A3B]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Doubao]]
 - 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA_1]]
+- 1 edge to [[_COMMUNITY_Tencent_2]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes

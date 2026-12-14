@@ -1,16 +1,20 @@
 ---
 type: community
-members: 3
+members: 7
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
 
-**Members:** 3 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - document - dossiers/2026-11-16-2.md
-- [[Les résultats de Nvidia pèsent sur la tech  réaction d'une stratège]] - document - dossiers/2026-11-16-2.md
-- [[Nvidia en pleine épreuve  la concurrence de DeepSeek menace sa domination dans l'IA]] - document - dossiers/2026-11-16-2.md
+- [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[MaxText]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[OCRia-nano-1]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 
 ## Top bridge nodes
-- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - degree 3, connects to 1 community
+- [[LingSante-3.1-flash]] - degree 2, connects to 1 community
+- [[MaxText]] - degree 2, connects to 1 community
+- [[OCRia-nano-1]] - degree 2, connects to 1 community
+- [[llm.asm]] - degree 2, connects to 1 community

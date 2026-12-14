@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "concept"
-community: "Allspring Global Investments"
+community: "Arkestro AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allspring_Global_Investments
+  - community/Arkestro_AI
 ---
 
 # People's Bank of China (PBOC)
@@ -14,4 +14,4 @@ tags:
 - [[Pan Gongsheng]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-04 Politique et régulation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments
+#graphify/concept #graphify/EXTRACTED #community/Arkestro_AI

@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[CNSA 2.0]] - `references` [EXTRACTED]
+- [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]

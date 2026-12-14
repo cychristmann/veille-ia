@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t4.md"
 type: "document"
-community: "ChatGPT Wallet"
+community: "Veille Outils & code 2026-12-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/Veille_Outils__code_2026-12-12
 ---
 
 # Veille Outils & code 2026-12-13 (T4)
@@ -18,4 +18,4 @@ tags:
 - [[Grafana AI models]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12

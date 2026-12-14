@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
-type: "code"
-community: "NVIDIA"
+source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
+type: "concept"
+community: "TSMC"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/TSMC
 ---
 
 # MediaTek
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[TSMC]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/TSMC

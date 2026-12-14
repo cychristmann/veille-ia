@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0057.md"
 type: "concept"
-community: "LocalAI"
+community: "Bay Security"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/Bay_Security
 ---
 
 # Medical AI Model
 
-#graphify/concept #graphify/EXTRACTED #community/LocalAI
+#graphify/concept #graphify/EXTRACTED #community/Bay_Security

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t3.md"
 type: "document"
-community: "Xero"
+community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Xero
+  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
 ---
 
 # Veille Outils & code 2026-12-13 : Benchmarks, performances et coûts
 
-#graphify/document #graphify/EXTRACTED #community/Xero
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul

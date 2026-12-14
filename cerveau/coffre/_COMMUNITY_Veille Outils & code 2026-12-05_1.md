@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Veille Outils & code 2026-12-05
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - code - dossiers/2026-11-21-3.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[AWS Quick and Kiro]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Akamai Inference Distribution]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Azure HorizonDB]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Copilot usage metrics API]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[FLUX 3.1 Image]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Google Cloud deferred Gemini tier]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Google DeepMind AI Safety Paper]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Gradio]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[HaishanDB]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Hugging Face ZeroGPU]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Microsoft Foundry Local]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[PostgreSQL]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Veille Outils & code 2026-12-05]] - document - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - document - veilles/veille-ia-dev-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,20 +32,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude_1]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-29]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_MIT]]
-- 1 edge to [[_COMMUNITY_Neon]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 3 edges to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Tencent_2]]
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
 
 ## Top bridge nodes
-- [[Levent Alpöge]] - degree 12, connects to 6 communities
-- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
-- [[Lean 4]] - degree 8, connects to 5 communities
+- [[Veille Outils & code 2026-12-05]] - degree 16, connects to 7 communities
+- [[VS Code]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - degree 7, connects to 1 community
+- [[Azure HorizonDB]] - degree 4, connects to 1 community
+- [[Copilot usage metrics API]] - degree 3, connects to 1 community

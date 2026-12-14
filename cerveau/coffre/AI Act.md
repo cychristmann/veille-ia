@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t2.md"
 type: "concept"
-community: "AI Act"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # AI Act
@@ -26,6 +26,7 @@ tags:
 - [[Emmanuel Macron]] - `references` [INFERRED]
 - [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - `references` [EXTRACTED]
 - [[Formal]] - `conceptually_related_to` [INFERRED]
+- [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 - [[Journaldunet]] - `references` [EXTRACTED]
 - [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
@@ -34,4 +35,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

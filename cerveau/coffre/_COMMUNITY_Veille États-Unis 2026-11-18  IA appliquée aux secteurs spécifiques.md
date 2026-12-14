@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Coca-Cola Europacific Partners]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Employment Hero]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Fabrex]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[NEO AI]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Rex (AI Agent)]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[VMFS USA]] - concept - veilles/veille-ia-us-2026-11-18-t4.md
-- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - document - veilles/veille-ia-us-2026-11-18-t4.md
+- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community

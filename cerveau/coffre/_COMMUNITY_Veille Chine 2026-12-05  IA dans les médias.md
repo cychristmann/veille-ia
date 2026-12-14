@@ -1,22 +1,17 @@
 ---
 type: community
-members: 9
+members: 4
 ---
 
 # Veille Chine 2026-12-05 : IA dans les médias
 
-**Members:** 9 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
+- [[Apple at Work Event]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[三顿半 (Saturnbird Coffee)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[哈啰 (Hello Bike)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[汪氏皮影 (Wang's Shadow Puppetry)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - degree 4, connects to 2 communities
-- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 1 community
+- [[Apple at Work Event]] - degree 5, connects to 2 communities

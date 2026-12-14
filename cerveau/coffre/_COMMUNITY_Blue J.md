@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Des jeux comme Tetris pour ralentir les cyberattaques par IA]] - document - feuilletons/f-0086.md
+- [[Oaktree]] - concept - feuilletons/f-0058.md
 
 ## Live Query (requires Dataview plugin)
 

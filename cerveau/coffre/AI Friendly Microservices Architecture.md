@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05 (t3)"
+community: "Veille Chine 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05_t3
+  - community/Veille_Chine_2026-12-09
 ---
 
 # AI Friendly Microservices Architecture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-11  Accélération et productivité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t3
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-09

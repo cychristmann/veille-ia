@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t4.md"
 type: "document"
-community: "Elon Musk"
+community: "Datasette"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Datasette
 ---
 
 # Veille France 2026-12-09
@@ -21,4 +21,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Yann Le Cun]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Datasette

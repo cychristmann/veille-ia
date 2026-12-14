@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "altspark Inc."
+community: "EVA-Bench"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/altspark_Inc
+  - community/EVA-Bench
 ---
 
 # EVA-Bench
 
-#graphify/concept #graphify/EXTRACTED #community/altspark_Inc
+#graphify/concept #graphify/EXTRACTED #community/EVA-Bench

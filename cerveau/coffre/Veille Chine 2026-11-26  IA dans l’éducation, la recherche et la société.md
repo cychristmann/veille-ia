@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t4.md"
 type: "document"
-community: "Apple"
+community: "Doubao"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Doubao
 ---
 
 # Veille Chine 2026-11-26 : IA dans l’éducation, la recherche et la société
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Doubao]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Doubao

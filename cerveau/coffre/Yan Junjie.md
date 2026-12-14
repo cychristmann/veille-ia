@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t1.md"
 type: "concept"
-community: "Qwen4-35B-A3B"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-35B-A3B
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # Yan Junjie
@@ -14,4 +14,4 @@ tags:
 - [[MiniMax]] - `conceptually_related_to` [EXTRACTED]
 - [[MiniMax H3 Model]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

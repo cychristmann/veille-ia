@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille Chine 2026-11-17 : Marché, financement et régulation
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Chine]] - concept - dossiers/2026-12-05-2.md
-- [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - document - feuilletons/f-0048.md
-- [[Gemini Robotics 2.5]] - concept - feuilletons/f-0010.md
-- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[247 Wall St.]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
+- [[AT&T]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
+- [[Broadcom]] - concept - veilles/veille-ia-us-2026-11-11-t6.md
+- [[ChatPlayground AI]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
+- [[TrustHouse.AI]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
+- [[Veille États-Unis 2026-11-11  Autres articles]] - document - veilles/veille-ia-us-2026-11-11-t6.md
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - document - veilles/veille-ia-us-2026-11-27-t4.md
+- [[Veille États-Unis 2026-12-12]] - document - veilles/veille-ia-us-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,19 +25,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Samsung]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Sécurité & cryptographie]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_TSMC]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-06]] - degree 6, connects to 2 communities
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
-- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
-- [[China Telecom]] - degree 3, connects to 1 community
-- [[Chine]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-12]] - degree 7, connects to 4 communities
+- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
+- [[Broadcom]] - degree 8, connects to 3 communities
+- [[247 Wall St.]] - degree 3, connects to 2 communities

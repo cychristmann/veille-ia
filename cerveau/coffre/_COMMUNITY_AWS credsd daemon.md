@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # AWS credsd daemon
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/AWS_credsd_daemon
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-
-## Top bridge nodes
-- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community

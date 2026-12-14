@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-03  Économie et infrastructure de l'IA]] - document - veilles/veille-ia-dev-2026-12-03-t6.md
+- [[Feuilleton L’Australie crée un organe de régulation dédié à l’intelligence artificielle]] - document - feuilletons/f-0005.md
 
 ## Live Query (requires Dataview plugin)
 

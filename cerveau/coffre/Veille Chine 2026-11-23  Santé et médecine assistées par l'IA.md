@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t2.md"
 type: "document"
-community: "IBM"
+community: "AWS"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/AWS
 ---
 
 # Veille Chine 2026-11-23 : Santé et médecine assistées par l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 - [[蚂蚁阿福]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/AWS

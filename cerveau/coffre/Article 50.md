@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-1.md"
 type: "concept"
-community: "Projet de loi américain KYC pour modèles IA"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
+  - community/Technical_Marking
 ---
 
 # Article 50
@@ -17,4 +17,4 @@ tags:
 - [[JDN]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

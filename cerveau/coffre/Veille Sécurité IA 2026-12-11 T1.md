@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-11-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-04"
+community: "Nano Banana"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-04
+  - community/Nano_Banana
 ---
 
 # Veille Sécurité IA 2026-12-11 T1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/Nano_Banana

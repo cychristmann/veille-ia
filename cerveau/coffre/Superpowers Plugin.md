@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t3.md"
 type: "concept"
-community: "Veille IA US 2026-12-03 T1"
+community: "AAAI 2027"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T1
+  - community/AAAI_2027
 ---
 
 # Superpowers Plugin
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1
+#graphify/concept #graphify/EXTRACTED #community/AAAI_2027

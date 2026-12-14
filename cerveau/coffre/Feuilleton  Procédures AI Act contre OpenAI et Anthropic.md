@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0061.md"
 type: "document"
-community: "Glifa"
+community: "Lumbra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Glifa
+  - community/Lumbra
 ---
 
 # Feuilleton : Procédures AI Act contre OpenAI et Anthropic
 
-#graphify/document #graphify/EXTRACTED #community/Glifa
+#graphify/document #graphify/EXTRACTED #community/Lumbra

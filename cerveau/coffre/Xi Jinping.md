@@ -1,16 +1,17 @@
 ---
-source_file: "dossiers/2026-11-25-3.md"
+source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Hetzner"
+community: "Donald Trump"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hetzner
+  - community/Donald_Trump
 ---
 
 # Xi Jinping
 
 ## Connections
+- [[Donald Trump]] - `references` [EXTRACTED]
 - [[WAIC 2026]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hetzner
+#graphify/concept #graphify/EXTRACTED #community/Donald_Trump

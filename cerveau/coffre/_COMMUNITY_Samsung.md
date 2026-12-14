@@ -16,7 +16,7 @@ members: 15
 - [[Mark Cuban]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
 - [[Modexus Solutions Inc.]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
 - [[Recompose]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Sam Altman]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Sam Altman]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
 - [[Samsung]] - concept - feuilletons/f-0024.md
 - [[Sénat australien]] - concept - dossiers/2026-12-05-1.md
 - [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-08-t1.md
@@ -32,30 +32,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 2 edges to [[_COMMUNITY_ASML_1]]
-- 2 edges to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_3]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société_1]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_ASML]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-11]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
 - 1 edge to [[_COMMUNITY_IBM_1]]
 
 ## Top bridge nodes
 - [[Samsung]] - degree 13, connects to 7 communities
+- [[Sam Altman]] - degree 11, connects to 5 communities
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - degree 10, connects to 5 communities
-- [[Sam Altman]] - degree 11, connects to 4 communities
 - [[Dario Amodei]] - degree 9, connects to 4 communities
 - [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - degree 4, connects to 2 communities

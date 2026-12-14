@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA"
+community: "Veille Chine 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+  - community/Veille_Chine_2026-11-17
 ---
 
 # Veille Chine 2026-11-18 : Financement et marché
@@ -16,4 +16,4 @@ tags:
 - [[Pedestal AI]] - `references` [EXTRACTED]
 - [[识渊科技]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17

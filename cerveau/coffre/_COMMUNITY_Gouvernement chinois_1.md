@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[ARC Mesh]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[ArcForge]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

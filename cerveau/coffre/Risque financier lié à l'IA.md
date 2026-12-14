@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Claude Code"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/AMD
 ---
 
 # Risque financier lié à l'IA
@@ -17,4 +17,4 @@ tags:
 - [[Fonds Monétaire International (FMI)]] - `conceptually_related_to` [EXTRACTED]
 - [[National Financial Regulatory Administration (China)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/AMD
