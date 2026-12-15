@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
+source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
 community: "Google"
 tags:
@@ -11,8 +11,10 @@ tags:
 # Google
 
 ## Connections
+- [[AI Agents]] - `references` [EXTRACTED]
 - [[AI Cyberattack]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Glasses]] - `references` [EXTRACTED]
+- [[AI Infrastructure]] - `references` [EXTRACTED]
 - [[AWS]] - `conceptually_related_to` [INFERRED]
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
 - [[Agent Compute Engine]] - `references` [EXTRACTED]
@@ -28,10 +30,11 @@ tags:
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
 - [[Feuilleton 0046]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [INFERRED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini API]] - `references` [EXTRACTED]
-- [[Gemini in Chrome]] - `references` [INFERRED]
+- [[Gemini Live]] - `references` [EXTRACTED]
 - [[Google AI Plus]] - `references` [INFERRED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Google Search]] - `references` [EXTRACTED]
@@ -39,7 +42,6 @@ tags:
 - [[Mandiant]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 - [[My Channel]] - `references` [EXTRACTED]
-- [[Neon]] - `references` [EXTRACTED]
 - [[Orbital AI Infrastructure]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Pixel 11 Pro]] - `references` [EXTRACTED]
@@ -53,6 +55,7 @@ tags:
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Stratégies d'entreprises et investissements IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -87,5 +90,6 @@ tags:
 - [[Veille États-Unis 2026-12-11 T5]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Google

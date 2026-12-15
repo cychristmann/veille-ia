@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t1.md"
 type: "document"
-community: "Apple"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Federal_Reserve
 ---
 
 # Veille France 2026-11-23 : Régulation et gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - `references` [EXTRACTED]
 - [[Comité de l'usage de l'intelligence artificielle (Santé)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

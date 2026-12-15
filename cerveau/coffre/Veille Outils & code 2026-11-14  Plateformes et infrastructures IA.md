@@ -1,21 +1,21 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t3.md"
 type: "document"
-community: "Copilot"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Veille Outils & code 2026-11-14 : Plateformes et infrastructures IA
 
 ## Connections
-- [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Amazon SageMaker Canvas]] - `references` [EXTRACTED]
 - [[Antigravity]] - `references` [EXTRACTED]
+- [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[TPU Sync]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

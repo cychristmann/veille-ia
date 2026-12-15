@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-07"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07
+  - community/Veille_France_2026-12-10
 ---
 
 # MiniMax
@@ -18,6 +18,7 @@ tags:
 - [[Ryan Lee]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-07  Programmation et outils IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-15]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[Yan Junjie]] - `conceptually_related_to` [EXTRACTED]
 - [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10

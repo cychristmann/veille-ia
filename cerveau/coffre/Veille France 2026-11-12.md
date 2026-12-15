@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "document"
-community: "Veille France 2026-12-09 : Régulation et gouvernance"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Veille France 2026-11-12
@@ -26,4 +26,4 @@ tags:
 - [[Omnii Defense]] - `references` [EXTRACTED]
 - [[United Airlines]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

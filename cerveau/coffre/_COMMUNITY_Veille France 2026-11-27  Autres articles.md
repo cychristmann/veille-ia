@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
-- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
-- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
-- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
+- [[Federal Cybersecurity Review]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Trump]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Veille Sécurité IA 2026-12-14]] - document - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
+- [[Xi Jinping]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-27__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities

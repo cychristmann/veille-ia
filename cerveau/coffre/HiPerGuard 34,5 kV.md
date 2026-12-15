@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+  - community/Meta
 ---
 
 # HiPerGuard 34,5 kV
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ABB]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+#graphify/concept #graphify/EXTRACTED #community/Meta

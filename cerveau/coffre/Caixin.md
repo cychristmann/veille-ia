@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Edelbyte"
+community: "nouveau modèle Gemini Neon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/nouveau_modèle_Gemini_Neon
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/Edelbyte
+#graphify/concept #graphify/EXTRACTED #community/nouveau_modèle_Gemini_Neon

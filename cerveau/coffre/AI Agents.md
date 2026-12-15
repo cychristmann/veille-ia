@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "Veille France 2026-12-05"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Veille_Chine_2026-12-02
 ---
 
 # AI Agents
@@ -19,8 +19,11 @@ tags:
 - [[Cyber-attacks]] - `references` [EXTRACTED]
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
 - [[Frogger]] - `references` [EXTRACTED]
+- [[Google]] - `references` [EXTRACTED]
+- [[Lovesac]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Pong]] - `references` [EXTRACTED]
+- [[Public]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
 - [[Tetris]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `conceptually_related_to` [EXTRACTED]
@@ -33,4 +36,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

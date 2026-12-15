@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+type: "concept"
 community: "Haiku 5.5"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Haiku_55
 ---
@@ -15,4 +15,4 @@ tags:
 - [[Torus]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Haiku_55
+#graphify/concept #graphify/EXTRACTED #community/Haiku_55

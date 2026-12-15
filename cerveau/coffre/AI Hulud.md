@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-14-t3.md"
+source_file: "feuilletons/f-0076.md"
 type: "concept"
-community: "MCP"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MCP
+  - community/Apple
 ---
 
 # AI Hulud
@@ -13,7 +13,6 @@ tags:
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
-- [[Feuilleton  Escalade des cyber‑attaques assistées par IA et réponses gouvernementales]] - `references` [EXTRACTED]
 - [[Gemini CLI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MCP
+#graphify/concept #graphify/EXTRACTED #community/Apple

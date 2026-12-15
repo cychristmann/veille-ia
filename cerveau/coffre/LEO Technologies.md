@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
-community: "AI Safety"
+community: "Education Week AI Coverage"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Safety
+  - community/Education_Week_AI_Coverage
 ---
 
 # LEO Technologies
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Verus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Safety
+#graphify/concept #graphify/EXTRACTED #community/Education_Week_AI_Coverage

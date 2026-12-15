@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Han Won-seok
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Adoption IA en entreprise]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Afep-Medef]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Chine  78 normes internationales IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Google-Agent]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[IA et relation humaine]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Impact IA sur l'information locale]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Protection des données personnelles avec IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
-- [[Veille France 2026-11-25  Société, éthique et éducation]] - document - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +22,11 @@ members: 8
 TABLE source_file, type FROM #community/Han_Won-seok
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
+- [[My Channel]] - degree 2, connects to 1 community

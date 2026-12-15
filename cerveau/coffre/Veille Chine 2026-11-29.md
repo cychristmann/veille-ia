@@ -15,7 +15,7 @@ tags:
 - [[AIGC Detection Systems]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [EXTRACTED]
-- [[Neon]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 - [[Peking University]] - `references` [EXTRACTED]
 - [[Qihoo 360]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]

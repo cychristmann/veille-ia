@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Jensen Huang et Nvidia]] - document - feuilletons/f-0001.md
+- [[Claude BugHunter]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

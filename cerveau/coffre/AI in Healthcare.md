@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA"
+community: "Veille États-Unis 2026-12-06 : Impact sociétal et emploi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Régulation_éthique_et_impact_sociétal_de_lIA
+  - community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
 ---
 
 # AI in Healthcare
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Régulation_éthique_et_impact_sociétal_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi

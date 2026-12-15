@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/Mistral_AI
 ---
 
 # Scale-up Europe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-13-t3.md"
+source_file: "veilles/veille-ia-fr-2026-11-13-t1.md"
 type: "document"
-community: "Han Won-seok"
+community: "Feuilleton: Compromission du Microsoft Agent Framework"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Han_Won-seok
+  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
 ---
 
 # Veille France 2026-11-13
@@ -23,4 +23,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[xFusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Han_Won-seok
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework

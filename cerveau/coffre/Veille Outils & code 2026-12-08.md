@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Veille Outils & code 2026-12-08
@@ -21,4 +21,4 @@ tags:
 - [[Emergent]] - `references` [EXTRACTED]
 - [[Prelude 9B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

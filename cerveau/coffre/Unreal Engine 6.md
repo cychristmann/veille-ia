@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t6.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "protocole de connexion machine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/protocole_de_connexion_machine
 ---
 
 # Unreal Engine 6
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/protocole_de_connexion_machine

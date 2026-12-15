@@ -17,6 +17,7 @@ tags:
 - [[Cursor]] - `conceptually_related_to` [INFERRED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
+- [[FCC]] - `references` [EXTRACTED]
 - [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `references` [EXTRACTED]
 - [[Feuilleton SpaceX déploie un million de satellites dédiés à l'IA en orbite]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]

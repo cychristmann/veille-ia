@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "MedGemma 2"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/GPT-63_Astra
 ---
 
 # Gemini 4 Argon
@@ -16,4 +16,4 @@ tags:
 - [[Molmo 3]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MedGemma_2
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

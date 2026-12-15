@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Copilot
 ---
 
 # Darren Mowry
 
 ## Connections
-- [[Neon]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Copilot

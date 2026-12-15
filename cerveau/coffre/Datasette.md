@@ -17,7 +17,7 @@ tags:
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[LLM]] - `references` [EXTRACTED]
 - [[LLM CLI]] - `references` [EXTRACTED]
-- [[MCP]] - `implements` [EXTRACTED]
+- [[Model Context Protocol]] - `implements` [EXTRACTED]
 - [[Veille France 2026-11-15  Recherche, outils et modèles IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - `references` [EXTRACTED]

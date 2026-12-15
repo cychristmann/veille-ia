@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-10"
+community: "Han Won-seok"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10
+  - community/Han_Won-seok
 ---
 
 # Veille Chine 2026-12-10
@@ -17,6 +17,6 @@ tags:
 - [[Huawei Star River AI]] - `references` [EXTRACTED]
 - [[Kunlun Wanwei SkyAudio]] - `references` [EXTRACTED]
 - [[McKinsey AI Report]] - `references` [EXTRACTED]
-- [[Muse]] - `references` [EXTRACTED]
+- [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10
+#graphify/document #graphify/EXTRACTED #community/Han_Won-seok

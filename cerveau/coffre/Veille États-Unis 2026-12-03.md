@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "document"
-community: "ASML"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Comité_dexperts_français
 ---
 
 # Veille États-Unis 2026-12-03
@@ -34,4 +34,4 @@ tags:
 - [[UNESCO]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ASML
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français

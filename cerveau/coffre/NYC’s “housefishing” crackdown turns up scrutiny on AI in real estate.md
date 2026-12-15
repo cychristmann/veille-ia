@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t7.md"
 type: "concept"
-community: "NSA (National Security Agency)"
+community: "Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA_National_Security_Agency
+  - community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA
 ---
 
 # NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-12  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Avancées_technologiques_et_modèles_IA

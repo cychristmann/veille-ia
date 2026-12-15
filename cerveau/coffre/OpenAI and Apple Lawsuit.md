@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-12 : Autres articles"
+community: "AI Gateway"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Autres_articles
+  - community/AI_Gateway
 ---
 
 # OpenAI and Apple Lawsuit
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/AI_Gateway

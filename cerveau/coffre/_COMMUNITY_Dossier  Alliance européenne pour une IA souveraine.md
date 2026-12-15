@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
-- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
-- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
-- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
-- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
+- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 

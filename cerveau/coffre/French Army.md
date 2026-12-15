@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0078.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "Emmanuel Macron"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Emmanuel_Macron
 ---
 
 # French Army
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Emmanuel_Macron

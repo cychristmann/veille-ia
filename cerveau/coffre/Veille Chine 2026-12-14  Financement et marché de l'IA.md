@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-10 : Politique & Régulation"
+community: "protocole de connexion machine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Politique__Régulation
+  - community/protocole_de_connexion_machine
 ---
 
 # Veille Chine 2026-12-14 : Financement et marché de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Investment]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Politique__Régulation
+#graphify/document #graphify/EXTRACTED #community/protocole_de_connexion_machine

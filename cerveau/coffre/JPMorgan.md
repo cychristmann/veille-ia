@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "concept"
-community: "Veille IA Dev 2026-11-20 T3"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_IA_Dev_2026-11-20_T3
+  - community/JPMorgan
 ---
 
 # JPMorgan
@@ -15,9 +15,10 @@ tags:
 - [[ASML Holding]] - `references` [EXTRACTED]
 - [[Hyundai Card]] - `references` [EXTRACTED]
 - [[Kinexys]] - `references` [EXTRACTED]
+- [[US Federal AI Agency]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T1)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_IA_Dev_2026-11-20_T3
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

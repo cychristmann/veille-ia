@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t5.md"
 type: "document"
-community: "Gemini"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Veille Outils & code 2026-11-12 : Nouveaux modèles et performances
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini Decisions API]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

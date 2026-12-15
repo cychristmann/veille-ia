@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t1.md"
 type: "document"
-community: "Veille Chine 2026-12-09"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-09
+  - community/Veille_Chine_2026-11-20
 ---
 
 # Veille Chine 2026-12-11 : Accélération et productivité IA
@@ -17,4 +17,4 @@ tags:
 - [[Beyond Human Labs Telepath]] - `references` [EXTRACTED]
 - [[DoorDash LLM Search Cost Reduction]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-09
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

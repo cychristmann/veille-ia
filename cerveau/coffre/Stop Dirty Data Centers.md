@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "Wuhan University of Science and Technology"
+community: "Stop Dirty Data Centers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Stop_Dirty_Data_Centers
 ---
 
 # Stop Dirty Data Centers
 
-#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/concept #graphify/EXTRACTED #community/Stop_Dirty_Data_Centers

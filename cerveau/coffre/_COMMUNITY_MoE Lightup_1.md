@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[OVGcloud]] - concept - dossiers/2026-12-11-3.md
-- [[Olala mini 7A1B]] - concept - dossiers/2026-12-11-3.md
+- [[Blaze AutoPose 2.0]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Blender]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
 
 ## Live Query (requires Dataview plugin)
 

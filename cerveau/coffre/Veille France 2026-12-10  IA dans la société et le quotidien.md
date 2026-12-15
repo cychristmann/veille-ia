@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t4.md"
 type: "document"
-community: "Gemini"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/YouTube
 ---
 
 # Veille France 2026-12-10 : IA dans la société et le quotidien
@@ -16,4 +16,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/YouTube

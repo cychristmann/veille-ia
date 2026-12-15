@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Granite Docling V2]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[QuiverAI Arrow 2.5]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

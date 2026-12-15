@@ -32,11 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_modèle artex]]
 - 1 edge to [[_COMMUNITY_DeepMind_1]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-29]] - degree 15, connects to 4 communities

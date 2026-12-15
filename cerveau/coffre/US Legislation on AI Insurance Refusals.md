@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Philippe Bihouix"
+community: "Retail VR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Philippe_Bihouix
+  - community/Retail_VR
 ---
 
 # US Legislation on AI Insurance Refusals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Proposition de loi américaine sur les refus d'assurance par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix
+#graphify/concept #graphify/EXTRACTED #community/Retail_VR

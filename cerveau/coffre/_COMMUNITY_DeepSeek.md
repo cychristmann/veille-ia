@@ -1,17 +1,17 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # DeepSeek
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[Artificial Analysis]] - concept - dossiers/2026-11-16-2.md
 - [[CATL]] - concept - dossiers/2026-12-13-2.md
 - [[CHIPS Act]] - concept - veilles/veille-ia-us-2026-11-14-t2.md
-- [[DeepSeek]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[DeepSeek]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
 - [[DeepSeek IPO]] - concept - feuilletons/f-0084.md
 - [[Dossier DeepSeek IPO 2026]] - document - dossiers/2026-12-13-2.md
 - [[Département de la Sécurité intérieure (USA)]] - concept - dossiers/2026-11-21-2.md
@@ -24,6 +24,7 @@ members: 18
 - [[Veille Chine 2026-11-21  Infrastructure et matériel IA]] - document - veilles/veille-ia-cn-2026-11-21-t1.md
 - [[Veille Chine 2026-11-27  Sécurité, cybersécurité et infrastructure IA]] - document - veilles/veille-ia-cn-2026-11-27-t3.md
 - [[Veille États-Unis 2026-11-14  Économie, Marchés et Investissements]] - document - veilles/veille-ia-us-2026-11-14-t2.md
+- [[Veille États-Unis 2026-11-21  Régulation & Géopolitique]] - document - veilles/veille-ia-us-2026-11-21-t2.md
 - [[Yan Shuicheng]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
 - [[尤金·卡巴斯基]] - code - veilles/veille-ia-cn-2026-11-27-t3.md
 
@@ -36,28 +37,31 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Ascend]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Autres articles]]
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
-- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
-- 1 edge to [[_COMMUNITY_Tracebit]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_MCP_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14  Autres articles]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Kimi]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_LeftToSolve]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-04  Industrie et applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
 - 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA_1]]
-- 1 edge to [[_COMMUNITY_Mistral_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[DeepSeek]] - degree 31, connects to 18 communities
+- [[DeepSeek]] - degree 31, connects to 19 communities
 - [[Veille États-Unis 2026-11-14  Économie, Marchés et Investissements]] - degree 5, connects to 3 communities
 - [[Veille Chine 2026-11-21  Infrastructure et matériel IA]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-21  Régulation & Géopolitique]] - degree 2, connects to 1 community

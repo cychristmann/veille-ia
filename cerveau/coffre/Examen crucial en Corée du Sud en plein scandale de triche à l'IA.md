@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "Feuilleton : Projet de loi américain KYC pour modèles IA open source"
+community: "Veille États-Unis 2026-11-19 : Éthique, sécurité et impact sociétal"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+  - community/Veille_États-Unis_2026-11-19__Éthique_sécurité_et_impact_sociétal
 ---
 
 # Examen crucial en Corée du Sud en plein scandale de triche à l'IA
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Éthique_sécurité_et_impact_sociétal

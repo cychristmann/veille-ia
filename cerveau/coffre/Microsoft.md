@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Microsoft"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/ChatGPT
 ---
 
 # Microsoft
@@ -37,7 +37,9 @@ tags:
 - [[Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Microsoft impulsa standards ouverts]] - `conceptually_related_to` [EXTRACTED]
 - [[Foundry IQ]] - `references` [EXTRACTED]
+- [[Go.AI]] - `conceptually_related_to` [EXTRACTED]
 - [[IBM]] - `conceptually_related_to` [EXTRACTED]
+- [[Joe Belfiore]] - `references` [EXTRACTED]
 - [[John Langford]] - `references` [EXTRACTED]
 - [[Journal du Net]] - `cites` [EXTRACTED]
 - [[Legislative Regulation of AI]] - `references` [EXTRACTED]
@@ -55,6 +57,7 @@ tags:
 - [[Salesforce in Copilot]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
+- [[US Federal AI Agency]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-18  Infrastructure et matériel]] - `references` [EXTRACTED]
@@ -89,4 +92,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

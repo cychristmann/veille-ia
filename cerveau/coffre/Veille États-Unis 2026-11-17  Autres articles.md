@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Autres articles"
+community: "Microsoft"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Autres_articles
+  - community/Microsoft
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
@@ -21,4 +21,4 @@ tags:
 - [[The Korea Herald]] - `cites` [EXTRACTED]
 - [[shattered.io]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Microsoft

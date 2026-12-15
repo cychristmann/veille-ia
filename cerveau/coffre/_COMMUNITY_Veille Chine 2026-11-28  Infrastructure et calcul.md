@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Chine 2026-11-28 : Infrastructure et calcul
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Gemini Spark]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

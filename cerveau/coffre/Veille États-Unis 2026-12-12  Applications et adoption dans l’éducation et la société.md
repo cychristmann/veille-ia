@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t3.md"
 type: "document"
-community: "ChatGPT"
+community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
@@ -18,4 +18,4 @@ tags:
 - [[USA Today]] - `cites` [EXTRACTED]
 - [[Westborough Public Schools]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises

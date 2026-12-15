@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Veille IA Dev 2026-11-20 T3
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Canto-2]] - concept - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Hyundai Card]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[SID-2]] - concept - feuilletons/f-0031.md
-- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - document - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
+- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,18 +22,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Marché et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17_1]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[JPMorgan]] - degree 8, connects to 5 communities
-- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 2 communities
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - degree 3, connects to 1 community
-- [[SID-2 Agentic Search Model]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
+- [[DaisyRose-27B]] - degree 3, connects to 2 communities
+- [[Foundry IQ]] - degree 3, connects to 2 communities

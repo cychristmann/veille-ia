@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Global observatory for AI-enabled biological threats]] - concept - veilles/veille-ia-us-2026-12-14-t3.md
-- [[Veille États-Unis 2026-12-14  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-12-14-t3.md
+- [[Veille Chine 2026-11-12  Contenus et médias IA]] - document - veilles/veille-ia-cn-2026-11-12-t5.md
+- [[Zhao Liying]] - concept - veilles/veille-ia-cn-2026-11-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 

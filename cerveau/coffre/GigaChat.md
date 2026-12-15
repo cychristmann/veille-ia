@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "concept"
-community: "Andrej Karpathy"
+community: "Veille France 2026-11-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Veille_France_2026-11-11
 ---
 
 # GigaChat
@@ -15,4 +15,4 @@ tags:
 - [[Sber]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-11

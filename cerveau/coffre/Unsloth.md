@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "Veille France 2026-12-04 : Recherche, santé et société"
+community: "IA dans la production culturelle"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-12-04__Recherche_santé_et_société
+  - community/IA_dans_la_production_culturelle
 ---
 
 # Unsloth
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AMD]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-04__Recherche_santé_et_société
+#graphify/concept #graphify/INFERRED #community/IA_dans_la_production_culturelle

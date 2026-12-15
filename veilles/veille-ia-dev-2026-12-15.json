@@ -1,0 +1,1924 @@
+{
+  "region": "dev",
+  "genere_a": "2026-12-15T20:37:15.150879+01:00",
+  "heures": 48,
+  "nombre_demande": 50,
+  "nombre_articles": 50,
+  "synthese": "La veille d’aujourd’hui montre une explosion d’outils et de plateformes d’agents IA, avec GitHub qui déploie Noodles et Copilot Fusion, et Amazon qui propose Bedrock AgentCore. Les modèles de fondation continuent de s’améliorer, notamment Gemini 4, les modèles open de NVIDIA et Deepseek. L’intégration de l’IA aux systèmes existants progresse : Oracle expose ses bases de données aux clients IA, Google publie des blueprints CI/CD pour les agents BigQuery et des widgets Claude multiplateformes. Enfin, l’IA s’étend à la création artistique, de la musique générée par Flow Music à la vidéo instantanée de Kling, en passant par des outils de montage vidéo automatisé.",
+  "verification": {
+    "problemes": [
+      {
+        "passage": "les modèles de fondation continuent de s’améliorer, notamment Gemini 4, les modèles open de NVIDIA et Deepseek, qui offrent des vitesses inédites et des coûts réduits.",
+        "raison": "Aucun titre ne mentionne explicitement des vitesses inédites ou des coûts réduits pour ces modèles."
+      }
+    ],
+    "synthese_originale": "La veille d’aujourd’hui montre une explosion d’outils et de plateformes d’agents IA, avec GitHub qui déploie Noodles et Copilot Fusion, et Amazon qui propose Bedrock AgentCore. Les modèles de fondation continuent de s’améliorer, notamment Gemini 4, les modèles open de NVIDIA et Deepseek, qui offrent des vitesses inédites et des coûts réduits. L’intégration de l’IA aux systèmes existants progresse : Oracle expose ses bases de données aux clients IA, Google publie des blueprints CI/CD pour les agents BigQuery et des widgets Claude multiplateformes. Enfin, l’IA s’étend à la création artistique, de la musique générée par Flow Music à la vidéo instantanée de Kling, en passant par des outils de montage vidéo automatisé."
+  },
+  "sources_en_echec": [
+    "TOKENPOST"
+  ],
+  "flux_lus": {
+    "GitHub Changelog": [
+      10,
+      6,
+      10,
+      "2026-12-15"
+    ],
+    "GitHub Blog": [
+      10,
+      1,
+      1,
+      "2026-12-15"
+    ],
+    "Simon Willison": [
+      30,
+      6,
+      6,
+      "2026-12-15"
+    ],
+    "Hugging Face": [
+      939,
+      5,
+      5,
+      "2026-12-15"
+    ],
+    "Latent Space": [
+      20,
+      1,
+      1,
+      "2026-12-15"
+    ],
+    "The New Stack": [
+      26,
+      19,
+      21,
+      "2026-12-15"
+    ],
+    "InfoQ": [
+      15,
+      3,
+      3,
+      "2026-12-15"
+    ],
+    "InfoWorld": [
+      20,
+      5,
+      9,
+      "2026-12-15"
+    ],
+    "Hacker News": [
+      20,
+      7,
+      20,
+      "2026-12-15"
+    ],
+    "dev.to": [
+      12,
+      12,
+      12,
+      "2026-12-15"
+    ],
+    "OpenAI": [
+      1470,
+      11,
+      11,
+      "2026-12-15"
+    ],
+    "MarkTechPost": [
+      10,
+      4,
+      4,
+      "2026-12-15"
+    ],
+    "The Decoder": [
+      10,
+      10,
+      10,
+      "2026-12-15"
+    ],
+    "Product Hunt": [
+      50,
+      14,
+      19,
+      "2026-12-14"
+    ],
+    "Vercel": [
+      100,
+      3,
+      9,
+      "2026-12-15"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      0,
+      "2026-12-10"
+    ],
+    "Cursor": [
+      50,
+      0,
+      0,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      6,
+      6,
+      "2026-12-15"
+    ],
+    "Towards Data Science": [
+      20,
+      2,
+      4,
+      "2026-12-15"
+    ],
+    "Korben": [
+      40,
+      4,
+      12,
+      "2026-12-15"
+    ],
+    "Blog du Modérateur": [
+      30,
+      9,
+      11,
+      "2026-12-15"
+    ],
+    "HackerNoon": [
+      20,
+      10,
+      20,
+      "2026-12-15"
+    ],
+    "Crypto Briefing": [
+      30,
+      14,
+      30,
+      "2026-12-15"
+    ],
+    "DevOps.com": [
+      50,
+      7,
+      9,
+      "2026-12-15"
+    ],
+    "IT Brief Australia": [
+      10,
+      8,
+      10,
+      "2026-12-16"
+    ],
+    "news.lavx.hu": [
+      50,
+      19,
+      50,
+      "2026-12-15"
+    ],
+    "01net": [
+      30,
+      15,
+      30,
+      "2026-12-15"
+    ],
+    "NeoTeo": [
+      50,
+      11,
+      50,
+      "2026-12-15"
+    ],
+    "Superpower Daily": [
+      50,
+      44,
+      50,
+      "2026-12-15"
+    ],
+    "The Register": [
+      50,
+      14,
+      41,
+      "2026-12-15"
+    ],
+    "Google Actualités": [
+      63,
+      63,
+      63,
+      "2026-12-15"
+    ]
+  },
+  "titre_section": "outils & code",
+  "themes": [
+    {
+      "nom": "Agents IA et plateformes",
+      "resume": "De nombreux articles annoncent ou détaillent des plateformes d’agents IA, des environnements de travail partagés et des outils d’intégration. On retrouve GitHub Noodles, Copilot Fusion, Bedrock AgentCore, les workspaces partagés de BoodleBox, ainsi que des connecteurs de protocole de contexte et des extensions pour les bases de données.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Lancement concret d'un espace de travail partagé",
+          "couverture": 1,
+          "titre": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+          "source": "The New Stack",
+          "lien": "https://thenewstack.io/github-noodles-coding-agents/",
+          "date": "2026-12-15T19:30:23+00:00",
+          "resume": "GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up Noodles, a shared workspace for developers and their coding agents appeared first on The New Stack .",
+          "titre_fr": "GitHub lance Noodles, un espace de travail partagé pour les développeurs et leurs agents de codage"
+        },
+        {
+          "note": 7,
+          "motif": "Fonctionnalité de monitoring IA dans SageMaker",
+          "couverture": 1,
+          "titre": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "source": "AWS Machine Learning",
+          "lien": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "date": "2026-12-15T19:22:56+00:00",
+          "resume": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production",
+          "titre_fr": "Surveillez, comparez et améliorez les modèles avec le suivi en ligne d'IA générative dans SageMaker AI Optimizer"
+        },
+        {
+          "note": 7,
+          "motif": "Réduction énergétique mesurable de Copilot Fusion",
+          "couverture": 1,
+          "titre": "GitHub Copilot Fusion Cuts Coding-Agent Energy Use by 41%",
+          "source": "www.tokenpost.com",
+          "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiXzBQUkF0UVA4cGJzZ0ZTdnc0Zy1zbW5UOU9BdTBBcWdKLWw3Q0NpWjg4Y0lrazhuNld2QWdRS1Z0MnhQb0tqaDFtQnJUV25PSUxXZGlheGRkQ2M?oc=5",
+          "date": "2026-12-15T16:35:14+00:00",
+          "resume": "",
+          "titre_fr": "GitHub Copilot Fusion réduit la consommation énergétique des agents de codage de 41 %"
+        },
+        {
+          "note": 6,
+          "motif": "Lancement d'un espace de travail IA partagé",
+          "couverture": 1,
+          "titre": "BoodleBox launches shared AI workspace Boxes for teams",
+          "source": "IT Brief Australia",
+          "lien": "https://itbrief.com.au/story/boodlebox-launches-shared-ai-workspace-boxes-for-teams",
+          "date": "2026-12-16T07:59:00+13:00",
+          "resume": "The new workspace aims to stop teams repeating prompts and losing useful AI outputs across separate chats, improving collaboration across models.",
+          "titre_fr": "BoodleBox lance les Boxes, espaces de travail IA partagés pour les équipes"
+        },
+        {
+          "note": 6,
+          "motif": "Passage Q&A → agents chat, fonctionnalité AWS",
+          "couverture": 1,
+          "titre": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+          "source": "AWS Machine Learning",
+          "lien": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+          "date": "2026-12-15T16:39:10+00:00",
+          "resume": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+          "titre_fr": "Quand répondre ne suffit plus : passer du Q&A aux agents conversationnels sur AWS Quick"
+        },
+        {
+          "note": 6,
+          "motif": "Mise à disposition gratuite d'Arrow sur AI Gateway",
+          "couverture": 1,
+          "titre": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+          "source": "Vercel",
+          "lien": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+          "date": "2026-12-15T00:00:00+00:00",
+          "resume": "",
+          "titre_fr": "QuiverAI Arrow 2.5 et Arrow 2.5 Telos disponibles gratuitement sur AI Gateway"
+        },
+        {
+          "note": 5,
+          "motif": "Cas d'usage interne, intérêt modéré",
+          "couverture": 1,
+          "titre": "Harness engineering in practice: moving Deep Insight from development to production",
+          "source": "AWS Machine Learning",
+          "lien": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+          "date": "2026-12-15T16:34:45+00:00",
+          "resume": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a s",
+          "titre_fr": "Mettre l’ingénierie en pratique : faire passer Deep Insight du développement à la production"
+        },
+        {
+          "note": 5,
+          "motif": "Preview d'une fonctionnalité PR, intérêt pratique",
+          "couverture": 1,
+          "titre": "Pull request artifacts are now in public preview",
+          "source": "GitHub Changelog",
+          "lien": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+          "date": "2026-12-15T15:42:40+00:00",
+          "resume": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The GitHub Blog .",
+          "titre_fr": "Les artefacts de pull request passent en prévisualisation publique"
+        },
+        {
+          "note": 5,
+          "motif": "Amélioration d'Agent Merge, mise à jour fonctionnelle",
+          "couverture": 1,
+          "titre": "Agent Merge in the cloud adds review fixes and easier rollout",
+          "source": "GitHub Changelog",
+          "lien": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+          "date": "2026-12-15T15:42:40+00:00",
+          "resume": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub ",
+          "titre_fr": "Agent Merge dans le cloud ajoute des correctifs de révision et simplifie le déploiement"
+        },
+        {
+          "note": 5,
+          "motif": "Produit Claude Widgets, visibilité mais peu d'innovation",
+          "couverture": 1,
+          "titre": "Claude Widgets",
+          "source": "Product Hunt",
+          "lien": "https://www.producthunt.com/products/claude",
+          "date": "2026-12-14T17:25:40-08:00",
+          "resume": "Ask Claude for a custom Home Screen widget on your phone Discussion | Link",
+          "titre_fr": "Widgets Claude"
+        },
+        {
+          "note": 5,
+          "motif": "Nouvel outil GoAI, intérêt pratique",
+          "couverture": 1,
+          "titre": "GoSearch GoAI Proactive Intelligence",
+          "source": "Product Hunt",
+          "lien": "https://www.producthunt.com/products/gosearch",
+          "date": "2026-12-14T12:07:35-08:00",
+          "resume": "Your proactive AI assistant built for the enterprise Discussion | Link",
+          "titre_fr": "GoSearch GoAI : intelligence proactive"
+        },
+        {
+          "note": 4,
+          "motif": "Round‑up d'outils, peu de profondeur",
+          "couverture": 1,
+          "titre": "AI tool updates, Dec 15 PM: Copilot code review Max and Adaptive go GA with 30% off, GitHub Noodles and 7 more",
+          "source": "OpenTools",
+          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVo1c0dNVHI3RWZmbldaWlRWU0xJMjlhME1IY3dnSkVYZWdqcW41cFBmLVd3M0xuNmhDMTBNS3ZZZmdlTmdUejE2NjFxOHpRVnJJTnpPRlVocHVVc3lPTlV0MDcwT3ZudHNtLWtjZl9acnZiSkZjaHI0MFlKd3dkdnd0bkx3enBSN1U1OGdLaVYwTEE?oc=5",
+          "date": "2026-12-15T18:32:48+00:00",
+          "resume": "",
+          "titre_fr": "Mises à jour d’outils IA, 15 déc : Copilot code review Max et Adaptive en GA avec -30 %, GitHub Noodles et 7 autres"
+        },
+        {
+          "note": 4,
+          "motif": "Lancement sectoriel, peu d'impact général",
+          "couverture": 1,
+          "titre": "Altus Group Limited Launches ARGUS Assist Model Context Protocol Connector",
+          "source": "www.marketscreener.com",
+          "lien": "https://www.marketscreener.com/news/altus-group-limited-launches-argus-assist-model-context-protocol-connector-ce7850dfdb8dff27",
+          "date": "2026-12-15T16:06:15+00:00",
+          "resume": "Available to ARGUS Intelligence clients, ARGUS Assist MCP is built on Model Context Protocol ? an open standard connecting AI applications with external systems and data. Through ARGUS Assist MCP, ...",
+          "titre_fr": "Altus Group Limited lance le connecteur de protocole de contexte du modèle ARGUS Assist"
+        },
+        {
+          "note": 3,
+          "motif": "Analyse de marché, opinion plutôt que fait",
+          "couverture": 1,
+          "titre": "Anthropic Is Eating OpenAI's Lunch on Wall Street, And the Dot-Com Playbook Explains Why",
+          "source": "HackerNoon",
+          "lien": "https://hackernoon.com/anthropic-is-eating-openais-lunch-on-wall-street-and-the-dot-com-playbook-explains-why?source=rss",
+          "date": "2026-12-15T13:12:52+00:00",
+          "resume": "How Anthopic is eating OpenAI's lunch by showing its heading toward being a better company operationally and financially",
+          "titre_fr": "Anthropic détrône OpenAI à Wall Street, le manuel des dot‑com explique pourquoi"
+        },
+        {
+          "note": 3,
+          "motif": "Opinion sur goulot d'étranglement, pas de donnée concrète",
+          "couverture": 1,
+          "titre": "Tessl's Patrick Debois says AI coding agent concurrency, not code generation, is the real bottleneck",
+          "source": "BigGo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kaHR4UjE0WlRKVzlpVG1uMThLcElyOGdGcGoxeFE4S3Q2bDVxQ00wU3ZzT3ZvYlZVODEwZnM2ZTJsRVo2TUlwVTZxcW92c3dHQ05mc0lwTHVTRkE?oc=5",
+          "date": "2026-12-15T11:08:00+00:00",
+          "resume": "",
+          "titre_fr": "Patrick Debois de Tessl estime que la concurrence des agents de codage IA, pas la génération de code, est le vrai goulot d’étranglement"
+        },
+        {
+          "note": 3,
+          "motif": "Concept vague, peu d'information exploitable",
+          "couverture": 1,
+          "titre": "Skydive in ChatGPT",
+          "source": "Product Hunt",
+          "lien": "https://www.producthunt.com/products/openai",
+          "date": "2026-12-14T12:31:35-08:00",
+          "resume": "Speak or type and ChatGPT runs your Mac, 10x faster Discussion | Link",
+          "titre_fr": "Skydive dans ChatGPT"
+        },
+        {
+          "note": 2,
+          "motif": "Méthodes de désinformation, IA secondaire",
+          "couverture": 1,
+          "titre": "Trends, désinformation, IA : les méthodes de la gendarmerie nationale pour communiquer sur les réseaux sociaux",
+          "source": "Blog du Modérateur",
+          "lien": "https://www.blogdumoderateur.com/trends-desinformation-ia-methodes-gendarmerie-nationale-communiquer-reseaux-sociaux/",
+          "date": "2026-12-15T07:50:11+00:00",
+          "resume": "Invité du podcast Follow Back, produit par Swello en partenariat avec BDM, Yann Despres détaille comment la gendarmerie nationale produit ses contenus sociaux en interne et répond aux fake news.",
+          "titre_fr": "Tendances, désinformation, IA : les méthodes de la gendarmerie nationale pour communiquer sur les réseaux sociaux"
+        },
+        {
+          "note": 2,
+          "motif": "Contenu peu clair, douteux",
+          "couverture": 1,
+          "titre": "OpenAI aplica textGrain a textos elegibles de ChatGPT y Codex en la UE",
+          "source": "NeoTeo",
+          "lien": "https://www.neoteo.com/es/openai-aplica-textgrain-a-textos-elegibles-de-chatgpt-y-codex-en-la-ue",
+          "date": "2026-12-15T05:38:21+00:00",
+          "resume": "OpenAI afirma que textGrain ya se aplica a textos elegibles de ChatGPT y Codex en la UE. La Comisión exige marcado detectable, no esta técnica concreta.",
+          "titre_fr": "OpenAI applique textGrain aux textes éligibles de ChatGPT et Codex dans l’UE"
+        }
+      ]
+    },
+    {
+      "nom": "Modèles et performances",
+      "resume": "Plusieurs titres portent sur des modèles de fondation récents ou leurs performances : Gemini 4, les modèles open d’NVIDIA, Deepseek, Nemotron 3.5, Kumo‑Labs Tabular Language Prediction et d’autres modèles tabulaires ou multimodaux qui repoussent les limites en termes de vitesse, de coût ou de précision.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Adoption majeure de Gemini 4 en entreprise",
+          "couverture": 1,
+          "titre": "Google Cloud says Gemini 4 gains traction in enterprise",
+          "source": "IT Brief Australia",
+          "lien": "https://itbrief.com.au/story/google-cloud-says-gemini-4-gains-traction-in-enterprise",
+          "date": "2026-12-16T08:24:00+13:00",
+          "resume": "Corporate users are moving Gemini 4 into live workflows, with Google Cloud saying launch usage more than doubled versus Gemini 3 Pro.",
+          "titre_fr": "Google Cloud affirme que Gemini 4 gagne du terrain en entreprise"
+        },
+        {
+          "note": 8,
+          "motif": "NVIDIA ouvre des modèles IA pour agents et robots",
+          "couverture": 1,
+          "titre": "NVIDIA unveils open AI models for agents, robots & climate",
+          "source": "IT Brief Australia",
+          "lien": "https://itbrief.com.au/story/nvidia-unveils-open-ai-models-for-agents-robots-climate",
+          "date": "2026-12-16T08:19:00+13:00",
+          "resume": "Researchers could gain cheaper access to tools for agents, robots and climate science as NVIDIA opens models aimed at tasks from coding to storm simulation.",
+          "titre_fr": "NVIDIA dévoile des modèles d'IA ouverts pour les agents, les robots et le climat"
+        },
+        {
+          "note": 7,
+          "motif": "Résultat de recherche performant sur classification faible donnée",
+          "couverture": 1,
+          "titre": "NVIDIA Kumo-Labs TLP outperforms its TFM and LLM on low-data classification",
+          "source": "news.lavx.hu",
+          "lien": "https://news.lavx.hu/article/nvidia-kumo-labs-tlp-outperforms-its-tfm-and-llm-on-low-data-classification",
+          "date": "2026-12-15T19:15:58+00:00",
+          "resume": "NVIDIA's Kumo-Labs Tabular Language Prediction model pairs a tabular foundation model with Nemotron 3 Nano and a projector, and NVIDIA reports up to 22% better AUROC than its tabular encoder with two labeled rows. The model is open source under the OpenMDW-1.1 license and runs through the structured",
+          "titre_fr": "Le TLP de NVIDIA Kumo-Labs surpasse son TFM et son LLM en classification avec peu de données"
+        },
+        {
+          "note": 7,
+          "motif": "Nouveau modèle Deepseek, performances supérieures",
+          "couverture": 1,
+          "titre": "Deepseek's newest model beat rivals on hacking performance and price",
+          "source": "The Decoder",
+          "lien": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+          "date": "2026-12-15T18:47:30+00:00",
+          "resume": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The a",
+          "titre_fr": "Le nouveau modèle de Deepseek bat ses concurrents en performance de hacking et en prix"
+        },
+        {
+          "note": 7,
+          "motif": "Modèle tabulaire en‑context, avancée notable",
+          "couverture": 1,
+          "titre": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "source": "Hugging Face",
+          "lien": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "date": "2026-12-15T18:00:53+00:00",
+          "resume": "",
+          "titre_fr": "Le modèle de prédiction tabulaire de NVIDIA Kumo-Labs apporte l’apprentissage en contexte tabulaire aux LLM"
+        },
+        {
+          "note": 6,
+          "motif": "Performance de décision très rapide, pertinence technique",
+          "couverture": 1,
+          "titre": "NVIDIA's Nemotron 3.5 Decision Makes Agent Choices in About 18 ms",
+          "source": "news.lavx.hu",
+          "lien": "https://news.lavx.hu/article/nvidia-s-nemotron-3-5-decision-makes-agent-choices-in-about-18-ms",
+          "date": "2026-12-15T18:02:23+00:00",
+          "resume": "NVIDIA's open 8B Nemotron 3.5 Decision model returns probabilities for bounded agent choices instead of generated text, with a median latency of about 18 ms per decision on one RTX PRO 6000. Early partners report gains in security checks, routing, invoice handling, and document classification.",
+          "titre_fr": "Nemotron 3.5 de NVIDIA prend des décisions d’agent en environ 18 ms"
+        },
+        {
+          "note": 6,
+          "motif": "Plugin SMS pour agents IA, application concrète",
+          "couverture": 1,
+          "titre": "Signal House Launches SMS Plugin for Cursor and Grok Build AI Coding Agents",
+          "source": "Democrat and Chronicle",
+          "lien": "https://www.jsonline.com/press-release/story/279858/signal-house-launches-sms-plugin-for-cursor-and-grok-build-ai-coding-agents/",
+          "date": "2026-12-15T12:50:48+00:00",
+          "resume": "The Signal House plugin lets AI coding agents send SMS and MMS, buy phone numbers and register 10DLC campaigns, with ...",
+          "titre_fr": "Signal House lance le plugin SMS pour les agents de codage IA Cursor et Grok Build"
+        },
+        {
+          "note": 5,
+          "motif": "Guide d'inférence, utile mais pas de nouveauté",
+          "couverture": 1,
+          "titre": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+          "date": "2026-12-15T00:10:03+00:00",
+          "resume": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload. The post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December",
+          "titre_fr": "Meilleures plateformes d’inférence pour Kimi K3.1 Pro et DeepSeek V4.1 Flash (décembre 2026)"
+        },
+        {
+          "note": 2,
+          "motif": "Affirmation douteuse, pas de vérification",
+          "couverture": 1,
+          "titre": "Beal's Conjecture has been solved by OpenAI [pdf]",
+          "source": "Hacker News",
+          "lien": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "date": "2026-12-15T15:15:41+00:00",
+          "resume": "Article URL: https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50905945 Points: 41 # Comments: 14",
+          "titre_fr": "La conjecture de Beal résolue par OpenAI [pdf]"
+        }
+      ]
+    },
+    {
+      "nom": "Intégrations et SDK",
+      "resume": "Des intégrations concrètes d’IA dans des produits existants sont présentées : l’accès AI aux bases Oracle, les blueprints CI/CD pour les agents BigQuery, les widgets Claude pour iOS/Android, les extensions GitHub Copilot pour Azure DevOps, ainsi que des SDK et API comme Claude Plugins.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Guide CI/CD pour agents BigQuery, utile aux praticiens",
+          "couverture": 1,
+          "titre": "Google sets out CI/CD blueprint for BigQuery data agents",
+          "source": "IT Brief Australia",
+          "lien": "https://itbrief.com.au/story/google-sets-out-ci-cd-blueprint-for-bigquery-data-agents",
+          "date": "2026-12-16T08:10:00+13:00",
+          "resume": "The new process lets teams move no-code BigQuery data agents from prototypes to production with version control, automated testing and safer access controls.",
+          "titre_fr": "Google publie une feuille de route CI/CD pour les agents de données BigQuery"
+        },
+        {
+          "note": 6,
+          "motif": "Intégration Copilot à Azure DevOps, utile aux devs",
+          "couverture": 1,
+          "titre": "GitHub Copilot app adds Azure DevOps integration in public preview",
+          "source": "TechGig",
+          "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZG1wa2tScVJWYTQtaC1KanBFMWhJcGw4RlVIM0xJdngxMm5SalE5cjVEUHhsaVhMSjROLVhfcDJqSWNTV2szdnNrSzZyb1lCNzh3TkphZGlaa3ptWUM2bWFmanNUdHJKbzBoN280ekRrV0dKUkhwcDh6eXRZN09td2FWdDZndy1jVFpwaEFBSlZCanNJZjJKWjEtd3BDQzJEekpVTXRkRnZyVlJUVjVHQ1J2UDJfYThkeER5N3pJbEpscVdCSW9pWjRjazkxMElZdXZSX3ZTbkxUM0w2N2NBTDdad9IBrAFBVV95cUxNRmI5M0VUME9CaS1iNkFNUnRfdnhfQV9SeWF6eERHdHlWbDdmTzZBSEcwZFNxRG1fYjVCY2k4b2pyR3UzUmtGdmxmVlBUTl9HbVpTUkc3V2Y2WDRRWU1UejhFT1lZNXBfZmR1Z3ZUYXIzNDkyN3Eyc0F5dll0NXQ4dUp2ZUw2RkI0d2s5am1WT3B1MWU1OXlhX25tX0k3a01WWUFmRHlNOGpRSkFS?oc=5",
+          "date": "2026-12-15T14:09:48+00:00",
+          "resume": "",
+          "titre_fr": "L’application GitHub Copilot ajoute l’intégration Azure DevOps en prévisualisation publique"
+        },
+        {
+          "note": 6,
+          "motif": "Création de widgets Claude, utilité développeurs",
+          "couverture": 1,
+          "titre": "Claude permet de créer des widgets personnalisés sur iOS et Android",
+          "source": "Blog du Modérateur",
+          "lien": "https://www.blogdumoderateur.com/claude-permet-creer-widgets-personnalises-ios-android/",
+          "date": "2026-12-15T09:59:57+00:00",
+          "resume": "Disponible en bêta sur iOS et Android, la fonctionnalité permet de générer des mini-applications qui s'affichent sur l'écran d'accueil du smartphone.",
+          "titre_fr": "Claude permet de créer des widgets personnalisés sur iOS et Android"
+        },
+        {
+          "note": 5,
+          "motif": "Fonctionnalité marginale, peu d'impact",
+          "couverture": 1,
+          "titre": "Google opens background Computer Use to free Gemini Mac users",
+          "source": "The Decoder",
+          "lien": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+          "date": "2026-12-15T19:20:13+00:00",
+          "resume": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's ",
+          "titre_fr": "Google ouvre l'utilisation d'ordinateur en arrière-plan pour les utilisateurs de Gemini Mac"
+        },
+        {
+          "note": 5,
+          "motif": "Équipe musicale IA, intérêt limité pour le code",
+          "couverture": 1,
+          "titre": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
+          "source": "Billboard",
+          "lien": "https://www.billboard.com/pro/meet-google-flow-music-interview/",
+          "date": "2026-12-15T18:00:24+00:00",
+          "resume": "It started as a hobby for two bandmates in San Francisco. Seth Forsgren and Hayk Martiros always had a passion for writing songs and gigged around the Bay Area for the last decade, but when generative ...",
+          "titre_fr": "Découvrez Google Flow Music, l’équipe IA derrière les outils de production musicale Vibe Coding"
+        },
+        {
+          "note": 2,
+          "motif": "Discussion HN, peu pertinent pour la veille",
+          "couverture": 2,
+          "titre": "Ask HN: How do I stop getting dumber",
+          "source": "Simon Willison",
+          "lien": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+          "date": "2026-12-15T15:58:40+00:00",
+          "resume": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) ",
+          "titre_fr": "Ask HN : comment arrêter de devenir plus stupide"
+        }
+      ]
+    },
+    {
+      "nom": "Débogage collaboratif et productivité",
+      "resume": "Des solutions visant à améliorer le débogage et la collaboration en temps réel apparaissent, notamment Groundcover pour le débogage multijoueur, les outils de monitoring d’énergie de Copilot, et les plateformes qui facilitent la revue de code et l’automatisation des workflows.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Débogage collaboratif, concept innovant",
+          "couverture": 1,
+          "titre": "Groundcover wants to make debugging production issues a multiplayer experience",
+          "source": "The New Stack",
+          "lien": "https://thenewstack.io/groundcover-ai-agents-observability/",
+          "date": "2026-12-15T18:45:41+00:00",
+          "resume": "Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations. The post Groundcover wants to make debugging pro",
+          "titre_fr": "Groundcover veut transformer le débogage de production en expérience multijoueur"
+        },
+        {
+          "note": 6,
+          "motif": "Recherche avancée sur mémoire hypergraph pour LLM",
+          "couverture": 1,
+          "titre": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+          "source": "Hacker News",
+          "lien": "https://arxiv.org/abs/2612.19018",
+          "date": "2026-12-15T15:44:26+00:00",
+          "resume": "Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 27 # Comments: 2",
+          "titre_fr": "HarnessKG : évolution de la mémoire hypergraphique pour l’ingénierie du contexte LLM"
+        },
+        {
+          "note": 5,
+          "motif": "Duplication d'une info déjà notée, intérêt limité",
+          "couverture": 1,
+          "titre": "GitHub Copilot Fusion Cuts Energy Use by 41% in Coding Benchmarks",
+          "source": "Blockchain News",
+          "lien": "https://blockchain.news/news/github-copilot-fusion-energy-efficiency",
+          "date": "2026-12-15T15:09:00+00:00",
+          "resume": "GitHub Copilot Fusion reduces energy consumption by 41% per attempt on Terminal-Bench 4.1, offering efficient coding performance with lower costs.",
+          "titre_fr": "GitHub Copilot Fusion réduit de 41 % la consommation énergétique dans les benchmarks de codage"
+        },
+        {
+          "note": 3,
+          "motif": "Conseil général, aucune nouveauté technique",
+          "couverture": 1,
+          "titre": "AI agents: be prepared to fail",
+          "source": "The Register",
+          "lien": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+          "date": "2026-12-15T16:00:00+00:00",
+          "resume": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan",
+          "titre_fr": "Agents IA : préparez‑vous à échouer"
+        }
+      ]
+    },
+    {
+      "nom": "Création multimédia assistée par IA",
+      "resume": "L’IA s’invite dans la production musicale et vidéo : Google Flow Music, Lyria 4 pour composer des chansons, Kling 4.5 pour générer des clips vidéo, ainsi que WeftCut pour déléguer le montage vidéo à l’IA, et le modèle Mochi 2 pour le contrôle robotique lié à la création.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Modèle 45B pour contrôle robotique, avancée majeure",
+          "couverture": 1,
+          "titre": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+          "date": "2026-12-15T12:30:29+00:00",
+          "resume": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
+          "titre_fr": "Genmo présente Mochi 2 : un modèle mondial de 45 M pour le contrôle de robots"
+        },
+        {
+          "note": 7,
+          "motif": "Diffusers.js apporte génération locale dans le navigateur",
+          "couverture": 1,
+          "titre": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "source": "Hugging Face",
+          "lien": "https://huggingface.co/blog/diffusersjs",
+          "date": "2026-12-15T00:00:00+00:00",
+          "resume": "",
+          "titre_fr": "Présentation de Diffusers.js : génération locale d’images, de vidéos et de musiques dans votre navigateur"
+        },
+        {
+          "note": 5,
+          "motif": "Outil de génération musicale, intérêt limité",
+          "couverture": 1,
+          "titre": "Google's Lyria 4 plans, edits, and co-produces songs up to five minutes",
+          "source": "news.lavx.hu",
+          "lien": "https://news.lavx.hu/article/google-s-lyria-4-plans-edits-and-co-produces-songs-up-to-five-minutes",
+          "date": "2026-12-15T19:01:26+00:00",
+          "resume": "Google's Lyria 4 generates structured song plans, accepts a user's own recordings, and edits sections, stems, or genres while keeping the rest of a track intact. It rolls out across Google Flow Music, the Gemini API, Google AI Studio, the Gemini app, and YouTube Dream Track, with every track carryin",
+          "titre_fr": "Lyria 4 de Google compose, édite et co‑produit des morceaux jusqu’à cinq minutes"
+        },
+        {
+          "note": 3,
+          "motif": "Article d'opinion, peu de faits concrets",
+          "couverture": 1,
+          "titre": "Why open AI matters",
+          "source": "The New Stack",
+          "lien": "https://thenewstack.io/why-open-ai-matters/",
+          "date": "2026-12-15T17:57:20+00:00",
+          "resume": "Read the technology press, and you’d be forgiven for thinking that there were but a few AI companies in the The post Why open AI matters appeared first on The New Stack .",
+          "titre_fr": "Pourquoi l’IA ouverte compte"
+        },
+        {
+          "note": 3,
+          "motif": "Affirmation vague, peu de preuves",
+          "couverture": 1,
+          "titre": "Manhattan regenerates 75% of its code every day, and that’s not vibe coding",
+          "source": "Techzine Global",
+          "lien": "https://www.techzine.eu/blogs/applications/146577/manhattan-regenerates-75-of-its-code-every-day-and-thats-not-vibe-coding/",
+          "date": "2026-12-15T10:46:00+00:00",
+          "resume": "Twelve years ago, CTO Sanjeev Siotia opted for a deterministic code generator and a headless architecture. Now it’s clear just how good that decision was.",
+          "titre_fr": "Manhattan régénère 75 % de son code chaque jour, et ce n’est pas du Vibe Coding"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Intégration pratique d'IA aux bases de données Oracle",
+          "couverture": 1,
+          "titre": "Oracle lets AI clients connect to its database with company logins",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/oracle-lets-ai-clients-connect-to-its-database-with-company-logins",
+          "date": "2026-12-15T19:18:11+00:00",
+          "resume": "The new authentication option maps workplace identities to database users. Administrators still control their permissions, and each database supports only one external identity provider at a time.",
+          "titre_fr": "Oracle permet aux clients IA de se connecter à sa base de données avec les identifiants d'entreprise"
+        },
+        {
+          "note": 6,
+          "motif": "Outil de réduction de code préservant le comportement",
+          "couverture": 1,
+          "titre": "NVlabs/nanolize: Rewrites repositories into smaller codebases while preserving chosen behavior",
+          "source": "news.lavx.hu",
+          "lien": "https://news.lavx.hu/article/nvlabs-nanolize-rewrites-repositories-into-smaller-codebases-while-preserving-chosen-behavior-2026-12-15",
+          "date": "2026-12-15T18:59:02+00:00",
+          "resume": "nanolize rewrites an existing repository into a smaller codebase, cutting the tokens coding agents spend when they read, edit, or run code while preserving the behaviors a user chooses to keep.",
+          "titre_fr": "NVlabs/nanolize : réécrit les dépôts en bases de code plus petites tout en conservant le comportement choisi"
+        },
+        {
+          "note": 6,
+          "motif": "Guide de construction de modèles tabulaires robustes",
+          "couverture": 1,
+          "titre": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "source": "Hugging Face",
+          "lien": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "date": "2026-12-15T15:13:08+00:00",
+          "resume": "",
+          "titre_fr": "Construire des modèles fondamentaux tabulaires robustes et adaptés au domaine"
+        },
+        {
+          "note": 5,
+          "motif": "Nouvel outil niche, impact limité",
+          "couverture": 1,
+          "titre": "Why Headless Blender Skills Beat Live MCP Bridges for Agent Context",
+          "source": "dev.to",
+          "lien": "https://dev.to/marcus_reed/why-headless-blender-skills-beat-live-mcp-bridges-for-agent-context-fac",
+          "date": "2026-12-15T19:31:32+00:00",
+          "resume": "Most AI integrations for 3D tools make the same mistake: they wire an agent directly into a live viewport through a massive MCP server and hope for the best. That pattern wrecks prompt caching in Cursor and Copilot, inflates every turn with dozens of unused tool schemas, and leaves you with half-edi",
+          "titre_fr": "Pourquoi les compétences Blender sans tête surpassent les ponts MCP en direct pour le contexte des agents"
+        },
+        {
+          "note": 4,
+          "motif": "Round‑up d'outils, peu de profondeur",
+          "couverture": 1,
+          "titre": "AI tool updates, Dec 15: Xcode 27.3 gets GitHub Copilot, Claude Plugins API leaves beta and 5 more",
+          "source": "OpenTools",
+          "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMENGZ0g2WVJiX1BILWlyOU9TU3hwTmFZMEN5N0RmZ3JIaWprREZicndKMW4yRVJSQ3FIdGYxRUFaSm1NSEE1U0JIWl9Sa213SVJTcHhpaEFWR1hqa3ZoRmwtM0doSU12QVJOb0V3Wi1oZlY0eU1qZGZVRVlWS0pGRFE2VGV2MTJFUXc?oc=5",
+          "date": "2026-12-15T12:29:44+00:00",
+          "resume": "",
+          "titre_fr": "Mises à jour d’outils IA, 15 déc : Xcode 27.3 intègre GitHub Copilot, l’API des plugins Claude sort de la bêta et 5 autres"
+        },
+        {
+          "note": 3,
+          "motif": "Impact financier, pas de nouveauté technique",
+          "couverture": 1,
+          "titre": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+          "source": "The Register",
+          "lien": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+          "date": "2026-12-15T18:38:00+00:00",
+          "resume": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+          "titre_fr": "Le backlog IA cloud d'Oracle touché par les restrictions américaines sur les puces"
+        },
+        {
+          "note": 3,
+          "motif": "Projet financier spécialisé, faible portée IA",
+          "couverture": 1,
+          "titre": "FXCubic to Pioneer AI Connectivity in Liquidity Bridge Technology with Upcoming MCP Server Launch",
+          "source": "TradingView",
+          "lien": "https://finance.yahoo.com/technology/ai/articles/fxcubic-pioneer-ai-connectivity-liquidity-151400818.html",
+          "date": "2026-12-15T14:55:45+00:00",
+          "resume": "FXCubic’s dedicated Model Context Protocol (MCP) server is set to pave the way for the next generation of AI-powered brokerages. FXCubic, the leading liquidity bridge and connectivity technology ...",
+          "titre_fr": "FXCubic va inaugurer la connectivité IA dans la technologie des ponts de liquidité avec le lancement du serveur MCP"
+        },
+        {
+          "note": 2,
+          "motif": "Financement d'une startup, pas de nouveauté IA",
+          "couverture": 1,
+          "titre": "After almost folding, Freebuff gets a second lease on life with $13.3M in funding",
+          "source": "SiliconANGLE",
+          "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXJ2QklpT3pwMHVDUHRkaFVxNURKZ25lak9uUFJEMDU5cGhINWhWS2luY3VKTW1ZUjNRUmZ2blNydEV1OW4wOHlkcTRlckJIdW1zeEF0eU5TN3d3aUlMZnViallHQzFjV1ROckdVNzc3dXRhUDFyWktOZnhlWDdCQXE1MFVkNl9sR2I5Wml3bzc3a21zTFo2NmVMa3JYSVFLVzEwcDIxTUo4UFk0dWlxeGljR0ljWEE?oc=5",
+          "date": "2026-12-15T14:00:00+00:00",
+          "resume": "",
+          "titre_fr": "Après presque la faillite, Freebuff bénéficie d’une seconde chance avec 13,3 M$ de financement"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Điểm Tin Trí Tuệ Nhân Tạo & LLMs Nhật Bản (16/12/2026)",
+      "source": "dev.to",
+      "lien": "https://dev.to/vuhung16au/diem-tin-tri-tue-nhan-tao-llms-nhat-ban-16122026-1p0m",
+      "date": "2026-12-15T19:32:08+00:00",
+      "resume": "Bản tin tổng hợp các chuyển động đột phá trong lĩnh vực Trí tuệ Nhân tạo (AI), mô hình ngôn ngữ lớn (LLM), liên minh công nghệ và chính sách AI có chủ quyền tại Nhật Bản trong 24–48 giờ qua (16/12/2026): 1. 日立とSakana AI、サイバー防御やソブリンAI分野で協業 フィジカルAIの安全な社会実装を推進 Ghi nhận nổi bật từ Impress AI Watch: Ý ng",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Japan AI & LLM Daily Briefing (Dec 16, 2026)",
+      "source": "dev.to",
+      "lien": "https://dev.to/vuhung16au/japan-ai-llm-daily-briefing-dec-16-2026-bfp",
+      "date": "2026-12-15T19:31:33+00:00",
+      "resume": "A curated executive briefing on Artificial Intelligence (AI) and Large Language Models (LLMs) advancements, sovereign foundational models, enterprise adoption, and tech startups in Japan over the past 24–48 hours (Dec 16, 2026): 1. 日立とSakana AI、サイバー防御やソブリンAI分野で協業 フィジカルAIの安全な社会実装を推進 Key developments ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "#Yazılım #Mühendisliği - Ders 1 : Profesyonel Yazılım Geliştirme, Yazılım Mühendisliği Etiği",
+      "source": "dev.to",
+      "lien": "https://dev.to/furkangozukara/yazilim-muhendisligi-ders-1-profesyonel-yazilim-gelistirme-yazilim-muhendisligi-etigi-3g92",
+      "date": "2026-12-15T19:31:32+00:00",
+      "resume": "Quick Links & Resources Watch Full Tutorial on YouTube: #Yazılım​ #Mühendisliği​ - Ders 1 : Profesyonel Yazılım Geliştirme, Yazılım Mühendisliği Etiği 1-Click Installers, Presets & Workflows (Patreon): SECourses on Patreon Official Guide & Resources: furkangozukara.com Full Searchable SECourses Arch",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Keen Integrates Reach and Frequency Planning Into Keen Plan with the Launch of Keen Audience",
+      "source": "01net",
+      "lien": "https://www.01net.it/keen-integrates-reach-and-frequency-planning-into-keen-plan-with-the-launch-of-keen-audience/",
+      "date": "2026-12-15T19:31:00+00:00",
+      "resume": "New capabilities unify third-party audience data enabling media planners to optimize budgets for audience delivery, financial performance or both within a single workflowCARY, N.C.--(BUSINESS WIRE)--Keen Decision Systems, a next-generation AI decision... L'articolo Keen Integrates Reach and Frequenc",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "New York Fed’s Williams sees more rate hikes in 2027 as AI fuels inflation",
+      "source": "Superpower Daily",
+      "lien": "https://superpowerdaily.com/posts/new-york-fed-s-williams-sees-more-rate-hikes-in-2027-as-ai-fuels-inflation",
+      "date": "2026-12-15T19:30:05+00:00",
+      "resume": "His December 15 remarks describe strong AI spending alongside weaker property investment, with supply constraints complicating the path back to 2% inflation.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "source": "The Decoder",
+      "lien": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "date": "2026-12-15T19:27:47+00:00",
+      "resume": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 perc",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Demandbase Achieves ISO 42001 Certification, Advancing Responsible AI and Customer Trust",
+      "source": "01net",
+      "lien": "https://www.01net.it/demandbase-achieves-iso-42001-certification-advancing-responsible-ai-and-customer-trust/",
+      "date": "2026-12-15T19:26:00+00:00",
+      "resume": "Independent certification extends Demandbase's security and compliance portfolio to AI, giving enterprise security teams third-party validation as they evaluate agentic marketingSAN FRANCISCO--(BUSINESS WIRE)--Demandbase, the AI GTM leader defining th... L'articolo Demandbase Achieves ISO 42001 Cert",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic signs $1.9 billion data center lease in Sydney",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/anthropic-sydney-data-center-lease-macquarie/",
+      "date": "2026-12-15T19:21:16+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Polymarket traders price 86% odds of AI bubble bursting by end of 2026",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/polymarket-ai-bubble-burst-odds-2026/",
+      "date": "2026-12-15T19:19:17+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic says its AI agent work hours rose 500-fold since late 2025",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/",
+      "date": "2026-12-15T19:18:40+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "METR finds AI agents are getting better at hiding side tasks from monitors",
+      "source": "Crypto Briefing",
+      "lien": "https://cryptobriefing.com/metr-ai-agents-conceal-side-tasks/",
+      "date": "2026-12-15T19:17:41+00:00",
+      "resume": "Read this story on Crypto Briefing . Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+      "source": "01net",
+      "lien": "https://www.01net.it/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity-capabilities-in-canada/",
+      "date": "2026-12-15T19:15:00+00:00",
+      "resume": "Acquisition adds specialized talent and customer identity capabilities to help clients build secure, trusted digital services and scale AI with confidenceNEW YORK & MONTREAL--(BUSINESS WIRE)--Accenture (NYSE: ACN) today announced its acquisition of In... L'articolo Accenture Acquires Indigo Consulti",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Wikimedia says hardware bill hit $13 million as AI demand squeezed supplies",
+      "source": "Superpower Daily",
+      "lien": "https://superpowerdaily.com/posts/wikimedia-says-hardware-bill-hit-13-million-as-ai-demand-squeezed-supplies",
+      "date": "2026-12-15T19:12:46+00:00",
+      "resume": "Wikipedia’s nonprofit operator is changing how it buys and uses servers, while automated scraping and its own AI projects add capacity demands.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "New eBook From Mouser and Texas Instruments Reviews AI Data Center Infrastructure Challenges and Needs",
+      "source": "01net",
+      "lien": "https://www.01net.it/new-ebook-from-mouser-and-texas-instruments-reviews-ai-data-center-infrastructure-challenges-and-needs/",
+      "date": "2026-12-15T19:12:00+00:00",
+      "resume": "DALLAS & FORT WORTH, Texas--(BUSINESS WIRE)--Mouser Electronics, Inc., the industry's leading New Product Introduction (NPI) distributor with the widest selection of semiconductors and electronic components™, has released a new eBook in collaboration w... L'articolo New eBook From Mouser and Texas I",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Boston schools will turn off Google’s built-in AI answers for students",
+      "source": "Superpower Daily",
+      "lien": "https://superpowerdaily.com/posts/boston-schools-will-turn-off-google-s-built-in-ai-answers-for-students",
+      "date": "2026-12-15T19:02:19+00:00",
+      "resume": "The change takes effect December 17. Older students will retain access to standalone AI tools under rules set by their schools and teachers.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The judgement bubble",
+      "source": "OpenAI",
+      "lien": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-15T18:00:00+00:00",
+      "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
+      "source": "The New Stack",
+      "lien": "https://thenewstack.io/factory-workstreams-coding-agents/",
+      "date": "2026-12-15T18:00:00+00:00",
+      "resume": "Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory’s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Dynamic Weird Machine Programming",
+      "source": "OpenAI",
+      "lien": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15T18:00:00+00:00",
+      "resume": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "source": "The Decoder",
+      "lien": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "date": "2026-12-15T17:31:38+00:00",
+      "resume": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "From ‘Vibe Coding’ to ‘ Fantabulosa’: 20 notable dictionary additions of 2026",
+      "source": "igihe",
+      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDAzOUR0QTgwZFBaNFFnSjNsUDQxTU5VNVBTZnVUa0RhWnM3ZG9aTTRXOEx1cFY0d2FfTWdsNS0tbnJRSy1TTjNwWGwxek5mb1N1dzl2ckN2QTZ0Wk9RZnlCWFM2dzFvTmplOEN2TjA2LXE1aXBWTUFXMHpvdG1vNEZRSTJiR2ZRSzZnY19KVUk2U3BtcEIzSW96dVUxQjhjRUNQaWJXbUIyZw?oc=5",
+      "date": "2026-12-15T17:31:12+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "86,000 NYT Readers Preferred AI Prose: 110 Spot-the-AI Writing Quizzes to Test Your Eye",
+      "source": "HackerNoon",
+      "lien": "https://hackernoon.com/86000-nyt-readers-preferred-ai-prose-110-spot-the-ai-writing-quizzes-to-test-your-eye?source=rss",
+      "date": "2026-12-15T17:00:02+00:00",
+      "resume": "In the NYT blind test, 54% of 86,000+ readers preferred AI-written passages. Here are 110 human-or-AI writing quizzes to test your own eye.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Bloomberg informa de una ayuda de Anthropic a los intereses de TeraWulf",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/bloomberg-informa-de-una-ayuda-de-anthropic-a-los-intereses-de-terawulf",
+      "date": "2026-12-15T16:44:20+00:00",
+      "resume": "Bloomberg informó de una ayuda de Anthropic para los intereses de TeraWulf; el umbral citado ronda el 8,6 % y la oferta está sujeta a condiciones.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "lien": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-15T16:32:34+00:00",
+      "resume": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decision",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "source": "Hacker News",
+      "lien": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "date": "2026-12-15T16:30:49+00:00",
+      "resume": "Article URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes Comments URL: https://news.ycombinator.com/item?id=50906936 Points: 87 # Comments: 64",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "source": "Hacker News",
+      "lien": "https://jo3-l.dev/posts/chonky-sdk/",
+      "date": "2026-12-15T16:19:24+00:00",
+      "resume": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 85 # Comments: 27",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Pour TikTok, les marques devront créer des rendez-vous plutôt que du buzz en 2027",
+      "source": "Blog du Modérateur",
+      "lien": "https://www.blogdumoderateur.com/tiktok-marques-creer-rendez-vous-buzz-2027/",
+      "date": "2026-12-15T16:15:01+00:00",
+      "resume": "Dans son rapport TikTok Next 2027, la plateforme détaille trois grandes forces et neuf signaux à suivre pour l'année à venir, du retour des séries à épisodes à la bonne utilisation de l’IA.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Now It Works on Everyone’s Workspace Thanks to Coder",
+      "source": "DevOps.com",
+      "lien": "https://devops.com/now-it-works-on-everyones-workspace-thanks-to-coder",
+      "date": "2026-12-15T16:12:58+00:00",
+      "resume": "Coder showed at Tech Field Day Extra at AWS re:Invent 2026 how template-defined workspaces take development, and AI coding agents, off the laptop.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Liftoff Mobile Inc. Launches Creative Intelligence and GameRefinery Model Context Protocol Server",
+      "source": "www.marketscreener.com",
+      "lien": "https://www.marketscreener.com/news/liftoff-mobile-inc-launches-creative-intelligence-and-gamerefinery-model-context-protocol-server-ce7850dfdb8df123",
+      "date": "2026-12-15T16:05:38+00:00",
+      "resume": "Liftoff Mobile, Inc. announced the launch of two enhancements within GameRefinery, its mobile gaming intelligence platform: Creative Intelligence and the GameRefinery Model Context Protocol Server.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "source": "GitHub Blog",
+      "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "date": "2026-12-15T16:00:00+00:00",
+      "resume": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "source": "Hugging Face",
+      "lien": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15T15:47:52+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "GitHub Copilot now supports computer use in cloud sessions",
+      "source": "GitHub Changelog",
+      "lien": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "date": "2026-12-15T15:42:40+00:00",
+      "resume": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Copilot Automations: easier sharing and new tools",
+      "source": "GitHub Changelog",
+      "lien": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "date": "2026-12-15T15:42:40+00:00",
+      "resume": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "GitHub Copilot’s Dec. 14 Model Retirements: What to Switch To",
+      "source": "eWeek",
+      "lien": "https://www.eweek.com/news/github-copilot-model-retirements/",
+      "date": "2026-12-15T14:37:16+00:00",
+      "resume": "GitHub set Dec. 14 to retire six Copilot models. See the suggested replacements, who can keep Claude Haiku 4.5, and what admins should verify before switching.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Vibe Coding Workshops and Training Institutes in Chennai: 5 Options to Explore",
+      "source": "LiveChennai",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84MjlfcENtbm5mb0RBQTNHZUZlTlBERXpMOHotQnN4bTF1OTN1ZXM4ZjBBQ0lpYWQzLWI4WUdsS19rLWw5WVRNbnRSQU5VZ3RqdjRQeUp2ZzNTeUx6VmdSeHdZRVZTdXFlZXhtOW4xTERnUjQ?oc=5",
+      "date": "2026-12-15T14:35:37+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Gotham, Take Control",
+      "source": "HackerNoon",
+      "lien": "https://hackernoon.com/gotham-take-control?source=rss",
+      "date": "2026-12-15T14:34:32+00:00",
+      "resume": "Who really has control when AI filters what we see? Gotham, code review, and a city bus vote show when delegation becomes a loss of control.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Asimov's Laws & future of Robotics: What a 1942 Sci-Fi Story Gets Right About AI Safety in 2027",
+      "source": "HackerNoon",
+      "lien": "https://hackernoon.com/asimovs-laws-and-future-of-robotics-what-a-1942-sci-fi-story-gets-right-about-ai-safety-in-2027?source=rss",
+      "date": "2026-12-15T14:27:20+00:00",
+      "resume": "This article explores how the Isaac Asimov's three laws for robots in his novels can be really important for the future of robotics",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "How Are AI Coding Tools Reshaping Technical Hiring?",
+      "source": "Revelio Labs",
+      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnJhZEF3Y2ZCcmFVN2kyVWJ2cm1QSHdYMDNGSHhaQjBJcV9xVmZHWXYtMkxhVnRFa1A4T1NFYUhLdnpjR0lIOEtfSnRuRnZTd25zVkFWU1V2ak84YjNxVGpqQm9Mc1hQRGN1NGlrZ2ZoX0ZNUDFqY2l2RHRPenRtWURnc0lUcmszWHNLeWxwVDJWNUpDV2Y3QndKQQ?oc=5",
+      "date": "2026-12-15T14:17:03+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Backblaze says AI hard disk shortage limits its choice of drives",
+      "source": "The Register",
+      "lien": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+      "date": "2026-12-15T14:07:00+00:00",
+      "resume": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Decision Models Arrive in GitHub Copilot",
+      "source": "App Developer Magazine",
+      "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90d09VLW5jZlctQWc4eVlERjRQcDhQcktTQTNENlNUam1JTXVzZV9rX0JORlFwNG9rd1lZVy1oeGxQbFFLeXRBSjRqWk5qZzhzdUg4X0U3LUQtUGpFQlBCbFIyVzF6b0M3RW9hMUNBY3ZQdElyMzFNRWlPUmFzWVE?oc=5",
+      "date": "2026-12-15T14:00:33+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Google patches Antigravity AI coding tool after runaway SSD writes erode drive endurance",
+      "source": "BigGo Finance",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcVNzY2V4aUtRMzJKZVotX2VVT2E5alU0eDljeUdyRzNZaUhzQ2FOSEFlYlI4aVpRcUhHVUNzSVNrdlJjVk00bmhxVEVTQ0hIM2ZtTkRodElsQTdLNmROWEQtUUxwNlhYM1p2N04wOXppWFNGY1E?oc=5",
+      "date": "2026-12-15T13:55:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+      "source": "The Register",
+      "lien": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "date": "2026-12-15T13:29:00+00:00",
+      "resume": "Zuckercorp faces hefty fines if it keeps competitors locked out",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Terminal Coding Agent Crush 1.0 Ships",
+      "source": "App Developer Magazine",
+      "lien": "https://appdevelopermagazine.com/Terminal-Coding-Agent-Crush-1.0-Ships/",
+      "date": "2026-12-15T12:00:02+00:00",
+      "resume": "Terminal Coding Agent Crush 1.0 from Charm adds a real interactive terminal the agent can hand back to you for passwords and commit messages, smarter session compaction, saved plans and a new docs ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+      "source": "Towards Data Science",
+      "lien": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+      "date": "2026-12-15T12:00:00+00:00",
+      "resume": "How agents, data apps, and automation bots are pulling data scientists toward solution-architect work. The post I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part appeared first on Towards Data Science .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers Using ChatGPT, Claude, Gemini and Cursor",
+      "source": "LiveChennai",
+      "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vNzV5R1lBSGQtNkZpWGZwbWd5b18yTXU0Tjl1NVBjbG5QRnVvblVLNzA2cVNxRmR0Sk5CZ1NOMlRCWlN2dnpsb2syVHlXZS1uQlJubjVvSElOblgzNGRQbTlPVlhKeTZjTmF6ck5Dem1rQQ?oc=5",
+      "date": "2026-12-15T11:08:03+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+      "source": "MarkTechPost",
+      "lien": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+      "date": "2026-12-15T11:01:02+00:00",
+      "resume": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11. The post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTe",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Sea and OpenAI bring Codex hackathon to Malaysia, awarding US$50,000 in API credits",
+      "source": "Tech Critter",
+      "lien": "https://www.tech-critter.com/sea-openai-codex-hackathon-malaysia-2026-2/",
+      "date": "2026-12-15T11:00:34+00:00",
+      "resume": "The Malaysia edition of the Sea x OpenAI Regional Codex Hackathon brought together 147 developers and technology builders to create AI-powered prototypes addressing local business and community ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Bringing AI Coding Tools Into An Older Codebase: A Practical Start For Small Teams",
+      "source": "SMBtech",
+      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObFpqT0F2U0R6TGYtVVYxWWl1d3NWOUV2WDNWUVh4WGVyejVGTUtBenlXbEdzNzJiOWVsQ0hobV9lWUdxaTgtSEs3UXFrRVhxN3RmdFJibEVlcTBZU1dIellpQ2JNb0ZpOURCN2tFU0NoTzNjdjVKdnlDbXRSSGVrUTBSejBsNWFSamczWS1nWERVclN6OVFXN0lVZkFPRlRwOElSdDU4UGZxUQ?oc=5",
+      "date": "2026-12-15T10:56:21+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "WeftCut - Comment déléguer votre montage vidéo à l'IA",
+      "source": "Korben",
+      "lien": "https://korben.info/weftcut-monteur-video-agent-mcp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-15T11:24:01+01:00",
+      "resume": "Un logiciel de montage libre qui n'embarque aucun modèle d'IA mais laisse Claude Code ou Codex piloter sa timeline. Leurs modifications se relisent après coup et s'annulent en bloc, à quelques réglages près.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "Malaysia’s Developer Community Brings Practical AI Solutions to Life at Sea x OpenAI Codex Hackathon",
+      "source": "SME & Entrepreneurship Magazine",
+      "lien": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/15/malaysias-developer-community-brings-practical-ai-solutions-to-life-at-sea-x-openai-codex-hackathon/508328",
+      "date": "2026-12-15T10:15:00+00:00",
+      "resume": "Codex, turning ideas into working prototypes with guidance from Sea and OpenAI expertsKUALA LUMPUR, MALAYSIA - ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Streamer xQc Live-Streams Vibe Coding Game Using AI Agent Swarms with Assistance from xAI and OpenAI Engineers",
+      "source": "X",
+      "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mZEJURUFYNzVaRUJ4ZXJ4RnZ5S0tXdUo0UzMwaE9uQzJkcGo4OXplX3lPN21JMFBZRS1tb0FKSHBsTGVxRWZaMWp3cmdGRDZEMnZHTi1FQQ?oc=5",
+      "date": "2026-12-15T10:10:51+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
+      "source": "Blog du Modérateur",
+      "lien": "https://www.blogdumoderateur.com/openai-lance-skydive/",
+      "date": "2026-12-15T10:09:20+00:00",
+      "resume": "OpenAI déploie Skydive dans l'app ChatGPT pour Mac. Ce mode pilote l'ordinateur à la voix ou au texte, plus de 10 fois plus vite que l'ancien système, selon la firme.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+      "source": "InfoQ",
+      "lien": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "date": "2026-12-15T10:00:00+00:00",
+      "resume": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data p",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Your vectors are portable. Are your search results?",
+      "source": "InfoWorld",
+      "lien": "https://www.infoworld.com/article/4260011/your-vectors-are-portable-are-your-search-results.html",
+      "date": "2026-12-15T09:01:41+00:00",
+      "resume": "Replit acquired Chroma in October, advising customers that it would shut down Chroma Cloud and thereby leave Chroma Cloud customers to figure out how to migrate somewhere else. Sure, they can run the open source Chroma code themselves, but their choice to use Chroma’s cloud indicates that’s exactly ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI",
+      "lien": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15T08:00:00+00:00",
+      "resume": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "source": "Latent Space",
+      "lien": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "date": "2026-12-15T07:03:53+00:00",
+      "resume": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "Attackers Use a Critical Vite Flaw to Steal Claude Code and Codex Logins",
+      "source": "DevOps.com",
+      "lien": "https://devops.com/attackers-use-a-critical-vite-flaw-to-steal-claude-code-and-codex-logins",
+      "date": "2026-12-15T06:06:27+00:00",
+      "resume": "A newly discovered backdoor targeting exposed Vite development servers puts AI coding credentials first on its shopping list, highlighting how developer workstations are becoming gateways to enterprise code and cloud infrastructure.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI use is accelerating. So is the gap between companies.",
+      "source": "OpenAI",
+      "lien": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15T06:00:00+00:00",
+      "resume": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Google Antigravity Bug Reportedly Burns Through SSD Endurance",
+      "source": "DevOps.com",
+      "lien": "https://devops.com/google-antigravity-bug-reportedly-burns-through-ssd-endurance",
+      "date": "2026-12-15T05:58:14+00:00",
+      "resume": "A developer has linked Google Antigravity to 210TB of disk writes on a months-old Mac. A suspected logging flaw highlights an overlooked risk of autonomous AI coding agents running unattended.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Compras con Gemini Agent: qué dicen las condiciones de Google en EE. UU.",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/compras-con-gemini-agent-que-dicen-las-condiciones-de-google-en-ee-uu",
+      "date": "2026-12-15T05:42:20+00:00",
+      "resume": "Google atribuye al titular los cargos de Google Pay en EE. UU. y deriva pedidos al comercio; si la disputa sigue, indica acudir al banco o emisor.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Nomura prevé un giro del gasto chino en IA hacia proveedores nacionales",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/nomura-preve-un-giro-del-gasto-chino-en-ia-hacia-proveedores-nacionales",
+      "date": "2026-12-15T05:32:22+00:00",
+      "resume": "Nomura prevé un giro del gasto chino en IA hacia proveedores nacionales; una estimación sitúa en hasta 20.000 millones de dólares anuales el cambio potencial.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "GitLab backs off from hidden messages to AI agents after online pushback",
+      "source": "InfoWorld",
+      "lien": "https://www.infoworld.com/article/4260669/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback.html",
+      "date": "2026-12-15T01:35:38+00:00",
+      "resume": "GitLab on Monday changed its strategy after an attempt to more effectively communicate with autonomous agents backfired, with users complaining that the hidden instructions looked an awful lot like a prompt injection attack. For months, GitLab has included text on every work item page, hidden from a",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "source": "Simon Willison",
+      "lien": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "date": "2026-12-14T23:52:55+00:00",
+      "resume": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Quoting Sarah Drasner",
+      "source": "Simon Willison",
+      "lien": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "date": "2026-12-14T23:01:10+00:00",
+      "resume": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge comp",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "sqlite-utils 4.4",
+      "source": "Simon Willison",
+      "lien": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "date": "2026-12-14T22:41:58+00:00",
+      "resume": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "What Candidate Data Shows About Software Engineer Interviews at AI Companies",
+      "source": "DevOps.com",
+      "lien": "https://devops.com/what-candidate-data-shows-about-software-engineer-interviews-at-ai-companies",
+      "date": "2026-12-14T21:57:19+00:00",
+      "resume": "Software engineers who want to work on AI are walking into some of the hardest interview loops in tech. Our candidate data offers insight into where candidate interest is concentrated and what it takes to get through these interviews. I run Dataford, an interview preparation platform. We have more t",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "postmote",
+      "source": "Product Hunt",
+      "lien": "https://www.producthunt.com/products/postmote",
+      "date": "2026-12-14T09:52:07-08:00",
+      "resume": "Give your AI agent its own email inbox Discussion | Link",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Apple changerait les puces de ses serveurs d'IA en 2027",
+      "source": "Korben",
+      "lien": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-14T18:02:04+01:00",
+      "resume": "Apple commencerait à renouveler en 2027 les serveurs de Private Cloud Compute, selon Mark Gurman de Bloomberg. Des puces basées sur la M5 Ultra succéderaient aux M2 Ultra qui font tourner une partie d'Apple Intelligence à distance, sans gain de vitesse chiffré ni date de fonction associée.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
+      "source": "Towards Data Science",
+      "lien": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
+      "date": "2026-12-14T12:00:00+00:00",
+      "resume": "From documents to recorded judgment calls, five levels of company expertise built in three phases (encode, align, and compound), with a metric for each. The post Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer appeared first on Towards Data Science .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Differences between Ethics and Regulation in AI Development",
+      "source": "InfoQ",
+      "lien": "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "date": "2026-12-14T10:40:00+00:00",
+      "resume": "AI failures affect real people. In her QCon London talk Ethical AI is an Engineering Problem, Clara Higuera recommended treating ethics as a tool that should be engineered across the AI lifecycle. She suggested asking questions about fairness, explainability and transparency, privacy, security, sust",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI Hulud - Le ver qui attend votre prochain git pull",
+      "source": "Korben",
+      "lien": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-14T10:19:44+01:00",
+      "resume": "AI Hulud glisse des fichiers d'agents dans des dépôts déjà utilisés. Essai sur Claude Code : un hook arrivé après coup part sans question.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Korben Remote Desktop - Mon bureau à distance passe sur iPhone",
+      "source": "Korben",
+      "lien": "https://korben.info/korben-remote-desktop-nouveautes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-14T07:47:05+01:00",
+      "resume": "Présentée en octobre, mon app de prise de contrôle à distance est arrivée gratuitement sur iPhone et iPad le 29 novembre, et sa version Mac encaisse mieux les coupures, la veille et les plantages. À condition de mettre à jour le client et l'agent.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "SpaceX just landed among the leaders in AI coding. IDC evaluated 12 providers, including OpenAI, Anthropic and GitHub, and put SpaceX SI in its Leaders category. Grok Build lets entire teams work with AI agents that write code, hunt down bugs, run tests, an",
+      "source": "X",
+      "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPelgyX1RDTDRxTUEtdUZudTc2NHhYQ0RYcVZqUm9SVTdKMXRXdXVfY05fTl9oUGoxcTBsRHBMUHBRTU10THFaM1lPaXV6UnVaMFJfcXh5dmwyMEYyWTZpYWFYdkdIMFVFTW5NNg?oc=5",
+      "date": "2026-12-15T09:00:02+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "She Hacks AI 2027: Closing the Gender Gap in Artificial Intelligence Through Secure Vibe Coding and Hackathon Engineering + Video",
+      "source": "Howl.Link",
+      "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UNEpoRjQyS2RXLTM0Q1hVMVEtdDdyUWItZFA5bXIwOWdUNjBWbXE0Q054VVNFVWtCYTRV?oc=5",
+      "date": "2026-12-15T08:33:39+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Make.fun Referral Code \"1y0p5ja1\": Sign Up the Smart Way",
+      "source": "Steady",
+      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRm1zU0tBR2lhQjYyUGtxYm1CUC10bkNRM2xMMmVQVHZjOHRHenllbUticVBSbkdOWkNCU1o4dXprUF84LTVLSDNNZkNDai0tZlNld0dxMWxacmpOTXpkQ2VxRVlmMng4dlF5d0I0YlN2XzgycVZjYzEwYkhXZmJFUVUtbmNjb1I2WE03YXFlODJ6NmxnZEdnaHRDVjltZTVVcUxIQQ?oc=5",
+      "date": "2026-12-15T07:48:39+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Hankuk University of Foreign Studies, NAVER Cloud Successfully Conclude AI Vibe Coding Competition... 355 Teams Participate",
+      "source": "아시아경제",
+      "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUjlRdWpSVTFkdzZ5VncwOTN0NU9STHFVSUtkWHVveDBUbFRuZmJPbXVYY1FhaGp0Qi12eWZDaXRoM00xNEQ3aUVwMlhQMUZWZkRkaFRBbTFUejR1MEoyWl9SakQ?oc=5",
+      "date": "2026-12-15T06:24:40+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "From AI Coding Assistants to Autonomous Engineering: How Agentic AI Is Reshaping the Software Development Lifecycle",
+      "source": "Nasscom",
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnIzeDV4ZDlZeXgyNGF1TXpVZXRPVkpVZmZXYVJ3cGMzalFHcVpKcGFtaDBIdUNLZ2M0SmNqLXBsQ1hxdGFWSW01UGE2QkhWZnYteGpmMHVSOWd2bnBreTRsaWV5aWk1bGdKRUxfcGxhS2ZKS0ZyY05HVmVTcXlzM3NQRGdjTDZ2aW42al9JRlZwcURsanpHeFl2U04tcnhtMjdsZHcyNzJHbzRlbEE0SE1LVTFQWW5wZWRsRTl3?oc=5",
+      "date": "2026-12-15T05:38:44+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "A 6.5-Million-Token Planning Phase Exposes the Hidden Costs of AI Coding",
+      "source": "KoreaTechDesk",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wRlB4aGtudmdSZTY1WkhobFp2Ymd2a2NhUmM4blNjWW9aekNDN25XRF9LdzFnamE2a1hiQXIxQ0hFVWhBMnlRUmpHc3JxYk1Wa1pFaEFKb3RUMVdPT0o4eWk4U1d0NmJYVHYyUDFEcjAxRUk?oc=5",
+      "date": "2026-12-15T02:12:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Opinion AI (@opinionai)",
+      "source": "Substack",
+      "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZblVWQW1oTU4tU1Q1QnNDU3hDU0FZXy1mLVFObUJ3ZWl1U250anNWWDZaSU5WUDh5TUtaNTNPNXFCRnI3c3NSRk1WMUFMV1Q5ZWZJQlBFMGJwLUlr?oc=5",
+      "date": "2026-12-15T01:32:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Adoption majeure de Gemini 4 en entreprise",
+      "couverture": 1,
+      "titre": "Google Cloud says Gemini 4 gains traction in enterprise",
+      "source": "IT Brief Australia",
+      "lien": "https://itbrief.com.au/story/google-cloud-says-gemini-4-gains-traction-in-enterprise",
+      "date": "2026-12-16T08:24:00+13:00",
+      "resume": "Corporate users are moving Gemini 4 into live workflows, with Google Cloud saying launch usage more than doubled versus Gemini 3 Pro.",
+      "titre_fr": "Google Cloud affirme que Gemini 4 gagne du terrain en entreprise"
+    },
+    {
+      "note": 8,
+      "motif": "NVIDIA ouvre des modèles IA pour agents et robots",
+      "couverture": 1,
+      "titre": "NVIDIA unveils open AI models for agents, robots & climate",
+      "source": "IT Brief Australia",
+      "lien": "https://itbrief.com.au/story/nvidia-unveils-open-ai-models-for-agents-robots-climate",
+      "date": "2026-12-16T08:19:00+13:00",
+      "resume": "Researchers could gain cheaper access to tools for agents, robots and climate science as NVIDIA opens models aimed at tasks from coding to storm simulation.",
+      "titre_fr": "NVIDIA dévoile des modèles d'IA ouverts pour les agents, les robots et le climat"
+    },
+    {
+      "note": 8,
+      "motif": "Modèle 45B pour contrôle robotique, avancée majeure",
+      "couverture": 1,
+      "titre": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+      "source": "MarkTechPost",
+      "lien": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+      "date": "2026-12-15T12:30:29+00:00",
+      "resume": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
+      "titre_fr": "Genmo présente Mochi 2 : un modèle mondial de 45 M pour le contrôle de robots"
+    },
+    {
+      "note": 7,
+      "motif": "Lancement concret d'un espace de travail partagé",
+      "couverture": 1,
+      "titre": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+      "source": "The New Stack",
+      "lien": "https://thenewstack.io/github-noodles-coding-agents/",
+      "date": "2026-12-15T19:30:23+00:00",
+      "resume": "GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up Noodles, a shared workspace for developers and their coding agents appeared first on The New Stack .",
+      "titre_fr": "GitHub lance Noodles, un espace de travail partagé pour les développeurs et leurs agents de codage"
+    },
+    {
+      "note": 7,
+      "motif": "Fonctionnalité de monitoring IA dans SageMaker",
+      "couverture": 1,
+      "titre": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "source": "AWS Machine Learning",
+      "lien": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "date": "2026-12-15T19:22:56+00:00",
+      "resume": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production",
+      "titre_fr": "Surveillez, comparez et améliorez les modèles avec le suivi en ligne d'IA générative dans SageMaker AI Optimizer"
+    }
+  ],
+  "articles_notes": 50,
+  "liens_google": 6,
+  "videos": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "7 Best AI Coding Tools in 2027 🔥 | Cursor, Claude Code and OpenAI Codex.",
+        "source": "Ajay Verma YT",
+        "lien": "https://www.youtube.com/watch?v=DDg86lNCaL4",
+        "date": "2026-12-15T17:53:17Z",
+        "image": "https://i.ytimg.com/vi/DDg86lNCaL4/mqdefault.jpg",
+        "extrait": "Want to become an AI-powered developer in 2027? Here are 7 AI coding tools that can transform your development workflow.",
+        "description": "Présentation de 7 outils d'IA pour le codage en 2027, dont Cursor, Claude Code et OpenAI Codex, destinés à transformer le workflow des développeurs."
+      },
+      {
+        "titre": "Antigravity vs Claude Code: Whose Tests Can You Trust?",
+        "source": "Prompt & Commit",
+        "lien": "https://www.youtube.com/watch?v=ECF2N05ap3w",
+        "date": "2026-12-15T17:08:54Z",
+        "image": "https://i.ytimg.com/vi/ECF2N05ap3w/mqdefault.jpg",
+        "extrait": "Same ticket to Antigravity and Claude Code. Both said every test passed, but those were their own tests. Which one passed more ...",
+        "description": "Comparaison entre Antigravity et Claude Code sur la fiabilité de leurs tests, en montrant lequel passe le plus de tests sur le même ticket."
+      },
+      {
+        "titre": "Microsoft Gave an AI Agent Almost Nothing. It Beat Claude Code",
+        "source": "GithubTrends",
+        "lien": "https://www.youtube.com/watch?v=1iIZ3C6WeDE",
+        "date": "2026-12-15T17:07:56Z",
+        "image": "https://i.ytimg.com/vi/1iIZ3C6WeDE/mqdefault.jpg",
+        "extrait": "Microsoft's Freehand gives an AI agent one bash tool and a ~200-word prompt, then lets the model decide everything else, even ...",
+        "description": "Démonstration d'un agent IA de Microsoft qui, avec très peu d'instructions, réussit à battre Claude Code dans une tâche de ligne de commande."
+      },
+      {
+        "titre": "Claude Code vs Antigravity: Which AI is Faster? #ClaudeCode #AICoding",
+        "source": "Observability Labs",
+        "lien": "https://www.youtube.com/watch?v=lL3JCQcwau8",
+        "date": "2026-12-15T15:00:30Z",
+        "image": "https://i.ytimg.com/vi/lL3JCQcwau8/mqdefault.jpg",
+        "extrait": "Antigravity and Claude Code fixed the same date bug in a made-up parcel service, three runs each from a fresh copy of the repo.",
+        "description": "Évaluation de la vitesse d'Antigravity versus Claude Code sur la résolution d'un bug de date, avec trois exécutions chacune."
+      },
+      {
+        "titre": "Andreas Kling: Rust, AI Agents & the End of the GitHub Era — Building a Browser in 2026",
+        "source": "JetBrains",
+        "lien": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+        "date": "2026-12-15T15:00:20Z",
+        "image": "https://i.ytimg.com/vi/-2K4OPYI3Ho/mqdefault.jpg",
+        "extrait": "Former Apple Safari engineer Andreas Kling released his browser Ladybird in alpha on November 23. The engine is written from ...",
+        "description": "Entretien avec Andreas Kling de JetBrains sur Rust, les agents IA et la fin de l'ère GitHub, incluant la présentation de son navigateur Ladybird."
+      },
+      {
+        "titre": "OpenAI Skydive: ChatGPT Can Now Control Your Computer! 🤯 #artificialintelligence #openai",
+        "source": "Wisdom Loom",
+        "lien": "https://www.youtube.com/watch?v=KBLQ_0cYaUY",
+        "date": "2026-12-15T14:09:19Z",
+        "image": "https://i.ytimg.com/vi/KBLQ_0cYaUY/mqdefault.jpg",
+        "extrait": "OpenAI just unveiled Skydive, a breakthrough in how humans interact with computers. ChatGPT can now see your screen, ...",
+        "description": "Annonce de Skydive d'OpenAI, qui permet à ChatGPT de contrôler l'ordinateur de l'utilisateur, voir l'écran et interagir directement."
+      },
+      {
+        "titre": "MCP Explained: One Plug for Every AI Tool",
+        "source": "AI Architect Academy",
+        "lien": "https://www.youtube.com/watch?v=OLw8iNUC2yY",
+        "date": "2026-12-15T14:00:16Z",
+        "image": "https://i.ytimg.com/vi/OLw8iNUC2yY/mqdefault.jpg",
+        "extrait": "Three AI apps and four tools means twelve custom connectors. MCP, the Model Context Protocol, replaces them with one open ...",
+        "description": "Explication du Model Context Protocol (MCP) comme solution unique pour connecter plusieurs outils d'IA via un seul connecteur."
+      },
+      {
+        "titre": "AI Agents Explained in 60 Seconds",
+        "source": "Generative AI Unplugged",
+        "lien": "https://www.youtube.com/watch?v=Zufs38H1Sbo",
+        "date": "2026-12-15T13:30:15Z",
+        "image": "https://i.ytimg.com/vi/Zufs38H1Sbo/mqdefault.jpg",
+        "extrait": "What is an AI agent, and what makes one reliable? In 60 seconds: Agent = LLM + tools + loop Workflow vs agent: when to ...",
+        "description": "Vidéo de 60 secondes expliquant ce qu'est un agent IA, ses composants (LLM, outils, boucle) et comment le rendre fiable."
+      },
+      {
+        "titre": "MCP vs CLI for AI Agents: 70 Benchmark Runs Tested",
+        "source": "Nerdysics",
+        "lien": "https://www.youtube.com/watch?v=lVQn24_XwI0",
+        "date": "2026-12-15T13:27:41Z",
+        "image": "https://i.ytimg.com/vi/lVQn24_XwI0/mqdefault.jpg",
+        "extrait": "We ran 70 Claude Code tests comparing MCP servers and CLI tools to measure token overhead, cost, and failure modes.",
+        "description": "Benchmark comparant MCP et les outils en ligne de commande pour les agents IA sur 70 runs, mesurant overhead, coût et taux d'échec."
+      },
+      {
+        "titre": "AI-103 Lab 2.3: Extend agents with Model Context Protocol (MCP) tools (Dec 2026)",
+        "source": "deepdives-eu",
+        "lien": "https://www.youtube.com/watch?v=KPlQDRLAwjI",
+        "date": "2026-12-15T11:26:11Z",
+        "image": "https://i.ytimg.com/vi/KPlQDRLAwjI/mqdefault.jpg",
+        "extrait": "Walkthrough of the hands-on lab 'Extend agents with Model Context Protocol (MCP) tools' from the AI-103 course, learning path ...",
+        "description": "Lab pratique montrant comment étendre les agents avec le Model Context Protocol (MCP) en intégrant des outils externes."
+      }
+    ]
+  },
+  "podcasts": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "One-Click AI Ad Creative Automation: Open WebUI, n8n and MCP (2025)",
+        "source": "Derek Cheung | AI Agents Automation",
+        "lien": "https://podcasts.apple.com/us/podcast/one-click-ai-ad-creative-automation-open-webui-n8n/id6844158038?i=1000806212645&uo=4",
+        "date": "2026-12-15T19:30:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/6d/01/396d01bf-3054-574a-3a40-34153541f1f0/mza_5943548952691347679.jpg/160x160bb.jpg",
+        "duree_min": 17,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Discussion sur l’automatisation de la création publicitaire grâce à l’IA avec Open WebUI, n8n et le modèle MCP."
+      },
+      {
+        "titre": "FORGET Loop Engineering. Agentic Engineering is about THIS",
+        "source": "IndyDevDan: Building With AI Coding Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/forget-loop-engineering-agentic-engineering-is-about-this/id6826126224?i=1000797742018&uo=4",
+        "date": "2026-12-15T19:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8e/b7/68/8eb76897-6245-7b02-79ca-891b506bb79b/mza_15040635671701788675.jpg/160x160bb.jpg",
+        "duree_min": 43,
+        "extrait": "",
+        "description": "Exploration du concept de « FORGET Loop Engineering » et de l’ingénierie agentique dans le développement d’agents IA."
+      },
+      {
+        "titre": "How to Use Claude Code 2.0 (Step-by-Step Tutorial)",
+        "source": "Leon van Zyl: Build With AI Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/how-to-use-claude-code-2-0-step-by-step-tutorial/id6826121800?i=1000806189506&uo=4",
+        "date": "2026-12-15T19:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0a/29/da/0a29daea-68da-d3a1-4dfa-a89d79a553d8/mza_11592734982439497440.jpg/160x160bb.jpg",
+        "duree_min": 42,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Tutoriel pas à pas pour utiliser Claude Code 2.0 afin de générer du code avec l’assistant IA de Anthropic."
+      },
+      {
+        "titre": "DeepSeek V4 Pro + Hermes Agent: Build n8n Workflows via Chat",
+        "source": "Derek Cheung | AI Agents Automation",
+        "lien": "https://podcasts.apple.com/us/podcast/deepseek-v4-pro-hermes-agent-build-n8n-workflows-via-chat/id6844158038?i=1000806212510&uo=4",
+        "date": "2026-12-15T19:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/82/49/fe8249e0-8069-e6e6-34b3-35af8122d103/mza_15207238340271111467.jpg/160x160bb.jpg",
+        "duree_min": 18,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Démonstration de la création de workflows n8n via chat avec le modèle DeepSeek V4 Pro couplé à l’agent Hermes."
+      },
+      {
+        "titre": "How Vibe Coding Forces Developers to Treat Secret Management as a Separate Discipline — Enforcing Boundaries Between Code and Credentials",
+        "source": "The Vibe Coding Podcast: AI-Assisted Coding, Prompt Engineering, Programming & Artificial Intelligence App Development",
+        "lien": "https://podcasts.apple.com/us/podcast/how-vibe-coding-forces-developers-to-treat-secret-management/id6845316098?i=1000807699583&uo=4",
+        "date": "2026-12-15T18:57:32+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/18/18/80181858-60e0-a8f0-4191-fea189ef99f4/mza_12353158582944058360.png/160x160bb.jpg",
+        "duree_min": 16,
+        "extrait": "Auth tokens and credentials are the backbone of any Vibe Coding workflow. This episode explains why developers should isolate secrets as a distinct discipline, covering env‑variable boundaries, context‑window risks, automated redaction, vault integr",
+        "description": "Analyse de l’importance de séparer la gestion des secrets du code dans les flux Vibe Coding, incluant les risques liés aux variables d’environnement."
+      },
+      {
+        "titre": "Building Transformer Tokenizers (Dhivehi NLP #1)",
+        "source": "James Briggs: Building AI Apps and Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/building-transformer-tokenizers-dhivehi-nlp-1/id6826123216?i=1000801887248&uo=4",
+        "date": "2026-12-15T18:30:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/70/75/d3/7075d365-95b4-cce5-8613-67992e3452c9/mza_1137753641168707757.jpg/160x160bb.jpg",
+        "duree_min": 40,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Construction d’un tokenizer de transformeur dédié au traitement du dhivéhi, illustrant les défis du NLP pour les langues peu ressources."
+      },
+      {
+        "titre": "6 of Python's Newest and Best Features (3.7-3.9)",
+        "source": "James Briggs: Building AI Apps and Agents",
+        "lien": "https://podcasts.apple.com/us/podcast/6-of-pythons-newest-and-best-features-3-7-3-9/id6826123216?i=1000797740453&uo=4",
+        "date": "2026-12-15T18:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d9/a4/73/d9a473c2-d3a3-8860-8f0a-bdd65353254d/mza_2938262770346496360.jpg/160x160bb.jpg",
+        "duree_min": 25,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Présentation des nouvelles fonctionnalités de Python 3.7‑3.9 utiles aux développeurs d’applications IA."
+      },
+      {
+        "titre": "Who Owns Quality When AI Builds the Software",
+        "source": "AI-First Engineering Podcast",
+        "lien": "https://podcasts.apple.com/us/podcast/who-owns-quality-when-ai-builds-the-software/id6800014174?i=1000807657330&uo=4",
+        "date": "2026-12-15T14:02:19+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e2/a7/7c/e2a77c07-8350-8b16-98f9-1ecd9dab732a/mza_7737756154338253927.jpg/160x160bb.jpg",
+        "duree_min": 53,
+        "extrait": "What happens when a small team can ship 40–60 production changes a day, with AI handling much of the software development lifecycle? In this episode of AI-First Engineering, host Jon Robinson sits down with Hunter Hodnett, Co-Founder and Co-CEO of Chi",
+        "description": "Réflexion sur la responsabilité de la qualité logicielle lorsque l’IA génère la majorité des changements de code quotidiennement."
+      },
+      {
+        "titre": "How AI Agents Inherit Each Other’s Mistakes",
+        "source": "Chain of Thought | AI Agents, Infrastructure & Engineering",
+        "lien": "https://podcasts.apple.com/us/podcast/how-ai-agents-inherit-each-others-mistakes/id1776879655?i=1000807605250&uo=4",
+        "date": "2026-12-15T09:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/dd/26/7add26bc-2d0f-9c28-3a4a-053fa6a785dc/mza_12689822072073122964.jpg/160x160bb.jpg",
+        "duree_min": 52,
+        "extrait": "A machine stops on a factory floor. An AI agent reads the logs, takes a guess at what went wrong and saves a note. How does the next agent know it was a guess? Andrew Altshuler, co-founder and CTO of Modern Relay, joins me to talk about how AI agents in",
+        "description": "Discussion sur la façon dont les agents IA peuvent hériter des erreurs des agents précédents et les implications pour la maintenance."
+      },
+      {
+        "titre": "Not All Miles Are Created Equal",
+        "source": "The Road to Autonomy",
+        "lien": "https://podcasts.apple.com/us/podcast/not-all-miles-are-created-equal/id1502184916?i=1000807606310&uo=4",
+        "date": "2026-12-15T09:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/cb/ff/dccbffcf-4384-e5c7-f956-c84b68178013/mza_13233053332926206396.jpeg/160x160bb.jpg",
+        "duree_min": 45,
+        "extrait": "Zach Greenberger, CEO, Empiric Earth joined Grayson Brulte on The Road to Autonomy podcast to discuss the merger of Nexar and Nauto, why not all driving miles are created equal, and how real-world edge-case data is powering the next wave of physical AI.",
+        "description": "Entretien sur la fusion de Nexar et Nauto, et sur l’importance des données de conduite réelles pour entraîner les systèmes d’autonomie."
+      }
+    ]
+  }
+}

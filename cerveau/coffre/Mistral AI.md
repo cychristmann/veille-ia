@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/Mistral_AI
 ---
 
 # Mistral AI
@@ -16,6 +16,7 @@ tags:
 - [[Arthur Mensch]] - `references` [EXTRACTED]
 - [[BNP Paribas CIB]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
+- [[French State]] - `references` [EXTRACTED]
 - [[ICAID]] - `references` [EXTRACTED]
 - [[Mozilla]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
@@ -28,5 +29,6 @@ tags:
 - [[Veille France 2026-11-18 (T4)]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Politique & gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-15  Financement, investissements et marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

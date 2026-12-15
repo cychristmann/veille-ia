@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille France 2026-11-19
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Business Hub]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Surge]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Ubuntu]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille France 2026-11-19]] - document - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[AI Deepfakes]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
+- [[AI in Education]] - concept - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[AI-generated content]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
+- [[Veille Chine 2026-12-04  Société, éducation et talents]] - document - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - document - veilles/veille-ia-us-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,13 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Muse_1]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-19]] - degree 6, connects to 4 communities
-- [[Business Hub]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - degree 4, connects to 1 community

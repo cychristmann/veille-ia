@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t1.md"
 type: "concept"
-community: "Arvica Cloud"
+community: "Traficom (Finland)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arvica_Cloud
+  - community/Traficom_Finland
 ---
 
 # Techno-prophètes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Philippe Bihouix]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arvica_Cloud
+#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t4.md"
 type: "concept"
-community: "MedGemma 2"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/GPT-63_Astra
 ---
 
 # Dalian University AI Platform
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MedGemma_2
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

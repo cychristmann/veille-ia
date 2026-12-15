@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-21-t4.md"
+source_file: "veilles/veille-ia-fr-2026-12-15-t4.md"
 type: "concept"
 community: "Veille France 2026-11-09 : Applications sociétales et culturelles de l’IA"
 tags:
@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Siri]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-15  Technologie, modèles et outils IA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA

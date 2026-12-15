@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t5.md"
 type: "concept"
-community: "Retail VR"
+community: "Solana"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Retail_VR
+  - community/Solana
 ---
 
 # PRISM Benchmark
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Retail_VR
+#graphify/concept #graphify/EXTRACTED #community/Solana

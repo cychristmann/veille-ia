@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t2.md"
 type: "concept"
-community: "AI Act"
+community: "ARTEX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/ARTEX
 ---
 
 # ARTEX
@@ -20,13 +20,12 @@ tags:
 - [[DeepSeek Flash]] - `references` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
-- [[Feuilleton  Escalade des cyber‑attaques assistées par IA et réponses gouvernementales]] - `references` [EXTRACTED]
 - [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - `references` [EXTRACTED]
 - [[IA agentique]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Agent Framework]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Threat Intelligence]] - `references` [EXTRACTED]
 - [[NemesIIS]] - `conceptually_related_to` [INFERRED]
-- [[NemesIIS Flaw]] - `conceptually_related_to` [INFERRED]
+- [[NemesIIS]] - `conceptually_related_to` [INFERRED]
 - [[ODNI]] - `references` [AMBIGUOUS]
 - [[Onyx Sleet]] - `references` [EXTRACTED]
 - [[Pearl Sleet]] - `references` [EXTRACTED]
@@ -45,4 +44,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-13 (Attaques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/ARTEX

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
-type: "code"
-community: "Claude Code"
+source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
+type: "concept"
+community: "Veille États-Unis 2026-12-05"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Claude Code
@@ -44,8 +44,8 @@ tags:
 - [[Karpathy's Claude Code Maps 31 US Datasets]] - `references` [EXTRACTED]
 - [[L'Opinion.fr]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
-- [[MCP]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
+- [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Nemotron]] - `conceptually_related_to` [INFERRED]
 - [[Obsidian]] - `shares_data_with` [INFERRED]
 - [[Opus 5.6]] - `references` [EXTRACTED]
@@ -114,4 +114,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

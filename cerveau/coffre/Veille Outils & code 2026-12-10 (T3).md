@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t3.md"
 type: "document"
-community: "Claude Code"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Veille Outils & code 2026-12-10 (T3)
@@ -16,4 +16,4 @@ tags:
 - [[Copilot]] - `references` [EXTRACTED]
 - [[GitHub Desktop]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Code
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

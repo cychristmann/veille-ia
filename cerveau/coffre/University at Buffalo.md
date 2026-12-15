@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "concept"
-community: "Genesis Molecular AI"
+community: "Rongshu Investment"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Genesis_Molecular_AI
+  - community/Rongshu_Investment
 ---
 
 # University at Buffalo
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Department of Energy (DOE)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Genesis_Molecular_AI
+#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment

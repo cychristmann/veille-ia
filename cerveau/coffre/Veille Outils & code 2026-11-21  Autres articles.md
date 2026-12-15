@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t4.md"
 type: "document"
-community: "Code-driven AI illustrations are more useful than images from dedicated image models"
+community: "Veille Outils & code 2026-11-21 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+  - community/Veille_Outils__code_2026-11-21__Autres_articles
 ---
 
 # Veille Outils & code 2026-11-21 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Autres_articles

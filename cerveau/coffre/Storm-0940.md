@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "AI Act"
+community: "Storm-3358"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Storm-3358
 ---
 
 # Storm-0940
@@ -15,4 +15,4 @@ tags:
 - [[Nmap]] - `references` [EXTRACTED]
 - [[curl]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Storm-3358

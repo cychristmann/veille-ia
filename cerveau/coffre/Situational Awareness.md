@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "HPE"
+community: "Arm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HPE
+  - community/Arm
 ---
 
 # Situational Awareness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Citadel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HPE
+#graphify/concept #graphify/EXTRACTED #community/Arm

@@ -1,30 +1,20 @@
 ---
 type: community
-members: 17
+members: 7
 ---
 
 # DeepSeek
 
-**Members:** 17 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
-- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Zscaler AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Clubic]] - concept - feuilletons/f-0058.md
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
+- [[Gizmodo]] - document - feuilletons/f-0035.md
+- [[Mac4Ever]] - document - feuilletons/f-0035.md
+- [[MacGeneration]] - document - feuilletons/f-0035.md
+- [[Nacionale]] - document - feuilletons/f-0035.md
+- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Cursor]]
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Haiku 5.5]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
-- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 4 communities
-- [[Grok Build]] - degree 6, connects to 3 communities
-- [[NightFalcon]] - degree 3, connects to 1 community
-- [[Red Hat AI]] - degree 2, connects to 1 community
+- [[Clubic]] - degree 3, connects to 2 communities
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
+- [[Gizmodo]] - degree 2, connects to 1 community

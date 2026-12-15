@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "concept"
-community: "Claude Code"
+community: "Codex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Codex
 ---
 
 # Codex
@@ -30,5 +30,6 @@ tags:
 - [[Veille Outils & code 2026-12-13  Agents et assistants de codage]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
+- [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Codex

@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Veille Chine 2026-12-12
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Goke Microelectronics (国科微)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[ModelScope (魔搭社区)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[Veille Chine 2026-12-12]] - document - veilles/veille-ia-cn-2026-12-12-t5.md
-- [[Yuanguang Software]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
-- [[作家马伯庸：不担心AI侵占写作领域]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
-- [[快手 Vision 设计 Agent 的多智能体与人机协同实践]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
-- [[篆刻笔墨遇上 AI 动画，虹口校园美育成果登陆中华艺术宫]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
-- [[美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
-- [[马斯克抛出1000倍预言：AI智能体疯狂吞Token 人类只算零头]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[Huawei Cloud AI Hardware Solution]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[SenseNova 6.9 Flash]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Shanghai Renyimen Technology (任意门)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Shanghai Yuanxi Star Frequency Communication Technology (元汐)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Skydive]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Yuanli Xingxing (元力星星)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-12]] - degree 13, connects to 4 communities
+- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - degree 4, connects to 1 community
+- [[Skydive]] - degree 2, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Oku Dating Platform]] - concept - veilles/veille-ia-dev-2026-11-16-t6.md
-- [[Veille Outils & code 2026-11-16  Autres articles]] - document - veilles/veille-ia-dev-2026-11-16-t6.md
+- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
+- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
 
 ## Live Query (requires Dataview plugin)
 

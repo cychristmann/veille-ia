@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Dictator (Telegram Assistant)"
+community: "Axelera AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dictator_Telegram_Assistant
+  - community/Axelera_AI
 ---
 
 # DATAW.AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[RWIP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dictator_Telegram_Assistant
+#graphify/concept #graphify/EXTRACTED #community/Axelera_AI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "protocole de connexion machine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/protocole_de_connexion_machine
 ---
 
 # AI Governance
@@ -22,4 +22,4 @@ tags:
 - [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/protocole_de_connexion_machine

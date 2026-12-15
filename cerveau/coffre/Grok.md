@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-2.md"
 type: "code"
-community: "Elon Musk"
+community: "Veille Chine 2026-12-02"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Chine_2026-12-02
 ---
 
 # Grok
@@ -16,9 +16,10 @@ tags:
 - [[Cursor]] - `references` [EXTRACTED]
 - [[DPC Ireland]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
+- [[Signal House SMS Plugin]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Elon_Musk
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-02

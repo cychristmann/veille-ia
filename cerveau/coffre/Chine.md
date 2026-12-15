@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-05-2.md"
+source_file: "dossiers/2026-12-15-1.md"
 type: "concept"
-community: "DeepMind"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Chine
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Artex (IA Tool)]] - `conceptually_related_to` [INFERRED]
 - [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-10 (T5)"
+community: "Veille États-Unis 2026-11-25 : Régulation, éthique et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-10_T5
+  - community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
 ---
 
 # Dreamteam
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10_T5
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société

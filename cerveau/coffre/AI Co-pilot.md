@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "DeepMind"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # AI Co-pilot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Turing Architecture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

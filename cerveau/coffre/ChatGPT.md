@@ -28,6 +28,7 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
+- [[UPLIKE]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28  Médias, création et droit]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30  Marché et finance de l'IA]] - `references` [EXTRACTED]
@@ -35,10 +36,12 @@ tags:
 - [[Veille France 2026-12-10  IA dans la société et le quotidien]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10  IA et économiefinance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-14  Applications sectorielles]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-10  Santé et Médecine]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
+- [[textGrain]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChatGPT

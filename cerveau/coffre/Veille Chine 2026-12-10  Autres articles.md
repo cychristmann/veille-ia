@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t6.md"
 type: "document"
-community: "FBI"
+community: "Veille Chine 2026-12-10 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-12-10__Autres_articles
 ---
 
 # Veille Chine 2026-12-10 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[Lixiang Auto]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles

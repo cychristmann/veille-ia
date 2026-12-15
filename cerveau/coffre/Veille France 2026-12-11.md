@@ -20,7 +20,7 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `cites` [EXTRACTED]
 - [[Gavin Newsom]] - `references` [EXTRACTED]
-- [[Gemini in Chrome]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA AI Systems Ownership Strategy]] - `cites` [EXTRACTED]

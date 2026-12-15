@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-13-2.md"
 type: "concept"
-community: "AI Act"
+community: "ARTEX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/ARTEX
 ---
 
 # DeepSeek Flash
@@ -14,4 +14,4 @@ tags:
 - [[ARTEX]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/ARTEX

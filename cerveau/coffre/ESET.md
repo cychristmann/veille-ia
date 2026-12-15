@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t3.md"
 type: "concept"
-community: "Broadcom"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/GPT-63_Astra
 ---
 
 # ESET
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ESET protection IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Broadcom
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

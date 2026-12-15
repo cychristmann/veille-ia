@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "concept"
-community: "SpaceX"
+community: "Codex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Codex
 ---
 
 # Shirudo
@@ -22,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Codex

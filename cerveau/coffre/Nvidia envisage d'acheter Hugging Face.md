@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0066.md"
 type: "document"
-community: "Mistral AI"
+community: "Hugging Face"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Hugging_Face
 ---
 
 # Nvidia envisage d'acheter Hugging Face
@@ -14,4 +14,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Hugging_Face

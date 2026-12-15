@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "document"
-community: "Agence du médicament"
+community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
 ---
 
 # Veille Chine 2026-11-25
 
-#graphify/document #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA

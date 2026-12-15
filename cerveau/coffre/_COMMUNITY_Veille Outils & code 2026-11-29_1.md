@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Airbus]] - concept - feuilletons/f-0062.md
-- [[Alliance européenne de l'IA industrielle]] - concept - feuilletons/f-0062.md
-- [[BMW]] - concept - feuilletons/f-0062.md
-- [[EFAI (Laboratoire de recherche IA)]] - concept - veilles/veille-ia-fr-2026-12-03-t1.md
-- [[Feuilleton Alliance industrielle européenne d'IA renforcée]] - document - feuilletons/f-0062.md
-- [[InterContinental Energy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Mescada]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Roland Busch (博乐仁)]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Siemens]] - concept - feuilletons/f-0062.md
-- [[VML]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
-- [[Veille France 2026-12-01  Industrie et entreprises]] - document - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Veille France 2026-12-02  Initiatives industrielles et européennes autour de l'IA]] - document - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - document - veilles/veille-ia-fr-2026-12-03-t1.md
-- [[WPP]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-03 T7]]
-- 2 edges to [[_COMMUNITY_ASML]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
 
 ## Top bridge nodes
-- [[Siemens]] - degree 8, connects to 2 communities
-- [[Alliance européenne de l'IA industrielle]] - degree 7, connects to 2 communities
-- [[Airbus]] - degree 6, connects to 2 communities
-- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - degree 6, connects to 2 communities
-- [[BMW]] - degree 4, connects to 2 communities
+- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community

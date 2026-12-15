@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t1.md"
 type: "concept"
-community: "Huawei"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Huawei
+  - community/DeepMind
 ---
 
 # Seagate
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CoreWeave]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Huawei
+#graphify/concept #graphify/INFERRED #community/DeepMind

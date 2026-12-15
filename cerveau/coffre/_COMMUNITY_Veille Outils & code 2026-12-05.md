@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Veille Outils & code 2026-12-05
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Jianying]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
-- 1 edge to [[_COMMUNITY_Samsung]]
+- 2 edges to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Kimi]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities
+- [[Doubao]] - degree 10, connects to 4 communities
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 2 communities
+- [[Deepal L07]] - degree 2, connects to 1 community
+- [[WPS]] - degree 2, connects to 1 community

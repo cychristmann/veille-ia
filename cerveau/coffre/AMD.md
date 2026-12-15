@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-10-t1.md"
+source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "concept"
-community: "Veille France 2026-12-04 : Recherche, santé et société"
+community: "IA dans la production culturelle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04__Recherche_santé_et_société
+  - community/IA_dans_la_production_culturelle
 ---
 
 # AMD
@@ -24,4 +24,4 @@ tags:
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12 T2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04__Recherche_santé_et_société
+#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle

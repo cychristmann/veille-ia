@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t1.md"
 type: "document"
-community: "Veille Chine 2026-12-09"
+community: "Uber Legal Redlining Agent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-09
+  - community/Uber_Legal_Redlining_Agent
 ---
 
 # Veille États-Unis 2026-12-07
@@ -16,4 +16,4 @@ tags:
 - [[Hoel and Aguirre Paper on AI Accountability]] - `references` [EXTRACTED]
 - [[NSA AI-powered Cryptography Restrictions]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-09
+#graphify/document #graphify/EXTRACTED #community/Uber_Legal_Redlining_Agent

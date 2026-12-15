@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille Chine 2026-11-28 : Infrastructure et calcul
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[SPECTER3]] - code - veilles/veille-ia-dev-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 

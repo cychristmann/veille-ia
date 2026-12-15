@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-2.md"
 type: "concept"
-community: "David Tepper"
+community: "Claude Duet"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/David_Tepper
+  - community/Claude_Duet
 ---
 
 # Digital Markets Act
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EU Competition Authorities]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/David_Tepper
+#graphify/concept #graphify/EXTRACTED #community/Claude_Duet

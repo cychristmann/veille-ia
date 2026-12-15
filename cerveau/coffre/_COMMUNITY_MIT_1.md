@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # MIT
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
+- [[MIT]] - code - dossiers/2026-11-21-3.md
+- [[Mayo Clinic]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - document - veilles/veille-ia-us-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +19,11 @@ members: 3
 TABLE source_file, type FROM #community/MIT
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_modèle artex]]
+
+## Top bridge nodes
+- [[MIT]] - degree 3, connects to 1 community
+- [[Andrew Sutherland]] - degree 2, connects to 1 community

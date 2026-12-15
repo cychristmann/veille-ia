@@ -1,29 +1,20 @@
 ---
 type: community
-members: 16
+members: 7
 ---
 
 # ASML
 
-**Members:** 16 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
+- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
+- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
+- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
+- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
+- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
-- 1 edge to [[_COMMUNITY_Cyberattaques assistées par IA]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
-- [[Senate Banking Committee]] - degree 3, connects to 1 community
+- [[Han Won-seok]] - degree 3, connects to 1 community

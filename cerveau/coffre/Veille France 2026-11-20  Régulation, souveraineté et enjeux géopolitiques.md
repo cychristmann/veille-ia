@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/Veille_France_2026-11-12
 ---
 
 # Veille France 2026-11-20 : Régulation, souveraineté et enjeux géopolitiques
@@ -15,4 +15,4 @@ tags:
 - [[Schneider Electric]] - `references` [EXTRACTED]
 - [[TSMC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12

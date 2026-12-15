@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SpaceXSI]] - concept - veilles/veille-ia-us-2026-12-09-t6.md
+- [[Studocu Ace]] - concept - veilles/veille-ia-dev-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 

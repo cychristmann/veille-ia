@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "document"
-community: "Delaware Proposal"
+community: "XAIStack"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Delaware_Proposal
+  - community/XAIStack
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-#graphify/document #graphify/EXTRACTED #community/Delaware_Proposal
+#graphify/document #graphify/EXTRACTED #community/XAIStack

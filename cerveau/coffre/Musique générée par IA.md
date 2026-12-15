@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t3.md"
 type: "concept"
-community: "Gemini"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/YouTube
 ---
 
 # Musique générée par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YouTube]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/YouTube

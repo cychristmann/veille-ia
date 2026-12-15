@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t5.md"
 type: "document"
-community: "AI Agents"
+community: "Mistral"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Mistral
 ---
 
 # Veille États-Unis 2026-11-15 : Régulation, sécurité et éthique de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI Foundation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Agents
+#graphify/document #graphify/EXTRACTED #community/Mistral

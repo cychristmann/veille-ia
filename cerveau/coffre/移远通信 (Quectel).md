@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t2.md"
 type: "code"
-community: "何小鹏"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # 移远通信 (Quectel)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-27  IA industrielle et automobile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/何小鹏
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

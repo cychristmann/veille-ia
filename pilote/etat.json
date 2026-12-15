@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-14 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-15 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -20,29 +20,37 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-14 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-15 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-14 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-15 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
     "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-08"
+    "reprise_refusee": "2026-12-15"
    }
   },
   "fr": {
    "Mac4Ever": {
     "depuis": "2026-12-08",
-    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+    "reprise_refusee": "2026-12-15"
    },
    "Le Revenu": {
     "depuis": "2026-12-08",
-    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+    "reprise_refusee": "2026-12-15"
+   }
+  },
+  "sec": {
+   "Embrace The Red": {
+    "depuis": "2026-12-15",
+    "motif": "abandonné : aucun article publié depuis le 2026-10-13"
    }
   }
  },
@@ -640,6 +648,24 @@
    "motif": "score 71.1/100 sur 5 nuits, contre 70.3 avant (+0.8 ; gain exigé : +2.0)",
    "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
    "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-15",
+   "action": "pause",
+   "section": "sec",
+   "source": "Embrace The Red",
+   "motif": "abandonné : aucun article publié depuis le 2026-10-13",
+   "raison": "Le média « Embrace The Red » n'a publié aucun article depuis le 13 octobre 2026, il faut donc le mettre en pause définitivement.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-15",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score actuel 71.3/100",
+   "raison": "Augmenter le nombre de candidats soumis à l'IA en Chine (de 1,5 à 1,8) devrait améliorer le taux de liens directs, qui est très faible.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -704,7 +730,7 @@
  "reglages": {
   "cn": {
    "part_google": 1.0,
-   "marge": 1.5,
+   "marge": 1.8,
    "garantie": 0.4
   },
   "dev": {
@@ -749,6 +775,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-13",
    "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine."
+  },
+  "cn": {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 71.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-15",
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en Chine (de 1,5 à 1,8) devrait améliorer le taux de liens directs, qui est très faible."
   }
  },
  "experiences_passees": [

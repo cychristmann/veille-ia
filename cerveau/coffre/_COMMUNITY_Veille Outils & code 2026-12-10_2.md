@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Outils & code 2026-12-10
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Telia]] - concept - dossiers/2026-11-19-3.md
+- [[AWS credsd daemon]] - concept - veilles/veille-ia-dev-2026-12-05-t6.md
+- [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - document - veilles/veille-ia-dev-2026-12-05-t6.md
 
 ## Live Query (requires Dataview plugin)
 

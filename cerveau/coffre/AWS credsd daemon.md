@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t6.md"
 type: "concept"
-community: "AWS AI productivity tools"
+community: "Veille Outils & code 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AI_productivity_tools
+  - community/Veille_Outils__code_2026-12-10
 ---
 
 # AWS credsd daemon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AI_productivity_tools
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10

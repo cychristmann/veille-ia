@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Traficom (Finland)"
+community: "Electronic Arts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Traficom_Finland
+  - community/Electronic_Arts
 ---
 
 # EDITH Trial
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NHS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland
+#graphify/concept #graphify/EXTRACTED #community/Electronic_Arts

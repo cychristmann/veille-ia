@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t3.md"
 type: "concept"
-community: "Cyberattaques assistées par IA"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cyberattaques_assistées_par_IA
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Tesla
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Xpeng]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cyberattaques_assistées_par_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

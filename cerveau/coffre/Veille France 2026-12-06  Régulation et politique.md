@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t2.md"
 type: "document"
-community: "MCP"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP
+  - community/YouTube
 ---
 
 # Veille France 2026-12-06 : Régulation et politique
@@ -15,4 +15,4 @@ tags:
 - [[Régulation de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Élection présidentielle 2027]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP
+#graphify/document #graphify/EXTRACTED #community/YouTube

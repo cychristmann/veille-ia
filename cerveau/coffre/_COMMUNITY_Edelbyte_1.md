@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Edelbyte
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  Projet de loi américain KYC pour modèles IA open source]] - document - feuilletons/f-0079.md
+- [[Lunit]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[M42]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

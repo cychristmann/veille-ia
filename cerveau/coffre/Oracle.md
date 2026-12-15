@@ -1,19 +1,22 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
-type: "code"
-community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
+source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
+type: "concept"
+community: "Alibaba"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+  - community/Alibaba
 ---
 
 # Oracle
 
 ## Connections
+- [[AI Infrastructure]] - `references` [EXTRACTED]
 - [[Michael Burry]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[OpenAI]] - `shares_data_with` [EXTRACTED]
+- [[Veille France 2026-12-15  Financement, investissements et marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

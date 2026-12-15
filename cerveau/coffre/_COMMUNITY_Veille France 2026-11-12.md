@@ -1,23 +1,29 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # Veille France 2026-11-12
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[DeepSeek V4.1-Flash-1214]] - concept - feuilletons/f-0084.md
-- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
-- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[La Tribune]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Maddyness]] - concept - feuilletons/f-0022.md
+- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
+- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09  Éducation et société]]
-- 1 edge to [[_COMMUNITY_IT之家]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 2 communities
-- [[InfoQ.cn]] - degree 3, connects to 1 community
-- [[DeepSeek V4.1-Flash-1214]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-27]] - degree 22, connects to 10 communities
+- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "DeepMind"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Xpeng
@@ -19,4 +19,4 @@ tags:
 - [[VLA]] - `references` [EXTRACTED]
 - [[X-VMC 2.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

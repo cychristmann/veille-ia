@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t2.md"
 type: "concept"
-community: "Ascend"
+community: "Kimi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Kimi
 ---
 
 # 昇腾异构计算架构 CANN
@@ -16,4 +16,4 @@ tags:
 - [[Kimi]] - `conceptually_related_to` [EXTRACTED]
 - [[MiniMax]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/Kimi

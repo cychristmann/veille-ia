@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-04 : Autres articles"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-04__Autres_articles
+  - community/Comité_dexperts_français
 ---
 
 # WKYC
@@ -14,4 +14,4 @@ tags:
 - [[TrustedSec]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

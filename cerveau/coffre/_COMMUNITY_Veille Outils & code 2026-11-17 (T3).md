@@ -1,21 +1,28 @@
 ---
 type: community
-members: 8
+members: 15
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 8 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
-- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
-- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
-- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
-- [[Rubin]] - concept - dossiers/2026-11-20-2.md
-- [[US Department of Commerce]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Feuilleton SMIC anticipe une pénurie de capacité IA jusqu’en 2028]] - document - feuilletons/f-0016.md
+- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[SMIC]] - concept - veilles/veille-ia-fr-2026-11-15-t1.md
+- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[US Restrictions on AI Chips]] - concept - dossiers/2026-11-13-2.md
+- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Veille France 2026-11-15  Industrie & matériel]] - document - veilles/veille-ia-fr-2026-11-15-t1.md
+- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +32,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_NVIDIA]]
+- 4 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
-- [[US Department of Commerce]] - degree 4, connects to 1 community
-- [[Rubin]] - degree 4, connects to 1 community
-- [[Blackwell]] - degree 3, connects to 1 community
-- [[Fleet Intelligence]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-13]] - degree 17, connects to 8 communities
+- [[Veille France 2026-11-15  Industrie & matériel]] - degree 4, connects to 3 communities
+- [[SMIC]] - degree 5, connects to 1 community
+- [[US Restrictions on AI Chips]] - degree 2, connects to 1 community

@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Samsung
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Appel de Paris]] - code - veilles/veille-ia-fr-2026-11-09-t3.md
-- [[Cadence]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
-- [[Dario Amodei]] - concept - dossiers/2026-11-20-3.md
-- [[Humanoid Robot]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[IA militaires]] - concept - dossiers/2026-11-25-1.md
-- [[Mark Cuban]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
-- [[Modexus Solutions Inc.]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
-- [[Recompose]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Sam Altman]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Samsung]] - concept - feuilletons/f-0024.md
-- [[Sénat australien]] - concept - dossiers/2026-12-05-1.md
-- [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-08-t1.md
-- [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - document - veilles/veille-ia-us-2026-11-15-t3.md
-- [[Veille États-Unis 2026-12-07  Marchés & finance]] - document - veilles/veille-ia-us-2026-12-07-t2.md
-- [[WEIBUILD]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
+- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,30 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ASML]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Tencent_1]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Apple_3]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
 
 ## Top bridge nodes
-- [[Samsung]] - degree 13, connects to 7 communities
-- [[Sam Altman]] - degree 11, connects to 5 communities
-- [[Veille États-Unis 2026-12-07  Marchés & finance]] - degree 10, connects to 5 communities
-- [[Dario Amodei]] - degree 9, connects to 4 communities
-- [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - degree 4, connects to 2 communities
+- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 5 communities
+- [[Vibe Coding]] - degree 4, connects to 1 community
+- [[MAI Code 2]] - degree 2, connects to 1 community

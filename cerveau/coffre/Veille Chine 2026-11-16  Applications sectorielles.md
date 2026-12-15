@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # Veille Chine 2026-11-16 : Applications sectorielles
@@ -14,4 +14,4 @@ tags:
 - [[AI麦可 (AI Maike)]] - `references` [EXTRACTED]
 - [[豆包工作 (Doubao Work)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

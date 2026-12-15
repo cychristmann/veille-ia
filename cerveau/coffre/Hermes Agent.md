@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "Citrini"
+community: "LocalAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Citrini
+  - community/LocalAI
 ---
 
 # Hermes Agent
 
-#graphify/concept #graphify/EXTRACTED #community/Citrini
+#graphify/concept #graphify/EXTRACTED #community/LocalAI

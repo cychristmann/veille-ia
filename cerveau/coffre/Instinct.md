@@ -11,6 +11,7 @@ tags:
 # Instinct
 
 ## Connections
+- [[Meta]] - `references` [EXTRACTED]
 - [[WhatsApp]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Meta

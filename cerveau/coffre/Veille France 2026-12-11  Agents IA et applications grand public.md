@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t3.md"
 type: "document"
-community: "Claude Duet"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Duet
+  - community/Ollama
 ---
 
 # Veille France 2026-12-11 : Agents IA et applications grand public
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Duet]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Duet
+#graphify/document #graphify/EXTRACTED #community/Ollama

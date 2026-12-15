@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Kevin Feige"
+community: "Hexatrust"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kevin_Feige
+  - community/Hexatrust
 ---
 
 # Hexatrust
 
-#graphify/concept #graphify/EXTRACTED #community/Kevin_Feige
+#graphify/concept #graphify/EXTRACTED #community/Hexatrust

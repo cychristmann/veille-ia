@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t4.md"
 type: "concept"
-community: "Libertify"
+community: "Veille États-Unis 2026-11-23 : Marchés et investissements IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Libertify
+  - community/Veille_États-Unis_2026-11-23__Marchés_et_investissements_IA
 ---
 
 # The Binding of Isaac
@@ -14,4 +14,4 @@ tags:
 - [[Nicalis]] - `references` [EXTRACTED]
 - [[Suno]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Libertify
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-23__Marchés_et_investissements_IA

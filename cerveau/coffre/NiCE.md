@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "Critea"
+community: "Lumbra"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Critea
+  - community/Lumbra
 ---
 
 # NiCE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EnBW]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Critea
+#graphify/code #graphify/EXTRACTED #community/Lumbra

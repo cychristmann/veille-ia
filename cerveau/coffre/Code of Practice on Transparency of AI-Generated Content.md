@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Jensen_Huang
 ---
 
 # Code of Practice on Transparency of AI-Generated Content
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

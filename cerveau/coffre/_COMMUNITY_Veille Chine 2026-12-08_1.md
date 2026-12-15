@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille Chine 2026-12-08
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Xiangban]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
-- [[Changcheng Life]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
-- [[CrowdStrike AI Attack Report]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
-- [[Hong Kong AI Hub Strategy]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
-- [[Japan AI Adoption Targets]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
-- [[NATO Encryption Risk]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
-- [[OPC Entrepreneurship Model]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
-- [[US vs China AI Ecosystem Comparison]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
-- [[Veille Chine 2026-12-08]] - document - veilles/veille-ia-cn-2026-12-08-t2.md
-- [[Zhike]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[AI-Assisted Cyberattacks]] - concept - dossiers/2026-12-12-1.md
+- [[Cyberattaque  les sites de l'Assurance chômage piratés dans 17 États américains]] - document - dossiers/2026-12-12-1.md
+- [[Dossier Escalade des cyberattaques assistées par IA]] - document - dossiers/2026-12-12-1.md
+- [[Face aux pirates dopés à l'IA, les Etats cherchent la parade et misent sur une riposte technologique]] - document - dossiers/2026-12-12-1.md
+- [[L'armée américaine affirme que ses systèmes informatiques sont sécurisés, après une possible cyberattaque]] - document - dossiers/2026-12-12-1.md
+- [[Pentagon]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Federal Cybersecurity Memorandum]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - document - dossiers/2026-12-12-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-08
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-08]] - degree 10, connects to 2 communities

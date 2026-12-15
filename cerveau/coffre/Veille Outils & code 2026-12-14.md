@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t2.md"
 type: "document"
-community: "Copilot"
+community: "Fable 5.2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Fable_52
 ---
 
 # Veille Outils & code 2026-12-14
@@ -22,4 +22,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Qwen-Image-2.1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Fable_52

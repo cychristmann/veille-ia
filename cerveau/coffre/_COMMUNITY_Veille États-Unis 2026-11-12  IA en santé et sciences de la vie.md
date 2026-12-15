@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Veille Chine 2026-11-22  Normes et architectures IA]] - document - veilles/veille-ia-cn-2026-11-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 

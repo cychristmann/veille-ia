@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "concept"
-community: "AI Agents"
+community: "Mistral"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Mistral
 ---
 
 # AlphaFold
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Phys.org]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agents
+#graphify/concept #graphify/EXTRACTED #community/Mistral

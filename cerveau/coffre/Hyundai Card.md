@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t1.md"
 type: "concept"
-community: "Veille IA Dev 2026-11-20 T3"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_IA_Dev_2026-11-20_T3
+  - community/JPMorgan
 ---
 
 # Hyundai Card
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[JPMorgan]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_IA_Dev_2026-11-20_T3
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

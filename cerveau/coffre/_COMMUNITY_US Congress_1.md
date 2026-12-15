@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # US Congress
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[US Congress]] - code - feuilletons/f-0001.md
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
+- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Souveraineté numérique et IA]]
 
 ## Top bridge nodes
-- [[US Congress]] - degree 7, connects to 2 communities
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 3 communities
+- [[Géopolitique de l'IA]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community

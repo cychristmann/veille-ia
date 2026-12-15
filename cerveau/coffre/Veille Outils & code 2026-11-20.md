@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t1.md"
 type: "document"
-community: "Mistral"
+community: "Datasette"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Datasette
 ---
 
 # Veille Outils & code 2026-11-20
@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[AWS Emulator]] - `references` [EXTRACTED]
 - [[Agent Gateways]] - `references` [EXTRACTED]
-- [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
+- [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Microsoft Agent Framework]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral
+#graphify/document #graphify/EXTRACTED #community/Datasette

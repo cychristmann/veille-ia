@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "document"
-community: "Hypothèse de Riemann"
+community: "Veille Chine 2026-11-30 : Applications sectorielles de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
 ---
 
 # Feuilleton : L'IA bouleverse les mathématiques avec de nouvelles percées
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hypothèse de Riemann]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA

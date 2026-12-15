@@ -32,20 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 3 edges to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Alice Huang]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_2]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Muse]]
 - 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
-- 1 edge to [[_COMMUNITY_AI Gateway]]
-- 1 edge to [[_COMMUNITY_Tencent_2]]
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05]] - degree 16, connects to 7 communities
+- [[Veille Outils & code 2026-12-05]] - degree 16, connects to 8 communities
 - [[VS Code]] - degree 3, connects to 2 communities
 - [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - degree 7, connects to 1 community
 - [[Azure HorizonDB]] - degree 4, connects to 1 community

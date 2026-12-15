@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t1.md"
 type: "concept"
-community: "Gouvernement chinois"
+community: "CircleCI Smarter Testing"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Gouvernement_chinois
+  - community/CircleCI_Smarter_Testing
 ---
 
 # TeraWulf
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cipher]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Gouvernement_chinois
+#graphify/concept #graphify/INFERRED #community/CircleCI_Smarter_Testing

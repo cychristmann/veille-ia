@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t4.md"
 type: "document"
-community: "Han Won-seok"
+community: "Dossier: Course à l'IA entre États‑Unis et Chine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Han_Won-seok
+  - community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine
 ---
 
 # Veille France 2026-11-25 : Société, éthique et éducation
@@ -19,4 +19,4 @@ tags:
 - [[Impact IA sur l'information locale]] - `references` [EXTRACTED]
 - [[Protection des données personnelles avec IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Han_Won-seok
+#graphify/document #graphify/EXTRACTED #community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine

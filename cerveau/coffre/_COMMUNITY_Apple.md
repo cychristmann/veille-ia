@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Apple
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
-- [[Autorités chinoises]] - concept - veilles/veille-ia-fr-2026-12-05-t4.md
-- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
-- [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Comité de l'usage de l'intelligence artificielle (Santé)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
-- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
-- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
-- [[Veille France 2026-11-23  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Business AM]] - concept - feuilletons/f-0058.md
+- [[Courrier international]] - concept - feuilletons/f-0058.md
+- [[Feuilleton  Turbulences financières d'OpenAI]] - document - feuilletons/f-0058.md
+- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Monde Informatique]] - concept - feuilletons/f-0058.md
+- [[Le Revenu]] - concept - feuilletons/f-0058.md
+- [[Les Echos]] - concept - feuilletons/f-0058.md
+- [[Quartz en Français]] - concept - feuilletons/f-0058.md
+- [[TechCrunch]] - concept - feuilletons/f-0058.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_DeepSeek_1]]
 
 ## Top bridge nodes
-- [[Dossier  IA  risque systémique pour la stabilité financière]] - degree 4, connects to 1 community
-- [[Risque systémique de l'IA]] - degree 3, connects to 1 community
-- [[Autorités chinoises]] - degree 3, connects to 1 community
+- [[Feuilleton  Turbulences financières d'OpenAI]] - degree 10, connects to 3 communities
+- [[Quartz en Français]] - degree 4, connects to 2 communities
+- [[Les Echos]] - degree 2, connects to 1 community

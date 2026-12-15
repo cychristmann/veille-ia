@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t4.md"
 type: "concept"
-community: "AI in Health and Medicine"
+community: "TSMC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Medicine
+  - community/TSMC
 ---
 
 # HPE AI Governance Tools
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine
+#graphify/concept #graphify/EXTRACTED #community/TSMC

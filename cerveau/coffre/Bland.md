@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "Blaze AutoPose 2.0"
+community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Blaze_AutoPose_20
+  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
 ---
 
 # Bland
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tofu-1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Blaze_AutoPose_20
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail

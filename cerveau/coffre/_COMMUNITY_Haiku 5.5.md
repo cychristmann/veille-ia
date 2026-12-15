@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Bedrock]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Foundry]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Haiku 5.5]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Torus]] - code - feuilletons/f-0012.md
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Vertex AI]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[AI Urban Governance Initiative]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[NSA Warning on AI and Encryption]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Netskope Skylight AI]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[PBOC AI Policy Evaluation]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Project Solas]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Stripe AI Acquisition]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Veille Chine 2026-12-03  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +22,3 @@ members: 7
 TABLE source_file, type FROM #community/Haiku_55
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities
-- [[Haiku 5.5]] - degree 4, connects to 1 community
-- [[Foundry]] - degree 3, connects to 1 community

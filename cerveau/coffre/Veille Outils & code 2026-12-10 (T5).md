@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t5.md"
 type: "document"
-community: "Andrej Karpathy"
+community: "Veille États-Unis 2026-12-06 : Impact sociétal et emploi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
 ---
 
 # Veille Outils & code 2026-12-10 (T5)
@@ -16,4 +16,4 @@ tags:
 - [[Embed security into AI applications from the first commit]] - `cites` [EXTRACTED]
 - [[Where Rules, TFIDF, and Small Models Still Beat LLMs]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi

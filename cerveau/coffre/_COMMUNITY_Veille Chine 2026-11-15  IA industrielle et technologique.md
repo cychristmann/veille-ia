@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Technologie, modèles et infrastructures_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché_1]]
 
 ## Top bridge nodes
 - [[Tencent Hy4 Flash Model]] - degree 2, connects to 1 community

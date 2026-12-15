@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0078.md"
 type: "concept"
-community: "AI Military Integration"
+community: "CyberStrikeAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Military_Integration
+  - community/CyberStrikeAI
 ---
 
 # AI Military Integration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mirage 2000]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Military_Integration
+#graphify/concept #graphify/EXTRACTED #community/CyberStrikeAI

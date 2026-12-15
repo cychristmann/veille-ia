@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+  - community/Alibaba
 ---
 
 # Michael Burry
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

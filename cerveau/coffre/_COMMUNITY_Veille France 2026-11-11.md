@@ -1,16 +1,23 @@
 ---
 type: community
-members: 3
+members: 10
 ---
 
 # Veille France 2026-11-11
 
-**Members:** 3 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
-- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t1.md
+- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-11]] - degree 7, connects to 6 communities
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
+- [[Andrej Karpathy]] - degree 5, connects to 1 community

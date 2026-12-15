@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t2.md"
 type: "concept"
-community: "Veille Chine 2026-12-07 : Éducation et formation IA"
+community: "Muse"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+  - community/Muse
 ---
 
 # AI时代本科教学如何与时俱进？江苏高校在无锡共探育人新路径
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-07  Éducation et formation IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+#graphify/concept #graphify/EXTRACTED #community/Muse

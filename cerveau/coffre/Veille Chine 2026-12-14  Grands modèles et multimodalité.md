@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t2.md"
 type: "document"
-community: "Veille France 2026-11-12"
+community: "Mistral AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-12
+  - community/Mistral_AI
 ---
 
 # Veille Chine 2026-12-14 : Grands modèles et multimodalité
@@ -18,4 +18,4 @@ tags:
 - [[InfoQ.cn]] - `cites` [EXTRACTED]
 - [[智东西]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12
+#graphify/document #graphify/EXTRACTED #community/Mistral_AI

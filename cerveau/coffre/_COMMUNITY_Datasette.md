@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Datasette
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Jacek Rozenek]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Notetaker]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
-- [[Notion]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[Notion AI]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[ORONI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - document - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - document - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Veille France 2026-12-09]] - document - veilles/veille-ia-fr-2026-12-09-t4.md
-- [[Yann Le Cun]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
+- [[Agent Gateways]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
+- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
+- [[Howl.Link]] - document - feuilletons/f-0032.md
+- [[Kimi Code]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
+- [[Microsoft Agent Framework]] - concept - feuilletons/f-0032.md
+- [[OX Security]] - document - feuilletons/f-0032.md
+- [[Perplexity Orchestrator API]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[The Hacker News]] - document - feuilletons/f-0032.md
+- [[The New Stack]] - document - feuilletons/f-0032.md
+- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - document - veilles/veille-ia-dev-2026-11-18-t3.md
+- [[Veille Outils & code 2026-11-20]] - document - veilles/veille-ia-dev-2026-11-20-t1.md
+- [[wiz.io]] - document - feuilletons/f-0032.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +30,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_2]]
 - 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Apple_3]]
+- 1 edge to [[_COMMUNITY_Veille IA Dev 2026-11-20 T3]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-09]] - degree 9, connects to 8 communities
-- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - degree 5, connects to 1 community
-- [[Notion]] - degree 5, connects to 1 community
-- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-20]] - degree 11, connects to 7 communities
+- [[Perplexity Orchestrator API]] - degree 5, connects to 4 communities
+- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - degree 4, connects to 3 communities
+- [[Microsoft Agent Framework]] - degree 5, connects to 2 communities

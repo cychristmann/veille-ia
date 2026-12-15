@@ -1,19 +1,31 @@
 ---
 type: community
-members: 6
+members: 18
 ---
 
 # Comité d'experts français
 
-**Members:** 6 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Amine Benyamina]] - concept - dossiers/2026-11-24-3.md
-- [[Comité d'experts français]] - concept - dossiers/2026-11-24-3.md
-- [[Raphaël Gaillard]] - concept - dossiers/2026-11-24-3.md
-- [[Shiptify]] - concept - veilles/veille-ia-fr-2026-11-24-t4.md
-- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - document - veilles/veille-ia-fr-2026-11-24-t4.md
-- [[eBay]] - concept - dossiers/2026-11-24-3.md
+- [[Blackstone]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 3 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - degree 4, connects to 2 communities
-- [[Comité d'experts français]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
+- [[Crux]] - degree 4, connects to 2 communities
+- [[Senate Banking Committee]] - degree 3, connects to 1 community
+- [[Blackstone]] - degree 3, connects to 1 community

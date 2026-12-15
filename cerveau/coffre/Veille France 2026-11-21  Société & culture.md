@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t5.md"
 type: "document"
-community: "Agent Investigations"
+community: "MoE Lightup"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Agent_Investigations
+  - community/MoE_Lightup
 ---
 
 # Veille France 2026-11-21 : Société & culture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Impact sociétal de l'IA]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Agent_Investigations
+#graphify/document #graphify/INFERRED #community/MoE_Lightup

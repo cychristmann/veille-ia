@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0085.md"
 type: "document"
-community: "Veille États-Unis 2026-11-11 : Éducation et formation à l'IA"
+community: "Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+  - community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
 ---
 
 # Feuilleton f-0085
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027

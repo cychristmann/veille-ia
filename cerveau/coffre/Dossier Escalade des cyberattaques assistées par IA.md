@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "Muse"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Dossier: Escalade des cyberattaques assistées par IA
@@ -19,4 +19,4 @@ tags:
 - [[Trump Federal Cybersecurity Memorandum]] - `references` [EXTRACTED]
 - [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Muse
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

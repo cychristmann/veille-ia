@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t5.md"
 type: "document"
-community: "Veille France 2026-12-08 : Investissements & Marché"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-08__Investissements__Marché
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Veille France 2026-11-24
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

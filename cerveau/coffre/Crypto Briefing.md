@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "LocalAI"
+community: "Kevin Feige"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/Kevin_Feige
 ---
 
 # Crypto Briefing
 
-#graphify/concept #graphify/EXTRACTED #community/LocalAI
+#graphify/concept #graphify/EXTRACTED #community/Kevin_Feige

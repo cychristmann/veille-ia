@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-1.md"
 type: "document"
-community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+  - community/Federal_Reserve
 ---
 
 # Dossier : Prolifération des agents IA en entreprise
@@ -17,4 +17,4 @@ tags:
 - [[Mistral]] - `references` [EXTRACTED]
 - [[Okta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

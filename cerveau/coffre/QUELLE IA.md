@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
-- [[Neon]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

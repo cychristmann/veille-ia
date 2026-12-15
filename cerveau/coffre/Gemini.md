@@ -1,27 +1,45 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
-community: "Gemini"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Copilot
 ---
 
 # Gemini
 
 ## Connections
+- [[AA Coding Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
+- [[Antigravity]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Copilot]] - `references` [EXTRACTED]
+- [[Darren Mowry]] - `references` [EXTRACTED]
+- [[DeepMind]] - `references` [EXTRACTED]
 - [[Epoch]] - `references` [EXTRACTED]
+- [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
+- [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini Notebook]] - `references` [EXTRACTED]
-- [[Gemini in Chrome]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
+- [[Google]] - `references` [INFERRED]
 - [[Google Traduction]] - `references` [EXTRACTED]
+- [[Opus 5.5]] - `conceptually_related_to` [EXTRACTED]
+- [[QUELLE IA]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille France 2026-11-19]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-05]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-11]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-15]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-19]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
+- [[Veille Outils & code 2026-12-15  Modèles et performances]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/Copilot

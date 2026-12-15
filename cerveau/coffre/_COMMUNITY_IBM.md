@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # IBM
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
-- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Cyberattaques assistées par IA]] - concept - feuilletons/f-0030.md
+- [[Deutsche Telekom]] - concept - veilles/veille-ia-fr-2026-12-15-t6.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[ElevenLabs]] - concept - veilles/veille-ia-fr-2026-12-15-t6.md
+- [[Feuilleton  Intensification des cyberattaques et exfiltrations de données assistées par IA]] - document - feuilletons/f-0030.md
+- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Threat Intelligence Group]] - concept - veilles/veille-ia-us-2026-11-18-t5.md
+- [[US Department of Labor]] - concept - feuilletons/f-0030.md
+- [[US Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
+- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - document - veilles/veille-ia-us-2026-11-17-t3.md
+- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +36,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 2 edges to [[_COMMUNITY_Google_1]]
+- 4 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
 - 1 edge to [[_COMMUNITY_Storm-3358]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Tracebit]]
+- 1 edge to [[_COMMUNITY_Haiku 5.5_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-30]] - degree 12, connects to 5 communities
-- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
-- [[IA agentique]] - degree 2, connects to 1 community
-- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community
+- [[IBM]] - degree 9, connects to 4 communities
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 2 communities
+- [[Cyberattaques assistées par IA]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-11-17  Développements technologiques et infrastructure]] - degree 4, connects to 2 communities
+- [[Deutsche Telekom]] - degree 3, connects to 2 communities

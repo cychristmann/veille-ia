@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Veille États-Unis 2026-11-19 : Financement et mouvements de marché
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Computing Power]] - concept - veilles/veille-ia-cn-2026-12-12-t4.md
-- [[Ant]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[LingSante]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[StudioX AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t4.md
-- [[Veille États-Unis 2026-11-23]] - document - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Visa Crypto Labs]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Xalgorix]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[蚂蚁灵影 (Ant Lingying)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[A2UI]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[AI Context Flow]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Agents Office]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Freehand]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Kibo]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[LiteLLM]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[MIRACL Vision]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Nemotron 3.5 Embed 8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[OPA Rego]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Podium 0.4]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Qwen3-VL-Embedding-8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Veille Outils & code 2026-12-07]] - document - veilles/veille-ia-dev-2026-12-07-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +29,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 3 edges to [[_COMMUNITY_AWS]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
+- 1 edge to [[_COMMUNITY_LeftToSolve_1]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
 
 ## Top bridge nodes
-- [[Ant]] - degree 6, connects to 2 communities
-- [[Xiaomi]] - degree 3, connects to 1 community
-- [[Xiaomi AI Glasses Pro]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-07]] - degree 26, connects to 13 communities
+- [[Agents Office]] - degree 2, connects to 1 community

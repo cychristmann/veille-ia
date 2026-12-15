@@ -1,19 +1,26 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Veille Chine 2026-11-23
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Ant Afu Client]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[ChuanYun AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Honor 700  Pro Smartphone]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities
+- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
+- [[Hub]] - degree 3, connects to 1 community

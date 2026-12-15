@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Retail VR]] - concept - veilles/veille-ia-fr-2026-11-13-t5.md
-- [[Veille France 2026-11-13  Autres articles]] - document - veilles/veille-ia-fr-2026-11-13-t5.md
+- [[AI Military Integration]] - concept - feuilletons/f-0078.md
+- [[Mirage 2000]] - concept - feuilletons/f-0078.md
 
 ## Live Query (requires Dataview plugin)
 

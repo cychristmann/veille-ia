@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "AI Chatbot Toys"
+community: "Hexatrust"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Chatbot_Toys
+  - community/Hexatrust
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Chatbot_Toys
+#graphify/concept #graphify/EXTRACTED #community/Hexatrust

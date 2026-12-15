@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Charta Health"
+community: "Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Charta_Health
+  - community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/Charta_Health
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA

@@ -1,17 +1,38 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-12-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-07-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-12"
+community: "Model Context Protocol"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12
+  - community/Model_Context_Protocol
 ---
 
 # Model Context Protocol
 
 ## Connections
+- [[A2a-gateway]] - `references` [EXTRACTED]
+- [[AI Gateway]] - `references` [EXTRACTED]
+- [[ARGUS Assist]] - `references` [EXTRACTED]
+- [[Anthropic]] - `references` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude Code]] - `references` [EXTRACTED]
+- [[Code Mode]] - `references` [INFERRED]
+- [[Copilot]] - `references` [EXTRACTED]
+- [[Datasette]] - `implements` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
+- [[FXCubic MCP Server]] - `implements` [EXTRACTED]
+- [[MoEngage Merlin AI]] - `references` [EXTRACTED]
+- [[PostHog]] - `references` [EXTRACTED]
+- [[Veille IA Dev 2026-11-20 T5]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-27 (T5)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-28]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-30  Autres articles]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-12]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
+- [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol

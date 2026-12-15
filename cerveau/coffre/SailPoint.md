@@ -1,16 +1,16 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-09-t6.md"
+source_file: "feuilletons/f-0076.md"
 type: "concept"
-community: "Gemini"
+community: "Apple"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Gemini
+  - graphify/INFERRED
+  - community/Apple
 ---
 
 # SailPoint
 
 ## Connections
-- [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
+- [[Bedrock AgentCore]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/INFERRED #community/Apple

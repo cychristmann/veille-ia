@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-13-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-15-t4.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Terminal-Bench 4.1
 
 ## Connections
+- [[Copilot Fusion]] - `references` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

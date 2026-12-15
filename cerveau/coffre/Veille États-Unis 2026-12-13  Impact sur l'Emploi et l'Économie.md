@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t2.md"
 type: "document"
-community: "David Tepper"
+community: "Claude Duet"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/David_Tepper
+  - community/Claude_Duet
 ---
 
 # Veille États-Unis 2026-12-13 : Impact sur l'Emploi et l'Économie
@@ -17,4 +17,4 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/David_Tepper
+#graphify/document #graphify/EXTRACTED #community/Claude_Duet

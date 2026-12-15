@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t6.md"
 type: "concept"
-community: "FBI"
+community: "Veille Chine 2026-12-10 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-12-10__Autres_articles
 ---
 
 # Lixiang Auto
@@ -14,4 +14,4 @@ tags:
 - [[Livis AI Glasses]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-12-10  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles

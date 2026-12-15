@@ -1,35 +1,23 @@
 ---
 type: community
-members: 22
+members: 10
 ---
 
 # AI Act
 
-**Members:** 22 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ARTEX]] - concept - veilles/veille-ia-sec-2026-12-14-t2.md
-- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
-- [[Crystal Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[DeepSeek Flash]] - concept - dossiers/2026-12-13-2.md
-- [[European Commission]] - concept - dossiers/2026-11-21-1.md
-- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
-- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[NemesIIS Flaw]] - concept - veilles/veille-ia-sec-2026-12-13-t2.md
-- [[Nmap]] - concept - dossiers/2026-11-16-1.md
-- [[ODNI]] - concept - dossiers/2026-11-27-1.md
-- [[Onyx Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[Storm-0940]] - concept - dossiers/2026-11-21-1.md
-- [[Storm-3358]] - concept - dossiers/2026-11-16-1.md
-- [[Sysper]] - concept - dossiers/2026-11-21-1.md
-- [[Teleport]] - concept - veilles/veille-ia-sec-2026-12-13-t2.md
-- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Veille Sécurité IA 2026-12-13 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-13-t3.md
-- [[Veille Sécurité IA 2026-12-13 (Risques)]] - document - veilles/veille-ia-sec-2026-12-13-t2.md
-- [[curl]] - concept - dossiers/2026-11-16-1.md
+- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,25 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_FBI]]
-- 2 edges to [[_COMMUNITY_IBM]]
-- 2 edges to [[_COMMUNITY_MCP]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Mistral_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Commission européenne]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-14  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[ARTEX]] - degree 33, connects to 13 communities
-- [[Veille Sécurité IA 2026-12-13 (Risques)]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community
-- [[DeepSeek Flash]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
+- [[Nasdaq 100]] - degree 6, connects to 1 community

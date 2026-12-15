@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Veille France 2026-12-09 : Régulation et gouvernance
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Gemini Decisions]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
+- [[Formal]] - concept - dossiers/2026-12-09-2.md
+- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
+- [[Journal du Net]] - document - dossiers/2026-11-18-1.md
+- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Snowflake]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Marchés financiers et investissements IA]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_Jensen Huang_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-12]] - degree 14, connects to 4 communities
-- [[Gemini Decisions]] - degree 3, connects to 1 community
+- [[Boursorama]] - degree 4, connects to 3 communities
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 2 communities
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 2 communities
+- [[Formal]] - degree 4, connects to 1 community
+- [[Banque centrale européenne]] - degree 2, connects to 1 community

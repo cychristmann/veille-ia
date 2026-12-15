@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Sciences et Avenir"
+community: "Feuilleton : DeepMind présente Gemini Robotics 2.5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sciences_et_Avenir
+  - community/Feuilleton__DeepMind_présente_Gemini_Robotics_25
 ---
 
 # DORA
 
-#graphify/concept #graphify/EXTRACTED #community/Sciences_et_Avenir
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__DeepMind_présente_Gemini_Robotics_25

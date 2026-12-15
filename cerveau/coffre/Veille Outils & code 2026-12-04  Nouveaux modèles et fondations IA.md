@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t3.md"
 type: "document"
-community: "MedGemma 2"
+community: "Veille France 2026-12-14 : Applications sectorielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/Veille_France_2026-12-14__Applications_sectorielles
 ---
 
 # Veille Outils & code 2026-12-04 : Nouveaux modèles et fondations IA
@@ -17,4 +17,4 @@ tags:
 - [[Molmo 3]] - `references` [EXTRACTED]
 - [[Nemotron]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MedGemma_2
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-14__Applications_sectorielles

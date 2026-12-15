@@ -13,9 +13,10 @@ tags:
 ## Connections
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
 - [[Apollo Go (萝卜快跑)]] - `references` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
 - [[Dossier Nvidia, les contrôles de puces et l’évasion chinoise]] - `references` [EXTRACTED]
-- [[Feuilleton Nvidia et les contrôles stricts de puces face aux stratégies chinoises]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
+- [[Nvidia B300]] - `references` [EXTRACTED]
 - [[Robin Li]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - `references` [EXTRACTED]

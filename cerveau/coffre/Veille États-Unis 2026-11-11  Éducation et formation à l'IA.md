@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-26 : Applications industrielles"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Veille États-Unis 2026-11-11 : Éducation et formation à l'IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0027.md"
 type: "concept"
-community: "Cohere Transcript 2 Nano"
+community: "Hetzner"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/Hetzner
 ---
 
 # IA dans le conflit ukrainien
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/concept #graphify/EXTRACTED #community/Hetzner

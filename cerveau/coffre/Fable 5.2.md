@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0085.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Fable_52
 ---
 
 # Fable 5.2
@@ -24,4 +24,4 @@ tags:
 - [[Télescope TESS]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

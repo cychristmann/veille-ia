@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-03 T7"
+community: "National Security Agency (NSA)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03_T7
+  - community/National_Security_Agency_NSA
 ---
 
 # Veille France 2026-12-04
@@ -29,4 +29,4 @@ tags:
 - [[The AI Summit New York]] - `references` [EXTRACTED]
 - [[UniCredit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03_T7
+#graphify/document #graphify/EXTRACTED #community/National_Security_Agency_NSA

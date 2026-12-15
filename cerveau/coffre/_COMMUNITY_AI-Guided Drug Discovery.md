@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # AI-Guided Drug Discovery
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Ethereum AI Cyberattack Resilience]] - concept - veilles/veille-ia-us-2026-12-13-t1.md
-- [[Lockheed Martin AI Drone Swarm]] - concept - veilles/veille-ia-us-2026-12-13-t1.md
-- [[Tracebit Game Decoys]] - concept - veilles/veille-ia-us-2026-12-13-t1.md
-- [[Veille États-Unis 2026-12-13 (T1)]] - document - veilles/veille-ia-us-2026-12-13-t1.md
+- [[AI Automation]] - concept - dossiers/2026-11-17-3.md
+- [[Job Market]] - concept - dossiers/2026-11-17-3.md
+- [[Policy Responses]] - concept - dossiers/2026-11-17-3.md
 
 ## Live Query (requires Dataview plugin)
 

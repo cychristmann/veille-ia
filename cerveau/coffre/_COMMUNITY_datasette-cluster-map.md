@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # datasette-cluster-map
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[MAGI-2]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - document - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[gBench]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[datasette-cluster-map]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[datasette-leaflet]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 

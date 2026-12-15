@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t1.md"
 type: "document"
-community: "Gouvernement chinois"
+community: "AI Military Integration"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gouvernement_chinois
+  - community/AI_Military_Integration
 ---
 
 # Veille Chine 2026-11-24: Politiques, normes et gouvernance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gouvernement chinois]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gouvernement_chinois
+#graphify/document #graphify/EXTRACTED #community/AI_Military_Integration

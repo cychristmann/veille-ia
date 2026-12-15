@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Veille France 2026-11-10
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Alpheva AI]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[Extended Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[LLM Training]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - document - veilles/veille-ia-us-2026-12-13-t5.md
+- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
+- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - degree 4, connects to 1 community
-- [[Extended Riemann Hypothesis]] - degree 2, connects to 1 community
+- [[AI Short Dramas]] - degree 3, connects to 1 community

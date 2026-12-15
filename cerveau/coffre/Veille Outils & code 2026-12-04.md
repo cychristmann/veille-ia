@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "document"
-community: "DeepSeek"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Veille Outils & code 2026-12-04
@@ -27,4 +27,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[datasette-graphql]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

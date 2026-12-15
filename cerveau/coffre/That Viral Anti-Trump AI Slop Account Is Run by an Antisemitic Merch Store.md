@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t5.md"
 type: "concept"
-community: "Feuilleton: Débat intensifié sur le contrôle et les risques de l'IA"
+community: "Snowflake"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Débat_intensifié_sur_le_contrôle_et_les_risques_de_lIA
+  - community/Snowflake
 ---
 
 # That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-14]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Débat_intensifié_sur_le_contrôle_et_les_risques_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Snowflake

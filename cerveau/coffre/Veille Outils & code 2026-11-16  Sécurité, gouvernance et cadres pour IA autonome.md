@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome"
+community: "HM Treasury"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome
+  - community/HM_Treasury
 ---
 
 # Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome
@@ -17,4 +17,4 @@ tags:
 - [[Qwen]] - `cites` [EXTRACTED]
 - [[Uber's Secure AI Framework]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome
+#graphify/document #graphify/EXTRACTED #community/HM_Treasury

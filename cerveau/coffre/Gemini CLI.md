@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-14-t2.md"
+source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
 type: "concept"
-community: "MCP"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MCP
+  - community/Apple
 ---
 
 # Gemini CLI
@@ -15,4 +15,4 @@ tags:
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MCP
+#graphify/concept #graphify/EXTRACTED #community/Apple

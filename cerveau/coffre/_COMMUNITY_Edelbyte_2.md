@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-12-08  Autres articles]] - document - veilles/veille-ia-fr-2026-12-08-t6.md
+- [[Feuilleton Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque]] - document - feuilletons/f-0006.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Beijing University of Posts and Telecommunications"
+community: "LLM 0.37.3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Beijing_University_of_Posts_and_Telecommunications
+  - community/LLM_0373
 ---
 
 # ARC Mesh
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ArcForge]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications
+#graphify/code #graphify/EXTRACTED #community/LLM_0373

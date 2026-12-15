@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0028.md"
 type: "document"
-community: "AI Act"
+community: "ARTEX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/ARTEX
 ---
 
 # Feuilleton: L’outil de piratage IA ARTEX survit après suppression sur GitHub
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/ARTEX

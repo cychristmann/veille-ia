@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Blue J"
+community: "Oaktree"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Blue_J
+  - community/Oaktree
 ---
 
 # Oaktree
 
-#graphify/concept #graphify/EXTRACTED #community/Blue_J
+#graphify/concept #graphify/EXTRACTED #community/Oaktree

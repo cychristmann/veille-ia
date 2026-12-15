@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t2.md"
 type: "document"
-community: "何小鹏"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Veille Chine 2026-11-27 : IA industrielle et automobile
@@ -16,4 +16,4 @@ tags:
 - [[移远通信 (Quectel)]] - `references` [EXTRACTED]
 - [[腾讯云 (Tencent Cloud)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/何小鹏
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

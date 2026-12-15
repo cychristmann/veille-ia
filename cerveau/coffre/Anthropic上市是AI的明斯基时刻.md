@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t5.md"
 type: "concept"
-community: "Schneider Electric"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Schneider_Electric
+  - community/Meta
 ---
 
 # Anthropic上市是AI的明斯基时刻
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Schneider_Electric
+#graphify/concept #graphify/EXTRACTED #community/Meta

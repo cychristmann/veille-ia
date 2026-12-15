@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-21 : Anthropic & Riemann"
+community: "METR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-21__Anthropic__Riemann
+  - community/METR
 ---
 
 # METR
@@ -13,5 +13,7 @@ tags:
 ## Connections
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-15  Sécurité, éthique et risques de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-21__Anthropic__Riemann
+#graphify/concept #graphify/EXTRACTED #community/METR

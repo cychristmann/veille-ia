@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-13-t2.md"
+source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
 type: "concept"
 community: "DeepSeek"
 tags:
@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Ascend]] - `references` [EXTRACTED]
+- [[Baidu]] - `references` [EXTRACTED]
 - [[CATL]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
@@ -22,9 +23,8 @@ tags:
 - [[Dossier DeepSeek IPO 2026]] - `references` [EXTRACTED]
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Département de la Sécurité intérieure (USA)]] - `references` [EXTRACTED]
-- [[Feuilleton Nvidia et les contrôles stricts de puces face aux stratégies chinoises]] - `references` [EXTRACTED]
 - [[LobsterAI 3.0]] - `references` [EXTRACTED]
-- [[MCP]] - `references` [EXTRACTED]
+- [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[Open Weights Models]] - `conceptually_related_to` [INFERRED]
 - [[R1 Model]] - `references` [EXTRACTED]

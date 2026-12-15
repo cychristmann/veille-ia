@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[Berkeley Researchers]] - concept - dossiers/2026-12-09-1.md
+- [[Cato Networks]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
+- [[Neuralese]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
+- [[Veille France 2026-12-11  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
-- [[États-Unis]] - degree 3, connects to 1 community
+- [[Neuralese]] - degree 3, connects to 1 community

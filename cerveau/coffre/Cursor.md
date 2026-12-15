@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
+source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "concept"
 community: "Cursor"
 tags:
@@ -21,13 +21,14 @@ tags:
 - [[Grok Build]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
 - [[Jira]] - `references` [EXTRACTED]
-- [[Kimi K2.5]] - `references` [EXTRACTED]
+- [[Kimi]] - `references` [EXTRACTED]
 - [[Linear]] - `references` [EXTRACTED]
 - [[Malicious Claude Code Extension]] - `references` [EXTRACTED]
 - [[Microsoft Teams]] - `references` [EXTRACTED]
 - [[Moonshot AI]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Signal House SMS Plugin]] - `references` [EXTRACTED]
 - [[Slack]] - `references` [EXTRACTED]
 - [[SpaceX]] - `conceptually_related_to` [INFERRED]
 - [[SpaceX]] - `references` [EXTRACTED]

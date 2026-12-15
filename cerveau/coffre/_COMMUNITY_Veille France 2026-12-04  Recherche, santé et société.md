@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
-- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Veille États-Unis 2026-11-08]] - document - veilles/veille-ia-us-2026-11-08-t4.md
-- [[Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042]] - paper - veilles/veille-ia-us-2026-11-08-t4.md
-- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[Hassan KOHEN]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Legal 500]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Libération]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[TF1 Info]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Veille France 2026-12-04  Recherche, santé et société]] - document - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ici.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ina.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[l-express.ca]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_豆包工作 (Doubao Work)]]
-- 1 edge to [[_COMMUNITY_Shield AI_1]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_Dossier Drones IA Seneca AX-1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
 
 ## Top bridge nodes
-- [[AMD]] - degree 12, connects to 6 communities
-- [[Veille États-Unis 2026-11-08]] - degree 5, connects to 3 communities
-- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities
+- [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 3 communities
+- [[Sud Ouest]] - degree 3, connects to 2 communities

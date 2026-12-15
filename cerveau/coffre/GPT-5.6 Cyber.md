@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-3.md"
 type: "concept"
-community: "Tracebit"
+community: "LeftToSolve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tracebit
+  - community/LeftToSolve
 ---
 
 # GPT-5.6 Cyber
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tracebit]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tracebit
+#graphify/concept #graphify/EXTRACTED #community/LeftToSolve

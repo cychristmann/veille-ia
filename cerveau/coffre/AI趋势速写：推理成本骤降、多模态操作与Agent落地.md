@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t3.md"
 type: "concept"
-community: "Tencent"
+community: "Alice Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Alice_Huang
 ---
 
 # AI趋势速写：推理成本骤降、多模态操作与Agent落地
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Alice_Huang

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t5.md"
 type: "document"
-community: "Veille France 2026-11-15 : Réflexion et éthique"
+community: "Dossier : Alliance européenne pour une IA souveraine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15__Réflexion_et_éthique
+  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 ---
 
 # Veille France 2026-11-15 : Réflexion et éthique
@@ -16,4 +16,4 @@ tags:
 - [[Pearl Abyss]] - `references` [EXTRACTED]
 - [[SMARTANCE]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-15__Réflexion_et_éthique
+#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine

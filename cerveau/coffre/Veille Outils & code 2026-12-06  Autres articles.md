@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t5.md"
 type: "document"
-community: "Alibaba"
+community: "Deletion Tuning"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Deletion_Tuning
 ---
 
 # Veille Outils & code 2026-12-06 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CircleCI Smarter Testing]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Deletion_Tuning

@@ -8,7 +8,7 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[IT之家]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
 - [[Interim Measures for the Management of Generative AI Services]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
 - [[Veille Chine 2026-11-12  Anthropic et concurrence]] - document - veilles/veille-ia-cn-2026-11-12-t2.md
 - [[Veille Chine 2026-11-28  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-28-t2.md
@@ -26,9 +26,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09  Éducation et société]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
 - [[IT之家]] - degree 5, connects to 3 communities

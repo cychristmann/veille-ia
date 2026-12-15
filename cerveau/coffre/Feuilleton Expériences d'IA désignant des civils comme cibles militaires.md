@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "document"
-community: "Intelligence Artificielle"
+community: "IA militaire"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Intelligence_Artificielle
+  - community/IA_militaire
 ---
 
 # Feuilleton: Expériences d'IA désignant des civils comme cibles militaires
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intelligence Artificielle]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Intelligence_Artificielle
+#graphify/document #graphify/EXTRACTED #community/IA_militaire

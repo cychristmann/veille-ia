@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Military Integration]] - concept - feuilletons/f-0078.md
-- [[Mirage 2000]] - concept - feuilletons/f-0078.md
+- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

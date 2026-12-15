@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # MIT
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
-- [[MIT]] - code - dossiers/2026-11-21-3.md
-- [[Mayo Clinic]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
-- [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - document - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Fullmetal Alchemist Director AI Critique]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
+- [[Nicalis removes AI music from The Binding of Isaac]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
+- [[Veille États-Unis 2026-11-22  Controverses et réactions publiques]] - document - veilles/veille-ia-us-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,11 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/MIT
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-
-## Top bridge nodes
-- [[MIT]] - degree 3, connects to 1 community
-- [[Andrew Sutherland]] - degree 2, connects to 1 community

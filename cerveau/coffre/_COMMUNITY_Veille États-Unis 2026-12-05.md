@@ -29,9 +29,9 @@ members: 46
 - [[How to Train AI Models on Google Colab Without Losing Your Progress]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
 - [[Hyatt]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
 - [[NVIDIA says runtime tuning lifts AI output per GPU by up to 2×]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[OCDE]] - concept - dossiers/2026-11-17-3.md
+- [[OCDE]] - concept - dossiers/2026-12-06-3.md
 - [[OpenAI dot pushes a coding theory record]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[PwC]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[PwC]] - concept - dossiers/2026-11-17-3.md
 - [[Researchers link blacklisted Zhipu’s AI training to a cloud firm reliant on Nvidia chips]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
 - [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
 - [[Tracebit AI Defense Research]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
@@ -63,18 +63,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
 - 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_Trump Administration]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Technologie, modèles et infrastructures_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-05]] - degree 20, connects to 4 communities
-- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 3 communities
+- [[Veille États-Unis 2026-12-05]] - degree 20, connects to 5 communities
+- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 2 communities
 - [[Dossier L’IA comme solution à la pénurie de compétences]] - degree 6, connects to 1 community
 - [[Veille Sécurité IA 2026-12-12]] - degree 5, connects to 1 community

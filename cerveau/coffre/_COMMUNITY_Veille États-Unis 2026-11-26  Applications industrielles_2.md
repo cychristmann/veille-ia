@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[datasette-cluster-map]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[datasette-leaflet]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[Veille France 2026-11-24]] - document - veilles/veille-ia-fr-2026-11-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

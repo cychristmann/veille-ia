@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t6.md"
 type: "document"
-community: "Projet de loi américain KYC pour modèles IA"
+community: "Veille France 2026-11-24 : Marché et investissements IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
+  - community/Veille_France_2026-11-24__Marché_et_investissements_IA
 ---
 
 # Opinion | America Hits the Brakes on AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24__Marché_et_investissements_IA

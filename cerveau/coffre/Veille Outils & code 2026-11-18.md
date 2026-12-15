@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-11-21"
+community: "Samsung"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Samsung
 ---
 
 # Veille Outils & code 2026-11-18
 
 ## Connections
-- [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Amazon SageMaker HyperPod Inference]] - `references` [EXTRACTED]
+- [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Codex CLI]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[SID-2 Agentic Search Model]] - `references` [EXTRACTED]
 - [[Vibe Coding]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Samsung

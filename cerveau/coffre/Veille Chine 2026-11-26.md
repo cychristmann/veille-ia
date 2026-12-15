@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
+source_file: "veilles/veille-ia-cn-2026-11-26-t2.md"
 type: "document"
-community: "豆包工作 (Doubao Work)"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/豆包工作_Doubao_Work
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Veille Chine 2026-11-26
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Uber]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/豆包工作_Doubao_Work
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

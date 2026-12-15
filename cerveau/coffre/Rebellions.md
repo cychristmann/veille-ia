@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t2.md"
 type: "concept"
-community: "ASML"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/SAP
 ---
 
 # Rebellions
@@ -14,4 +14,4 @@ tags:
 - [[SK Hynix]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/SAP

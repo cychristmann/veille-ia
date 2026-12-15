@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t2.md"
 type: "document"
-community: "Veille Chine 2026-12-03 : Applications sectorielles de l'IA"
+community: "Haiku 5.5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Applications_sectorielles_de_lIA
+  - community/Haiku_55
 ---
 
 # Veille Chine 2026-12-03 : Applications sectorielles de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Project Solas]] - `references` [EXTRACTED]
 - [[Stripe AI Acquisition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Applications_sectorielles_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Haiku_55

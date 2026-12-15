@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Copilot
 ---
 
 # AA Coding Agent
 
 ## Connections
-- [[Neon]] - `conceptually_related_to` [EXTRACTED]
+- [[Gemini]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Copilot

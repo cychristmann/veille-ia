@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Jensen Huang
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[CircleCI]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[GitHub Issue Statuses and Repository Boards]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Ladybird Browser]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Netflix SDLC]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[OpenAI and Cisco Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Veille Outils & code 2026-11-24 (T4)]] - document - veilles/veille-ia-dev-2026-11-24-t4.md
+- [[BigQuery Data Agents]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
+- [[Claude Widgets]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Diffusers.js]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Google Computer Use]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
+- [[Google Flow Music]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
+- [[Kling 4.5]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Lyria 4]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Manhattan]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Mochi 2]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - document - veilles/veille-ia-dev-2026-12-15-t3.md
+- [[Veille Outils & code 2026-12-15 T5]] - document - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[WeftCut]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Tencent_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Muse_1]]
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]]
 
 ## Top bridge nodes
-- [[CircleCI]] - degree 5, connects to 4 communities
-- [[Veille Outils & code 2026-11-24 (T4)]] - degree 8, connects to 3 communities
+- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - degree 5, connects to 1 community
+- [[Lyria 4]] - degree 3, connects to 1 community

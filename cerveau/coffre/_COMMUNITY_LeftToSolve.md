@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # LeftToSolve
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Lean]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[LeftToSolve]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[OEIS]] - concept - dossiers/2026-12-09-3.md
-- [[StateBench]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - document - veilles/veille-ia-dev-2026-11-30-t2.md
+- [[Claude Opus 5]] - concept - dossiers/2026-12-14-3.md
+- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[DeepSeek V4 Pro]] - concept - dossiers/2026-12-13-2.md
+- [[Dossier Jeux vidéo comme déflecteurs contre les agents IA malveillants]] - document - dossiers/2026-12-14-3.md
+- [[GLM 5.3]] - concept - dossiers/2026-12-14-3.md
+- [[GPT-5.6 Cyber]] - concept - dossiers/2026-12-14-3.md
+- [[La sécurisation des données pour l'IA reste un coût indésirable]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[NetHack]] - concept - dossiers/2026-12-14-3.md
+- [[Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Qwen 3.8 Max]] - concept - dossiers/2026-12-14-3.md
+- [[Tracebit]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Veille France 2026-12-14  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Kimi]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_AWS]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - degree 4, connects to 2 communities
-- [[LeftToSolve]] - degree 4, connects to 1 community
-- [[Lean]] - degree 2, connects to 1 community
+- [[Tracebit]] - degree 10, connects to 3 communities
+- [[DeepSeek V4 Pro]] - degree 4, connects to 2 communities

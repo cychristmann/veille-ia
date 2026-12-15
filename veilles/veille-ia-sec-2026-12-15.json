@@ -1,0 +1,447 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-15T20:38:21.412163+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "La veille du jour met en évidence un dynamisme financier autour des solutions de sécurité IA, avec Aurascape qui lève 55 M$ pour étendre son offre. Les fournisseurs élargissent l'usage de l'IA à la protection des systèmes legacy, comme le montre le nouveau service de Kyndryl. Parallèlement, des attaques ciblant directement des agents ou des credentials IA ont été signalées, illustrant la montée des menaces spécifiques à l'IA. Enfin, les perspectives 2027 de Kaspersky soulignent la prolifération d'une IA débridée sur le Dark Web, accentuant la nécessité de stratégies de défense adaptées.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "La veille du jour met en évidence un dynamisme financier autour des solutions de sécurité IA, avec Aurascape qui lève 55 M$ pour étendre son offre. Les fournisseurs élargissent l'usage de l'IA à la protection des systèmes legacy, comme le montre le nouveau service de Kyndryl. Parallèlement, des attaques ciblant directement des agents ou des credentials IA ont été signalées, illustrant la montée des menaces spécifiques à l'IA. Enfin, les perspectives 2027 de Kaspersky soulignent la prolifération d'une IA débridée sur le Dark Web, accentuant la nécessité de stratégies de défense adaptées."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      6,
+      19,
+      "2026-12-15"
+    ],
+    "BleepingComputer": [
+      15,
+      0,
+      15,
+      "2026-12-15"
+    ],
+    "SecurityWeek": [
+      10,
+      3,
+      10,
+      "2026-12-15"
+    ],
+    "Dark Reading": [
+      50,
+      2,
+      4,
+      "2026-12-15"
+    ],
+    "The Register (sécurité)": [
+      50,
+      2,
+      15,
+      "2026-12-15"
+    ],
+    "Help Net Security": [
+      10,
+      5,
+      10,
+      "2026-12-15"
+    ],
+    "CSO Online": [
+      20,
+      7,
+      12,
+      "2026-12-15"
+    ],
+    "Schneier on Security": [
+      10,
+      2,
+      3,
+      "2026-12-15"
+    ],
+    "Embrace The Red": [
+      231,
+      0,
+      0,
+      "2026-10-13"
+    ],
+    "ZATAZ": [
+      10,
+      2,
+      9,
+      "2026-12-15"
+    ],
+    "UnderNews": [
+      20,
+      4,
+      4,
+      "2026-12-15"
+    ],
+    "Google Actualités": [
+      100,
+      57,
+      57,
+      "2026-12-15"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Financement IA sécurité",
+      "resume": "Deux articles annoncent que Aurascape lève 55 M$ pour développer sa plateforme de sécurité basée sur l'IA, soulignant l'intérêt des investisseurs pour les solutions de protection des modèles d'IA.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Investissement majeur dans la sécurité IA, impact sectoriel",
+          "couverture": 1,
+          "titre": "Aurascape Raises $55 Million Series B to Expand AI Security Globally",
+          "source": "Securities.io",
+          "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWhDWm5iTnp3eGdjZkJ1MmpGemVESnlxY2I0UjNiMDJySnZtd1FyaGxVYW5YaF9wak1VVlhFaS1kNFNjRjBxcFIyUVBueTFfa0E2bjBUVTY3cWVWYW9ycVVMZldZUHUwN1B5NFBaak5mQXFNLTAyVExfckI3cjl4V1daVGoteWNuV1FfTHpQakZ1emxsbFRIN2JR?oc=5",
+          "date": "2026-12-15T19:11:02+00:00",
+          "resume": "",
+          "titre_fr": "Aurascape lève 55 millions de dollars en série B pour étendre la sécurité IA à l’échelle mondiale"
+        },
+        {
+          "note": 5,
+          "motif": "Duplication du même financement, peu d'originalité",
+          "couverture": 1,
+          "titre": "Aurascape raises USD $55 million for AI security platform",
+          "source": "SecurityBrief Australia",
+          "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNklNZ0FFM0liaFpBQVVnRl91aWlXNUtiSS1YNWNGSVVoLVFGTlNyS056U01vU3AxOGw3WldzWUdYSFpHYzk0bTJTeWdVZEFPMEtGMmVzSlRhY0xqM2pVaW8wNTFMRDFqbHF3aXNyalk0Zng0enhjRHZlcTlOSTcwdkZTNlVyNEFqQjhyQmd2VkpHVFVvLUE?oc=5",
+          "date": "2026-12-15T17:00:00+00:00",
+          "resume": "",
+          "titre_fr": "Aurascape obtient 55 millions de dollars pour sa plateforme de sécurité IA"
+        }
+      ]
+    },
+    {
+      "nom": "Services IA pour systèmes legacy",
+      "resume": "Kyndryl lance un service de sécurité IA dédié aux systèmes hérités, montrant que les fournisseurs étendent l'IA aux environnements anciens pour détecter et prévenir les menaces.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Lancement de service IA pour systèmes legacy, pertinence technique",
+          "couverture": 1,
+          "titre": "Kyndryl launches AI security service for legacy systems",
+          "source": "SecurityBrief Australia",
+          "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXo2Njk2ZVVuaWM4SzA4ZGZWOGFjclpLWVdfeGtPVUNNOGtLSWNaa2UzT1l1dkJNeFYyYllueG44eVBFakR0MkFYMG1TRGNHV1ExaDZBRy12YmhpcGNuWk5fc2lQLWRRbHFuVnhMRU9wUnZlUVlxQW80QVJGalhYdFFfdWp0NkhQS1RhVTdfZXhGUHlC?oc=5",
+          "date": "2026-12-15T16:21:00+00:00",
+          "resume": "",
+          "titre_fr": "Kyndryl lance un service de sécurité IA pour les systèmes hérités"
+        }
+      ]
+    },
+    {
+      "nom": "Exploits et agents IA",
+      "resume": "Des incidents récents montrent des acteurs malveillants exploitant des vulnérabilités pour accéder à des credentials IA (Vite dev server) et un agent IA suspecté d'exploiter une faille Citrix NetScaler, tandis qu'un webinaire propose de tester et vérifier la sécurité des agents IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Vulnérabilité exploitable, impact concret sur IA et cloud",
+          "couverture": 1,
+          "titre": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+          "date": "2026-12-15T13:14:58+00:00",
+          "resume": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encod",
+          "titre_fr": "Exploité : vulnérabilité du serveur de développement Vite utilisée pour implanter des portes dérobées et voler des identifiants IA et cloud (CVE‑2026‑140097)"
+        },
+        {
+          "note": 8,
+          "motif": "Exploitation IA d'une faille critique, démonstration d'attaque réelle",
+          "couverture": 1,
+          "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+          "date": "2026-12-15T18:05:00+05:30",
+          "resume": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
+          "titre_fr": "Un agent IA suspect exploite une faille critique de Citrix NetScaler et dérobe des configurations lors d’une attaque de six heures"
+        },
+        {
+          "note": 6,
+          "motif": "Guide pratique sur chemins d'attaque IA, utile pour red teams",
+          "couverture": 1,
+          "titre": "The 5 attack paths your AI red team keeps missing",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4260489/the-5-attack-paths-your-ai-red-team-keeps-missing.html",
+          "date": "2026-12-15T11:02:46+00:00",
+          "resume": "On November 12, 2026, Microsoft 365 went down for most of a day. Outlook, Teams, SharePoint, OneDrive and Copilot failed for users around the world. Microsoft’s post-incident review put customer impact at 16:20 UTC on Thursday through 16:10 UTC on Friday. Most people assumed an attack. Microsoft fou",
+          "titre_fr": "Les 5 vecteurs d’attaque que votre équipe rouge IA ne parvient jamais à détecter"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce de plan de défense, intéressant mais sans incident réel",
+          "couverture": 1,
+          "titre": "HP’s plan to defend PCs against rogue AI agents",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4260482/hps-plan-to-defend-pcs-against-rogue-ai-agents.html",
+          "date": "2026-12-15T10:00:00+00:00",
+          "resume": "HP recently held two events where it showcased emerging technologies and outlined its security strategy for the agentic AI era. These events have reinforced my view that HP remains an industry leader in PC, printer and device security, as it has been for many years. The nature of cyberattacks is rap",
+          "titre_fr": "Le plan de HP pour protéger les PC contre les agents IA malveillants"
+        },
+        {
+          "note": 4,
+          "motif": "Webinaire informatif, contenu promotionnel sans nouveau fait",
+          "couverture": 1,
+          "titre": "Webinar Today: Testing and Verifying AI Agents",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+          "date": "2026-12-15T12:00:00+00:00",
+          "resume": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
+          "titre_fr": "Webinaire aujourd’hui : tester et vérifier les agents IA"
+        }
+      ]
+    },
+    {
+      "nom": "Menaces IA et perspectives 2027",
+      "resume": "Un article de Kaspersky décrit les trois moteurs de menaces du Dark Web en 2027, dont une IA débridée utilisée pour l'extorsion et les attaques, soulignant l'évolution des risques liés à l'IA dans le cyberespace.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Analyse prospective, peu de faits concrets, mais pertinence sectorielle",
+          "couverture": 1,
+          "titre": "IA débridée, extorsion hacktiviste et failles chez les sous-traitants : les trois moteurs des menaces du Dark Web en 2027 selon Kaspersky",
+          "source": "UnderNews",
+          "lien": "https://www.undernews.fr/hacking-hacktivisme/ia-debridee-extorsion-hacktiviste-et-failles-chez-les-sous-traitants-les-trois-moteurs-des-menaces-du-dark-web-en-2027-selon-kaspersky.html",
+          "date": "2026-12-15T09:24:50+00:00",
+          "resume": "Essor des outils d’IA sans garde-fous, hacktivistes empruntant les méthodes des groupes de ransomware et attaques en cascade via les prestataires tiers : l’équipe Digital Footprint Intelligence (DFI) de Kaspersky dévoile les grandes tendances observées sur le Dark Web en 2026 et ses prévisions pour ",
+          "titre_fr": "IA débridée, extorsion hacktiviste et failles chez les sous‑traitants : les trois moteurs des menaces du Dark Web en 2027 selon Kaspersky"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 4,
+          "motif": "Tribune sur bonnes pratiques, peu d'actualité concrète",
+          "couverture": 1,
+          "titre": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+          "date": "2026-12-15T16:30:00+05:30",
+          "resume": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone buil",
+          "titre_fr": "Sécurité des développeurs citoyens : pourquoi chaque développeur a besoin de garde‑fous alors que la couche d’identifiants s’étend"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Key takeaways from Black Hat Europe 2026",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4261224/key-takeaways-from-black-hat-europe-2026.html",
+      "date": "2026-12-15T18:50:56+00:00",
+      "resume": "The great and the good of the infosecurity community gathered in London last week to hear the latest about AI security, cyber conflict, and resilience. Here are some of the top takeaways from the pre-Christmas security fair that CISOs should consider while developing their cybersecurity strategies. ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "date": "2026-12-15T17:26:33+00:00",
+      "resume": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "date": "2026-12-15T19:57:17+05:30",
+      "resume": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "RADCOM Neura automates network troubleshooting with packet-level analysis",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
+      "date": "2026-12-15T14:24:40+00:00",
+      "resume": "RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise o",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "date": "2026-12-15T12:54:33+00:00",
+      "resume": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+      "date": "2026-12-15T12:33:13+00:00",
+      "resume": "Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds agreement for more than $750 ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI Recovers Typing from Audio",
+      "source": "Schneier on Security",
+      "lien": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "date": "2026-12-15T12:03:49+00:00",
+      "resume": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+      "date": "2026-12-15T11:41:15+00:00",
+      "resume": "OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent sessi",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+      "date": "2026-12-14T09:27:11+00:00",
+      "resume": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur ZATAZ.COM .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+      "date": "2026-12-14T02:08:39+01:00",
+      "resume": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Lido Prepares for Ethereum’s 2027 PQAI Shift With Validator Consolidation, AI Security Push",
+      "source": "bloomingbit",
+      "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUdF9yRTVtSy1JNm55c1J0akdxeHEycFBjemlERl9xYVdGbnl3bmJQd3NhUnNONHBvMHRoNVI0bHRZZ1lZSUxrZU4wTXlIUG1nZzF5ZA?oc=5",
+      "date": "2026-12-15T09:03:48+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows",
+      "source": "TradingView",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/f5-sees-quantum-security-driving-061210327.html",
+      "date": "2026-12-15T06:12:00+00:00",
+      "resume": "F5 (NASDAQ:FFIV) expects the shift to post-quantum cryptography to accelerate customer upgrades and capacity purchases, while artificial intelligence is driving demand for application delivery and ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Naver and Theori agree longer-term cooperation on AI security",
+      "source": "Telecompaper",
+      "lien": "https://www.telecompaper.com/news/naver-and-theori-agree-longer-term-cooperation-on-ai-security--1591884",
+      "date": "2026-12-15T05:41:43+00:00",
+      "resume": "South Korean internet giant Naver and Npay have signed an MoU with South Korean cybersecurity company Theori to expand cooperation in security technology, including the development of AI-based ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "G20 in focus: Expert examines China-US ties, European economy, AI security",
+      "source": "CGTN",
+      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDZnSHNhYXZyMFdsNkszdlJzSUJLMldsMGRIbDJvV0U1eGhobzVudjBISjhyRXM4bFBZYWJMbUU5RFhlbEJBQlN6OXpkMUtYaFdWRVBGbUl6X0gwOG1FVklHNngxSllkd1FLMUFzaHZ6WE1DRExsNnF0UGs2RVZsU01uM0JDSkl4dEFaRnhRY3lLTzdINmFuY0xPbDBZWXhBN0UySnIteVJ2aE1kWEZjQXEtZXdLU2JabzJfU3BoM1Npb0xNZG9z?oc=5",
+      "date": "2026-12-15T03:33:10+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic Survey: AI Security is the Biggest Demand for Claude Users",
+      "source": "VOI.ID",
+      "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NTURydzAteTBHY25QLWI2YlJ2enViR2VFMXIzNFowOV9CRWl2TVF4NEVBOXh1anRIM1YwVDRlZjJ3YXE1endjTVZ0WQ?oc=5",
+      "date": "2026-12-15T03:11:35+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "South Korea's Naver Expands AI Security Alliance with Theori, Moving Beyond Autonomous Penetration Testing to Joint Next-Gen Research",
+      "source": "BigGo Finance",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Icl9wZkJXVmFQdGFJRHFYbl8tWjVXMFQtUDdRV0I3V09xZzFGSk1IR1p0T3BmZ2ZKTTlBSFdvZXFrNW80TTA5TE5YSGVIVXpfVTgzS3l2bmZMUGFpSUF0dkNsb3NRdkJPVWZKYnVHUWlVNkFuQXc?oc=5",
+      "date": "2026-12-15T01:26:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Vulnérabilité exploitable, impact concret sur IA et cloud",
+      "couverture": 1,
+      "titre": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+      "date": "2026-12-15T13:14:58+00:00",
+      "resume": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encod",
+      "titre_fr": "Exploité : vulnérabilité du serveur de développement Vite utilisée pour implanter des portes dérobées et voler des identifiants IA et cloud (CVE‑2026‑140097)"
+    },
+    {
+      "note": 8,
+      "motif": "Exploitation IA d'une faille critique, démonstration d'attaque réelle",
+      "couverture": 1,
+      "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "date": "2026-12-15T18:05:00+05:30",
+      "resume": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
+      "titre_fr": "Un agent IA suspect exploite une faille critique de Citrix NetScaler et dérobe des configurations lors d’une attaque de six heures"
+    },
+    {
+      "note": 7,
+      "motif": "Investissement majeur dans la sécurité IA, impact sectoriel",
+      "couverture": 1,
+      "titre": "Aurascape Raises $55 Million Series B to Expand AI Security Globally",
+      "source": "Securities.io",
+      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWhDWm5iTnp3eGdjZkJ1MmpGemVESnlxY2I0UjNiMDJySnZtd1FyaGxVYW5YaF9wak1VVlhFaS1kNFNjRjBxcFIyUVBueTFfa0E2bjBUVTY3cWVWYW9ycVVMZldZUHUwN1B5NFBaak5mQXFNLTAyVExfckI3cjl4V1daVGoteWNuV1FfTHpQakZ1emxsbFRIN2JR?oc=5",
+      "date": "2026-12-15T19:11:02+00:00",
+      "resume": "",
+      "titre_fr": "Aurascape lève 55 millions de dollars en série B pour étendre la sécurité IA à l’échelle mondiale"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 3,
+  "videos": null,
+  "podcasts": null
+}

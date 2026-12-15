@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t4.md"
 type: "concept"
-community: "AWS AI productivity tools"
+community: "ARPA-H"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AWS_AI_productivity_tools
+  - community/ARPA-H
 ---
 
 # FBI AI Threat Reports
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-16  Sécurité, éthique et marché financier]] - `cites` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AWS_AI_productivity_tools
+#graphify/concept #graphify/INFERRED #community/ARPA-H

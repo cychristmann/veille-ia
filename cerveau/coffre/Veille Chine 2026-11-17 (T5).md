@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t5.md"
 type: "document"
-community: "Veille France 2026-12-04 : Recherche, santé et société"
+community: "IA dans la production culturelle"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04__Recherche_santé_et_société
+  - community/IA_dans_la_production_culturelle
 ---
 
 # Veille Chine 2026-11-17 (T5)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AMD]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04__Recherche_santé_et_société
+#graphify/document #graphify/EXTRACTED #community/IA_dans_la_production_culturelle

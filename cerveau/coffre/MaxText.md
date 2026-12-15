@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t1.md"
 type: "code"
-community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # MaxText
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 3)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

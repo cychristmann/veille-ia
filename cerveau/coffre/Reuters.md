@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-17-t5.md"
-type: "concept"
+source_file: "dossiers/2026-12-15-1.md"
+type: "document"
 community: "Lenovo"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
   - community/Lenovo
 ---
@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Lenovo]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/document #graphify/EXTRACTED #community/Lenovo

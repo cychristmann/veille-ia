@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Veille France 2026-11-12 : Marchés financiers et investissements IA
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Barclays Research]] - concept - dossiers/2026-11-13-2.md
-- [[Chinese Robotics Industry]] - concept - dossiers/2026-11-13-2.md
-- [[Docker]] - concept - veilles/veille-ia-us-2026-11-26-t5.md
-- [[Hyperscalers]] - concept - veilles/veille-ia-us-2026-12-08-t2.md
-- [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[UBS]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille États-Unis 2026-11-26]] - document - veilles/veille-ia-us-2026-11-26-t5.md
-- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - document - veilles/veille-ia-us-2026-12-08-t2.md
+- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,21 +26,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_France_2026-11-12__Marchés_financiers_et_investissements_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-26]] - degree 5, connects to 3 communities
-- [[Morgan Stanley]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - degree 3, connects to 1 community
-- [[Naver]] - degree 2, connects to 1 community

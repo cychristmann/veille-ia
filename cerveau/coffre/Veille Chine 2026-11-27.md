@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t9.md"
 type: "document"
-community: "Shield AI"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shield_AI
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # Veille Chine 2026-11-27
@@ -19,4 +19,4 @@ tags:
 - [[Rockchip (瑞芯微)]] - `references` [EXTRACTED]
 - [[iFlytek (科大讯飞)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shield_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

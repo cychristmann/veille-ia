@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t5.md"
 type: "concept"
-community: "ChatGPT Wallet"
+community: "Qwen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/Qwen
 ---
 
 # AI and Literacy
@@ -14,4 +14,4 @@ tags:
 - [[3 ways to use AI tools to improve literacy skills]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-09  Éducation et société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/concept #graphify/EXTRACTED #community/Qwen

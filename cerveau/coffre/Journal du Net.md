@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-09-2.md"
-type: "concept"
-community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
+source_file: "dossiers/2026-11-18-1.md"
+type: "document"
+community: "Veille France 2026-12-09 : Régulation et gouvernance"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
 ---
 
 # Journal du Net
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - `cites` [EXTRACTED]
 - [[Microsoft]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance

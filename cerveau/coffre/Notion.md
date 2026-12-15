@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t4.md"
 type: "concept"
-community: "Datasette"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/FBI
 ---
 
 # Notion
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette
+#graphify/concept #graphify/EXTRACTED #community/FBI

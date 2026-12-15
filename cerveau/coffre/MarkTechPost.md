@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "NCCN"
+community: "RailCall"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NCCN
+  - community/RailCall
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/NCCN
+#graphify/concept #graphify/EXTRACTED #community/RailCall

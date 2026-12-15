@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Veille Chine 2026-11-24 : Technologie, modèles et infrastructures
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Infrastructure]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
-- [[Moore Threads]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Thunderobot (雷神)]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - document - veilles/veille-ia-cn-2026-11-20-t1.md
-- [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - document - veilles/veille-ia-cn-2026-11-24-t4.md
+- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
+- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
+- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_AWS]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - degree 4, connects to 1 community
-- [[AI Infrastructure]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - degree 2, connects to 1 community
-- [[Moore Threads]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community

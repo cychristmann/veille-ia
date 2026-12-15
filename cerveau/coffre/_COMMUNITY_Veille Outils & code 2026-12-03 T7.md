@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T4)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Mistral_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities
+- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community

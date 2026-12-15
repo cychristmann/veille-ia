@@ -1,29 +1,26 @@
 ---
 type: community
-members: 16
+members: 13
 ---
 
 # Veille France 2026-11-20 : IPO et dynamique du marché de l'IA
 
-**Members:** 16 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Brief IA]] - concept - feuilletons/f-0058.md
-- [[Business AM]] - concept - feuilletons/f-0058.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Courrier international]] - concept - feuilletons/f-0058.md
-- [[Feuilleton  Turbulences financières d'OpenAI]] - document - feuilletons/f-0058.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Le Monde Informatique]] - concept - feuilletons/f-0058.md
-- [[Le Revenu]] - concept - feuilletons/f-0058.md
-- [[Les Echos]] - concept - feuilletons/f-0058.md
-- [[TechCrunch]] - concept - feuilletons/f-0058.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - feuilletons/f-0021.md
+- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
+- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t1.md
+- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-03]]
-- 2 edges to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 
 ## Top bridge nodes
-- [[Feuilleton  Turbulences financières d'OpenAI]] - degree 10, connects to 3 communities
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 2 communities
-- [[Brief IA]] - degree 3, connects to 1 community
-- [[Zonebourse]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
+- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
+- [[PostHog]] - degree 2, connects to 1 community
+- [[Codex Persistent Mode]] - degree 2, connects to 1 community
+- [[vLLM]] - degree 2, connects to 1 community

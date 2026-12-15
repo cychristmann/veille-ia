@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Gusto]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Sciences et Avenir]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 

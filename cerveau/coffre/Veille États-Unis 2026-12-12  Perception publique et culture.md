@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-12 : Perception publique et culture"
+community: "Veille États-Unis 2026-11-08 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Perception_publique_et_culture
+  - community/Veille_États-Unis_2026-11-08__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-12 : Perception publique et culture
@@ -18,4 +18,4 @@ tags:
 - [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - `cites` [EXTRACTED]
 - [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Perception_publique_et_culture
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles

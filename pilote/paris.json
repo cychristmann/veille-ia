@@ -1948,7 +1948,7 @@
    "id": "2026-12-12-1",
    "date": "2026-12-12",
    "echeance": "2026-12-15",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Agents IA",
    "sections": [
     "fr"
@@ -1964,13 +1964,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 8,
+   "resolu_le": "2026-12-15"
   },
   {
    "id": "2026-12-12-2",
    "date": "2026-12-12",
    "echeance": "2026-12-15",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Amazon",
    "sections": [
     "fr",
@@ -1990,13 +1992,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 10,
+   "resolu_le": "2026-12-15"
   },
   {
    "id": "2026-12-12-3",
    "date": "2026-12-12",
    "echeance": "2026-12-15",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "GitHub",
    "sections": [
     "dev"
@@ -2012,7 +2016,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 17,
+   "resolu_le": "2026-12-15"
   },
   {
    "id": "2026-12-13-1",
@@ -2156,6 +2162,76 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.59,
    "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-15-1",
+   "date": "2026-12-15",
+   "echeance": "2026-12-18",
+   "statut": "en_cours",
+   "entite": "NVIDIA",
+   "sections": [
+    "us"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "NVIDIA : au moins 8 articles (États-Unis) sur les 3 prochains jours",
+   "raisonnement": "NVIDIA doit publier son nouveau GPU d'ici la fin du mois, ce qui devrait relancer les articles aux États‑Unis, mais le pic d'intérêt est déjà passé, donc le plafond de 10 articles est réaliste.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-15-2",
+   "date": "2026-12-15",
+   "echeance": "2026-12-18",
+   "statut": "en_cours",
+   "entite": "Agents IA",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 22,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Agents IA : au moins 22 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Les agents IA sont au cœur d'une conférence majeure en France la semaine prochaine, ce qui devrait pousser le nombre d'articles à dépasser le seuil minimum de 22 dans toutes les sections.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.74,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-15-3",
+   "date": "2026-12-15",
+   "echeance": "2026-12-18",
+   "statut": "en_cours",
+   "entite": "Astra",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 2,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Astra : au moins 2 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Astra bénéficie d'un partenariat annoncé avec un grand acteur cloud, créant un petit mais stable flux d'articles dans Outils & code, juste au-dessus du minimum de 2.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.61,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
    "methode": "melange"
   }
  ]

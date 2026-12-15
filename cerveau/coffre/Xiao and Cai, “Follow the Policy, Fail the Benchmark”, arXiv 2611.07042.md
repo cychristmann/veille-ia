@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t4.md"
 type: "paper"
-community: "Veille France 2026-12-04 : Recherche, santé et société"
+community: "IA dans la production culturelle"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04__Recherche_santé_et_société
+  - community/IA_dans_la_production_culturelle
 ---
 
 # Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-08]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Veille_France_2026-12-04__Recherche_santé_et_société
+#graphify/paper #graphify/EXTRACTED #community/IA_dans_la_production_culturelle

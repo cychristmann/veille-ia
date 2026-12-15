@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "États-Unis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/États-Unis
 ---
 
 # États-Unis
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Président Trump]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/concept #graphify/EXTRACTED #community/États-Unis

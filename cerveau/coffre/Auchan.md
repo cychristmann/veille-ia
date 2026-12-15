@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t6.md"
 type: "concept"
-community: "IBM"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Intel
 ---
 
 # Auchan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Auchan teste l’IA en hypermarché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/Intel

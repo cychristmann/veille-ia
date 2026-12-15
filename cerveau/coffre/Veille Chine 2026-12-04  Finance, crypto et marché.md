@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t2.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "Delaware Proposal"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Delaware_Proposal
 ---
 
 # Veille Chine 2026-12-04 : Finance, crypto et marché
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/Delaware_Proposal

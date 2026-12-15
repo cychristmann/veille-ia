@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t3.md"
 type: "document"
-community: "MCP"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP
+  - community/YouTube
 ---
 
 # Veille Chine 2026-12-03 : Politiques, régulation et standards
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Régulation de l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP
+#graphify/document #graphify/EXTRACTED #community/YouTube

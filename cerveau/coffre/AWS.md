@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
 type: "concept"
-community: "modèle artex"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/modèle_artex
+  - community/AWS
 ---
 
 # AWS
 
 ## Connections
 - [[Amazon]] - `references` [EXTRACTED]
-- [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
+- [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Google]] - `conceptually_related_to` [INFERRED]
@@ -28,4 +28,4 @@ tags:
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/modèle_artex
+#graphify/concept #graphify/EXTRACTED #community/AWS

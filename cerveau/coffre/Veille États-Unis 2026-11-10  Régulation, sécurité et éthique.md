@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t5.md"
 type: "document"
-community: "DERM"
+community: "WSJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DERM
+  - community/WSJ
 ---
 
 # Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique
 
-#graphify/document #graphify/EXTRACTED #community/DERM
+#graphify/document #graphify/EXTRACTED #community/WSJ

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t4.md"
 type: "code"
-community: "Veille Outils & code 2026-12-12"
+community: "Datasette"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12
+  - community/Datasette
 ---
 
 # Grafana AI models
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12
+#graphify/code #graphify/EXTRACTED #community/Datasette

@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Project Starmind]] - `references` [EXTRACTED]
+- [[SpaceX]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/SpaceX

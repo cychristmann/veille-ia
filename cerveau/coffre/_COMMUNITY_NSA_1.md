@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # NSA
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Issue artifacts]] - concept - veilles/veille-ia-dev-2026-12-12-t4.md
-- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Mistral Vibe]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Sakana AI AutoSim]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - document - veilles/veille-ia-dev-2026-12-12-t4.md
-- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Discovery Loop]] - concept - feuilletons/f-0072.md
+- [[Feuilleton  Discovery Loop lève 1,2 milliard de dollars pour la science par l'IA]] - document - feuilletons/f-0072.md
+- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Claude Duet]]
+- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - degree 4, connects to 1 community
-- [[Sakana AI AutoSim]] - degree 2, connects to 1 community
+- [[Discovery Loop]] - degree 8, connects to 3 communities
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community

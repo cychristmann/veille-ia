@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-04-t6.md"
-type: "concept"
+source_file: "veilles/veille-ia-dev-2026-12-13-t4.md"
+type: "code"
 community: "Datasette"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Datasette
 ---
@@ -14,4 +14,4 @@ tags:
 - [[Datasette]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette
+#graphify/code #graphify/EXTRACTED #community/Datasette

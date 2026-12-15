@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Muse
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[ALL Accor]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Claude Opus 4.8]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[HubSpot]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[Leboncoin]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[Muse]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - document - veilles/veille-ia-fr-2026-11-29-t4.md
-- [[dots]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[50亿AI基金落地深圳]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[AI时代本科教学如何与时俱进？江苏高校在无锡共探育人新路径]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[AI进课堂：省时间，不能省思考]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[Veille Chine 2026-12-07  Éducation et formation IA]] - document - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[“火线燃梦”点亮山乡课堂 房县40所乡村学校迎来AI课]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[多所出版传媒高校专业“上新”！AI来了，岗位变了，课堂跟上了]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[智数学院顺利举办研究生教学改革交流会]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[第17期贸大卓越博士研究生学术论坛——人工智能与数据科学学院第四届博士生论坛举办]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,26 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Muse
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-
-## Top bridge nodes
-- [[Muse]] - degree 15, connects to 8 communities
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 3 communities
-- [[Leboncoin]] - degree 3, connects to 1 community
-- [[dots]] - degree 2, connects to 1 community
-- [[Claude Opus 4.8]] - degree 2, connects to 1 community

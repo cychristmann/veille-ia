@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-20-t2.md"
+source_file: "feuilletons/f-0014.md"
 type: "concept"
 community: "Tencent"
 tags:
@@ -19,6 +19,7 @@ tags:
 - [[Hunyuan AI]] - `references` [EXTRACTED]
 - [[Hy4 flash]] - `conceptually_related_to` [EXTRACTED]
 - [[IA-native Strategy]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[RayNeo]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - `references` [EXTRACTED]

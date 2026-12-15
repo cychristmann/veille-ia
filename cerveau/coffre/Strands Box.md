@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Gemini"
+community: "Apple"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Apple
 ---
 
 # Strands Box
 
 ## Connections
-- [[Amazon Bedrock AgentCore]] - `references` [EXTRACTED]
+- [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Gemini
+#graphify/code #graphify/EXTRACTED #community/Apple

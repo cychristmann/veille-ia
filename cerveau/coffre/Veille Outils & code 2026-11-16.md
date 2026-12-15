@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-14 : Autres articles"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14__Autres_articles
+  - community/Veille_France_2026-12-05
 ---
 
 # Veille Outils & code 2026-11-16
@@ -22,4 +22,4 @@ tags:
 - [[Vibe Coding]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05

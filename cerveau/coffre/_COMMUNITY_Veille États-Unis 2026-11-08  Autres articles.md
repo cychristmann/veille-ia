@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Bitcoin at $50,000 Is AI a Real Threat to Its Encryption]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[How AI could affect your holiday return refunds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Milan Becomes Europe’s First Agentic-AI City Testbed]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[So I Hired an AI Wife]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Veille États-Unis 2026-12-12  Perception publique et culture]] - document - veilles/veille-ia-us-2026-12-12-t6.md
+- [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,17 +22,3 @@ members: 9
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-08__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T4)]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 5 communities
-- [[Amazon SageMaker HyperPod]] - degree 4, connects to 1 community
-- [[Emergent]] - degree 2, connects to 1 community

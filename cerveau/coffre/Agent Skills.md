@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "Copilot"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Copilot
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Agent Skills
@@ -16,4 +16,4 @@ tags:
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [INFERRED]
 - [[Veille Outils & code 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Copilot
+#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-12-02

@@ -1,39 +1,24 @@
 ---
 type: community
-members: 26
+members: 11
 ---
 
 # Veille Outils & code 2026-12-07
 
-**Members:** 26 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[A2UI]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
-- [[AI Context Flow]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
-- [[Agents Office]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Ash]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Chronos-3]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Crashtral]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[DualEntry Accounting AI Benchmark]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Freehand]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[HilbNets]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Kibo]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[LiteLLM]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[MIRACL Vision]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
-- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Nemotron 3.5 Embed 8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[OPA Rego]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Podium 0.4]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Qwen3-VL-Embedding-8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[Qwen4-35B-A3B]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Veille Outils & code 2026-12-06]] - document - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Veille Outils & code 2026-12-07]] - document - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,34 +26,3 @@ members: 26
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-07
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-- 2 edges to [[_COMMUNITY_Ascend]]
-- 2 edges to [[_COMMUNITY_modèle artex]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_LeftToSolve]]
-- 1 edge to [[_COMMUNITY_MCP_1]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Mistral_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-07]] - degree 26, connects to 12 communities
-- [[MiniMax]] - degree 13, connects to 6 communities
-- [[Qwen4-35B-A3B]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-12-06]] - degree 8, connects to 2 communities
-- [[Crashtral]] - degree 3, connects to 2 communities

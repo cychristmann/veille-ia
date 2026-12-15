@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[techniques-ingenieur.fr]] - document - dossiers/2026-12-14-2.md
+- [[Barracuda]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

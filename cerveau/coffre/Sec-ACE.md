@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t3.md"
 type: "concept"
-community: "E310 Starcore Pro AI"
+community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/E310_Starcore_Pro_AI
+  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
 ---
 
 # Sec-ACE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/E310_Starcore_Pro_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités

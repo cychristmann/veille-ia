@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # AWS credsd daemon
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
-- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[AI Security Regulation]] - concept - veilles/veille-ia-sec-2026-12-13-t5.md
+- [[Veille Sécurité IA 2026-12-13 (T5)]] - document - veilles/veille-ia-sec-2026-12-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

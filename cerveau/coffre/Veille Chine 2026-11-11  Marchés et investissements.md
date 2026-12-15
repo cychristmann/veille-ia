@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t1.md"
 type: "document"
-community: "Huawei"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/DeepMind
 ---
 
 # Veille Chine 2026-11-11 : Marchés et investissements
@@ -18,4 +18,4 @@ tags:
 - [[Nanling Technology]] - `references` [EXTRACTED]
 - [[Shanghai Film]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei
+#graphify/document #graphify/EXTRACTED #community/DeepMind

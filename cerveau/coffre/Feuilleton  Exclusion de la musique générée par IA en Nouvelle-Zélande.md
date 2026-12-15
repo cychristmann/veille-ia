@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0071.md"
 type: "document"
-community: "Gemini"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/YouTube
 ---
 
 # Feuilleton : Exclusion de la musique générée par IA en Nouvelle-Zélande
@@ -14,4 +14,4 @@ tags:
 - [[Nouvelle-Zélande]] - `references` [EXTRACTED]
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/YouTube

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[2026 APAC Tech and Engineering Intelligence Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t7.md
-- [[Veille Chine 2026-12-14  Autres articles]] - document - veilles/veille-ia-cn-2026-12-14-t7.md
+- [[OVGcloud]] - concept - dossiers/2026-12-11-3.md
+- [[Olala mini 7A1B]] - concept - dossiers/2026-12-11-3.md
 
 ## Live Query (requires Dataview plugin)
 

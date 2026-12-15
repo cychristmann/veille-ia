@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0077.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T5"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T5
+  - community/YouTube
 ---
 
 # Jen Easterly
@@ -15,4 +15,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-12 T3]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12 T1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T5
+#graphify/concept #graphify/EXTRACTED #community/YouTube

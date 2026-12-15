@@ -12,8 +12,8 @@ tags:
 
 ## Connections
 - [[Cisco]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
-- [[Neon]] - `references` [EXTRACTED]
 - [[Palo Alto Networks]] - `references` [EXTRACTED]
 - [[Semgrep]] - `references` [EXTRACTED]
 

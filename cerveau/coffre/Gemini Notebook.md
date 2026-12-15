@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
+source_file: "veilles/veille-ia-dev-2026-11-24-t4.md"
 type: "concept"
-community: "Gemini"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # Gemini Notebook
@@ -15,4 +15,4 @@ tags:
 - [[Nano Banana]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4

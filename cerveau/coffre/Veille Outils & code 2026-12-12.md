@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-12-t5.md"
+source_file: "veilles/veille-ia-dev-2026-12-12-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-12-12"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12
+  - community/GPT-63_Astra
 ---
 
 # Veille Outils & code 2026-12-12
@@ -19,4 +19,4 @@ tags:
 - [[Qwen-SVG]] - `references` [EXTRACTED]
 - [[aiXcoder Open-Sources aiXdecision-4B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12
+#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra

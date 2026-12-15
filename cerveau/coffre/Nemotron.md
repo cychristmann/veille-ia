@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-04-t1.md"
-type: "code"
-community: "MedGemma 2"
+source_file: "veilles/veille-ia-dev-2026-12-12-t2.md"
+type: "concept"
+community: "Veille France 2026-12-14 : Applications sectorielles"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/Veille_France_2026-12-14__Applications_sectorielles
 ---
 
 # Nemotron
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MedGemma_2
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-14__Applications_sectorielles

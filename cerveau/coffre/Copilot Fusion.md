@@ -1,19 +1,21 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t2.md"
 type: "concept"
-community: "Gemini 4 Hydrogen"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Copilot Fusion
 
 ## Connections
 - [[Artificial Analysis Coding Agent Index]] - `cites` [EXTRACTED]
+- [[Terminal-Bench 4.1]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-15 T4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

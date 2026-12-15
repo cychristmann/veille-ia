@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+  - community/Apple
 ---
 
 # Le Monde Informatique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Apple

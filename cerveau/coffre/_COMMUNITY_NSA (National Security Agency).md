@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # NSA (National Security Agency)
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI app builders Anything, Rocket shut down]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Florida Supreme Court seeks 24 more judges, citing added work from AI filings]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Google Analytics shows AI search clicks]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Guns, Cash and Air Filters AI Doom Prep Widens Beyond Tech Super Rich]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[OpenAI’s revenue grew 3% from October to November]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Veille États-Unis 2026-12-12  Autres articles]] - document - veilles/veille-ia-us-2026-12-12-t7.md
+- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
+- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
+- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
+- [[P-256]] - concept - dossiers/2026-12-12-2.md
+- [[RSA]] - concept - dossiers/2026-11-28-2.md
+- [[X25519]] - concept - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +21,17 @@ members: 7
 TABLE source_file, type FROM #community/NSA_National_Security_Agency
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
+
+## Top bridge nodes
+- [[P-256]] - degree 3, connects to 2 communities
+- [[NSA (National Security Agency)]] - degree 6, connects to 1 community
+- [[ML-DSA-87]] - degree 2, connects to 1 community
+- [[ML-KEM-1024]] - degree 2, connects to 1 community
+- [[RSA]] - degree 2, connects to 1 community
