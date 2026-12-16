@@ -2024,7 +2024,7 @@
    "id": "2026-12-13-1",
    "date": "2026-12-13",
    "echeance": "2026-12-16",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Anthropic",
    "sections": [
     "fr",
@@ -2044,13 +2044,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 37,
+   "resolu_le": "2026-12-16"
   },
   {
    "id": "2026-12-13-2",
    "date": "2026-12-13",
    "echeance": "2026-12-16",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Google",
    "sections": [
     "fr"
@@ -2066,13 +2068,15 @@
    "probabilite_ia": 0.58,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 11,
+   "resolu_le": "2026-12-16"
   },
   {
    "id": "2026-12-13-3",
    "date": "2026-12-13",
    "echeance": "2026-12-16",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Gemini",
    "sections": [
     "dev"
@@ -2088,7 +2092,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 12,
+   "resolu_le": "2026-12-16"
   },
   {
    "id": "2026-12-14-1",
@@ -2232,6 +2238,80 @@
    "probabilite_ia": 0.61,
    "probabilite_stat": 0.73,
    "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-16-1",
+   "date": "2026-12-16",
+   "echeance": "2026-12-19",
+   "statut": "en_cours",
+   "entite": "Trump",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 2,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Trump : au plus 2 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "L'actualité liée à Trump est erratique, avec un pic récent suivi d'une baisse naturelle, rendant le seuil de 2 articles sur 3 jours très probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.72,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-16-2",
+   "date": "2026-12-16",
+   "echeance": "2026-12-19",
+   "statut": "en_cours",
+   "entite": "GitHub",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.57,
+   "enonce": "GitHub : au moins 12 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "L'activité de GitHub sur 'Outils & code' montre une tendance haussière soutenue, dépassant régulièrement les 12 articles, ce qui justifie une probabilité supérieure à l'historique seul.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.65,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-16-3",
+   "date": "2026-12-16",
+   "echeance": "2026-12-19",
+   "statut": "en_cours",
+   "entite": "Microsoft",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 11,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "Microsoft : au moins 11 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Microsoft bénéficie d'une stabilité constante et d'une intégration multi-sectionnelle qui rend un total d'au moins 11 articles très probable sur trois jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
    "methode": "melange"
   }
  ]

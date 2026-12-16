@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-16",
+ "analyses": [
+  {
+   "signal": "montée",
+   "titre": "Donald Trump rejette la régulation mondiale de l'IA lors du G20",
+   "constat": "Lors du G20 les 15 et 16 décembre 2026, le président américain Donald Trump a affirmé rejeter catégoriquement toute forme de régulation mondiale de l'intelligence artificielle, estimant que la tâche revient aux pays vraiment leaders (Ouest-France, Le Parisien). Il a toutefois déclaré le mardi 15 décembre qu'il pourrait soutenir l'idée de garde-fous si la Chine faisait de même (BFM).",
+   "pourquoi": "Ces déclarations illustrent les importantes divergences de vision entre dirigeants sur la gouvernance internationale de l'intelligence artificielle. Elles positionnent la conditionnalité américaine face à la Chine sur la question des garde-fous.",
+   "a_surveiller": "Il faut surveiller les éventuelles réactions de la Chine et des autres dirigeants du G20 face à cette position américaine.",
+   "entites": [
+    "Donald Trump"
+   ],
+   "sources": [
+    {
+     "titre": "IA: Donald Trump affirme qu'il peut soutenir l'idée de \"garde-fous\" si la Chine fait de même",
+     "lien": "https://www.msn.com/fr-fr/actualite/other/ia-donald-trump-affirme-qu-il-peut-soutenir-l-id%C3%A9e-de-garde-fous-si-la-chine-fait-de-m%C3%AAme/vi-AA2jCePN",
+     "source": "BFM"
+    },
+    {
+     "titre": "Donald Trump s’oppose à une régulation mondiale de l’IA, estimant que la tâche revient aux pays « vraiment leaders",
+     "lien": "https://www.msn.com/fr-fr/actualite/other/donald-trump-s-oppose-%C3%A0-une-r%C3%A9gulation-mondiale-de-l-ia-estimant-que-la-t%C3%A2che-revient-aux-pays-vraiment-leaders/ar-AA2jCBkO",
+     "source": "Le Parisien"
+    },
+    {
+     "titre": "G20 : Donald Trump dit « rejeter catégoriquement » toute forme de régulation mondiale de l’IA",
+     "lien": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/g20-donald-trump-dit-rejeter-categoriquement-toute-forme-de-regulation-mondiale-de-lia-e36b5368-f8b3-11f1-bc35-f5b0b2963f67",
+     "source": "Ouest-France"
+    }
+   ]
+  },
+  {
+   "signal": "montée",
+   "titre": "GitHub Copilot Fusion réduit de 41 % sa consommation d'énergie selon de nouveaux benchmarks",
+   "constat": "Le 16 décembre 2026, plusieurs médias ont rapporté que GitHub Copilot Fusion permet de réduire la consommation d'énergie de 41 % par tentative sur le benchmark Terminal-Bench 4.1 (Blockchain News, GitHub Blog, Tokenpost). Cette analyse a été menée en collaboration avec le laboratoire AI for Good de Microsoft (GitHub Blog).",
+   "pourquoi": "Cette baisse significative de la consommation énergétique offre des performances de codage efficaces tout en réduisant les coûts d'exploitation. C'est une avancée notable pour l'optimisation des tâches des agents de codage.",
+   "a_surveiller": "Il faudra surveiller l'adoption de GitHub Copilot Fusion par les développeurs et l'impact de ces gains énergétiques sur le marché.",
+   "entites": [
+    "Copilot Fusion"
+   ],
+   "sources": [
+    {
+     "titre": "GitHub Copilot Fusion Cuts Energy Use by 41% in Coding Benchmarks",
+     "lien": "https://blockchain.news/news/github-copilot-fusion-energy-efficiency",
+     "source": "Blockchain News"
+    },
+    {
+     "titre": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+     "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+     "source": "GitHub Blog"
+    },
+    {
+     "titre": "GitHub Copilot Fusion Cuts Coding-Agent Energy Use by 41%",
+     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiXzBQUkF0UVA4cGJzZ0ZTdnc0Zy1zbW5UOU9BdTBBcWdKLWw3Q0NpWjg4Y0lrazhuNld2QWdRS1Z0MnhQb0tqaDFtQnJUV25PSUxXZGlheGRkQ2M?oc=5",
+     "source": "www.tokenpost.com"
+    },
+    {
+     "titre": "GitHub Copilot Fusion Cuts Energy Use by 41% in Coding Benchmarks",
+     "lien": "https://blockchain.news/news/github-copilot-fusion-energy-efficiency",
+     "source": "Blockchain News"
+    }
+   ]
+  },
+  {
+   "signal": "nouveauté",
+   "titre": "Google lance le modèle Gemini Decision 2 orienté probabilités",
+   "constat": "Google a lancé le 16 décembre 2026 le modèle Gemini Decision 2 au tarif de 0,10 dollar par million de tokens entrants et 0 dollar pour les tokens sortants, selon Brief IA et Unite.AI. Le modèle accepte des textes, des images, des fichiers audio, des vidéos et des PDF pour fournir des réponses probabilistes (Unite.AI, news.lavx.hu). Il atteint 79 points et prend la première place ex aequo sur l'Artificial Analysis Decision Index (Brief IA, news.lavx.hu).",
+   "pourquoi": "Ce modèle permet aux développeurs de transformer divers formats de données en réponses probabilistes pour la prise de décision. Il est notamment utilisé par YouTube et Google Shopping via la Decisions API.",
+   "a_surveiller": "Il faudra surveiller l'évolution des performances et de l'adoption de ce modèle sur le marché.",
+   "entites": [
+    "Gemini Decision 2"
+   ],
+   "sources": [
+    {
+     "titre": "Google lance Gemini Decision 2 pour des décisions d’IA fondées sur les probabilités",
+     "lien": "https://www.unite.ai/fr/google-releases-gemini-decision-2-for-probability-based-ai-decisions/",
+     "source": "Unite.AI"
+    },
+    {
+     "titre": "Google lance Gemini Decision 2 à 0,10 $ le million de tokens",
+     "lien": "https://www.briefia.fr/article/google-lance-gemini-decision-2-a-0-10-le-million-de-tokens",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Gemini Decision 2 Ties for Top Spot on Artificial Analysis Decision Index",
+     "lien": "https://news.lavx.hu/article/gemini-decision-2-ties-for-top-spot-on-artificial-analysis-decision-index",
+     "source": "news.lavx.hu"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

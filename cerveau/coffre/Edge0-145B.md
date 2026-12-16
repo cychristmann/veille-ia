@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Edge0-145B
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

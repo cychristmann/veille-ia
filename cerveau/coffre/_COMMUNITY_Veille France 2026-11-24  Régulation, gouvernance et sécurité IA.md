@@ -1,24 +1,36 @@
 ---
 type: community
-members: 11
+members: 23
 ---
 
 # Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA
 
-**Members:** 11 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[AI Computing Power]] - concept - veilles/veille-ia-cn-2026-12-12-t4.md
-- [[Ant]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[LingSante]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[StudioX AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t4.md
-- [[Veille États-Unis 2026-11-23]] - document - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Visa Crypto Labs]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Xalgorix]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[蚂蚁灵影 (Ant Lingying)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[António Guterres]] - concept - feuilletons/f-0043.md
+- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
+- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[HPCwire]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
+- [[Inria]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Israel Aerospace Industries]] - concept - veilles/veille-ia-us-2026-11-24-t6.md
+- [[ONU]] - concept - dossiers/2026-11-24-1.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[SeoulTech Researchers Develop Smarter Way to Handle Tokens in Long-Context AI]] - concept - veilles/veille-ia-us-2026-11-24-t5.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[United Nations]] - concept - veilles/veille-ia-us-2026-12-09-t1.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Veille États-Unis 2026-11-24]] - document - veilles/veille-ia-us-2026-11-24-t5.md
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +40,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Société, Éducation et Culture]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_NSA]]
 
 ## Top bridge nodes
-- [[Ant]] - degree 6, connects to 2 communities
-- [[Xiaomi]] - degree 3, connects to 1 community
-- [[Xiaomi AI Glasses Pro]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
+- [[PANAME]] - degree 4, connects to 1 community
+- [[United Nations]] - degree 3, connects to 1 community

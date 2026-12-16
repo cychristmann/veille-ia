@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
 type: "document"
-community: "National Security Agency (NSA)"
+community: "US Congress"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/National_Security_Agency_NSA
+  - community/US_Congress
 ---
 
 # Veille France 2026-12-04
@@ -17,7 +17,7 @@ tags:
 - [[Airbus]] - `references` [EXTRACTED]
 - [[BMW]] - `references` [EXTRACTED]
 - [[Bpifrance]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Cognition]] - `references` [EXTRACTED]
 - [[Doctolib]] - `references` [EXTRACTED]
 - [[ISOIEC 42001]] - `references` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[The AI Summit New York]] - `references` [EXTRACTED]
 - [[UniCredit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/National_Security_Agency_NSA
+#graphify/document #graphify/EXTRACTED #community/US_Congress

@@ -1,28 +1,25 @@
 ---
 type: community
-members: 15
+members: 12
 ---
 
 # protocole de connexion machine
 
-**Members:** 15 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Governance]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-14-t5.md
-- [[AI Security]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
-- [[Brickken]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
-- [[China AI Innovation Development Index]] - concept - veilles/veille-ia-cn-2026-12-14-t4.md
-- [[Deepfake and Fraud]] - concept - veilles/veille-ia-cn-2026-11-25-t6.md
-- [[ERC-8226]] - concept - veilles/veille-ia-dev-2026-12-08-t6.md
-- [[Li Qiang]] - concept - dossiers/2026-11-25-3.md
-- [[Veille Chine 2026-11-25  Société, Sécurité et Éthique]] - document - veilles/veille-ia-cn-2026-11-25-t6.md
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Veille Chine 2026-12-14  Financement et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-14-t5.md
-- [[Veille Chine 2026-12-14  Politique, régulation et enjeux éthiques]] - document - veilles/veille-ia-cn-2026-12-14-t4.md
-- [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-23  Sécurité et risques liés à l’IA]] - document - veilles/veille-ia-us-2026-11-23-t4.md
-- [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - document - veilles/veille-ia-us-2026-12-08-t4.md
+- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Barclays Research]] - concept - dossiers/2026-11-13-2.md
+- [[Chinese Robotics Industry]] - concept - dossiers/2026-11-13-2.md
+- [[Fitch Ratings (惠誉)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Hyperscalers]] - concept - veilles/veille-ia-us-2026-12-08-t2.md
+- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - document - veilles/veille-ia-us-2026-12-08-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +30,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[AI Governance]] - degree 10, connects to 3 communities
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - degree 4, connects to 1 community
-- [[Veille Chine 2026-12-14  Politique, régulation et enjeux éthiques]] - degree 3, connects to 1 community
+- [[Morgan Stanley]] - degree 5, connects to 2 communities
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 1 community
+- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - degree 3, connects to 1 community

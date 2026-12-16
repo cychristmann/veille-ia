@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t1.md"
 type: "document"
-community: "Xero"
+community: "Veille IA US 2026-12-03 T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Xero
+  - community/Veille_IA_US_2026-12-03_T2
 ---
 
 # Veille États-Unis 2026-11-17 : Régulation et litiges
 
-#graphify/document #graphify/EXTRACTED #community/Xero
+#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2

@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Veille Chine 2026-11-29
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
-- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[2027款深蓝L07 AI激光版]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[AIGC Detection Systems]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Peking University]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Veille Chine 2026-12-12  IA dans l’éducation et la formation]] - document - veilles/veille-ia-cn-2026-12-12-t2.md
+- [[“一带一路”能源合作伙伴关系]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[中文在线]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[常州工程职院]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[搜狐]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[李德仁]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[李政道研究所]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,14 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]]
+- 1 edge to [[_COMMUNITY_Alice Huang]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Sohu]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_Dossier Drones IA Seneca AX-1]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-03]] - degree 16, connects to 8 communities
+- [[Veille Chine 2026-11-29]] - degree 15, connects to 5 communities
+- [[Peking University]] - degree 4, connects to 1 community

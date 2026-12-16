@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t2.md"
 type: "concept"
-community: "Veille France 2026-12-03"
+community: "Veille France 2026-11-25 : Santé, médecine et recherche"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-03
+  - community/Veille_France_2026-11-25__Santé_médecine_et_recherche
 ---
 
 # Ifop
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BFM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-03
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Santé_médecine_et_recherche

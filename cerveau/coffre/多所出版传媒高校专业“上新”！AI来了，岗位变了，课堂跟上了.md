@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t2.md"
 type: "concept"
-community: "Muse"
+community: "Han Won-seok"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Han_Won-seok
 ---
 
 # 多所出版传媒高校专业“上新”！AI来了，岗位变了，课堂跟上了
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-07  Éducation et formation IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Muse
+#graphify/concept #graphify/EXTRACTED #community/Han_Won-seok

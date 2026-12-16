@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-06-t1.md"
+source_file: "veilles/veille-ia-cn-2026-12-06-t3.md"
 type: "concept"
-community: "SAP"
+community: "LeftToSolve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/LeftToSolve
 ---
 
 # MI6
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-12-06  Sécurité et chiffrement]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/LeftToSolve

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "David Tepper"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/David_Tepper
 ---
 
 # Veille États-Unis 2026-11-22 : Marché, investissements et actions IA
@@ -18,4 +18,4 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/David_Tepper

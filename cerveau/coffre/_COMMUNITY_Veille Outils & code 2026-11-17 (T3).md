@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Feuilleton SMIC anticipe une pénurie de capacité IA jusqu’en 2028]] - document - feuilletons/f-0016.md
-- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SMIC]] - concept - veilles/veille-ia-fr-2026-11-15-t1.md
-- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[US Restrictions on AI Chips]] - concept - dossiers/2026-11-13-2.md
-- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille France 2026-11-15  Industrie & matériel]] - document - veilles/veille-ia-fr-2026-11-15-t1.md
-- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Cegedim EB6 Datacenter]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Dürr Dental VistaSoft 4.0]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Essai de dépistage du cancer du sein assisté par l'IA (NHS)]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Free Traduction Live]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Gemini voix d'assistant sur mesure]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Genspark SecondBrain VoicePad]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Google Search assistant personnel]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[OptimPharma]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Perplexity Monitor API]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[PulseLife assistant IA urgences Lyon]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Snowflake agents IA autonomes]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Unreal Engine 6]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Veille France 2026-11-24  Applications et produits IA]] - document - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Veille Outils & code 2026-11-23]] - document - veilles/veille-ia-dev-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,18 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16_1]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-13]] - degree 17, connects to 8 communities
-- [[Veille France 2026-11-15  Industrie & matériel]] - degree 4, connects to 3 communities
-- [[SMIC]] - degree 5, connects to 1 community
-- [[US Restrictions on AI Chips]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-24  Applications et produits IA]] - degree 11, connects to 1 community
+- [[Veille Outils & code 2026-11-23]] - degree 4, connects to 1 community

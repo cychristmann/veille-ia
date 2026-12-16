@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille Chine 2026-12-08 : Financement, investissement et marché IA
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +24,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-08__Financement_investissement_et_marché_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-
-## Top bridge nodes
-- [[Centres antipoison]] - degree 2, connects to 1 community

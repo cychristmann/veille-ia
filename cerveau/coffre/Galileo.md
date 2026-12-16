@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-15-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-16-t1.md"
 type: "concept"
-community: "ChatGPT"
+community: "Veille Outils & code 2026-12-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_Outils__code_2026-12-16
 ---
 
 # Galileo
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Alexander Belfiore]] - `references` [EXTRACTED]
 - [[Joe Belfiore]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16

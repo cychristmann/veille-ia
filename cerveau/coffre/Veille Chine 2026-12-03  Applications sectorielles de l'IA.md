@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t2.md"
 type: "document"
-community: "Haiku 5.5"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Haiku_55
+  - community/Lenovo
 ---
 
 # Veille Chine 2026-12-03 : Applications sectorielles de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Project Solas]] - `references` [EXTRACTED]
 - [[Stripe AI Acquisition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Haiku_55
+#graphify/document #graphify/EXTRACTED #community/Lenovo

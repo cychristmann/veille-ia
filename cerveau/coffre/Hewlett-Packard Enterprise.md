@@ -16,5 +16,6 @@ tags:
 - [[NVIDIA]] - `shares_data_with` [EXTRACTED]
 - [[Sunway]] - `shares_data_with` [EXTRACTED]
 - [[Veille France 2026-11-24  Marché et investissements IA]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-16]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/NVIDIA

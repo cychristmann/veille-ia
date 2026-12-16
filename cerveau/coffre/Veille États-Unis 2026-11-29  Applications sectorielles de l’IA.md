@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+  - community/Apple
 ---
 
 # Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[Sharif University of Technology]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+#graphify/document #graphify/EXTRACTED #community/Apple

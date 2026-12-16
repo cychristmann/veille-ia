@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-07-t3.md"
-type: "concept"
-community: "Ollama"
+source_file: "veilles/veille-ia-dev-2026-12-11-t7.md"
+type: "code"
+community: "Veille Outils & code 2026-11-22"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # LLM
@@ -15,4 +15,4 @@ tags:
 - [[Ollama]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ollama
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

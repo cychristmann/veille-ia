@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "ChatGPT"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Microsoft
 ---
 
 # RDMA over USB4
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Windows 11]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

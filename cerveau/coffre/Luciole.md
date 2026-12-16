@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t2.md"
 type: "concept"
-community: "Ollama"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Luciole
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ollama]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ollama
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

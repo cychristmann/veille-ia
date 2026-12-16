@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "UK ICO"
+community: "Notebookcheck.fr"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Notebookcheckfr
 ---
 
 # Notebookcheck.fr
 
-#graphify/concept #graphify/EXTRACTED #community/UK_ICO
+#graphify/concept #graphify/EXTRACTED #community/Notebookcheckfr

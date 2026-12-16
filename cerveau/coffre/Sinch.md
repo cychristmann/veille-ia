@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t1.md"
 type: "concept"
-community: "Veille France 2026-11-19 : Marché, productivité et perspectives économiques"
+community: "protocole de connexion machine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
+  - community/protocole_de_connexion_machine
 ---
 
 # Sinch
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
+#graphify/concept #graphify/EXTRACTED #community/protocole_de_connexion_machine

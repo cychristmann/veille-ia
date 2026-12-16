@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-15T20:40+01:00",
+  "genere_a": "2026-12-16T01:25+01:00",
   "periode": {
-    "du": "2026-12-09",
-    "au": "2026-12-15",
+    "du": "2026-12-10",
+    "au": "2026-12-16",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,123 +13,117 @@
     "sec",
     "us"
   ],
-  "synthese": "La semaine a été marquée par une accélération majeure des modèles multimodaux et des agents autonomes, illustrée par les lancements de GPT-6.3 Astra et divers outils de codage. Parallèlement, une montée en puissance des cyberattaques pilotées par l'IA a été observée, ciblant tant les infrastructures gouvernementales que les identifiants de développeurs. La régulation est devenue un enjeu central, avec des débats intensifs sur la sécurité des systèmes et la surveillance des puces haute performance. Les tensions commerciales persistent, notamment autour des restrictions d'exportation vers la Chine et des pressions sur la rentabilité des investissements massifs dans l'IA. Le secteur voit également une multiplication des infrastructures de centres de données face à une demande énergétique et financière croissante.",
+  "synthese": "Cette semaine a été marquée par une accélération marquée des lancements de modèles de pointe et d'outils d'agents autonomes, menés par des acteurs comme OpenAI, Google et Anthropic. Les questions de cybersécurité se sont intensifiées avec l'émergence d'attaques sophistiquées alimentées par l'IA et ciblant directement les infrastructures, les serveurs gouvernementaux et les outils de développement. Sur le plan géopolitique et réglementaire, les tensions autour du contrôle des puces Nvidia, des restrictions d'exportation vers la Chine et des levées de fonds colossales pour les centres de données ont dominé l'actualité. Les gouvernements et les institutions internationales ont également accentué les discussions sur la gouvernance mondiale et la création d'agences de surveillance. Enfin, les marchés financiers continuent d'observer de près la rentabilité de l'IA et la pression sur les dépenses des géants technologiques.",
   "montants": [
     {
-      "nom": "Cyberattaques assistées par IA",
-      "explication": "Les attaques deviennent plus sophistiquées, ciblant des serveurs gouvernementaux, des outils de codage et des systèmes critiques. Cette tendance souligne la vulnérabilité croissante des infrastructures face à des méthodes d'intrusion automatisées.",
-      "regions": [
-        "fr",
-        "us"
-      ]
-    },
-    {
-      "nom": "Agents autonomes et codage",
-      "explication": "Le développement d'agents capables de gérer des tâches complexes, de coder ou d'analyser des données s'est multiplié. Cette évolution transforme les environnements de travail des développeurs tout en soulevant des risques de sécurité accrus.",
+      "nom": "Attaques et vulnérabilités de l'IA",
+      "explication": "La multiplication des cyberattaques pilotées par l'IA et l'exploitation de failles ciblant les outils de développement ou les serveurs gouvernementaux montrent une menace croissante. Ces incidents soulignent la nécessité urgente de sécuriser la chaîne d'approvisionnement logicielle et les agents autonomes.",
       "regions": [
         "us",
-        "dev"
-      ]
-    },
-    {
-      "nom": "Régulation et surveillance",
-      "explication": "Les gouvernements multiplient les initiatives législatives pour encadrer l'IA, allant de la criminalisation de certains usages à la création d'agences de surveillance. La pression pour sécuriser les chaînes d'approvisionnement en puces est devenue un levier géopolitique majeur.",
-      "regions": [
         "fr",
-        "us",
         "cn"
       ]
     },
     {
-      "nom": "Modèles multimodaux",
-      "explication": "La sortie de nouveaux modèles ultra-rapides et capables de gérer nativement l'audio, la vidéo et le 3D marque une étape clé. Ces avancées cherchent à révolutionner l'usage quotidien de l'informatique pour les utilisateurs.",
+      "nom": "Contrôle des puces et sanctions",
+      "explication": "Les tensions s'intensifient autour des restrictions d'exportation, Nvidia cherchant à renforcer le contrôle de ses puces en Chine tandis que les acteurs locaux développent des alternatives puissantes. Cette rivalité technologique impacte directement les chaînes d'approvisionnement et les marchés boursiers.",
       "regions": [
         "us",
+        "cn",
+        "fr"
+      ]
+    },
+    {
+      "nom": "Gouvernance et régulation",
+      "explication": "Les dirigeants d'OpenAI et divers gouvernements multiplient les propositions pour encadrer l'IA, allant de la création d'agences fédérales à Washington aux appels internationaux pour une gouvernance mondiale. Le débat oppose les partisans d'une régulation stricte aux risques croissants de désinformation et d'abus.",
+      "regions": [
+        "us",
+        "fr",
         "cn"
       ]
     }
   ],
   "retombes": [
     {
-      "nom": "Optimisme sur la productivité au travail",
-      "explication": "Alors qu'initialement perçue comme un moteur de productivité quasi immédiat, les rapports récents soulignent désormais les limites réelles de ces gains pour les entreprises et les gouvernements.",
+      "nom": "Modèles open-source locaux",
+      "explication": "L'attention médiatique initiale portée sur le partage de modèles locaux et d'outils hors ligne a cédé la place à l'actualité des grands modèles propriétaires et des agents autonomes complexes.",
       "regions": [
-        "fr",
-        "us"
+        "us",
+        "cn"
       ]
     }
   ],
   "a_surveiller": [
-    "L'évolution des contraintes sur les livraisons de puces vers la Chine après la suspension signalée par Nvidia.",
-    "L'impact réel de l'opération russe de désinformation récemment mise au jour sur les futures politiques de modération.",
-    "La viabilité financière des géants de l'IA face aux pressions sur les objectifs de revenus et la rentabilité.",
-    "Les retombées des attaques sur les outils de développement (GitHub/Claude Code) sur la confiance des développeurs dans les assistants IA."
+    "L'évolution des discussions à Washington sur la création d'une nouvelle agence fédérale de supervision de l'IA.",
+    "L'impact concret des restrictions de livraison de puces Nvidia en Chine sur les marchés et l'industrie.",
+    "La persistance des cyberattaques automatisées exploitant des failles dans les outils de développement.",
+    "Les prochaines annonces financières et d'investissements massifs des géants technologiques dans les centres de données."
   ],
   "acteurs": [
     {
       "nom": "OpenAI",
-      "mentions": 95,
+      "mentions": 101,
       "mentions_precedentes": 81
     },
     {
       "nom": "Anthropic",
-      "mentions": 93,
+      "mentions": 96,
       "mentions_precedentes": 101
     },
     {
       "nom": "Google",
-      "mentions": 75,
-      "mentions_precedentes": 51
+      "mentions": 72,
+      "mentions_precedentes": 59
     },
     {
       "nom": "Microsoft",
-      "mentions": 51,
-      "mentions_precedentes": 41
+      "mentions": 54,
+      "mentions_precedentes": 50
     },
     {
       "nom": "Nvidia",
-      "mentions": 45,
+      "mentions": 43,
       "mentions_precedentes": 47
     },
     {
       "nom": "Amazon",
-      "mentions": 40,
+      "mentions": 35,
       "mentions_precedentes": 44
     },
     {
-      "nom": "Meta",
-      "mentions": 16,
-      "mentions_precedentes": 12
+      "nom": "DeepSeek",
+      "mentions": 20,
+      "mentions_precedentes": 8
     },
     {
-      "nom": "DeepSeek",
-      "mentions": 16,
-      "mentions_precedentes": 8
+      "nom": "Meta",
+      "mentions": 15,
+      "mentions_precedentes": 12
     },
     {
       "nom": "Apple",
       "mentions": 14,
-      "mentions_precedentes": 7
+      "mentions_precedentes": 8
     },
     {
       "nom": "xAI",
       "mentions": 11,
-      "mentions_precedentes": 7
+      "mentions_precedentes": 8
     },
     {
       "nom": "Alibaba",
-      "mentions": 8,
-      "mentions_precedentes": 16
+      "mentions": 5,
+      "mentions_precedentes": 17
     },
     {
       "nom": "ByteDance",
-      "mentions": 7,
-      "mentions_precedentes": 5
+      "mentions": 5,
+      "mentions_precedentes": 6
     },
     {
       "nom": "Mistral",
       "mentions": 3,
-      "mentions_precedentes": 9
+      "mentions_precedentes": 8
     },
     {
       "nom": "Hugging Face",
@@ -139,7 +133,7 @@
     {
       "nom": "Union européenne",
       "mentions": 3,
-      "mentions_precedentes": 4
+      "mentions_precedentes": 2
     }
   ]
 }

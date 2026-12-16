@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-16-1.md"
 type: "concept"
-community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
+community: "Triche par IA en Corée du Sud, les examens sous haute tension"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+  - community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension
 ---
 
 # ConnectWise
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+#graphify/concept #graphify/EXTRACTED #community/Triche_par_IA_en_Corée_du_Sud_les_examens_sous_haute_tension

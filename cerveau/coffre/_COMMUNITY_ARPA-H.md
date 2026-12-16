@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[ARTEX AI Hacking Tool]] - concept - veilles/veille-ia-us-2026-11-16-t4.md
-- [[FBI AI Threat Reports]] - concept - veilles/veille-ia-us-2026-11-16-t4.md
-- [[Veille États-Unis 2026-11-16  Sécurité, éthique et marché financier]] - document - veilles/veille-ia-us-2026-11-16-t4.md
+- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
+- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
+- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
 
 ## Live Query (requires Dataview plugin)
 

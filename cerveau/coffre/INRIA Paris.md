@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Apple"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # INRIA Paris
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Justine Cassell]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

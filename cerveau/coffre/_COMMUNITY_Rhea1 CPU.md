@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
-- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Agent Client Protocol (ACP)]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
+- [[Symposium]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

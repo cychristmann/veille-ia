@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-05  IA industrielle, matériel et puissance de calcul]] - document - veilles/veille-ia-cn-2026-12-05-t2.md
+- [[CyberStrikeAI]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

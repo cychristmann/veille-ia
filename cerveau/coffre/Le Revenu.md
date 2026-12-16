@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Apple"
+community: "AI Impact on Finance and Markets"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/AI_Impact_on_Finance_and_Markets
 ---
 
 # Le Revenu
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets

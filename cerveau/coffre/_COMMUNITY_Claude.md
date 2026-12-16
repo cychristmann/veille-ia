@@ -1,30 +1,39 @@
 ---
 type: community
-members: 17
+members: 26
 ---
 
 # Claude
 
-**Members:** 17 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[Adobe Creative Cloud]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
 - [[Adobe Firefly]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
 - [[Apple Watch]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Claude]] - concept - veilles/veille-ia-us-2026-11-09-t2.md
+- [[Claude_1]] - concept - veilles/veille-ia-us-2026-11-09-t2.md
 - [[Claude Skills to Master in 2027 The 8 That Pay Off]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
 - [[Clear Rules Curbed Claude’s Sandbox Probing in Tests]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 - [[Cognizant]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
 - [[Danfoss]] - concept - dossiers/2026-11-18-2.md
+- [[Feuilleton  L'IA bouleverse la recherche scientifique et mathématique]] - document - feuilletons/f-0036.md
 - [[Lean & Mathlib]] - concept - veilles/veille-ia-dev-2026-11-28-t5.md
+- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
+- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
+- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
 - [[Opus 4.6]] - concept - veilles/veille-ia-fr-2026-12-14-t1.md
+- [[P-256]] - concept - dossiers/2026-12-12-2.md
+- [[RSA]] - concept - dossiers/2026-11-28-2.md
+- [[Shoply AI]] - concept - veilles/veille-ia-dev-2026-11-20-t5.md
 - [[Travelport]] - code - veilles/veille-ia-us-2026-12-08-t3.md
 - [[Veille Chine 2026-11-10]] - document - veilles/veille-ia-cn-2026-11-10-t2.md
 - [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - document - veilles/veille-ia-fr-2026-11-29-t5.md
+- [[Veille IA Dev 2026-11-20 T5]] - document - veilles/veille-ia-dev-2026-11-20-t5.md
 - [[Veille Outils & code 2026-11-28  Autres articles]] - document - veilles/veille-ia-dev-2026-11-28-t5.md
 - [[Veille Outils & code 2026-11-29  Performance, sécurité et études sur les LLM]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 - [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - document - veilles/veille-ia-us-2026-12-08-t3.md
 - [[Why Is Claude So Slow 6 Causes and the Settings That Fix Them]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[X25519]] - concept - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,48 +43,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 4 edges to [[_COMMUNITY_modèle artex]]
-- 3 edges to [[_COMMUNITY_ICAID]]
+- 6 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 6 edges to [[_COMMUNITY_Fable 5.2]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Gemini]]
 - 3 edges to [[_COMMUNITY_ChatGPT_1]]
-- 3 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_NSA (National Security Agency)]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-11]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02_2]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
 - 2 edges to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-15]]
+- 1 edge to [[_COMMUNITY_Greenlight]]
 - 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Mistral]]
 - 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)_1]]
-- 1 edge to [[_COMMUNITY_Kimi]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_US Congress_1]]
-- 1 edge to [[_COMMUNITY_YouTube]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
 - 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_2]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Schneider Electric]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_US Congress]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  IA industrielle et technologique]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+- 1 edge to [[_COMMUNITY_Technical Marking_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_2]]
+- 1 edge to [[_COMMUNITY_NSA]]
 
 ## Top bridge nodes
-- [[Claude]] - degree 60, connects to 34 communities
+- [[Claude_1]] - degree 62, connects to 34 communities
 - [[Adobe Creative Cloud]] - degree 5, connects to 2 communities
 - [[Veille Chine 2026-11-10]] - degree 4, connects to 2 communities
+- [[P-256]] - degree 3, connects to 2 communities
 - [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - degree 3, connects to 2 communities
-- [[Adobe Firefly]] - degree 2, connects to 1 community

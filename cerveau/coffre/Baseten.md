@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t6.md"
 type: "concept"
-community: "Muse"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Baseten
@@ -14,4 +14,4 @@ tags:
 - [[Bison-1]] - `references` [EXTRACTED]
 - [[Groundhog-1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Muse
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

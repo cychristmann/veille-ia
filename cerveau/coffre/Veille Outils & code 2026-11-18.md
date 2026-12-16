@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "document"
-community: "Samsung"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Samsung
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Veille Outils & code 2026-11-18
@@ -28,4 +28,4 @@ tags:
 - [[SID-2 Agentic Search Model]] - `references` [EXTRACTED]
 - [[Vibe Coding]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Samsung
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

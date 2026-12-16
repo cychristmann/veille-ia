@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille France 2026-11-30 : Infrastructure et performances techniques
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Ericsson]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Infrastructure et Technique IA]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - document - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
+- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
+- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
+- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
+- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - degree 4, connects to 2 communities
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community

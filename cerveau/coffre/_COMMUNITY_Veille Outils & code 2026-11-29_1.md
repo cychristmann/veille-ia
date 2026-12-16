@@ -1,31 +1,27 @@
 ---
 type: community
-members: 18
+members: 14
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 18 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
-- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
-- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
-- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
-- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
-- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
-- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 5 communities
+- [[Vibe Coding]] - degree 4, connects to 1 community
+- [[MAI Code 2]] - degree 2, connects to 1 community

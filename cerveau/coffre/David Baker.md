@@ -11,6 +11,7 @@ tags:
 # David Baker
 
 ## Connections
+- [[Derik Kauffman]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-15

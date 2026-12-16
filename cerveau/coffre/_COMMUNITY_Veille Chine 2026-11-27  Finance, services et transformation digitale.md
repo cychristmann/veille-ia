@@ -1,16 +1,26 @@
 ---
 type: community
-members: 3
+members: 13
 ---
 
 # Veille Chine 2026-11-27 : Finance, services et transformation digitale
 
-**Members:** 3 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - document - veilles/veille-ia-cn-2026-11-27-t4.md
-- [[世纪证券]] - code - veilles/veille-ia-cn-2026-11-27-t4.md
-- [[金融壹账通]] - code - veilles/veille-ia-cn-2026-11-27-t4.md
+- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
+- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple_2]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
+- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
+- [[PostHog]] - degree 2, connects to 1 community
+- [[Codex Persistent Mode]] - degree 2, connects to 1 community
+- [[vLLM]] - degree 2, connects to 1 community

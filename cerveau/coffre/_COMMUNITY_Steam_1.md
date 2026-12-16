@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Congrès américain]] - concept - feuilletons/f-0079.md
-- [[Projet de loi KYC]] - concept - feuilletons/f-0079.md
+- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
+- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
 
 ## Live Query (requires Dataview plugin)
 

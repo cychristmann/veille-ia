@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "document"
-community: "YouTube"
+community: "Hugging Face"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Hugging_Face
 ---
 
 # Feuilleton : Renforcement de la lutte européenne contre les abus par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA générative (abus)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/YouTube
+#graphify/document #graphify/EXTRACTED #community/Hugging_Face

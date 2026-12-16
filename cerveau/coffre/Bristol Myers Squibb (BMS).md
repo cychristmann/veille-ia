@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t4.md"
 type: "concept"
-community: "Dossier: L'IA menace la cryptographie"
+community: "Deletion Tuning"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/Deletion_Tuning
 ---
 
 # Bristol Myers Squibb (BMS)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Medra]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/concept #graphify/EXTRACTED #community/Deletion_Tuning

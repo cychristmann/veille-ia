@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Veille France 2026-11-20 : IPO et dynamique du marché de l'IA
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
-- [[PostHog]] - degree 2, connects to 1 community
-- [[Codex Persistent Mode]] - degree 2, connects to 1 community
-- [[vLLM]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 2 communities
+- [[Pony.ai]] - degree 2, connects to 1 community

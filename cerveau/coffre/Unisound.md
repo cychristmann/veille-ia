@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17 (T3)"
+community: "Veille France 2026-12-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/Veille_France_2026-12-14
 ---
 
 # Unisound
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-14

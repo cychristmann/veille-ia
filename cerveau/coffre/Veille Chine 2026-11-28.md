@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t5.md"
 type: "document"
-community: "Veille France 2026-12-05"
+community: "Veille France 2026-11-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Veille_France_2026-11-15
 ---
 
 # Veille Chine 2026-11-28
@@ -35,4 +35,4 @@ tags:
 - [[温图亲子阅读课融入AI]] - `references` [EXTRACTED]
 - [[韩总统李在明：打造亚洲最大的AI基础设施]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-15

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "DeepSeek"
+community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 ---
 
 # Clubic
@@ -13,6 +13,5 @@ tags:
 ## Connections
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `cites` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
-- [[Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises

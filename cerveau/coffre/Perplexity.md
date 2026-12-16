@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # Perplexity
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Mistral AI
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[DeepSeek V4.1-Flash-1214]] - concept - feuilletons/f-0084.md
-- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
-- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
+- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
+- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
+- [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
+- [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
+- [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +31,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-26]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
-- 1 edge to [[_COMMUNITY_IT之家]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_protocole de connexion machine_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_YouTube_2]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 2 communities
-- [[InfoQ.cn]] - degree 3, connects to 1 community
-- [[DeepSeek V4.1-Flash-1214]] - degree 2, connects to 1 community
+- [[CoreWeave]] - degree 12, connects to 6 communities
+- [[Veille France 2026-11-11]] - degree 7, connects to 5 communities
+- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
+- [[Veille Chine 2026-11-11  Marchés et investissements]] - degree 6, connects to 1 community
+- [[Naver]] - degree 2, connects to 1 community

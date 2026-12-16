@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-21-1.md"
 type: "concept"
-community: "Technical Marking"
+community: "Sysdig"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Sysdig
 ---
 
 # Sysdig
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Sysdig

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "document"
-community: "Apple"
+community: "AI Impact on Finance and Markets"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/AI_Impact_on_Finance_and_Markets
 ---
 
 # Feuilleton : Turbulences financières d'OpenAI
@@ -22,4 +22,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[TechCrunch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets

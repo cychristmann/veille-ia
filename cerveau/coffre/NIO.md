@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : IA dans le commerce et le divertissement"
+community: "Solana"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+  - community/Solana
 ---
 
 # NIO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[手机新浪网]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-12__IA_dans_le_commerce_et_le_divertissement
+#graphify/concept #graphify/INFERRED #community/Solana

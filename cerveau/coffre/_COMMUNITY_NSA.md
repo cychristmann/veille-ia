@@ -8,7 +8,7 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[ANSSI]] - concept - dossiers/2026-11-14-1.md
+- [[ANSSI]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 - [[Artificial Intelligence]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
 - [[Azerbaïdjan]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
 - [[Bitcoin]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
@@ -50,30 +50,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 10 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 9 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_FBI]]
-- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
+- 2 edges to [[_COMMUNITY_FBI]]
+- 2 edges to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
 - 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Sécurité & cryptographie]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
 - 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-09  Régulation et politiques publiques]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-11]]
+- 1 edge to [[_COMMUNITY_LeftToSolve_1]]
+- 1 edge to [[_COMMUNITY_US Congress]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Sécurité & cryptographie_1]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Broadcom_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
 
 ## Top bridge nodes
 - [[NSA]] - degree 13, connects to 5 communities
 - [[Trump Administration]] - degree 8, connects to 5 communities
 - [[Cryptographie post-quantique]] - degree 7, connects to 3 communities
+- [[CISA]] - degree 7, connects to 3 communities
 - [[Cryptography]] - degree 6, connects to 3 communities
-- [[NIST]] - degree 6, connects to 3 communities

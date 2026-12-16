@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Jianying]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
+- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Quartz en Français]] - concept - feuilletons/f-0058.md
+- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Kimi]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA_1]]
+- 2 edges to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_YouTube_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_Broadcom]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA_1]]
 
 ## Top bridge nodes
-- [[Doubao]] - degree 10, connects to 4 communities
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 2 communities
-- [[Deepal L07]] - degree 2, connects to 1 community
-- [[WPS]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-03]] - degree 16, connects to 7 communities
+- [[Quartz en Français]] - degree 4, connects to 2 communities

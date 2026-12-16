@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Datasette"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Apple
 ---
 
 # The New Stack
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Compromission du Microsoft Agent Framework]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette
+#graphify/document #graphify/EXTRACTED #community/Apple

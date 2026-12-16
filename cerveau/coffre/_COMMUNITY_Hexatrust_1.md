@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hexatrust]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Feuilleton f-0085]] - document - feuilletons/f-0085.md
 
 ## Live Query (requires Dataview plugin)
 

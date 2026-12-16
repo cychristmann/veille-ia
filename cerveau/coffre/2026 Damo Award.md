@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T6"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T6
+  - community/Veille_France_2026-11-26
 ---
 
 # 2026 Damo Award
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-05  IA dans les médias]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Adobe Firefly]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]

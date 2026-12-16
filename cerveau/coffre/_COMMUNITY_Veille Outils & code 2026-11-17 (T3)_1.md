@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
-- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
-- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
-- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
-- [[Rubin]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[US Department of Commerce]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[AI证明了黎曼猜想？一份只有机器能读懂的证明，意义何在]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[AI遭遇血洗！英伟达蒸发18万亿，AI盛宴要落幕了吗？]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[All in AI，产业再造——中欧创业营15期正式启航]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Anthropic上市是AI的明斯基时刻]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[A股奇迹日！超150只个股涨停，物理AI板块全天强势]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - document - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[“AI赋能·电商助农”花都区2026年数字农业直播（短视频）技能竞赛]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[亚太市场周一全线走弱，全球AI交易继续挤泡沫]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[北汽产投刘培龙：AI热潮之下，盲目出手往往铩羽而归]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[大摩重算Meta(META.US)这本账：AI投入推高费用]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,17 +28,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-17_T3
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
-- [[US Department of Commerce]] - degree 4, connects to 1 community
-- [[Rubin]] - degree 4, connects to 1 community
-- [[Blackwell]] - degree 3, connects to 1 community
-- [[Fleet Intelligence]] - degree 3, connects to 1 community

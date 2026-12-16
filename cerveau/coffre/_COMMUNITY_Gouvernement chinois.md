@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Gouvernement chinois
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Crunchbase]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Veille France 2026-12-14  Investissements, marchés et compétitivité]] - document - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[GNAT Foundry AI Safety Code]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[OpenAI dot]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[Veille Outils & code 2026-12-05  Autres articles]] - document - veilles/veille-ia-dev-2026-12-05-t7.md
 
 ## Live Query (requires Dataview plugin)
 

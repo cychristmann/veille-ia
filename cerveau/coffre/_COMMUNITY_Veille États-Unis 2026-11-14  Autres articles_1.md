@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-14 : Autres articles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Veille France 2026-11-09  Finance, Bourse et IA]] - document - veilles/veille-ia-fr-2026-11-09-t2.md
+- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

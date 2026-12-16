@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
 type: "concept"
-community: "Alibaba"
+community: "AI Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/AI_Infrastructure
 ---
 
 # Oracle
@@ -19,4 +19,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure

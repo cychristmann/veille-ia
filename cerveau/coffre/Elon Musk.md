@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
 type: "concept"
-community: "Veille Chine 2026-12-02"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Elon_Musk
 ---
 
 # Elon Musk
 
 ## Connections
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[CoreWeave]] - `references` [EXTRACTED]
 - [[Dario Amodei (Anthropic)]] - `conceptually_related_to` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

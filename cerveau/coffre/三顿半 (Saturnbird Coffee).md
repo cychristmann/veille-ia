@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/ChatGPT
 ---
 
 # 三顿半 (Saturnbird Coffee)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Apple at Work Event]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

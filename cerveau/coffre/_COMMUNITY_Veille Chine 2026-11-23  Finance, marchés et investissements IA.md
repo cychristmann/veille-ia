@@ -24,8 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 2 communities

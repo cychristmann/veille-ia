@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-15 : Éducation, formation et talents IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-11-15  Éducation, formation et talents IA]] - document - veilles/veille-ia-cn-2026-11-15-t4.md
-- [[山东商务职业学院]] - concept - veilles/veille-ia-cn-2026-11-15-t4.md
-- [[广东“AI智能体”数字人才培训计划]] - concept - veilles/veille-ia-cn-2026-11-15-t4.md
+- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
 
 ## Live Query (requires Dataview plugin)
 

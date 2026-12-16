@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t2.md"
 type: "document"
-community: "SAP"
+community: "LeftToSolve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/LeftToSolve
 ---
 
 # Veille États-Unis 2026-12-06 : Régulation et gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[Bill Gates]] - `references` [EXTRACTED]
 - [[MI6]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/LeftToSolve

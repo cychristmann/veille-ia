@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Qwen
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Anthropic findings add urgency to post-quantum crypto migration plans]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
-- [[Nebula UND pilot program]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
-- [[Opinion  An AI ban is a terrible idea. Just look at Dune.]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
-- [[Veille États-Unis 2026-12-15]] - document - veilles/veille-ia-us-2026-12-15-t1.md
+- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 

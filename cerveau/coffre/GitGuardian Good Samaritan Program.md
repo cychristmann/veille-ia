@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t4.md"
 type: "concept"
-community: "Arkestro AI"
+community: "TSMC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arkestro_AI
+  - community/TSMC
 ---
 
 # GitGuardian Good Samaritan Program
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-17 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arkestro_AI
+#graphify/concept #graphify/EXTRACTED #community/TSMC

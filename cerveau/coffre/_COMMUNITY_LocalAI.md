@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Deepfake Risks]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[Traficom (Finland)]] - concept - dossiers/2026-12-05-2.md
 
 ## Live Query (requires Dataview plugin)
 

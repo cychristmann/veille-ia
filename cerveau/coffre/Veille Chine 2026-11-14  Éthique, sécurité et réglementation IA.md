@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t4.md"
 type: "document"
-community: "CVE-2025-3248"
+community: "IA militaire"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2025-3248
+  - community/IA_militaire
 ---
 
 # Veille Chine 2026-11-14 : Éthique, sécurité et réglementation IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics, Security and Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2025-3248
+#graphify/document #graphify/EXTRACTED #community/IA_militaire

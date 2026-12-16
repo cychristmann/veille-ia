@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t1.md"
 type: "document"
-community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
+community: "GPT-6 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+  - community/GPT-6_Astra
 ---
 
 # Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre
@@ -21,4 +21,4 @@ tags:
 - [[Parents Who Distrust AI in Classrooms Have a Point]] - `cites` [EXTRACTED]
 - [[Which US cities use AI the most]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

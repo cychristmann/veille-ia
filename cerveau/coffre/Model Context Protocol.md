@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-07-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "concept"
 community: "Model Context Protocol"
 tags:
@@ -14,14 +14,16 @@ tags:
 - [[A2a-gateway]] - `references` [EXTRACTED]
 - [[AI Gateway]] - `references` [EXTRACTED]
 - [[ARGUS Assist]] - `references` [EXTRACTED]
+- [[ARGUS Assist MCP]] - `implements` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude_1]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Code Mode]] - `references` [INFERRED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Datasette]] - `implements` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 - [[FXCubic MCP Server]] - `implements` [EXTRACTED]
+- [[GameRefinery Model Context Protocol Server]] - `implements` [EXTRACTED]
 - [[MoEngage Merlin AI]] - `references` [EXTRACTED]
 - [[PostHog]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [EXTRACTED]

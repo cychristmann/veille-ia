@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[AWS]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Cowboy Labs]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]

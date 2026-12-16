@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Veille France 2026-11-15"
+community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-11-15
+  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
 ---
 
 # Celles-sur-Ource
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dany Peuchot]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-15
+#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique

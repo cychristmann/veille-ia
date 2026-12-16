@@ -36,25 +36,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_FBI]]
+- 3 edges to [[_COMMUNITY_IBM_1]]
 - 2 edges to [[_COMMUNITY_Veille France 2026-11-30]]
-- 2 edges to [[_COMMUNITY_Storm-3358_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 - 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24  Technologie, modèles et infrastructures]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_LeftToSolve_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_AWS]]
 
 ## Top bridge nodes
-- [[ARTEX]] - degree 32, connects to 13 communities
+- [[ARTEX]] - degree 32, connects to 12 communities
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - degree 4, connects to 1 community
 - [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community
 - [[DeepSeek Flash]] - degree 2, connects to 1 community

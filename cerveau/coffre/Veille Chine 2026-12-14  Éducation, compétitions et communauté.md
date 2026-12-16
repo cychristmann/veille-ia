@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t6.md"
 type: "document"
-community: "AI Literacy Framework (2026 Edition)"
+community: "MoE Lightup"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Literacy_Framework_2026_Edition
+  - community/MoE_Lightup
 ---
 
 # Veille Chine 2026-12-14 : Éducation, compétitions et communauté
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Beijing AI Agent Conference]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Literacy_Framework_2026_Edition
+#graphify/document #graphify/EXTRACTED #community/MoE_Lightup

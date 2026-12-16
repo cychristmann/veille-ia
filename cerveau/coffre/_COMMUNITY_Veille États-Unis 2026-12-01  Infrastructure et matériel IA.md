@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[China AI Regulation and Compliance]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Veille États-Unis 2026-11-13  Autres articles]] - document - veilles/veille-ia-us-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

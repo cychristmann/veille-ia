@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "Veille Chine 2026-12-08"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-08
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # Cyberattaque : les sites de l'Assurance chômage piratés dans 17 États américains
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Escalade des cyberattaques assistées par IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

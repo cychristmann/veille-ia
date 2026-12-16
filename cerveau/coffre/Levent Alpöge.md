@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "modèle artex"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/modèle_artex
+  - community/Fable_52
 ---
 
 # Levent Alpöge
@@ -13,8 +13,8 @@ tags:
 ## Connections
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Claude]] - `conceptually_related_to` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `conceptually_related_to` [INFERRED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Hypothèse de Riemann]] - `conceptually_related_to` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/modèle_artex
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

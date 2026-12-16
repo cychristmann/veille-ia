@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t2.md"
 type: "concept"
-community: "Dossier: Google TV 100% IA"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Veille_France_2026-11-20
 ---
 
 # Agents IA
@@ -16,4 +16,4 @@ tags:
 - [[Google]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20

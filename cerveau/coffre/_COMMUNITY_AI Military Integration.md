@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
-- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Saft]] - concept - dossiers/2026-12-03-3.md
+- [[TotalEnergies]] - concept - dossiers/2026-12-03-3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "protocole de connexion machine"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/protocole_de_connexion_machine
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Li Qiang
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Governance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/protocole_de_connexion_machine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

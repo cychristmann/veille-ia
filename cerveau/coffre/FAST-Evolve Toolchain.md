@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "concept"
-community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
+community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
 ---
 
 # FAST-Evolve Toolchain
@@ -14,4 +14,4 @@ tags:
 - [[EvoTrias Plugin]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale

@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Veille Chine 2026-12-08
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[AI Xiangban]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Changcheng Life]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[CrowdStrike AI Attack Report]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Hong Kong AI Hub Strategy]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Japan AI Adoption Targets]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[NATO Encryption Risk]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[OPC Entrepreneurship Model]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[US vs China AI Ecosystem Comparison]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Veille Chine 2026-12-08]] - document - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Zhike]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +25,10 @@ members: 9
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-08
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-08]] - degree 10, connects to 2 communities

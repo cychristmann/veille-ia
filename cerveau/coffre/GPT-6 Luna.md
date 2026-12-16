@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Delaware Proposal"
+community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Delaware_Proposal
+  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
 ---
 
 # GPT-6 Luna
 
-#graphify/concept #graphify/EXTRACTED #community/Delaware_Proposal
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA

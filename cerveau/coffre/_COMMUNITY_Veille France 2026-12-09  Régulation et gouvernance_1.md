@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Veille France 2026-12-09 : Régulation et gouvernance
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
-- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
+- [[Europe]] - concept - feuilletons/f-0078.md
+- [[French Army]] - concept - feuilletons/f-0078.md
+- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_LeftToSolve_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 
 ## Top bridge nodes
-- [[GPT-4.1]] - degree 2, connects to 1 community
-- [[KAIST]] - degree 2, connects to 1 community
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community
+- [[Emmanuel Macron]] - degree 16, connects to 10 communities

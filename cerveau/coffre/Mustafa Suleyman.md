@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[ChatGPT]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/ChatGPT

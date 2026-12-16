@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-02-2.md"
-type: "code"
-community: "Veille Chine 2026-12-02"
+source_file: "veilles/veille-ia-dev-2026-12-15-t2.md"
+type: "concept"
+community: "Elon Musk"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Elon_Musk
 ---
 
 # Grok
@@ -22,4 +22,4 @@ tags:
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Hugging Face Transformers"
+community: "Veille France 2026-11-22 : Industrie et infrastructure"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
 ---
 
 # Hugging Face Transformers
 
-#graphify/code #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure

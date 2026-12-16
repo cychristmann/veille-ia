@@ -1,22 +1,31 @@
 ---
 type: community
-members: 9
+members: 18
 ---
 
 # Veille Outils & code 2026-11-17
 
-**Members:** 9 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Vercel]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Bloomberg Technology]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,21 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10_1]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Apple_3]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 9 communities
-- [[Vercel]] - degree 3, connects to 2 communities
-- [[Duco]] - degree 2, connects to 1 community
-- [[Tokendoctor]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 2 communities

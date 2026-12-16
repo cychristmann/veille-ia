@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "document"
-community: "altspark Inc."
+community: "UK Regulators"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/altspark_Inc
+  - community/UK_Regulators
 ---
 
 # Feuilleton : Projet de loi américain KYC pour modèles IA open source
 
-#graphify/document #graphify/EXTRACTED #community/altspark_Inc
+#graphify/document #graphify/EXTRACTED #community/UK_Regulators

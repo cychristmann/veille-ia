@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille États-Unis 2026-12-06 : Impact sociétal et emploi
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Bizmatics Launches PrognoAI Suite]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Build generative AI apps with guardrails users can trust]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Embed security into AI applications from the first commit]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Veille Outils & code 2026-12-10 (T5)]] - document - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Where Rules, TFIDF, and Small Models Still Beat LLMs]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +24,9 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Microsoft]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community

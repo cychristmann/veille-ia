@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-02-t4.md"
+source_file: "veilles/veille-ia-cn-2026-12-02-t3.md"
 type: "document"
 community: "Veille Chine 2026-12-02"
 tags:
@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[EU AI Act]] - `references` [EXTRACTED]
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini 4 Live Translate]] - `references` [EXTRACTED]

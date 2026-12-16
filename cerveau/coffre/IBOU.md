@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "LlamaFactory"
+community: "IBOU"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LlamaFactory
+  - community/IBOU
 ---
 
 # IBOU
 
-#graphify/concept #graphify/EXTRACTED #community/LlamaFactory
+#graphify/concept #graphify/EXTRACTED #community/IBOU

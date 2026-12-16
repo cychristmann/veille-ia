@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Veille France 2026-12-05
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Claude Apps]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Claude Ship]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[GPTZero]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Laminar]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[PR Steward]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[RTX 3050]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[San José State University]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[SkatterBencher]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Veille France 2026-12-05]] - document - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Veille Outils & code 2026-11-25]] - document - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[daa International]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,27 +32,3 @@ members: 18
 TABLE source_file, type FROM #community/Veille_France_2026-12-05
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ChatGPT]]
-- 2 edges to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_YouTube]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_protocole de connexion machine]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-05]] - degree 19, connects to 9 communities
-- [[Claude Ship]] - degree 12, connects to 5 communities
-- [[SkatterBencher]] - degree 4, connects to 2 communities
-- [[Laminar]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-11-25]] - degree 4, connects to 1 community

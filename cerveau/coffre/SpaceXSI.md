@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t6.md"
 type: "concept"
-community: "Wuhan University of Science and Technology"
+community: "Glifa"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Glifa
 ---
 
 # SpaceXSI
 
-#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/concept #graphify/EXTRACTED #community/Glifa

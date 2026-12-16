@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Pentera Apps]] - concept - veilles/veille-ia-sec-2026-12-11-t4.md
-- [[Veille Sécurité IA 2026-12-11 T4]] - document - veilles/veille-ia-sec-2026-12-11-t4.md
+- [[Investing.com]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

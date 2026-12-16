@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
+source_file: "feuilletons/f-0050.md"
 type: "concept"
 community: "SAP"
 tags:

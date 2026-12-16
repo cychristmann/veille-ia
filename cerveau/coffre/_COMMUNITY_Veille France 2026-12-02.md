@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Veille France 2026-12-02
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Acer Aspire 14 AI]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Architect Labs]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Frostbite]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Praxis Tech]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Veille France 2026-11-21  Applications industrielles & produits]] - document - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Diaa Elyaacoubi]] - concept - veilles/veille-ia-fr-2026-12-02-t1.md
+- [[Emmanuel Grégoire]] - concept - veilles/veille-ia-fr-2026-12-02-t6.md
+- [[Facebook Dating]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[GaiaSuite]] - concept - veilles/veille-ia-fr-2026-12-02-t1.md
+- [[IA dans les médias, création et droit]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Prime Video]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Veille France 2026-11-28  Médias, création et droit]] - document - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Veille France 2026-12-02]] - document - veilles/veille-ia-fr-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Discovery Loop]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-21  Applications industrielles & produits]] - degree 7, connects to 4 communities
+- [[Veille France 2026-12-02]] - degree 10, connects to 6 communities
+- [[Veille France 2026-11-28  Médias, création et droit]] - degree 3, connects to 1 community

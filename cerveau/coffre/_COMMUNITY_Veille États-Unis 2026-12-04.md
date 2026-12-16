@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Franklin Templeton]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[JPMorgan Chase]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[Signal]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[United Airlines]] - concept - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille France 2026-11-23  Risques et cybersécurité]] - document - veilles/veille-ia-fr-2026-11-23-t3.md
+- [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - document - veilles/veille-ia-us-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Alice Huang]]
+- 1 edge to [[_COMMUNITY_METR]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
+- [[Signal]] - degree 6, connects to 4 communities
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - degree 5, connects to 1 community
+- [[United Airlines]] - degree 3, connects to 1 community

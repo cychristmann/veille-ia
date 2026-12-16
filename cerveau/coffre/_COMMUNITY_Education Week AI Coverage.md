@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Kaspersky]] - concept - veilles/veille-ia-sec-2026-12-15-t4.md
+- [[Veille Sécurité IA 2026-12-15  Menaces IA et perspectives 2027]] - document - veilles/veille-ia-sec-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 

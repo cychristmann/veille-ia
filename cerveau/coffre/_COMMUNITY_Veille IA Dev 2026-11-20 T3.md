@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Veille IA Dev 2026-11-20 T3
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
-- [[DaisyRose-27B]] - degree 3, connects to 2 communities
-- [[Foundry IQ]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
+- [[Nasdaq 100]] - degree 6, connects to 1 community

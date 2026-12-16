@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-15-t3.md"
+source_file: "veilles/veille-ia-dev-2026-11-15-t2.md"
 type: "document"
-community: "Veille France 2026-12-05"
+community: "Datasette"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Datasette
 ---
 
 # Veille Outils & code 2026-11-15
@@ -27,4 +27,4 @@ tags:
 - [[datasette-vega]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Datasette

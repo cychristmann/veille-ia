@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t1.md"
 type: "document"
-community: "SAP"
+community: "LeftToSolve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/LeftToSolve
 ---
 
 # Veille France 2026-12-06 : Sécurité et chiffrement
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Relevé AWS du 3 décembre 2026]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/LeftToSolve

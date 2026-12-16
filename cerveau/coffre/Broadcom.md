@@ -15,6 +15,7 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Anthropic]] - `shares_data_with` [EXTRACTED]
 - [[David Tepper]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]

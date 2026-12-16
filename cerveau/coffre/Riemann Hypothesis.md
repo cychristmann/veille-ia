@@ -1,18 +1,18 @@
 ---
-source_file: "dossiers/2026-11-21-3.md"
-type: "code"
-community: "modèle artex"
+source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
+type: "concept"
+community: "Fable 5.2"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/modèle_artex
+  - community/Fable_52
 ---
 
 # Riemann Hypothesis
 
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Clay Institute]] - `references` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modèle_artex
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

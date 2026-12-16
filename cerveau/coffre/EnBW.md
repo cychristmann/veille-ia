@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "Lumbra"
+community: "MarkTechPost"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Lumbra
+  - community/MarkTechPost
 ---
 
 # EnBW
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Lumbra
+#graphify/code #graphify/EXTRACTED #community/MarkTechPost

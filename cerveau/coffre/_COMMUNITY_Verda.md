@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[DERM]] - code - veilles/veille-ia-us-2026-11-21-t4.md
+- [[Veille États-Unis 2026-12-07  Autres articles]] - document - veilles/veille-ia-us-2026-12-07-t6.md
 
 ## Live Query (requires Dataview plugin)
 

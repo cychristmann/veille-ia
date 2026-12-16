@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Veille France 2026-12-04 : Recherche, santé et société
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Hassan KOHEN]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Legal 500]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Libération]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[TF1 Info]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Veille France 2026-12-04  Recherche, santé et société]] - document - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[ici.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[ina.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[l-express.ca]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Jianying]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
+- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-03]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
-- 1 edge to [[_COMMUNITY_Dossier Drones IA Seneca AX-1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 2 edges to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-14]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-14_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 3 communities
-- [[Sud Ouest]] - degree 3, connects to 2 communities
+- [[Doubao]] - degree 10, connects to 3 communities
+- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - degree 7, connects to 1 community
+- [[Deepal L07]] - degree 2, connects to 1 community
+- [[JD.com]] - degree 2, connects to 1 community

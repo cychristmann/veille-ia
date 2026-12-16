@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t6.md"
 type: "document"
-community: "IBM"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/SAP
 ---
 
 # Veille France 2026-11-23
@@ -25,4 +25,4 @@ tags:
 - [[IA et vitesse sociétale]] - `references` [EXTRACTED]
 - [[TikTok IA Transparence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/SAP

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0040.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_France_2026-12-05
 ---
 
 # Scandale de triche à l'IA en Corée du Sud
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton  Scandale de triche à l'IA en Corée du Sud]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-22  Applications grand public]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

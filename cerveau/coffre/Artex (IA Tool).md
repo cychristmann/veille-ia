@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "FBI"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/IBM
 ---
 
 # Artex (IA Tool)
@@ -17,4 +17,4 @@ tags:
 - [[FBI]] - `conceptually_related_to` [EXTRACTED]
 - [[National Crime Information Center]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/IBM

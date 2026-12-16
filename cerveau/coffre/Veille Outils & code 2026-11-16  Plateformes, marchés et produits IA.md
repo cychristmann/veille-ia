@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t4.md"
 type: "document"
-community: "Genesis Molecular AI"
+community: "Odystoria"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Genesis_Molecular_AI
+  - community/Odystoria
 ---
 
 # Veille Outils & code 2026-11-16 : Plateformes, marchés et produits IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Kindo]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Genesis_Molecular_AI
+#graphify/document #graphify/EXTRACTED #community/Odystoria

@@ -1,18 +1,18 @@
 ---
-source_file: "feuilletons/f-0077.md"
+source_file: "veilles/veille-ia-sec-2026-12-12-t3.md"
 type: "concept"
-community: "YouTube"
+community: "Veille France 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Veille_France_2026-11-16
 ---
 
 # Jen Easterly
 
 ## Connections
-- [[Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]] - `references` [EXTRACTED]
+- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-12 T3]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12 T1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16

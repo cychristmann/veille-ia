@@ -1,16 +1,15 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Veille États-Unis 2026-12-11 : Innovations techniques et produits IA
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Gemini Transcribe]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
+- [[Gemini Transcribe]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
 - [[Gemini Transcribe Live 1]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
 - [[Jabra Evolve3]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
 - [[Policy Compass]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
 - [[TestMu AI Venus]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
@@ -26,13 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Ollama]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - degree 7, connects to 2 communities
-- [[Grok Bot]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - degree 7, connects to 3 communities
 - [[ZAYA1.5-8B-Diffusion]] - degree 2, connects to 1 community

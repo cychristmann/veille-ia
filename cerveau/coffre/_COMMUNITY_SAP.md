@@ -1,30 +1,49 @@
 ---
 type: community
-members: 17
+members: 36
 ---
 
 # SAP
 
-**Members:** 17 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Blue Origin]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[CESE]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[Cadence]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
-- [[Humanoid Robot]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[IAB]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[Mark Cuban]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
-- [[Modexus Solutions Inc.]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
-- [[Rebellions]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[Recompose]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[SK Hynix]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Samsung]] - concept - feuilletons/f-0024.md
-- [[Shanghai Universities]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[Veille Chine 2026-11-15  IA industrielle et technologique]] - document - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[Veille France 2026-12-08  Industrie & Infrastructure]] - document - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - document - veilles/veille-ia-us-2026-11-15-t3.md
-- [[Veille États-Unis 2026-12-07  Marchés & finance]] - document - veilles/veille-ia-us-2026-12-07-t2.md
-- [[WEIBUILD]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
+- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[AI Transformation]] - concept - feuilletons/f-0050.md
+- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[AdvanceGxP]] - concept - dossiers/2026-12-06-2.md
+- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
+- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
+- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Gates Foundation]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
+- [[Google Gemini Pricing Increase]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
+- [[Le Monde Pixels]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[MHRA]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
+- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Randstad]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[SAP]] - concept - feuilletons/f-0050.md
+- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Sana Bouyahia]] - concept - dossiers/2026-12-06-2.md
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
+- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Veille États-Unis 2026-12-11 T6]] - document - veilles/veille-ia-us-2026-12-11-t6.md
+- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
+- [[ZDNet]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,24 +53,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 4 edges to [[_COMMUNITY_ICAID]]
-- 4 edges to [[_COMMUNITY_NVIDIA]]
-- 3 edges to [[_COMMUNITY_Huawei]]
-- 2 edges to [[_COMMUNITY_ASML]]
-- 2 edges to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12  Marchés financiers et investissements IA_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_YouTube_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_LeftToSolve_1]]
 
 ## Top bridge nodes
-- [[Samsung]] - degree 13, connects to 6 communities
-- [[Veille États-Unis 2026-12-07  Marchés & finance]] - degree 10, connects to 6 communities
-- [[Veille Chine 2026-11-15  IA industrielle et technologique]] - degree 8, connects to 5 communities
-- [[Veille France 2026-12-08  Industrie & Infrastructure]] - degree 8, connects to 4 communities
-- [[SK Hynix]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-12-11 T6]] - degree 8, connects to 4 communities
+- [[SAP]] - degree 11, connects to 3 communities
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 3 communities
+- [[Proposition de loi Darcos]] - degree 2, connects to 1 community

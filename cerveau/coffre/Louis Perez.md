@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t3.md"
 type: "code"
-community: "Louis Perez"
+community: "NCCN"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Louis_Perez
+  - community/NCCN
 ---
 
 # Louis Perez
 
-#graphify/code #graphify/EXTRACTED #community/Louis_Perez
+#graphify/code #graphify/EXTRACTED #community/NCCN

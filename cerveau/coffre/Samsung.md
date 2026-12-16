@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "concept"
-community: "SAP"
+community: "Emmanuel Macron"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Emmanuel_Macron
 ---
 
 # Samsung
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Emmanuel_Macron

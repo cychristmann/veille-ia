@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t4.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Impact sociétal et économique"
+community: "ChatGPT Wallet"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+  - community/ChatGPT_Wallet
 ---
 
 # AI General Education 100
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet

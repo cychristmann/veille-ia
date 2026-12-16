@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t5.md"
 type: "document"
-community: "MIT"
+community: "Arkestro AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MIT
+  - community/Arkestro_AI
 ---
 
 # Veille États-Unis 2026-11-22 : Controverses et réactions publiques
@@ -14,4 +14,4 @@ tags:
 - [[Fullmetal Alchemist Director AI Critique]] - `references` [EXTRACTED]
 - [[Nicalis removes AI music from The Binding of Isaac]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MIT
+#graphify/document #graphify/EXTRACTED #community/Arkestro_AI

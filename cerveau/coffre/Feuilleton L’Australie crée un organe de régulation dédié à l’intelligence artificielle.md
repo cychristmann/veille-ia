@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0005.md"
 type: "document"
-community: "Feuilleton : Découverte de failles cryptographiques par OpenAI et Anthropic"
+community: "Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Découverte_de_failles_cryptographiques_par_OpenAI_et_Anthropic
+  - community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle
 ---
 
 # Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Découverte_de_failles_cryptographiques_par_OpenAI_et_Anthropic
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle

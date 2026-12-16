@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "document"
-community: "Tencent"
+community: "AWS"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/AWS
 ---
 
 # Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent
+#graphify/document #graphify/EXTRACTED #community/AWS

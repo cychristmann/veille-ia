@@ -1,18 +1,17 @@
 ---
-source_file: "feuilletons/f-0030.md"
+source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "IBM"
+community: "LeftToSolve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/LeftToSolve
 ---
 
 # US Department of Labor
 
 ## Connections
-- [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 - [[US Unemployment Systems]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/LeftToSolve

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[WSJ]] - concept - feuilletons/f-0025.md
+- [[博迈科]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

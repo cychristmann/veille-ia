@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[MiniMax Cryptographic Attacks Research]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
-- [[Veille Chine 2026-11-23  Matériel & puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-11-23-t1.md
-- [[安谋科技 星辰100e (Arm China Xingchen 100e)]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[Fullmetal Alchemist Director AI Critique]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
+- [[Nicalis removes AI music from The Binding of Isaac]] - concept - veilles/veille-ia-us-2026-11-22-t5.md
+- [[Veille États-Unis 2026-11-22  Controverses et réactions publiques]] - document - veilles/veille-ia-us-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

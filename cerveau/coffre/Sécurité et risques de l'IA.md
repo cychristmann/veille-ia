@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t4.md"
 type: "concept"
-community: "Agent Investigations"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Investigations
+  - community/Gouvernement_chinois
 ---
 
 # Sécurité et risques de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-14  Sécurité, risques et fraudes]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

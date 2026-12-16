@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0057.md"
 type: "document"
-community: "PRISM Benchmark"
+community: "Steam"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PRISM_Benchmark
+  - community/Steam
 ---
 
 # Feuilleton : IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA médicale (morphologie 3D)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PRISM_Benchmark
+#graphify/document #graphify/EXTRACTED #community/Steam

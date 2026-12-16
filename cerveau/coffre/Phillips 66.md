@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Bristol Myers Squibb (BMS)"
+community: "AWS AI productivity tools"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bristol_Myers_Squibb_BMS
+  - community/AWS_AI_productivity_tools
 ---
 
 # Phillips 66
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Arkestro AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS
+#graphify/concept #graphify/EXTRACTED #community/AWS_AI_productivity_tools

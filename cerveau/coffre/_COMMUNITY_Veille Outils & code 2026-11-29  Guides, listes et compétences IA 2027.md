@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton f-0085]] - document - feuilletons/f-0085.md
+- [[Veille Outils & code 2026-11-29  Guides, listes et compétences IA 2027]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
 
 ## Live Query (requires Dataview plugin)
 

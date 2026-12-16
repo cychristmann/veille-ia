@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t1.md"
 type: "concept"
-community: "ChatGPT"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/ChatGPT
+  - community/Microsoft
 ---
 
 # Windows 11 Copilot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/ChatGPT
+#graphify/concept #graphify/INFERRED #community/Microsoft

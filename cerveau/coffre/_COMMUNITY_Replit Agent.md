@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton f-0086]] - document - feuilletons/f-0086.md
+- [[Replit Agent]] - code - veilles/veille-ia-dev-2026-12-04-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Veille États-Unis 2026-11-19 : Financement et mouvements de marché
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[A2UI]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
-- [[AI Context Flow]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Agents Office]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Freehand]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Kibo]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[LiteLLM]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[MIRACL Vision]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[Nemotron 3.5 Embed 8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[OPA Rego]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Podium 0.4]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Qwen3-VL-Embedding-8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[Veille Outils & code 2026-12-07]] - document - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[How much of the AI hype is real]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Iowa’s prison system is using AI to try to reduce recidivism]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Microsoft AI chief alarmed at pace of development]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[New AI Agent Added to Meredith.edu]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Robot dogs, drones and data China’s AI-driven, connected vision of future warfare]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[The AI winners and losers of 2026]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Veille États-Unis 2026-12-14]] - document - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Victorian election AI audit finds chatbots could influence how people vote]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,22 +26,3 @@ members: 12
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_AWS]]
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04_1]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-- 1 edge to [[_COMMUNITY_LeftToSolve_1]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-07]] - degree 26, connects to 13 communities
-- [[Agents Office]] - degree 2, connects to 1 community

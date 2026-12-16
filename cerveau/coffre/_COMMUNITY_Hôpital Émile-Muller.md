@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Agent Merge]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Skeleton]] - concept - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 

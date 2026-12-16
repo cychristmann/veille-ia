@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Black Falcon
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
 
 ## Live Query (requires Dataview plugin)
 

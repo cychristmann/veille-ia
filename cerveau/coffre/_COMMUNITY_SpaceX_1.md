@@ -1,30 +1,47 @@
 ---
 type: community
-members: 17
+members: 34
 ---
 
 # SpaceX
 
-**Members:** 17 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[AI computing campuses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[Banque d'Angleterre]] - concept - veilles/veille-ia-fr-2026-11-27-t2.md
+- [[China]] - concept - dossiers/2026-11-28-3.md
+- [[FCC]] - concept - dossiers/2026-11-26-3.md
+- [[Feuilleton SpaceX déploie un million de satellites dédiés à l'IA en orbite]] - document - feuilletons/f-0015.md
+- [[Kessel]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Kyber Galaxy]] - concept - dossiers/2026-12-01-3.md
+- [[Meijie Hezi (Media Box)]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
+- [[NVIDIA Space Computing Platform]] - concept - dossiers/2026-12-01-3.md
+- [[NovTek]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Nvidia Rubin GPU]] - concept - dossiers/2026-12-01-3.md
+- [[Nvidia Vera CPU]] - concept - dossiers/2026-12-01-3.md
+- [[Open Secure AI Alliance]] - concept - dossiers/2026-11-18-2.md
+- [[Orbital AI Infrastructure]] - concept - dossiers/2026-11-13-3.md
+- [[Project Starmind]] - concept - dossiers/2026-11-26-3.md
+- [[Projet Kessel]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
+- [[Seedeo MCP]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[SpaceX]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[SpaceXAI]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Starmind]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Starmind Initiative]] - concept - dossiers/2026-12-01-3.md
+- [[Starmind Project]] - concept - veilles/veille-ia-fr-2026-11-13-t1.md
+- [[Starship]] - concept - dossiers/2026-11-13-3.md
+- [[United States]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
+- [[Unolabs]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Veille Chine 2026-11-20  Éducation & Médias]] - document - veilles/veille-ia-cn-2026-11-20-t6.md
+- [[Veille France 2026-11-27  Finance et économie]] - document - veilles/veille-ia-fr-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - document - veilles/veille-ia-dev-2026-11-23-t5.md
+- [[Veille Outils & code 2026-12-03 T8]] - document - veilles/veille-ia-dev-2026-12-03-t8.md
+- [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - document - veilles/veille-ia-us-2026-11-20-t1.md
+- [[Vera]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Viasat]] - concept - dossiers/2026-11-26-3.md
+- [[WireGuard]] - concept - veilles/veille-ia-dev-2026-12-03-t8.md
+- [[World AI Cooperation Organization (WAICO)]] - concept - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +49,31 @@ members: 17
 TABLE source_file, type FROM #community/SpaceX
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 14 edges to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 3 edges to [[_COMMUNITY_Elon Musk]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
+- 3 edges to [[_COMMUNITY_Cursor]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_1]]
+- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+
+## Top bridge nodes
+- [[SpaceX]] - degree 41, connects to 15 communities
+- [[China]] - degree 7, connects to 2 communities
+- [[Project Starmind]] - degree 6, connects to 2 communities
+- [[Veille Chine 2026-11-20  Éducation & Médias]] - degree 4, connects to 2 communities
+- [[Open Secure AI Alliance]] - degree 3, connects to 2 communities

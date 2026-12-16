@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Black Falcon]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Wan 4.0]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[AWS credsd daemon]] - concept - veilles/veille-ia-dev-2026-12-05-t6.md
+- [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - document - veilles/veille-ia-dev-2026-12-05-t6.md
 
 ## Live Query (requires Dataview plugin)
 

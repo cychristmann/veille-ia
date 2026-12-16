@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t1.md"
 type: "concept"
-community: "CircleCI Smarter Testing"
+community: "E310 Starcore Pro AI"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/CircleCI_Smarter_Testing
+  - community/E310_Starcore_Pro_AI
 ---
 
 # Cipher
@@ -14,4 +14,4 @@ tags:
 - [[IREN]] - `conceptually_related_to` [INFERRED]
 - [[TeraWulf]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/CircleCI_Smarter_Testing
+#graphify/concept #graphify/INFERRED #community/E310_Starcore_Pro_AI

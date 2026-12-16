@@ -1,19 +1,28 @@
 ---
 type: community
-members: 6
+members: 15
 ---
 
 # NSA (National Security Agency)
 
-**Members:** 6 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
-- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
-- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
-- [[P-256]] - concept - dossiers/2026-12-12-2.md
-- [[RSA]] - concept - dossiers/2026-11-28-2.md
-- [[X25519]] - concept - dossiers/2026-12-04-1.md
+- [[Amazon AI Trap for Hackers]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Amazon Alexa (Shopping)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Connected Glasses]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Mac AI Agents]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Box]] - concept - veilles/veille-ia-fr-2026-11-17-t1.md
+- [[Cyberattaque Crédit Mutuel Arkéa]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Cécile Pierrot]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[DORA 2025 Report]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Google Project Zero]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Instinct (AI Agent)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Olala mini]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +32,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
 
 ## Top bridge nodes
-- [[P-256]] - degree 3, connects to 2 communities
-- [[NSA (National Security Agency)]] - degree 6, connects to 1 community
-- [[ML-DSA-87]] - degree 2, connects to 1 community
-- [[ML-KEM-1024]] - degree 2, connects to 1 community
-- [[RSA]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-17]] - degree 23, connects to 9 communities
+- [[Mubadala]] - degree 3, connects to 2 communities
+- [[Olala mini]] - degree 2, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[LocalAI]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Veille Chine 2026-12-05  IA industrielle, matériel et puissance de calcul]] - document - veilles/veille-ia-cn-2026-12-05-t2.md
 
 ## Live Query (requires Dataview plugin)
 

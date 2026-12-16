@@ -40,19 +40,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+- 2 edges to [[_COMMUNITY_Model Context Protocol]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
 - 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 7 communities
+- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 5 communities
 - [[Datasette Charts]] - degree 4, connects to 2 communities
 - [[T3 Code]] - degree 2, connects to 1 community
 - [[llm.asm]] - degree 2, connects to 1 community

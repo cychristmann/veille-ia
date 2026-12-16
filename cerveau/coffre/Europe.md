@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0078.md"
 type: "concept"
-community: "Emmanuel Macron"
+community: "Veille France 2026-12-09 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Emmanuel_Macron
+  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
 ---
 
 # Europe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Emmanuel_Macron
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance

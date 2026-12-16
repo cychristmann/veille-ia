@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AMD GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[Nvidia GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[VRAMShare]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[AI Impact on Finance and Markets]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[John Langford]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[Veille Chine 2026-11-14  Finance, investissement et IA]] - document - veilles/veille-ia-cn-2026-11-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +18,9 @@ members: 3
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Microsoft]]
+
+## Top bridge nodes
+- [[John Langford]] - degree 2, connects to 1 community

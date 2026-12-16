@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # ASML
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Chips]] - concept - dossiers/2026-11-24-2.md
-- [[ASML]] - concept - feuilletons/f-0062.md
-- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
-- [[Terafab]] - concept - dossiers/2026-11-24-2.md
-- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
+- [[Bulle spéculative de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Dollar IA (ROI)]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Déploiement de l'IA à l'échelle]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Gains de productivité de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Recrutement en IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Startups IA azuréennes]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - document - veilles/veille-ia-fr-2026-11-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,16 +22,3 @@ members: 6
 TABLE source_file, type FROM #community/ASML
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Schneider Electric]]
-- 2 edges to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Claude Duet]]
-- 1 edge to [[_COMMUNITY_Intel_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Mistral AI_1]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
-
-## Top bridge nodes
-- [[ASML]] - degree 14, connects to 8 communities

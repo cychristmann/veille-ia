@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "nouveau modèle Gemini Neon"
+community: "AI Safety"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/nouveau_modèle_Gemini_Neon
+  - community/AI_Safety
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/nouveau_modèle_Gemini_Neon
+#graphify/concept #graphify/EXTRACTED #community/AI_Safety

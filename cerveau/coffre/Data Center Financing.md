@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t6.md"
 type: "concept"
-community: "Google"
+community: "Veille États-Unis 2026-12-01 : Marché et performance des actions IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
 ---
 
 # Data Center Financing
@@ -14,4 +14,4 @@ tags:
 - [[Société Générale]] - `shares_data_with` [INFERRED]
 - [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA

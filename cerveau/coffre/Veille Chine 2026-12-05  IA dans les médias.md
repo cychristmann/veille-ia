@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-11 T6"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T6
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille Chine 2026-12-05 : IA dans les médias
@@ -17,4 +17,4 @@ tags:
 - [[No. 1 Department Store]] - `references` [EXTRACTED]
 - [[Southern Finance Forum]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-22-t4.md"
+source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
 community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
 tags:

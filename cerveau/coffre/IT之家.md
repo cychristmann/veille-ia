@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
+source_file: "veilles/veille-ia-cn-2026-11-28-t1.md"
 type: "concept"
 community: "IT之家"
 tags:

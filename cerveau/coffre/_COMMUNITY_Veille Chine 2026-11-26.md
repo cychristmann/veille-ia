@@ -12,7 +12,7 @@ members: 5
 - [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
 - [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
 - [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +23,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_IA dans la production culturelle_1]]
-- 1 edge to [[_COMMUNITY_protocole de connexion machine_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
+- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities

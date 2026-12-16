@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Copilot]] - `references` [EXTRACTED]
+- [[Copilot]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-15 T6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol

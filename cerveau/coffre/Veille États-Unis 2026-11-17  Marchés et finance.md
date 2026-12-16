@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
 type: "document"
-community: "Haiku 5.5"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Haiku_55
+  - community/IBM
 ---
 
 # Veille États-Unis 2026-11-17 : Marchés et finance
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Torus]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Haiku_55
+#graphify/document #graphify/EXTRACTED #community/IBM

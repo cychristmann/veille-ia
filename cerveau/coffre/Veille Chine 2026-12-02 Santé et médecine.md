@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t2.md"
 type: "document"
-community: "AWS AI productivity tools"
+community: "Black Falcon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_AI_productivity_tools
+  - community/Black_Falcon
 ---
 
 # Veille Chine 2026-12-02: Santé et médecine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI in Health and Medicine]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_AI_productivity_tools
+#graphify/document #graphify/EXTRACTED #community/Black_Falcon

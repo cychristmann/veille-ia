@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-04  Finance, crypto et marché]] - document - veilles/veille-ia-cn-2026-12-04-t2.md
+- [[Feuilleton  Découverte de failles cryptographiques par OpenAI et Anthropic]] - document - feuilletons/f-0067.md
 
 ## Live Query (requires Dataview plugin)
 

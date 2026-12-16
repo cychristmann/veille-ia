@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t2.md"
 type: "concept"
-community: "Veille Chine 2026-12-02"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Elon_Musk
 ---
 
 # Caterpillar
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nscale]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

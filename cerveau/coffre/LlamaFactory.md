@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "Veille France 2026-12-08 : Investissements & Marché"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/Veille_France_2026-12-08__Investissements__Marché
 ---
 
 # LlamaFactory
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché

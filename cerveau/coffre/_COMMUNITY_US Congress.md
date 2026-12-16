@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
-- [[US Congress]] - code - feuilletons/f-0001.md
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_2]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Cognition]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[US Congress]] - degree 7, connects to 2 communities
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities

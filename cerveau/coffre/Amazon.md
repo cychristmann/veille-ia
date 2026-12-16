@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
+source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -15,18 +15,19 @@ tags:
 - [[AWS Quick]] - `references` [EXTRACTED]
 - [[AgentCore Gateway]] - `references` [EXTRACTED]
 - [[Alexa]] - `references` [EXTRACTED]
+- [[Amazon Bedrock Guardrails]] - `conceptually_related_to` [INFERRED]
 - [[Amazon Bedrock Trusted Access API]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon Employees for Climate Justice]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Comité d'experts français]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 - [[Enterprise Data Controls]] - `references` [EXTRACTED]
 - [[Enterprise Frontier Safeguards]] - `references` [EXTRACTED]
 - [[Ergo]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon lance ses propres puces IA pour concurrencer Nvidia]] - `references` [EXTRACTED]
-- [[Feuilleton Amazon lève 13 milliards]] - `references` [EXTRACTED]
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - `references` [EXTRACTED]
 - [[Globalstar]] - `references` [EXTRACTED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Inferentia]] - `references` [EXTRACTED]

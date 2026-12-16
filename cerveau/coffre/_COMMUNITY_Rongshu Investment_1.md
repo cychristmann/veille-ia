@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Genesis Molecular AI]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Gilead Sciences]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Agentic Commerce Measurement]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[NIQ and Similarweb]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
 
 ## Live Query (requires Dataview plugin)
 

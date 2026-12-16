@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Mistral
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AlphaFold]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[BlueForge Marketing]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Democrat and Chronicle]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[EdTech Innovation Hub]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Kottke.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Kurzgesagt]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Medical Xpress]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[OpenAI Foundation]] - concept - veilles/veille-ia-us-2026-11-15-t5.md
-- [[Phys.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Times Higher Education]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Veille États-Unis 2026-11-15  Régulation, sécurité et éthique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t5.md
-- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - document - veilles/veille-ia-us-2026-12-04-t4.md
+- [[CIANum]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Figma]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
+- [[Gist LLM Defects]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Mistral Large 4]] - concept - dossiers/2026-12-11-3.md
+- [[OVH]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Olala]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
+- [[SkipLabs]] - concept - dossiers/2026-12-08-1.md
+- [[Taylor Finley]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[Veille France 2026-12-07]] - document - veilles/veille-ia-fr-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +30,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 2 edges to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_US Congress]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community
+- [[Mistral]] - degree 12, connects to 6 communities
+- [[Veille France 2026-12-07]] - degree 10, connects to 5 communities
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
+- [[Gist LLM Defects]] - degree 2, connects to 1 community
+- [[Olala]] - degree 2, connects to 1 community

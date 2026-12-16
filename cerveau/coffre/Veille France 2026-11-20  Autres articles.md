@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t6.md"
 type: "document"
-community: "Cohere Transcript 2 Nano"
+community: "Solana"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/Solana
 ---
 
 # Veille France 2026-11-20 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Risques et dysfonctionnements liés à l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/document #graphify/EXTRACTED #community/Solana

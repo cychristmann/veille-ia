@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t5.md"
 type: "code"
-community: "Veille France 2026-11-19 : Marché, productivité et perspectives économiques"
+community: "protocole de connexion machine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
+  - community/protocole_de_connexion_machine
 ---
 
 # TCL
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Li Dongsheng]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
+#graphify/code #graphify/EXTRACTED #community/protocole_de_connexion_machine

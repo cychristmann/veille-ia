@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Veille Chine 2026-12-09]] - document - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[北京市促进人工智能+视听”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[新老侨商广西南宁共话AI时代跨境合作]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[第三届“京沪论坛”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[较真局 AI学习机批改出错算不算产品缺陷？]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 

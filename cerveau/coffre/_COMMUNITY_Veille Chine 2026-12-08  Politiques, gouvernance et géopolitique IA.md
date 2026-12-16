@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Pan Gongsheng]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[People's Bank of China (PBOC)]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[Veille Chine 2026-12-04 Politique et régulation]] - document - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[Lv Chengfei (Lv Xing)]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Taotian Group]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Veille Chine 2026-11-27  Éducation, recherche et société]] - document - veilles/veille-ia-cn-2026-11-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 

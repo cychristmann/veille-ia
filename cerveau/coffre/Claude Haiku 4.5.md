@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Feuilleton : Projet de loi américain KYC pour modèles IA open source"
+community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
 ---
 
 # Claude Haiku 4.5
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé

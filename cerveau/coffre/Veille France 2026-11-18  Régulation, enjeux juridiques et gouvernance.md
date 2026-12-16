@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t2.md"
 type: "document"
-community: "Dossier: Google TV 100% IA"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Veille_France_2026-11-20
 ---
 
 # Veille France 2026-11-18 : Régulation, enjeux juridiques et gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Commonwealth Bank of Australia]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20

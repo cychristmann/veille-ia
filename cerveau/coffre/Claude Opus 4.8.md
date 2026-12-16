@@ -11,7 +11,7 @@ tags:
 # Claude Opus 4.8
 
 ## Connections
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Autres articles]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Goldman_Sachs

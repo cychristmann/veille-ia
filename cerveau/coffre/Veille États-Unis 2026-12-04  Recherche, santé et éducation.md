@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "document"
-community: "Mistral"
+community: "Datasette"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Datasette
 ---
 
 # Veille États-Unis 2026-12-04 : Recherche, santé et éducation
@@ -20,4 +20,4 @@ tags:
 - [[Phys.org]] - `references` [EXTRACTED]
 - [[Times Higher Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral
+#graphify/document #graphify/EXTRACTED #community/Datasette

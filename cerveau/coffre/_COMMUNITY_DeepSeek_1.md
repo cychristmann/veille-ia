@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # DeepSeek
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Clubic]] - concept - feuilletons/f-0058.md
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
-- [[Gizmodo]] - document - feuilletons/f-0035.md
-- [[Mac4Ever]] - document - feuilletons/f-0035.md
-- [[MacGeneration]] - document - feuilletons/f-0035.md
-- [[Nacionale]] - document - feuilletons/f-0035.md
-- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
+- [[INSEE AI usage statistics 2026]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Jen Easterly cyber mobilization]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Microsoft AI regulation proposals]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Trump 90-day federal cyber vulnerability assessment]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Veille France 2026-12-12  Régulation & Politiques]] - document - veilles/veille-ia-fr-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/DeepSeek
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Clubic]] - degree 3, connects to 2 communities
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
-- [[Gizmodo]] - degree 2, connects to 1 community

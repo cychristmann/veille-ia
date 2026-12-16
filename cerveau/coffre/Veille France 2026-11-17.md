@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-17-t3.md"
+source_file: "veilles/veille-ia-fr-2026-11-17-t1.md"
 type: "document"
-community: "Storm-3358"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Storm-3358
+  - community/NSA_National_Security_Agency
 ---
 
 # Veille France 2026-11-17
@@ -35,4 +35,4 @@ tags:
 - [[Samsung One UI 9.5]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Storm-3358
+#graphify/document #graphify/EXTRACTED #community/NSA_National_Security_Agency

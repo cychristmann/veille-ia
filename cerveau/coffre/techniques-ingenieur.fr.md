@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "techniques-ingenieur.fr"
+community: "Lumbra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/techniques-ingenieurfr
+  - community/Lumbra
 ---
 
 # techniques-ingenieur.fr
 
-#graphify/document #graphify/EXTRACTED #community/techniques-ingenieurfr
+#graphify/document #graphify/EXTRACTED #community/Lumbra

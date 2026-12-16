@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-26-t2.md"
+source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "document"
 community: "Veille Chine 2026-11-26"
 tags:

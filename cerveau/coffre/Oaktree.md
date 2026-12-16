@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Oaktree"
+community: "Gemini Spark"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Oaktree
+  - community/Gemini_Spark
 ---
 
 # Oaktree
 
-#graphify/concept #graphify/EXTRACTED #community/Oaktree
+#graphify/concept #graphify/EXTRACTED #community/Gemini_Spark

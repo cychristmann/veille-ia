@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Applications industrielles"
+community: "Modèles d'IA et Benchmarks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
+  - community/Modèles_dIA_et_Benchmarks
 ---
 
 # Propriété intellectuelle et IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles
+#graphify/concept #graphify/EXTRACTED #community/Modèles_dIA_et_Benchmarks

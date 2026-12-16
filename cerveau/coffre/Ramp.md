@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "concept"
-community: "Ramp"
+community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ramp
+  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
 ---
 
 # Ramp
 
-#graphify/concept #graphify/EXTRACTED #community/Ramp
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA

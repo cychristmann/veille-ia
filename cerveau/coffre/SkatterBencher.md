@@ -11,7 +11,7 @@ tags:
 # SkatterBencher
 
 ## Connections
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [INFERRED]
 - [[RTX 3050]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]

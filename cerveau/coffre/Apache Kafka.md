@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Blaze AutoPose 2.0"
+community: "ASE Technology"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blaze_AutoPose_20
+  - community/ASE_Technology
 ---
 
 # Apache Kafka
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KubeMQ]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blaze_AutoPose_20
+#graphify/code #graphify/EXTRACTED #community/ASE_Technology

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Nubia]] - concept - veilles/veille-ia-fr-2026-11-12-t5.md
-- [[Veille France 2026-11-12  Produits grand public et IA générative]] - document - veilles/veille-ia-fr-2026-11-12-t5.md
+- [[Joyoung]] - concept - veilles/veille-ia-cn-2026-11-27-t6.md
+- [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - document - veilles/veille-ia-cn-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

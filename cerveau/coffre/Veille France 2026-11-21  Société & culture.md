@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t5.md"
 type: "document"
-community: "MoE Lightup"
+community: "CVS Health"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/MoE_Lightup
+  - community/CVS_Health
 ---
 
 # Veille France 2026-11-21 : Société & culture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Impact sociétal de l'IA]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/MoE_Lightup
+#graphify/document #graphify/INFERRED #community/CVS_Health

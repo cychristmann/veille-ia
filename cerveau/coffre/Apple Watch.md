@@ -11,6 +11,6 @@ tags:
 # Apple Watch
 
 ## Connections
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Claude

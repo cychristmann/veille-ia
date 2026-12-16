@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[2027款深蓝L07 AI激光版]] - `references` [EXTRACTED]
 - [[AIGC Detection Systems]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Peking University]] - `references` [EXTRACTED]

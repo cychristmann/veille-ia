@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "FBI"
+community: "LeftToSolve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/LeftToSolve
 ---
 
 # CGI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/LeftToSolve

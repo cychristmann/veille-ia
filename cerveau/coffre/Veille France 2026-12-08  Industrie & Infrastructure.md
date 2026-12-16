@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t2.md"
 type: "document"
-community: "SAP"
+community: "Emmanuel Macron"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Emmanuel_Macron
 ---
 
 # Veille France 2026-12-08 : Industrie & Infrastructure
@@ -20,4 +20,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[SK Hynix]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Emmanuel_Macron

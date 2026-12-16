@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t6.md"
 type: "concept"
-community: "protocole de connexion machine"
+community: "Veille Outils & code 2026-11-17 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/protocole_de_connexion_machine
+  - community/Veille_Outils__code_2026-11-17_T3
 ---
 
 # Perplexity Monitor API
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/protocole_de_connexion_machine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3

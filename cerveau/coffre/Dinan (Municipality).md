@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t1.md"
 type: "concept"
-community: "ChatGPT Wallet"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # Dinan (Municipality)
@@ -14,4 +14,4 @@ tags:
 - [[Charte municipale sur l'utilisation de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Politique & gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

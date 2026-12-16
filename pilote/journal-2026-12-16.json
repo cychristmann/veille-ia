@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-16",
+ "mode": "ia",
+ "bilan": "Cette nuit, toutes les sections ont atteint leur objectif de 50 articles, avec un usage du quota Groq parfaitement maîtrisé à 48 %. Le principal point de friction concerne les liens directs en Chine qui restent très faibles et quelques pannes passagères sur PPC Land et Hacker News. Nous reprenons KDnuggets et cherchons de nouveaux médias chinois pour améliorer la situation. Enfin, une nouvelle expérience est lancée sur la section Sécurité IA pour booster la sélection des candidats.",
+ "a_surveiller": [
+  "Le taux de liens directs dans la section Chine qui stagne à un niveau très bas.",
+  "La disponibilité des sources PPC Land et Hacker News qui ont connu des pannes cette nuit.",
+  "L'impact de l'augmentation du nombre de candidats sur la section Sécurité IA."
+ ],
+ "lecon": "Augmenter le nombre de candidats soumis à l'IA dans les sections spécialisées aide à diversifier les sources et à compenser les pannes temporaires de médias.",
+ "actions": [
+  {
+   "date": "2026-12-16",
+   "action": "reprendre",
+   "section": "dev",
+   "source": "KDnuggets",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 12 articles sur l'IA sur 60",
+   "raison": "Le média KDnuggets répond de nouveau après 7 jours et propose des articles pertinents.",
+   "resultat": "",
+   "libelle": "Reprise de KDnuggets (Outils & code)"
+  },
+  {
+   "date": "2026-12-16",
+   "action": "annuler_reglage",
+   "section": "us",
+   "source": "part de Google Actualités 1.0 → 0.8",
+   "motif": "score 80.8/100 sur 5 nuits, contre 80.8 avant (+0.0 ; gain exigé : +2.0)",
+   "raison": "L'expérience sur la part de Google Actualités n'a pas apporté le gain exigé de +2.0 sur 5 nuits.",
+   "resultat": "retour au réglage d'avant",
+   "libelle": "Expérience sans effet États-Unis : part de Google Actualités 1.0 → 0.8, retour arrière"
+  },
+  {
+   "date": "2026-12-16",
+   "action": "experimenter",
+   "section": "sec",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score actuel 79.3/100",
+   "raison": "Augmenter le nombre de candidats soumis à l'IA en Sécurité IA permettra d'améliorer la diversité et la qualité des liens.",
+   "resultat": "essai pendant 5 nuits",
+   "libelle": "Expérience Sécurité IA : candidats soumis à l'IA (× 50) 1.5 → 1.8"
+  },
+  {
+   "date": "2026-12-16",
+   "action": "decouvrir",
+   "section": "cn",
+   "source": "médias Chine",
+   "motif": "liens directs sous 30 % depuis 3 nuits (18 %, 24 %, 18 %) : recherche ciblée",
+   "raison": "Le taux de liens directs en Chine reste très bas depuis 3 nuits et nécessite la découverte de nouveaux médias.",
+   "resultat": "aucun nouveau média intéressant trouvé",
+   "libelle": "Recherche de nouveaux médias (Chine)"
+  }
+ ],
+ "refusees": [
+  {
+   "type": "ouvrir_section",
+   "section": "sujet",
+   "source": "G20",
+   "motif": "14 articles en 2 jours, 5.8 fois plus que d'habitude (1.2 par jour)",
+   "libelle": "Nouvelle rubrique « G20 »",
+   "raison": "Le sujet G20 est un cadre politique général et non un événement technologique IA précis en éruption."
+  },
+  {
+   "type": "ouvrir_section",
+   "section": "sujet",
+   "source": "Trump",
+   "motif": "17 articles en 2 jours, 4.7 fois plus que d'habitude (1.8 par jour)",
+   "libelle": "Nouvelle rubrique « Trump »",
+   "raison": "Le sujet Trump est un thème politique récurrent trop large pour justifier une rubrique éphémère."
+  },
+  {
+   "type": "pause",
+   "section": "sec",
+   "source": "Schneier on Security",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 6 nuits",
+   "libelle": "Mise en pause de Schneier on Security (Sécurité IA)",
+   "raison": "Le média Schneier on Security apporte des analyses utiles malgré quelques articles hors sujet écartés."
+  }
+ ],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-16 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-11"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-16 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2026-12-16 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-15"
+  },
+  {
+   "section": "fr",
+   "source": "Mac4Ever",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-15"
+  },
+  {
+   "section": "fr",
+   "source": "Le Revenu",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-15"
+  },
+  {
+   "section": "sec",
+   "source": "Embrace The Red",
+   "depuis": "2026-12-15",
+   "motif": "abandonné : aucun article publié depuis le 2026-10-13"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "us",
+   "source": "Nieman Journalism Lab",
+   "depuis": "2026-12-11",
+   "raison": "Nieman Journalism Lab est une référence académique en journalisme, avec 10 articles IA sur 26, très pertinent pour la veille."
+  },
+  {
+   "section": "dev",
+   "source": "The Register",
+   "depuis": "2026-12-11",
+   "raison": "10 articles IA sur 50 (20 %) avec un ton technique et analytique, source reconnue dans le domaine tech."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-11-26",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans une section où les liens directs sont faibles peut améliorer la diversité des sources et le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-11-29",
+   "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
+  },
+  {
+   "date": "2026-12-01",
+   "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
+  },
+  {
+   "date": "2026-12-03",
+   "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
+  },
+  {
+   "date": "2026-12-04",
+   "texte": "Augmenter rapidement le nombre de nouveaux médias découverts dans une section où les liens directs sont très faibles améliore le taux de références directes dès les premières nuits."
+  },
+  {
+   "date": "2026-12-08",
+   "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
+  },
+  {
+   "date": "2026-12-09",
+   "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
+  },
+  {
+   "date": "2026-12-11",
+   "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
+  },
+  {
+   "date": "2026-12-14",
+   "texte": "Surveiller régulièrement le quota d'API utilisé évite de saturer les ressources et permet de planifier des ajustements avant qu'il ne devienne critique."
+  },
+  {
+   "date": "2026-12-16",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans les sections spécialisées aide à diversifier les sources et à compenser les pannes temporaires de médias."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Trump : au plus 2 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.63,
+    "echeance": "2026-12-19",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "L'actualité liée à Trump est erratique, avec un pic récent suivi d'une baisse naturelle, rendant le seuil de 2 articles sur 3 jours très probable."
+   },
+   {
+    "enonce": "GitHub : au moins 12 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.57,
+    "echeance": "2026-12-19",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "L'activité de GitHub sur 'Outils & code' montre une tendance haussière soutenue, dépassant régulièrement les 12 articles, ce qui justifie une probabilité supérieure à l'historique seul."
+   },
+   {
+    "enonce": "Microsoft : au moins 11 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.58,
+    "echeance": "2026-12-19",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Microsoft bénéficie d'une stabilité constante et d'une intégration multi-sectionnelle qui rend un total d'au moins 11 articles très probable sur trois jours."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "Anthropic : au moins 31 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.6,
+    "echeance": "2026-12-16",
+    "statut": "gagne",
+    "observe": 37,
+    "raisonnement": "Anthropic a récemment annoncé un partenariat majeur en Europe, ce qui devrait booster les mentions dans toutes les sections pendant les trois prochains jours."
+   },
+   {
+    "enonce": "Google : au plus 8 articles (France) sur les 3 prochains jours",
+    "probabilite": 0.58,
+    "echeance": "2026-12-16",
+    "statut": "perdu",
+    "observe": 11,
+    "raisonnement": "Après le pic de couverture de Google en France la semaine dernière, l'intérêt semble retomber, rendant le plafond de 8 articles très plausible."
+   },
+   {
+    "enonce": "Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-16",
+    "statut": "gagne",
+    "observe": 12,
+    "raisonnement": "Gemini a lancé une nouvelle API pour les développeurs, ce qui devrait générer au moins 4 mentions dans les outils & code dans les trois prochains jours."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 84,
+   "gagnes": 46,
+   "reussite": 55,
+   "correction": 0.35,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.246,
+    "historique": 0.226,
+    "melange": 0.224
+   },
+   "reussite_au_moins": "24/52",
+   "reussite_au_plus": "22/32",
+   "confiance_moyenne": 67,
+   "brier": 0.255,
+   "paliers": {
+    "50-64 %": {
+     "paris": 22,
+     "reussite": 36
+    },
+    "65-79 %": {
+     "paris": 62,
+     "reussite": 61
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "fr",
+   "libelle": "candidats soumis à l'IA (× 50) 1.8 → 2.1",
+   "depuis": "2026-12-12",
+   "base": 80.9,
+   "hypothese": "Augmenter les candidats soumis à l'IA (×50) à 2.1 pour la France devrait lever le taux de liens directs et améliorer le score global."
+  },
+  {
+   "section": "dev",
+   "libelle": "candidats soumis à l'IA (× 50) 1.8 → 2.1",
+   "depuis": "2026-12-13",
+   "base": 79.8,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine."
+  },
+  {
+   "section": "cn",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-15",
+   "base": 71.3,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en Chine (de 1,5 à 1,8) devrait améliorer le taux de liens directs, qui est très faible."
+  },
+  {
+   "section": "sec",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-16",
+   "base": 79.3,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en Sécurité IA permettra d'améliorer la diversité et la qualité des liens."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 76,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 76,
+    "pannes": [
+     "PPC Land"
+    ]
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 18,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 82,
+    "pannes": [
+     "Hacker News"
+    ]
+   },
+   "sec": {
+    "nom": "Sécurité IA",
+    "articles": 10,
+    "voulus": 10,
+    "liens_directs": 80,
+    "pannes": []
+   }
+  },
+  "quota_groq": 48,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille États-Unis : 50 articles, 12 sans lien direct · 1 source(s) en panne : PPC Land",
+    "Veille Outils & code : 50 articles, 9 sans lien direct · 1 source(s) en panne : Hacker News"
+   ]
+  }
+ }
+}

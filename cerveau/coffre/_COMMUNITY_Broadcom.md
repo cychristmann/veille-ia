@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[247 Wall St.]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
-- [[AT&T]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
-- [[Broadcom]] - concept - veilles/veille-ia-us-2026-11-11-t6.md
-- [[NPR]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
-- [[Semafor]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
-- [[Superpower Daily]] - concept - feuilletons/f-0077.md
-- [[TrustHouse.AI]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
-- [[Veille États-Unis 2026-11-11  Autres articles]] - document - veilles/veille-ia-us-2026-11-11-t6.md
-- [[Veille États-Unis 2026-12-12]] - document - veilles/veille-ia-us-2026-12-12-t5.md
-- [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - document - veilles/veille-ia-us-2026-12-12-t4.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Foro3D]] - document - feuilletons/f-0039.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,21 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Claude Duet]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_2]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA_1]]
 
 ## Top bridge nodes
-- [[Broadcom]] - degree 8, connects to 4 communities
-- [[Veille États-Unis 2026-12-12]] - degree 7, connects to 4 communities
-- [[Superpower Daily]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - degree 5, connects to 1 community
-- [[247 Wall St.]] - degree 3, connects to 1 community
+- [[Foro3D]] - degree 4, connects to 2 communities
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

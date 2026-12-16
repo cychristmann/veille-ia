@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0077.md"
+source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
 type: "concept"
 community: "Broadcom"
 tags:
@@ -11,7 +11,6 @@ tags:
 # Superpower Daily
 
 ## Connections
-- [[Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - `cites` [EXTRACTED]
 

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-21  Plateformes et intégrations IA]] - document - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Veille IA US 2026-12-03 T1]] - document - veilles/veille-ia-us-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Sun Junhan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
-- [[Yann LeCun]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Axelera AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Europa AIPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

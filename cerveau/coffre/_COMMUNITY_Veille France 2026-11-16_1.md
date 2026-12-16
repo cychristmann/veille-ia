@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Veille France 2026-11-16
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Jen Easterly]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
 
 ## Top bridge nodes
-- [[RISC-V]] - degree 3, connects to 1 community
+- [[Jen Easterly]] - degree 3, connects to 1 community

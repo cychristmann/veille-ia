@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-13-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-10"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-10
+  - community/JPMorgan
 ---
 
 # Miss France 2027
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shana Mendes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
 
 ## Top bridge nodes
 - [[Moomoo]] - degree 2, connects to 1 community

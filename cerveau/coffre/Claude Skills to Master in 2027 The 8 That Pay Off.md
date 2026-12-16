@@ -11,6 +11,6 @@ tags:
 # Claude Skills to Master in 2027: The 8 That Pay Off
 
 ## Connections
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Claude

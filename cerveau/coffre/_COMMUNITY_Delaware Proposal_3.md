@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-12-08  Investissements & Marché]] - document - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Agent Merge]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

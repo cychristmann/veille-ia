@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[AI Medical Advice]] - `references` [EXTRACTED]
 - [[ChatGPT]] - `conceptually_related_to` [INFERRED]
-- [[Claude]] - `conceptually_related_to` [INFERRED]
+- [[Claude_1]] - `conceptually_related_to` [INFERRED]
 - [[Gemini]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27  Santé et régulation]] - `references` [EXTRACTED]

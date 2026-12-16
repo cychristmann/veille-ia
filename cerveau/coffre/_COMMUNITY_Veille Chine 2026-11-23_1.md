@@ -18,7 +18,7 @@ members: 13
 - [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
 - [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 - [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t4.md
 - [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
 - [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 
@@ -30,8 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
 - 1 edge to [[_COMMUNITY_Tencent]]
 - 1 edge to [[_COMMUNITY_Copilot]]
 

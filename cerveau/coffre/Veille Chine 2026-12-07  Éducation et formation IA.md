@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t2.md"
 type: "document"
-community: "Muse"
+community: "Han Won-seok"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Han_Won-seok
 ---
 
 # Veille Chine 2026-12-07 : Éducation et formation IA
@@ -19,4 +19,4 @@ tags:
 - [[智数学院顺利举办研究生教学改革交流会]] - `references` [EXTRACTED]
 - [[第17期贸大卓越博士研究生学术论坛——人工智能与数据科学学院第四届博士生论坛举办]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Muse
+#graphify/document #graphify/EXTRACTED #community/Han_Won-seok

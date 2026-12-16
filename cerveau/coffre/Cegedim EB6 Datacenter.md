@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
 type: "concept"
-community: "protocole de connexion machine"
+community: "Veille Outils & code 2026-11-17 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/protocole_de_connexion_machine
+  - community/Veille_Outils__code_2026-11-17_T3
 ---
 
 # Cegedim EB6 Datacenter
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-24  Applications et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/protocole_de_connexion_machine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3

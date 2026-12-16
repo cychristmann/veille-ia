@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Gouvernement chinois"
+community: "MIT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gouvernement_chinois
+  - community/MIT
 ---
 
 # Isaac Lab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microduck Obstacle Avoidance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois
+#graphify/concept #graphify/EXTRACTED #community/MIT

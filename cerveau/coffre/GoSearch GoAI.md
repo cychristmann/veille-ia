@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "LocalAI"
+community: "altspark Inc."
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/altspark_Inc
 ---
 
 # GoSearch GoAI
 
-#graphify/concept #graphify/EXTRACTED #community/LocalAI
+#graphify/concept #graphify/EXTRACTED #community/altspark_Inc

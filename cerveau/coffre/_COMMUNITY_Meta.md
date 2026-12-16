@@ -19,7 +19,7 @@ members: 24
 - [[Intelleqt]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
 - [[Leboncoin]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 - [[Meta]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Muse]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Muse]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
 - [[Muse AI Agent]] - concept - veilles/veille-ia-us-2026-11-09-t3.md
 - [[Muse AI assistant]] - concept - veilles/veille-ia-us-2026-11-08-t4.md
 - [[Muse Agent]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
@@ -41,36 +41,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Comité d'experts français_1]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-03]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Alibaba]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
-- 2 edges to [[_COMMUNITY_Apple_2]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-20]]
+- 2 edges to [[_COMMUNITY_AI Infrastructure]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_David Tepper]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Han Won-seok]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
 - 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Signal]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Apple AI Agent]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-14_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_Apple]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
-- 1 edge to [[_COMMUNITY_Claude Duet]]
-- 1 edge to [[_COMMUNITY_IA dans la production culturelle_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Salesforce]]
 
 ## Top bridge nodes
-- [[Meta]] - degree 42, connects to 19 communities
+- [[Meta]] - degree 42, connects to 20 communities
 - [[Muse]] - degree 14, connects to 7 communities
 - [[Leboncoin]] - degree 3, connects to 1 community
 - [[dots]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Tencent"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Tencent
+  - community/AWS
 ---
 
 # Counterpoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MN Holdings]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Tencent
+#graphify/concept #graphify/INFERRED #community/AWS

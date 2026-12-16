@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "UNISOC"
+community: "Ripik.ai"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UNISOC
+  - community/Ripikai
 ---
 
 # Nanjing University of Aeronautics and Astronautics
 
-#graphify/code #graphify/EXTRACTED #community/UNISOC
+#graphify/code #graphify/EXTRACTED #community/Ripikai

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t5.md"
 type: "document"
-community: "US Congress"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Intel
 ---
 
 # Veille Chine 2026-12-06 : Applications sectorielles IA
@@ -14,4 +14,4 @@ tags:
 - [[Applications sectorielles de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Événements et compétitions IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/Intel

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Veille IA US 2026-12-03 T2"
+community: "CNRS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T2
+  - community/CNRS
 ---
 
 # CNRS
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2
+#graphify/concept #graphify/EXTRACTED #community/CNRS

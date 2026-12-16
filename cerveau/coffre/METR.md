@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-19-2.md"
+source_file: "veilles/veille-ia-cn-2026-12-16-t6.md"
 type: "concept"
 community: "METR"
 tags:
@@ -11,6 +11,7 @@ tags:
 # METR
 
 ## Connections
+- [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]

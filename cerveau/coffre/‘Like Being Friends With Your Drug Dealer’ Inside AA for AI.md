@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-06 : Impact sociétal et emploi"
+community: "Veille États-Unis 2026-11-30 : Éthique, société et régulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+  - community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation
 ---
 
 # ‘Like Being Friends With Your Drug Dealer’: Inside AA for AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation

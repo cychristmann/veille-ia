@@ -1,23 +1,29 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # GPT-6 Astra
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Arduino]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Arista Networks]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Brian Armstrong]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Databricks]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Daybreak]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Perplexity]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - document - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - document - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - document - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Business Hub]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
+- [[Claude Dispatch]] - concept - veilles/veille-ia-fr-2026-12-01-t3.md
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - document - feuilletons/f-0053.md
+- [[GPT-6 Astra]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[LLM Evaluation]] - concept - veilles/veille-ia-dev-2026-11-22-t4.md
+- [[MCP (Model Context Protocol) Servers]] - concept - veilles/veille-ia-dev-2026-12-06-t4.md
+- [[Martin Cid Magazine]] - document - feuilletons/f-0053.md
+- [[Shield]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
+- [[Surge]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Ubuntu]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Veille France 2026-11-19]] - document - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Veille Outils & code 2026-11-12  Coût, tokenomics et optimisation]] - document - veilles/veille-ia-dev-2026-11-12-t3.md
+- [[Veille Outils & code 2026-11-22 (t4)]] - document - veilles/veille-ia-dev-2026-11-22-t4.md
+- [[Veille Outils & code 2026-11-27 (T4)]] - document - veilles/veille-ia-dev-2026-11-27-t4.md
+- [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - document - veilles/veille-ia-dev-2026-12-06-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,21 +33,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Claude Duet]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+- 1 edge to [[_COMMUNITY_Greenlight]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_Fable 5.2_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_2]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
+- 1 edge to [[_COMMUNITY_YouTube_2]]
 
 ## Top bridge nodes
-- [[Perplexity]] - degree 7, connects to 5 communities
-- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - degree 4, connects to 1 community
-- [[Coinbase]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - degree 2, connects to 1 community
+- [[GPT-6 Astra]] - degree 18, connects to 11 communities
+- [[Veille France 2026-11-19]] - degree 6, connects to 3 communities
+- [[Veille Outils & code 2026-11-27 (T4)]] - degree 4, connects to 3 communities
+- [[Feuilleton Anthropic supprime Claude Dispatch]] - degree 4, connects to 2 communities
+- [[Martin Cid Magazine]] - degree 4, connects to 2 communities

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille France 2026-11-12 : Marchés financiers et investissements IA
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Barclays Research]] - concept - dossiers/2026-11-13-2.md
-- [[Chinese Robotics Industry]] - concept - dossiers/2026-11-13-2.md
-- [[Hyperscalers]] - concept - veilles/veille-ia-us-2026-12-08-t2.md
-- [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - document - veilles/veille-ia-us-2026-12-08-t2.md
+- [[Federal Cybersecurity Review]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Trump]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Veille Sécurité IA 2026-12-14]] - document - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
+- [[Xi Jinping]] - concept - feuilletons/f-0077.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,16 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Marché, productivité et perspectives économiques]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
-- [[Morgan Stanley]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - degree 3, connects to 1 community
-- [[Naver]] - degree 2, connects to 1 community
+- [[Xi Jinping]] - degree 3, connects to 1 community

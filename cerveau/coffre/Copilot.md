@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Azure DevOps]] - `references` [EXTRACTED]
+- [[Copilot Fusion]] - `references` [EXTRACTED]
 - [[Copilot usage metrics API]] - `references` [INFERRED]
 - [[Cypress]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `conceptually_related_to` [EXTRACTED]
@@ -21,11 +22,13 @@ tags:
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
 - [[GitHub Enterprise Server]] - `conceptually_related_to` [EXTRACTED]
+- [[Kimi K3.1 Pro]] - `references` [EXTRACTED]
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Microsoft Foundry plugin]] - `conceptually_related_to` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Model Context Protocol (MCP) Server]] - `references` [EXTRACTED]
+- [[Noodles]] - `references` [EXTRACTED]
 - [[Raspberry Pi 5]] - `references` [INFERRED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[Trello]] - `references` [EXTRACTED]
@@ -51,6 +54,7 @@ tags:
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - `references` [EXTRACTED]
+- [[Xcode 27.3]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

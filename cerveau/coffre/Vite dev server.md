@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-15-t3.md"
-type: "concept"
-community: "Apple"
+source_file: "veilles/veille-ia-sec-2026-12-16-t2.md"
+type: "code"
+community: "Veille France 2026-11-11"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_France_2026-11-11
 ---
 
 # Vite dev server
 
 ## Connections
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-16  Compromission de chaînes d'approvisionnement via IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-11

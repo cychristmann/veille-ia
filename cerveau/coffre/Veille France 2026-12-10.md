@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "document"
-community: "Emmanuel Macron"
+community: "LeftToSolve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Emmanuel_Macron
+  - community/LeftToSolve
 ---
 
 # Veille France 2026-12-10
@@ -21,4 +21,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Virage AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Emmanuel_Macron
+#graphify/document #graphify/EXTRACTED #community/LeftToSolve

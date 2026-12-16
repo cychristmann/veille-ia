@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Beijing University of Posts and Telecommunications"
+community: "UT Health San Antonio"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_University_of_Posts_and_Telecommunications
+  - community/UT_Health_San_Antonio
 ---
 
 # Dr. K. Ian White
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[UT Health San Antonio]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications
+#graphify/concept #graphify/EXTRACTED #community/UT_Health_San_Antonio

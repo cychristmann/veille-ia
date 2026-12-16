@@ -26,17 +26,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_AI Act]]
 - 2 edges to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_2]]
-- 1 edge to [[_COMMUNITY_LeftToSolve]]
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_modèle artex]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-30]] - degree 12, connects to 6 communities
+- [[Veille France 2026-11-30]] - degree 12, connects to 5 communities
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
 - [[IA agentique]] - degree 2, connects to 1 community
 - [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

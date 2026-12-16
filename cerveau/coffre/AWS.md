@@ -14,7 +14,7 @@ tags:
 - [[Amazon]] - `references` [EXTRACTED]
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[Google]] - `conceptually_related_to` [INFERRED]
 - [[H Company]] - `references` [EXTRACTED]
 - [[Hewlett-Packard Enterprise]] - `references` [EXTRACTED]

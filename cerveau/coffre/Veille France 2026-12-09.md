@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
+- [[Claude_1]] - `references` [EXTRACTED]
 - [[CoreWeave]] - `references` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]

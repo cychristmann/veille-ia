@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Ringleader"
+community: "HexStrike"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ringleader
+  - community/HexStrike
 ---
 
 # HexStrike
 
-#graphify/concept #graphify/EXTRACTED #community/Ringleader
+#graphify/concept #graphify/EXTRACTED #community/HexStrike

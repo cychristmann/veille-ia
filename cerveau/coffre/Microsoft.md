@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "ChatGPT"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Microsoft
 ---
 
 # Microsoft
@@ -34,7 +34,7 @@ tags:
 - [[Dynamics 365]] - `references` [EXTRACTED]
 - [[Enterprise AI Agent Platform]] - `references` [EXTRACTED]
 - [[Feuilleton  Microsoft transforme Copilot en système d’exploitation du travail]] - `references` [EXTRACTED]
-- [[Feuilleton Débat intensifié sur le contrôle et les risques de l'IA]] - `references` [EXTRACTED]
+- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Microsoft impulsa standards ouverts]] - `conceptually_related_to` [EXTRACTED]
 - [[Foundry IQ]] - `references` [EXTRACTED]
 - [[Go.AI]] - `conceptually_related_to` [EXTRACTED]
@@ -87,9 +87,10 @@ tags:
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-16  Autres articles]] - `references` [EXTRACTED]
 - [[Windows 11]] - `implements` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

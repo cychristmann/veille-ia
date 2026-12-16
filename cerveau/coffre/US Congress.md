@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "code"
-community: "US Congress"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Veille_France_2026-11-10
 ---
 
 # US Congress
@@ -16,7 +16,9 @@ tags:
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[NVIDIA]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[Terence Tao]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-10  Chips & Infrastructure]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/US_Congress
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-10

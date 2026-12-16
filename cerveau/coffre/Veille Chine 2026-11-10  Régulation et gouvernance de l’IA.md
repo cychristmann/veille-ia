@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t3.md"
 type: "document"
-community: "Agentic Commerce Measurement"
+community: "Dictator (Telegram Assistant)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agentic_Commerce_Measurement
+  - community/Dictator_Telegram_Assistant
 ---
 
 # Veille Chine 2026-11-10 : Régulation et gouvernance de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[复旦发展研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agentic_Commerce_Measurement
+#graphify/document #graphify/EXTRACTED #community/Dictator_Telegram_Assistant

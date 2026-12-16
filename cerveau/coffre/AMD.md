@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "concept"
-community: "IA dans la production culturelle"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_dans_la_production_culturelle
+  - community/AMD
 ---
 
 # AMD
@@ -24,4 +24,4 @@ tags:
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12 T2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle
+#graphify/concept #graphify/EXTRACTED #community/AMD

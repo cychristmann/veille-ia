@@ -104,7 +104,6 @@ tags:
 - [[Rivian]] - `references` [EXTRACTED]
 - [[Rubin]] - `references` [EXTRACTED]
 - [[SMIC]] - `conceptually_related_to` [INFERRED]
-- [[SpaceX]] - `conceptually_related_to` [INFERRED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[SpaceX]] - `shares_data_with` [INFERRED]
@@ -167,6 +166,7 @@ tags:
 - [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15  Financement, investissements et marché]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T5)]] - `references` [EXTRACTED]
@@ -205,5 +205,6 @@ tags:
 - [[presse-citron.net]] - `cites` [EXTRACTED]
 - [[tradingsat.com]] - `cites` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
+- [[解放军 (PLA)]] - `shares_data_with` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/NVIDIA

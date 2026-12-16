@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t6.md"
 type: "concept"
-community: "Emmanuel Macron"
+community: "LeftToSolve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Emmanuel_Macron
+  - community/LeftToSolve
 ---
 
 # France Tourisme Tech
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Virage AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Emmanuel_Macron
+#graphify/concept #graphify/EXTRACTED #community/LeftToSolve

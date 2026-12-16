@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # 248 Ventures
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AirPlus]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
 
 ## Live Query (requires Dataview plugin)
 
