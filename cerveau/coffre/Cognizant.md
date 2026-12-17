@@ -11,7 +11,7 @@ tags:
 # Cognizant
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Travelport]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]
 

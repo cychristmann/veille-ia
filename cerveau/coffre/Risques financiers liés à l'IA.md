@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09"
+community: "Huawei"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Huawei
 ---
 
 # Risques financiers liés à l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Feng Runhuan]] - `references` [EXTRACTED]
 - [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/Huawei

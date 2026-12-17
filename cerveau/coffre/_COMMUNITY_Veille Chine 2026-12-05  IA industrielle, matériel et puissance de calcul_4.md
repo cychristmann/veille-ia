@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-11-25]] - document - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[BigGo Finance]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

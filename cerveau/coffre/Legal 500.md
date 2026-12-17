@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-23 : Finance, marchés et investissements IA"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+  - community/Veille_France_2026-11-10
 ---
 
 # Legal 500
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10

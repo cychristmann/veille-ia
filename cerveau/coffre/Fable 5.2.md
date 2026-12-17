@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0085.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Datasette"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Datasette
 ---
 
 # Fable 5.2
@@ -24,4 +24,4 @@ tags:
 - [[Télescope TESS]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Datasette

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/AI_Governance
 ---
 
 # Veille États-Unis 2026-12-08 : Sécurité, éthique et risques
@@ -16,4 +16,4 @@ tags:
 - [[AI Security]] - `conceptually_related_to` [EXTRACTED]
 - [[Brickken]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

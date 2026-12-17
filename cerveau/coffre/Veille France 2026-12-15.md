@@ -14,7 +14,7 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Brave]] - `references` [EXTRACTED]
 - [[ChatGPT]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[David Baker]] - `references` [EXTRACTED]
 - [[Deutsche Telekom]] - `references` [EXTRACTED]
 - [[Federal Reserve Bank of New York]] - `references` [EXTRACTED]

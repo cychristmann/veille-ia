@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t2.md"
 type: "concept"
-community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
+community: "Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+  - community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome
 ---
 
 # Autorité de conduite financière (UK)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome

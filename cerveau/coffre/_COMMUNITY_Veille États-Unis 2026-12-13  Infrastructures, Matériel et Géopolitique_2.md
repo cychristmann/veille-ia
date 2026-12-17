@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[AST SpaceMobile]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Amnon Shashua]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Corma]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Gina Raimondo]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Rocket Lab]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
+- [[SoundHound AI]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - document - veilles/veille-ia-us-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-03]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
-- 1 edge to [[_COMMUNITY_Débats à Saint-Tropez]]
-- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
+- 2 edges to [[_COMMUNITY_Amazon]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-15]] - degree 18, connects to 7 communities
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - degree 11, connects to 4 communities
+- [[Decart]] - degree 7, connects to 3 communities
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 2 communities

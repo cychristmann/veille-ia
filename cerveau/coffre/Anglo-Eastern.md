@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "2026 APAC Tech and Engineering Intelligence Conference"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
 ---
 
 # Anglo-Eastern
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cybersecurity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/2026_APAC_Tech_and_Engineering_Intelligence_Conference

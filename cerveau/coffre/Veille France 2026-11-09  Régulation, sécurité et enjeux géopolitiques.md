@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t3.md"
 type: "document"
-community: "Suez"
+community: "Zendesk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Suez
+  - community/Zendesk
 ---
 
 # Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques
 
-#graphify/document #graphify/EXTRACTED #community/Suez
+#graphify/document #graphify/EXTRACTED #community/Zendesk

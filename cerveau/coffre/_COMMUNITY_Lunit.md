@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Lunit]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[M42]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Airia]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Governance Action Center]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

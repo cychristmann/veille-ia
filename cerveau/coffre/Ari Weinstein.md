@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-16-2.md"
 type: "concept"
-community: "Apple AI Agent"
+community: "METR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple_AI_Agent
+  - community/METR
 ---
 
 # Ari Weinstein
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Frontier Interfaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple_AI_Agent
+#graphify/concept #graphify/EXTRACTED #community/METR

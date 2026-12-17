@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
 type: "concept"
-community: "Mistral"
+community: "Veille France 2026-11-19 : Marché, productivité et perspectives économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
 ---
 
 # Mistral
@@ -24,4 +24,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques

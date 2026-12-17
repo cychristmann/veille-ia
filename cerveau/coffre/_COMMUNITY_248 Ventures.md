@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # 248 Ventures
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
-- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[248 Ventures]] - concept - dossiers/2026-11-16-2.md
 
 ## Live Query (requires Dataview plugin)
 

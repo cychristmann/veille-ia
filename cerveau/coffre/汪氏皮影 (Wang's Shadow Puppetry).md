@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "ChatGPT"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # 汪氏皮影 (Wang's Shadow Puppetry)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Apple at Work Event]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/AI_Governance
 ---
 
 # Veille États-Unis 2026-11-23 : Régulation et gouvernance de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Governance]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

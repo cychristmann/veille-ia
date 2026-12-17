@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[博迈科]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
+- [[DERM]] - code - veilles/veille-ia-us-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

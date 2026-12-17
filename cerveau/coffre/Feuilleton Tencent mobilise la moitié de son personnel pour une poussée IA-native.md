@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0014.md"
 type: "document"
-community: "UK ICO"
+community: "Notebookcheck.fr"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Notebookcheckfr
 ---
 
 # Feuilleton: Tencent mobilise la moitié de son personnel pour une poussée IA-native
 
-#graphify/document #graphify/EXTRACTED #community/UK_ICO
+#graphify/document #graphify/EXTRACTED #community/Notebookcheckfr

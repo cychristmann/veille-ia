@@ -11,7 +11,7 @@ tags:
 # Derik Kauffman
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[David Baker]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-15

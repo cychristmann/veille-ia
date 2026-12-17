@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "concept"
-community: "Agentic Commerce Measurement"
+community: "Projet de loi KYC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agentic_Commerce_Measurement
+  - community/Projet_de_loi_KYC
 ---
 
 # Projet de loi KYC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Congrès américain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement
+#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_KYC

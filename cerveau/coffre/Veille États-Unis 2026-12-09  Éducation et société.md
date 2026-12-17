@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t5.md"
 type: "document"
-community: "Qwen"
+community: "Veille États-Unis 2026-12-13 : Impact sur l'Emploi et l'Économie"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_États-Unis_2026-12-13__Impact_sur_lEmploi_et_lÉconomie
 ---
 
 # Veille États-Unis 2026-12-09 : Éducation et société
@@ -18,4 +18,4 @@ tags:
 - [[AI is changing what it means to be educated. Schools need to catch up]] - `references` [EXTRACTED]
 - [[Impact of AI on Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Impact_sur_lEmploi_et_lÉconomie

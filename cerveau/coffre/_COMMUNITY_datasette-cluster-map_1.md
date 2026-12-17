@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[datasette-cluster-map]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[datasette-leaflet]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[Context Studio]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Starburst]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t5.md"
 type: "document"
-community: "Apple"
+community: "Veille France 2026-11-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_France_2026-11-26__Autres_articles
 ---
 
 # Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[Sharif University of Technology]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
+community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
 ---
 
 # Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Talkie]] - `references` [EXTRACTED]
 - [[Turing Embodied AI Architecture (Xiaopeng)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale

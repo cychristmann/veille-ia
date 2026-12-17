@@ -1,31 +1,22 @@
 ---
 type: community
-members: 18
+members: 9
 ---
 
 # Intel
 
-**Members:** 18 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
-- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
+- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
+- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
+- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Intel]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
+- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
+- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
-- [[Géopolitique de l'IA]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community
+- [[Intel]] - degree 8, connects to 2 communities
+- [[Feuilleton 0038]] - degree 3, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t4.md"
 type: "concept"
-community: "Agence du médicament"
+community: "Arcade"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Arcade
 ---
 
 # Sciences et Avenir
 
-#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/concept #graphify/EXTRACTED #community/Arcade

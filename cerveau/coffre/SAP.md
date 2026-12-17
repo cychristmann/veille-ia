@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0050.md"
+source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "SAP"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/AMD
 ---
 
 # SAP
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - `cites` [EXTRACTED]
 - [[ZDNet]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/AMD

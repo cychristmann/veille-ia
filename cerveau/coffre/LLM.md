@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-11-t7.md"
-type: "code"
-community: "Veille Outils & code 2026-11-22"
+source_file: "veilles/veille-ia-dev-2026-12-07-t3.md"
+type: "concept"
+community: "Claude Duet"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Claude_Duet
 ---
 
 # LLM
@@ -15,4 +15,4 @@ tags:
 - [[Ollama]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Claude_Duet

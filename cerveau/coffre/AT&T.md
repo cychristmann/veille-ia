@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t5.md"
 type: "concept"
-community: "Broadcom"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/Apple
 ---
 
 # AT&T
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Broadcom
+#graphify/concept #graphify/EXTRACTED #community/Apple

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Jensen Huang et Nvidia]] - document - feuilletons/f-0001.md
+- [[techniques-ingenieur.fr]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

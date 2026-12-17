@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "document"
-community: "Kevin Feige"
+community: "Cailianshe"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Kevin_Feige
+  - community/Cailianshe
 ---
 
 # Feuilleton : DeepMind présente Gemini Robotics 2.5
 
-#graphify/document #graphify/EXTRACTED #community/Kevin_Feige
+#graphify/document #graphify/EXTRACTED #community/Cailianshe

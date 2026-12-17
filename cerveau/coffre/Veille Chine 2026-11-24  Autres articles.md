@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
 ---
 
 # Veille Chine 2026-11-24 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA

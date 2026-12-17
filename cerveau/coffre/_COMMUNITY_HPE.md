@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Snowflake lance Cortex IA générative]] - document - feuilletons/f-0013.md
+- [[Veille Outils & code 2026-12-17  Intégration d'IA]] - document - veilles/veille-ia-dev-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

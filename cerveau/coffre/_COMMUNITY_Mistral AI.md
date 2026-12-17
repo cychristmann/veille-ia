@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Mistral AI
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
-- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
-- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
-- [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
+- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
+- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[French State]] - concept - feuilletons/f-0089.md
+- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Mistral AI]] - concept - feuilletons/f-0062.md
+- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
+- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
+- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
+- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,25 +28,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-26]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Intel_1]]
+- 2 edges to [[_COMMUNITY_Siemens]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_protocole de connexion machine_1]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15]]
+- 1 edge to [[_COMMUNITY_AI Infrastructure]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Perception publique et sociétale]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
 
 ## Top bridge nodes
-- [[CoreWeave]] - degree 12, connects to 6 communities
-- [[Veille France 2026-11-11]] - degree 7, connects to 5 communities
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
-- [[Veille Chine 2026-11-11  Marchés et investissements]] - degree 6, connects to 1 community
-- [[Naver]] - degree 2, connects to 1 community
+- [[Mistral AI]] - degree 19, connects to 11 communities
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community

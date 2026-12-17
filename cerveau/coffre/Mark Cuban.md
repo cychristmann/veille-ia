@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t2.md"
 type: "concept"
-community: "Emmanuel Macron"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Emmanuel_Macron
+  - community/Sam_Altman
 ---
 
 # Mark Cuban
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Emmanuel_Macron
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

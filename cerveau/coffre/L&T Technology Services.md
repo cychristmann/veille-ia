@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Solana"
+community: "Arm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Solana
+  - community/Arm
 ---
 
 # L&T Technology Services
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SDVault.ai]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Solana
+#graphify/concept #graphify/EXTRACTED #community/Arm

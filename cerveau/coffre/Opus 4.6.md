@@ -11,6 +11,6 @@ tags:
 # Opus 4.6
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Claude

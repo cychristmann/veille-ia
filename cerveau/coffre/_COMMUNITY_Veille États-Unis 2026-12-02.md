@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-12-02
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Beijing University of Posts and Telecommunications]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[AI-Driven Hiring Freeze]] - concept - veilles/veille-ia-us-2026-12-16-t5.md
+- [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 

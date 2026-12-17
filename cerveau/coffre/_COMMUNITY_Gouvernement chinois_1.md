@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Sécurité et risques de l'IA]] - concept - veilles/veille-ia-fr-2026-11-14-t4.md
-- [[Veille France 2026-11-14  Sécurité, risques et fraudes]] - document - veilles/veille-ia-fr-2026-11-14-t4.md
+- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

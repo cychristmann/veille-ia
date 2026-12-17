@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-19-t2.md"
+source_file: "veilles/veille-ia-cn-2026-11-20-t1.md"
 type: "concept"
-community: "Alibaba"
+community: "Tencent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Tencent
 ---
 
 # Alibaba
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
+- [[HappyWan]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OPPO]] - `conceptually_related_to` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
@@ -30,4 +31,4 @@ tags:
 - [[Veille Chine 2026-12-09  Infrastructure et industrie]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Tencent

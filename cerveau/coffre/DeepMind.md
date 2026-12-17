@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0010.md"
+source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
-community: "Alice Huang"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alice_Huang
+  - community/DeepMind
 ---
 
 # DeepMind
@@ -26,10 +26,11 @@ tags:
 - [[Shane Legg]] - `references` [EXTRACTED]
 - [[Signal]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-25 (T3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alice_Huang
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

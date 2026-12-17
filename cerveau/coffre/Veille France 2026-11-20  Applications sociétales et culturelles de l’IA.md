@@ -11,7 +11,7 @@ tags:
 # Veille France 2026-11-20 : Applications sociétales et culturelles de l’IA
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[TikTok]] - `references` [EXTRACTED]
 - [[UTBM]] - `references` [EXTRACTED]
 - [[École supérieure d’art de Lorraine (Metz)]] - `references` [EXTRACTED]

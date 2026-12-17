@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-24-3.md"
+source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -20,12 +20,13 @@ tags:
 - [[Amazon Employees for Climate Justice]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Comité d'experts français]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 - [[Enterprise Data Controls]] - `references` [EXTRACTED]
 - [[Enterprise Frontier Safeguards]] - `references` [EXTRACTED]
 - [[Ergo]] - `references` [EXTRACTED]
+- [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon lance ses propres puces IA pour concurrencer Nvidia]] - `references` [EXTRACTED]
 - [[Feuilleton Amazon lève 13 milliards de dollars]] - `references` [EXTRACTED]
 - [[Globalstar]] - `references` [EXTRACTED]
@@ -46,6 +47,7 @@ tags:
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - `references` [EXTRACTED]

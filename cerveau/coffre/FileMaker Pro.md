@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "FileMaker Pro"
+community: "Glifa"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FileMaker_Pro
+  - community/Glifa
 ---
 
 # FileMaker Pro
 
-#graphify/concept #graphify/EXTRACTED #community/FileMaker_Pro
+#graphify/concept #graphify/EXTRACTED #community/Glifa

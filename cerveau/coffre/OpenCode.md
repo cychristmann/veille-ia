@@ -11,7 +11,7 @@ tags:
 # OpenCode
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[ClickFix Campaign]] - `references` [EXTRACTED]
 - [[GitHub Copilot CLI]] - `conceptually_related_to` [INFERRED]
 - [[Qwen]] - `references` [EXTRACTED]

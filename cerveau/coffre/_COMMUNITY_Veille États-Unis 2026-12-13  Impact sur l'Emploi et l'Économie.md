@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille États-Unis 2026-12-13 : Impact sur l'Emploi et l'Économie
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alphabet]] - concept - veilles/veille-ia-us-2026-12-13-t2.md
-- [[Digital Markets Act]] - concept - dossiers/2026-12-06-2.md
-- [[EU Competition Authorities]] - concept - dossiers/2026-12-06-2.md
-- [[Indiana Department of Workforce Development]] - concept - veilles/veille-ia-us-2026-12-13-t2.md
-- [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - document - veilles/veille-ia-us-2026-12-13-t2.md
+- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,14 +22,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-13__Impact_sur_lEmploi_et_lÉconomie
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Discovery Loop]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_David Tepper]]
-- 1 edge to [[_COMMUNITY_Meta]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - degree 5, connects to 3 communities
-- [[Alphabet]] - degree 4, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "AI Act"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Apple
 ---
 
 # L'AI Act durcit les règles pour ChatGPT, Gemini et Claude
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Apple

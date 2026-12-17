@@ -1,6 +1,210 @@
 {
-  "maj": "2026-12-16",
+  "maj": "2026-12-17",
   "feuilletons": [
+    {
+      "id": "f-0094",
+      "titre": "Replit acquiert l'outil open-source AI Cline",
+      "resume": "La licorne Replit réalise la plus grande acquisition de son histoire en rachetant l'outil de codage open-source AI Cline. Cette opération stratégique vise à renforcer ses capacités dans les agents de développement et d'assistance au code.",
+      "statut": "actif",
+      "debut": "2026-12-17",
+      "derniere_activite": "2026-12-17",
+      "regions": [
+        "cn",
+        "dev"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-17",
+          "texte": "La licorne Replit acquiert l'agent de codage open-source Cline pour environ 110 millions de dollars.",
+          "articles": [
+            {
+              "titre": "Environ 110 M$ pour une équipe de 17 personnes : Replit, licorne, réalise la plus grande acquisition jamais faite, acquiert l’outil open‑source AI Cline",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/043/340.htm",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "Replit acquiert l’agent de codage open source Cline, sa plus grande acquisition",
+              "source": "MLQ.ai",
+              "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3Q2TFZlckN0ZnM4MTE4VTRfc3liQm9lcWRhbUhHNm15RHc0OHUxaUZHOFlHb3UyakhJZlNQU0pQcXlzbXktQ25wMVFZejhyU2NHLWUzY0xWcmhDa3hVOERtVktlaElZY3ctUFFZQWNMaXV1UmxnU2l4MzF6cFlRMG9ObTY5UjI0N01DTjFJTWg?oc=5",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0093",
+      "titre": "Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche",
+      "resume": "Amazon et Microsoft intègrent officiellement l'accord sur la sécurité de l'IA initié par la Maison Blanche. Ce pacte engage les géants technologiques à respecter des audits indépendants et des standards de sécurité renforcés.",
+      "statut": "actif",
+      "debut": "2026-12-17",
+      "derniere_activite": "2026-12-17",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-17",
+          "texte": "Trump annonce que Microsoft et Amazon rejoignent l'accord IA de la Maison Blanche.",
+          "articles": [
+            {
+              "titre": "Trump annonce que Microsoft et Amazon rejoignent l’accord IA de la Maison Blanche",
+              "source": "Investing.com France",
+              "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbkM3OWZlazBpWVhSRmlmV0VoamFzbmRoU0dRQkFPejk4R1dxdV9WLWdnWDdyZzYxeDB4MEVKMnNTS2tfVy14RzRMZW9Da0Z5V1RLRnlaYlJ4ZnU0bEdmSWpuSkoxQ25PdEtjUGlZYzZOWS0xZ3k2UjNpYkRzX1FESkFSZFNOOHgyLWtxWVBrYnpwR1BUQW1TWEF0c2V3aHhhV25WbkxfUWpfVm9va2pKY090TE1JYTNaZHVqYkJEWU8xcTc1QWZoTTFLbmZJUXBIWWc?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Amazon et Microsoft rejoignent le pacte de sécurité IA appelant à des audits indépendants",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/amazon-and-microsoft-join-ai-safety-pact-calling-for-independent-audits",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0092",
+      "titre": "Poursuites judiciaires d'États américains contre les géants de l'IA",
+      "resume": "Plusieurs États américains intentent des poursuites contre OpenAI, Anthropic et Google, accusant ces entreprises d'avoir déployé des technologies d'IA dangereuses et trop rapides. Les procureurs cherchent à freiner la prolifération de ces systèmes.",
+      "statut": "actif",
+      "debut": "2026-12-17",
+      "derniere_activite": "2026-12-17",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-17",
+          "texte": "Plusieurs États poursuivent OpenAI, Anthropic et Google en justice pour stopper le déploiement d'une IA jugée ultra-dangereuse.",
+          "articles": [
+            {
+              "titre": "Les États poursuivent OpenAI et d’autres firmes d'IA, les accusant d’avoir lancé une technologie dangereuse",
+              "source": "The Washington Post",
+              "lien": "https://www.msn.com/en-us/news/other/states-sue-openai-other-ai-firms-alleging-they-launched-dangerous-technology/ar-AA2jG6g7",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Les États américains poursuivent OpenAI, Anthropic et Google pour stopper l’IA « ultra‑dangereuse »",
+              "source": "BBC",
+              "lien": "https://www.msn.com/en-us/news/other/us-states-sue-openai-anthropic-and-google-to-stop-ultrahazardous-ai/ar-AA2jGO0p",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Les États poursuivent les entreprises d'IA pour leur vitesse excessive",
+              "source": "Morning Brew",
+              "lien": "https://www.morningbrew.com/stories/states-sue-ai-companies-for-going-2-fast-2-furious",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0091",
+      "titre": "Google règle les poursuites et autorise les écoles à limiter l'IA",
+      "resume": "Google accepte de verser un milliard de dollars pour régler un différend et solder les poursuites concernant l'IA destinée aux jeunes. L'accord permet notamment aux écoles américaines de désactiver et d'écarter l'IA de ses moteurs de recherche.",
+      "statut": "actif",
+      "debut": "2026-12-17",
+      "derniere_activite": "2026-12-17",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-17",
+          "texte": "Google verse un milliard de dollars pour régler les poursuites et permettre aux écoles de limiter l'accès à l'IA.",
+          "articles": [
+            {
+              "titre": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
+              "source": "France 24",
+              "lien": "https://www.msn.com/fr-fr/actualite/culture/google-paie-un-milliard-de-dollars-pour-solder-les-poursuites-sur-lia-destin%C3%A9e-aux-jeunes/ar-AA2jINGX",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google permettra aux écoles d'écarter l'IA de sa recherche",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/google-permettra-aux-ecoles-d-ecarter-l-ia-de-sa-recherche",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google accepte de payer 1 milliard de dollars et de laisser les écoles américaines limiter l'IA dans les recherches",
+              "source": "The Japan Times",
+              "lien": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Google règle le différend avec la FTC pour 1 milliard de dollars, permettant aux étudiants de désactiver le mode IA dans les écoles",
+              "source": "SiliconANGLE",
+              "lien": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0090",
+      "titre": "SpaceX développe sa propre puce d'IA avec Broadcom",
+      "resume": "SpaceX s'associe à Broadcom pour concevoir en interne sa propre puce d'intelligence artificielle, selon des sources industrielles. Ce projet marque une volonté stratégique de diversification matérielle pour l'entreprise.",
+      "statut": "actif",
+      "debut": "2026-12-17",
+      "derniere_activite": "2026-12-17",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-17",
+          "texte": "Plusieurs sources révèlent que SpaceX développe en interne une puce d'IA en collaboration avec Broadcom.",
+          "articles": [
+            {
+              "titre": "SpaceX développe une puce d’intelligence artificielle en interne avec Broadcom, selon des sources",
+              "source": "Zonebourse Suisse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/spacex-developpe-une-puce-da-intelligence-artificielle-en-interne-avec-broadcom-selon-des-sources-ce7850dcdd81f025",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Selon certaines sources, SpaceX développe sa propre puce d’IA avec Broadcom",
+              "source": "Boursorama",
+              "lien": "https://www.boursorama.com/bourse/actualites/selon-certaines-sources-spacex-developpe-sa-propre-puce-d-ia-en-collaboration-avec-broadcom-bbb0f64c6db7ac8af2381b75f5f82270",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "SpaceX ferait appel à Broadcom pour concevoir sa propre puce d’IA",
+              "source": "Unite.AI",
+              "lien": "https://www.unite.ai/fr/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "EXCLUSIF : SpaceX développe en interne une puce IA avec Broadcom, selon des sources",
+              "source": "Reuters",
+              "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0088",
       "titre": "Lancement de Skydive par OpenAI",
@@ -3064,7 +3268,7 @@
       "id": "f-0064",
       "titre": "Proposition de loi américaine sur les refus d'assurance par IA",
       "resume": "Des députés américains introduisent un texte législatif pour imposer un examen humain obligatoire face aux refus d'assurance santé automatisés par l'intelligence artificielle.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-02",
       "derniere_activite": "2026-12-02",
       "regions": [

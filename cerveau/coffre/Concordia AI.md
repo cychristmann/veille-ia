@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-26"
+community: "Storm-3358"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Storm-3358
 ---
 
 # Concordia AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepSeek V4 Pro]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Storm-3358

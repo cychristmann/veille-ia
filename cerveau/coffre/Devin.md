@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
 type: "code"
-community: "Veille Outils & code 2026-11-21"
+community: "T-Head"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/T-Head
 ---
 
 # Devin
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/code #graphify/EXTRACTED #community/T-Head

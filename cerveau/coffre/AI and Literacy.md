@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t5.md"
 type: "concept"
-community: "Qwen"
+community: "Veille États-Unis 2026-12-13 : Impact sur l'Emploi et l'Économie"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_États-Unis_2026-12-13__Impact_sur_lEmploi_et_lÉconomie
 ---
 
 # AI and Literacy
@@ -14,4 +14,4 @@ tags:
 - [[3 ways to use AI tools to improve literacy skills]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-09  Éducation et société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Impact_sur_lEmploi_et_lÉconomie

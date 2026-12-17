@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Meshy]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
+- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
 
 ## Live Query (requires Dataview plugin)
 

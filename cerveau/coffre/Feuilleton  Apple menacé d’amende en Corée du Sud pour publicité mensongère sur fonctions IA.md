@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0035.md"
 type: "document"
-community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
+community: "Feuilleton : Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+  - community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA
 ---
 
 # Feuilleton : Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA
@@ -19,4 +19,4 @@ tags:
 - [[Nacionale]] - `cites` [EXTRACTED]
 - [[新浪财经_金融信息服务商]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+#graphify/document #graphify/EXTRACTED #community/Feuilleton__Apple_menacé_damende_en_Corée_du_Sud_pour_publicité_mensongère_sur_fonctions_IA

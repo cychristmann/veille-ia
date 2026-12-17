@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
+- [[CAIRN]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

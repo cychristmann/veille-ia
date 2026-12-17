@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-16-3.md"
+source_file: "veilles/veille-ia-sec-2026-12-17-t4.md"
 type: "concept"
-community: "IBM"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/FBI
 ---
 
 # Allstate
@@ -17,4 +17,4 @@ tags:
 - [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Cyber‑sécurité et attaques IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/FBI

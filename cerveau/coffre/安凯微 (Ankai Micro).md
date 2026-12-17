@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t4.md"
 type: "concept"
-community: "IA dans la production culturelle"
+community: "modèle artex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_dans_la_production_culturelle
+  - community/modèle_artex
 ---
 
 # 安凯微 (Ankai Micro)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-15]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle
+#graphify/concept #graphify/EXTRACTED #community/modèle_artex

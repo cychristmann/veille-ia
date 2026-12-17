@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "RGPD"
+community: "IBOU"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/RGPD
+  - community/IBOU
 ---
 
 # Corée du Sud : démission du ministre de l'Education après un scandale de triche à l'IA
 
-#graphify/document #graphify/EXTRACTED #community/RGPD
+#graphify/document #graphify/EXTRACTED #community/IBOU

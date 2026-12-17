@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t6.md"
 type: "document"
-community: "Fable 5.2"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Intel
 ---
 
 # Veille France 2026-11-22 : Mathématiques et IA
@@ -14,4 +14,4 @@ tags:
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fable_52
+#graphify/document #graphify/EXTRACTED #community/Intel

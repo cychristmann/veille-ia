@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "document"
-community: "Apple"
+community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 ---
 
 # Dossier : Renforcement de l’alliance industrielle européenne d’IA
@@ -22,4 +22,4 @@ tags:
 - [[Shadow]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises

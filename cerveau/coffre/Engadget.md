@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0002.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+  - community/Fable_52
 ---
 
 # Engadget
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-11-08  Applications sectorielles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "Broadcom"
+community: "Veille France 2026-12-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/Veille_France_2026-12-14
 ---
 
 # Feuilleton: Microsoft impulsa standards ouverts
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Broadcom
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-14

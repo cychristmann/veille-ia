@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "Ramp"
+community: "Insee"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ramp
+  - community/Insee
 ---
 
 # Muru
 
-#graphify/concept #graphify/EXTRACTED #community/Ramp
+#graphify/concept #graphify/EXTRACTED #community/Insee

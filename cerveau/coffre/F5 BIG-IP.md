@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-12-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Veille Sécurité IA 2026-12-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Veille_Sécurité_IA_2026-12-12
 ---
 
 # F5 BIG-IP
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12

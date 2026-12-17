@@ -29,7 +29,7 @@ members: 25
 - [[Ubisoft]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
 - [[Vallourec]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 - [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-11-23-t4.md
-- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
 - [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
 - [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
 - [[Worldline]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
@@ -42,18 +42,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Marché, productivité et perspectives économiques]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-26]] - degree 13, connects to 5 communities

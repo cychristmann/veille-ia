@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "AWS"
+community: "Tencent"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AWS
+  - community/Tencent
 ---
 
 # MN Holdings
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[Saxo]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AWS
+#graphify/concept #graphify/INFERRED #community/Tencent

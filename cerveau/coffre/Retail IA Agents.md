@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t6.md"
 type: "concept"
-community: "Ascend"
+community: "Huawei Mate 90"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Huawei_Mate_90
 ---
 
 # Retail IA Agents
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-26  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/Huawei_Mate_90

@@ -54,6 +54,7 @@ tags:
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - `references` [EXTRACTED]
+- [[Xcode]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 

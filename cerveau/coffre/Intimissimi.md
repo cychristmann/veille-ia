@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t4.md"
 type: "concept"
-community: "L&T Technology Services"
+community: "Solana"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LT_Technology_Services
+  - community/Solana
 ---
 
 # Intimissimi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Lectra]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LT_Technology_Services
+#graphify/concept #graphify/EXTRACTED #community/Solana

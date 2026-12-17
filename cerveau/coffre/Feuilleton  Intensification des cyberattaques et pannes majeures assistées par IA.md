@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "IBM"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/FBI
 ---
 
 # Feuilleton : Intensification des cyberattaques et pannes majeures assistées par IA
@@ -18,4 +18,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[IBM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/FBI

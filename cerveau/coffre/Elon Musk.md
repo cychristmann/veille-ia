@@ -11,7 +11,7 @@ tags:
 # Elon Musk
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[CoreWeave]] - `references` [EXTRACTED]
 - [[Dario Amodei (Anthropic)]] - `conceptually_related_to` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Alice Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Alice_Huang
 ---
 
 # Courrier international
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/EXTRACTED #community/Alice_Huang

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t6.md"
 type: "document"
-community: "Ramp"
+community: "Steam"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ramp
+  - community/Steam
 ---
 
 # Veille Chine 2026-11-27 : Matériel, puces et modèles de grande taille
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Joyoung]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ramp
+#graphify/document #graphify/EXTRACTED #community/Steam

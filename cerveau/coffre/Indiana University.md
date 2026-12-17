@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-10-t2.md"
+source_file: "veilles/veille-ia-us-2026-12-17-t4.md"
 type: "concept"
 community: "Meta"
 tags:

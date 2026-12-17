@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Veille France 2026-12-09 : Régulation et gouvernance
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Formal]] - concept - dossiers/2026-12-09-2.md
+- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 2 edges to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
+- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 2 communities
+- [[Formal]] - degree 4, connects to 2 communities
+- [[Banque centrale européenne]] - degree 2, connects to 1 community

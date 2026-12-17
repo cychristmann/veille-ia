@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t5.md"
 type: "concept"
-community: "Huawei"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/DeepMind
 ---
 
 # Antigravity
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-12-02]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

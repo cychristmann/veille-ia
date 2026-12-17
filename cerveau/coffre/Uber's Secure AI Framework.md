@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t3.md"
 type: "concept"
-community: "Qwen"
+community: "David Tepper"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/David_Tepper
 ---
 
 # Uber's Secure AI Framework
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/David_Tepper

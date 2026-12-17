@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Autres articles"
+community: "ISO/IEC 42001:2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Autres_articles
+  - community/ISO/IEC_420012026
 ---
 
 # Telegram
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dictator (Telegram Assistant)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026

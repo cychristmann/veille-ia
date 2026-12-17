@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Veille France 2026-11-23 : Adoption industrielle et entreprises
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - document - veilles/veille-ia-cn-2026-12-07-t6.md
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[AI Gigafactory Northern]] - concept - dossiers/2026-11-19-3.md
+- [[Blade]] - concept - dossiers/2026-11-19-3.md
+- [[Chips Act européen]] - concept - dossiers/2026-12-03-3.md
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - document - dossiers/2026-12-03-3.md
+- [[EUSP]] - concept - dossiers/2026-11-19-3.md
+- [[EuroHPC JU]] - concept - dossiers/2026-11-19-3.md
+- [[Industrial Accelerator Act (IAA)]] - concept - dossiers/2026-12-03-3.md
+- [[OVHai LLM]] - concept - dossiers/2026-11-19-3.md
+- [[OVHcloud]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Qwant]] - concept - feuilletons/f-0034.md
+- [[Shadow]] - concept - dossiers/2026-11-19-3.md
+- [[Staan]] - concept - dossiers/2026-11-19-3.md
+- [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
+- 3 edges to [[_COMMUNITY_Siemens]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Marché, productivité et perspectives économiques]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 6 communities
-- [[SoftBank]] - degree 4, connects to 2 communities
+- [[OVHcloud]] - degree 10, connects to 4 communities
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - degree 10, connects to 2 communities
+- [[Qwant]] - degree 7, connects to 1 community

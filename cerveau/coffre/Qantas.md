@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "modèle artex"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/modèle_artex
+  - community/Apple
 ---
 
 # Qantas
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Accenture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/modèle_artex
+#graphify/concept #graphify/EXTRACTED #community/Apple

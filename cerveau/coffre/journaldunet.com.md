@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-05"
+community: "Dossier: L’impact de l’automatisation par l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Dossier_Limpact_de_lautomatisation_par_lIA
 ---
 
 # journaldunet.com
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Fracture IA entre l’Occident et la Chine]] - `cites` [EXTRACTED]
 - [[Dossier L’impact de l’automatisation par l’IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Dossier_Limpact_de_lautomatisation_par_lIA

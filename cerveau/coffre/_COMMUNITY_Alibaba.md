@@ -1,31 +1,23 @@
 ---
 type: community
-members: 18
+members: 10
 ---
 
 # Alibaba
 
-**Members:** 18 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Alibaba]] - concept - veilles/veille-ia-cn-2026-11-19-t2.md
-- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
-- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
-- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
-- [[Hangzhou AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
-- [[OPPO]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Rubin]] - concept - dossiers/2026-11-20-2.md
-- [[Southern Power Grid]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[US Department of Commerce]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - document - veilles/veille-ia-cn-2026-11-20-t2.md
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Veille Chine 2026-12-09  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-09-t3.md
-- [[Veille Chine 2026-12-09  Infrastructure et industrie]] - document - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Wuxi AI Industry]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
+- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,27 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_T-Head]]
-- 2 edges to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_AWS_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-14_1]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_AI Infrastructure]]
+- 1 edge to [[_COMMUNITY_Alice Huang]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-14]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
 
 ## Top bridge nodes
-- [[Alibaba]] - degree 18, connects to 11 communities
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - degree 7, connects to 2 communities
-- [[US Department of Commerce]] - degree 4, connects to 1 community
-- [[Rubin]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-03]] - degree 16, connects to 8 communities

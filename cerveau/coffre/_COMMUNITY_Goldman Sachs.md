@@ -27,13 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 

@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Prusa Research]] - `references` [INFERRED]
 
 #graphify/concept #graphify/EXTRACTED #community/ChatGPT

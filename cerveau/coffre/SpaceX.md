@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
+type: "concept"
 community: "SpaceX"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -14,12 +14,14 @@ tags:
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
 - [[AI computing campuses]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
+- [[Broadcom]] - `shares_data_with` [EXTRACTED]
 - [[Cursor]] - `conceptually_related_to` [INFERRED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[FCC]] - `references` [EXTRACTED]
 - [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `references` [EXTRACTED]
 - [[Feuilleton SpaceX déploie un million de satellites dédiés à l'IA en orbite]] - `references` [EXTRACTED]
+- [[Feuilleton SpaceX développe sa propre puce d'IA avec Broadcom]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]
 - [[Grok Build]] - `references` [EXTRACTED]
@@ -36,6 +38,8 @@ tags:
 - [[Starmind]] - `references` [EXTRACTED]
 - [[Starmind Project]] - `references` [EXTRACTED]
 - [[Starship]] - `references` [EXTRACTED]
+- [[TSMC]] - `references` [EXTRACTED]
+- [[US States]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Éducation & Médias]] - `references` [EXTRACTED]
@@ -44,6 +48,7 @@ tags:
 - [[Veille France 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26 (T1)]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27  Finance et économie]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
@@ -52,5 +57,6 @@ tags:
 - [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

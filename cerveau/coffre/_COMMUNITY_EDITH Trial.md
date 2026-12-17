@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Kaspersky]] - concept - veilles/veille-ia-sec-2026-12-15-t4.md
+- [[Veille Sécurité IA 2026-12-15  Menaces IA et perspectives 2027]] - document - veilles/veille-ia-sec-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t7.md"
 type: "document"
-community: "Huawei"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/DeepMind
 ---
 
 # Veille Outils & code 2026-11-12
@@ -25,4 +25,4 @@ tags:
 - [[Viirtue MCP]] - `references` [EXTRACTED]
 - [[Zendesk Outcome AI Platform]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei
+#graphify/document #graphify/EXTRACTED #community/DeepMind

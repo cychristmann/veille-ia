@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # Anthropic
@@ -23,14 +23,17 @@ tags:
 - [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - `references` [EXTRACTED]
 - [[Anthropic IPO]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic millionnaires]] - `references` [EXTRACTED]
+- [[Apollo]] - `references` [EXTRACTED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
+- [[Arm]] - `references` [EXTRACTED]
 - [[Asia's largest AI data center]] - `references` [EXTRACTED]
+- [[Blackstone]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
 - [[Broadcom]] - `shares_data_with` [EXTRACTED]
-- [[Claude_1]] - `conceptually_related_to` [EXTRACTED]
-- [[Claude_1]] - `conceptually_related_to` [INFERRED]
-- [[Claude_1]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [INFERRED]
+- [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [INFERRED]
+- [[Claude]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [INFERRED]
 - [[Claude API]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `references` [EXTRACTED]
@@ -56,15 +59,16 @@ tags:
 - [[ETH Zurich]] - `conceptually_related_to` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
-- [[FTC (États-Unis)]] - `references` [EXTRACTED]
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[Fable 5.2 & Mythos 5.2]] - `references` [EXTRACTED]
+- [[Federal AI Agency]] - `references` [EXTRACTED]
+- [[Federal Trade Commission]] - `references` [EXTRACTED]
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic prépare un centre de données IA en Corée du Sud]] - `references` [EXTRACTED]
-- [[Feuilleton Anthropic supprime Claude Dispatch]] - `references` [EXTRACTED]
 - [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
+- [[Feuilleton Poursuites judiciaires d'États américains contre les géants de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute après la chute des sociétés liées à l'IA]] - `references` [EXTRACTED]
 - [[Goldman Sachs]] - `conceptually_related_to` [INFERRED]
 - [[Goldman Sachs]] - `references` [EXTRACTED]
@@ -79,6 +83,7 @@ tags:
 - [[METR]] - `conceptually_related_to` [EXTRACTED]
 - [[ML-DSA]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
+- [[Mercor]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Mubadala]] - `references` [EXTRACTED]
@@ -89,6 +94,7 @@ tags:
 - [[NSA]] - `conceptually_related_to` [INFERRED]
 - [[NSA]] - `references` [INFERRED]
 - [[NVIDIA]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `shares_data_with` [EXTRACTED]
 - [[Nasdaq]] - `references` [EXTRACTED]
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 - [[National Security Agency (NSA)]] - `references` [EXTRACTED]
@@ -108,7 +114,7 @@ tags:
 - [[SpaceX]] - `conceptually_related_to` [EXTRACTED]
 - [[SpaceX and Anthropic listings flip the US stock supply story]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
-- [[US Federal AI Agency]] - `references` [EXTRACTED]
+- [[US States]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11  Marchés et investissements]] - `references` [EXTRACTED]
@@ -124,6 +130,7 @@ tags:
 - [[Veille Chine 2026-11-28  Régulation, politique et gouvernance]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-05  Gouvernance, sécurité et éthique de l'IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-16]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-17]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Environnement et empreinte carbone de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
@@ -171,6 +178,7 @@ tags:
 - [[Veille France 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  IA et recherche scientifique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
@@ -199,7 +207,8 @@ tags:
 - [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

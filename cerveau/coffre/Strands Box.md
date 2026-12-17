@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "DeepMind"
+community: "Bedrock AgentCore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Bedrock_AgentCore
 ---
 
 # Strands Box
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DeepMind
+#graphify/code #graphify/EXTRACTED #community/Bedrock_AgentCore

@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Veille France 2026-12-13
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[ArkiaSuite]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[GS Informatique]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Nuvacore]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Veille France 2026-12-13]] - document - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA]]
+- 2 edges to [[_COMMUNITY_Siemens]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Marché, productivité et perspectives économiques]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_T-Head]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_SAP]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-13]] - degree 8, connects to 6 communities
-- [[Nuvacore]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t5.md"
 type: "concept"
-community: "Studocu Ace"
+community: "Hootsuite"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Studocu_Ace
+  - community/Hootsuite
 ---
 
 # Studocu Ace
 
-#graphify/concept #graphify/EXTRACTED #community/Studocu_Ace
+#graphify/concept #graphify/EXTRACTED #community/Hootsuite

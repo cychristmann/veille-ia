@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[blockchain.news]] - document - dossiers/2026-12-14-2.md
+- [[servicesmobiles.fr]] - document - dossiers/2026-11-30-2.md
 
 ## Live Query (requires Dataview plugin)
 

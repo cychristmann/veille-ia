@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-3.md"
 type: "concept"
-community: "DeepSeek"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/MiniMax
 ---
 
 # Kimi
@@ -19,4 +19,4 @@ tags:
 - [[Tracebit]] - `references` [EXTRACTED]
 - [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

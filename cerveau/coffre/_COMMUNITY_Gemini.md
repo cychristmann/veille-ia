@@ -34,41 +34,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Google]]
+- 5 edges to [[_COMMUNITY_Google_1]]
 - 3 edges to [[_COMMUNITY_GPT-6.3 Astra]]
 - 3 edges to [[_COMMUNITY_Claude]]
 - 3 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Alice Huang]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Fable 5.2_1]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
 - 1 edge to [[_COMMUNITY_Elon Musk]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Cognition]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Perplexity]]
+- 1 edge to [[_COMMUNITY_Apple_2]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
-- 1 edge to [[_COMMUNITY_Cisco]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Technical Marking_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_US Congress_1]]
+- 1 edge to [[_COMMUNITY_FBI_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Technical Marking_1]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_1]]
 
 ## Top bridge nodes
-- [[Gemini]] - degree 32, connects to 18 communities
+- [[Gemini]] - degree 33, connects to 19 communities
 - [[Opus 5.5]] - degree 9, connects to 6 communities
 - [[GPT-6.2 Sol]] - degree 7, connects to 5 communities
 - [[Nano Banana]] - degree 8, connects to 4 communities
-- [[Veille Outils & code 2026-11-19]] - degree 3, connects to 2 communities
+- [[Gemini Notebook]] - degree 4, connects to 2 communities

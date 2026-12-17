@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "ARTEX"
+community: "Veille France 2026-12-09 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/AMBIGUOUS
-  - community/ARTEX
+  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
 ---
 
 # ODNI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/ARTEX
+#graphify/concept #graphify/AMBIGUOUS #community/Veille_France_2026-12-09__Régulation_et_gouvernance

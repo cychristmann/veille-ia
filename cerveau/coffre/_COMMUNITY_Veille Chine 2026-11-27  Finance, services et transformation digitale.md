@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Veille Chine 2026-11-27 : Finance, services et transformation digitale
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Beal's Conjecture Paper]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[DeepSeek V4.1-Flash]] - concept - veilles/veille-ia-dev-2026-12-14-t1.md
+- [[Ergo]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Kimi K3.1 Pro]] - concept - veilles/veille-ia-dev-2026-12-16-t2.md
+- [[Kumo-Labs Tabular Language Prediction]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Nemotron]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Nemotron 3.5 Decision]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - document - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Veille Outils & code 2026-12-15  Modèles et performances]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
-- [[PostHog]] - degree 2, connects to 1 community
-- [[Codex Persistent Mode]] - degree 2, connects to 1 community
-- [[vLLM]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-15  Modèles et performances]] - degree 7, connects to 2 communities
+- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - degree 5, connects to 2 communities
+- [[Nemotron]] - degree 3, connects to 2 communities
+- [[DeepSeek V4.1-Flash]] - degree 3, connects to 1 community
+- [[Ergo]] - degree 2, connects to 1 community

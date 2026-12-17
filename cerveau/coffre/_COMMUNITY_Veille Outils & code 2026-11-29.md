@@ -40,17 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
 - 2 edges to [[_COMMUNITY_Model Context Protocol]]
+- 2 edges to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-14]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 5 communities
+- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 6 communities
 - [[Datasette Charts]] - degree 4, connects to 2 communities
 - [[T3 Code]] - degree 2, connects to 1 community
 - [[llm.asm]] - degree 2, connects to 1 community

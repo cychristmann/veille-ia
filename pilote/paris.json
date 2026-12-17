@@ -2100,7 +2100,7 @@
    "id": "2026-12-14-1",
    "date": "2026-12-14",
    "echeance": "2026-12-17",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "AI Agents",
    "sections": [
     "fr",
@@ -2120,13 +2120,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 19,
+   "resolu_le": "2026-12-17"
   },
   {
    "id": "2026-12-14-2",
    "date": "2026-12-14",
    "echeance": "2026-12-17",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "ChatGPT",
    "sections": [
     "fr"
@@ -2142,13 +2144,15 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 5,
+   "resolu_le": "2026-12-17"
   },
   {
    "id": "2026-12-14-3",
    "date": "2026-12-14",
    "echeance": "2026-12-17",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Free",
    "sections": [
     "fr",
@@ -2168,7 +2172,9 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 23,
+   "resolu_le": "2026-12-17"
   },
   {
    "id": "2026-12-15-1",
@@ -2313,6 +2319,76 @@
    "probabilite_stat": 0.59,
    "historique": "12/20",
    "methode": "melange"
+  },
+  {
+   "id": "2026-12-17-1",
+   "date": "2026-12-17",
+   "echeance": "2026-12-20",
+   "statut": "en_cours",
+   "entite": "Google",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 10,
+   "horizon": 3,
+   "probabilite": 0.68,
+   "enonce": "Google : au plus 10 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Google : au plus 10 articles (Outils & code) – les récentes annonces de Gemini 2.0 et la pause des mises à jour de Bard réduisent l'intérêt immédiat, donc le volume devrait rester sous le plafond.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "historique"
+  },
+  {
+   "id": "2026-12-17-2",
+   "date": "2026-12-17",
+   "echeance": "2026-12-20",
+   "statut": "en_cours",
+   "entite": "ChatGPT",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 7,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "ChatGPT : au moins 7 articles (France) sur les 3 prochains jours",
+   "raisonnement": "ChatGPT : au moins 7 articles (France) – la sortie prévue de la version ChatGPT‑5 en France le 28 décembre crée un pic d'articles, dépassant le seuil minimal.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.73,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "historique"
+  },
+  {
+   "id": "2026-12-17-3",
+   "date": "2026-12-17",
+   "echeance": "2026-12-20",
+   "statut": "en_cours",
+   "entite": "AI Security",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 5,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "AI Security : au plus 5 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "AI Security : au plus 5 articles (toutes sections) – après le grand hack de fin novembre, la couverture médiatique a fortement baissé et aucune nouvelle réglementation majeure n’est attendue cette semaine.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.61,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "historique"
   }
  ]
 }

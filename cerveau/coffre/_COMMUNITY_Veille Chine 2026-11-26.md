@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # Veille Chine 2026-11-26
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[AI Hallucination Challenges]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Baidu AI Models]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Cisco AI Revenue Performance]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[DAI 2026“物理世界AI前沿安全”研讨会]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[Veille Chine 2026-11-13  Régulation, compétition et marché]] - document - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Veille Chine 2026-11-14  Stratégie, gouvernance et recherche IA]] - document - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[上海市科学数据管理办法]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[吴清：深化人工智能与资本市场双向赋能研究]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[李彦宏：人工智能的下一幕是智能组织]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[第七届中国人工智能大赛]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[腾讯闭门会比喻被误读为裁员50%]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[让人工智能技术潜力更好转化为生产率增长]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +27,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-26
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
-- 1 edge to [[_COMMUNITY_AMD]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
-- [[Uber]] - degree 2, connects to 1 community

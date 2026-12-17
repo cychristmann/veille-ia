@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-12-t3.md"
 type: "concept"
-community: "Veille France 2026-11-16"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16
+  - community/Veille_France_2026-12-11
 ---
 
 # Jen Easterly
@@ -15,4 +15,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-12 T3]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12 T1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

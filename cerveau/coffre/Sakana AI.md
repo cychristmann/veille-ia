@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t5.md"
 type: "concept"
-community: "SAP"
+community: "Veille France 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_France_2026-11-16
 ---
 
 # Sakana AI
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-11-30]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16

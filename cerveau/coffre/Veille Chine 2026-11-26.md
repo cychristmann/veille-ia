@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
+source_file: "veilles/veille-ia-cn-2026-11-26-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-26"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26
+  - community/AI_Governance
 ---
 
 # Veille Chine 2026-11-26
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Uber]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

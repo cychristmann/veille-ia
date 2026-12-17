@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Alibaba
 ---
 
 # Challenges
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

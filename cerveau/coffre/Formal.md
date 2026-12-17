@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-2.md"
 type: "concept"
-community: "AI Act"
+community: "Veille France 2026-12-09 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
 ---
 
 # Formal
@@ -16,4 +16,4 @@ tags:
 - [[Mokhtar Bacha]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance

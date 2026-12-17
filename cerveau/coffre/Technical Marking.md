@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Article 50]] - `conceptually_related_to` [EXTRACTED]
 - [[ChatGPT]] - `conceptually_related_to` [INFERRED]
-- [[Claude_1]] - `conceptually_related_to` [INFERRED]
+- [[Claude]] - `conceptually_related_to` [INFERRED]
 - [[Copilot]] - `conceptually_related_to` [INFERRED]
 - [[Gemini]] - `conceptually_related_to` [INFERRED]
 - [[Midjourney]] - `conceptually_related_to` [INFERRED]

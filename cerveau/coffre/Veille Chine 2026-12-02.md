@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[EU AI Act]] - `references` [EXTRACTED]
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
 - [[Gemini 4 Live Translate]] - `references` [EXTRACTED]

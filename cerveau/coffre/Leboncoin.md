@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Meta"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/ChatGPT
 ---
 
 # Leboncoin
@@ -15,4 +15,4 @@ tags:
 - [[Muse]] - `references` [EXTRACTED]
 - [[dots]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

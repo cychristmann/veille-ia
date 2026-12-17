@@ -1,47 +1,23 @@
 ---
 type: community
-members: 34
+members: 10
 ---
 
 # SpaceX
 
-**Members:** 34 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI computing campuses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Banque d'Angleterre]] - concept - veilles/veille-ia-fr-2026-11-27-t2.md
-- [[China]] - concept - dossiers/2026-11-28-3.md
-- [[FCC]] - concept - dossiers/2026-11-26-3.md
-- [[Feuilleton SpaceX déploie un million de satellites dédiés à l'IA en orbite]] - document - feuilletons/f-0015.md
-- [[Kessel]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Kyber Galaxy]] - concept - dossiers/2026-12-01-3.md
-- [[Meijie Hezi (Media Box)]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
-- [[NVIDIA Space Computing Platform]] - concept - dossiers/2026-12-01-3.md
-- [[NovTek]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
-- [[Nvidia Rubin GPU]] - concept - dossiers/2026-12-01-3.md
-- [[Nvidia Vera CPU]] - concept - dossiers/2026-12-01-3.md
-- [[Open Secure AI Alliance]] - concept - dossiers/2026-11-18-2.md
-- [[Orbital AI Infrastructure]] - concept - dossiers/2026-11-13-3.md
-- [[Project Starmind]] - concept - dossiers/2026-11-26-3.md
-- [[Projet Kessel]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Seedeo MCP]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
-- [[SpaceX]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[SpaceXAI]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Starmind]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Starmind Initiative]] - concept - dossiers/2026-12-01-3.md
-- [[Starmind Project]] - concept - veilles/veille-ia-fr-2026-11-13-t1.md
-- [[Starship]] - concept - dossiers/2026-11-13-3.md
-- [[United States]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
-- [[Unolabs]] - concept - veilles/veille-ia-dev-2026-11-23-t5.md
-- [[Veille Chine 2026-11-20  Éducation & Médias]] - document - veilles/veille-ia-cn-2026-11-20-t6.md
-- [[Veille France 2026-11-27  Finance et économie]] - document - veilles/veille-ia-fr-2026-11-27-t2.md
-- [[Veille Outils & code 2026-11-23  Intégrations, plateformes et écosystèmes IA]] - document - veilles/veille-ia-dev-2026-11-23-t5.md
-- [[Veille Outils & code 2026-12-03 T8]] - document - veilles/veille-ia-dev-2026-12-03-t8.md
-- [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - document - veilles/veille-ia-us-2026-11-20-t1.md
-- [[Vera]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Viasat]] - concept - dossiers/2026-11-26-3.md
-- [[WireGuard]] - concept - veilles/veille-ia-dev-2026-12-03-t8.md
-- [[World AI Cooperation Organization (WAICO)]] - concept - dossiers/2026-11-25-3.md
+- [[985高校：严禁这些信息，上传AI]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI时代，没有灵魂的“爱”，能否温暖人心？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI漫剧“抽卡师”：在“盲盒”里找镜头的人]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI短剧角色换脸“撞脸”知名演员]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - document - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[一张AI账单，折射人工智能消费新趋势]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[当学校发展速度跟不上AI时，谁会被甩出去？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[把 AI 塞进原有的研发流程，就能提效吗？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[清华教授刘嘉称AI时代考清北已没意义]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[莫言谈AI写作：“它没有人味儿”]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,31 +25,3 @@ members: 34
 TABLE source_file, type FROM #community/SpaceX
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 14 edges to [[_COMMUNITY_NVIDIA]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 3 edges to [[_COMMUNITY_Elon Musk]]
-- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
-- 3 edges to [[_COMMUNITY_Cursor]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_1]]
-- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
-- 1 edge to [[_COMMUNITY_Dossier Course à l'IA entre États‑Unis et Chine]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-
-## Top bridge nodes
-- [[SpaceX]] - degree 41, connects to 15 communities
-- [[China]] - degree 7, connects to 2 communities
-- [[Project Starmind]] - degree 6, connects to 2 communities
-- [[Veille Chine 2026-11-20  Éducation & Médias]] - degree 4, connects to 2 communities
-- [[Open Secure AI Alliance]] - degree 3, connects to 2 communities

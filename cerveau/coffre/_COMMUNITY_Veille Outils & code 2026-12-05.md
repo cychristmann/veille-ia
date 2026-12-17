@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille Outils & code 2026-12-05
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
-- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Quartz en Français]] - concept - feuilletons/f-0058.md
-- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t4.md
-- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Impact on Finance and Markets]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA_1]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-03]] - degree 16, connects to 7 communities
-- [[Quartz en Français]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
+- [[Andrej Karpathy]] - degree 5, connects to 1 community

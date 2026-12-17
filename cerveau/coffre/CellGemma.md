@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t5.md"
 type: "code"
-community: "Alice Huang"
+community: "DeepMind"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Alice_Huang
+  - community/DeepMind
 ---
 
 # CellGemma
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepMind]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Alice_Huang
+#graphify/code #graphify/EXTRACTED #community/DeepMind

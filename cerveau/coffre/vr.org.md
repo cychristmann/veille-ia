@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
+community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
 ---
 
 # vr.org
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA

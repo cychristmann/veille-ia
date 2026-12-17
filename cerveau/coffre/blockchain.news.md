@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "Bay Security"
+community: "F5 BIG-IP APM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/F5_BIG-IP_APM
 ---
 
 # blockchain.news
 
-#graphify/document #graphify/EXTRACTED #community/Bay_Security
+#graphify/document #graphify/EXTRACTED #community/F5_BIG-IP_APM

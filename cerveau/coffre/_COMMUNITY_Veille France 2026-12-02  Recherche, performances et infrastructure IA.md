@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Sun Junhan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
-- [[Yann LeCun]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

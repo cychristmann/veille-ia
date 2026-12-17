@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-1.md"
 type: "concept"
-community: "Mistral"
+community: "Veille France 2026-11-19 : Marché, productivité et perspectives économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
 ---
 
 # SkipLabs
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques

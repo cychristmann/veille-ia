@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille États-Unis 2026-11-18 (T2)
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Jabil]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Veille États-Unis 2026-12-12 T2]] - document - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Visa]] - code - feuilletons/f-0019.md
+- [[ChatGPT Ads]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Elasticsearch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Google AI Mode]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Java4Shell]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Linux]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
+- [[STEWARD]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Veille Outils & code 2026-11-24 (t6)]] - document - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - document - veilles/veille-ia-dev-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_ChatGPT_1]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_AMD]]
+- 2 edges to [[_COMMUNITY_Cisco]]
+- 2 edges to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-12-12 T2]] - degree 3, connects to 1 community
-- [[Visa]] - degree 2, connects to 1 community
+- [[Shirudo]] - degree 10, connects to 4 communities
+- [[ChatGPT Ads]] - degree 2, connects to 1 community

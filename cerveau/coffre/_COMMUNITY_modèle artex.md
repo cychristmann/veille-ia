@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # modèle artex
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
-- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[John Williams]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[Tiff Macklem]] - concept - veilles/veille-ia-fr-2026-12-16-t4.md
+- [[Veille Chine 2026-12-15]] - document - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - document - veilles/veille-ia-fr-2026-12-16-t4.md
+- [[安凯微 (Ankai Micro)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
+- [[银河通用 (Galaxy General)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
 
 ## Top bridge nodes
-- [[Auchan teste l’IA en hypermarché]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-12-15]] - degree 7, connects to 3 communities
+- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - degree 3, connects to 1 community

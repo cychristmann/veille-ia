@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
+community: "Consommation d'eau de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+  - community/Consommation_deau_de_lIA
 ---
 
 # AirPlus
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+#graphify/concept #graphify/EXTRACTED #community/Consommation_deau_de_lIA

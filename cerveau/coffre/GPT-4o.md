@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Dossier : Jouets dotés de chatbots IA"
+community: "Aolian (Shanghai) Supply Chain Management"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Jouets_dotés_de_chatbots_IA
+  - community/Aolian_Shanghai_Supply_Chain_Management
 ---
 
 # GPT-4o
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Kumma (AI Toy)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA
+#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management

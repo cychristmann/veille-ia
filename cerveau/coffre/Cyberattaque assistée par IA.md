@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "concept"
-community: "IBM"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/IBM
+  - community/FBI
 ---
 
 # Cyberattaque assistée par IA
@@ -18,4 +18,4 @@ tags:
 - [[Google]] - `conceptually_related_to` [INFERRED]
 - [[IBM]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/IBM
+#graphify/concept #graphify/INFERRED #community/FBI

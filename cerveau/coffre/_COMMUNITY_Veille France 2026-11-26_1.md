@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Mistral Vibe]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +24,17 @@ members: 10
 TABLE source_file, type FROM #community/Veille_France_2026-11-26
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_AMD]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
+- [[Lovable]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 1 community
+- [[GitLab]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
+community: "Baidu"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+  - community/Baidu
 ---
 
 # Veille Chine 2026-11-17 : Marché, financement et régulation
@@ -19,4 +19,4 @@ tags:
 - [[Suno]] - `references` [EXTRACTED]
 - [[University of Science and Technology of China]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+#graphify/document #graphify/EXTRACTED #community/Baidu

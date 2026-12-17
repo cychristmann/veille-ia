@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "concept"
-community: "Datasette"
+community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
 ---
 
 # BlueForge Marketing
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Democrat and Chronicle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale

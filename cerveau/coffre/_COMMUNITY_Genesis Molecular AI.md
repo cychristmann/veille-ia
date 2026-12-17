@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-12-16  Sécurité, risques et cyber‑menaces]] - document - veilles/veille-ia-cn-2026-12-16-t5.md
-- [[日经指数收跌0.83% AI投资警惕情绪引发卖盘]] - concept - veilles/veille-ia-cn-2026-12-16-t5.md
+- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
+- [[US Legislators]] - concept - feuilletons/f-0064.md
 
 ## Live Query (requires Dataview plugin)
 

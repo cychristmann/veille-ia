@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "document"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+community: "Donald Trump"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Donald_Trump
 ---
 
 # Appel à l’action de Bridgetown
@@ -14,4 +14,4 @@ tags:
 - [[Sommet spécial de Bridgetown]] - `references` [EXTRACTED]
 - [[Sud global]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/document #graphify/EXTRACTED #community/Donald_Trump

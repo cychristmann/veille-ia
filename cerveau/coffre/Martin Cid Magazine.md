@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0053.md"
-type: "document"
+source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
+type: "concept"
 community: "GPT-6 Astra"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
   - community/GPT-6_Astra
 ---
@@ -11,9 +11,8 @@ tags:
 # Martin Cid Magazine
 
 ## Connections
-- [[Feuilleton Anthropic supprime Claude Dispatch]] - `cites` [EXTRACTED]
 - [[GPT-6 Astra]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

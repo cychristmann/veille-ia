@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t6.md"
 type: "document"
-community: "Solana"
+community: "datasette-cluster-map"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Solana
+  - community/datasette-cluster-map
 ---
 
 # Veille France 2026-11-20 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Risques et dysfonctionnements liés à l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Solana
+#graphify/document #graphify/EXTRACTED #community/datasette-cluster-map

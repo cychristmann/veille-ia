@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Veille Outils & code 2026-11-27
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +24,3 @@ members: 13
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-27
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 4 communities
-- [[Mozilla]] - degree 3, connects to 1 community

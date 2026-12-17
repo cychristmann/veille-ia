@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-19 : Financement et mouvements de marché"
+community: "Snowflake"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché
+  - community/Snowflake
 ---
 
 # Veille États-Unis 2026-12-14
@@ -22,4 +22,4 @@ tags:
 - [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - `cites` [EXTRACTED]
 - [[Victorian election AI audit finds chatbots could influence how people vote]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché
+#graphify/document #graphify/EXTRACTED #community/Snowflake

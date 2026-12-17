@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "concept"
-community: "DeepMind"
+community: "Bedrock AgentCore"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/DeepMind
+  - community/Bedrock_AgentCore
 ---
 
 # SailPoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/DeepMind
+#graphify/concept #graphify/INFERRED #community/Bedrock_AgentCore

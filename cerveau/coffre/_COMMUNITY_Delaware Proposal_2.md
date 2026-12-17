@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Découverte de failles cryptographiques par OpenAI et Anthropic]] - document - feuilletons/f-0067.md
+- [[Blue J]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 

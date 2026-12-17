@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Hootsuite]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

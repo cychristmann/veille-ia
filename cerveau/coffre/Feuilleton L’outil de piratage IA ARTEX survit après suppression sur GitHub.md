@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0028.md"
 type: "document"
-community: "ARTEX"
+community: "Veille France 2026-12-09 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ARTEX
+  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
 ---
 
 # Feuilleton: L’outil de piratage IA ARTEX survit après suppression sur GitHub
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ARTEX
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance

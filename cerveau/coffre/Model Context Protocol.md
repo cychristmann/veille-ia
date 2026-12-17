@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
-type: "concept"
+source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
+type: "code"
 community: "Model Context Protocol"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Model_Context_Protocol
 ---
@@ -16,7 +16,7 @@ tags:
 - [[ARGUS Assist]] - `references` [EXTRACTED]
 - [[ARGUS Assist MCP]] - `implements` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Claude_1]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Code Mode]] - `references` [INFERRED]
 - [[Copilot]] - `references` [EXTRACTED]
@@ -32,9 +32,10 @@ tags:
 - [[Veille Outils & code 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30  Autres articles]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-12]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol

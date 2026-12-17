@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Deepfake Risks]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[CAC 40]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 

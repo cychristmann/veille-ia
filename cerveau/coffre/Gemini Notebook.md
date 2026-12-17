@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Gemini]] - `references` [EXTRACTED]
+- [[Google]] - `references` [EXTRACTED]
 - [[Nano Banana]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24 (T4)]] - `references` [EXTRACTED]
 

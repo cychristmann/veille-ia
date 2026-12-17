@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0077.md"
 type: "document"
-community: "Donald Trump"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/Veille_France_2026-12-11
 ---
 
 # Feuilleton: Débat intensifié et divergences internationales sur le contrôle de l'IA
@@ -19,4 +19,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Xi Jinping]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Donald_Trump
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

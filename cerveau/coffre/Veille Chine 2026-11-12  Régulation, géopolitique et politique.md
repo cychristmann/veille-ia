@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-28 : Infrastructure et calcul"
+community: "Sun Junhan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+  - community/Sun_Junhan
 ---
 
 # Veille Chine 2026-11-12 : Régulation, géopolitique et politique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[中信证券]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+#graphify/document #graphify/EXTRACTED #community/Sun_Junhan

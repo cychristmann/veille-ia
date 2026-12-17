@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t6.md"
 type: "concept"
-community: "MoE Lightup"
+community: "Beijing AI Agent Conference"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/Beijing_AI_Agent_Conference
 ---
 
 # Beijing AI Agent Conference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/concept #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference

@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 3 communities
-- [[WPS]] - degree 2, connects to 1 community
+- [[GPT-4.1]] - degree 2, connects to 1 community
+- [[KAIST]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

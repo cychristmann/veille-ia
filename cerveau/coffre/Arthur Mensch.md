@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0022.md"
 type: "concept"
-community: "YouTube"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Sam_Altman
 ---
 
 # Arthur Mensch
@@ -15,4 +15,4 @@ tags:
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

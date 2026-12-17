@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Han Won-seok
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[50亿AI基金落地深圳]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[AI时代本科教学如何与时俱进？江苏高校在无锡共探育人新路径]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[AI进课堂：省时间，不能省思考]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[Veille Chine 2026-12-07  Éducation et formation IA]] - document - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[“火线燃梦”点亮山乡课堂 房县40所乡村学校迎来AI课]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[多所出版传媒高校专业“上新”！AI来了，岗位变了，课堂跟上了]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[智数学院顺利举办研究生教学改革交流会]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[第17期贸大卓越博士研究生学术论坛——人工智能与数据科学学院第四届博士生论坛举办]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
+- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
+- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
+- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
+- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
+- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +22,9 @@ members: 8
 TABLE source_file, type FROM #community/Han_Won-seok
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude]]
+
+## Top bridge nodes
+- [[Han Won-seok]] - degree 3, connects to 1 community

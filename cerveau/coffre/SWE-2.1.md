@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
 type: "code"
-community: "Cognition"
+community: "T-Head"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Cognition
+  - community/T-Head
 ---
 
 # SWE-2.1
@@ -14,4 +14,4 @@ tags:
 - [[Cognition]] - `references` [EXTRACTED]
 - [[Show HN Interactive model benchmarks from routing real development work]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Cognition
+#graphify/code #graphify/EXTRACTED #community/T-Head

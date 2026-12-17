@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
-- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
+- [[Miss France 2027]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Shana Mendes]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

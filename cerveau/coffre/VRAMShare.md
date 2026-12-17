@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t4.md"
 type: "concept"
-community: "VRAMShare"
+community: "Black Falcon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/VRAMShare
+  - community/Black_Falcon
 ---
 
 # VRAMShare
@@ -14,4 +14,4 @@ tags:
 - [[AMD GPU]] - `references` [EXTRACTED]
 - [[Nvidia GPU]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/VRAMShare
+#graphify/concept #graphify/EXTRACTED #community/Black_Falcon

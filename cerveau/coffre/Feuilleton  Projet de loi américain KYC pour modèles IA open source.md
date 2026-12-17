@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "document"
-community: "UK Regulators"
+community: "Louis Perez"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/UK_Regulators
+  - community/Louis_Perez
 ---
 
 # Feuilleton : Projet de loi américain KYC pour modèles IA open source
 
-#graphify/document #graphify/EXTRACTED #community/UK_Regulators
+#graphify/document #graphify/EXTRACTED #community/Louis_Perez

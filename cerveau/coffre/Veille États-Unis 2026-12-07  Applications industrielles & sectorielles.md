@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t4.md"
 type: "document"
-community: "Claude"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/YouTube
 ---
 
 # Veille États-Unis 2026-12-07 : Applications industrielles & sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[Kia]] - `references` [EXTRACTED]
 - [[Milliman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/YouTube

@@ -1,16 +1,18 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
-type: "concept"
-community: "Veille Outils & code 2026-12-09"
+source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
+type: "code"
+community: "Perplexity"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Perplexity
 ---
 
 # Daybreak
 
 ## Connections
+- [[Brex]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[Perplexity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/code #graphify/EXTRACTED #community/Perplexity

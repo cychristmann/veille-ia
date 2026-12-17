@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # US Congress
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t5.md
+- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[US Congress]] - code - feuilletons/f-0001.md
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - document - veilles/veille-ia-us-2026-12-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_2]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Cognition]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities
+- [[US Congress]] - degree 9, connects to 3 communities
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - degree 2, connects to 1 community

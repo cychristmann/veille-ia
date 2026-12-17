@@ -1,28 +1,18 @@
 ---
 type: community
-members: 15
+members: 5
 ---
 
 # Veille Chine 2026-11-17 : Marché, financement et régulation
 
-**Members:** 15 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Amazon Bedrock Trusted Access API]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[Attentive Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[Snowflake Marketplace]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[Strands Decider v2]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[Veille Outils & code 2026-11-24 (T3)]] - document - veilles/veille-ia-dev-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +20,9 @@ members: 15
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Amazon]]
+
+## Top bridge nodes
+- [[Amazon Bedrock Trusted Access API]] - degree 2, connects to 1 community

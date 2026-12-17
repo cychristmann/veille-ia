@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0085.md"
 type: "document"
-community: "Hexatrust"
+community: "HexStrike"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hexatrust
+  - community/HexStrike
 ---
 
 # Feuilleton f-0085
 
-#graphify/document #graphify/EXTRACTED #community/Hexatrust
+#graphify/document #graphify/EXTRACTED #community/HexStrike

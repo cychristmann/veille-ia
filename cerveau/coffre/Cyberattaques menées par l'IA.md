@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-13-t2.md"
 type: "concept"
-community: "Tetris"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tetris
+  - community/YouTube
 ---
 
 # Cyberattaques menées par l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-12-13  Société et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tetris
+#graphify/concept #graphify/EXTRACTED #community/YouTube

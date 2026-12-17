@@ -1,53 +1,30 @@
 ---
 type: community
-members: 40
+members: 17
 ---
 
 # Veille Outils & code 2026-12-07
 
-**Members:** 40 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[A2UI]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
-- [[AI Context Flow]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[AWS Quick and Kiro]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
-- [[Agents Office]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Akamai Inference Distribution]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Ash]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Azure HorizonDB]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
-- [[Chronos-3]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Copilot usage metrics API]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Crashtral]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[DualEntry Accounting AI Benchmark]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[FLUX 3.1 Image]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
-- [[Freehand]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Google Cloud deferred Gemini tier]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Google DeepMind AI Safety Paper]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
-- [[Gradio]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[HaishanDB]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
-- [[HilbNets]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Hugging Face ZeroGPU]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Kibo]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[LiteLLM]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[MIRACL Vision]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[Microsoft Foundry Local]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
-- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Nemotron 3.5 Embed 8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[OPA Rego]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Podium 0.4]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[PostgreSQL]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
-- [[Qwen3-VL-Embedding-8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
-- [[Qwen4-35B-A3B]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
-- [[Veille Outils & code 2026-12-05]] - document - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Veille Outils & code 2026-12-06]] - document - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - document - veilles/veille-ia-dev-2026-12-06-t3.md
-- [[Veille Outils & code 2026-12-07]] - document - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[AI-assisted Cybersecurity Threats]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Bill Gates]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[CGI]] - concept - dossiers/2026-12-10-2.md
+- [[Dossier Cyberattaques massives assistées par IA]] - document - dossiers/2026-12-10-2.md
+- [[Epita]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[France Tourisme Tech]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Institut national pour l’évaluation et la sécurité de l’intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[MI6]] - concept - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[Meta AI Data Center (Louisiana)]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Relevé AWS du 3 décembre 2026]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[US Department of Labor]] - concept - dossiers/2026-12-10-2.md
+- [[US Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[Veille France 2026-12-10]] - document - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-06-t2.md
+- [[Veille États-Unis 2026-12-10]] - document - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Virage AI]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,35 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Copilot]]
-- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
-- 2 edges to [[_COMMUNITY_AWS]]
-- 2 edges to [[_COMMUNITY_DeepSeek]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 2 edges to [[_COMMUNITY_Qwen]]
-- 2 edges to [[_COMMUNITY_Model Context Protocol]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
-- 1 edge to [[_COMMUNITY_IA dans la production culturelle]]
-- 1 edge to [[_COMMUNITY_Projet de loi américain KYC pour modèles IA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
-- 1 edge to [[_COMMUNITY_LeftToSolve]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-07]] - degree 26, connects to 12 communities
-- [[Veille Outils & code 2026-12-05]] - degree 16, connects to 6 communities
-- [[MiniMax]] - degree 14, connects to 6 communities
-- [[Veille Outils & code 2026-12-06]] - degree 8, connects to 2 communities
-- [[Qwen4-35B-A3B]] - degree 6, connects to 2 communities
+- [[Veille France 2026-12-10]] - degree 9, connects to 4 communities
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
+- [[Dossier Cyberattaques massives assistées par IA]] - degree 4, connects to 2 communities
+- [[Bill Gates]] - degree 5, connects to 1 community

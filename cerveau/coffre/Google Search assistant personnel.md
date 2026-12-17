@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17 (T3)"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/SAP
 ---
 
 # Google Search assistant personnel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-24  Applications et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/concept #graphify/EXTRACTED #community/SAP

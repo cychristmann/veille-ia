@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-15-t2.md"
 type: "document"
-community: "Hugging Face"
+community: "Veille États-Unis 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Veille_États-Unis_2026-12-09
 ---
 
 # Veille États-Unis 2026-12-15 : Régulation et politiques publiques
@@ -14,4 +14,4 @@ tags:
 - [[European Union]] - `references` [EXTRACTED]
 - [[Pope Leo XIV]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09

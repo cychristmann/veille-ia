@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0084.md"
 type: "document"
-community: "LocalAI"
+community: "ICEBERG 2.0"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/ICEBERG_20
 ---
 
 # Feuilleton f-0084
 
-#graphify/document #graphify/EXTRACTED #community/LocalAI
+#graphify/document #graphify/EXTRACTED #community/ICEBERG_20

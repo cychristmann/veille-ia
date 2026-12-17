@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-08-t6.md"
+source_file: "veilles/veille-ia-fr-2026-12-16-t7.md"
 type: "concept"
-community: "Donald Trump"
+community: "Veille États-Unis 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/Veille_États-Unis_2026-12-08
 ---
 
 # The New York Times
@@ -16,4 +16,4 @@ tags:
 - [[SpaceX Super Intelligence]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-08

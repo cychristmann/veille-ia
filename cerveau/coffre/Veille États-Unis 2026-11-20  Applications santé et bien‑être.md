@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t2.md"
 type: "document"
-community: "Cohere Transcript 2 Nano"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/Alpamayo_2_Edge
 ---
 
 # Veille États-Unis 2026-11-20 : Applications santé et bien‑être
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI in Health and Wellness]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/document #graphify/EXTRACTED #community/Alpamayo_2_Edge

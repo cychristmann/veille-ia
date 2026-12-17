@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-14 : Autres articles"
+community: "Veille Sécurité IA 2026-12-13 (Scans)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Autres_articles
+  - community/Veille_Sécurité_IA_2026-12-13_Scans
 ---
 
 # Veille Outils & code 2026-12-14 : SaaS
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-13_Scans

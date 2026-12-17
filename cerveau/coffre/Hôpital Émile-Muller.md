@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t2.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-13 (Scans)"
+community: "Hôpital Émile-Muller"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-13_Scans
+  - community/Hôpital_Émile-Muller
 ---
 
 # Hôpital Émile-Muller
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-13_Scans
+#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller

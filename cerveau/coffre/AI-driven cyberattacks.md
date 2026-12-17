@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t1.md"
 type: "concept"
-community: "IBM"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/FBI
 ---
 
 # AI-driven cyberattacks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allstate]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/FBI

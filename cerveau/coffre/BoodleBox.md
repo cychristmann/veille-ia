@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Code-driven AI illustrations are more useful than images from dedicated image models"
+community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
 ---
 
 # BoodleBox
 
-#graphify/concept #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA

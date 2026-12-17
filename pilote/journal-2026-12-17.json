@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-17",
+ "mode": "ia",
+ "bilan": "La veille a atteint les objectifs de quantité d'articles dans toutes les sections. Les liens directs sont excellents aux États‑Unis et corrects dans Outils & code, mais restent trop faibles en France et très faibles en Chine. Le quota Groq est sous le plafond mais commence à approcher la limite. Toutes les étapes de la nuit se sont déroulées correctement.",
+ "a_surveiller": [
+  "Taux de liens directs faible en France (60 %)",
+  "Taux de liens directs très faible en Chine (20 %)",
+  "Quota Groq proche de la limite (71 %)"
+ ],
+ "lecon": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs.",
+ "actions": [
+  {
+   "date": "2026-12-17",
+   "action": "annuler_reglage",
+   "section": "fr",
+   "source": "candidats soumis à l'IA (× 50) 1.8 → 2.1",
+   "motif": "score 79.9/100 sur 5 nuits, contre 80.9 avant (-1.0 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant",
+   "libelle": "Expérience sans effet France : candidats soumis à l'IA (× 50) 1.8 → 2.1, retour arrière"
+  },
+  {
+   "date": "2026-12-17",
+   "action": "pause",
+   "section": "sec",
+   "source": "Schneier on Security",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Le média « Schneier on Security » ne fournit pas de contenu pertinent pour la veille sécurité IA, la pause reste justifiée.",
+   "resultat": "",
+   "libelle": "Mise en pause de Schneier on Security (Sécurité IA)"
+  },
+  {
+   "date": "2026-12-17",
+   "action": "experimenter",
+   "section": "us",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score actuel 81.4/100",
+   "raison": "Réduire les places réservées aux médias suivis aux États‑Unis devrait augmenter la diversité des sources et améliorer encore le taux de liens directs.",
+   "resultat": "essai pendant 5 nuits",
+   "libelle": "Expérience États-Unis : places réservées aux médias suivis 0.4 → 0.2"
+  }
+ ],
+ "refusees": [],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-17 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-11"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-17 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2026-12-17 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-15"
+  },
+  {
+   "section": "fr",
+   "source": "Mac4Ever",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-15"
+  },
+  {
+   "section": "fr",
+   "source": "Le Revenu",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-15"
+  },
+  {
+   "section": "sec",
+   "source": "Embrace The Red",
+   "depuis": "2026-12-15",
+   "motif": "abandonné : aucun article publié depuis le 2026-10-13"
+  },
+  {
+   "section": "sec",
+   "source": "Schneier on Security",
+   "depuis": "2026-12-17",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "us",
+   "source": "Nieman Journalism Lab",
+   "depuis": "2026-12-11",
+   "raison": "Nieman Journalism Lab est une référence académique en journalisme, avec 10 articles IA sur 26, très pertinent pour la veille."
+  },
+  {
+   "section": "dev",
+   "source": "The Register",
+   "depuis": "2026-12-11",
+   "raison": "10 articles IA sur 50 (20 %) avec un ton technique et analytique, source reconnue dans le domaine tech."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-11-29",
+   "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
+  },
+  {
+   "date": "2026-12-01",
+   "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
+  },
+  {
+   "date": "2026-12-03",
+   "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
+  },
+  {
+   "date": "2026-12-04",
+   "texte": "Augmenter rapidement le nombre de nouveaux médias découverts dans une section où les liens directs sont très faibles améliore le taux de références directes dès les premières nuits."
+  },
+  {
+   "date": "2026-12-08",
+   "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
+  },
+  {
+   "date": "2026-12-09",
+   "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
+  },
+  {
+   "date": "2026-12-11",
+   "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
+  },
+  {
+   "date": "2026-12-14",
+   "texte": "Surveiller régulièrement le quota d'API utilisé évite de saturer les ressources et permet de planifier des ajustements avant qu'il ne devienne critique."
+  },
+  {
+   "date": "2026-12-16",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans les sections spécialisées aide à diversifier les sources et à compenser les pannes temporaires de médias."
+  },
+  {
+   "date": "2026-12-17",
+   "texte": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Google : au plus 10 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.68,
+    "echeance": "2026-12-20",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Google : au plus 10 articles (Outils & code) – les récentes annonces de Gemini 2.0 et la pause des mises à jour de Bard réduisent l'intérêt immédiat, donc le volume devrait rester sous le plafond."
+   },
+   {
+    "enonce": "ChatGPT : au moins 7 articles (France) sur les 3 prochains jours",
+    "probabilite": 0.59,
+    "echeance": "2026-12-20",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "ChatGPT : au moins 7 articles (France) – la sortie prévue de la version ChatGPT‑5 en France le 28 décembre crée un pic d'articles, dépassant le seuil minimal."
+   },
+   {
+    "enonce": "AI Security : au plus 5 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-20",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "AI Security : au plus 5 articles (toutes sections) – après le grand hack de fin novembre, la couverture médiatique a fortement baissé et aucune nouvelle réglementation majeure n’est attendue cette semaine."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "AI Agents : au moins 16 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.62,
+    "echeance": "2026-12-17",
+    "statut": "gagne",
+    "observe": 19,
+    "raisonnement": "AI Agents a récemment annoncé un partenariat avec un grand fabricant, ce qui devrait pousser le nombre d'articles au-dessus du seuil avant de redescendre."
+   },
+   {
+    "enonce": "ChatGPT : au plus 8 articles (France) sur les 3 prochains jours",
+    "probabilite": 0.61,
+    "echeance": "2026-12-17",
+    "statut": "gagne",
+    "observe": 5,
+    "raisonnement": "ChatGPT bénéficie d'une mise à jour majeure prévue la semaine prochaine, mais les médias ont déjà couvert le sujet, donc le total devrait rester sous le maximum de 8 articles en France."
+   },
+   {
+    "enonce": "Free : au moins 6 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.58,
+    "echeance": "2026-12-17",
+    "statut": "gagne",
+    "observe": 23,
+    "raisonnement": "Copilot a connu un pic d'intérêt suite à l'annonce d'une intégration avec Microsoft Teams, mais l'engouement devrait se stabiliser, rendant le seuil minimum de 5 articles probable."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 87,
+   "gagnes": 49,
+   "reussite": 56,
+   "correction": 0.45,
+   "methode": "historique",
+   "briers": {
+    "ia": 0.244,
+    "historique": 0.222,
+    "melange": 0.222
+   },
+   "reussite_au_moins": "26/54",
+   "reussite_au_plus": "23/33",
+   "confiance_moyenne": 67,
+   "brier": 0.251,
+   "paliers": {
+    "50-64 %": {
+     "paris": 23,
+     "reussite": 39
+    },
+    "65-79 %": {
+     "paris": 64,
+     "reussite": 62
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "dev",
+   "libelle": "candidats soumis à l'IA (× 50) 1.8 → 2.1",
+   "depuis": "2026-12-13",
+   "base": 79.8,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine."
+  },
+  {
+   "section": "cn",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-15",
+   "base": 71.3,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en Chine (de 1,5 à 1,8) devrait améliorer le taux de liens directs, qui est très faible."
+  },
+  {
+   "section": "sec",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-16",
+   "base": 79.3,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en Sécurité IA permettra d'améliorer la diversité et la qualité des liens."
+  },
+  {
+   "section": "us",
+   "libelle": "places réservées aux médias suivis 0.4 → 0.2",
+   "depuis": "2026-12-17",
+   "base": 81.4,
+   "hypothese": "Réduire les places réservées aux médias suivis aux États‑Unis devrait augmenter la diversité des sources et améliorer encore le taux de liens directs."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 60,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 90,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 20,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 80,
+    "pannes": []
+   },
+   "sec": {
+    "nom": "Sécurité IA",
+    "articles": 10,
+    "voulus": 10,
+    "liens_directs": 70,
+    "pannes": []
+   }
+  },
+  "quota_groq": 71,
+  "nuit": {
+   "statut": "ok",
+   "soucis": []
+  }
+ }
+}

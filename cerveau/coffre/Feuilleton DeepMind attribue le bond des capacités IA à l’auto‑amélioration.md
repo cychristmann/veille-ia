@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0054.md"
 type: "document"
-community: "Alice Huang"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alice_Huang
+  - community/DeepMind
 ---
 
 # Feuilleton: DeepMind attribue le bond des capacités IA à l’auto‑amélioration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepMind]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alice_Huang
+#graphify/document #graphify/EXTRACTED #community/DeepMind

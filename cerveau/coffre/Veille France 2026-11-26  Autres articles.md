@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t6.md"
 type: "document"
-community: "Ascend"
+community: "Huawei Mate 90"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Huawei_Mate_90
 ---
 
 # Veille France 2026-11-26 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Risks of IA Medical Advice]] - `references` [EXTRACTED]
 - [[SpaceX Satellite IA Project]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ascend
+#graphify/document #graphify/EXTRACTED #community/Huawei_Mate_90

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[GNAT Foundry AI Safety Code]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
-- [[OpenAI dot]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
-- [[Veille Outils & code 2026-12-05  Autres articles]] - document - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[MAGI-2]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - document - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[gBench]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

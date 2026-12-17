@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "document"
-community: "MIT"
+community: "Gouvernement chinois"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MIT
+  - community/Gouvernement_chinois
 ---
 
 # Veille Chine 2026-11-25 : Recherche et Développement en IA
@@ -14,4 +14,4 @@ tags:
 - [[MAGI-2]] - `references` [EXTRACTED]
 - [[gBench]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MIT
+#graphify/document #graphify/EXTRACTED #community/Gouvernement_chinois

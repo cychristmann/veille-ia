@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # OpenAI
@@ -60,6 +60,7 @@ tags:
 - [[Cryptography Security]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Dario Amodei]] - `references` [EXTRACTED]
+- [[Daybreak]] - `references` [EXTRACTED]
 - [[Deutsche Telekom]] - `references` [EXTRACTED]
 - [[Donald Trump]] - `references` [EXTRACTED]
 - [[Donut Speaker]] - `references` [EXTRACTED]
@@ -68,12 +69,14 @@ tags:
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
+- [[Dynamic Weird Machine Programming]] - `references` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
 - [[Extended Riemann Hypothesis]] - `conceptually_related_to` [EXTRACTED]
-- [[FTC (États-Unis)]] - `references` [EXTRACTED]
+- [[Federal AI Agency]] - `conceptually_related_to` [EXTRACTED]
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 - [[Federal AI Regulatory Agency]] - `references` [EXTRACTED]
+- [[Federal Trade Commission]] - `references` [EXTRACTED]
 - [[Feuilleton  Escalade des cyber‑attaques et opérations de manipulation par IA]] - `references` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
 - [[Feuilleton Création de la première filiale OpenAI en Chine]] - `references` [EXTRACTED]
@@ -81,6 +84,7 @@ tags:
 - [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI pousse pour la création d'une agence fédérale américaine de régulation de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
+- [[Feuilleton Poursuites judiciaires d'États américains contre les géants de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute après la chute des sociétés liées à l'IA]] - `references` [EXTRACTED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-5.6]] - `references` [EXTRACTED]
@@ -142,7 +146,7 @@ tags:
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 - [[US Criminal Investigation]] - `references` [EXTRACTED]
-- [[US Federal AI Agency]] - `conceptually_related_to` [EXTRACTED]
+- [[US States]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - `references` [EXTRACTED]
@@ -156,6 +160,7 @@ tags:
 - [[Veille Chine 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -192,6 +197,7 @@ tags:
 - [[Veille France 2026-12-16  IA et cybersécurité  risques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  IA et recherche scientifique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  Régulation et gouvernance de l'IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
@@ -225,10 +231,11 @@ tags:
 - [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 - [[Ziff Davis]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[dots]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

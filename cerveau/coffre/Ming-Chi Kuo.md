@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "Sciences et Avenir"
+community: "Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sciences_et_Avenir
+  - community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/Sciences_et_Avenir
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA

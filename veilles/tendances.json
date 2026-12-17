@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-16T01:25+01:00",
+  "genere_a": "2026-12-17T06:54+01:00",
   "periode": {
-    "du": "2026-12-10",
-    "au": "2026-12-16",
+    "du": "2026-12-11",
+    "au": "2026-12-17",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,11 +13,11 @@
     "sec",
     "us"
   ],
-  "synthese": "Cette semaine a été marquée par une accélération marquée des lancements de modèles de pointe et d'outils d'agents autonomes, menés par des acteurs comme OpenAI, Google et Anthropic. Les questions de cybersécurité se sont intensifiées avec l'émergence d'attaques sophistiquées alimentées par l'IA et ciblant directement les infrastructures, les serveurs gouvernementaux et les outils de développement. Sur le plan géopolitique et réglementaire, les tensions autour du contrôle des puces Nvidia, des restrictions d'exportation vers la Chine et des levées de fonds colossales pour les centres de données ont dominé l'actualité. Les gouvernements et les institutions internationales ont également accentué les discussions sur la gouvernance mondiale et la création d'agences de surveillance. Enfin, les marchés financiers continuent d'observer de près la rentabilité de l'IA et la pression sur les dépenses des géants technologiques.",
+  "synthese": "La semaine écoulée a été marquée par une accélération spectaculaire des lancements de nouveaux modèles d'intelligence artificielle, à l'instar de GPT-6.3 Astra et des innovations de DeepSeek. Les questions de cybersécurité se sont intensifiées avec la multiplication des attaques et des intrusions alimentées par l'IA ciblant les gouvernements et les infrastructures. Parallèlement, le secteur est traversé par d'importants mouvements réglementaires et judiciaires, entre les poursuites engagées par plusieurs États américains contre les géants de la tech et les débats sur la gouvernance mondiale. Les investissements dans l'infrastructure, les centres de données et la puissance de calcul continuent de battre des records. Enfin, l'adoption des agents autonomes et des outils de développement progresse rapidement au sein des entreprises et des environnements de code.",
   "montants": [
     {
-      "nom": "Attaques et vulnérabilités de l'IA",
-      "explication": "La multiplication des cyberattaques pilotées par l'IA et l'exploitation de failles ciblant les outils de développement ou les serveurs gouvernementaux montrent une menace croissante. Ces incidents soulignent la nécessité urgente de sécuriser la chaîne d'approvisionnement logicielle et les agents autonomes.",
+      "nom": "Attaques et failles ciblées par IA",
+      "explication": "Les cyberattaques assistées par l'intelligence artificielle se multiplient contre les serveurs gouvernementaux, les ministères et les infrastructures critiques. Cette tendance met en lumière l'exploitation de vulnérabilités pour automatiser des intrusions et dérober des identifiants.",
       "regions": [
         "us",
         "fr",
@@ -25,115 +25,104 @@
       ]
     },
     {
-      "nom": "Contrôle des puces et sanctions",
-      "explication": "Les tensions s'intensifient autour des restrictions d'exportation, Nvidia cherchant à renforcer le contrôle de ses puces en Chine tandis que les acteurs locaux développent des alternatives puissantes. Cette rivalité technologique impacte directement les chaînes d'approvisionnement et les marchés boursiers.",
+      "nom": "Régulation et actions en justice",
+      "explication": "Les États américains et les gouvernements intensifient les poursuites judiciaires et les propositions de cadres réglementaires pour encadrer l'IA. Les discussions portent également sur la création d'agences fédérales de surveillance et sur la gouvernance mondiale.",
       "regions": [
         "us",
-        "cn",
         "fr"
       ]
     },
     {
-      "nom": "Gouvernance et régulation",
-      "explication": "Les dirigeants d'OpenAI et divers gouvernements multiplient les propositions pour encadrer l'IA, allant de la création d'agences fédérales à Washington aux appels internationaux pour une gouvernance mondiale. Le débat oppose les partisans d'une régulation stricte aux risques croissants de désinformation et d'abus.",
-      "regions": [
-        "us",
-        "fr",
-        "cn"
-      ]
-    }
-  ],
-  "retombes": [
-    {
-      "nom": "Modèles open-source locaux",
-      "explication": "L'attention médiatique initiale portée sur le partage de modèles locaux et d'outils hors ligne a cédé la place à l'actualité des grands modèles propriétaires et des agents autonomes complexes.",
+      "nom": "Évolution des modèles et agents autonomes",
+      "explication": "Le marché voit affluer de nouveaux modèles avancés et des plateformes d'agents autonomes destinés au codage et aux environnements de développement. Les acteurs majeurs déploient continuellement des fonctionnalités multimodales et de nouveaux outils de test.",
       "regions": [
         "us",
         "cn"
       ]
     }
   ],
+  "retombes": [],
   "a_surveiller": [
-    "L'évolution des discussions à Washington sur la création d'une nouvelle agence fédérale de supervision de l'IA.",
-    "L'impact concret des restrictions de livraison de puces Nvidia en Chine sur les marchés et l'industrie.",
-    "La persistance des cyberattaques automatisées exploitant des failles dans les outils de développement.",
-    "Les prochaines annonces financières et d'investissements massifs des géants technologiques dans les centres de données."
+    "L'évolution des poursuites judiciaires engagées par les États américains contre les entreprises d'intelligence artificielle.",
+    "La recrudescence des cyberattaques pilotées par l'IA ciblant les institutions gouvernementales et les chaînes d'approvisionnement.",
+    "L'impact des nouvelles régulations et propositions d'agences de surveillance sur le secteur de la tech à Washington.",
+    "La concrétisation des investissements massifs dans les centres de données et la recherche de financement pour l'infrastructure."
   ],
   "acteurs": [
     {
       "nom": "OpenAI",
-      "mentions": 101,
-      "mentions_precedentes": 81
+      "mentions": 105,
+      "mentions_precedentes": 73
     },
     {
       "nom": "Anthropic",
-      "mentions": 96,
-      "mentions_precedentes": 101
+      "mentions": 104,
+      "mentions_precedentes": 97
     },
     {
       "nom": "Google",
-      "mentions": 72,
-      "mentions_precedentes": 59
+      "mentions": 84,
+      "mentions_precedentes": 61
     },
     {
       "nom": "Microsoft",
-      "mentions": 54,
-      "mentions_precedentes": 50
+      "mentions": 51,
+      "mentions_precedentes": 60
     },
     {
       "nom": "Nvidia",
-      "mentions": 43,
+      "mentions": 40,
       "mentions_precedentes": 47
     },
     {
       "nom": "Amazon",
-      "mentions": 35,
-      "mentions_precedentes": 44
+      "mentions": 30,
+      "mentions_precedentes": 49
     },
     {
       "nom": "DeepSeek",
       "mentions": 20,
-      "mentions_precedentes": 8
+      "mentions_precedentes": 7
     },
     {
       "nom": "Meta",
-      "mentions": 15,
+      "mentions": 16,
       "mentions_precedentes": 12
     },
     {
       "nom": "Apple",
-      "mentions": 14,
-      "mentions_precedentes": 8
+      "mentions": 12,
+      "mentions_precedentes": 10
     },
     {
       "nom": "xAI",
-      "mentions": 11,
+      "mentions": 9,
       "mentions_precedentes": 8
     },
     {
       "nom": "Alibaba",
       "mentions": 5,
-      "mentions_precedentes": 17
+      "mentions_precedentes": 18
     },
     {
       "nom": "ByteDance",
-      "mentions": 5,
-      "mentions_precedentes": 6
+      "mentions": 4,
+      "mentions_precedentes": 7
     },
     {
       "nom": "Mistral",
       "mentions": 3,
-      "mentions_precedentes": 8
+      "mentions_precedentes": 5
     },
     {
       "nom": "Hugging Face",
       "mentions": 3,
-      "mentions_precedentes": 4
+      "mentions_precedentes": 3
     },
     {
       "nom": "Union européenne",
       "mentions": 3,
-      "mentions_precedentes": 2
+      "mentions_precedentes": 3
     }
   ]
 }

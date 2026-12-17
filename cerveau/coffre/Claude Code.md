@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
 ---
 
 # Claude Code
@@ -26,7 +26,7 @@ tags:
 - [[Capitec]] - `references` [EXTRACTED]
 - [[CentralSquare Technologies]] - `references` [EXTRACTED]
 - [[Chasseurs d'essaim]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [INFERRED]
+- [[Claude]] - `references` [INFERRED]
 - [[Claude Enterprise]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Ship]] - `conceptually_related_to` [INFERRED]
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
@@ -116,4 +116,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA

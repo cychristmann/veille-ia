@@ -11,6 +11,6 @@ tags:
 # Feuilleton : L'IA bouleverse la recherche scientifique et mathématique
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Claude

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0088.md"
 type: "document"
-community: "Apple AI Agent"
+community: "METR"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_AI_Agent
+  - community/METR
 ---
 
 # Feuilleton : Lancement de Skydive par OpenAI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_AI_Agent
+#graphify/document #graphify/EXTRACTED #community/METR

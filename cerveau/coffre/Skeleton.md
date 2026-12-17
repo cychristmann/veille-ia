@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Hôpital Émile-Muller"
+community: "Skeleton"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hôpital_Émile-Muller
+  - community/Skeleton
 ---
 
 # Skeleton
 
-#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller
+#graphify/concept #graphify/EXTRACTED #community/Skeleton

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Blacklight Science]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Generali]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Projet HypAIRion]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Toobit]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Veille France 2026-12-17  Industrie et financement]] - document - veilles/veille-ia-fr-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 2 communities
+- [[Veille France 2026-12-17  Industrie et financement]] - degree 10, connects to 6 communities

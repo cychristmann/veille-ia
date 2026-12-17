@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AWS Quick]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[CentralSquare Technologies]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Claude Meetings]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Meta Ads]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,22 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Qualified]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 5 communities
-- [[AWS Quick]] - degree 7, connects to 4 communities
-- [[Claude Meetings]] - degree 4, connects to 2 communities
-- [[Amplitude Wave]] - degree 2, connects to 1 community
-- [[dspy-wsp]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities

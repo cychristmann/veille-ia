@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "CNRS"
+community: "Lumbra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CNRS
+  - community/Lumbra
 ---
 
 # CNRS
 
-#graphify/concept #graphify/EXTRACTED #community/CNRS
+#graphify/concept #graphify/EXTRACTED #community/Lumbra

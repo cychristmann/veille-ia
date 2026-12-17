@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "document"
-community: "Hugging Face"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Veille_France_2026-12-11
 ---
 
 # Feuilleton : Renforcement de la lutte européenne contre les abus par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA générative (abus)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

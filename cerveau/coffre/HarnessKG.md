@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t4.md"
 type: "code"
-community: "Veille Outils & code 2026-12-09"
+community: "Veille Outils & code 2026-12-08"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Veille_Outils__code_2026-12-08
 ---
 
 # HarnessKG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-15 T4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08

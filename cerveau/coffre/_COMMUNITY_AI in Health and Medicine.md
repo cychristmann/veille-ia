@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Festival IA Pau]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Pangram]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Veille France 2026-12-01  Impact sociétal et culturel]] - document - veilles/veille-ia-fr-2026-12-01-t4.md
+- [[European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-11-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 

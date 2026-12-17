@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-09-t1.md"
-type: "code"
-community: "Mistral"
+source_file: "veilles/veille-ia-fr-2026-12-07-t5.md"
+type: "concept"
+community: "Veille France 2026-12-07"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Veille_France_2026-12-07
 ---
 
 # Figma
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mistral
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-07

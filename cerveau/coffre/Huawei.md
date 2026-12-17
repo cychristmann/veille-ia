@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-18-t1.md"
+source_file: "dossiers/2026-12-17-2.md"
 type: "concept"
 community: "Huawei"
 tags:
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[2026 Ascend Open Source Software Conference]] - `references` [EXTRACTED]
 - [[Ascend]] - `references` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
 - [[HarmonyOS]] - `references` [EXTRACTED]
 - [[Huawei Xingmang]] - `references` [EXTRACTED]
 - [[IT之家]] - `cites` [EXTRACTED]

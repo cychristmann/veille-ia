@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "Claude"
+community: "YouTube"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Claude
+  - community/YouTube
 ---
 
 # AI Agents
@@ -36,4 +36,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude
+#graphify/code #graphify/EXTRACTED #community/YouTube

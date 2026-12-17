@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-1.md"
 type: "document"
-community: "Dossier : Preuve assistée par IA de l’hypothèse de Riemann"
+community: "Veille États-Unis 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+  - community/Veille_États-Unis_2026-12-02
 ---
 
 # Dossier : Preuve assistée par IA de l’hypothèse de Riemann
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02

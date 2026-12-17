@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille États-Unis 2026-11-18 (T2)
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
+- [[Jabil]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
+- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
+- [[Veille États-Unis 2026-12-12 T2]] - document - veilles/veille-ia-us-2026-12-12-t2.md
+- [[Visa]] - code - feuilletons/f-0019.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
 
 ## Top bridge nodes
-- [[Moomoo]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 2 communities
+- [[Veille États-Unis 2026-12-12 T2]] - degree 3, connects to 1 community
+- [[Visa]] - degree 2, connects to 1 community

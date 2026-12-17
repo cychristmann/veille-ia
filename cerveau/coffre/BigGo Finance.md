@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Feuilleton : Projet de loi américain KYC pour modèles IA open source"
+community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul

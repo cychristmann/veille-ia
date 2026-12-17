@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09"
+community: "Huawei"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Huawei
 ---
 
 # National Financial Regulatory Administration (China)
@@ -14,4 +14,4 @@ tags:
 - [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - `references` [EXTRACTED]
 - [[Risque financier lié à l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/Huawei

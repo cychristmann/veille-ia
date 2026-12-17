@@ -11,6 +11,6 @@ tags:
 # Clear Rules Curbed Claude’s Sandbox Probing in Tests
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Claude

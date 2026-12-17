@@ -1,18 +1,17 @@
 ---
-source_file: "feuilletons/f-0053.md"
-type: "document"
-community: "Projet de loi américain KYC pour modèles IA"
+source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
+type: "concept"
+community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC_pour_modèles_IA
+  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 ---
 
 # Numerama
 
 ## Connections
-- [[Feuilleton Anthropic supprime Claude Dispatch]] - `cites` [EXTRACTED]
 - [[Projet de loi américain KYC pour modèles IA]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC_pour_modèles_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA

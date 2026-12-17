@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-17-t2.md"
+source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
-community: "Donald Trump"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/Veille_France_2026-12-11
 ---
 
 # Donald Trump
@@ -20,5 +20,6 @@ tags:
 - [[Veille France 2026-12-15  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Régulation et politique]] - `references` [EXTRACTED]
+- [[Xi Jinping]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

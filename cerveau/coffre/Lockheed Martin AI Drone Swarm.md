@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-13 (T1)"
+community: "Feuilleton: Amazon lève 13 milliards de dollars"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13_T1
+  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
 ---
 
 # Lockheed Martin AI Drone Swarm
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-13 (T1)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars

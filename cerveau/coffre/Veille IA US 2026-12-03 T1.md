@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t1.md"
 type: "document"
-community: "Xero"
+community: "Veille France 2026-11-28 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Xero
+  - community/Veille_France_2026-11-28__Autres_articles
 ---
 
 # Veille IA US 2026-12-03 T1
 
-#graphify/document #graphify/EXTRACTED #community/Xero
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles

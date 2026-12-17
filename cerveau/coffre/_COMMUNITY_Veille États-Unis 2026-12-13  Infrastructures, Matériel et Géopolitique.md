@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI制作《我爱我家》《爱情公寓》续集，是否涉及侵权？]] - document - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[AI机器人“组团”进商圈 (黄贝街道)]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[AI海报｜黄梅戏文化传承与发展思客会]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[Débat Mo Yan et Liu Zhenyun sur l'IA et la littérature]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[IA dans la production culturelle]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[Veille Chine 2026-12-13  Culture et création artistique]] - document - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[“洋创客”AI在中国]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[第八届海南岛国际电影节AI电影展]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[陆军《战魂》AI微短剧《白刃格斗英雄连》]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Veille États-Unis 2026-11-08]] - document - veilles/veille-ia-us-2026-11-08-t4.md
+- [[Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042]] - paper - veilles/veille-ia-us-2026-11-08-t4.md
+- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +25,15 @@ members: 9
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Shield AI]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-08]] - degree 5, connects to 3 communities
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
+- [[Palantir]] - degree 3, connects to 1 community

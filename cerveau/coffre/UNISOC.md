@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Graph Neural Networks"
+community: "FileMaker Pro"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Graph_Neural_Networks
+  - community/FileMaker_Pro
 ---
 
 # UNISOC
 
-#graphify/concept #graphify/EXTRACTED #community/Graph_Neural_Networks
+#graphify/concept #graphify/EXTRACTED #community/FileMaker_Pro

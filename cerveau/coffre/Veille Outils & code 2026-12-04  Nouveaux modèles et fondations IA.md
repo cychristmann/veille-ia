@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t3.md"
 type: "document"
-community: "MedGemma 2"
+community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
 ---
 
 # Veille Outils & code 2026-12-04 : Nouveaux modèles et fondations IA
@@ -17,4 +17,4 @@ tags:
 - [[Molmo 3]] - `references` [EXTRACTED]
 - [[Nemotron]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MedGemma_2
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale

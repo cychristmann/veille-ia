@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-21 : Plateformes et intégrations IA"
+community: "Citadel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA
+  - community/Citadel
 ---
 
 # Situational Awareness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Citadel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA
+#graphify/concept #graphify/EXTRACTED #community/Citadel

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-16-3.md"
 type: "document"
-community: "IBM"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/FBI
 ---
 
 # AI-Powered Tools Fuel Healthcare Cyber Attacks in Connecticut
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Intensification des cyberattaques assistées par IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/FBI

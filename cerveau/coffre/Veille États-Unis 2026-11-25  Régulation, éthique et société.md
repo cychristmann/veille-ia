@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t4.md"
 type: "document"
-community: "Veille France 2026-12-02"
+community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
 ---
 
 # Veille États-Unis 2026-11-25 : Régulation, éthique et société
@@ -17,4 +17,4 @@ tags:
 - [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - `cites` [EXTRACTED]
 - [[When AI Makes a Mistake, Who Is Held Accountable]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-17-t3.md"
 type: "concept"
-community: "NSA (National Security Agency)"
+community: "Veille France 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA_National_Security_Agency
+  - community/Veille_France_2026-11-17
 ---
 
 # Monsieur Cuisine Connect
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-17

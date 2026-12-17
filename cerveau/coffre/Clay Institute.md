@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Fable 5.2"
+community: "Intel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Intel
 ---
 
 # Clay Institute
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fable_52
+#graphify/code #graphify/EXTRACTED #community/Intel

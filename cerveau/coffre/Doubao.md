@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
+source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Veille France 2026-12-04 : Recherche, santé et société"
+community: "Doubao"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04__Recherche_santé_et_société
+  - community/Doubao
 ---
 
 # Doubao
@@ -22,4 +22,4 @@ tags:
 - [[Veille Chine 2026-11-30  Outils et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-08]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04__Recherche_santé_et_société
+#graphify/concept #graphify/EXTRACTED #community/Doubao

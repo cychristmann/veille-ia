@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Berkeley Researchers]] - concept - dossiers/2026-12-09-1.md
-- [[Cato Networks]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
-- [[Neuralese]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
-- [[Veille France 2026-12-11  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-11-t4.md
+- [[Bertrand Gaufryau]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Rapport IET sur l'ingénierie]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Veille France 2026-12-06  Éducation, emploi et société]] - document - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Étude Ifop pour OpenAI]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-
-## Top bridge nodes
-- [[Neuralese]] - degree 3, connects to 1 community

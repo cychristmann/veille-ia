@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0011.md"
 type: "document"
-community: "Mistral AI"
+community: "CoreWeave"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/CoreWeave
 ---
 
 # Feuilleton: Fractile atteint 7 Mds $ après tour de financement
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Fractile]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/CoreWeave

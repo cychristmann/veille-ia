@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "AAAI 2027"
+community: "Veille France 2026-12-08 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AAAI_2027
+  - community/Veille_France_2026-12-08__Autres_articles
 ---
 
 # Kong
 
-#graphify/concept #graphify/EXTRACTED #community/AAAI_2027
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Autres_articles

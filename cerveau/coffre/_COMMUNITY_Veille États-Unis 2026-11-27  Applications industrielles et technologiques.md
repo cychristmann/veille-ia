@@ -1,23 +1,19 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Veille États-Unis 2026-11-27 : Applications industrielles et technologiques
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Boeing]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Everful]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Fujitsu]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
-- [[IONOS]] - concept - dossiers/2026-11-27-2.md
-- [[Marvell]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Priyanka Sharma]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Puces photoniques IA]] - concept - dossiers/2026-11-27-2.md
-- [[Q.ANT]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Tower Semiconductor]] - concept - dossiers/2026-11-27-2.md
-- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - document - veilles/veille-ia-us-2026-11-27-t3.md
+- [[AI Chips]] - concept - dossiers/2026-11-24-2.md
+- [[ASML]] - concept - feuilletons/f-0062.md
+- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
+- [[Terafab]] - concept - dossiers/2026-11-24-2.md
+- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +23,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Salesforce]]
+- 2 edges to [[_COMMUNITY_Siemens]]
+- 2 edges to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
 - 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - degree 6, connects to 2 communities
-- [[Marvell]] - degree 3, connects to 2 communities
-- [[Fujitsu]] - degree 3, connects to 1 community
+- [[ASML]] - degree 14, connects to 8 communities

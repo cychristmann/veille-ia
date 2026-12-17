@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille France 2026-11-10 : Financement, marchés et IPO
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Acer Aspire 14 AI]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Architect Labs]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Frostbite]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Praxis Tech]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Veille France 2026-11-21  Applications industrielles & produits]] - document - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple_2]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-21  Applications industrielles & produits]] - degree 7, connects to 4 communities

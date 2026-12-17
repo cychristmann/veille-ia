@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Ollama
 ---
 
 # Veille Outils & code 2026-12-10 (T4)
@@ -15,4 +15,4 @@ tags:
 - [[Neural Hive]] - `references` [EXTRACTED]
 - [[Ollama]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Ollama

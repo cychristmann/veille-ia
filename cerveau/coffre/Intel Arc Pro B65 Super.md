@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t4.md"
 type: "concept"
-community: "Veille France 2026-12-06 : Recherche, industrie et matériel"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06__Recherche_industrie_et_matériel
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Intel Arc Pro B65 Super
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-06  Recherche, industrie et matériel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06__Recherche_industrie_et_matériel
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

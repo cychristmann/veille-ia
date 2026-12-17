@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t4.md"
 type: "code"
-community: "Delaware Proposal"
+community: "WSJ"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Delaware_Proposal
+  - community/WSJ
 ---
 
 # DERM
 
-#graphify/code #graphify/EXTRACTED #community/Delaware_Proposal
+#graphify/code #graphify/EXTRACTED #community/WSJ

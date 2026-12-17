@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "concept"
-community: "Notebookcheck.fr"
+community: "Suncly"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Notebookcheckfr
+  - community/Suncly
 ---
 
 # Notebookcheck.fr
 
-#graphify/concept #graphify/EXTRACTED #community/Notebookcheckfr
+#graphify/concept #graphify/EXTRACTED #community/Suncly

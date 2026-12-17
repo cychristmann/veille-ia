@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0039.md"
-type: "document"
-community: "Broadcom"
+source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
+type: "concept"
+community: "Veille France 2026-12-14"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/Veille_France_2026-12-14
 ---
 
 # Foro3D
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Broadcom
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-14

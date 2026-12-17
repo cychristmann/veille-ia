@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Sohu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Sohu
 ---
 
 # Sans AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[RMIT University]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Sohu

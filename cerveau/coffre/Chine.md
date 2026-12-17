@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-15-1.md"
 type: "concept"
-community: "IBM"
+community: "Veille Chine 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Veille_Chine_2026-12-06
 ---
 
 # Chine
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-06

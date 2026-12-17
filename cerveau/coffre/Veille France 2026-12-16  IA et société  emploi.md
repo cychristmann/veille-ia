@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-21"
+community: "Commission européenne"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Commission_européenne
 ---
 
 # Veille France 2026-12-16 : IA et société / emploi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Commission européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Commission_européenne

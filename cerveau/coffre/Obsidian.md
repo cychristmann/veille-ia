@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Claude Code]] - `shares_data_with` [INFERRED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]

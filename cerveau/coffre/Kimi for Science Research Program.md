@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t8.md"
 type: "concept"
-community: "DeepSeek"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/MiniMax
 ---
 
 # Kimi for Science Research Program
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Moonshot AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

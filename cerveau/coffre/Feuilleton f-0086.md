@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "document"
-community: "Ringleader"
+community: "Mon assistant numérique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ringleader
+  - community/Mon_assistant_numérique
 ---
 
 # Feuilleton f-0086
 
-#graphify/document #graphify/EXTRACTED #community/Ringleader
+#graphify/document #graphify/EXTRACTED #community/Mon_assistant_numérique

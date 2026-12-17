@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
+community: "Veille France 2026-11-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+  - community/Veille_France_2026-11-19
 ---
 
 # IA dans la production culturelle
@@ -20,4 +20,4 @@ tags:
 - [[第八届海南岛国际电影节AI电影展]] - `conceptually_related_to` [EXTRACTED]
 - [[陆军《战魂》AI微短剧《白刃格斗英雄连》]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19

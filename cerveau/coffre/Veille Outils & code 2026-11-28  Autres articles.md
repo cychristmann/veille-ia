@@ -11,6 +11,6 @@ tags:
 # Veille Outils & code 2026-11-28 : Autres articles
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Claude

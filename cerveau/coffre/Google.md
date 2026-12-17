@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
+source_file: "veilles/veille-ia-cn-2026-12-15-t5.md"
 type: "concept"
 community: "Google"
 tags:
@@ -24,12 +24,19 @@ tags:
 - [[Commission LIBE]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
 - [[Cyberattaque assistée par IA]] - `conceptually_related_to` [INFERRED]
+- [[David Tepper]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [INFERRED]
 - [[DeepMind]] - `references` [INFERRED]
+- [[Discovery Loop]] - `references` [EXTRACTED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
+- [[EU Competition Authorities]] - `references` [EXTRACTED]
+- [[Federal Trade Commission]] - `references` [EXTRACTED]
+- [[Federal Trade Commission]] - `shares_data_with` [EXTRACTED]
 - [[Feuilleton 0046]] - `references` [EXTRACTED]
 - [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - `references` [EXTRACTED]
+- [[Feuilleton Google règle les poursuites et autorise les écoles à limiter l'IA]] - `references` [EXTRACTED]
+- [[Feuilleton Poursuites judiciaires d'États américains contre les géants de l'IA]] - `references` [EXTRACTED]
 - [[Gemini]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [INFERRED]
@@ -39,6 +46,8 @@ tags:
 - [[Gemini Decision 2]] - `conceptually_related_to` [INFERRED]
 - [[Gemini Decision 2]] - `references` [EXTRACTED]
 - [[Gemini Live]] - `references` [EXTRACTED]
+- [[Gemini Live Duplex 1]] - `references` [EXTRACTED]
+- [[Gemini Notebook]] - `references` [EXTRACTED]
 - [[Google AI Plus]] - `references` [INFERRED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Google Search]] - `references` [EXTRACTED]
@@ -59,6 +68,7 @@ tags:
 - [[TPU 8tx]] - `references` [EXTRACTED]
 - [[The New York Times]] - `conceptually_related_to` [EXTRACTED]
 - [[Threat Intelligence Group]] - `references` [INFERRED]
+- [[US States]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
@@ -78,6 +88,8 @@ tags:
 - [[Veille France 2026-12-10  IA dans la société et le quotidien]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-14]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-17]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16  Intégrations et plateformes cloud IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
@@ -98,6 +110,7 @@ tags:
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T5]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
 

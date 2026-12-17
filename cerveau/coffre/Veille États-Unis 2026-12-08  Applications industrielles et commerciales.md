@@ -11,7 +11,7 @@ tags:
 # Veille États-Unis 2026-12-08 : Applications industrielles et commerciales
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Travelport]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Claude

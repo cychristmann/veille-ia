@@ -1,19 +1,26 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Veille États-Unis 2026-11-17 : Applications sectorielles de l'IA
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Help Net Security]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Korea Biomedical Review]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[South China Morning Post]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Guardian (IA)]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Japan Times]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-17-t4.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[LinkedIn]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - degree 7, connects to 2 communities
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 3 communities
+- [[Gasgoo]] - degree 3, connects to 1 community

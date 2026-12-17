@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "MoE Lightup"
+community: "Deletion Tuning"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/Deletion_Tuning
 ---
 
 # Genesis Molecular AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gilead Sciences]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/code #graphify/EXTRACTED #community/Deletion_Tuning

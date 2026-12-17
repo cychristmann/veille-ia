@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
-type: "concept"
-community: "Apple AI Agent"
+source_file: "dossiers/2026-12-16-2.md"
+type: "code"
+community: "METR"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Apple_AI_Agent
+  - community/METR
 ---
 
 # Skydive
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple_AI_Agent
+#graphify/code #graphify/EXTRACTED #community/METR

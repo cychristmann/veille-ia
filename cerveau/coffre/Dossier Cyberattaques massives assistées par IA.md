@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "document"
-community: "LeftToSolve"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LeftToSolve
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # Dossier: Cyberattaques massives assistées par IA
@@ -16,4 +16,4 @@ tags:
 - [[FBI]] - `references` [EXTRACTED]
 - [[US Department of Labor]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LeftToSolve
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

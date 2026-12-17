@@ -1,28 +1,23 @@
 ---
 type: community
-members: 15
+members: 10
 ---
 
 # Veille Chine 2026-12-02
 
-**Members:** 15 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ARPA-H]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
-- [[Andy Burnham]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Gabriel Attal]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[IA Souveraine]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
-- [[Oura]] - concept - veilles/veille-ia-us-2026-12-13-t7.md
-- [[Régulation de l'IA]] - concept - veilles/veille-ia-cn-2026-12-09-t1.md
-- [[Veille Chine 2026-12-03  Autres articles]] - document - veilles/veille-ia-cn-2026-12-03-t6.md
-- [[Veille Chine 2026-12-03  Politiques, régulation et standards]] - document - veilles/veille-ia-cn-2026-12-03-t3.md
-- [[Veille Chine 2026-12-09  Régulation et sécurité]] - document - veilles/veille-ia-cn-2026-12-09-t1.md
-- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - document - veilles/veille-ia-fr-2026-11-14-t3.md
-- [[Veille France 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - document - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Veille France 2026-12-06  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-06-t2.md
-- [[Veille États-Unis 2026-12-13  Régulation, Entreprises et Adoption]] - document - veilles/veille-ia-us-2026-12-13-t7.md
-- [[Élection présidentielle 2027]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
+- [[Gemini 4 Live Translate]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
+- [[NVIDIA GTC]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
+- [[PICO Space Pro]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
+- [[Qoder]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
+- [[Quick BI]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[Veille Chine 2026-12-02]] - document - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[中旗股份]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[深圳华强]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[瀚海学堂]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[雅砻江公司]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Commission LIBE]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 3 communities
-- [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - degree 2, connects to 1 community
-- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-02]] - degree 14, connects to 5 communities

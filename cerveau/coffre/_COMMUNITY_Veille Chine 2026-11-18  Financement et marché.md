@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille Chine 2026-11-18 : Financement et marché
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Kinexys]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling AI]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Kling Image 4.0]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[Pedestal AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Veille Chine 2026-11-18  Financement et marché]] - document - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[识渊科技]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
+- [[Ark Invest]] - concept - veilles/veille-ia-us-2026-11-21-t1.md
+- [[Franklin Templeton]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[JPMorgan Chase]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[Signal]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[United Airlines]] - concept - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille France 2026-11-23  Risques et cybersécurité]] - document - veilles/veille-ia-fr-2026-11-23-t3.md
+- [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - document - veilles/veille-ia-us-2026-11-21-t1.md
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - document - veilles/veille-ia-us-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +26,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_METR_1]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
 
 ## Top bridge nodes
-- [[Kling AI]] - degree 3, connects to 1 community
-- [[Kinexys]] - degree 2, connects to 1 community
+- [[Signal]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - degree 5, connects to 1 community
+- [[United Airlines]] - degree 3, connects to 1 community

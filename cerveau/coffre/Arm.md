@@ -1,13 +1,16 @@
 ---
-source_file: "dossiers/2026-11-13-1.md"
+source_file: "veilles/veille-ia-cn-2026-12-17-t2.md"
 type: "concept"
-community: "Veille IA US 2026-12-03 T2"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T2
+  - community/ICAID
 ---
 
 # Arm
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2
+## Connections
+- [[Anthropic]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/ICAID

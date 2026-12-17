@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-15-t4.md"
+source_file: "veilles/veille-ia-cn-2026-12-15-t5.md"
 type: "document"
-community: "IA dans la production culturelle"
+community: "modèle artex"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IA_dans_la_production_culturelle
+  - community/modèle_artex
 ---
 
 # Veille Chine 2026-12-15
@@ -19,4 +19,4 @@ tags:
 - [[安凯微 (Ankai Micro)]] - `cites` [EXTRACTED]
 - [[银河通用 (Galaxy General)]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IA_dans_la_production_culturelle
+#graphify/document #graphify/EXTRACTED #community/modèle_artex

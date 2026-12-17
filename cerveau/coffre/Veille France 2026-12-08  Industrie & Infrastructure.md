@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t2.md"
 type: "document"
-community: "Emmanuel Macron"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Emmanuel_Macron
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Veille France 2026-12-08 : Industrie & Infrastructure
@@ -20,4 +20,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[SK Hynix]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Emmanuel_Macron
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -11,7 +11,7 @@ tags:
 # Greenlight
 
 ## Connections
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-14  Infrastructure et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-08  Agents IA & Applications]] - `references` [EXTRACTED]

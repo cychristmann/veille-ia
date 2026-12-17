@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "concept"
-community: "Amazon"
+community: "Veille Outils & code 2026-11-17 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Outils__code_2026-11-17_T3
 ---
 
 # Omnii Defense
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "MedGemma 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/MedGemma_2
 ---
 
 # Gemma 4
@@ -16,4 +16,4 @@ tags:
 - [[MedGemma 2]] - `references` [EXTRACTED]
 - [[Nimble]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/MedGemma_2

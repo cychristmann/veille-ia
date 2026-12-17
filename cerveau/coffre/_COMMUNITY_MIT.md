@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # MIT
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[MAGI-2]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[Veille Chine 2026-11-25  Recherche et Développement en IA]] - document - veilles/veille-ia-cn-2026-11-25-t1.md
-- [[gBench]] - concept - veilles/veille-ia-cn-2026-11-25-t1.md
+- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
+- [[MIT]] - code - dossiers/2026-11-21-3.md
+- [[Mayo Clinic]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - document - veilles/veille-ia-us-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +19,11 @@ members: 3
 TABLE source_file, type FROM #community/MIT
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
+
+## Top bridge nodes
+- [[MIT]] - degree 3, connects to 1 community
+- [[Andrew Sutherland]] - degree 2, connects to 1 community

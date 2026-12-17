@@ -16,7 +16,7 @@ members: 12
 - [[Kling 4.5]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
 - [[Lyria 4]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
 - [[Manhattan]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Mochi 2]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Mochi 2]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
 - [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - document - veilles/veille-ia-dev-2026-12-15-t3.md
 - [[Veille Outils & code 2026-12-15 T5]] - document - veilles/veille-ia-dev-2026-12-15-t5.md
 - [[WeftCut]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
@@ -30,9 +30,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes

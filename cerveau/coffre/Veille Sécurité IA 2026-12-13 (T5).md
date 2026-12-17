@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-13-t5.md"
 type: "document"
-community: "2026 APAC Tech and Engineering Intelligence Conference"
+community: "LLM 0.37.3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
+  - community/LLM_0373
 ---
 
 # Veille Sécurité IA 2026-12-13 (T5)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Security Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
+#graphify/document #graphify/EXTRACTED #community/LLM_0373

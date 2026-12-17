@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-1.md"
 type: "document"
-community: "Dossier : IA et découvertes scientifiques"
+community: "Blue J"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__IA_et_découvertes_scientifiques
+  - community/Blue_J
 ---
 
 # Dossier: L'IA menace la cryptographie
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques
+#graphify/document #graphify/EXTRACTED #community/Blue_J

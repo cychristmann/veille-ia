@@ -11,6 +11,7 @@ tags:
 # Veille Outils & code 2026-12-01
 
 ## Connections
+- [[AI Guard]] - `cites` [EXTRACTED]
 - [[AWS Amplify]] - `cites` [EXTRACTED]
 - [[Copilot]] - `cites` [EXTRACTED]
 - [[DR Tulu 2]] - `references` [EXTRACTED]
@@ -20,6 +21,5 @@ tags:
 - [[Linux Kernel Squashfs]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[Red Hat AI]] - `cites` [EXTRACTED]
-- [[Zscaler AI Guard]] - `cites` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

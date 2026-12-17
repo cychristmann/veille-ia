@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t4.md"
 type: "document"
-community: "YouTube"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Amazon
 ---
 
 # Veille France 2026-11-27
@@ -34,4 +34,4 @@ tags:
 - [[TendanceHotellerie]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/YouTube
+#graphify/document #graphify/EXTRACTED #community/Amazon

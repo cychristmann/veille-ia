@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # 芯海科技 K7 系列车规 ASIL-D MCU
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-29  IA industrielle et robotique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

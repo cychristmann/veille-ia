@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
+source_file: "feuilletons/f-0084.md"
 type: "concept"
 community: "DeepSeek"
 tags:
@@ -23,9 +23,11 @@ tags:
 - [[Dossier DeepSeek IPO 2026]] - `references` [EXTRACTED]
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Département de la Sécurité intérieure (USA)]] - `references` [EXTRACTED]
+- [[Huawei]] - `references` [EXTRACTED]
 - [[LobsterAI 3.0]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Open Weights Models]] - `conceptually_related_to` [INFERRED]
 - [[R1 Model]] - `references` [EXTRACTED]
 - [[React 19]] - `references` [EXTRACTED]

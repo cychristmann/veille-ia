@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-1.md"
 type: "concept"
-community: "Aolian (Shanghai) Supply Chain Management"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aolian_Shanghai_Supply_Chain_Management
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Stephen Anthony Bonovich
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aolian (Shanghai) Supply Chain Management]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

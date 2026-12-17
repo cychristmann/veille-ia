@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "ChatGPT"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Turing Architecture
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton 0049]] - `references` [EXTRACTED]
 - [[VLA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

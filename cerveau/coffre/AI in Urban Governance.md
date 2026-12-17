@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t1.md"
 type: "concept"
-community: "Blaze AutoPose 2.0"
+community: "Bristol Myers Squibb (BMS)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Blaze_AutoPose_20
+  - community/Bristol_Myers_Squibb_BMS
 ---
 
 # AI in Urban Governance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-02 Gouvernance et services publics]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Blaze_AutoPose_20
+#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS

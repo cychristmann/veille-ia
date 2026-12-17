@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Claude_1]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Claude

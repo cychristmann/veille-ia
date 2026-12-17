@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "document"
-community: "Meta"
+community: "Veille France 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-11-29
 ---
 
 # Veille États-Unis 2026-11-24 : Produits, Services & Expériences utilisateur
@@ -14,4 +14,4 @@ tags:
 - [[ABB]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-29

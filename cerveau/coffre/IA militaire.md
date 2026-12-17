@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0023.md"
 type: "concept"
-community: "Alpamayo 2 Edge"
+community: "CVS Health"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/CVS_Health
 ---
 
 # IA militaire
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/concept #graphify/EXTRACTED #community/CVS_Health

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-07"
+community: "Veille États-Unis 2026-11-27 : Applications industrielles et technologiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07
+  - community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
 ---
 
 # Terafab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASML]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques

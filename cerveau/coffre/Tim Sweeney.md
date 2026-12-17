@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t3.md"
 type: "concept"
-community: "Tim Sweeney"
+community: "Rongshu Investment"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tim_Sweeney
+  - community/Rongshu_Investment
 ---
 
 # Tim Sweeney
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-16  IA créative et médias]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tim_Sweeney
+#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-16-2.md"
 type: "code"
-community: "Apple AI Agent"
+community: "METR"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Apple_AI_Agent
+  - community/METR
 ---
 
 # GPT-6.1 Terra
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Apple_AI_Agent
+#graphify/code #graphify/EXTRACTED #community/METR

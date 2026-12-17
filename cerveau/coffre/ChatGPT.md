@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0019.md"
-type: "code"
+source_file: "veilles/veille-ia-fr-2026-11-28-t5.md"
+type: "concept"
 community: "ChatGPT"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/ChatGPT
 ---
@@ -17,7 +17,7 @@ tags:
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[ChatGPT Wallet]] - `references` [EXTRACTED]
-- [[Claude_1]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Dossier L’IA comme solution à la pénurie de compétences]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[Leboncoin]] - `references` [EXTRACTED]
@@ -31,6 +31,7 @@ tags:
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[UPLIKE]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28  Médias, création et droit]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30  Marché et finance de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - `references` [EXTRACTED]
@@ -45,4 +46,4 @@ tags:
 - [[Visa]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

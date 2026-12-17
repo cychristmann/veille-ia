@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
+source_file: "veilles/veille-ia-cn-2026-11-10-t1.md"
 type: "concept"
 community: "AMD"
 tags:
@@ -14,6 +14,7 @@ tags:
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - `references` [EXTRACTED]
 - [[David Tepper]] - `references` [EXTRACTED]
 - [[Feuilleton 0038]] - `references` [EXTRACTED]
+- [[Jotunn8]] - `conceptually_related_to` [EXTRACTED]
 - [[Li Feifei]] - `references` [EXTRACTED]
 - [[Neysa Networks]] - `references` [EXTRACTED]
 - [[Unsloth]] - `conceptually_related_to` [INFERRED]
