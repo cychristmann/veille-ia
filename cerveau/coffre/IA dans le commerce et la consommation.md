@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t3.md"
 type: "concept"
-community: "YouTube"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/US_Legislation_on_AI
 ---
 
 # IA dans le commerce et la consommation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

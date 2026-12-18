@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[ASUS AI POD]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[NVIDIA Vera Rubin NVL72]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[Safari 27.3]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[The BEACON Project]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[Veille Outils & code 2026-12-18 (t7)]] - document - veilles/veille-ia-dev-2026-12-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 

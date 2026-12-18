@@ -20,6 +20,7 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Code Mode]] - `references` [INFERRED]
 - [[Copilot]] - `references` [EXTRACTED]
+- [[Copilot]] - `references` [INFERRED]
 - [[Datasette]] - `implements` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 - [[FXCubic MCP Server]] - `implements` [EXTRACTED]
@@ -36,6 +37,7 @@ tags:
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-12]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - `references` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol

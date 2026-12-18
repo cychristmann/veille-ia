@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0002.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Veille États-Unis 2026-11-08 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_États-Unis_2026-11-08__Autres_articles
 ---
 
 # Suno AI
@@ -15,4 +15,4 @@ tags:
 - [[Eminem Music Rights Owners]] - `references` [EXTRACTED]
 - [[Feuilleton  Suno AI poursuivi de nouveau pour violation de droits d’auteur]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles

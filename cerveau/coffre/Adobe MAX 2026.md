@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17
+  - community/Veille_France_2026-12-11
 ---
 
 # Adobe MAX 2026
@@ -16,4 +16,4 @@ tags:
 - [[Veille Chine 2026-11-11  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-13  Applications & Outils IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

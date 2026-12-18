@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
-type: "concept"
-community: "IBM"
+source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
+type: "code"
+community: "Veille Outils & code 2026-12-01"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Veille_Outils__code_2026-12-01
 ---
 
 # Foundry
@@ -15,4 +15,4 @@ tags:
 - [[Torus]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-01

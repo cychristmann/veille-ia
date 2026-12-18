@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-3.md"
 type: "concept"
-community: "LeftToSolve"
+community: "Datasette"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LeftToSolve
+  - community/Datasette
 ---
 
 # OEIS
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LeftToSolve]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LeftToSolve
+#graphify/concept #graphify/EXTRACTED #community/Datasette

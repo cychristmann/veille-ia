@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Propriété intellectuelle et IA]] - concept - veilles/veille-ia-cn-2026-12-03-t5.md
-- [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - document - veilles/veille-ia-cn-2026-12-03-t5.md
+- [[Agent Client Protocol (ACP)]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
+- [[Symposium]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

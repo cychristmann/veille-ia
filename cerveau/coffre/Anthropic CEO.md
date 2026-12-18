@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t5.md"
 type: "concept"
-community: "Consommation d'eau de l'IA"
+community: "Cyber Shield"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Consommation_deau_de_lIA
+  - community/Cyber_Shield
 ---
 
 # Anthropic CEO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Consommation_deau_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Cyber_Shield

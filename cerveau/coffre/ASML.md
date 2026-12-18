@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-27 : Applications industrielles et technologiques"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
+  - community/ASML
 ---
 
 # ASML
@@ -26,4 +26,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Zeiss]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
+#graphify/concept #graphify/EXTRACTED #community/ASML

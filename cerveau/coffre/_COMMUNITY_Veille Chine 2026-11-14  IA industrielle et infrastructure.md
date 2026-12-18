@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-14  IA industrielle et infrastructure]] - document - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[天神之眼系统]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[比亚迪辅助驾驶车型保有量超 419 万辆]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[浙江算力规模超198EFLOPS]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[百度智能云战略合作]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
+- [[Google FTC Settlement]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Nvidia AI Chip Exports]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Springfield AI Moratorium]] - concept - veilles/veille-ia-us-2026-12-18-t2.md
+- [[Veille États-Unis 2026-12-18 (Régulation)]] - document - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Veille États-Unis 2026-12-18 (Éducation)]] - document - veilles/veille-ia-us-2026-12-18-t2.md
 
 ## Live Query (requires Dataview plugin)
 

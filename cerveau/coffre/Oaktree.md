@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "S&P 500"
+community: "Kairos Materials"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SP_500
+  - community/Kairos_Materials
 ---
 
 # Oaktree
 
-#graphify/concept #graphify/EXTRACTED #community/SP_500
+#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials

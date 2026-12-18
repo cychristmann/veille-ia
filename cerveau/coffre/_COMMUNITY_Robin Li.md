@@ -1,27 +1,19 @@
 ---
 type: community
-members: 14
+members: 6
 ---
 
 # Robin Li
 
-**Members:** 14 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Embodied AI (具身智能)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
+- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +21,9 @@ members: 14
 TABLE source_file, type FROM #community/Robin_Li
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+
+## Top bridge nodes
+- [[Robin Li]] - degree 6, connects to 1 community

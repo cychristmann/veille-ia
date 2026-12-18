@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/FBI
 ---
 
 # Agents.md
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Hulud]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/concept #graphify/EXTRACTED #community/FBI

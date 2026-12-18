@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Veille Outils & code 2026-12-05
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
+- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[蚂蚁灵影 (Ant Lingying)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +32,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
-- [[Andrej Karpathy]] - degree 5, connects to 1 community
+- [[Xiaomi]] - degree 3, connects to 2 communities
+- [[Veille Chine 2026-12-07]] - degree 11, connects to 1 community

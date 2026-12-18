@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille États-Unis 2026-11-18 (T2)
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Jabil]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Veille États-Unis 2026-12-12 T2]] - document - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Visa]] - code - feuilletons/f-0019.md
+- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
+- [[Jotunn8]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[La Redoute]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Mistral Vibe]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Veille France 2026-12-17]] - document - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
+- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Vsora]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_AMD_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-12-12 T2]] - degree 3, connects to 1 community
-- [[Visa]] - degree 2, connects to 1 community
+- [[Jotunn8]] - degree 4, connects to 3 communities
+- [[Veille France 2026-12-17]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 2 communities

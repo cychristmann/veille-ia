@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "concept"
-community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+  - community/JPMorgan
 ---
 
 # JPMorgan
@@ -22,4 +22,4 @@ tags:
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

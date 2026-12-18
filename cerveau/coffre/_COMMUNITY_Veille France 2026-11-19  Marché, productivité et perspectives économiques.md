@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Veille France 2026-11-19 : Marché, productivité et perspectives économiques
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Mistral Large 4]] - concept - dossiers/2026-12-11-3.md
-- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
-- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[SkipLabs]] - concept - dossiers/2026-12-08-1.md
-- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[AT&T]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
+- [[Ayar Labs]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[MediaTek]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Rivian]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
+- [[TSMC]] - code - feuilletons/f-0001.md
+- [[TrustHouse.AI]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
+- [[Veille États-Unis 2026-12-12]] - document - veilles/veille-ia-us-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,22 +24,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Microsoft_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_2]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Mistral]] - degree 12, connects to 6 communities
-- [[Orange]] - degree 4, connects to 2 communities
-- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
-- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
-- [[Open Weights Models]] - degree 2, connects to 1 community
+- [[TSMC]] - degree 7, connects to 4 communities
+- [[Veille États-Unis 2026-12-12]] - degree 7, connects to 4 communities
+- [[Rivian]] - degree 3, connects to 1 community

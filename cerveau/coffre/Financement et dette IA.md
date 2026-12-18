@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t4.md"
 type: "concept"
-community: "YouTube"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/US_Legislation_on_AI
 ---
 
 # Financement et dette IA
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-30  Marché et finance de l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

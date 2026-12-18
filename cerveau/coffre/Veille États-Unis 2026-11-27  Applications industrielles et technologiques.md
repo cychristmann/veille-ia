@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-27 : Applications industrielles et technologiques"
+community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
+  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
 ---
 
 # Veille États-Unis 2026-11-27 : Applications industrielles et technologiques
@@ -18,4 +18,4 @@ tags:
 - [[Q.ANT]] - `cites` [EXTRACTED]
 - [[Salesforce]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA

@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Mistral Vibe]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,14 +29,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Snowflake]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Codex]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
-- [[Lovable]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 1 community
-- [[GitLab]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-26]] - degree 13, connects to 7 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community

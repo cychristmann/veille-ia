@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t1.md"
 type: "document"
-community: "UT Health San Antonio"
+community: "Blaze AutoPose 2.0"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/UT_Health_San_Antonio
+  - community/Blaze_AutoPose_20
 ---
 
 # Veille États-Unis 2026-11-14 : Incident FAA et Intelligence Artificielle
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[SMART AI System]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/UT_Health_San_Antonio
+#graphify/document #graphify/EXTRACTED #community/Blaze_AutoPose_20

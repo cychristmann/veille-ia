@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t3.md"
 type: "document"
-community: "Tencent"
+community: "Veille Chine 2026-12-04 : Industrie et applications sectorielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Veille_Chine_2026-12-04__Industrie_et_applications_sectorielles
 ---
 
 # Veille Chine 2026-12-04 : Industrie et applications sectorielles
@@ -19,4 +19,4 @@ tags:
 - [[Southern Power Grid]] - `references` [EXTRACTED]
 - [[Wuxi AI Industry]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-04__Industrie_et_applications_sectorielles

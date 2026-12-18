@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "concept"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Okta
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier Escalade des cyber-attaques assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

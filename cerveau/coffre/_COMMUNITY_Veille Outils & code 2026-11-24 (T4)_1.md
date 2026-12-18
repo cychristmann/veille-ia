@@ -8,7 +8,7 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[CircleCI]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[CircleCI]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
 - [[GitHub Issue Statuses and Repository Boards]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
 - [[Ladybird Browser]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
 - [[Netflix SDLC]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
@@ -23,12 +23,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_2]]
 - 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-11-14 : Autres articles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Cohere Transcribe 2]] - concept - veilles/veille-ia-dev-2026-12-08-t6.md
+- [[Kindo]] - concept - veilles/veille-ia-dev-2026-11-16-t4.md
+- [[Veille Outils & code 2026-11-16  Plateformes, marchés et produits IA]] - document - veilles/veille-ia-dev-2026-11-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 

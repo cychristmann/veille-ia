@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-3.md"
 type: "concept"
-community: "Commission LIBE"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Commission_LIBE
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # Commission LIBE
@@ -18,4 +18,4 @@ tags:
 - [[Grok]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Commission_LIBE
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4

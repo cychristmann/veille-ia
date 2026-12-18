@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "concept"
-community: "FBI"
+community: "Veille États-Unis 2026-12-03"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_États-Unis_2026-12-03
 ---
 
 # Lilly Endowment
@@ -14,4 +14,4 @@ tags:
 - [[Grace College]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03

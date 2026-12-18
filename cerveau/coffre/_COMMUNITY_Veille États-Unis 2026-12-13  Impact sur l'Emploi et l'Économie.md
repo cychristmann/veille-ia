@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille États-Unis 2026-12-13 : Impact sur l'Emploi et l'Économie
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Faire la guerre avec l’IA  Pour l’Ukraine, un cas de conscience moral et politique]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Gemini 4 Hydrogène]] - concept - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Kitesurf  Cloudflare libère le code source de son navigateur pour agents IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[La IA generativa divide a los desarrolladores]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[OT Montlouis-Vouvray chatbot sans IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[SambaNova associe les GPU Intel au SN50]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Veille France 2026-11-16]] - document - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Wotton Kearney déploie l’IA juridique Harvey]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +23,9 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-13__Impact_sur_lEmploi_et_lÉconomie
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Apple_1]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-16]] - degree 8, connects to 1 community

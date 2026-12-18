@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-08"
+community: "Copilot Fusion"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-08
+  - community/Copilot_Fusion
 ---
 
 # Veille Outils & code 2026-12-15 T4
@@ -15,4 +15,4 @@ tags:
 - [[Groundcover]] - `references` [EXTRACTED]
 - [[HarnessKG]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08
+#graphify/document #graphify/EXTRACTED #community/Copilot_Fusion

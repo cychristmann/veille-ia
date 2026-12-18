@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t6.md"
 type: "document"
-community: "Qualified"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qualified
+  - community/SpaceX
 ---
 
 # Veille Chine 2026-11-20 : Éducation & Médias
@@ -16,4 +16,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Xiaomi]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qualified
+#graphify/document #graphify/EXTRACTED #community/SpaceX

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t5.md"
 type: "concept"
-community: "YouTube"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/US_Legislation_on_AI
 ---
 
 # Fed (Réserve fédérale)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Financement et dette IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

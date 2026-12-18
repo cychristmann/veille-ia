@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Arduino]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Arista Networks]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Brian Armstrong]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
-- [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Databricks]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - document - veilles/veille-ia-us-2026-11-14-t3.md
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - document - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - document - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Perplexity]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Alice Huang]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - degree 4, connects to 2 communities
-- [[Coinbase]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 4 communities
+- [[Mozilla]] - degree 3, connects to 1 community

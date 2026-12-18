@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Veille Chine 2026-11-15 : Politiques publiques et gouvernance de l’IA
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[LG Energy Solution]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[Samsung SDI]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t6.md
+- [[F5 BIG-IP]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[GitHub Bug Bounty Program]] - concept - veilles/veille-ia-sec-2026-12-13-t4.md
+- [[Tracebit AI Defense Research]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[Veille Sécurité IA 2026-12-12]] - document - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[Veille Sécurité IA 2026-12-13 (T4)]] - document - veilles/veille-ia-sec-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_3]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - degree 4, connects to 2 communities
+- [[Veille Sécurité IA 2026-12-12]] - degree 5, connects to 2 communities

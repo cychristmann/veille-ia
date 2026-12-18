@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-16-2.md"
 type: "concept"
-community: "METR"
+community: "Skydive"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/METR
+  - community/Skydive
 ---
 
 # Ari Weinstein
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Frontier Interfaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/METR
+#graphify/concept #graphify/EXTRACTED #community/Skydive

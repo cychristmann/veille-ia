@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t3.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/GPT-63_Astra
 ---
 
 # Federal Cybersecurity Review
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trump]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

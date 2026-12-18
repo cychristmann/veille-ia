@@ -12,7 +12,7 @@ members: 9
 - [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
 - [[Feuilleton 0038]] - document - feuilletons/f-0038.md
 - [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
+- [[Intel]] - concept - dossiers/2026-11-24-2.md
 - [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
 - [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
 - [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
@@ -26,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_AMD_1]]
 
 ## Top bridge nodes
 - [[Intel]] - degree 8, connects to 2 communities

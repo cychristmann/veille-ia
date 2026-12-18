@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+source_file: "veilles/veille-ia-us-2026-11-08-t1.md"
 type: "code"
 community: "Cisco"
 tags:

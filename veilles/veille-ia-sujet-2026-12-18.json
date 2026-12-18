@@ -1,0 +1,1128 @@
+{
+  "region": "sujet",
+  "genere_a": "2026-12-18T06:25:34.590972+01:00",
+  "heures": 48,
+  "nombre_demande": 25,
+  "nombre_articles": 25,
+  "synthese": "Les dernières heures ont été marquées par une avalanche d’annonces de Perplexity : de nouveaux agents de codage multi‑modèles sont déployés sur le cloud, le Mac et la ligne de commande, avec un CEO qui détaille ces innovations. La société se démarque également dans les classements d’efficacité, atteignant 60,2 sur l’Artificial Analysis Coding Agent Index et lançant le modèle ouvert Hydra 1 Flash, accompagné de benchmarks. Sur le plan de la sécurité, Perplexity introduit le système Guardian 1 Decider pour contrôler les sessions d’agents IA et affirme que ses agents assurent presque toutes ses opérations sécuritaires. Enfin, la société renforce sa position financière avec une levée de fonds valorisant l’entreprise à 35 milliards de dollars.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont été marquées par une avalanche d’annonces de Perplexity : de nouveaux agents de codage multi‑modèles sont déployés sur le cloud, le Mac et la ligne de commande, avec un CEO qui détaille ces innovations. La société se démarque également dans les classements d’efficacité, atteignant 60,2 sur l’Artificial Analysis Coding Agent Index et lançant le modèle ouvert Hydra 1 Flash, accompagné de benchmarks. Sur le plan de la sécurité, Perplexity introduit le système Guardian 1 Decider pour contrôler les sessions d’agents IA et affirme que ses agents assurent presque toutes ses opérations sécuritaires. Enfin, la société renforce sa position financière avec une levée de fonds valorisant l’entreprise à 35 milliards de dollars."
+  },
+  "sources_en_echec": [
+    "The Register",
+    "The Register (sécurité)",
+    "UnderNews"
+  ],
+  "flux_lus": {
+    "ActuIA": [
+      15,
+      0,
+      4,
+      "2026-12-17"
+    ],
+    "Le Big Data": [
+      10,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "Blog du Modérateur": [
+      30,
+      1,
+      6,
+      "2026-12-17"
+    ],
+    "Siècle Digital": [
+      20,
+      0,
+      12,
+      "2026-12-17"
+    ],
+    "Numerama": [
+      15,
+      0,
+      15,
+      "2026-12-17"
+    ],
+    "Frandroid": [
+      15,
+      0,
+      15,
+      "2026-12-17"
+    ],
+    "Journal du Geek": [
+      30,
+      0,
+      30,
+      "2026-12-17"
+    ],
+    "01net": [
+      30,
+      0,
+      30,
+      "2026-12-18"
+    ],
+    "Les Numériques": [
+      40,
+      0,
+      40,
+      "2026-12-18"
+    ],
+    "ZDNet": [
+      50,
+      0,
+      31,
+      "2026-12-17"
+    ],
+    "Clubic": [
+      50,
+      0,
+      50,
+      "2026-12-18"
+    ],
+    "Presse-citron": [
+      30,
+      0,
+      30,
+      "2026-12-17"
+    ],
+    "Next": [
+      50,
+      0,
+      29,
+      "2026-12-17"
+    ],
+    "Korben": [
+      51,
+      0,
+      24,
+      "2026-12-17"
+    ],
+    "Maddyness": [
+      10,
+      0,
+      9,
+      "2026-12-17"
+    ],
+    "FrenchWeb": [
+      30,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "JDN": [
+      60,
+      0,
+      60,
+      "2026-12-17"
+    ],
+    "Le Monde Pixels": [
+      20,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "Brief IA": [
+      50,
+      0,
+      50,
+      "2026-12-18"
+    ],
+    "La Crème Du Gaming": [
+      50,
+      0,
+      50,
+      "2026-12-18"
+    ],
+    "Martin Cid Magazine": [
+      10,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "Foro3D": [
+      200,
+      0,
+      200,
+      "2026-12-18"
+    ],
+    "Servicesmobiles.fr": [
+      20,
+      0,
+      17,
+      "2026-12-17"
+    ],
+    "Le Monde Informatique": [
+      50,
+      1,
+      42,
+      "2026-12-17"
+    ],
+    "Le Figaro (High-Tech)": [
+      20,
+      0,
+      4,
+      "2026-12-17"
+    ],
+    "BlogNT": [
+      10,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "Business AM": [
+      100,
+      0,
+      100,
+      "2026-12-18"
+    ],
+    "Quartz en Français": [
+      50,
+      0,
+      50,
+      "2026-12-18"
+    ],
+    "NeoTeo": [
+      50,
+      0,
+      50,
+      "2026-12-18"
+    ],
+    "lefilia.fr": [
+      50,
+      1,
+      50,
+      "2026-12-17"
+    ],
+    "TechCrunch": [
+      20,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "The Verge": [
+      10,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "Wired": [
+      10,
+      0,
+      9,
+      "2026-12-17"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      6,
+      "2026-12-17"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      4,
+      "2026-12-17"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      13,
+      "2026-12-17"
+    ],
+    "Engadget": [
+      20,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "CNBC": [
+      30,
+      0,
+      30,
+      "2026-12-18"
+    ],
+    "The New York Times": [
+      40,
+      0,
+      26,
+      "2026-12-17"
+    ],
+    "The Information": [
+      20,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "Cisco Blogs": [
+      9,
+      0,
+      8,
+      "2026-12-17"
+    ],
+    "SC Media": [
+      10,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "SiliconANGLE": [
+      30,
+      1,
+      30,
+      "2026-12-18"
+    ],
+    "The Decoder": [
+      10,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "MarkTechPost": [
+      10,
+      2,
+      8,
+      "2026-12-18"
+    ],
+    "Bloomberg Technology": [
+      20,
+      0,
+      19,
+      "2026-12-18"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      0,
+      23,
+      "2026-12-18"
+    ],
+    "CASRAI": [
+      50,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      42,
+      "2026-12-17"
+    ],
+    "Mashable": [
+      100,
+      0,
+      100,
+      "2026-12-18"
+    ],
+    "Fortune": [
+      10,
+      0,
+      5,
+      "2026-12-18"
+    ],
+    "PYMNTS.com": [
+      10,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "Startup Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "Benzinga": [
+      25,
+      0,
+      25,
+      "2026-12-17"
+    ],
+    "GeekWire": [
+      35,
+      0,
+      8,
+      "2026-12-17"
+    ],
+    "TechTarget": [
+      10,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "Crypto Briefing": [
+      30,
+      0,
+      30,
+      "2026-12-18"
+    ],
+    "Superpower Daily": [
+      50,
+      1,
+      50,
+      "2026-12-18"
+    ],
+    "PPC Land": [
+      100,
+      0,
+      100,
+      "2026-12-18"
+    ],
+    "量子位": [
+      10,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "IT之家": [
+      60,
+      0,
+      60,
+      "2026-12-18"
+    ],
+    "TechNode": [
+      2000,
+      0,
+      17,
+      "2026-12-18"
+    ],
+    "Pandaily": [
+      20,
+      0,
+      18,
+      "2026-12-18"
+    ],
+    "SCMP Tech": [
+      50,
+      0,
+      19,
+      "2026-12-18"
+    ],
+    "InfoQ.cn": [
+      20,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "智东西": [
+      20,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "雷峰网": [
+      20,
+      0,
+      20,
+      "2026-12-17"
+    ],
+    "GitHub Changelog": [
+      10,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "GitHub Blog": [
+      10,
+      0,
+      2,
+      "2026-12-17"
+    ],
+    "Simon Willison": [
+      30,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "Hugging Face": [
+      944,
+      0,
+      6,
+      "2026-12-18"
+    ],
+    "Latent Space": [
+      20,
+      0,
+      5,
+      "2026-12-18"
+    ],
+    "The New Stack": [
+      26,
+      0,
+      19,
+      "2026-12-17"
+    ],
+    "InfoQ": [
+      15,
+      0,
+      4,
+      "2026-12-17"
+    ],
+    "InfoWorld": [
+      20,
+      0,
+      5,
+      "2026-12-18"
+    ],
+    "Hacker News": [
+      20,
+      0,
+      20,
+      "2026-12-18"
+    ],
+    "dev.to": [
+      12,
+      0,
+      12,
+      "2026-12-18"
+    ],
+    "OpenAI": [
+      1474,
+      0,
+      2,
+      "2026-12-17"
+    ],
+    "Product Hunt": [
+      50,
+      0,
+      15,
+      "2026-12-16"
+    ],
+    "Vercel": [
+      100,
+      0,
+      8,
+      "2026-12-17"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      0,
+      "2026-12-10"
+    ],
+    "Cursor": [
+      50,
+      0,
+      0,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      0,
+      9,
+      "2026-12-17"
+    ],
+    "Towards Data Science": [
+      20,
+      0,
+      4,
+      "2026-12-17"
+    ],
+    "HackerNoon": [
+      20,
+      0,
+      20,
+      "2026-12-17"
+    ],
+    "DevOps.com": [
+      50,
+      0,
+      14,
+      "2026-12-18"
+    ],
+    "IT Brief Australia": [
+      10,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "news.lavx.hu": [
+      50,
+      0,
+      50,
+      "2026-12-18"
+    ],
+    "TOKENPOST": [
+      50,
+      0,
+      50,
+      "2026-12-18"
+    ],
+    "KDnuggets": [
+      60,
+      0,
+      60,
+      "2026-12-18"
+    ],
+    "explainx.ai": [
+      60,
+      0,
+      60,
+      "2026-12-18"
+    ],
+    "The Hacker News": [
+      50,
+      0,
+      27,
+      "2026-12-18"
+    ],
+    "BleepingComputer": [
+      15,
+      0,
+      15,
+      "2026-12-17"
+    ],
+    "SecurityWeek": [
+      10,
+      0,
+      10,
+      "2026-12-17"
+    ],
+    "Dark Reading": [
+      50,
+      0,
+      7,
+      "2026-12-17"
+    ],
+    "Help Net Security": [
+      10,
+      0,
+      10,
+      "2026-12-18"
+    ],
+    "CSO Online": [
+      20,
+      0,
+      9,
+      "2026-12-18"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      4,
+      "2026-12-17"
+    ],
+    "Google Actualités": [
+      57,
+      57,
+      57,
+      "2026-12-18"
+    ]
+  },
+  "titre_section": "sujet du moment : Perplexity",
+  "themes": [
+    {
+      "nom": "Lancements de coding agents et outils",
+      "resume": "De nombreux articles annoncent le déploiement de nouveaux agents de codage de Perplexity, souvent multi‑modèles, compatibles avec le cloud, le remote execution, le Mac app et la ligne de commande. Le CEO apparaît aussi dans la presse pour détailler ces nouveautés.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Annonce du lancement d'un agent de codage multi-modèle, nouveauté pertinente",
+          "couverture": 1,
+          "titre": "Perplexity for Engineering launches with multi-model AI coding agents and remote computing",
+          "source": "FoneArena.com",
+          "lien": "https://www.fonearena.com/blog/498975/perplexity-for-engineering-features.html",
+          "date": "2026-12-18T04:47:13+00:00",
+          "resume": "Perplexity has introduced Perplexity for Engineering, a new coding agent for software developers and engineering teams. The launch follows months of development driven by the company’s own engineers ...",
+          "titre_fr": "Perplexity for Engineering se lance avec des agents de codage IA multi-modèles et le calcul à distance"
+        },
+        {
+          "note": 8,
+          "motif": "Annonce officielle du multi-modèle, source spécialisée",
+          "couverture": 1,
+          "titre": "Perplexity Launches Multi-Model Coding Agent for Engineers",
+          "source": "Unite.AI",
+          "lien": "https://www.unite.ai/perplexity-launches-multi-model-coding-agent-for-engineers/",
+          "date": "2026-12-17T18:06:08+00:00",
+          "resume": "Perplexity launched Perplexity for Engineering on December 17, 2026, giving Pro and Max subscribers a coding workspace that can switch frontier models between messages without losing a task’s history.",
+          "titre_fr": "Perplexity lance un agent de codage multi-modèle pour les ingénieurs"
+        },
+        {
+          "note": 7,
+          "motif": "Redite du même lancement, source moins reconnue",
+          "couverture": 1,
+          "titre": "Perplexity Launches AI Model For Developers: AI Coding Agent With Multi-Model Support, Remote Execution &",
+          "source": "Free Press Journal",
+          "lien": "https://www.freepressjournal.in/tech/perplexity-launches-ai-model-for-developers-ai-coding-agent-with-multi-model-support-remote-execution-persistent-agents",
+          "date": "2026-12-18T03:48:14+00:00",
+          "resume": "Perplexity launched Perplexity for Engineering, an AI coding agent that lets developers switch between AI models, run tasks on remote servers and delegate long-running jobs to persistent AI agents.",
+          "titre_fr": "Perplexity lance un modèle IA pour les développeurs : agent de codage IA avec prise en charge multi-modèles et exécution à distance"
+        },
+        {
+          "note": 7,
+          "motif": "Focus sur la capacité de changer de modèle, détail technique intéressant",
+          "couverture": 1,
+          "titre": "Perplexity launches a coding agent that switches models mid-task",
+          "source": "MLQ.ai",
+          "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdG9KQXhmd1pwWVdMbl80dTFXUFktejd6Q1I2R2NBZ0RwOUx5UGVkbXluOUYtSEk3aXFoYlRJUmV2cnVpeGdkd2JaZ3g3ajVNVlVkRnAxM2YtdUpDVzM3Z29ydW90bE53ams4RUdoYmFILUc4dTVjdGdVRWtoWmxpcjc1YlRFQkMtZ0Q2Vk1R?oc=5",
+          "date": "2026-12-17T22:55:09+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity lance un agent de codage qui change de modèle en cours de tâche"
+        },
+        {
+          "note": 7,
+          "motif": "Déploiement sur Mac et CLI, apporte un angle d'usage concret",
+          "couverture": 1,
+          "titre": "Perplexity brings its engineering coding agent to the Mac app and command line",
+          "source": "MacDailyNews",
+          "lien": "https://macdailynews.com/2026/12/17/perplexity-brings-its-engineering-coding-agent-to-the-mac-app-and-command-line/",
+          "date": "2026-12-17T19:45:04+00:00",
+          "resume": "Perplexity has officially launched Perplexity for Engineering, rolling out the AI coding agent that its own internal engineering team ...",
+          "titre_fr": "Perplexity propose son agent de codage d'ingénierie sur l'application Mac et en ligne de commande"
+        },
+        {
+          "note": 7,
+          "motif": "Fonctionnalité de continuité sur autre machine, nouveauté pratique",
+          "couverture": 2,
+          "titre": "Perplexity lets coding agents keep working on another machine after a MacBook closes",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/perplexity-lets-coding-agents-keep-working-on-another-machine-after-a-macbook-closes",
+          "date": "2026-12-17T18:51:37+00:00",
+          "resume": "Pro and Max subscribers can move coding tasks between models and connected machines. Perplexity’s claimed cost savings come from company-run tests, not subscription-price comparisons.",
+          "titre_fr": "Perplexity permet aux agents de codage de continuer à travailler sur une autre machine après la fermeture d'un MacBook"
+        },
+        {
+          "note": 7,
+          "motif": "Mise en avant du Mac app, apporte un angle produit",
+          "couverture": 1,
+          "titre": "Perplexity for Engineering brings AI coding to the Mac app",
+          "source": "9to5Mac",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2NVNkMtNUVVV1ZRWnplUU1kZUFNZ1NPWXlWSkZEUnNCZWVJSHdERFo5S3JwWmk3eE1FWHo2Yk02UmU3eVhNTFBXemFMUEwwa1d4SWhzQURYYkUxZW9BalVjSkVfaDg1SFgzYzZjb2NLY05QLTlBZmxLOVdFSFhySG0tZlE?oc=5",
+          "date": "2026-12-17T18:02:00+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity for Engineering apporte le codage IA à l'application Mac"
+        },
+        {
+          "note": 6,
+          "motif": "Comparaison avec Claude Code, peu d'information nouvelle",
+          "couverture": 2,
+          "titre": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "source": "SiliconANGLE",
+          "lien": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "date": "2026-12-18T02:54:27+00:00",
+          "resume": "Perplexity AI Inc. is pushing further into artificial intelligence agents and away from its conversational search roots with the launch of Perplexity for Engineering, a new coding agent capable of operating across local development environments, remote machines and the cloud. The company unveiled th",
+          "titre_fr": "Perplexity se lance dans le codage « vibe » avec son concurrent de Claude Code et Cursor"
+        },
+        {
+          "note": 6,
+          "motif": "Interview CEO, peu de faits nouveaux, plus promotion",
+          "couverture": 1,
+          "titre": "Perplexity CEO on new coding agent, enterprise expansions",
+          "source": "Yahoo Finance",
+          "lien": "https://finance.yahoo.com/video/perplexity-ceo-on-new-coding-agent-enterprise-expansions-220432367.html",
+          "date": "2026-12-17T22:04:32+00:00",
+          "resume": "CEO Aravind Srinivas sits down with Deirdre Bosa to discuss the company's new coding agent — \"Perplexity for Engineering\" — and how its expansion into other areas has pushed the company to consider a ...",
+          "titre_fr": "Le PDG de Perplexity sur le nouvel agent de codage et les extensions aux entreprises"
+        },
+        {
+          "note": 6,
+          "motif": "Redite du changement de modèle, source grand public",
+          "couverture": 1,
+          "titre": "Perplexity’s new coding agent lets you swap AI models mid-task, 9to5Mac reports",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9rV25kWTctT2RDZGp2clgtZXJFUXNjWTFIZHJuQ1lXcVFpQ3pwMGN5a2Rrd0lTOU1kOGZJMEltODlGY1FY?oc=5",
+          "date": "2026-12-17T18:02:16+00:00",
+          "resume": "",
+          "titre_fr": "Le nouvel agent de codage de Perplexity permet d'échanger de modèles IA en cours de tâche, selon 9to5Mac"
+        },
+        {
+          "note": 6,
+          "motif": "Couverture des configurations locales/cloud, intéressant mais redondant",
+          "couverture": 1,
+          "titre": "Perplexity introduces coding agent that works across local, remote and cloud setups",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/perplexity-coding-agent-for-engineering/",
+          "date": "2026-12-17T17:47:26+00:00",
+          "resume": "Perplexity launches Perplexity for Engineering, a coding agent working across local, remote and cloud environments for Pro, Max and Enterprise.",
+          "titre_fr": "Perplexity présente un agent de codage fonctionnant sur des environnements locaux, distants et cloud"
+        },
+        {
+          "note": 5,
+          "motif": "Ajout d'une API, information technique limitée",
+          "couverture": 1,
+          "titre": "Perplexity Browser Tool Joins Agent API",
+          "source": "App Developer Magazine",
+          "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPSk81aGFhcFE0VnVuNHhXcGk3WkNCYldpdmQwTjA0amdXd2gzVV9WRV9oWXZ6VC1HY3ZTUHF0eW1ocmd5Um1ZeDNtcWYzdTM4YmFhajY1M0FVdlIxQnc2MlJYM2xLV3V2cmNZTVIzQ1EyUkMteXA2ejNLcEE3QQ?oc=5",
+          "date": "2026-12-17T19:01:07+00:00",
+          "resume": "",
+          "titre_fr": "L'outil Navigateur de Perplexity rejoint l'API des agents"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce similaire au point 18, peu de valeur ajoutée",
+          "couverture": 1,
+          "titre": "Perplexity Launches Coding Agent for Mac and Command Line",
+          "source": "TOKENPOST",
+          "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ORlNJSEpCbWFTNnJQSk1ucy14eG0tQU8wRXRYWGRvYzBMU3NMLWpOZHlwS3J4bFFLb05wcGVycnFzTkZSbGt6N0Jid0tJOUJ0NmNUNXQzVDJ5TU0?oc=5",
+          "date": "2026-12-17T17:51:52+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity lance un agent de codage pour Mac et la ligne de commande"
+        },
+        {
+          "note": 5,
+          "motif": "Titre très générique, manque de détails",
+          "couverture": 1,
+          "titre": "Perplexity Launches Perplexity For Engineering",
+          "source": "TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV29UbHNmTHoxOUpsUzdDV1g5c2hQaHF5T3BvRGlhT0RJLW5IcHRld1JqdTAyeUpiOXhnQ1lUakpnUEhwTmdiQk1WVGh1bTVuQTlmMUJjMGFkei1LdXZ0N2RMdGRVemYySEdXQW9weFJSMFBuWmtIemF5dmp2dGtyN251NnpuUm1iX2JNZkZoUWg0dTMzbjZxTWhWaFMzZGZ6c3hhSXpYQl9KMUhhdWk1QjBNV2xIaDA?oc=5",
+          "date": "2026-12-17T17:37:00+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity lance Perplexity for Engineering"
+        }
+      ]
+    },
+    {
+      "nom": "Performances et classements",
+      "resume": "Perplexity se distingue dans plusieurs classements d’agents de codage, atteignant 60,2 sur l’Artificial Analysis Coding Agent Index et égalant des scores de Copilot Fusion. Le modèle Hydra 1 Flash est présenté avec ses benchmarks et son prix, montrant sa compétitivité.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Publication d'un modèle ouvert 321 B, impact recherche et industrie",
+          "couverture": 1,
+          "titre": "Perplexity releases Hydra 1 Flash, an open-weight research model: benchmarks, price and whether you can run it",
+          "source": "OpenTools",
+          "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdXVFNVNubFg0STlzSnVsdENCZFItanhnZWcxb1NZN1lCTFFQNzE0cl81WmxSdlFIazgxQXFIYWFQSUJ5T094RURmUjRYOGFqU0Z6anNOR2t1ODVVZmVqYTRJU3JTUVN4dF9Lb1RNRzNhdU5nSGZqckRnS2RQTnNySmo4eERmcXdLTWl5eEgwUjRJNXhqSi15OGtQeGE0T0o3ZnFR?oc=5",
+          "date": "2026-12-17T18:04:51+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity publie Hydra 1 Flash, modèle de recherche à poids ouvert : performances, prix et possibilités d'exécution"
+        },
+        {
+          "note": 9,
+          "motif": "Annonce du modèle Hydra 1 Flash en français, source reconnue",
+          "couverture": 1,
+          "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
+          "source": "Le Monde Informatique",
+          "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
+          "date": "2026-12-17T14:29:58+00:00",
+          "resume": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le développement d'agents capables de répartir les recherches, de croiser les informations et de produire des réponses à partir de plusieur",
+          "titre_fr": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents"
+        },
+        {
+          "note": 8,
+          "motif": "Couverture internationale du modèle Hydra 1 Flash, bonne portée",
+          "couverture": 2,
+          "titre": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+          "source": "MarkTechPost",
+          "lien": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+          "date": "2026-12-17T14:14:33+00:00",
+          "resume": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per",
+          "titre_fr": "Perplexity releases Hydra 1 Flash, a 321 B Open-Weight Research Model"
+        },
+        {
+          "note": 7,
+          "motif": "Classement IA, montre performance mais reste redondant",
+          "couverture": 1,
+          "titre": "Perplexity Launches Multi-Model Coding Agent, Tops Artificial Analysis Coding Agent Index at 60.2",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE5td3Z2U1licDVRa2pXaHNRY2N4UjVmeEU5M2l2QnhZa1U0eGEtVEhCcTRjNkZPaG1VQWtITk8yQ2ZqLVhQdGF1cGRlRlZLWEhFbDhnZ2locUxXNmMwZHZveG1DZ25UcEZUeU5QWXZTYzM5Q19MbU5Pd3FPWUFkQ3ZYc052TTlaeDY2a3drS0ZzaE12NnFXR0szRjVwbk1lU0RON0dB?oc=5",
+          "date": "2026-12-17T21:29:13+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity lance un agent de codage multi-modèle, atteint 60,2 au classement Artificial Analysis Coding Agent Index"
+        },
+        {
+          "note": 6,
+          "motif": "Comparaison de scores, intéressant mais peu d'originalité",
+          "couverture": 1,
+          "titre": "Perplexity CLI Matches Copilot Fusion’s Rounded Score of 60",
+          "source": "The Defiant",
+          "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVDF4T2s5eVdwWEdqS2duZ21SYy1FWG4xZmF4akotc1pLUldaNHNwTElrOGJyQjBpeUg4UmpJT0VTc0FZNGN6ZmhJOWtpUjJLc3FiR001eEhZVnFRdE9ocldkcTFkSWpTT05oczFtdEdyazdyLXdUcEQyLUtHUVQ4dUt5NXVBUnE5R1J0NU1Bb1dTNkItaUUzTw?oc=5",
+          "date": "2026-12-17T19:09:41+00:00",
+          "resume": "",
+          "titre_fr": "Le CLI de Perplexity atteint le score arrondi de 60 du Copilot Fusion"
+        },
+        {
+          "note": 6,
+          "motif": "Redite du même modèle, source locale moins influente",
+          "couverture": 1,
+          "titre": "Perplexity publie Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres pour la recherche web",
+          "source": "lefilia.fr",
+          "lien": "https://www.lefilia.fr/article/6637018-perplexity-publie-hydra-1-flash-un-modele-a-poids-ouverts-de-321-milliards-de-parametres-pour-la-recherche-web",
+          "date": "2026-12-17T14:14:33+00:00",
+          "resume": "Perplexity a publié Hydra 1 Flash, un modèle de recherche web à poids ouverts et 321B de paramètres, utilisable seul ou en équipe d'agents partageant les mêmes poids. Selon Vals AI, il obtient 55,77 % sur Legal Research Bench v2, contre 47,60 % pour son modèle de base, pour 0,09 $ par tâche. Son ava",
+          "titre_fr": "Perplexity publie Hydra 1 Flash, un modèle à poids ouvert de 321 milliards de paramètres pour la recherche web"
+        },
+        {
+          "note": 5,
+          "motif": "Redite du score, source peu reconnue",
+          "couverture": 1,
+          "titre": "Perplexity CLI scores 60 on Artificial Analysis Coding Agent Index",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/perplexity-cli-scores-60-coding-agent-index/",
+          "date": "2026-12-17T18:59:40+00:00",
+          "resume": "Perplexity CLI scored 60 on the Artificial Analysis Coding Agent Index by pairing Gemini 4 Carbon with Claude Opus 5.5 as a critic.",
+          "titre_fr": "Le CLI de Perplexity obtient 60 sur l'Artificial Analysis Coding Agent Index"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité et gouvernance",
+      "resume": "Le nouveau système Guardian 1 Decider filtre les sessions d’agents IA pour prévenir les risques, tandis que Perplexity affirme que ses agents gèrent presque toutes ses opérations de sécurité.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Sécurité des agents IA, sujet stratégique et peu couvert",
+          "couverture": 1,
+          "titre": "Perplexity's Guardian 1 Decider screens AI agent sessions for security risks: how it works and what it costs",
+          "source": "OpenTools",
+          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObUhLTndScDJZN1dyRXdUSU9SNG9pM3YzbS1IYmZSeXAwZklPVU9DbUxCV2pLbEw3MmtGOXZ0b3dicV85RWpkQW5lUVVzMG9qRmhSLVViRkJ0WGRpa3FRVlRtVXBDRllFQUNNTTJxNkw5dzNqM1B6Q0lqQ3pzWjZLblVhMExFc3lxeVlZWnJudV96TUFfRXBzM0hidFNKXzQ?oc=5",
+          "date": "2026-12-17T18:07:10+00:00",
+          "resume": "",
+          "titre_fr": "Guardian 1 Decider de Perplexity filtre les sessions d'agents IA pour les risques de sécurité : fonctionnement et coûts"
+        },
+        {
+          "note": 4,
+          "motif": "Affirmation sur la sécurité, peu de preuves ni contexte",
+          "couverture": 1,
+          "titre": "Perplexity says AI agents handle nearly all its security operations",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FemRpVkUycnNlQk1VRmNxTlpYRWFlRlVsTDI2XzFOY3RxdGxZQ0lDUGdGWWVUbHdkb0hZMzZGSmtqQQ?oc=5",
+          "date": "2026-12-17T16:15:45+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity affirme que les agents IA gèrent presque toutes ses opérations de sécurité"
+        }
+      ]
+    },
+    {
+      "nom": "Financement et valorisation",
+      "resume": "Perplexity clôture une levée de fonds qui porte sa valorisation à 35 milliards de dollars, confirmant son poids croissant dans le secteur de l’IA.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Financement majeur à 35 Md$, impact sectoriel important",
+          "couverture": 1,
+          "titre": "Perplexity closes a funding round with a valuation of 35 billion dollars",
+          "source": "Foro3D",
+          "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFBlQmhZUUYzM0xhblppWlotZ3hoTkxUMHFxNVRxY1FwYWxPaXFxSE83WFRhX3pSQ1NiQzNsNzItSGRXM0tZSGpaZ1FhVHNka0FNaE1vVDFQUzVaMjN3QjAxb1BmclpVdmFqRElaYjloTVZhbHNvdDRVVmxvcFhpd1RNVGRYdm9ISUtxVW9RRGlQSWNpQ0NxQzZibFV5eUc2LUtfMGNxRHNaTERBSHQxdFhB?oc=5",
+          "date": "2026-12-17T23:51:41+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity clôture une levée de fonds avec une valorisation de 35 milliards de dollars"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Annonce générique, peu de profondeur",
+          "couverture": 1,
+          "titre": "Perplexity turns into coding agent, Perplexity for Engineering",
+          "source": "TestingCatalog AI News",
+          "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR18tSWRSN0M2aWFHNlI2WnpicHZWWDZRelplTGZoSDlMU3hrdldoYTZWbjNJOE9rbk1ubkpoNzBhQkxaTTNleTUwYWlCQWVHd0dITHJHdG1kd213Z19kWXIyd0lUSjIwQmJzb0RWcldwZVNnWG1FTDFnVlNxU3J4YnlhS3U5RHNCTXZweExaazZiRDFwQ1YxZA?oc=5",
+          "date": "2026-12-17T21:19:34+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity devient un agent de codage avec Perplexity for Engineering"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
+      "source": "CryptoPotato",
+      "lien": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/",
+      "date": "2026-12-18T05:11:00+00:00",
+      "resume": "Despite the market calamity, Strategy remains the biggest corporate holder of Bitcoin, most recently increasing its total holdings to 853,500 units, or more than 4% of the asset’s circulating supply.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "10 Brokers Captured 70% of AI Recommendations in a 300-Answer Test",
+      "source": "www.tokenpost.com",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1MTRMY19BMmhqQ0M5RVVMR2pwR3Fray1vRTNYSmdSSWxfclE0SnJCUUo1MnVYdVJBMFBFTGVPQmtHRWxERnZoNDZEdGgybFlUN0pBU0htYmx0d1E?oc=5",
+      "date": "2026-12-18T04:59:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Claude Growing Restless: GPT-6.3 Astra Popularity Won’t Last Beyond Next Week",
+      "source": "36Kr",
+      "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdm5kTjNWUEkwU0c1OFFjTkdqazFCa3pRbGlXSjRJU1ZLUnRKa1FxNE1uVURPVEVfTDJHWmpqemEwZjNXRmRYcEliQ0xVZGI1Sk5J?oc=5",
+      "date": "2026-12-17T23:54:16+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Thinking Machines opens Inkling Interaction playground",
+      "source": "TestingCatalog AI News",
+      "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNDlzTThXelhxbDJXVDN3R05iTG9MVEF5XzIwMXgwcVVCNWJpOGJ3ZzZ6OE9YZmlpQ3FqYm0ydnB5MlNHY1lRNS1vTmsyc3JBRFB5dm1lbHh5cHlWZXo2YkZqSjZiSkE4aGU3ZVVYY1o2enJqcHNFdFJoTEpGWFVWSDVsakN4TnU5Vjl4Tm9kZw?oc=5",
+      "date": "2026-12-17T22:04:35+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Nvidia reportedly pitches chip ownership and revenue sharing to clouds",
+      "source": "MLQ.ai",
+      "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0dicmU2TkVJQVJFNExIQmdlVWhVVE9uRXM3V3VoZE9GMlF1YUt0MGlxdWxUcVF3SXFWM3pGUExoc09STVN2SlVFU2VtTW9QTi13Zkp0Yy1QWnAtREJrQklja0ZtbWZsd3M5dWpqbEZydWxCLU1xdGFRa0RGc0ZIa1V3S3dhZUFPcE5WY0l2cXQxMzllU0MtZjV1a2RUUQ?oc=5",
+      "date": "2026-12-17T19:25:01+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Cyera raises $1 billion at a $20 billion valuation to decide what AI agents can do with company data",
+      "source": "OpenTools",
+      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3BqbkJOTXh4dlFldjR6Snp4UXpDZGlkeTFRNmxSQXVoWjhaaFNQaVVhbW1nWVZJRWZEWkdxT3VMdHgzb0c4YTB2RzZtUnR4TWk3SG9ocVExMkZVMWN4WGRLal9yZ1BHSWc3U0NjN0hVakl6MmVDMmZ5T1dTQzJsUUo5S2xCanJoY2N2NWZ2UWFiSXl5TTdUUE1ScjV6R0NiTmNSTE5aZ3FpcFZI?oc=5",
+      "date": "2026-12-17T18:24:57+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 3,
+      "titre": "Arcana Expands AI Connectivity Across ChatGPT, Gemini, Perplexity, and Copilot",
+      "source": "01net",
+      "lien": "https://finance.yahoo.com/technology/ai/articles/arcana-expands-ai-connectivity-across-150000405.html",
+      "date": "2026-12-17T18:00:00+00:00",
+      "resume": "Arcana expands MCP connectivity across ChatGPT, Gemini, Perplexity, and Copilot, bringing institutional portfolio intelligence into leading AI tools.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Decider v1.3 leads a RollerCoaster Tycoon 2 AI benchmark, Denis Yarats says",
+      "source": "Digg",
+      "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBTN01uc3FFSzZkY0NvVnpqcGxoekVNQnhtYXNrdGxEN2sybzFNeGdvajduX2gxRHJqSzJVdHdoRVFLdw?oc=5",
+      "date": "2026-12-17T17:20:07+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "PR News | PR FIrm News: Clario Group Launches Clario AI Visibility - Thu., Dec. 17, 2026",
+      "source": "O'Dwyer's PR News",
+      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmM5Wl9FQ1BNaGQ1SE9naHNDX0lETlVVaHRWTWlzT3FSRUVpdWYyTlFBemFLUW1aX2l0ak1iTDhMYVAwa0VSMDZtdzBncF8wcERWVlA2S1MzS1d6R0liM1QwQ2RkQmxXWnczWm9CVVJzdmJQRXhMcTlUbVFwbG1vZ3h3ZHpwV3U4OVdDZld0dFFDeHkzcU1IRklicmZkclY4LWRPcldXcDZNOTZFNjFUUlFEMTdjdw?oc=5",
+      "date": "2026-12-17T16:57:09+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "DAC Finds AI-Referred Shoppers Converted 39% Better on Higher-Ticket Purchases During Cyber Week — LBB",
+      "source": "LBB - Little Black Book",
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUxOTFhsdEcxclNfUVFVLUozUFVzVFhtT3pQeU0zWHl2Q08yOW9Id1BpUVE1ZW94a0ZfSmttNkhqQV81djBKTTc3OGpNU0RJNTl0WExHUzl0NjJaWUwzNHhJaldFVnU3cmRMaVZYcWc5X2R0aEF5U1BZcXpvM2lwZTRNZzcxenJYZzdQQUgxdzQwdmNCSkZuV2xySmpaS29TLTlELW43dXZvbGxLZm9MbldnNkh4aTI4dVF1U2loYw?oc=5",
+      "date": "2026-12-17T16:05:16+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic's Daniela Amodei becomes America's richest self-made woman",
+      "source": "MLQ.ai",
+      "lien": "https://e.vnexpress.net/news/tech/personalities/anthropic-s-daniela-amodei-becomes-america-s-richest-self-made-woman-5157505.html",
+      "date": "2026-12-17T15:54:57+00:00",
+      "resume": "Daniela Amodei, co-founder and president of artificial intelligence company Anthropic, has become America's richest self-made woman, with an estimated net worth of $32.8 billion.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "GEO : comment La Redoute travaille sa visibilité dans les réponses de ChatGPT, Gemini et Perplexity",
+      "source": "Blog du Modérateur",
+      "lien": "https://www.blogdumoderateur.com/comment-la-redoute-travaille-visibilite-reponses-chatgpt-gemini-perplexity/",
+      "date": "2026-12-17T06:00:26+00:00",
+      "resume": "François Marmousez, Global head of marketing de La Redoute, détaille la stratégie GEO du site e-commerce.",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Financement majeur à 35 Md$, impact sectoriel important",
+      "couverture": 1,
+      "titre": "Perplexity closes a funding round with a valuation of 35 billion dollars",
+      "source": "Foro3D",
+      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFBlQmhZUUYzM0xhblppWlotZ3hoTkxUMHFxNVRxY1FwYWxPaXFxSE83WFRhX3pSQ1NiQzNsNzItSGRXM0tZSGpaZ1FhVHNka0FNaE1vVDFQUzVaMjN3QjAxb1BmclpVdmFqRElaYjloTVZhbHNvdDRVVmxvcFhpd1RNVGRYdm9ISUtxVW9RRGlQSWNpQ0NxQzZibFV5eUc2LUtfMGNxRHNaTERBSHQxdFhB?oc=5",
+      "date": "2026-12-17T23:51:41+00:00",
+      "resume": "",
+      "titre_fr": "Perplexity clôture une levée de fonds avec une valorisation de 35 milliards de dollars"
+    },
+    {
+      "note": 9,
+      "motif": "Publication d'un modèle ouvert 321 B, impact recherche et industrie",
+      "couverture": 1,
+      "titre": "Perplexity releases Hydra 1 Flash, an open-weight research model: benchmarks, price and whether you can run it",
+      "source": "OpenTools",
+      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdXVFNVNubFg0STlzSnVsdENCZFItanhnZWcxb1NZN1lCTFFQNzE0cl81WmxSdlFIazgxQXFIYWFQSUJ5T094RURmUjRYOGFqU0Z6anNOR2t1ODVVZmVqYTRJU3JTUVN4dF9Lb1RNRzNhdU5nSGZqckRnS2RQTnNySmo4eERmcXdLTWl5eEgwUjRJNXhqSi15OGtQeGE0T0o3ZnFR?oc=5",
+      "date": "2026-12-17T18:04:51+00:00",
+      "resume": "",
+      "titre_fr": "Perplexity publie Hydra 1 Flash, modèle de recherche à poids ouvert : performances, prix et possibilités d'exécution"
+    },
+    {
+      "note": 9,
+      "motif": "Annonce du modèle Hydra 1 Flash en français, source reconnue",
+      "couverture": 1,
+      "titre": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
+      "date": "2026-12-17T14:29:58+00:00",
+      "resume": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le développement d'agents capables de répartir les recherches, de croiser les informations et de produire des réponses à partir de plusieur",
+      "titre_fr": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents"
+    },
+    {
+      "note": 8,
+      "motif": "Annonce du lancement d'un agent de codage multi-modèle, nouveauté pertinente",
+      "couverture": 1,
+      "titre": "Perplexity for Engineering launches with multi-model AI coding agents and remote computing",
+      "source": "FoneArena.com",
+      "lien": "https://www.fonearena.com/blog/498975/perplexity-for-engineering-features.html",
+      "date": "2026-12-18T04:47:13+00:00",
+      "resume": "Perplexity has introduced Perplexity for Engineering, a new coding agent for software developers and engineering teams. The launch follows months of development driven by the company’s own engineers ...",
+      "titre_fr": "Perplexity for Engineering se lance avec des agents de codage IA multi-modèles et le calcul à distance"
+    },
+    {
+      "note": 8,
+      "motif": "Sécurité des agents IA, sujet stratégique et peu couvert",
+      "couverture": 1,
+      "titre": "Perplexity's Guardian 1 Decider screens AI agent sessions for security risks: how it works and what it costs",
+      "source": "OpenTools",
+      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObUhLTndScDJZN1dyRXdUSU9SNG9pM3YzbS1IYmZSeXAwZklPVU9DbUxCV2pLbEw3MmtGOXZ0b3dicV85RWpkQW5lUVVzMG9qRmhSLVViRkJ0WGRpa3FRVlRtVXBDRllFQUNNTTJxNkw5dzNqM1B6Q0lqQ3pzWjZLblVhMExFc3lxeVlZWnJudV96TUFfRXBzM0hidFNKXzQ?oc=5",
+      "date": "2026-12-17T18:07:10+00:00",
+      "resume": "",
+      "titre_fr": "Guardian 1 Decider de Perplexity filtre les sessions d'agents IA pour les risques de sécurité : fonctionnement et coûts"
+    }
+  ],
+  "articles_notes": 25,
+  "liens_google": 13,
+  "videos": null,
+  "podcasts": null
+}

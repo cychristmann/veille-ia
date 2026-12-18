@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0003.md"
-type: "code"
+source_file: "dossiers/2026-12-17-2.md"
+type: "concept"
 community: "SpaceX"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

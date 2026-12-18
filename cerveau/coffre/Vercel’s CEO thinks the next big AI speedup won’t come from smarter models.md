@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t4.md"
 type: "document"
-community: "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models"
+community: "Veille États-Unis 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
+  - community/Veille_États-Unis_2026-12-02
 ---
 
 # Vercel’s CEO thinks the next big AI speedup won’t come from smarter models
 
-#graphify/document #graphify/EXTRACTED #community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02

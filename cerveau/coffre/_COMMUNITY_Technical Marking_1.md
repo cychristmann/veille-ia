@@ -22,11 +22,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
 - 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
 - [[Technical Marking]] - degree 6, connects to 4 communities

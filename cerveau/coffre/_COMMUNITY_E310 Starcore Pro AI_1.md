@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AWS Fargate]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Amazon S3]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Deep Insight]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

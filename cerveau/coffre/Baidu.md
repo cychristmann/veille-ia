@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
+source_file: "veilles/veille-ia-us-2026-12-13-t6.md"
 type: "concept"
-community: "Baidu"
+community: "Veille Chine 2026-11-13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Veille_Chine_2026-11-13
 ---
 
 # Baidu
@@ -22,4 +22,4 @@ tags:
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Baidu
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13

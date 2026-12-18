@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "Veille France 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Veille_France_2026-11-17
 ---
 
 # Wuhan Textile University
@@ -14,4 +14,4 @@ tags:
 - [[Hu Xinrong]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-17

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Telia]] - concept - dossiers/2026-11-19-3.md
+- [[Mon assistant numérique]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 

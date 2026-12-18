@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[协创数据]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
+- [[Scarlet]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

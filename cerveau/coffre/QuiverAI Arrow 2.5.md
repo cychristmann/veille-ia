@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Kong"
+community: "大华股份"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kong
+  - community/大华股份
 ---
 
 # QuiverAI Arrow 2.5
 
-#graphify/concept #graphify/EXTRACTED #community/Kong
+#graphify/concept #graphify/EXTRACTED #community/大华股份

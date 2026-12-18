@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t4.md"
 type: "code"
-community: "Veille Chine 2026-12-12 : Gouvernance, éthique et régulation de l’IA"
+community: "Ringleader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+  - community/Ringleader
 ---
 
 # Ringleader
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Ringleader

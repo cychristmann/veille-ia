@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
-- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
-- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Elvis Presley Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Eminem Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Engadget]] - concept - feuilletons/f-0002.md
+- [[Feuilleton  Suno AI poursuivi de nouveau pour violation de droits d’auteur]] - document - feuilletons/f-0002.md
+- [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Suno AI]] - concept - feuilletons/f-0002.md
+- [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Sohu]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[Dell]] - degree 12, connects to 7 communities
-- [[Nvidia HGX B300]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 1 community
+- [[Engadget]] - degree 3, connects to 1 community

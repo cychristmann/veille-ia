@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Veille France 2026-12-06
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[AlphaFold]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[BlueForge Marketing]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Democrat and Chronicle]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[EdTech Innovation Hub]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kottke.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kurzgesagt]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Medical Xpress]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[OpenAI Foundation]] - concept - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Phys.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Times Higher Education]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Veille États-Unis 2026-11-15  Régulation, sécurité et éthique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - document - veilles/veille-ia-us-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-06]] - degree 8, connects to 1 community
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community

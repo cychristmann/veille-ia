@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Veille Outils & code 2026-11-26
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
 - [[CUGA]] - concept - veilles/veille-ia-dev-2026-11-26-t1.md
@@ -16,7 +16,6 @@ members: 14
 - [[Mellum 2.1 Instruct]] - concept - veilles/veille-ia-dev-2026-11-26-t1.md
 - [[Messages API]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Microsoft Ignite 2026]] - concept - veilles/veille-ia-dev-2026-11-26-t2.md
-- [[Nemotron 3.5]] - concept - veilles/veille-ia-dev-2026-11-26-t2.md
 - [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
 - [[Ubuntu AI Launcher]] - concept - veilles/veille-ia-dev-2026-11-26-t2.md
 - [[Veille Outils & code 2026-11-25]] - document - veilles/veille-ia-dev-2026-11-25-t1.md
@@ -32,20 +31,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Commission européenne]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-26]] - degree 18, connects to 7 communities
+- [[Veille Outils & code 2026-11-26]] - degree 18, connects to 8 communities
 - [[Veille Outils & code 2026-11-25]] - degree 4, connects to 2 communities
 - [[Laminar]] - degree 3, connects to 1 community
 - [[Messages API]] - degree 2, connects to 1 community

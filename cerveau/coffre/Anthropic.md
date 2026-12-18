@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Anthropic
@@ -27,6 +27,7 @@ tags:
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Arm]] - `references` [EXTRACTED]
 - [[Asia's largest AI data center]] - `references` [EXTRACTED]
+- [[Baillie Gifford]] - `references` [EXTRACTED]
 - [[Blackstone]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
 - [[Broadcom]] - `shares_data_with` [EXTRACTED]
@@ -37,9 +38,11 @@ tags:
 - [[Claude API]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `references` [EXTRACTED]
+- [[Claude Conjectures]] - `references` [EXTRACTED]
 - [[Claude Dispatch]] - `references` [EXTRACTED]
 - [[Claude Duet]] - `references` [EXTRACTED]
 - [[Claude Meetings]] - `references` [INFERRED]
+- [[Claude Quick Write]] - `conceptually_related_to` [INFERRED]
 - [[Claude Sheet]] - `references` [EXTRACTED]
 - [[Claude Ship]] - `references` [EXTRACTED]
 - [[Claude Whiteboards]] - `references` [EXTRACTED]
@@ -59,10 +62,10 @@ tags:
 - [[ETH Zurich]] - `conceptually_related_to` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
+- [[FTC]] - `references` [EXTRACTED]
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[Fable 5.2 & Mythos 5.2]] - `references` [EXTRACTED]
 - [[Federal AI Agency]] - `references` [EXTRACTED]
-- [[Federal Trade Commission]] - `references` [EXTRACTED]
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic prépare un centre de données IA en Corée du Sud]] - `references` [EXTRACTED]
@@ -116,6 +119,7 @@ tags:
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[US States]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
+- [[VIA-align]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11  Marchés et investissements]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Anthropic et concurrence]] - `references` [EXTRACTED]
@@ -179,6 +183,7 @@ tags:
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  IA et recherche scientifique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-18  Santé & Médical]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
@@ -211,4 +216,4 @@ tags:
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

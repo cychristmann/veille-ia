@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t4.md"
 type: "concept"
-community: "Canadian Medical Association"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Canadian_Medical_Association
+  - community/Alpamayo_2_Edge
 ---
 
 # Women’s College Hospital
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Canadian Medical Association]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Canadian_Medical_Association
+#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge

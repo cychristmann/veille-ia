@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-12-t4.md"
 type: "document"
-community: "Ant"
+community: "Veille Chine 2026-12-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ant
+  - community/Veille_Chine_2026-12-12
 ---
 
 # Veille Chine 2026-12-12 : Applications industrielles et sectorielles de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[Ant]] - `references` [EXTRACTED]
 - [[Huawei]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ant
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-12

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI in Health and Wellness]] - concept - veilles/veille-ia-us-2026-11-20-t2.md
-- [[Veille États-Unis 2026-11-20  Applications santé et bien‑être]] - document - veilles/veille-ia-us-2026-11-20-t2.md
+- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t7.md"
 type: "concept"
-community: "Veille France 2026-11-28 : Société et politique"
+community: "Veille États-Unis 2026-11-20 : Impact sociétal et culturel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Société_et_politique
+  - community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
 ---
 
 # Taktile
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ABN AMRO]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Société_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel

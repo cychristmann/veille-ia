@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
+source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
 type: "document"
-community: "Veille France 2026-12-13"
+community: "Model 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-13
+  - community/Model_7
 ---
 
 # Veille France 2026-12-04
@@ -29,4 +29,4 @@ tags:
 - [[The AI Summit New York]] - `references` [EXTRACTED]
 - [[UniCredit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-13
+#graphify/document #graphify/EXTRACTED #community/Model_7

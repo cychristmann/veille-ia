@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-21"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Aolian (Shanghai) Supply Chain Management
@@ -18,4 +18,4 @@ tags:
 - [[Stephen Anthony Bonovich]] - `references` [EXTRACTED]
 - [[io Products]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

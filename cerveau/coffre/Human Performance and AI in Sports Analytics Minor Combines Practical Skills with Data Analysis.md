@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t7.md"
 type: "concept"
-community: "protocole de connexion machine"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/protocole_de_connexion_machine
+  - community/Apple
 ---
 
 # Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-12]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/protocole_de_connexion_machine
+#graphify/concept #graphify/EXTRACTED #community/Apple

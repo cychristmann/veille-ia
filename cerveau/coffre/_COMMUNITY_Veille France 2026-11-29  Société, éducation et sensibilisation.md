@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Conférence sur l'IA et la parentalité à Lanta]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Journée dédiée à l'intelligence artificielle à Désertines]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - document - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

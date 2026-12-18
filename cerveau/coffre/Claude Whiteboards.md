@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Claude Whiteboards
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

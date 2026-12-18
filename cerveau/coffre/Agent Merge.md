@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Agent Merge"
+community: "altspark Inc."
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Merge
+  - community/altspark_Inc
 ---
 
 # Agent Merge
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Merge
+#graphify/concept #graphify/EXTRACTED #community/altspark_Inc

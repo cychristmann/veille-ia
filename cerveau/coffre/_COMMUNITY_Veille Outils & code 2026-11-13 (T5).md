@@ -24,10 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 2 edges to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Commission européenne]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 1 community
 - [[llm-gemini]] - degree 2, connects to 1 community

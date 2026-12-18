@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0050.md"
 type: "concept"
-community: "AMD"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AMD
+  - community/SAP
 ---
 
 # AI Transformation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton 0050]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AMD
+#graphify/concept #graphify/EXTRACTED #community/SAP

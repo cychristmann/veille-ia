@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille États-Unis 2026-12-07 : Sécurité & cryptographie
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Chey Tae-won]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
-- [[John Mulaney]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
-- [[Mark Zuckerberg]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
-- [[SK Group]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
-- [[Veille États-Unis 2026-11-15  Autres articles]] - document - veilles/veille-ia-us-2026-11-15-t7.md
+- [[Bay (start-up)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Feuilleton Infineon mise sur la croissance des data‑centres IA malgré la contestation]] - document - feuilletons/f-0007.md
+- [[Feuilleton Levée de fonds de 50 M$ pour la start‑up israélienne de cybersécurité IA Bay]] - document - feuilletons/f-0004.md
+- [[Infineon]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[T-Head (Alibaba)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Veille France 2026-11-10  Financement, marchés et IPO]] - document - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Veille États-Unis 2026-11-10  Infrastructure et data‑centers]] - document - veilles/veille-ia-us-2026-11-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-15  Autres articles]] - degree 4, connects to 2 communities
-- [[John Mulaney]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-10  Financement, marchés et IPO]] - degree 4, connects to 1 community

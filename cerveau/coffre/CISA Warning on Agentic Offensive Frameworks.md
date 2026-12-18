@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Agents et applications métier"
+community: "Veille États-Unis 2026-12-02 : Régulation et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Agents_et_applications_métier
+  - community/Veille_États-Unis_2026-12-02__Régulation_et_politique
 ---
 
 # CISA Warning on Agentic Offensive Frameworks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-02  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Agents_et_applications_métier
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02__Régulation_et_politique

@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Veille Outils & code 2026-11-13 (T5)
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Cipher]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
-- [[IREN]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
-- [[TeraWulf]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
+- [[Aolian (Shanghai) Supply Chain Management]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Goertek]] - concept - dossiers/2026-12-11-1.md
+- [[Luxshare]] - concept - dossiers/2026-12-11-1.md
+- [[OAI International]] - concept - dossiers/2026-12-11-1.md
+- [[Stephen Anthony Bonovich]] - concept - dossiers/2026-12-11-1.md
+- [[io Products]] - concept - dossiers/2026-12-11-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +21,9 @@ members: 3
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-13_T5
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Aolian (Shanghai) Supply Chain Management]] - degree 6, connects to 1 community

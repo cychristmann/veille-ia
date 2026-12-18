@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille États-Unis 2026-12-12 : Autres articles
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Dario Amodei (Anthropic)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[Entire Git Forge：面向编码智能体重构 Git 协作方式]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Milwood Hobbs Jr. (Oaktree)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - document - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[智能体 AI 架构：当前挑战与未来机遇]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[AI Didn’t Take Our Jobs. It Turned Them Into Checking]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Commentary Joe Brewer The wisdom AI can’t replace]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Dario Amodei Pledges Human Control of AI at Anthropic’s $83 IPO]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[From Film Sets to Animated Dramas How AI Is Reshaping Film Production]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Raleigh woman says company's AI agent confused her over rent. Now she's evicted.]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Veille États-Unis 2026-11-20  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[You tell AI everything. But who else is listening]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +23,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-12__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Dario Amodei (Anthropic)]] - degree 3, connects to 1 community
-- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - degree 3, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[CNRS]] - concept - dossiers/2026-12-04-3.md
+- [[Veille Chine 2026-12-12  Gouvernance, éthique et régulation de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

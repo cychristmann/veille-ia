@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille Chine 2026-11-28 : Infrastructure et calcul
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LLM 0.37.3]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[SQLite]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Feuilleton  IA agentique accélère les cyber‑attaques à grande échelle]] - document - feuilletons/f-0076.md
 
 ## Live Query (requires Dataview plugin)
 

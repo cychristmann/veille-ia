@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Technical Marking
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Caixin]] - concept - feuilletons/f-0021.md
+- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

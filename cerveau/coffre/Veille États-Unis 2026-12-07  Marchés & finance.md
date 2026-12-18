@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t2.md"
 type: "document"
-community: "Sam Altman"
+community: "AI Impact on Finance and Markets"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/AI_Impact_on_Finance_and_Markets
 ---
 
 # Veille États-Unis 2026-12-07 : Marchés & finance
@@ -22,4 +22,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets

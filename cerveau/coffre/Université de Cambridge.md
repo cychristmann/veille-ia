@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Aolian (Shanghai) Supply Chain Management"
+community: "Dossier : Jouets dotés de chatbots IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aolian_Shanghai_Supply_Chain_Management
+  - community/Dossier__Jouets_dotés_de_chatbots_IA
 ---
 
 # Université de Cambridge
@@ -14,4 +14,4 @@ tags:
 - [[Gabbo (AI Toy)]] - `references` [EXTRACTED]
 - [[L'IA dans la petite enfance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA

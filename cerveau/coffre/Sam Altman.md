@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "concept"
-community: "Sam Altman"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/YouTube
 ---
 
 # Sam Altman
@@ -28,4 +28,4 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/YouTube

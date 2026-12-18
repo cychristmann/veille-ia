@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AWS credsd daemon]] - concept - veilles/veille-ia-dev-2026-12-05-t6.md
-- [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - document - veilles/veille-ia-dev-2026-12-05-t6.md
+- [[Bigger coding-agent patches don’t prove over-editing, study finds]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

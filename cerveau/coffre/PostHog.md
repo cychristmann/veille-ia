@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "concept"
-community: "LeftToSolve"
+community: "Alice Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LeftToSolve
+  - community/Alice_Huang
 ---
 
 # PostHog
@@ -14,4 +14,4 @@ tags:
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LeftToSolve
+#graphify/concept #graphify/EXTRACTED #community/Alice_Huang

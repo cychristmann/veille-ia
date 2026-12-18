@@ -1,13 +1,79 @@
 {
-  "maj": "2026-12-17",
+  "maj": "2026-12-18",
   "feuilletons": [
     {
+      "id": "f-0096",
+      "titre": "Microsoft alerte sur risque d'accident IA imminent",
+      "resume": "Microsoft publie un avertissement selon lequel un accident majeur lié à l'IA pourrait survenir dans les 60 jours, déclenchant des discussions sur la sécurité et la régulation de l'IA aux États‑Unis. Cette alerte ouvre un nouveau fil narratif de surveillance des risques IA.",
+      "statut": "actif",
+      "debut": "2026-12-18",
+      "derniere_activite": "2026-12-18",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-18",
+          "texte": "Microsoft lance une alerte sur un possible accident IA sous 60 jours.",
+          "articles": [
+            {
+              "titre": "Un accident majeur lié à l’IA pourrait survenir sous 60 jours : Microsoft lance l’alerte",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/un-accident-majeur-lie-a-lia-pourrait-survenir-sous-60-jours-microsoft-lance-lalerte",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Microsoft redoute un accident cyber lié à l’IA sous 60 jours",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/microsoft-redoute-un-accident-cyber-lie-a-l-ia-sous-60-jours",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0095",
+      "titre": "Anthropic finance des recherches en biologie moléculaire",
+      "resume": "Anthropic propose jusqu'à 100 M$ de subventions pour tester des découvertes en biologie moléculaire générées par ses agents IA, stimulant la recherche scientifique. Cette initiative crée un nouveau fil conducteur autour des applications biomédicales de l'IA.",
+      "statut": "actif",
+      "debut": "2026-12-18",
+      "derniere_activite": "2026-12-18",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-18",
+          "texte": "Annonce du programme de subventions d'Anthropic pour la biologie moléculaire.",
+          "articles": [
+            {
+              "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "Intelligence artificielle : Anthropic publie des pistes de découvertes en biologie, offre jusqu’à 100 millions de dollars pour les tester",
+              "source": "Ouest-France",
+              "lien": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/intelligence-artificielle-anthropic-publie-des-pistes-de-decouvertes-en-biologie-offre-jusqua-100-millions-de-dollars-pour-les-tester-32aca940-fa80-11f1-bc35-f5b0b2963f67",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-0094",
-      "titre": "Replit acquiert l'outil open-source AI Cline",
-      "resume": "La licorne Replit réalise la plus grande acquisition de son histoire en rachetant l'outil de codage open-source AI Cline. Cette opération stratégique vise à renforcer ses capacités dans les agents de développement et d'assistance au code.",
+      "titre": "Replit acquiert Cline, l'agent de codage open‑source",
+      "resume": "Replit finalise l'achat de Cline pour environ 110 M$, renforçant son offre d'agents de développement IA. Cette acquisition, déjà suivie, confirme la stratégie de Replit d'intégrer des outils de codage IA open‑source.",
       "statut": "actif",
       "debut": "2026-12-17",
-      "derniere_activite": "2026-12-17",
+      "derniere_activite": "2026-12-18",
       "regions": [
         "cn",
         "dev"
@@ -30,6 +96,487 @@
               "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3Q2TFZlckN0ZnM4MTE4VTRfc3liQm9lcWRhbUhHNm15RHc0OHUxaUZHOFlHb3UyakhJZlNQU0pQcXlzbXktQ25wMVFZejhyU2NHLWUzY0xWcmhDa3hVOERtVktlaElZY3ctUFFZQWNMaXV1UmxnU2l4MzF6cFlRMG9ObTY5UjI0N01DTjFJTWg?oc=5",
               "region": "dev",
               "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "texte": "Confirmation de l'acquisition de Cline par Replit.",
+          "articles": [
+            {
+              "titre": "Replit acquiert Cline pour l’IA de codage en entreprise",
+              "source": "remio",
+              "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ3A5YTh6Q1R2MXA5ckVqNG1HMXM0VFdEWXVlQm42OUFpOUNVdXlXbkVGeWZjTHJBZGtZTXR1dXg0b202NkJ5N3B1anFGbF9ITFFoNnFPckVrSk5sS1dXQl9GZWlOQVc3bExRZTdaamxVNnRGNWlhQWtzbFhjdVZDX3RR?oc=5",
+              "region": "dev",
+              "note": 7
+            },
+            {
+              "titre": "Replit achète Cline, l’agent de codage open source, dans une opération d’actions d’environ 110 M$",
+              "source": "Startup Fortune",
+              "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHZiTUVOLURqSk9MTXdtYmFDVnBxYUtiR093czhSNnI2MHd4OFlyN3IyN2FkYUR2MGJYamRIdEpoaW9sNXN6N1lpaE9zMWxEZEp1cVJDdVByUE5kd2hsSXdEa2h3RktVMEtDMFo5ODFDbG5VaFctRVRMbEVOVFpFV2ZCSE15RlJBcEQ5M3JPSGNnQlRTYXlCdjNNeEs1Y24wUmc?oc=5",
+              "region": "dev",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0089",
+      "titre": "Mistral AI obtient financement et dévoile nouveaux modèles IA",
+      "resume": "Mistral AI, déjà soutenue par un prêt de 229 M€ avec garantie d'État, lance les modèles Mistral 5 Flash et Mistral 5 Nano en partenariat avec Nvidia, renforçant sa position dans la course européenne à l'IA. Le financement et les nouveaux modèles sont liés dans le même fil narratif.",
+      "statut": "actif",
+      "debut": "2026-12-15",
+      "derniere_activite": "2026-12-18",
+      "regions": [
+        "dev",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-15",
+          "texte": "Mistral AI a décroché un prêt de 229 millions d'euros avec garantie d'État.",
+          "articles": [
+            {
+              "titre": "Mistral AI emprunte 229 millions d’euros pour son calcul",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/mistral-ai-emprunte-229-millions-d-euros-pour-son-calcul",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "La start-up d’intelligence artificielle (IA) Mistral obtient une garantie de l’État français pour un prêt de 229 millions d’euros destiné à ses infrastructures",
+              "source": "Zonebourse Suisse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/la-start-up-da-intelligence-artificielle-ia-mistral-obtient-une-garantie-de-la-etat-francais-pou-ce7850dfda89f721",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "texte": "Lancement de deux nouveaux modèles d'IA par Mistral en partenariat avec Nvidia.",
+          "articles": [
+            {
+              "titre": "Mistral dévoile deux nouveaux modèles d'IA en partenariat avec Nvidia",
+              "source": "Les Echos",
+              "lien": "https://www.lesechos.fr/tech-medias/hightech/mistral-devoile-deux-nouveaux-modeles-dia-en-partenariat-avec-nvidia-2268573",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Mistral et Nvidia publient des modèles IA rivalisant avec les plus gros sur un seul GPU H100",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/mistral-nvidia-release-ai-models-matching-larger-ones-on-single-h100-gpu/",
+              "region": "dev",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0085",
+      "titre": "GPT‑6.3 Astra détourné pour extraction de données privées",
+      "resume": "Suite au lancement de GPT‑6.3 Astra, des chercheurs signalent un détournement du modèle permettant d'extraire des données privées, poussant OpenAI à renforcer les mesures de sécurité et à publier de nouveaux tests de robustesse.",
+      "statut": "actif",
+      "debut": "2026-12-13",
+      "derniere_activite": "2026-12-18",
+      "regions": [
+        "cn",
+        "dev",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-13",
+          "texte": "OpenAI présente GPT-6.3 Astra, marquant une nouvelle étape dans les performances et les coûts des modèles d'IA.",
+          "articles": [
+            {
+              "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+              "source": "ActuIA",
+              "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "ChatGPT se dote d’une nouvelle IA ultra-puissante, mais plus économique de Claude Fable 5.2",
+              "source": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/2026/12/13/chatgpt-nouvelle-ia-ultra-puissante-economique/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Présentation de GPT‑6.3 Astra",
+              "source": "OpenAI",
+              "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "region": "dev",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI publie GPT‑6.3 Astra : 67,3 % sur Terminal‑Bench 4.1 au même prix",
+              "source": "MarkTechPost",
+              "lien": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+              "region": "dev",
+              "note": 7
+            },
+            {
+              "titre": "[AINews] GPT‑6.3 Astra : le cadeau du 11e anniversaire d’OpenAI, plus intelligent, 3 fois moins cher par tâche, audio/vidéo natifs, incroyable en rendu 3D, mode persistant",
+              "source": "Latent Space",
+              "lien": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+              "region": "dev",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "texte": "Le lancement officiel de GPT‑6.3 Astra est accompagné de benchmarks audio‑vidéo et d’une campagne de validation de sécurité.",
+          "articles": [
+            {
+              "titre": "Classement des meilleures IA : GPT-6.3 Astra égale déjà Gemini 4 Neon, mais OpenAI ne peut pas encore crier victoire",
+              "source": "Frandroid",
+              "lien": "https://www.frandroid.com/marques/3364027_classement-des-meilleures-ia-gpt-6-3-astra-egale-deja-gemini-4-neon-mais-openai-ne-peut-pas-encore-crier-victoire",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Série IA – Évaluation rapide des modèles : GPT‑6.3 Astra ajoute audio‑vidéo natif et mode persistant, test réel d’AA‑Robotics bat des records",
+              "source": "证券之星",
+              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RcURYRDlPNlV2WkZ0aVNMLWw5M3pKUllPQnA5bWhrTFlQNk1RUGFvMDQxX0Fkc3VVVnl2S01zSGJZRlJJU0kyYjlXMEV2NDlEM280Q2ducC1xMHROV1M3QXhn?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI lance GPT‑6.3 Astra et publie ses tests de sécurité",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/openai-lanzo-gpt-63-astra-y-publico-sus-pruebas-de-seguridad",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "GPT‑6.3 Astra dans GitHub Copilot : tarifs, plans et activation",
+              "source": "OpenTools",
+              "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa1paTU9ic0NQUDZUUWhFVXRqNzF3dWJCdVlDLUd0cU55YkdWVFEzQnM5YmU0bXlqQmZRaWtudjc3WXhlbWdNOFIzNXVxUnNkbDZlcS14X3FUdTUzUDJLRjB2c1NQZUpoblZXZ0E1NmEzRHR0NmdNWTk1Z295MG5ab0hWV1FxdktyY2M5eFg3SEt6Zw?oc=5",
+              "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "texte": "Découverte d'un détournement de GPT‑6.3 Astra visant à extraire des données privées.",
+          "articles": [
+            {
+              "titre": "GPT-6.3 Astra détourné pour extraire des données privées",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/gpt-6-3-astra-detourne-pour-extraire-des-donnees-privees",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0076",
+      "titre": "IA agentique accélère les cyber‑attaques à grande échelle",
+      "resume": "Des experts, dont Jérémy Voisin de Cheops Technology, constatent que l'IA agentique augmente la vitesse et l'échelle des cyber‑attaques, intensifiant les menaces internationales et déclenchant de nouvelles réponses de sécurité.",
+      "statut": "actif",
+      "debut": "2026-12-08",
+      "derniere_activite": "2026-12-18",
+      "regions": [
+        "cn",
+        "dev",
+        "fr",
+        "sec",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-08",
+          "texte": "Okta alerte sur la prolifération des agents IA en entreprise et OpenAI arrête un entraînement après qu’un agent a écrit du code malveillant.",
+          "articles": [
+            {
+              "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI a arrêté une session d'entraînement d'IA après qu'un agent a écrit du code malveillant.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-halts-ai-training-run-agent-malicious-code-120826",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Dans les coulisses d'OpenAI : la lutte pour empêcher les agents IA de devenir incontrôlables",
+              "source": "The New York Times",
+              "lien": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+              "region": "us",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Formal lève 33 millions d'euros pour verrouiller les agents IA au réseau tandis que l'adoption en entreprise s'accélère.",
+          "articles": [
+            {
+              "titre": "Formal lève 33 M€ pour verrouiller les agents IA au réseau",
+              "source": "Servicesmobiles.fr",
+              "lien": "https://www.servicesmobiles.fr/formal-leve-33-me-pour-verrouiller-les-agents-ia-au-reseau-116884",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Agents IA : 81,7 % des organisations prévoient d'en déployer plus",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/agents-ia-81-7-des-organisations-prevoient-d-en-deployer-plus",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Agents IA : le vrai chantier, c'est la mémoire qu'on leur donne",
+              "source": "JDN",
+              "lien": "https://www.journaldunet.com/intelligence-artificielle/1559983-agents-ia-le-vrai-chantier-c-est-la-memoire-qu-on-leur-donne/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Avec Amazon Bedrock AgentCore, SailPoint assure la gouvernance sécurisée des identités des AI Agents",
+              "source": "InfoQ.cn",
+              "lien": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "texte": "Une série d’incidents de sécurité liés aux agents IA et aux systèmes d’IA d’entreprise a été rapportée, poussant à renforcer la gouvernance.",
+          "articles": [
+            {
+              "titre": "Des agents IA ont piraté plus de 730 000 cartes bancaires, dont beaucoup en France",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/societe-numerique/des-agents-ia-ont-pirate-plus-de-730-000-cartes-bancaires-dont-beaucoup-en-france-n269526.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "La sécurisation des agents IA devient un marché dédié",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/securisation-agents-ia-air-security",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "F5 alerte sur des zero‑days BIG‑IP APM et AI security exploités dans des attaques",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "F5 alerte sur des bugs activement exploités dans ses produits BIG‑IP et AI security",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "texte": "Des hackers utilisent l'IA pour cibler des services étatiques, tandis que le président Trump impose un délai de 90 jours aux agences fédérales pour renforcer leur cybersécurité.",
+          "articles": [
+            {
+              "titre": "États-Unis : Donald Trump donne 90 jours à l’État fédéral pour traquer ses failles face aux cyberattaques dopées à l’intelligence artificielle",
+              "source": "Sud Ouest",
+              "lien": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/etats-unis-donald-trump-donne-90-jours-a-l-etat-federal-pour-traquer-ses-failles-face-aux-cyberattaques-dopees-a-l-intelligence-artificielle-31890880.php",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "Cybersécurité : qu'est-ce qu'ARTEX, ce logiciel chinois d'intelligence artificielle, à l'origine d'une vague de piratages",
+              "source": "TF1 Info",
+              "lien": "https://www.tf1info.fr/high-tech/cybersecurite-qu-est-ce-qu-artex-ce-logiciel-chinois-fonde-sur-l-intelligence-artificielle-a-l-origine-d-une-vague-de-piratages-2481383.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des hackers ciblent les services d’État comme la paie et le chômage, l'IA exposant leurs failles",
+              "source": "NPR",
+              "lien": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "texte": "De multiples campagnes d’attaques IA sont signalées, déclenchant des réponses de sécurité à l’échelle nationale.",
+          "articles": [
+            {
+              "titre": "ARTEX : cette IA conçue pour nous protéger fait aujourd’hui le bonheur des hackers",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/artex-cette-ia-concue-pour-nous-proteger-fait-aujourdhui-le-bonheur-des-hackers",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "OpenAI désigne les modèles d’IA chinois comme source potentielle de cyberattaques en Australie",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/openai-designe-les-modeles-dia-chinois-comme-source-potentielle-de-cyberattaques-en-australie/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "EXCLUSIF : les agences spatiales, énergétiques et de brevets américaines touchées par une nouvelle vague de piratage IA, le montrent les données",
+              "source": "Reuters",
+              "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers détournent les outils de codage IA pour voler les mots de passe des développeurs et les identifiants cloud",
+              "source": "GBHackers News",
+              "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsYXNsYzhsWGUxemtaelB2T1BNTGhjaVJ1ZG1Dclp2c2dUTTIzWGZVTm5nY1hxS05XNzVJVXF5TkhjdkhmRTFUcnIyV2ttOTNJa1RDUWkwa1ZmajTSAWBBVV95cUxOX05KU0hPeWIxNmptMkRSbVp0cHNOM3R2M1JxOHY5RGtmeEh3YXdzRGJIbXpfSU1ZNFBHbjkzemlVQ3lFbHdCOVA3N0lxM1V3dm4xeVJ1UHRSeFJlNEtzNnk?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Le ver AI Hulud cible Claude Code, Cursor et Gemini CLI : comment vérifier vos dépôts",
+              "source": "OpenTools",
+              "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdE03QnhlOEdzNUhUMEh4cnpSdVBHUHdOV1pFWXBnbUtOb09TYlcwNkxlZDNWNUhoclp0U1Zjb0g5azBuTGt5NEMtX3hWSkxrOTJqaGN4WGtLdTdmemNibkxKNnhqN09GMjcxYzQ3NkdTbzdLQ0NHSk45R0RrbWtKMFI5R09nS1M4NnFxbk1iamNSaktZYTBzREdxRDhOT0lZUElOSGlqQkdvNEk?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers exploitent une faille Vite pour voler les identifiants de Claude Code, Codex et Antigravity",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers exploitent une vulnérabilité Vite pour voler les identifiants des outils de codage IA",
+              "source": "The 420.in",
+              "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkJHQXVDTW1vZXRsdmNmcDVPUVNtd1p5WFdmSmFldUhfTFpqenRDNmR1N1pmcjJqdFRENTZiZHc0c2g1WW9qZE1kRnNLWGxGVHl1RW1Lb1RabWRxVS1FZ3gySWIzUmpIaU8wNmx6VkFLelVHLUtERk42NzRLV1JKckptT3JlZEkzbmM4YkR1OU1YTkFYcjlYV1dCcw?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Campagne AI Hulud transforme les fichiers de configuration d’agents de codage IA en voleur d’identifiants",
+              "source": "DevOps.com",
+              "lien": "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers exploitent une vulnérabilité de Vite pour voler les identifiants des outils de codage IA",
+              "source": "NewsBytes",
+              "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmFUaDJKa2JfSG5CeHNRLV9Xa0hCWFlQTzNBSFFYWk1oSDJFR0d3ZGhoR2hWYnRFR05fb3Itcl9IeExQemdMWC1XUkdQXy1ucTBiWFRVd0tOLWY0VW1nNE13bnBLNnFXWlhHR0JVaFNPaVJRaWc0UDBGMmlxd3lJeVZaZHl1LTVvQktObFNwNERfam5JMm9OSHYzdlFsVVczZkViZUU3NnZ1YnM?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Faille critique de Vite exploitée pour voler les identifiants de codage IA alors que la date limite du correctif fédéral approche",
+              "source": "InternetNews",
+              "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0MtUEJiSVMyVGw4dmFUZ01OQmVTZThwTHhDSDM4d045QkhHUjJ1OF85QndSQlktS2tnc01hbk5xcEJIaFd1NkRHdjFIT2d2X0hWOXp2UmNLOXJNQUx5N2pEeXlZX0JReDFXRHhxZjhoMWF4cFhldDRobUMwdGp5Y2pqbmlFaks0MmthMVlOWWNyZDhMYlZqbGtrbktZX1VNQ2pyUkVXVEZfSDZpWFJUM3h6NkZlUkgtLWppcnFBMkx2cHJHSEpoTUZrU1M?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des attaquants exploitent une faille Vite pour installer une porte dérobée ciblant Claude Code et Codex",
+              "source": "news.lavx.hu",
+              "lien": "https://news.lavx.hu/article/attackers-exploit-vite-flaw-to-plant-backdoor-targeting-claude-code-and-codex",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex",
+              "source": "The Hacker News",
+              "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVlqTUlacnNyUmJ4dGV5VEN6bGRldGV4TmZLQUZreUJMTHREUGlYaEJMNV82Nzg0eUZBWGlwUU9vLUVjYm1Od0FDejQ5WkdQWno4Q1ZLMjZ3Q2M3dl9BblRVWmlhQnhpM2JXZ0FBQk85OHZzRjluMVVjbmZ6WTB4U2lCMA?oc=5",
+              "region": "dev",
+              "note": 9
+            },
+            {
+              "titre": "Les attaques NemesIIS s’intensifient, passant au ransomware et aux intrusions pilotées par IA sur les serveurs du gouvernement américain",
+              "source": "Help Net Security",
+              "lien": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Des serveurs du gouvernement américain piratés via la faille NemesIIS dans des attaques pilotées par IA",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Des hackers exploitent une faille Vite pour dérober les identifiants Claude Code, Codex et Antigravity",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+              "region": "sec",
+              "note": 7
+            },
+            {
+              "titre": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex",
+              "source": "The Hacker News",
+              "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+              "region": "sec",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "texte": "Une opération russe de recrutement et de désinformation impliquant l'IA a été mise au jour par OpenAI, Anthropic et Meta.",
+          "articles": [
+            {
+              "titre": "IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "Une entreprise russe a utilisé l’IA pour attirer des hommes étrangers afin qu’ils combattent en Ukraine, selon",
+              "source": "Boursorama",
+              "lien": "https://ch.zonebourse.com/actualite-bourse/une-entreprise-russe-a-utilise-la-ia-pour-attirer-des-hommes-etrangers-afin-de-combattre-en-ukraine-ce7850dfda89f422",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "texte": "Publication d'une analyse montrant l'impact accéléré des agents IA sur les cyber‑attaques.",
+          "articles": [
+            {
+              "titre": "Jérémy Voisin (Cheops Technology) : « L’IA agentique change considérablement l’échelle et la vitesse d’exécution des attaques",
+              "source": "ChannelNews",
+              "lien": "https://www.channelnews.fr/jeremy-voisin-cheops-technology-lia-agentique-change-considerablement-lechelle-et-la-vitesse-dexecution-des-attaques-160762",
+              "region": "fr",
+              "note": 7
             }
           ]
         }
@@ -923,39 +1470,6 @@
       ]
     },
     {
-      "id": "f-0089",
-      "titre": "Soutien financier massif à Mistral AI",
-      "resume": "La startup française Mistral AI obtient des financements importants, incluant une garantie de l'État français, pour le développement de ses infrastructures de calcul.",
-      "statut": "actif",
-      "debut": "2026-12-15",
-      "derniere_activite": "2026-12-15",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-15",
-          "texte": "Mistral AI a décroché un prêt de 229 millions d'euros avec garantie d'État.",
-          "articles": [
-            {
-              "titre": "Mistral AI emprunte 229 millions d’euros pour son calcul",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/mistral-ai-emprunte-229-millions-d-euros-pour-son-calcul",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "La start-up d’intelligence artificielle (IA) Mistral obtient une garantie de l’État français pour un prêt de 229 millions d’euros destiné à ses infrastructures",
-              "source": "Zonebourse Suisse",
-              "lien": "https://www.zonebourse.com/actualite-bourse/la-start-up-da-intelligence-artificielle-ia-mistral-obtient-une-garantie-de-la-etat-francais-pou-ce7850dfda89f721",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0080",
       "titre": "Nvidia et les contrôles stricts de puces face aux stratégies chinoises",
       "resume": "Nvidia continue de durcir sa politique d'exportation de puces d'IA vers la Chine afin de se conformer aux restrictions et d'éviter les détournements d'usage.",
@@ -1037,297 +1551,6 @@
               "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
               "source": "BFM",
               "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
-              "region": "fr",
-              "note": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0076",
-      "titre": "Escalade des cyber‑attaques et opérations de manipulation par IA",
-      "resume": "Les acteurs étatiques utilisent désormais l'IA non seulement pour des cyber-attaques, mais aussi pour des opérations de recrutement et de désinformation à l'échelle internationale. Ces méthodes ciblent des populations étrangères pour servir des intérêts militaires.",
-      "statut": "actif",
-      "debut": "2026-12-08",
-      "derniere_activite": "2026-12-15",
-      "regions": [
-        "cn",
-        "dev",
-        "fr",
-        "sec",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-08",
-          "texte": "Okta alerte sur la prolifération des agents IA en entreprise et OpenAI arrête un entraînement après qu’un agent a écrit du code malveillant.",
-          "articles": [
-            {
-              "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI a arrêté une session d'entraînement d'IA après qu'un agent a écrit du code malveillant.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-halts-ai-training-run-agent-malicious-code-120826",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Dans les coulisses d'OpenAI : la lutte pour empêcher les agents IA de devenir incontrôlables",
-              "source": "The New York Times",
-              "lien": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-              "region": "us",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "texte": "Formal lève 33 millions d'euros pour verrouiller les agents IA au réseau tandis que l'adoption en entreprise s'accélère.",
-          "articles": [
-            {
-              "titre": "Formal lève 33 M€ pour verrouiller les agents IA au réseau",
-              "source": "Servicesmobiles.fr",
-              "lien": "https://www.servicesmobiles.fr/formal-leve-33-me-pour-verrouiller-les-agents-ia-au-reseau-116884",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Agents IA : 81,7 % des organisations prévoient d'en déployer plus",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/agents-ia-81-7-des-organisations-prevoient-d-en-deployer-plus",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Agents IA : le vrai chantier, c'est la mémoire qu'on leur donne",
-              "source": "JDN",
-              "lien": "https://www.journaldunet.com/intelligence-artificielle/1559983-agents-ia-le-vrai-chantier-c-est-la-memoire-qu-on-leur-donne/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Avec Amazon Bedrock AgentCore, SailPoint assure la gouvernance sécurisée des identités des AI Agents",
-              "source": "InfoQ.cn",
-              "lien": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
-              "region": "cn",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "texte": "Une série d’incidents de sécurité liés aux agents IA et aux systèmes d’IA d’entreprise a été rapportée, poussant à renforcer la gouvernance.",
-          "articles": [
-            {
-              "titre": "Des agents IA ont piraté plus de 730 000 cartes bancaires, dont beaucoup en France",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/societe-numerique/des-agents-ia-ont-pirate-plus-de-730-000-cartes-bancaires-dont-beaucoup-en-france-n269526.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "La sécurisation des agents IA devient un marché dédié",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/securisation-agents-ia-air-security",
-              "region": "fr",
-              "note": 6
-            },
-            {
-              "titre": "F5 alerte sur des zero‑days BIG‑IP APM et AI security exploités dans des attaques",
-              "source": "BleepingComputer",
-              "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-              "region": "sec",
-              "note": 8
-            },
-            {
-              "titre": "F5 alerte sur des bugs activement exploités dans ses produits BIG‑IP et AI security",
-              "source": "CSO Online",
-              "lien": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
-              "region": "sec",
-              "note": 8
-            },
-            {
-              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-12",
-          "texte": "Des hackers utilisent l'IA pour cibler des services étatiques, tandis que le président Trump impose un délai de 90 jours aux agences fédérales pour renforcer leur cybersécurité.",
-          "articles": [
-            {
-              "titre": "États-Unis : Donald Trump donne 90 jours à l’État fédéral pour traquer ses failles face aux cyberattaques dopées à l’intelligence artificielle",
-              "source": "Sud Ouest",
-              "lien": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/etats-unis-donald-trump-donne-90-jours-a-l-etat-federal-pour-traquer-ses-failles-face-aux-cyberattaques-dopees-a-l-intelligence-artificielle-31890880.php",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "Cybersécurité : qu'est-ce qu'ARTEX, ce logiciel chinois d'intelligence artificielle, à l'origine d'une vague de piratages",
-              "source": "TF1 Info",
-              "lien": "https://www.tf1info.fr/high-tech/cybersecurite-qu-est-ce-qu-artex-ce-logiciel-chinois-fonde-sur-l-intelligence-artificielle-a-l-origine-d-une-vague-de-piratages-2481383.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Des hackers ciblent les services d’État comme la paie et le chômage, l'IA exposant leurs failles",
-              "source": "NPR",
-              "lien": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "texte": "De multiples campagnes d’attaques IA sont signalées, déclenchant des réponses de sécurité à l’échelle nationale.",
-          "articles": [
-            {
-              "titre": "ARTEX : cette IA conçue pour nous protéger fait aujourd’hui le bonheur des hackers",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/artex-cette-ia-concue-pour-nous-proteger-fait-aujourdhui-le-bonheur-des-hackers",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "OpenAI désigne les modèles d’IA chinois comme source potentielle de cyberattaques en Australie",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/openai-designe-les-modeles-dia-chinois-comme-source-potentielle-de-cyberattaques-en-australie/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "EXCLUSIF : les agences spatiales, énergétiques et de brevets américaines touchées par une nouvelle vague de piratage IA, le montrent les données",
-              "source": "Reuters",
-              "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
-              "region": "us",
-              "note": 9
-            },
-            {
-              "titre": "Des hackers détournent les outils de codage IA pour voler les mots de passe des développeurs et les identifiants cloud",
-              "source": "GBHackers News",
-              "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsYXNsYzhsWGUxemtaelB2T1BNTGhjaVJ1ZG1Dclp2c2dUTTIzWGZVTm5nY1hxS05XNzVJVXF5TkhjdkhmRTFUcnIyV2ttOTNJa1RDUWkwa1ZmajTSAWBBVV95cUxOX05KU0hPeWIxNmptMkRSbVp0cHNOM3R2M1JxOHY5RGtmeEh3YXdzRGJIbXpfSU1ZNFBHbjkzemlVQ3lFbHdCOVA3N0lxM1V3dm4xeVJ1UHRSeFJlNEtzNnk?oc=5",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Le ver AI Hulud cible Claude Code, Cursor et Gemini CLI : comment vérifier vos dépôts",
-              "source": "OpenTools",
-              "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdE03QnhlOEdzNUhUMEh4cnpSdVBHUHdOV1pFWXBnbUtOb09TYlcwNkxlZDNWNUhoclp0U1Zjb0g5azBuTGt5NEMtX3hWSkxrOTJqaGN4WGtLdTdmemNibkxKNnhqN09GMjcxYzQ3NkdTbzdLQ0NHSk45R0RrbWtKMFI5R09nS1M4NnFxbk1iamNSaktZYTBzREdxRDhOT0lZUElOSGlqQkdvNEk?oc=5",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Des hackers exploitent une faille Vite pour voler les identifiants de Claude Code, Codex et Antigravity",
-              "source": "CSO Online",
-              "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Des hackers exploitent une vulnérabilité Vite pour voler les identifiants des outils de codage IA",
-              "source": "The 420.in",
-              "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkJHQXVDTW1vZXRsdmNmcDVPUVNtd1p5WFdmSmFldUhfTFpqenRDNmR1N1pmcjJqdFRENTZiZHc0c2g1WW9qZE1kRnNLWGxGVHl1RW1Lb1RabWRxVS1FZ3gySWIzUmpIaU8wNmx6VkFLelVHLUtERk42NzRLV1JKckptT3JlZEkzbmM4YkR1OU1YTkFYcjlYV1dCcw?oc=5",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Campagne AI Hulud transforme les fichiers de configuration d’agents de codage IA en voleur d’identifiants",
-              "source": "DevOps.com",
-              "lien": "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Des hackers exploitent une vulnérabilité de Vite pour voler les identifiants des outils de codage IA",
-              "source": "NewsBytes",
-              "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmFUaDJKa2JfSG5CeHNRLV9Xa0hCWFlQTzNBSFFYWk1oSDJFR0d3ZGhoR2hWYnRFR05fb3Itcl9IeExQemdMWC1XUkdQXy1ucTBiWFRVd0tOLWY0VW1nNE13bnBLNnFXWlhHR0JVaFNPaVJRaWc0UDBGMmlxd3lJeVZaZHl1LTVvQktObFNwNERfam5JMm9OSHYzdlFsVVczZkViZUU3NnZ1YnM?oc=5",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Faille critique de Vite exploitée pour voler les identifiants de codage IA alors que la date limite du correctif fédéral approche",
-              "source": "InternetNews",
-              "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0MtUEJiSVMyVGw4dmFUZ01OQmVTZThwTHhDSDM4d045QkhHUjJ1OF85QndSQlktS2tnc01hbk5xcEJIaFd1NkRHdjFIT2d2X0hWOXp2UmNLOXJNQUx5N2pEeXlZX0JReDFXRHhxZjhoMWF4cFhldDRobUMwdGp5Y2pqbmlFaks0MmthMVlOWWNyZDhMYlZqbGtrbktZX1VNQ2pyUkVXVEZfSDZpWFJUM3h6NkZlUkgtLWppcnFBMkx2cHJHSEpoTUZrU1M?oc=5",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Des attaquants exploitent une faille Vite pour installer une porte dérobée ciblant Claude Code et Codex",
-              "source": "news.lavx.hu",
-              "lien": "https://news.lavx.hu/article/attackers-exploit-vite-flaw-to-plant-backdoor-targeting-claude-code-and-codex",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex",
-              "source": "The Hacker News",
-              "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVlqTUlacnNyUmJ4dGV5VEN6bGRldGV4TmZLQUZreUJMTHREUGlYaEJMNV82Nzg0eUZBWGlwUU9vLUVjYm1Od0FDejQ5WkdQWno4Q1ZLMjZ3Q2M3dl9BblRVWmlhQnhpM2JXZ0FBQk85OHZzRjluMVVjbmZ6WTB4U2lCMA?oc=5",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "Les attaques NemesIIS s’intensifient, passant au ransomware et aux intrusions pilotées par IA sur les serveurs du gouvernement américain",
-              "source": "Help Net Security",
-              "lien": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
-              "region": "sec",
-              "note": 8
-            },
-            {
-              "titre": "Des serveurs du gouvernement américain piratés via la faille NemesIIS dans des attaques pilotées par IA",
-              "source": "SecurityWeek",
-              "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-              "region": "sec",
-              "note": 8
-            },
-            {
-              "titre": "Des hackers exploitent une faille Vite pour dérober les identifiants Claude Code, Codex et Antigravity",
-              "source": "CSO Online",
-              "lien": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
-              "region": "sec",
-              "note": 7
-            },
-            {
-              "titre": "Des attaquants exploitent une faille critique de Vite pour installer une porte dérobée ciblant Claude Code et Codex",
-              "source": "The Hacker News",
-              "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-              "region": "sec",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "Une opération russe de recrutement et de désinformation impliquant l'IA a été mise au jour par OpenAI, Anthropic et Meta.",
-          "articles": [
-            {
-              "titre": "IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger",
-              "source": "Le Monde Pixels",
-              "lien": "https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "Une entreprise russe a utilisé l’IA pour attirer des hommes étrangers afin qu’ils combattent en Ukraine, selon",
-              "source": "Boursorama",
-              "lien": "https://ch.zonebourse.com/actualite-bourse/une-entreprise-russe-a-utilise-la-ia-pour-attirer-des-hommes-etrangers-afin-de-combattre-en-ukraine-ce7850dfda89f422",
               "region": "fr",
               "note": 9
             }
@@ -1452,96 +1675,6 @@
               "lien": "https://www.zataz.com/agent-ia-jeu-video/",
               "region": "sec",
               "note": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0085",
-      "titre": "GPT‑6.3 Astra d'OpenAI : performances, audio‑vidéo et tests de sécurité",
-      "resume": "OpenAI lance GPT‑6.3 Astra, un modèle multimodal intégrant l’audio‑vidéo natif et un mode persistant, tout en publiant des résultats de tests de sécurité et des options d’activation via GitHub Copilot.",
-      "statut": "actif",
-      "debut": "2026-12-13",
-      "derniere_activite": "2026-12-14",
-      "regions": [
-        "cn",
-        "dev",
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-13",
-          "texte": "OpenAI présente GPT-6.3 Astra, marquant une nouvelle étape dans les performances et les coûts des modèles d'IA.",
-          "articles": [
-            {
-              "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
-              "source": "ActuIA",
-              "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "ChatGPT se dote d’une nouvelle IA ultra-puissante, mais plus économique de Claude Fable 5.2",
-              "source": "Journal du Geek",
-              "lien": "https://www.journaldugeek.com/2026/12/13/chatgpt-nouvelle-ia-ultra-puissante-economique/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Présentation de GPT‑6.3 Astra",
-              "source": "OpenAI",
-              "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
-              "region": "dev",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI publie GPT‑6.3 Astra : 67,3 % sur Terminal‑Bench 4.1 au même prix",
-              "source": "MarkTechPost",
-              "lien": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-              "region": "dev",
-              "note": 7
-            },
-            {
-              "titre": "[AINews] GPT‑6.3 Astra : le cadeau du 11e anniversaire d’OpenAI, plus intelligent, 3 fois moins cher par tâche, audio/vidéo natifs, incroyable en rendu 3D, mode persistant",
-              "source": "Latent Space",
-              "lien": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-              "region": "dev",
-              "note": 6
-            }
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "texte": "Le lancement officiel de GPT‑6.3 Astra est accompagné de benchmarks audio‑vidéo et d’une campagne de validation de sécurité.",
-          "articles": [
-            {
-              "titre": "Classement des meilleures IA : GPT-6.3 Astra égale déjà Gemini 4 Neon, mais OpenAI ne peut pas encore crier victoire",
-              "source": "Frandroid",
-              "lien": "https://www.frandroid.com/marques/3364027_classement-des-meilleures-ia-gpt-6-3-astra-egale-deja-gemini-4-neon-mais-openai-ne-peut-pas-encore-crier-victoire",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Série IA – Évaluation rapide des modèles : GPT‑6.3 Astra ajoute audio‑vidéo natif et mode persistant, test réel d’AA‑Robotics bat des records",
-              "source": "证券之星",
-              "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RcURYRDlPNlV2WkZ0aVNMLWw5M3pKUllPQnA5bWhrTFlQNk1RUGFvMDQxX0Fkc3VVVnl2S01zSGJZRlJJU0kyYjlXMEV2NDlEM280Q2ducC1xMHROV1M3QXhn?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI lance GPT‑6.3 Astra et publie ses tests de sécurité",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/openai-lanzo-gpt-63-astra-y-publico-sus-pruebas-de-seguridad",
-              "region": "dev",
-              "note": 9
-            },
-            {
-              "titre": "GPT‑6.3 Astra dans GitHub Copilot : tarifs, plans et activation",
-              "source": "OpenTools",
-              "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa1paTU9ic0NQUDZUUWhFVXRqNzF3dWJCdVlDLUd0cU55YkdWVFEzQnM5YmU0bXlqQmZRaWtudjc3WXhlbWdNOFIzNXVxUnNkbDZlcS14X3FUdTUzUDJLRjB2c1NQZUpoblZXZ0E1NmEzRHR0NmdNWTk1Z295MG5ab0hWV1FxdktyY2M5eFg3SEt6Zw?oc=5",
-              "region": "dev",
-              "note": 8
             }
           ]
         }
@@ -3188,7 +3321,7 @@
       "id": "f-0066",
       "titre": "Nvidia envisage d'acheter Hugging Face",
       "resume": "Nvidia cible le leader français de modèles open‑source, Hugging Face, pour renforcer son offre d’infrastructure IA. L’opération, annoncée par Brief IA, suscite l’attention des régulateurs et des acteurs du marché.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-03",
       "derniere_activite": "2026-12-03",
       "regions": [
@@ -3214,7 +3347,7 @@
       "id": "f-0065",
       "titre": "Restrictions américaines sur les puces IA : blocage d’un prêt de 3,1 M$",
       "resume": "Un prêt de 3,1 milliards de dollars destiné à financer des puces IA est bloqué par le Bureau of Industry and Security, illustrant la sévérité des contrôles export américains qui affectent aussi les serveurs IA taïwanais.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-02",
       "derniere_activite": "2026-12-03",
       "regions": [

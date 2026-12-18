@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Beijing University of Posts and Telecommunications]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[AI-powered cyberattacks]] - concept - dossiers/2026-12-16-3.md
 
 ## Live Query (requires Dataview plugin)
 

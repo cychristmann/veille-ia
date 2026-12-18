@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[Bertrand Gaufryau]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Rapport IET sur l'ingénierie]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Veille France 2026-12-06  Éducation, emploi et société]] - document - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Étude Ifop pour OpenAI]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/États-Unis
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[États-Unis]] - degree 3, connects to 1 community

@@ -1,34 +1,23 @@
 ---
 type: community
-members: 21
+members: 10
 ---
 
 # Veille Outils & code 2026-11-17
 
-**Members:** 21 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Adobe MAX 2026]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Bioreactors]] - concept - feuilletons/f-0017.md
-- [[CAA]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[CLARA]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Daft Punk]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[DeepL Aure]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[ECHO]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[GTA VI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Google DeepMind Hurricane Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Japanese Bias in AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Kick]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Krea]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[LEGO]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[MiniMax Model]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Mozart AI]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Ogilvy]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[Palo]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Project Screen Test]] - concept - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Project Sight Span]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
-- [[Veille Chine 2026-11-11  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-11-t3.md
-- [[Veille France 2026-11-13  Applications & Outils IA]] - document - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-13  Applications & Outils IA]] - degree 10, connects to 1 community
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
+- [[Nasdaq 100]] - degree 6, connects to 1 community

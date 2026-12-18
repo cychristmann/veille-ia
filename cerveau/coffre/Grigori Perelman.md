@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "Apple"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/AMD
 ---
 
 # Grigori Perelman
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Conjecture de Poincaré]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/AMD

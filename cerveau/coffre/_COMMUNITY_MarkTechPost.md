@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # MarkTechPost
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
-- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[servicesmobiles.fr]] - document - dossiers/2026-11-30-2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "code"
-community: "CVE-2025-3248"
+community: "EnBW Energie Baden-Württemberg AG"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CVE-2025-3248
+  - community/EnBW_Energie_Baden-Württemberg_AG
 ---
 
 # CVS Health
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CVE-2025-3248
+#graphify/code #graphify/EXTRACTED #community/EnBW_Energie_Baden-Württemberg_AG

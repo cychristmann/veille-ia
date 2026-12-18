@@ -1,30 +1,25 @@
 ---
 type: community
-members: 17
+members: 12
 ---
 
 # Veille Outils & code 2026-12-07
 
-**Members:** 17 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI-assisted Cybersecurity Threats]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
-- [[Bill Gates]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[CGI]] - concept - dossiers/2026-12-10-2.md
-- [[Dossier Cyberattaques massives assistées par IA]] - document - dossiers/2026-12-10-2.md
-- [[Epita]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[France Tourisme Tech]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Institut national pour l’évaluation et la sécurité de l’intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[MI6]] - concept - veilles/veille-ia-fr-2026-12-06-t1.md
-- [[Meta AI Data Center (Louisiana)]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Relevé AWS du 3 décembre 2026]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
-- [[US Department of Labor]] - concept - dossiers/2026-12-10-2.md
-- [[US Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
-- [[Veille France 2026-12-06  Sécurité et chiffrement]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
-- [[Veille France 2026-12-10]] - document - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-06-t2.md
-- [[Veille États-Unis 2026-12-10]] - document - veilles/veille-ia-us-2026-12-10-t1.md
-- [[Virage AI]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Science et vie]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,17 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-10]] - degree 9, connects to 4 communities
-- [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
-- [[Dossier Cyberattaques massives assistées par IA]] - degree 4, connects to 2 communities
-- [[Bill Gates]] - degree 5, connects to 1 community
+- [[BFM]] - degree 5, connects to 1 community
+- [[Ouest-France]] - degree 2, connects to 1 community
+- [[Science et vie]] - degree 2, connects to 1 community

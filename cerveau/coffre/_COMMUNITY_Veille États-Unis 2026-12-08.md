@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 - 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
 
 ## Top bridge nodes
 - [[The New York Times]] - degree 4, connects to 2 communities

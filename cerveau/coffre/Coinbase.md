@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+  - community/AI_Agents
 ---
 
 # Coinbase
@@ -13,6 +13,8 @@ tags:
 ## Connections
 - [[Brian Armstrong]] - `references` [EXTRACTED]
 - [[Claude]] - `shares_data_with` [INFERRED]
+- [[Veille Outils & code 2026-12-18  Sécurité et menaces de l'IA]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

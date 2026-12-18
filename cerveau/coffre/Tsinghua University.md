@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-12-t6.md"
 type: "concept"
-community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
+community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
 ---
 
 # Tsinghua University
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation

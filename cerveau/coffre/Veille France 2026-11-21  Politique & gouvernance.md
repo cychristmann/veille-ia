@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
+community: "DOJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+  - community/DOJ
 ---
 
 # Veille France 2026-11-21 : Politique & gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Dinan (Municipality)]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+#graphify/document #graphify/EXTRACTED #community/DOJ

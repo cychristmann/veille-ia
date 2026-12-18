@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # VRAMShare
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-14  Bibliothèques, outils et releases open‑source]] - document - veilles/veille-ia-dev-2026-11-14-t4.md
-- [[XYBench]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
-- [[agent-desktop]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
+- [[Pentera]] - concept - veilles/veille-ia-sec-2026-12-12-t2.md
+- [[VERIMORPH]] - concept - veilles/veille-ia-sec-2026-12-11-t3.md
+- [[Veille Sécurité IA 2026-12-11 T3]] - document - veilles/veille-ia-sec-2026-12-11-t3.md
+- [[Veille Sécurité IA 2026-12-12 T2]] - document - veilles/veille-ia-sec-2026-12-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 

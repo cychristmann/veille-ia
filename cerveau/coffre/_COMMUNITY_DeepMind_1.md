@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # DeepMind
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[AI Security and Ethics Concerns]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
@@ -13,15 +13,16 @@ members: 14
 - [[DeepMind]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
 - [[Dossier L'auto-amélioration chez DeepMind]] - document - dossiers/2026-11-29-1.md
 - [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - document - feuilletons/f-0054.md
-- [[Gemini Decisions]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[LinkedIn API]] - concept - veilles/veille-ia-cn-2026-12-17-t1.md
 - [[Neel Nanda]] - concept - dossiers/2026-11-29-1.md
 - [[Recursive Self-Improvement (RSI)]] - concept - dossiers/2026-11-29-1.md
 - [[Shane Legg]] - concept - dossiers/2026-11-29-1.md
 - [[USC]] - concept - veilles/veille-ia-us-2026-11-25-t3.md
+- [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-17-t1.md
 - [[Veille États-Unis 2026-11-11]] - document - veilles/veille-ia-us-2026-11-11-t4.md
 - [[Veille États-Unis 2026-11-25 (T3)]] - document - veilles/veille-ia-us-2026-11-25-t3.md
 - [[Veille États-Unis 2026-12-06  Autres articles]] - document - veilles/veille-ia-us-2026-12-06-t5.md
+- [[筑芯 (Zhuxin)]] - concept - veilles/veille-ia-cn-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,20 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Gemini]]
 - 2 edges to [[_COMMUNITY_Google_1]]
-- 2 edges to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Meta]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_Perplexity]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Signal_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_Commission européenne]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
 
 ## Top bridge nodes
-- [[DeepMind]] - degree 21, connects to 10 communities
-- [[Gemini Decisions]] - degree 3, connects to 1 community
+- [[DeepMind]] - degree 21, connects to 11 communities
+- [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - degree 7, connects to 4 communities
 - [[Veille États-Unis 2026-11-11]] - degree 2, connects to 1 community

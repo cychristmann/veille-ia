@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t2.md"
 type: "concept"
-community: "Vector 35"
+community: "ISO/IEC 42001:2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Vector_35
+  - community/ISO/IEC_420012026
 ---
 
 # Vector 35
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Xusheng Li]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Vector_35
+#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026

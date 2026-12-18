@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "248 Ventures"
+community: "Louis Perez"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/248_Ventures
+  - community/Louis_Perez
 ---
 
 # EDITH Trial
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NHS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/248_Ventures
+#graphify/concept #graphify/EXTRACTED #community/Louis_Perez

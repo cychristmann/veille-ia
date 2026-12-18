@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-29-t5.md"
+source_file: "veilles/veille-ia-cn-2026-11-28-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-29"
+community: "Sohu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Sohu
 ---
 
 # Sohu
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Zhang Chaoyang]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Sohu

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t3.md"
 type: "concept"
-community: "Perplexity"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Perplexity
+  - community/Meta
 ---
 
 # Guardian 1 Decider
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Perplexity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Perplexity
+#graphify/concept #graphify/EXTRACTED #community/Meta

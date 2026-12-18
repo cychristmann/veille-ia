@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Inria]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Cursor Claude Code Extension Incident]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[FireworksAI Hack]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Google Chubby]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Uber's Secure AI Framework]] - concept - veilles/veille-ia-dev-2026-11-16-t3.md
+- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - document - veilles/veille-ia-dev-2026-11-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_António Guterres]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community
-- [[PANAME]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - degree 5, connects to 2 communities

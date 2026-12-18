@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Sun Junhan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
-- [[Yann LeCun]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Canadian Medical Association]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Women’s College Hospital]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

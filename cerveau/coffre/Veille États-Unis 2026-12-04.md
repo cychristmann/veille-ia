@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t1.md"
 type: "document"
-community: "Sohu"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sohu
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Veille États-Unis 2026-12-04
@@ -28,4 +28,4 @@ tags:
 - [[Resolvd]] - `references` [EXTRACTED]
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sohu
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

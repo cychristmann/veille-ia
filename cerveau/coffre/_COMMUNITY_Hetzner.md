@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[I Love My Family (Wo Ai Wo Jia)]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Tuhao Yingyuan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 

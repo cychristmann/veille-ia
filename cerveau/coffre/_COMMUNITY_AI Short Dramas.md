@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # AI Short Dramas
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[2026人工智能与产业数字化创新论坛在博鳌举行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[META接近与Crux AI达成数十亿美元芯片租赁协议]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Nvidia servers hit US$3m in China’s grey market as US closes loopholes]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - document - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[人工智能赋能中小企业全国行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
+- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +24,9 @@ members: 8
 TABLE source_file, type FROM #community/AI_Short_Dramas
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-16]]
+
+## Top bridge nodes
+- [[AI Short Dramas]] - degree 3, connects to 1 community

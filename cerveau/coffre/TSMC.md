@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "code"
-community: "SpaceX"
+community: "Veille France 2026-11-19 : Marché, productivité et perspectives économiques"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques
 ---
 
 # TSMC
@@ -19,4 +19,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-19__Marché_productivité_et_perspectives_économiques

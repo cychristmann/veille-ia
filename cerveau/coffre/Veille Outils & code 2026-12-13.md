@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-13-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "document"
-community: "LeftToSolve"
+community: "Alice Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LeftToSolve
+  - community/Alice_Huang
 ---
 
 # Veille Outils & code 2026-12-13
@@ -24,4 +24,4 @@ tags:
 - [[PostHog]] - `references` [EXTRACTED]
 - [[ZAYA1.5 Diffusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LeftToSolve
+#graphify/document #graphify/EXTRACTED #community/Alice_Huang

@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-08]] - document - veilles/veille-ia-us-2026-11-08-t4.md
-- [[Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042]] - paper - veilles/veille-ia-us-2026-11-08-t4.md
-- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[John Williams]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[Tiff Macklem]] - concept - veilles/veille-ia-fr-2026-12-16-t4.md
+- [[Veille Chine 2026-12-15]] - document - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - document - veilles/veille-ia-fr-2026-12-16-t4.md
+- [[安凯微 (Ankai Micro)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
+- [[银河通用 (Galaxy General)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 - 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-08]] - degree 5, connects to 3 communities
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
-- [[Palantir]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-15]] - degree 7, connects to 3 communities
+- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t6.md"
 type: "document"
-community: "Uber Legal Redlining Agent"
+community: "Robin Li"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Uber_Legal_Redlining_Agent
+  - community/Robin_Li
 ---
 
 # Veille Chine 2026-11-12 : Matériel, calcul et infrastructure
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Robin Li]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Uber_Legal_Redlining_Agent
+#graphify/document #graphify/EXTRACTED #community/Robin_Li

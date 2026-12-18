@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Veille Chine 2026-11-27 : Finance, services et transformation digitale
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Beal's Conjecture Paper]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[DeepSeek V4.1-Flash]] - concept - veilles/veille-ia-dev-2026-12-14-t1.md
-- [[Ergo]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Kimi K3.1 Pro]] - concept - veilles/veille-ia-dev-2026-12-16-t2.md
-- [[Kumo-Labs Tabular Language Prediction]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Nemotron]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Nemotron 3.5 Decision]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - document - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Veille Outils & code 2026-12-15  Modèles et performances]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
+- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Feuilleton Mistral AI financement]] - document - feuilletons/f-0089.md
+- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Mistral 5 Flash]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Mistral 5 Nano]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Mistral AI]] - concept - feuilletons/f-0062.md
+- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
+- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
+- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
+- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Veille France 2026-12-18  Industrie & Applications Business]] - document - veilles/veille-ia-fr-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,18 +31,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_SeedRealtime 1.0]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
+- 1 edge to [[_COMMUNITY_DOJ_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-15  Modèles et performances]] - degree 7, connects to 2 communities
-- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - degree 5, connects to 2 communities
-- [[Nemotron]] - degree 3, connects to 2 communities
-- [[DeepSeek V4.1-Flash]] - degree 3, connects to 1 community
-- [[Ergo]] - degree 2, connects to 1 community
+- [[Mistral AI]] - degree 22, connects to 11 communities
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community

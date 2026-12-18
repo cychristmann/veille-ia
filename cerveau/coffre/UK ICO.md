@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t6.md"
 type: "concept"
-community: "UK ICO"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # UK ICO
 
-#graphify/concept #graphify/EXTRACTED #community/UK_ICO
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

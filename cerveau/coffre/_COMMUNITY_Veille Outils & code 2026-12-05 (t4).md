@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Veille Outils & code 2026-12-05 (t4)
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
+- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Dossier  Prolifération des agents IA en entreprise]] - document - dossiers/2026-12-08-1.md
+- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
+- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
+- [[Okta]] - concept - dossiers/2026-12-14-1.md
+- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
+- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
+- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Tencent]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_SeedRealtime 1.0]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Snowflake]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-13]] - degree 17, connects to 7 communities
+- [[Commission européenne]] - degree 8, connects to 5 communities
+- [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 4 communities
+- [[Okta]] - degree 3, connects to 1 community

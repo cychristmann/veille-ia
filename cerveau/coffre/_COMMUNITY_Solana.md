@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Intimissimi]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Lectra]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

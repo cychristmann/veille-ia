@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t3.md"
 type: "concept"
-community: "ISO/IEC 42001:2026"
+community: "Sun Junhan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ISO/IEC_420012026
+  - community/Sun_Junhan
 ---
 
 # Dictator (Telegram Assistant)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Telegram]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026
+#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan

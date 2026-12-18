@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "F5 BIG-IP APM"
+community: "Gemini Spark"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/F5_BIG-IP_APM
+  - community/Gemini_Spark
 ---
 
 # blockchain.news
 
-#graphify/document #graphify/EXTRACTED #community/F5_BIG-IP_APM
+#graphify/document #graphify/EXTRACTED #community/Gemini_Spark

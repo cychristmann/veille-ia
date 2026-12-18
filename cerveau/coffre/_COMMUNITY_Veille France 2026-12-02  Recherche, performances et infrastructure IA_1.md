@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[battle.training]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[reyxnal-vector]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

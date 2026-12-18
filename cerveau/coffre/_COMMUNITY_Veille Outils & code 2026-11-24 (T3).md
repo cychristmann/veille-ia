@@ -1,25 +1,30 @@
 ---
 type: community
-members: 12
+members: 17
 ---
 
 # Veille Outils & code 2026-11-24 (T3)
 
-**Members:** 12 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Agent Gateways]] - concept - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
-- [[Howl.Link]] - document - feuilletons/f-0032.md
-- [[Kimi Code]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
-- [[Microsoft Agent Framework]] - concept - feuilletons/f-0032.md
-- [[OX Security]] - document - feuilletons/f-0032.md
-- [[The Hacker News]] - document - feuilletons/f-0032.md
-- [[The New Stack]] - document - feuilletons/f-0032.md
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - document - veilles/veille-ia-dev-2026-11-18-t3.md
-- [[Veille Outils & code 2026-11-20]] - document - veilles/veille-ia-dev-2026-11-20-t1.md
-- [[wiz.io]] - document - feuilletons/f-0032.md
+- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Feuilleton  Scandale de triche à l'IA en Corée du Sud]] - document - feuilletons/f-0040.md
+- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Scandale de triche à l'IA en Corée du Sud]] - concept - feuilletons/f-0040.md
+- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,19 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Orange]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-20]] - degree 11, connects to 8 communities
-- [[Veille Outils & code 2026-11-18  Sécurité des agents et frameworks IA]] - degree 4, connects to 3 communities
-- [[Microsoft Agent Framework]] - degree 5, connects to 2 communities
+- [[Google Pixel 11]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
+- [[Anthropic millionnaires]] - degree 2, connects to 1 community

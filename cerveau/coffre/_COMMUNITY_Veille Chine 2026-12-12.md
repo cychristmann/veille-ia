@@ -1,16 +1,20 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Veille Chine 2026-12-12
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
+- [[AI Computing Power]] - concept - veilles/veille-ia-cn-2026-12-12-t4.md
+- [[Ant]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 - [[Goke Microelectronics (国科微)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[LingSante]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
 - [[ModelScope (魔搭社区)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
 - [[Veille Chine 2026-12-12]] - document - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t4.md
 - [[Yuanguang Software]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
 - [[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
 - [[作家马伯庸：不担心AI侵占写作领域]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
@@ -27,10 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-23  Adoption industrielle et entreprises]]
+- 2 edges to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Neo4j]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-12]] - degree 13, connects to 4 communities
+- [[Veille Chine 2026-12-12]] - degree 13, connects to 3 communities
+- [[Ant]] - degree 6, connects to 3 communities
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - degree 3, connects to 1 community

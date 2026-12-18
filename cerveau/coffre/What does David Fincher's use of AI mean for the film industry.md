@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t6.md"
 type: "document"
-community: "Dossier: Drones IA Seneca AX-1"
+community: "Veille États-Unis 2026-12-10 : Industries Créatives et Société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Drones_IA_Seneca_AX-1
+  - community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
 ---
 
 # What does David Fincher's use of AI mean for the film industry?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t5.md"
 type: "document"
-community: "IA dans l'enseignement supérieur"
+community: "datasette-cluster-map"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IA_dans_lenseignement_supérieur
+  - community/datasette-cluster-map
 ---
 
 # Veille Outils & code 2026-12-06 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CircleCI Smarter Testing]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur
+#graphify/document #graphify/EXTRACTED #community/datasette-cluster-map

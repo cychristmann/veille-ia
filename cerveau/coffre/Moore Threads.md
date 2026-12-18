@@ -11,6 +11,7 @@ tags:
 # Moore Threads
 
 ## Connections
+- [[EvoInf]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [INFERRED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `references` [EXTRACTED]
 

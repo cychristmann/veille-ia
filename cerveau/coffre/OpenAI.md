@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # OpenAI
@@ -73,11 +73,10 @@ tags:
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
 - [[Extended Riemann Hypothesis]] - `conceptually_related_to` [EXTRACTED]
+- [[FTC]] - `references` [EXTRACTED]
 - [[Federal AI Agency]] - `conceptually_related_to` [EXTRACTED]
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 - [[Federal AI Regulatory Agency]] - `references` [EXTRACTED]
-- [[Federal Trade Commission]] - `references` [EXTRACTED]
-- [[Feuilleton  Escalade des cyber‑attaques et opérations de manipulation par IA]] - `references` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
 - [[Feuilleton Création de la première filiale OpenAI en Chine]] - `references` [EXTRACTED]
 - [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
@@ -110,6 +109,7 @@ tags:
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
 - [[Medicare (Australie)]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
+- [[Meta]] - `conceptually_related_to` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Mubadala]] - `references` [EXTRACTED]
@@ -161,6 +161,7 @@ tags:
 - [[Veille Chine 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -211,6 +212,7 @@ tags:
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
@@ -238,4 +240,4 @@ tags:
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[dots]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

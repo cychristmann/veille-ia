@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Veille France 2026-11-16
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
-- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
+- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +26,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_France_2026-11-16
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 4 communities
-- [[Sakana AI]] - degree 4, connects to 1 community

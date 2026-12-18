@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "document"
-community: "Alibaba"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # Veille France 2026-12-03
@@ -28,4 +28,4 @@ tags:
 - [[Zonebourse]] - `cites` [EXTRACTED]
 - [[tmgm.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

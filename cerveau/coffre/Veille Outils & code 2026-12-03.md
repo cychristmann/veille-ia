@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "document"
-community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
+community: "Datasette Agent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+  - community/Datasette_Agent
 ---
 
 # Veille Outils & code 2026-12-03
@@ -16,4 +16,4 @@ tags:
 - [[Devin]] - `references` [EXTRACTED]
 - [[Flint]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Datasette_Agent

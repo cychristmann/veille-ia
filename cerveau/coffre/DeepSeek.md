@@ -35,6 +35,7 @@ tags:
 - [[Veille Chine 2026-11-21  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Sécurité, cybersécurité et infrastructure IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]

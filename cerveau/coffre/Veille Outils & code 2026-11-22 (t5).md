@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t5.md"
 type: "document"
-community: "YouTube"
+community: "Formal Verification"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Formal_Verification
 ---
 
 # Veille Outils & code 2026-11-22 (t5)
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `cites` [EXTRACTED]
 - [[Formal Verification]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/YouTube
+#graphify/document #graphify/EXTRACTED #community/Formal_Verification

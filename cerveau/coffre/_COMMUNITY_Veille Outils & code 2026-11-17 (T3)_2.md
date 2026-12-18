@@ -1,21 +1,28 @@
 ---
 type: community
-members: 8
+members: 15
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 8 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
-- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
-- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
-- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
-- [[Rubin]] - concept - dossiers/2026-11-20-2.md
-- [[US Department of Commerce]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,17 +30,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-17_T3
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
-- [[US Department of Commerce]] - degree 4, connects to 1 community
-- [[Rubin]] - degree 4, connects to 1 community
-- [[Blackwell]] - degree 3, connects to 1 community
-- [[Fleet Intelligence]] - degree 3, connects to 1 community

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[London Stock Exchange Group]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Octus]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Reflexivity]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Kalray"
+community: "Arcade"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kalray
+  - community/Arcade
 ---
 
 # Kalray
 
-#graphify/concept #graphify/EXTRACTED #community/Kalray
+#graphify/concept #graphify/EXTRACTED #community/Arcade

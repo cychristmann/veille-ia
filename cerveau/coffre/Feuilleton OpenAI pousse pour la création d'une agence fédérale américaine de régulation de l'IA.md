@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0087.md"
 type: "document"
-community: "Sam Altman"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/YouTube
 ---
 
 # Feuilleton: OpenAI pousse pour la création d'une agence fédérale américaine de régulation de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/YouTube

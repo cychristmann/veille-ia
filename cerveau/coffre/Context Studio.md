@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "datasette-cluster-map"
+community: "Enterprise RAG Systems"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/datasette-cluster-map
+  - community/Enterprise_RAG_Systems
 ---
 
 # Context Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Starburst]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/datasette-cluster-map
+#graphify/concept #graphify/INFERRED #community/Enterprise_RAG_Systems

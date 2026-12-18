@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Your Algorithm"
+community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Your_Algorithm
+  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
 ---
 
 # Your Algorithm
 
-#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA

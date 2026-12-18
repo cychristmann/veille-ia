@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t7.md"
 type: "document"
-community: "Alibaba"
+community: "MoE Lightup"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/MoE_Lightup
 ---
 
 # Veille Chine 2026-12-14 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[2026 APAC Tech and Engineering Intelligence Conference]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/MoE_Lightup

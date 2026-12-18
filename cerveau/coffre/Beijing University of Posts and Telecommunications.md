@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Hexatrust"
+community: "ConnectWise"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hexatrust
+  - community/ConnectWise
 ---
 
 # Beijing University of Posts and Telecommunications
 
-#graphify/code #graphify/EXTRACTED #community/Hexatrust
+#graphify/code #graphify/EXTRACTED #community/ConnectWise

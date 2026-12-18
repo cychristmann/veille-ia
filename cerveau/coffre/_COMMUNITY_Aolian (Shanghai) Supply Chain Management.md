@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
-- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
-- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
-- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
-- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
-- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
+- [[DeepSeek API]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[Moomoo AI]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[SenseTime Raccoon (商汤小浣熊)]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[Tencent Hy4 Flash Model]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[Veille Chine 2026-11-14  Outils, plateformes et applications IA]] - document - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[Veille Chine 2026-11-19  Infrastructure et Technologie IA]] - document - veilles/veille-ia-cn-2026-11-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,9 @@ members: 6
 TABLE source_file, type FROM #community/Aolian_Shanghai_Supply_Chain_Management
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA_1]]
+
+## Top bridge nodes
+- [[Tencent Hy4 Flash Model]] - degree 2, connects to 1 community

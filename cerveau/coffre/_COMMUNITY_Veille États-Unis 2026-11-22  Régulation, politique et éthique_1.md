@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Florida Legislature]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korea Financial Supervisory Service (FSS)]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korean Ministry of Education]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - document - veilles/veille-ia-us-2026-11-22-t2.md
+- [[Applications biomédicales de l'IA]] - concept - feuilletons/f-0095.md
+- [[Feuilleton  Anthropic finance des recherches en biologie moléculaire]] - document - feuilletons/f-0095.md
+- [[Industrie de la bio-fabrication]] - concept - veilles/veille-ia-cn-2026-12-18-t1.md
+- [[Veille Chine 2026-12-18  Modèles fondamentaux et infrastructures]] - document - veilles/veille-ia-cn-2026-12-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

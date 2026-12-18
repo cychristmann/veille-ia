@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "2026 APAC Tech and Engineering Intelligence Conference"
+community: "Amazon EC2 P6-B200"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
+  - community/Amazon_EC2_P6-B200
 ---
 
 # Cybersecurity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anglo-Eastern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
+#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200

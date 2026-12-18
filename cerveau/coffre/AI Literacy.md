@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
+community: "AI Literacy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+  - community/AI_Literacy
 ---
 
 # AI Literacy
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
+#graphify/concept #graphify/EXTRACTED #community/AI_Literacy

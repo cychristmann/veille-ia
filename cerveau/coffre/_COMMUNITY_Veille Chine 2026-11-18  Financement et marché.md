@@ -1,22 +1,31 @@
 ---
 type: community
-members: 9
+members: 18
 ---
 
 # Veille Chine 2026-11-18 : Financement et marché
 
-**Members:** 9 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Ark Invest]] - concept - veilles/veille-ia-us-2026-11-21-t1.md
-- [[Franklin Templeton]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
-- [[JPMorgan Chase]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
-- [[Signal]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[United Airlines]] - concept - veilles/veille-ia-us-2026-11-13-t3.md
-- [[Veille France 2026-11-23  Risques et cybersécurité]] - document - veilles/veille-ia-fr-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-13-t3.md
-- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - document - veilles/veille-ia-us-2026-11-21-t1.md
-- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - document - veilles/veille-ia-us-2026-11-24-t3.md
+- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,17 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_METR_1]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Muse]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Intel_1]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
 
 ## Top bridge nodes
-- [[Signal]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - degree 5, connects to 3 communities
-- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - degree 5, connects to 1 community
-- [[United Airlines]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community

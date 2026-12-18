@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Bailey]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Bank of England]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Citadel"
+community: "AI Safety"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Citadel
+  - community/AI_Safety
 ---
 
 # Citadel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Situational Awareness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Citadel
+#graphify/concept #graphify/EXTRACTED #community/AI_Safety

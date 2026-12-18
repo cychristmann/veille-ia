@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Rongshu Investment"
+community: "Steam"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Rongshu_Investment
+  - community/Steam
 ---
 
 # Steam
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Valve]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment
+#graphify/concept #graphify/EXTRACTED #community/Steam

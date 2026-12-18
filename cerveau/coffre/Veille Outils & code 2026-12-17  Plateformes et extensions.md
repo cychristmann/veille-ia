@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-17 : Plateformes et extensions"
+community: "Lumbra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+  - community/Lumbra
 ---
 
 # Veille Outils & code 2026-12-17 : Plateformes et extensions
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+#graphify/document #graphify/EXTRACTED #community/Lumbra

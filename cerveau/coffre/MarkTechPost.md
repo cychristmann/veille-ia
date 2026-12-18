@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "Gemini Spark"
+community: "MarkTechPost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini_Spark
+  - community/MarkTechPost
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini_Spark
+#graphify/concept #graphify/EXTRACTED #community/MarkTechPost

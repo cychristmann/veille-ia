@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-08-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-27"
+community: "Veille France 2026-11-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-27
+  - community/Veille_France_2026-11-19
 ---
 
 # 跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19

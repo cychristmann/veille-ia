@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
+source_file: "veilles/veille-ia-cn-2026-12-12-t1.md"
 type: "concept"
-community: "DeepSeek"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Ascend
 ---
 
 # Ascend
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[CUDA]] - `conceptually_related_to` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
+- [[EvoInf]] - `references` [EXTRACTED]
 - [[GLM]] - `references` [EXTRACTED]
 - [[Huawei]] - `references` [EXTRACTED]
 - [[Kimi]] - `references` [EXTRACTED]
@@ -21,4 +22,4 @@ tags:
 - [[Telecom Star]] - `references` [EXTRACTED]
 - [[iFlytek Spark]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Ascend

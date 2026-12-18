@@ -1,30 +1,26 @@
 ---
 type: community
-members: 17
+members: 13
 ---
 
 # Veille France 2026-11-15
 
-**Members:** 17 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[AI Gigafactory Northern]] - concept - dossiers/2026-11-19-3.md
+- [[Blade]] - concept - dossiers/2026-11-19-3.md
+- [[Chips Act européen]] - concept - dossiers/2026-12-03-3.md
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - document - dossiers/2026-12-03-3.md
+- [[EUSP]] - concept - dossiers/2026-12-03-3.md
+- [[EuroHPC JU]] - concept - dossiers/2026-11-19-3.md
+- [[Industrial Accelerator Act (IAA)]] - concept - dossiers/2026-12-03-3.md
+- [[OVHai LLM]] - concept - dossiers/2026-11-19-3.md
+- [[OVHcloud]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Qwant]] - concept - dossiers/2026-11-19-3.md
+- [[Shadow]] - concept - dossiers/2026-11-19-3.md
+- [[Staan]] - concept - dossiers/2026-11-19-3.md
+- [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +28,16 @@ members: 17
 TABLE source_file, type FROM #community/Veille_France_2026-11-15
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 2 edges to [[_COMMUNITY_Snowflake]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T5)]]
+
+## Top bridge nodes
+- [[OVHcloud]] - degree 10, connects to 4 communities
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - degree 10, connects to 2 communities
+- [[Qwant]] - degree 7, connects to 1 community

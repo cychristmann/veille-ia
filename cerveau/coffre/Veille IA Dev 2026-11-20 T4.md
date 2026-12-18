@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t4.md"
 type: "document"
-community: "MiniMax"
+community: "Kimi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/Kimi
 ---
 
 # Veille IA Dev 2026-11-20 T4
@@ -14,4 +14,4 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[Meta FAIR]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MiniMax
+#graphify/document #graphify/EXTRACTED #community/Kimi

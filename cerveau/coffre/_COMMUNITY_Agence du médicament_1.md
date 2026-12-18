@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-14  Infrastructure]] - document - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[Veille Outils & code 2026-12-13  Benchmarks, performances et coûts]] - document - veilles/veille-ia-dev-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 

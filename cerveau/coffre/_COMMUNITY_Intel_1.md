@@ -1,24 +1,27 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Intel
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Clay Institute]] - code - dossiers/2026-11-21-3.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - code - dossiers/2026-11-21-3.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,22 +29,3 @@ members: 11
 TABLE source_file, type FROM #community/Intel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude]]
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_MIT]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-
-## Top bridge nodes
-- [[Levent Alpöge]] - degree 12, connects to 6 communities
-- [[Riemann Hypothesis]] - degree 11, connects to 5 communities
-- [[Lean 4]] - degree 8, connects to 5 communities

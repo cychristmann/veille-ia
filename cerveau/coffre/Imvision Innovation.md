@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-04"
+community: "Neo4j"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-04
+  - community/Neo4j
 ---
 
 # Imvision Innovation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-30  Outils et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Neo4j

@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-12-15-1.md"
+source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
 community: "Veille Chine 2026-12-06"
 tags:

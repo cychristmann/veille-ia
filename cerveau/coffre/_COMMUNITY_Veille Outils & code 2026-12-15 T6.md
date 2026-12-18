@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Outils & code 2026-12-15 T6
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Claude Plugins API]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[FXCubic MCP Server]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Nanolize]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Oracle Database]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Tabular Foundation Models]] - concept - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Veille Outils & code 2026-12-15 T6]] - document - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Xcode 27.3]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - document - veilles/veille-ia-cn-2026-12-07-t6.md
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t3)]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
 
 ## Top bridge nodes
-- [[Xcode 27.3]] - degree 3, connects to 1 community
-- [[FXCubic MCP Server]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 6 communities
+- [[SoftBank]] - degree 4, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
-type: "concept"
-community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
+source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
+type: "code"
+community: "Datasette Agent"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+  - community/Datasette_Agent
 ---
 
 # Claude Code
@@ -49,12 +49,14 @@ tags:
 - [[Nemotron]] - `conceptually_related_to` [INFERRED]
 - [[Obsidian]] - `shares_data_with` [INFERRED]
 - [[Opus 5.6]] - `references` [EXTRACTED]
+- [[Perplexity]] - `references` [EXTRACTED]
 - [[Preliminary Claude Code benchmark reports a bad bargain longer sessions, fewer GPU wins]] - `references` [EXTRACTED]
 - [[RawTrail]] - `references` [EXTRACTED]
 - [[SEOpen]] - `references` [EXTRACTED]
 - [[Scion]] - `conceptually_related_to` [INFERRED]
 - [[SkatterBencher]] - `references` [INFERRED]
 - [[T3 Code]] - `references` [EXTRACTED]
+- [[TaroBird]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 - [[TestSprite 4.0]] - `conceptually_related_to` [EXTRACTED]
 - [[Tokendoctor]] - `references` [EXTRACTED]
@@ -116,4 +118,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Datasette_Agent

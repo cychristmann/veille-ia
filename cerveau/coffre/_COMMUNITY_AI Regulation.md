@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # AI Regulation
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[AI Regulation]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Character.ai]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Elissa Slotkin]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
+- [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +24,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-29]] - degree 5, connects to 1 community
+- [[AI Regulation]] - degree 3, connects to 1 community

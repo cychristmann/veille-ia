@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AWS Quick]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]
+- [[Copilot]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[DPC Ireland]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]

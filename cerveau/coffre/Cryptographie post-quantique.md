@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t2.md"
 type: "concept"
-community: "NSA"
+community: "National Security Agency (NSA)"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/NSA
+  - community/National_Security_Agency_NSA
 ---
 
 # Cryptographie post-quantique
@@ -19,4 +19,4 @@ tags:
 - [[RSA 2048 bits]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/NSA
+#graphify/concept #graphify/INFERRED #community/National_Security_Agency_NSA

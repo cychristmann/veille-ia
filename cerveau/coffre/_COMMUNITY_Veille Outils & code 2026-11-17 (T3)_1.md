@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Caterpillar]] - concept - veilles/veille-ia-us-2026-12-10-t2.md
-- [[Nscale]] - concept - dossiers/2026-11-19-3.md
-- [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - document - veilles/veille-ia-us-2026-12-10-t2.md
-- [[Veille États-Unis 2026-12-11  Marchés, financement et enjeux économiques]] - document - veilles/veille-ia-us-2026-12-11-t2.md
+- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
+- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
+- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
+- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
+- [[Rubin]] - concept - dossiers/2026-11-20-2.md
+- [[US Department of Commerce]] - code - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 5 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Tencent]]
 
 ## Top bridge nodes
-- [[Nscale]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
+- [[US Department of Commerce]] - degree 4, connects to 1 community
+- [[Rubin]] - degree 4, connects to 1 community
+- [[Blackwell]] - degree 3, connects to 1 community
+- [[Fleet Intelligence]] - degree 3, connects to 1 community

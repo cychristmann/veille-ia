@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Huawei"
+community: "Bedrock AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Bedrock_AgentCore
 ---
 
 # Risque financier lié à l'IA
@@ -17,4 +17,4 @@ tags:
 - [[Fonds Monétaire International (FMI)]] - `conceptually_related_to` [EXTRACTED]
 - [[National Financial Regulatory Administration (China)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Bedrock_AgentCore

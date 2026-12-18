@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Arm"
+community: "Agent Investigations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arm
+  - community/Agent_Investigations
 ---
 
 # L&T Technology Services
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SDVault.ai]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arm
+#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations

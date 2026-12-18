@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Veille Chine 2026-11-27 : Finance, services et transformation digitale
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - document - veilles/veille-ia-cn-2026-11-27-t4.md
+- [[世纪证券]] - code - veilles/veille-ia-cn-2026-11-27-t4.md
+- [[金融壹账通]] - code - veilles/veille-ia-cn-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-27  Finance, services et transformation digitale]] - degree 3, connects to 1 community

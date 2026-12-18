@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "document"
-community: "Louis Perez"
+community: "Stop Dirty Data Centers"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Louis_Perez
+  - community/Stop_Dirty_Data_Centers
 ---
 
 # Feuilleton : Projet de loi américain KYC pour modèles IA open source
 
-#graphify/document #graphify/EXTRACTED #community/Louis_Perez
+#graphify/document #graphify/EXTRACTED #community/Stop_Dirty_Data_Centers

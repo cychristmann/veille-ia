@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t1.md"
 type: "concept"
-community: "Philippe Bihouix"
+community: "Veille Sécurité IA 2026-12-11 T4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Philippe_Bihouix
+  - community/Veille_Sécurité_IA_2026-12-11_T4
 ---
 
 # Philippe Bihouix
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Techno-prophètes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-11_T4

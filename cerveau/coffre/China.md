@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "OpenRouter"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenRouter
+  - community/SpaceX
 ---
 
 # China
@@ -19,4 +19,4 @@ tags:
 - [[United States]] - `conceptually_related_to` [EXTRACTED]
 - [[World AI Cooperation Organization (WAICO)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenRouter
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

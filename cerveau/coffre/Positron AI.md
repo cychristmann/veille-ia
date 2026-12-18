@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t5.md"
 type: "concept"
-community: "Tetris"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tetris
+  - community/Veille_France_2026-12-15
 ---
 
 # Positron AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tetris
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-15

@@ -1,19 +1,27 @@
 ---
 type: community
-members: 6
+members: 14
 ---
 
 # Veille Outils & code 2026-11-24 (T4)
 
-**Members:** 6 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AdvanceGxP]] - concept - dossiers/2026-12-06-2.md
-- [[Gates Foundation]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[MHRA]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[Randstad]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[Sana Bouyahia]] - concept - dossiers/2026-12-06-2.md
-- [[Veille États-Unis 2026-12-11 T6]] - document - veilles/veille-ia-us-2026-12-11-t6.md
+- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28  Éducation et institutions]]
+- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-11 T6]] - degree 8, connects to 5 communities
+- [[Veille France 2026-11-15]] - degree 18, connects to 7 communities

@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille Outils & code 2026-12-10 (T6)
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Alpheva AI]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[Extended Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[LLM Training]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - document - veilles/veille-ia-us-2026-12-13-t5.md
+- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-10_T6
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - degree 4, connects to 1 community
-- [[Extended Riemann Hypothesis]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
 type: "code"
-community: "T-Head"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Cognition
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/T-Head
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

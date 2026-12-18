@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t2.md"
 type: "concept"
-community: "LeftToSolve"
+community: "Datasette"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LeftToSolve
+  - community/Datasette
 ---
 
 # StateBench
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LeftToSolve
+#graphify/concept #graphify/EXTRACTED #community/Datasette

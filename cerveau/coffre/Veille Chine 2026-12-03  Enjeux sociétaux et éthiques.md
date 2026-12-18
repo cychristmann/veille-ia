@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "document"
-community: "Cohere Transcript 2 Nano"
+community: "Veille Chine 2026-11-18 : Impact sociétal et perception"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/Veille_Chine_2026-11-18__Impact_sociétal_et_perception
 ---
 
 # Veille Chine 2026-12-03 : Enjeux sociétaux et éthiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Propriété intellectuelle et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Impact_sociétal_et_perception

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "document"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Zendesk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Zendesk
 ---
 
 # Veille États-Unis 2026-12-02
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/document #graphify/EXTRACTED #community/Zendesk

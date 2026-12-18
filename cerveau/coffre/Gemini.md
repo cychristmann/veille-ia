@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
 community: "Gemini"
 tags:
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AA Coding Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
+- [[Agentic Shield]] - `references` [EXTRACTED]
 - [[Antigravity]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]

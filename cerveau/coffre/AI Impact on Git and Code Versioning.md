@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t1.md"
 type: "concept"
-community: "Veille France 2026-11-25 : Médias, divertissement et communication"
+community: "Veille Chine 2026-11-27 : Agents et applications métier"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25__Médias_divertissement_et_communication
+  - community/Veille_Chine_2026-11-27__Agents_et_applications_métier
 ---
 
 # AI Impact on Git and Code Versioning
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-11  Accélération et productivité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Médias_divertissement_et_communication
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Agents_et_applications_métier

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t3.md"
 type: "document"
-community: "Veille France 2026-12-12"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # Veille France 2026-12-12
@@ -15,4 +15,4 @@ tags:
 - [[Sans AI (Font)]] - `references` [EXTRACTED]
 - [[Zoma (Film)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-12
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

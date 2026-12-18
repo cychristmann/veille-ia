@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t5.md"
 type: "concept"
-community: "IBM"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Threat Intelligence Group
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [INFERRED]
 - [[exploit_agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Cisco]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Crimson Ray]] - code - veilles/veille-ia-sec-2026-12-16-t3.md
-- [[Digital Networks Act]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Hammerspace]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Patriot SI Factory]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Splunk]] - code - veilles/veille-ia-sec-2026-12-16-t3.md
-- [[Vertiv]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Clubic]] - concept - feuilletons/f-0058.md
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
+- [[Gizmodo]] - document - feuilletons/f-0035.md
+- [[Mac4Ever]] - document - feuilletons/f-0035.md
+- [[MacGeneration]] - document - feuilletons/f-0035.md
+- [[Nacionale]] - document - feuilletons/f-0035.md
+- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-16  Financement et acquisitions pour la sécurité IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_US Congress_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Dossier Drones IA Seneca AX-1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Cisco]] - degree 9, connects to 5 communities
-- [[Patriot SI Factory]] - degree 4, connects to 1 community
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
+- [[Clubic]] - degree 2, connects to 1 community
+- [[Gizmodo]] - degree 2, connects to 1 community

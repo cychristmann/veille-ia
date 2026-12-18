@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # AMD
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[AI Transformation]] - concept - feuilletons/f-0050.md
-- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
-- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[SAP]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
+- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +24,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[SAP]] - degree 11, connects to 5 communities
+- [[AMD]] - degree 13, connects to 8 communities
+- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities

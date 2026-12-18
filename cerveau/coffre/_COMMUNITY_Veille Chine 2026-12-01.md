@@ -1,27 +1,48 @@
 ---
 type: community
-members: 14
+members: 35
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 14 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[AI International Standards]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[AI Witch Hunt in Publishing]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[Adyen]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
+- [[Amazon SageMaker]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
 - [[Anthropic CEO backs AI hotline]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[Bitdefender]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[Boltz]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
 - [[China’s First Judicial Rules On AI Disputes]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[Chinese AI Chip Stocks]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[Dragos]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
 - [[ECCN Classification Practice]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[Haiguang (海光)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[Klarna]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
 - [[New York Times Photoshop 2027 Policy]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[NordLayer]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
 - [[Nothing Essential App]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
 - [[Nvidia Export Compliance Statement]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
 - [[Nvidia Full Stack AI Strategy]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[OpenRouter]] - concept - dossiers/2026-11-28-3.md
 - [[Oxford Dictionary Word of the Year AI Spam]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[Ploy AI Gateway]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Pékin]] - concept - dossiers/2026-11-12-1.md
+- [[RunPod]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
 - [[Sinochem (中国中化)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[Supermicro]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Together AI]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[USA]] - concept - dossiers/2026-11-28-3.md
+- [[VAST AI OS]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[VAST Data]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 - [[Veille Chine 2026-12-01]] - document - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[Veille France 2026-11-22]] - document - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[Veille IA Dev 2026-11-20 T3]] - document - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - document - veilles/veille-ia-dev-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +52,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_OpenRouter]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
 - 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-09  Régulation et politiques publiques]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Dell_1]]
+- 1 edge to [[_COMMUNITY_Signal_1]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-01]] - degree 19, connects to 5 communities
+- [[OpenRouter]] - degree 7, connects to 4 communities
+- [[Veille Chine 2026-12-01]] - degree 19, connects to 3 communities
+- [[Veille France 2026-11-22]] - degree 5, connects to 3 communities
+- [[Veille IA Dev 2026-11-20 T3]] - degree 5, connects to 2 communities
+- [[USA]] - degree 3, connects to 2 communities

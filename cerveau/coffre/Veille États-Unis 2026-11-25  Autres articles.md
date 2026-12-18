@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t6.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/DeepMind
 ---
 
 # Veille États-Unis 2026-11-25 : Autres articles
@@ -24,4 +24,4 @@ tags:
 - [[The downside of AI for investment analysis]] - `cites` [EXTRACTED]
 - [[Will We Learn to Trust AI Agents]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/DeepMind

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS AgentCore]] - concept - veilles/veille-ia-dev-2026-12-03-t4.md
-- [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - document - veilles/veille-ia-dev-2026-12-03-t4.md
+- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 

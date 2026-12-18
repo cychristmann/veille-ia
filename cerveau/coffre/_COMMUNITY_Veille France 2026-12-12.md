@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille France 2026-12-12
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
-- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Barron's]] - document - feuilletons/f-0059.md
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - document - feuilletons/f-0059.md
+- [[GeekWire]] - document - feuilletons/f-0059.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-12-12
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Amazon]]
+
+## Top bridge nodes
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - degree 3, connects to 1 community

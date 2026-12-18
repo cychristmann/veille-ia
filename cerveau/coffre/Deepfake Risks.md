@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "Dossier : Preuve assistée par IA de l’hypothèse de Riemann"
+community: "Dossier : IA et découvertes scientifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+  - community/Dossier__IA_et_découvertes_scientifiques
 ---
 
 # Deepfake Risks
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-16  Gouvernance et politiques publiques]] - document - veilles/veille-ia-cn-2026-12-16-t1.md
+- [[Veille États-Unis 2026-12-01  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

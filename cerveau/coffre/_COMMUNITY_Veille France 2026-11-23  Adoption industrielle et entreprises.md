@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Veille France 2026-11-23 : Adoption industrielle et entreprises
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[Tsinghua University]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of California, Berkeley]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of Hong Kong]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of Science and Technology of China]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[985高校：严禁这些信息，上传AI]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI时代，没有灵魂的“爱”，能否温暖人心？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI漫剧“抽卡师”：在“盲盒”里找镜头的人]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI短剧角色换脸“撞脸”知名演员]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - document - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[一张AI账单，折射人工智能消费新趋势]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[当学校发展速度跟不上AI时，谁会被甩出去？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[把 AI 塞进原有的研发流程，就能提效吗？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[清华教授刘嘉称AI时代考清北已没意义]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[莫言谈AI写作：“它没有人味儿”]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-
-## Top bridge nodes
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - degree 6, connects to 2 communities
-- [[University of Science and Technology of China]] - degree 2, connects to 1 community

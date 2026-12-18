@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Incident de triche à l'examen coréen via IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Initiatives d'éducation et de recherche en IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Risques de bulle et volatilité du marché de l'IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,22 @@
 ---
 type: community
-members: 3
+members: 9
 ---
 
 # Ascend
 
-**Members:** 3 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Ascend]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[CUDA]] - concept - dossiers/2026-11-30-2.md
+- [[GLM]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[Harbor]] - code - veilles/veille-ia-dev-2026-12-17-t4.md
+- [[LongCat-2.5]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Telecom Star]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[Terminal Bench]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[iFlytek Spark]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +26,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Kimi]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
 
 ## Top bridge nodes
-- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community
+- [[Ascend]] - degree 10, connects to 5 communities
+- [[Harbor]] - degree 3, connects to 2 communities
+- [[CUDA]] - degree 2, connects to 1 community

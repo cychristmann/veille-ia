@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "IBM"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Office fédéral de la cybersécurité (OFCS)
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `references` [EXTRACTED]
 - [[exploit_agent]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

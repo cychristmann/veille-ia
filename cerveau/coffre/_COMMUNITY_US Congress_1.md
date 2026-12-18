@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Cisco]]
-- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Cisco_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - degree 5, connects to 3 communities

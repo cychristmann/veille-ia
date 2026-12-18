@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t9.md"
 type: "document"
-community: "Veille États-Unis 2026-12-05"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Veille Chine 2026-11-27
@@ -19,4 +19,4 @@ tags:
 - [[Rockchip (瑞芯微)]] - `references` [EXTRACTED]
 - [[iFlytek (科大讯飞)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

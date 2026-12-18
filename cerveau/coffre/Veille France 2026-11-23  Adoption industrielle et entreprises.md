@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
 type: "document"
-community: "Fable 5.2"
+community: "Veille Outils & code 2026-12-15 T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_Outils__code_2026-12-15_T6
 ---
 
 # Veille France 2026-11-23 : Adoption industrielle et entreprises
@@ -22,4 +22,4 @@ tags:
 - [[Seco]] - `references` [EXTRACTED]
 - [[SoftBank]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fable_52
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T6

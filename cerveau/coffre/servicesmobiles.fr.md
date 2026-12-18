@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-30-2.md"
 type: "document"
-community: "Bay Security"
+community: "MarkTechPost"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/MarkTechPost
 ---
 
 # servicesmobiles.fr
 
-#graphify/document #graphify/EXTRACTED #community/Bay_Security
+#graphify/document #graphify/EXTRACTED #community/MarkTechPost

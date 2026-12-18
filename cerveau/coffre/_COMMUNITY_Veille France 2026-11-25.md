@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Cyberattaques dopées à l’IA]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[Epochal]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[IA au Stade Brestois]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA autonome et cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA dans les élections espagnoles]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA et travail]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA norvégienne]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[International Energy Agency]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[ShellBench]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[Tidal IA ban]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[Time Portal]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Veille France 2026-11-25]] - document - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Veille France 2026-11-26 (T1)]] - document - veilles/veille-ia-fr-2026-11-26-t1.md
+- [[AI制作《我爱我家》《爱情公寓》续集，是否涉及侵权？]] - document - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[AI机器人“组团”进商圈 (黄贝街道)]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[AI海报｜黄梅戏文化传承与发展思客会]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[Débat Mo Yan et Liu Zhenyun sur l'IA et la littérature]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[IA dans la production culturelle]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[Veille Chine 2026-12-13  Culture et création artistique]] - document - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[“洋创客”AI在中国]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[第八届海南岛国际电影节AI电影展]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[陆军《战魂》AI微短剧《白刃格斗英雄连》]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +24,3 @@ members: 13
 TABLE source_file, type FROM #community/Veille_France_2026-11-25
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-25]] - degree 14, connects to 4 communities
-- [[Epochal]] - degree 4, connects to 2 communities
-- [[Veille France 2026-11-26 (T1)]] - degree 3, connects to 2 communities

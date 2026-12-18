@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-15-t5.md"
+source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
 community: "Google"
 tags:
@@ -31,8 +31,9 @@ tags:
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `cites` [EXTRACTED]
 - [[Dossier Google détecte la première cyberattaque IA de bout en bout]] - `references` [EXTRACTED]
 - [[EU Competition Authorities]] - `references` [EXTRACTED]
-- [[Federal Trade Commission]] - `references` [EXTRACTED]
-- [[Federal Trade Commission]] - `shares_data_with` [EXTRACTED]
+- [[FTC]] - `references` [EXTRACTED]
+- [[FTC]] - `references` [EXTRACTED]
+- [[FTC]] - `shares_data_with` [EXTRACTED]
 - [[Feuilleton 0046]] - `references` [EXTRACTED]
 - [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - `references` [EXTRACTED]
 - [[Feuilleton Google règle les poursuites et autorise les écoles à limiter l'IA]] - `references` [EXTRACTED]
@@ -48,6 +49,7 @@ tags:
 - [[Gemini Live]] - `references` [EXTRACTED]
 - [[Gemini Live Duplex 1]] - `references` [EXTRACTED]
 - [[Gemini Notebook]] - `references` [EXTRACTED]
+- [[Gemini Titanium]] - `references` [EXTRACTED]
 - [[Google AI Plus]] - `references` [INFERRED]
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Google Search]] - `references` [EXTRACTED]

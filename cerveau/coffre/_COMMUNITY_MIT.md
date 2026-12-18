@@ -21,8 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
 - 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Intel_1]]
 
 ## Top bridge nodes
 - [[MIT]] - degree 3, connects to 1 community

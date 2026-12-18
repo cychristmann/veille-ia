@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Outils & code 2026-12-05 (t3)
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
-- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
-- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
-- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
+- [[CASRAI]] - concept - feuilletons/f-0065.md
+- [[Cellular AI Models]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[China Securities Regulatory Commission]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
+- [[EDPB]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[San Joaquin County]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
+- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - document - veilles/veille-ia-us-2026-11-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T6]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
 
 ## Top bridge nodes
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities
+- [[CASRAI]] - degree 7, connects to 4 communities
+- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - degree 5, connects to 2 communities

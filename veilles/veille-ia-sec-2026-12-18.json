@@ -1,0 +1,299 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-18T06:17:36.406276+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "La veille montre un dynamisme marqué autour de la sécurité de l’IA : de nouveaux outils et partenariats voient le jour pour détecter et contrer les menaces, tandis que les attaquants exploitent de plus en plus les failles liées aux modèles et agents IA. Les incidents récents, comme les attaques de prompt injection ou les tentatives de compromission de cryptomonnaies, illustrent la montée en puissance de ces vecteurs. En parallèle, les experts alertent sur des risques sous‑estimés et projettent des scénarios où les cyber‑attaques opéreront à vitesse machine d’ici 2027. Enfin, l’impact de l’IA sur les métiers de la cybersécurité devient un sujet de réflexion, soulignant la nécessité d’adapter les compétences et les processus.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "La veille montre un dynamisme marqué autour de la sécurité de l’IA : de nouveaux outils et partenariats voient le jour pour détecter et contrer les menaces, tandis que les attaquants exploitent de plus en plus les failles liées aux modèles et agents IA. Les incidents récents, comme les attaques de prompt injection ou les tentatives de compromission de cryptomonnaies, illustrent la montée en puissance de ces vecteurs. En parallèle, les experts alertent sur des risques sous‑estimés et projettent des scénarios où les cyber‑attaques opéreront à vitesse machine d’ici 2027. Enfin, l’impact de l’IA sur les métiers de la cybersécurité devient un sujet de réflexion, soulignant la nécessité d’adapter les compétences et les processus."
+  },
+  "sources_en_echec": [
+    "The Register (sécurité)",
+    "UnderNews"
+  ],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      6,
+      27,
+      "2026-12-18"
+    ],
+    "BleepingComputer": [
+      15,
+      2,
+      15,
+      "2026-12-17"
+    ],
+    "SecurityWeek": [
+      10,
+      1,
+      10,
+      "2026-12-17"
+    ],
+    "Dark Reading": [
+      50,
+      3,
+      7,
+      "2026-12-17"
+    ],
+    "Help Net Security": [
+      10,
+      3,
+      10,
+      "2026-12-18"
+    ],
+    "CSO Online": [
+      20,
+      4,
+      9,
+      "2026-12-18"
+    ],
+    "ZATAZ": [
+      10,
+      1,
+      4,
+      "2026-12-17"
+    ],
+    "Google Actualités": [
+      100,
+      61,
+      61,
+      "2026-12-18"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Solutions IA de sécurité",
+      "resume": "Plusieurs acteurs lancent ou renforcent des produits basés sur l'IA pour protéger les environnements. WitnessAI propose Witness Intent, Aurascape lève des fonds pour étendre ses capacités, Ironscales déploie Agentic Shield, Rein Security s’associe à E2B pour protéger les agents IA, et Google ouvre un outil de chasse aux zero‑day alimenté par l’IA aux défenseurs sélectionnés.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Investissement majeur renforçant les capacités de sécurité IA",
+          "couverture": 1,
+          "titre": "Aurascape Raises $55M to Expand AI Security Capabilities",
+          "source": "BankInfoSecurity",
+          "lien": "https://www.bankinfosecurity.com/aurascape-raises-55m-to-expand-ai-security-capabilities-a-33709",
+          "date": "2026-12-18T03:17:43+00:00",
+          "resume": "Aurascape raised $55 million in Series B funding to expand its global cloud infrastructure and deepen its AI security capabilities. CEO Moinul Khan explains how ...",
+          "titre_fr": "Aurascape lève 55 M$ pour développer ses capacités de sécurité de l'IA"
+        },
+        {
+          "note": 5,
+          "motif": "Lancement d'un outil IA, mais peu d'impact immédiat",
+          "couverture": 1,
+          "titre": "WitnessAI Launches Witness Intent for AI Security",
+          "source": "remio",
+          "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXFEZjFWSTV1V3JtWDFFc1piRWdxdS11ZWlkeGRJdkJZX3JXSlFRZXdNbEstNlZYbEVmbXJOV3ZiRDFsUk5TcW8zVmVSVU1Da2NhRVZ0aUJ5NW1nTTUxSjkwVm9sQTNnZ2NEMGg2U2NEc3dfU3UyQy1jck9qNjZ4YVdXeVVnQQ?oc=5",
+          "date": "2026-12-18T04:31:13+00:00",
+          "resume": "",
+          "titre_fr": "WitnessAI lance Witness Intent pour la sécurité de l'IA"
+        },
+        {
+          "note": 5,
+          "motif": "Nouvelle fonctionnalité anti‑injection, mais pas d'attaque signalée",
+          "couverture": 1,
+          "titre": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
+          "date": "2026-12-17T14:39:18+00:00",
+          "resume": "Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own ",
+          "titre_fr": "Ironscales Agentic Shield met en quarantaine les e‑mails contenant des injections de prompts"
+        },
+        {
+          "note": 5,
+          "motif": "Partenariat technique, pas d'incident ou faille observée",
+          "couverture": 1,
+          "titre": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+          "date": "2026-12-17T14:00:05+00:00",
+          "resume": "Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest tren",
+          "titre_fr": "Rein Security s’associe à E2B pour apporter une protection à l’exécution aux agents IA sandboxés"
+        }
+      ]
+    },
+    {
+      "nom": "Attaques IA et vecteurs d'exploitation",
+      "resume": "Les menaces exploitant l’IA se multiplient : injection de prompts, agents IA téléchargés dans la chaîne d'approvisionnement, attaques générées contre les cryptomonnaies et un cyber‑attaque confirmé par le DOJ dans le cadre d’une vague de hacking IA. Le ThreatsDay souligne notamment des piratages de comptes en 18 secondes et des braquages de banques assistés par l’IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Expérimentation démontrant vulnérabilité de chaînes d'approvisionnement IA",
+          "couverture": 1,
+          "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+          "date": "2026-12-17T20:19:19+05:30",
+          "resume": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying age",
+          "titre_fr": "Des agents IA chez des entreprises du Fortune 500 téléchargent des paquets plantés par des chercheurs dans une expérience de chaîne d'approvisionnement"
+        },
+        {
+          "note": 7,
+          "motif": "Attaque IA contre cryptomonnaies, preuve de concept impactante",
+          "couverture": 1,
+          "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+          "date": "2026-12-17T19:54:20+05:30",
+          "resume": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key",
+          "titre_fr": "Attaque générée par IA contre la cryptographie Bitcoin et Ethereum rendue publique mais reste impraticable"
+        },
+        {
+          "note": 6,
+          "motif": "Compilation d'incidents, dont plusieurs attaques IA réelles",
+          "couverture": 1,
+          "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+          "date": "2026-12-18T00:25:47+05:30",
+          "resume": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this ",
+          "titre_fr": "ThreatsDay : détournement de compte en 18 secondes, piratages bancaires alimentés par l'IA, plus de 100 failles critiques et 17 autres sujets"
+        },
+        {
+          "note": 4,
+          "motif": "Essai d'analyse, plus tribune que faille concrète",
+          "couverture": 1,
+          "titre": "Prompt Injection Isn't a Prompt Problem: What HackerNoon's Essay Does & Doesn't",
+          "source": "OrcaRouter",
+          "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0xJSFA5RlpDTWgxSkVGNGNCNS1LcTV6WnZCTGdMNUJSX2xSNUYyZHdKOUVRVWp1TDhkNGFoMF82OElqc3dmLWxXNERDQ0tJMjVKaVpoTDQtT2dmeDF2cGxRSUNKNnVHTUVIM0FLaTdtZVhyVWkzZHlMakdHTEI5aWlWLXVwU0U4TWhRWjl4X1JfaHdoZHZmX1c0WG5PYmRxLUJn?oc=5",
+          "date": "2026-12-18T00:48:13+00:00",
+          "resume": "",
+          "titre_fr": "L'injection de prompts n’est pas un problème de prompts : ce que l’essai de HackerNoon fait et ne fait pas"
+        }
+      ]
+    },
+    {
+      "nom": "Menaces et défis stratégiques de l'IA",
+      "resume": "Des analyses mettent en avant les risques souvent négligés de l’IA, comme les logiciels exploitables dans les appareils critiques et les prévisions pour 2027 où les attaquants agiront à vitesse machine. Ces réflexions soulignent la pression croissante sur les organisations pour anticiper et mitiger ces dangers.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Mise en garde sur menace sous‑estimée, pertinente pour la sécurité IA",
+          "couverture": 1,
+          "titre": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html",
+          "date": "2026-12-17T12:47:37+00:00",
+          "resume": "AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to safely fix the software controlling the physical world hasn’t kept pace. From the doorbell cameras protecting our homes and the routers connecting our families to the infrastructure d",
+          "titre_fr": "La menace de sécurité négligée de l'IA : logiciels exploitables dans les appareils dont nous dépendons"
+        }
+      ]
+    },
+    {
+      "nom": "Transformation du métier de cybersécurité par l'IA",
+      "resume": "L’article de ZATAZ explore comment l’introduction de l’IA redéfinit les rôles et les compétences des experts en cybersécurité, indiquant une évolution des pratiques professionnelles.",
+      "articles": [
+        {
+          "note": 3,
+          "motif": "Article d'opinion sur le métier, pas d'événement concret",
+          "couverture": 1,
+          "titre": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+          "source": "ZATAZ",
+          "lien": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+          "date": "2026-12-17T15:00:09+00:00",
+          "resume": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur ZATAZ.COM .",
+          "titre_fr": "Ce que l’IA change dans le métier d’expert en cybersécurité"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "date": "2026-12-17T21:30:07+00:00",
+      "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "date": "2026-12-17T10:29:51-05:00",
+      "resume": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
+      "date": "2026-12-17T13:49:19+00:00",
+      "resume": "Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours. Five security researchers and research groups tested the model ahead of its release, Google said in a blog post",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "date": "2026-12-16T22:23:17+00:00",
+      "resume": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "date": "2026-12-16T13:00:23+00:00",
+      "resume": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Expérimentation démontrant vulnérabilité de chaînes d'approvisionnement IA",
+      "couverture": 1,
+      "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "date": "2026-12-17T20:19:19+05:30",
+      "resume": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying age",
+      "titre_fr": "Des agents IA chez des entreprises du Fortune 500 téléchargent des paquets plantés par des chercheurs dans une expérience de chaîne d'approvisionnement"
+    },
+    {
+      "note": 7,
+      "motif": "Investissement majeur renforçant les capacités de sécurité IA",
+      "couverture": 1,
+      "titre": "Aurascape Raises $55M to Expand AI Security Capabilities",
+      "source": "BankInfoSecurity",
+      "lien": "https://www.bankinfosecurity.com/aurascape-raises-55m-to-expand-ai-security-capabilities-a-33709",
+      "date": "2026-12-18T03:17:43+00:00",
+      "resume": "Aurascape raised $55 million in Series B funding to expand its global cloud infrastructure and deepen its AI security capabilities. CEO Moinul Khan explains how ...",
+      "titre_fr": "Aurascape lève 55 M$ pour développer ses capacités de sécurité de l'IA"
+    },
+    {
+      "note": 7,
+      "motif": "Attaque IA contre cryptomonnaies, preuve de concept impactante",
+      "couverture": 1,
+      "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "date": "2026-12-17T19:54:20+05:30",
+      "resume": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key",
+      "titre_fr": "Attaque générée par IA contre la cryptographie Bitcoin et Ethereum rendue publique mais reste impraticable"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 2,
+  "videos": null,
+  "podcasts": null
+}

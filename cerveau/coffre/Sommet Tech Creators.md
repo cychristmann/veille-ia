@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t2.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Baidu
 ---
 
 # Sommet Tech Creators
@@ -14,4 +14,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Ursula von der Leyen]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/EXTRACTED #community/Baidu

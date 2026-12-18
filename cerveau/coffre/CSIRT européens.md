@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "dossier sur les régulations européennes"
+community: "HPE"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/dossier_sur_les_régulations_européennes
+  - community/HPE
 ---
 
 # CSIRT européens
 
-#graphify/concept #graphify/EXTRACTED #community/dossier_sur_les_régulations_européennes
+#graphify/concept #graphify/EXTRACTED #community/HPE

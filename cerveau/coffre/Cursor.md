@@ -28,6 +28,7 @@ tags:
 - [[Moonshot AI]] - `references` [EXTRACTED]
 - [[Obsidian]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Perplexity]] - `references` [EXTRACTED]
 - [[Signal House SMS Plugin]] - `references` [EXTRACTED]
 - [[Slack]] - `references` [EXTRACTED]
 - [[SpaceX]] - `conceptually_related_to` [INFERRED]

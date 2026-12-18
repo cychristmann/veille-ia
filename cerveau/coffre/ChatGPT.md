@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-28-t5.md"
-type: "concept"
+source_file: "feuilletons/f-0019.md"
+type: "code"
 community: "ChatGPT"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/ChatGPT
 ---
@@ -46,4 +46,4 @@ tags:
 - [[Visa]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

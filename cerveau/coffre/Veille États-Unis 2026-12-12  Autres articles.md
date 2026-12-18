@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-12-12 : Autres articles"
+community: "Veille Chine 2026-11-19 : Régulation & Gouvernance IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Autres_articles
+  - community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
 ---
 
 # Veille États-Unis 2026-12-12 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate]] - `cites` [EXTRACTED]
 - [[OpenAI’s revenue grew 3% from October to November]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA

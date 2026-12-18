@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Tencent mobilise la moitié de son personnel pour une poussée IA-native]] - document - feuilletons/f-0014.md
+- [[Notebookcheck.fr]] - concept - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

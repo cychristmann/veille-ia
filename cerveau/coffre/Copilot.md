@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0085.md"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
 community: "Copilot"
 tags:
@@ -22,11 +22,13 @@ tags:
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
 - [[GitHub Enterprise Server]] - `conceptually_related_to` [EXTRACTED]
+- [[Grok]] - `references` [EXTRACTED]
 - [[Kimi K3.1 Pro]] - `references` [EXTRACTED]
 - [[MAI Code 2]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Microsoft Foundry plugin]] - `conceptually_related_to` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
+- [[Model Context Protocol]] - `references` [INFERRED]
 - [[Model Context Protocol (MCP) Server]] - `references` [EXTRACTED]
 - [[Noodles]] - `references` [EXTRACTED]
 - [[Raspberry Pi 5]] - `references` [INFERRED]

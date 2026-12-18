@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # FBI
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Bernie Sanders]] - concept - veilles/veille-ia-us-2026-12-02-t4.md
-- [[Blackstone]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
-- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Veille États-Unis 2026-12-02  Autres articles]] - document - veilles/veille-ia-us-2026-12-02-t4.md
-- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[AI Hulud]] - concept - feuilletons/f-0076.md
+- [[Adesso AI Agents Myths]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Agents]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
+- [[CVE-2026-140097]] - concept - veilles/veille-ia-dev-2026-12-14-t3.md
+- [[Claude_1]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
+- [[DEUTZ SerDia]] - code - veilles/veille-ia-sec-2026-12-16-t2.md
+- [[Fortinet FortiAI]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Gemini CLI]] - concept - veilles/veille-ia-sec-2026-12-14-t1.md
+- [[Project Vellum]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Rapid7 AI Security]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Veille France 2026-12-17  Sécurité et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Veille Sécurité IA 2026-12-14  Exploits de failles affectant les modèles IA]] - document - veilles/veille-ia-sec-2026-12-14-t1.md
+- [[Veille Sécurité IA 2026-12-16  Autres articles]] - document - veilles/veille-ia-sec-2026-12-16-t4.md
+- [[Veille Sécurité IA 2026-12-16  Compromission de chaînes d'approvisionnement via IA]] - document - veilles/veille-ia-sec-2026-12-16-t2.md
+- [[Vite]] - concept - veilles/veille-ia-sec-2026-12-14-t1.md
+- [[Vite dev server]] - code - veilles/veille-ia-sec-2026-12-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,22 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Meta]]
-- 3 edges to [[_COMMUNITY_Google_1]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_HM Treasury]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_National Security Agency (NSA)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 4 edges to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-16_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 9 communities
-- [[Veille États-Unis 2026-12-02  Autres articles]] - degree 6, connects to 5 communities
-- [[Crux]] - degree 4, connects to 2 communities
-- [[Blackstone]] - degree 4, connects to 2 communities
-- [[Senate Banking Committee]] - degree 3, connects to 1 community
+- [[CVE-2026-140097]] - degree 8, connects to 4 communities
+- [[AI Hulud]] - degree 7, connects to 3 communities
+- [[Vite]] - degree 6, connects to 2 communities

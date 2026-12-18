@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-07"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07
+  - community/Veille_France_2026-12-10
 ---
 
 # Bill Gates
@@ -17,4 +17,4 @@ tags:
 - [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10

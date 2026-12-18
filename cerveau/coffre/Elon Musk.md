@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Claude]] - `references` [EXTRACTED]
+- [[Colossus 2]] - `references` [EXTRACTED]
 - [[CoreWeave]] - `references` [EXTRACTED]
 - [[Dario Amodei (Anthropic)]] - `conceptually_related_to` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]

@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Airbus]] - concept - feuilletons/f-0062.md
+- [[Alliance européenne de l'IA industrielle]] - concept - feuilletons/f-0062.md
+- [[BMW]] - concept - feuilletons/f-0062.md
+- [[EFAI (Laboratoire de recherche IA)]] - concept - veilles/veille-ia-fr-2026-12-03-t1.md
+- [[Feuilleton Alliance industrielle européenne d'IA renforcée]] - document - feuilletons/f-0062.md
+- [[InterContinental Energy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Mescada]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Roland Busch (博乐仁)]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[Siemens]] - concept - feuilletons/f-0062.md
+- [[VML]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[Veille France 2026-12-01  Industrie et entreprises]] - document - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Veille France 2026-12-02  Initiatives industrielles et européennes autour de l'IA]] - document - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - document - veilles/veille-ia-fr-2026-12-03-t1.md
+- [[WPP]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA_1]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-15_1]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 2 edges to [[_COMMUNITY_Model 7]]
+- 2 edges to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 5 communities
-- [[Vibe Coding]] - degree 4, connects to 1 community
-- [[MAI Code 2]] - degree 2, connects to 1 community
+- [[Siemens]] - degree 8, connects to 2 communities
+- [[Alliance européenne de l'IA industrielle]] - degree 7, connects to 2 communities
+- [[Airbus]] - degree 6, connects to 2 communities
+- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - degree 6, connects to 2 communities
+- [[BMW]] - degree 4, connects to 2 communities

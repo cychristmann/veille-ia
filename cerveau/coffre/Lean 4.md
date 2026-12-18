@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Intel"
+community: "Riemann Hypothesis"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Intel
+  - community/Riemann_Hypothesis
 ---
 
 # Lean 4
@@ -20,4 +20,4 @@ tags:
 - [[Mathlib]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Intel
+#graphify/code #graphify/EXTRACTED #community/Riemann_Hypothesis

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t2.md"
 type: "concept"
-community: "Veille France 2026-11-30 : Infrastructure et performances techniques"
+community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
+  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
 ---
 
 # Agents IA
@@ -16,4 +16,4 @@ tags:
 - [[Google]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis

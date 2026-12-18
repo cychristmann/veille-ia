@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0060.md"
 type: "document"
-community: "Fable 5.2"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/SpaceX
 ---
 
 # Feuilleton: Nvidia fournit des serveurs IA pour SpaceX
@@ -15,4 +15,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[The Verge]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fable_52
+#graphify/document #graphify/EXTRACTED #community/SpaceX

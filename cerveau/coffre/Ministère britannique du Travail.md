@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "concept"
-community: "Commission européenne"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Commission_européenne
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Ministère britannique du Travail
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Escalade des cyber-attaques assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Commission_européenne
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

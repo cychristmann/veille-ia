@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Mistral AI"
+community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
 ---
 
 # Mistral AI
@@ -16,8 +16,10 @@ tags:
 - [[Arthur Mensch]] - `references` [EXTRACTED]
 - [[BNP Paribas CIB]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
-- [[French State]] - `references` [EXTRACTED]
+- [[Feuilleton Mistral AI financement]] - `references` [EXTRACTED]
 - [[ICAID]] - `references` [EXTRACTED]
+- [[Mistral 5 Flash]] - `references` [EXTRACTED]
+- [[Mistral 5 Nano]] - `references` [EXTRACTED]
 - [[Mozilla]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[PSG Equity]] - `references` [EXTRACTED]
@@ -30,5 +32,6 @@ tags:
 - [[Veille France 2026-11-21  Politique & gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15  Financement, investissements et marché]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-18  Industrie & Applications Business]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale

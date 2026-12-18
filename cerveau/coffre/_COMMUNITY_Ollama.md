@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Ollama
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[LinkedIn]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Claude Duet]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
 
 ## Top bridge nodes
-- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
-- [[Ollama]] - degree 5, connects to 1 community
-- [[Nimble]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 3 communities
+- [[Gasgoo]] - degree 3, connects to 1 community

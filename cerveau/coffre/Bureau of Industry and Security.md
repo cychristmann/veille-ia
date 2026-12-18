@@ -11,8 +11,6 @@ tags:
 # Bureau of Industry and Security
 
 ## Connections
-- [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[NVIDIA]] - `references` [EXTRACTED]
-- [[Restrictions américaines sur les puces IA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/NVIDIA

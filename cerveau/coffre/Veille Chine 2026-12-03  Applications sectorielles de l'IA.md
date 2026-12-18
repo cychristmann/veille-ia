@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t2.md"
 type: "document"
-community: "Qwen"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Veille Chine 2026-12-03 : Applications sectorielles de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Project Solas]] - `references` [EXTRACTED]
 - [[Stripe AI Acquisition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

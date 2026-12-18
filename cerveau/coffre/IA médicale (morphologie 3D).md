@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0057.md"
 type: "concept"
-community: "Agentic Commerce Measurement"
+community: "Solana"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agentic_Commerce_Measurement
+  - community/Solana
 ---
 
 # IA médicale (morphologie 3D)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement
+#graphify/concept #graphify/EXTRACTED #community/Solana

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Normes et architectures IA"
+community: "Code-driven AI illustrations are more useful than images from dedicated image models"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
+  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
 ---
 
 # GitHub Pull Request Artifacts
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
+#graphify/concept #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models

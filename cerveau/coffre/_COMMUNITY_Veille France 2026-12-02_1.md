@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille France 2026-12-02
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
+- [[2026 Damo Award]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[5th AI & Future Media Innovation Competition]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[AI + Natural Resources]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[No. 1 Department Store]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Southern Finance Forum]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Veille Chine 2026-12-05  IA dans les médias]] - document - veilles/veille-ia-cn-2026-12-05-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-12-02
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 3 communities

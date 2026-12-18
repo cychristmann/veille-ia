@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t2.md"
 type: "concept"
-community: "Lunit"
+community: "Airia"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lunit
+  - community/Airia
 ---
 
 # Governance Action Center
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Airia]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lunit
+#graphify/concept #graphify/EXTRACTED #community/Airia

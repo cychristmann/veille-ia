@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t4.md"
 type: "document"
-community: "Sun Junhan"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sun_Junhan
+  - community/Tuhao_Yingyuan
 ---
 
 # Veille Chine 2026-11-12 : Régulation, géopolitique et politique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[中信证券]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sun_Junhan
+#graphify/document #graphify/EXTRACTED #community/Tuhao_Yingyuan

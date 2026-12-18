@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t4.md"
 type: "code"
-community: "WSJ"
+community: "DERM"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/DERM
 ---
 
 # DERM
 
-#graphify/code #graphify/EXTRACTED #community/WSJ
+#graphify/code #graphify/EXTRACTED #community/DERM

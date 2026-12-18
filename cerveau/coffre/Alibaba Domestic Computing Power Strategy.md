@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t7.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-25 : Régulation, éthique et société"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+  - community/Veille_France_2026-11-26
 ---
 
 # Alibaba Domestic Computing Power Strategy
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "DeepL"
+community: "Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepL
+  - community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/DeepL
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle

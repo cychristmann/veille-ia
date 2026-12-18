@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-10-t2.md"
 type: "concept"
 community: "Veille Outils & code 2026-12-07"
 tags:

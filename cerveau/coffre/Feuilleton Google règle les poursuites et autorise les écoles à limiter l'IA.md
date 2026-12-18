@@ -11,7 +11,7 @@ tags:
 # Feuilleton: Google règle les poursuites et autorise les écoles à limiter l'IA
 
 ## Connections
-- [[Federal Trade Commission]] - `references` [EXTRACTED]
+- [[FTC]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Google

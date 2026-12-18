@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-02"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-02
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Veille France 2026-12-06 : Recherche, industrie et matériel
@@ -17,4 +17,4 @@ tags:
 - [[Qualcomm Firewheel]] - `references` [EXTRACTED]
 - [[Qwen4-35B-A3B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

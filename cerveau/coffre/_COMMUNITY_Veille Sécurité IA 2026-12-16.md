@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille Sécurité IA 2026-12-16
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
-- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[Dossier Projet de loi américain KYC pour les modèles IA open source]] - document - dossiers/2026-12-11-3.md
+- [[Numerama]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Projet de loi américain KYC pour modèles IA]] - concept - dossiers/2026-12-11-3.md
+- [[Ryan Lee]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[SCMP Tech]] - concept - feuilletons/f-0065.md
+- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_AI Short Dramas]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
-- [[Legora]] - degree 2, connects to 1 community
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - degree 2, connects to 1 community
+- [[SCMP Tech]] - degree 5, connects to 2 communities
+- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - degree 3, connects to 1 community
+- [[Ryan Lee]] - degree 3, connects to 1 community
+- [[Numerama]] - degree 2, connects to 1 community

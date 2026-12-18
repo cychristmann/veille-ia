@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t3.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # Westborough Public Schools
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

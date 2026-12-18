@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t8.md"
 type: "document"
-community: "Veille Chine 2026-12-12 : Gouvernance, éthique et régulation de l’IA"
+community: "Veille France 2026-11-22 : Industrie et infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
 ---
 
 # Veille Chine 2026-11-12
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure

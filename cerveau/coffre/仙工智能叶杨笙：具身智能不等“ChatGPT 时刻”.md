@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t3.md"
 type: "concept"
-community: "Mistral"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/NSA
 ---
 
 # 仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral
+#graphify/concept #graphify/EXTRACTED #community/NSA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "concept"
-community: "Veille France 2026-11-29"
+community: "ABB"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-29
+  - community/ABB
 ---
 
 # ABB
@@ -15,4 +15,4 @@ tags:
 - [[Intelleqt]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/ABB

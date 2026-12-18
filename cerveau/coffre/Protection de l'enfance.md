@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "AI Impact on Finance and Markets"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AI_Impact_on_Finance_and_Markets
+  - community/Baidu
 ---
 
 # Protection de l'enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Emmanuel Macron]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AI_Impact_on_Finance_and_Markets
+#graphify/concept #graphify/INFERRED #community/Baidu

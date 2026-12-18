@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-2.md"
 type: "document"
-community: "US Legislation on AI"
+community: "Mistral"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Mistral
 ---
 
 # aa.com.tr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/Mistral

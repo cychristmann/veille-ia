@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t1.md"
 type: "document"
-community: "Cursor"
+community: "Commission européenne"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Commission_européenne
 ---
 
 # Veille Outils & code 2026-11-13
@@ -16,7 +16,7 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
-- [[OpenBot 1.0]] - `references` [EXTRACTED]
+- [[OpenBot]] - `references` [EXTRACTED]
 - [[os.neu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/Commission_européenne

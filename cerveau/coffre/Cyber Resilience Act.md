@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "village-justice.com"
+community: "Your Algorithm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/village-justicecom
+  - community/Your_Algorithm
 ---
 
 # Cyber Resilience Act
 
-#graphify/concept #graphify/EXTRACTED #community/village-justicecom
+#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "concept"
-community: "Nemotron 3 Nano"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/Tuhao_Yingyuan
 ---
 
 # Department of Energy (DOE)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[University at Buffalo]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan

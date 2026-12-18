@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t1.md"
 type: "document"
-community: "Perplexity"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Perplexity
+  - community/DeepMind
 ---
 
 # Veille Chine 2026-12-17 : Modèles et plateformes IA
@@ -19,4 +19,4 @@ tags:
 - [[Perplexity]] - `references` [EXTRACTED]
 - [[筑芯 (Zhuxin)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Perplexity
+#graphify/document #graphify/EXTRACTED #community/DeepMind

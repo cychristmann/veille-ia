@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
-- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
+- [[Saft]] - concept - dossiers/2026-12-03-3.md
+- [[TotalEnergies]] - concept - dossiers/2026-12-03-3.md
 
 ## Live Query (requires Dataview plugin)
 

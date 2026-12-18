@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-12-07  Économie et marchés]] - document - veilles/veille-ia-fr-2026-12-07-t2.md
+- [[Insee]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
+community: "248 Ventures"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+  - community/248_Ventures
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+#graphify/concept #graphify/EXTRACTED #community/248_Ventures

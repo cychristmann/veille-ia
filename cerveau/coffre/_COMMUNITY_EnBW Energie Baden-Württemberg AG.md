@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EnBW Energie Baden-Württemberg AG]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[NiCE Cognigy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

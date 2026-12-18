@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t5.md"
 type: "document"
-community: "Dossier : IA générative : un nouveau vecteur de menaces nucléaires"
+community: "US Congress"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+  - community/US_Congress
 ---
 
 # Veille France 2026-11-15 : Réflexion et éthique
@@ -16,4 +16,4 @@ tags:
 - [[Pearl Abyss]] - `references` [EXTRACTED]
 - [[SMARTANCE]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
+#graphify/document #graphify/EXTRACTED #community/US_Congress

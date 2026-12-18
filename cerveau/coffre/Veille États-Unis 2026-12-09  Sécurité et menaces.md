@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04"
+community: "DOJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/DOJ
 ---
 
 # Veille États-Unis 2026-12-09 : Sécurité et menaces
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Zscaler]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/DOJ

@@ -4,26 +4,26 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-17 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-18 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
     "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-11"
+    "reprise_refusee": "2026-12-18"
    }
   },
   "cn": {
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-17 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-18 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-17 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-18 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -729,21 +729,75 @@
    "motif": "score actuel 81.4/100",
    "raison": "Réduire les places réservées aux médias suivis aux États‑Unis devrait augmenter la diversité des sources et améliorer encore le taux de liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-18",
+   "action": "abandonner",
+   "section": "us",
+   "source": "Nieman Journalism Lab",
+   "motif": "0 article(s) retenu(s) en 7 nuits d'essai, 3 écarté(s), 0 panne(s)",
+   "raison": "Nieman Journalism Lab n'a fourni aucun article en 7 nuits, il faut l'abandonner.",
+   "resultat": "retiré de la veille"
+  },
+  {
+   "date": "2026-12-18",
+   "action": "adopter",
+   "section": "dev",
+   "source": "The Register",
+   "motif": "6 article(s) retenu(s) en 7 nuits d'essai, 19 écarté(s), 0 panne(s)",
+   "raison": "The Register a fourni 6 articles pertinents, il est intéressant de l'adopter.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-18",
+   "action": "annuler_reglage",
+   "section": "dev",
+   "source": "candidats soumis à l'IA (× 50) 1.8 → 2.1",
+   "motif": "score 79.2/100 sur 5 nuits, contre 79.8 avant (-0.6 ; gain exigé : +2.0)",
+   "raison": "Le réglage augmenté a fait baisser le score, il faut annuler ce changement.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-18",
+   "action": "experimenter",
+   "section": "fr",
+   "source": "part de Google Actualités 1.0 → 0.8",
+   "motif": "score actuel 80.3/100",
+   "raison": "Réduire la part de Google Actualités à 0,8 a déjà montré un impact positif sur les liens directs.",
+   "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-18",
+   "action": "decouvrir",
+   "section": "toutes",
+   "source": "nouveaux médias",
+   "motif": "dernière recherche il y a 7 jours",
+   "raison": "Découvrir de nouveaux médias permet d'augmenter le taux de liens directs, surtout pour la Chine.",
+   "resultat": "mis à l'essai : lefilia.fr (France), explainx.ai (Outils & code)"
+  },
+  {
+   "date": "2026-12-18",
+   "action": "ouvrir_section",
+   "section": "sujet",
+   "source": "Perplexity",
+   "motif": "13 articles en 2 jours, 6.5 fois plus que d'habitude (0.2 par jour)",
+   "raison": "Perplexity génère beaucoup d'articles rapidement, sujet d'actualité pertinent.",
+   "resultat": "rubrique ouverte : 25 articles dès cette nuit"
   }
  ],
  "essais": {
-  "us": {
-   "Nieman Journalism Lab": {
-    "depuis": "2026-12-11",
-    "domaine": "niemanlab.org",
-    "raison": "Nieman Journalism Lab est une référence académique en journalisme, avec 10 articles IA sur 26, très pertinent pour la veille."
+  "dev": {
+   "explainx.ai": {
+    "depuis": "2026-12-18",
+    "domaine": "explainx.ai",
+    "raison": "60% d'articles IA, très actif, source spécialisée dans les outils IA."
    }
   },
-  "dev": {
-   "The Register": {
-    "depuis": "2026-12-11",
-    "domaine": "theregister.com",
-    "raison": "10 articles IA sur 50 (20 %) avec un ton technique et analytique, source reconnue dans le domaine tech."
+  "fr": {
+   "lefilia.fr": {
+    "depuis": "2026-12-18",
+    "domaine": "lefilia.fr",
+    "raison": "Flux très actif avec 78% d'articles IA, titres pertinents et source reconnue en presse francophone."
    }
   }
  },
@@ -789,7 +843,7 @@
    "texte": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs."
   }
  ],
- "derniere_decouverte": "2026-12-11",
+ "derniere_decouverte": "2026-12-18",
  "reglages": {
   "cn": {
    "part_google": 1.0,
@@ -798,7 +852,7 @@
   },
   "dev": {
    "part_google": 0.35,
-   "marge": 2.1
+   "marge": 1.8
   },
   "us": {
    "part_google": 1.0,
@@ -807,7 +861,7 @@
    "garantie": 0.2
   },
   "fr": {
-   "part_google": 1.0,
+   "part_google": 0.8,
    "heures_min": 24,
    "marge": 1.8
   },
@@ -816,15 +870,6 @@
   }
  },
  "experiences": {
-  "dev": {
-   "param": "marge",
-   "avant": 1.8,
-   "apres": 2.1,
-   "base": 79.8,
-   "seuil": 2.0,
-   "depuis": "2026-12-13",
-   "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine."
-  },
   "cn": {
    "param": "marge",
    "avant": 1.5,
@@ -851,6 +896,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-17",
    "hypothese": "Réduire les places réservées aux médias suivis aux États‑Unis devrait augmenter la diversité des sources et améliorer encore le taux de liens directs."
+  },
+  "fr": {
+   "param": "part_google",
+   "avant": 1.0,
+   "apres": 0.8,
+   "base": 80.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-18",
+   "hypothese": "Réduire la part de Google Actualités à 0,8 a déjà montré un impact positif sur les liens directs."
   }
  },
  "experiences_passees": [
@@ -1030,6 +1084,19 @@
    "fin": "2026-12-17",
    "score_apres": 79.9,
    "verdict": "annule"
+  },
+  {
+   "param": "marge",
+   "avant": 1.8,
+   "apres": 2.1,
+   "base": 79.8,
+   "seuil": 2.0,
+   "depuis": "2026-12-13",
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 50) à 2.1 devrait enrichir les sources et lever le faible taux de liens directs, surtout pour la Chine.",
+   "section": "dev",
+   "fin": "2026-12-18",
+   "score_apres": 79.2,
+   "verdict": "annule"
   }
  ],
  "sections_passees": [
@@ -1061,5 +1128,16 @@
  ],
  "decouvertes_ciblees": {
   "cn": "2026-12-16"
+ },
+ "section_ephemere": {
+  "entite": "Perplexity",
+  "termes": [
+   "Perplexity",
+   "Perplexity AI"
+  ],
+  "depuis": "2026-12-18",
+  "pic": 13,
+  "motif": "13 articles en 2 jours, 6.5 fois plus que d'habitude (0.2 par jour)",
+  "raison": "Perplexity génère beaucoup d'articles rapidement, sujet d'actualité pertinent."
  }
 }

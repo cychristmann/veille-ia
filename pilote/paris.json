@@ -2180,7 +2180,7 @@
    "id": "2026-12-15-1",
    "date": "2026-12-15",
    "echeance": "2026-12-18",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "NVIDIA",
    "sections": [
     "us"
@@ -2196,13 +2196,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 5,
+   "resolu_le": "2026-12-18"
   },
   {
    "id": "2026-12-15-2",
    "date": "2026-12-15",
    "echeance": "2026-12-18",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Agents IA",
    "sections": [
     "fr",
@@ -2222,13 +2224,15 @@
    "probabilite_ia": 0.74,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 25,
+   "resolu_le": "2026-12-18"
   },
   {
    "id": "2026-12-15-3",
    "date": "2026-12-15",
    "echeance": "2026-12-18",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Astra",
    "sections": [
     "dev"
@@ -2244,7 +2248,9 @@
    "probabilite_ia": 0.61,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 0,
+   "resolu_le": "2026-12-18"
   },
   {
    "id": "2026-12-16-1",
@@ -2389,6 +2395,76 @@
    "probabilite_stat": 0.64,
    "historique": "13/20",
    "methode": "historique"
+  },
+  {
+   "id": "2026-12-18-1",
+   "date": "2026-12-18",
+   "echeance": "2026-12-21",
+   "statut": "en_cours",
+   "entite": "Anthropic",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 11,
+   "horizon": 3,
+   "probabilite": 0.66,
+   "enonce": "Anthropic : au plus 11 articles (France) sur les 3 prochains jours",
+   "raisonnement": "Anthropic en France montre un pic récent (12 articles hier) qui devrait redescendre sous le plafond de 11, donc je mise sur le « au plus ».",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.72,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-18-2",
+   "date": "2026-12-18",
+   "echeance": "2026-12-21",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "Gemini : au moins 12 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Gemini bénéficie d'une annonce de partenariat prévue dans deux jours, ce qui devrait pousser le total au moins à 12 articles toutes sections.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-18-3",
+   "date": "2026-12-18",
+   "echeance": "2026-12-21",
+   "statut": "en_cours",
+   "entite": "NVIDIA",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 6,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "NVIDIA : au moins 6 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "NVIDIA en Outils & code a connu un creux ces deux derniers jours (3 articles), mais un nouveau GPU sera présenté demain, rendant plausible un rebond au moins à 6.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
   }
  ]
 }

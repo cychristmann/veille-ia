@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # JPMorgan
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Axios]] - document - dossiers/2026-12-15-3.md
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - document - dossiers/2026-12-15-3.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - feuilletons/f-0021.md
-- [[techflowpost.com]] - document - dossiers/2026-12-15-3.md
-- [[unite.ai]] - document - dossiers/2026-12-15-3.md
+- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Alice Huang]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 3 communities
-- [[Zonebourse]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community

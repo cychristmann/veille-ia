@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "concept"
-community: "National Security Agency (NSA)"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/National_Security_Agency_NSA
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Cloudflare
@@ -17,4 +17,4 @@ tags:
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Investissements et marchés]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/National_Security_Agency_NSA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

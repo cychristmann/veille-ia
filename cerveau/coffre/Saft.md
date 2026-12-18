@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Enterprise RAG Systems"
+community: "Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Enterprise_RAG_Systems
+  - community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine
 ---
 
 # Saft
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[TotalEnergies]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Enterprise_RAG_Systems
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t1.md"
 type: "concept"
-community: "Greenlight"
+community: "Uber Legal Redlining Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Greenlight
+  - community/Uber_Legal_Redlining_Agent
 ---
 
 # NSA AI-powered Cryptography Restrictions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Greenlight
+#graphify/concept #graphify/EXTRACTED #community/Uber_Legal_Redlining_Agent

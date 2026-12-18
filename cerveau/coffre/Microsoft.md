@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
+source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "concept"
-community: "Microsoft"
+community: "Veille Outils & code 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Veille_Outils__code_2026-11-27
 ---
 
 # Microsoft
@@ -19,6 +19,7 @@ tags:
 - [[Azure AI Gateway Reaches General Availability]] - `references` [EXTRACTED]
 - [[Azure Cobalt 200]] - `references` [EXTRACTED]
 - [[Brad Smith]] - `references` [EXTRACTED]
+- [[Brief IA]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[ClickFix Campaign]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
@@ -48,6 +49,7 @@ tags:
 - [[Microsoft Ignite]] - `references` [EXTRACTED]
 - [[Microsoft Ignite 2026]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Outlook Outage]] - `conceptually_related_to` [EXTRACTED]
+- [[Ministère de la Justice]] - `references` [EXTRACTED]
 - [[Model Risk Bench]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
@@ -74,8 +76,10 @@ tags:
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
@@ -95,4 +99,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27

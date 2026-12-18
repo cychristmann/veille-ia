@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-02"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-02
+  - community/Technical_Marking
 ---
 
 # AI-Driven Hiring Freeze
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

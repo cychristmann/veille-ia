@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t8.md"
 type: "document"
-community: "MiniMax"
+community: "Kimi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/Kimi
 ---
 
 # Veille Chine 2026-11-27 : Culture, médias et divertissement
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Moonshot AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MiniMax
+#graphify/document #graphify/EXTRACTED #community/Kimi

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0067.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "Veille États-Unis 2026-12-07 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_États-Unis_2026-12-07__Autres_articles
 ---
 
 # Feuilleton : Découverte de failles cryptographiques par OpenAI et Anthropic
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Autres_articles

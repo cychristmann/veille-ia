@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-10-t3.md"
-type: "concept"
-community: "Feuilleton: Compromission du Microsoft Agent Framework"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
+community: "Dell"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+  - community/Dell
 ---
 
 # AI Glasses
@@ -15,4 +15,4 @@ tags:
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-10]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+#graphify/code #graphify/EXTRACTED #community/Dell

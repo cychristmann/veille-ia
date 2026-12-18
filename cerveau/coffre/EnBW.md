@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "Veille Outils & code 2026-11-21 : Plateformes et intégrations IA"
+community: "Consommation d'eau de l'IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA
+  - community/Consommation_deau_de_lIA
 ---
 
 # EnBW
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21__Plateformes_et_intégrations_IA
+#graphify/code #graphify/EXTRACTED #community/Consommation_deau_de_lIA

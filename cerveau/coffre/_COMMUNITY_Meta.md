@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Meta
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Alexandr Wang]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Conductor]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Indiana University]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
-- [[Instinct]] - concept - veilles/veille-ia-fr-2026-12-11-t3.md
-- [[Meta]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Muse AI Agent]] - concept - veilles/veille-ia-us-2026-11-09-t3.md
-- [[Muse AI assistant]] - concept - veilles/veille-ia-us-2026-11-08-t4.md
-- [[Muse Agent]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
-- [[Muse Charm]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[Muse Ember]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Muse Image 2]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[Muse Video 2]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[Skala Technologies]] - concept - veilles/veille-ia-fr-2026-12-15-t5.md
-- [[Veille Chine 2026-11-30  Autres articles]] - document - veilles/veille-ia-cn-2026-11-30-t7.md
-- [[Veille France 2026-12-15  Risques, éthique et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-15-t5.md
-- [[Veille États-Unis 2026-11-09  Nouveaux modèles et avancées technologiques]] - document - veilles/veille-ia-us-2026-11-09-t3.md
-- [[WPS Comate]] - concept - veilles/veille-ia-cn-2026-11-30-t7.md
-- [[WhatsApp]] - concept - veilles/veille-ia-fr-2026-12-11-t3.md
+- [[Adversa AI AIDR platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Blitzy]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Brex]] - code - veilles/veille-ia-dev-2026-12-17-t3.md
+- [[Copado Agentia Headless]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Daybreak]] - code - veilles/veille-ia-dev-2026-12-17-t3.md
+- [[Ergo (Amazon)]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Guardian 1 Decider]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
+- [[Hydra 1 Flash]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
+- [[Microsoft Freehand Framework]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Momentic AI Platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Perplexity]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
+- [[RawTrail]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
+- [[Veille Outils & code 2026-12-09]] - document - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Zscaler AI agent security tools]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[theCloaq]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,30 +39,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Muse]]
-- 3 edges to [[_COMMUNITY_FBI_1]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_AI Infrastructure]]
-- 2 edges to [[_COMMUNITY_Apple]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-20_1]]
-- 2 edges to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Commission LIBE]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Feuilleton Compromission du Microsoft Agent Framework]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-29]]
+- 3 edges to [[_COMMUNITY_Datasette Agent]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
 - 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
 
 ## Top bridge nodes
-- [[Meta]] - degree 46, connects to 22 communities
-- [[Skala Technologies]] - degree 4, connects to 2 communities
+- [[Perplexity]] - degree 12, connects to 8 communities
+- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 5 communities
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 2 communities
+- [[Daybreak]] - degree 3, connects to 1 community
+- [[Trainium]] - degree 2, connects to 1 community

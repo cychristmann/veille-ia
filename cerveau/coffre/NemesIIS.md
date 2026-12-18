@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-14-t2.md"
+source_file: "dossiers/2026-12-18-3.md"
 type: "concept"
-community: "Veille France 2026-12-09 : Régulation et gouvernance"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
+  - community/Veille_France_2026-12-05
 ---
 
 # NemesIIS
@@ -14,8 +14,9 @@ tags:
 - [[ARTEX]] - `conceptually_related_to` [INFERRED]
 - [[ARTEX]] - `conceptually_related_to` [INFERRED]
 - [[DOJ]] - `references` [EXTRACTED]
+- [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Attaques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-14  Attaques AI‑driven sur infrastructures gouvernementales]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

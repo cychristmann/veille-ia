@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t5.md"
 type: "document"
-community: "Tetris"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tetris
+  - community/Veille_France_2026-12-15
 ---
 
 # Veille États-Unis 2026-12-08 : Innovation technologique et standards
@@ -15,4 +15,4 @@ tags:
 - [[Overland AI]] - `references` [EXTRACTED]
 - [[Positron AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tetris
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15

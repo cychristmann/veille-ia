@@ -13,7 +13,8 @@
       "Business AM": "https://fr.businessam.be/feed/",
       "Le Revenu": "https://www.lerevenu.com/rss.xml",
       "Quartz en Français": "https://fr.qz.com/feed",
-      "NeoTeo": "https://www.neoteo.com/es/feed"
+      "NeoTeo": "https://www.neoteo.com/es/feed",
+      "lefilia.fr": "https://www.lefilia.fr/feed"
     },
     "us": {
       "The Information": "https://www.theinformation.com/feed",
@@ -38,8 +39,7 @@
       "TechTarget": "https://www.techtarget.com/feeds/news/",
       "Crypto Briefing": "https://cryptobriefing.com/feed/",
       "Superpower Daily": "https://superpowerdaily.com/rss.xml",
-      "PPC Land": "https://ppc.land/rss/",
-      "Nieman Journalism Lab": "https://www.niemanlab.org/feed/"
+      "PPC Land": "https://ppc.land/rss/"
     },
     "cn": {
       "InfoQ.cn": "https://www.infoq.cn/feed",
@@ -59,7 +59,8 @@
       "01net": "https://www.01net.it/feed/",
       "NeoTeo": "https://www.neoteo.com/es/feed",
       "Superpower Daily": "https://superpowerdaily.com/rss.xml",
-      "The Register": "https://www.theregister.com/feed"
+      "The Register": "https://www.theregister.com/feed",
+      "explainx.ai": "https://explainx.ai/blog/rss.xml"
     },
     "sec": {}
   },
@@ -260,10 +261,155 @@
       "categorie": "blog/newsletter",
       "raison": "Tekedia, site d'outils et code, propose 3 articles IA sur 10, couvrant des sujets d'infrastructure et de recherche IA.",
       "trouvee_le": "2026-12-04T02:14+01:00"
+    },
+    {
+      "region": "us",
+      "nom": "Futurism",
+      "site": "https://futurism.com",
+      "domaine": "futurism.com",
+      "apparitions": 4,
+      "flux": "https://futurism.com/feed",
+      "articles_72h": 29,
+      "articles_ia_72h": 17,
+      "exemples": [
+        "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
+        "Microsoft AI Head Says Humans Are Frogs Boiling in Water",
+        "Hundreds of Shredded Epstein Documents Reassembled Using AI"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "Plus de la moitié des articles (58%) portent sur l'IA, source américaine reconnue.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "us",
+      "nom": "Gizmodo",
+      "site": "https://gizmodo.com",
+      "domaine": "gizmodo.com",
+      "apparitions": 4,
+      "flux": "https://gizmodo.com/feed",
+      "articles_72h": 20,
+      "articles_ia_72h": 6,
+      "exemples": [
+        "U.S. Bankers ‘Rattled’ By Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+        "Anthropic Is Betting $100 Million That AI Can Rewrite the Rules of Biology",
+        "Why Is Anthropic Hiding This Werner Herzog Interview From Us?"
+      ],
+      "categorie": "média tech",
+      "raison": "30% d'articles IA, titres de qualité et média technologique établi.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "us",
+      "nom": "Help Net Security",
+      "site": "https://www.helpnetsecurity.com",
+      "domaine": "helpnetsecurity.com",
+      "apparitions": 4,
+      "flux": "https://www.helpnetsecurity.com/feed/",
+      "articles_72h": 10,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+        "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+        "Google opens its new zero-day hunting AI to vetted defenders only"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "30% d'articles IA, focus sécurité IA, source fiable.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "dev",
+      "nom": "The GitHub Blog",
+      "site": "https://blog.github.com",
+      "domaine": "github.com",
+      "apparitions": 17,
+      "flux": "https://blog.github.com/feed/",
+      "articles_72h": 3,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "How to use evals to make GitHub Copilot more effective",
+        "How GitHub Copilot Fusion can save energy on coding agent tasks"
+      ],
+      "categorie": "blog/newsletter",
+      "raison": "Tous les articles (100%) sont IA, blog officiel d'un outil de code, très pertinent.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "dev",
+      "nom": "SiliconANGLE",
+      "site": "https://siliconangle.com",
+      "domaine": "siliconangle.com",
+      "apparitions": 2,
+      "flux": "https://siliconangle.com/feed",
+      "articles_72h": 30,
+      "articles_ia_72h": 21,
+      "exemples": [
+        "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+        "Anthropic’s Claude gets dictation support with Quick Write",
+        "Three insights you might have missed from theCUBE’s coverage of the ‘Dell AI Data Platform Event’"
+      ],
+      "categorie": "blog/newsletter",
+      "raison": "70% d'articles IA, couverture technique pointue, média fiable.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "sec",
+      "nom": "HackerNoon",
+      "site": "https://hackernoon.com",
+      "domaine": "hackernoon.com",
+      "apparitions": 4,
+      "flux": "https://hackernoon.com/feed",
+      "articles_72h": 20,
+      "articles_ia_72h": 9,
+      "exemples": [
+        "AI's Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+        "Our Claude Seats Delivered 16x Their Cost in API-Equivalent Usage",
+        "My Relationship With an AI Companion Changed the Way I Think About Technology"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "45% d'articles IA, bon équilibre entre IA et sécurité, source reconnue.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "sec",
+      "nom": "SecurityBrief Australia",
+      "site": "https://securitybrief.com.au",
+      "domaine": "com.au",
+      "apparitions": 4,
+      "flux": "https://securitybrief.com.au/feed",
+      "articles_72h": 10,
+      "articles_ia_72h": 7,
+      "exemples": [
+        "2027 forecasts put AI governance & data control first",
+        "Australian tech leaders expect 2027 shift to resilience",
+        "China-linked hackers use AI to hit 290 organisations"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "70% d'articles IA, focus sur gouvernance et menaces, source fiable en Australie.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "sec",
+      "nom": "SC Media",
+      "site": "https://www.scworld.com",
+      "domaine": "scworld.com",
+      "apparitions": 3,
+      "flux": "https://www.scworld.com/rss",
+      "articles_72h": 10,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "Justice Department confirms cyberattack amid NemesIIS exploit wave",
+        "Stop and verify: Five questions you need to ask yourself about AI agent security",
+        "WitnessAI launches intent-based security model for AI agents"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "30% d'articles IA, traite spécifiquement de sécurité IA, source reconnue.",
+      "trouvee_le": "2026-12-18T06:24+01:00"
     }
   ],
   "refusees": [
     "fourweekmba.com",
-    "tech-insider.org"
+    "tech-insider.org",
+    "niemanlab.org"
   ]
 }

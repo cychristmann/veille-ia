@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille États-Unis 2026-11-27 : Applications industrielles et technologiques
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Chips]] - concept - dossiers/2026-11-24-2.md
-- [[ASML]] - concept - feuilletons/f-0062.md
-- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
-- [[Terafab]] - concept - dossiers/2026-11-24-2.md
-- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
+- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
+- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
+- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
+- [[France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
+- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
+- [[Sud global]] - concept - dossiers/2026-11-24-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Siemens]]
-- 2 edges to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
 
 ## Top bridge nodes
-- [[ASML]] - degree 14, connects to 8 communities
+- [[France]] - degree 3, connects to 1 community

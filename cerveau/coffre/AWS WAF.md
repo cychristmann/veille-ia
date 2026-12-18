@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-08"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-08
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # AWS WAF
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon API Gateway]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

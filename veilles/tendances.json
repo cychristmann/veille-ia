@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-17T06:54+01:00",
+  "genere_a": "2026-12-18T06:20+01:00",
   "periode": {
-    "du": "2026-12-11",
-    "au": "2026-12-17",
+    "du": "2026-12-12",
+    "au": "2026-12-18",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,116 +13,126 @@
     "sec",
     "us"
   ],
-  "synthese": "La semaine écoulée a été marquée par une accélération spectaculaire des lancements de nouveaux modèles d'intelligence artificielle, à l'instar de GPT-6.3 Astra et des innovations de DeepSeek. Les questions de cybersécurité se sont intensifiées avec la multiplication des attaques et des intrusions alimentées par l'IA ciblant les gouvernements et les infrastructures. Parallèlement, le secteur est traversé par d'importants mouvements réglementaires et judiciaires, entre les poursuites engagées par plusieurs États américains contre les géants de la tech et les débats sur la gouvernance mondiale. Les investissements dans l'infrastructure, les centres de données et la puissance de calcul continuent de battre des records. Enfin, l'adoption des agents autonomes et des outils de développement progresse rapidement au sein des entreprises et des environnements de code.",
+  "synthese": "Cette semaine a été marquée par une accélération majeure de l'actualité autour de l'intelligence artificielle, combinant lancements de nouveaux modèles et vagues de cyberattaques sophistiquées. Les États et les régulateurs renforcent leurs pressions, illustrées par des actions en justice aux États-Unis et des accords avec des géants comme Google. Parallèlement, le secteur de la sécurité s'organise face à l'essor des menaces pilotées par l'IA ciblant les gouvernements et les infrastructures. Les acteurs majeurs tels qu'OpenAI et Anthropic continuent de dominer les annonces, notamment dans le domaine de la biologie et de la régulation. Enfin, la course aux investissements massifs et au développement de puces spécialisées se poursuit activement à l'échelle internationale.",
   "montants": [
     {
-      "nom": "Attaques et failles ciblées par IA",
-      "explication": "Les cyberattaques assistées par l'intelligence artificielle se multiplient contre les serveurs gouvernementaux, les ministères et les infrastructures critiques. Cette tendance met en lumière l'exploitation de vulnérabilités pour automatiser des intrusions et dérober des identifiants.",
+      "nom": "Cyberattaques et sécurité de l'IA",
+      "explication": "Les menaces alimentées par l'intelligence artificielle se multiplient et ciblent directement les agences gouvernementales, les infrastructures critiques et les outils de développement. Cette augmentation des intrusions met en lumière de nouvelles failles exploitées par des agents IA.",
       "regions": [
         "us",
         "fr",
-        "cn"
+        "sec"
       ]
     },
     {
-      "nom": "Régulation et actions en justice",
-      "explication": "Les États américains et les gouvernements intensifient les poursuites judiciaires et les propositions de cadres réglementaires pour encadrer l'IA. Les discussions portent également sur la création d'agences fédérales de surveillance et sur la gouvernance mondiale.",
+      "nom": "Régulation et actions juridiques",
+      "explication": "Les gouvernements, les parquets et les autorités multiplient les poursuites et les initiatives pour encadrer les géants de l'IA. Entre lois strictes, accords avec la justice et volonté de créer de nouvelles agences de surveillance, la pression institutionnelle s'accentue.",
       "regions": [
         "us",
         "fr"
       ]
     },
     {
-      "nom": "Évolution des modèles et agents autonomes",
-      "explication": "Le marché voit affluer de nouveaux modèles avancés et des plateformes d'agents autonomes destinés au codage et aux environnements de développement. Les acteurs majeurs déploient continuellement des fonctionnalités multimodales et de nouveaux outils de test.",
+      "nom": "Progrès en biologie et sciences",
+      "explication": "Les laboratoires et les grands acteurs de l'IA annoncent des percées significatives en biologie moléculaire et en modélisation scientifique, appuyées par des programmes de financement d'envergure. Ces avancées visent à résoudre des problèmes complexes en santé et en recherche.",
       "regions": [
         "us",
+        "fr",
         "cn"
       ]
     }
   ],
-  "retombes": [],
+  "retombes": [
+    {
+      "nom": "Puces Nvidia",
+      "explication": "Les mentions relatives à Nvidia et à ses livraisons de puces en Chine ont connu un net recul par rapport à la période précédente. Le débat s'est temporairement déplacé vers d'autres priorités stratégiques et matérielles.",
+      "regions": [
+        "cn",
+        "fr"
+      ]
+    }
+  ],
   "a_surveiller": [
-    "L'évolution des poursuites judiciaires engagées par les États américains contre les entreprises d'intelligence artificielle.",
-    "La recrudescence des cyberattaques pilotées par l'IA ciblant les institutions gouvernementales et les chaînes d'approvisionnement.",
-    "L'impact des nouvelles régulations et propositions d'agences de surveillance sur le secteur de la tech à Washington.",
-    "La concrétisation des investissements massifs dans les centres de données et la recherche de financement pour l'infrastructure."
+    "L'évolution des poursuites judiciaires engagées par les États américains contre OpenAI, Anthropic et Google.",
+    "La mise en place potentielle de nouvelles agences fédérales de surveillance de l'IA aux États-Unis.",
+    "Les répercussions des cyberattaques récentes pilotées par l'IA sur la sécurité des infrastructures critiques.",
+    "Les suites données aux initiatives d'Anthropic et d'OpenAI en matière de recherche biologique et de sécurité des modèles."
   ],
   "acteurs": [
     {
-      "nom": "OpenAI",
-      "mentions": 105,
-      "mentions_precedentes": 73
+      "nom": "Anthropic",
+      "mentions": 107,
+      "mentions_precedentes": 103
     },
     {
-      "nom": "Anthropic",
-      "mentions": 104,
-      "mentions_precedentes": 97
+      "nom": "OpenAI",
+      "mentions": 95,
+      "mentions_precedentes": 78
     },
     {
       "nom": "Google",
-      "mentions": 84,
-      "mentions_precedentes": 61
+      "mentions": 79,
+      "mentions_precedentes": 65
     },
     {
       "nom": "Microsoft",
-      "mentions": 51,
-      "mentions_precedentes": 60
+      "mentions": 61,
+      "mentions_precedentes": 57
     },
     {
       "nom": "Nvidia",
-      "mentions": 40,
-      "mentions_precedentes": 47
+      "mentions": 31,
+      "mentions_precedentes": 46
     },
     {
       "nom": "Amazon",
-      "mentions": 30,
-      "mentions_precedentes": 49
+      "mentions": 25,
+      "mentions_precedentes": 46
     },
     {
       "nom": "DeepSeek",
       "mentions": 20,
-      "mentions_precedentes": 7
-    },
-    {
-      "nom": "Meta",
-      "mentions": 16,
-      "mentions_precedentes": 12
+      "mentions_precedentes": 6
     },
     {
       "nom": "Apple",
-      "mentions": 12,
-      "mentions_precedentes": 10
+      "mentions": 15,
+      "mentions_precedentes": 9
     },
     {
-      "nom": "xAI",
-      "mentions": 9,
-      "mentions_precedentes": 8
-    },
-    {
-      "nom": "Alibaba",
-      "mentions": 5,
+      "nom": "Meta",
+      "mentions": 14,
       "mentions_precedentes": 18
     },
     {
-      "nom": "ByteDance",
-      "mentions": 4,
-      "mentions_precedentes": 7
+      "nom": "xAI",
+      "mentions": 13,
+      "mentions_precedentes": 8
     },
     {
       "nom": "Mistral",
-      "mentions": 3,
+      "mentions": 6,
       "mentions_precedentes": 5
     },
     {
+      "nom": "Alibaba",
+      "mentions": 4,
+      "mentions_precedentes": 17
+    },
+    {
+      "nom": "ByteDance",
+      "mentions": 2,
+      "mentions_precedentes": 8
+    },
+    {
       "nom": "Hugging Face",
-      "mentions": 3,
-      "mentions_precedentes": 3
+      "mentions": 1,
+      "mentions_precedentes": 5
     },
     {
       "nom": "Union européenne",
-      "mentions": 3,
-      "mentions_precedentes": 3
+      "mentions": 1,
+      "mentions_precedentes": 5
     }
   ]
 }

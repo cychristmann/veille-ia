@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
-type: "concept"
-community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
+source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
+type: "code"
+community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
 ---
 
 # Salesforce
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA

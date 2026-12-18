@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Dossier : IA et découvertes scientifiques"
+community: "AI Safety"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__IA_et_découvertes_scientifiques
+  - community/AI_Safety
 ---
 
 # AI Safety
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques
+#graphify/concept #graphify/EXTRACTED #community/AI_Safety

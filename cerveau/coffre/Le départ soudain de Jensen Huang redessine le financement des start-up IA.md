@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-1.md"
 type: "document"
-community: "Jensen Huang"
+community: "Dossier: Scandale Nvidia"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Dossier_Scandale_Nvidia
 ---
 
 # Le départ soudain de Jensen Huang redessine le financement des start-up IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Scandale Nvidia]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Dossier_Scandale_Nvidia

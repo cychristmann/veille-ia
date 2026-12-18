@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Alice Huang"
+community: "Dossier: Drones IA Seneca AX-1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alice_Huang
+  - community/Dossier_Drones_IA_Seneca_AX-1
 ---
 
 # Quartz en Français
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alice_Huang
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1

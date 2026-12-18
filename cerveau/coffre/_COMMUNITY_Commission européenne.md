@@ -1,21 +1,34 @@
 ---
 type: community
-members: 8
+members: 21
 ---
 
 # Commission européenne
 
-**Members:** 8 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
-- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
-- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
-- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
-- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
-- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
+- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Agent Skills]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Claude Sonnet 5.5]] - concept - veilles/veille-ia-fr-2026-11-13-t2.md
+- [[CopilotKit]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[Gemini 4 Hydrogen]] - concept - feuilletons/f-0010.md
+- [[Google Antigravity Orchestrator]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Google Maps]] - concept - feuilletons/f-0010.md
+- [[Nemotron 3.5]] - concept - veilles/veille-ia-dev-2026-12-18-t6.md
+- [[OpenBot]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Veille Outils & code 2026-11-13]] - document - veilles/veille-ia-dev-2026-11-13-t1.md
+- [[Veille Outils & code 2026-12-18 (t6)]] - document - veilles/veille-ia-dev-2026-12-18-t6.md
+- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[fal (acquisition of Stencil Labs)]] - concept - veilles/veille-ia-dev-2026-12-18-t6.md
+- [[os.neu]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +38,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 4 edges to [[_COMMUNITY_Datasette Agent]]
+- 2 edges to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
 
 ## Top bridge nodes
-- [[Commission européenne]] - degree 8, connects to 5 communities
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - degree 6, connects to 1 community
+- [[Gemini 4 Hydrogen]] - degree 14, connects to 7 communities
+- [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
+- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 2 communities
+- [[Agent Skills]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-12-18 (t6)]] - degree 4, connects to 1 community

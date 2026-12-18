@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t1.md"
 type: "concept"
-community: "Microsoft"
+community: "Veille Outils & code 2026-11-27"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Microsoft
+  - community/Veille_Outils__code_2026-11-27
 ---
 
 # Windows 11 Copilot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Microsoft
+#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-27

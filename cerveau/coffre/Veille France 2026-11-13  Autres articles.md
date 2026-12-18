@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t5.md"
 type: "document"
-community: "Rhea1 CPU"
+community: "Nemotron 3 Nano"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Rhea1_CPU
+  - community/Nemotron_3_Nano
 ---
 
 # Veille France 2026-11-13 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Retail VR]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Rhea1_CPU
+#graphify/document #graphify/EXTRACTED #community/Nemotron_3_Nano

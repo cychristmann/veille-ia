@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t4.md"
 type: "document"
-community: "Bedrock AgentCore"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bedrock_AgentCore
+  - community/IBM
 ---
 
 # Veille Outils & code 2026-11-15 (T4)
@@ -14,4 +14,4 @@ tags:
 - [[AWS Emulator]] - `references` [EXTRACTED]
 - [[Amazon SageMaker Canvas]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bedrock_AgentCore
+#graphify/document #graphify/EXTRACTED #community/IBM

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-1.md"
 type: "document"
-community: "Blue J"
+community: "Exploitation Agent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Blue_J
+  - community/Exploitation_Agent
 ---
 
 # Dossier: L'IA menace la cryptographie
 
-#graphify/document #graphify/EXTRACTED #community/Blue_J
+#graphify/document #graphify/EXTRACTED #community/Exploitation_Agent

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier  Normes IA mondiales]] - document - dossiers/2026-11-25-3.md
+- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

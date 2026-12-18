@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Veille États-Unis 2026-12-01 : Financement et dépenses IA
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Biolojic]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[College Board]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Gartner]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Hut 8]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[Lilly]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
-- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t7.md
-- [[Veille États-Unis 2026-12-01  Autres articles]] - document - veilles/veille-ia-us-2026-12-01-t7.md
-- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - document - veilles/veille-ia-us-2026-12-01-t2.md
+- [[AI Hallucination Challenges]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Baidu AI Models]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Cisco AI Revenue Performance]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[DAI 2026“物理世界AI前沿安全”研讨会]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[Veille Chine 2026-11-13  Régulation, compétition et marché]] - document - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Veille Chine 2026-11-14  Stratégie, gouvernance et recherche IA]] - document - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[上海市科学数据管理办法]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[吴清：深化人工智能与资本市场双向赋能研究]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[李彦宏：人工智能的下一幕是智能组织]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[第七届中国人工智能大赛]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[腾讯闭门会比喻被误读为裁员50%]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[让人工智能技术潜力更好转化为生产率增长]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +27,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 3 communities
-- [[Gartner]] - degree 2, connects to 1 community
-- [[Veille États-Unis 2026-12-01  Autres articles]] - degree 2, connects to 1 community

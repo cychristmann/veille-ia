@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t2.md"
 type: "document"
-community: "AAAI 2027"
+community: "Insee"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AAAI_2027
+  - community/Insee
 ---
 
 # Veille Chine 2026-12-04 : Finance, crypto et marché
 
-#graphify/document #graphify/EXTRACTED #community/AAAI_2027
+#graphify/document #graphify/EXTRACTED #community/Insee
