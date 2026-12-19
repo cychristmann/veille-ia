@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
-- [[US Legislators]] - concept - feuilletons/f-0064.md
+- [[OVGcloud]] - concept - dossiers/2026-12-11-3.md
+- [[Olala mini 7A1B]] - concept - dossiers/2026-12-11-3.md
 
 ## Live Query (requires Dataview plugin)
 

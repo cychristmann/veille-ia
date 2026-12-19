@@ -35,13 +35,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
-- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_AI Infrastructure]]
 
 ## Top bridge nodes
 - [[DOJ]] - degree 5, connects to 2 communities

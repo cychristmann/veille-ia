@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "document"
-community: "Dossier: Escalade des cyberattaques assistées par IA"
+community: "Robin Li"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
+  - community/Robin_Li
 ---
 
 # Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA
@@ -22,4 +22,4 @@ tags:
 - [[note.com]] - `cites` [EXTRACTED]
 - [[numerama.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
+#graphify/document #graphify/EXTRACTED #community/Robin_Li

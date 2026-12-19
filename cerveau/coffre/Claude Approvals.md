@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t1.md"
 type: "concept"
-community: "Veille France 2026-12-05"
+community: "Datasette Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Datasette_Agent
 ---
 
 # Claude Approvals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Ship]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Directive UE sur les images d'abus sexuels générées par IA]] - concept - dossiers/2026-12-15-2.md
-- [[Dossier  Criminalisation par l'UE des images d'abus sexuels générées par IA]] - document - dossiers/2026-12-15-2.md
-- [[Interdiction des deepfakes intimes non consentis]] - concept - dossiers/2026-12-15-2.md
+- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

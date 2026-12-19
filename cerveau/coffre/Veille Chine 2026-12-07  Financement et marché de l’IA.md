@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-12-15 T6"
+community: "Dossier: Drones IA Seneca AX-1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15_T6
+  - community/Dossier_Drones_IA_Seneca_AX-1
 ---
 
 # Veille Chine 2026-12-07 : Financement et marché de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SoftBank]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T6
+#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1

@@ -1,24 +1,37 @@
 ---
 type: community
-members: 11
+members: 24
 ---
 
 # Veille France 2026-12-09 : Régulation et gouvernance
 
-**Members:** 11 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
 
 ## Live Query (requires Dataview plugin)
 

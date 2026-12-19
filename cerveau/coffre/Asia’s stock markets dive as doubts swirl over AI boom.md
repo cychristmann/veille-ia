@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t6.md"
 type: "document"
-community: "DeepMind"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Asia’s stock markets dive as doubts swirl over AI boom
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

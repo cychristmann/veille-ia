@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t4.md"
 type: "document"
-community: "datasette-cluster-map"
+community: "Olala mini 7A1B"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/datasette-cluster-map
+  - community/Olala_mini_7A1B
 ---
 
 # Veille Chine 2026-11-14 : Éthique, sécurité et réglementation IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics, Security and Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/datasette-cluster-map
+#graphify/document #graphify/EXTRACTED #community/Olala_mini_7A1B

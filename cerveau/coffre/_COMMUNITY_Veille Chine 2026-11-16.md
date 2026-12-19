@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[AI麦可 (AI Maike)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[Veille Chine 2026-11-16  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[豆包工作 (Doubao Work)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
-- [[豆包工作台 (Doubao Workbench)]] - concept - veilles/veille-ia-cn-2026-11-16-t3.md
+- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-16
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Gemini Decision 2]] - degree 3, connects to 1 community

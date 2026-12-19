@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "gestionnaire d'accès F5"
+community: "Mon assistant numérique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gestionnaire_daccès_F5
+  - community/Mon_assistant_numérique
 ---
 
 # CNRS
 
-#graphify/concept #graphify/EXTRACTED #community/gestionnaire_daccès_F5
+#graphify/concept #graphify/EXTRACTED #community/Mon_assistant_numérique

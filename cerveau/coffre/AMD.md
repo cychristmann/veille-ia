@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t1.md"
 type: "concept"
-community: "AMD"
+community: "Claude Meetings"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Claude_Meetings
 ---
 
 # AMD
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - `references` [EXTRACTED]
 - [[David Tepper]] - `references` [EXTRACTED]
+- [[Dossier  Désactivation à distance des puces IA]] - `references` [EXTRACTED]
 - [[Feuilleton 0038]] - `references` [EXTRACTED]
 - [[Jotunn8]] - `conceptually_related_to` [EXTRACTED]
 - [[Li Feifei]] - `references` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12 T2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AMD
+#graphify/concept #graphify/EXTRACTED #community/Claude_Meetings

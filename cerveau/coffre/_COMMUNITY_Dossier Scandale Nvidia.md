@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Dossier: Scandale Nvidia
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Colette Kress]] - concept - dossiers/2026-11-15-1.md
-- [[Congress Wants China Chip Limits in the Defense Bill After Nvidia’s Spy Scandal]] - document - dossiers/2026-11-15-1.md
-- [[Dossier Scandale Nvidia]] - document - dossiers/2026-11-15-1.md
-- [[Garanties financières de NVIDIA  l’entreprise aurait aidé des clients IA à payer ses GPU, Jensen Huang redoutait une « avalanche »]] - document - dossiers/2026-11-15-1.md
-- [[Le départ soudain de Jensen Huang redessine le financement des start-up IA]] - document - dossiers/2026-11-15-1.md
-- [[Les investisseurs craignent que le secteur de l'IA ne perde les largesses de Nvidia après le départ de Huang]] - document - dossiers/2026-11-15-1.md
+- [[Chey Tae-won]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[John Mulaney]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[Mark Zuckerberg]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[SK Group]] - concept - veilles/veille-ia-us-2026-11-15-t7.md
+- [[Veille États-Unis 2026-11-15  Autres articles]] - document - veilles/veille-ia-us-2026-11-15-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
 
 ## Top bridge nodes
-- [[Dossier Scandale Nvidia]] - degree 7, connects to 2 communities
-- [[Colette Kress]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-15  Autres articles]] - degree 4, connects to 2 communities
+- [[John Mulaney]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-12 : Perception publique et culture"
+community: "Veille France 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Perception_publique_et_culture
+  - community/Veille_France_2026-12-06
 ---
 
 # AI Toys Risks
@@ -14,4 +14,4 @@ tags:
 - [[Lexibook ELO YENO]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Perception_publique_et_culture
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06

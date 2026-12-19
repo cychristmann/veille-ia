@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t5.md"
 type: "document"
-community: "États-Unis"
+community: "Veille France 2026-12-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/États-Unis
+  - community/Veille_France_2026-12-12
 ---
 
 # Veille France 2026-12-06 : Éducation, emploi et société
@@ -15,4 +15,4 @@ tags:
 - [[Rapport IET sur l'ingénierie]] - `references` [EXTRACTED]
 - [[Étude Ifop pour OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/États-Unis
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-12

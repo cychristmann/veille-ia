@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t6.md"
 type: "document"
-community: "SpaceX"
+community: "Veille France 2026-11-22 : Marchés et finance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_France_2026-11-22__Marchés_et_finance
 ---
 
 # Veille Chine 2026-11-20 : Éducation & Médias
@@ -16,4 +16,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Xiaomi]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SpaceX
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance

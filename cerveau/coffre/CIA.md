@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "FBI"
+community: "Dossier: Intensification des cyberattaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
 ---
 
 # CIA
@@ -18,4 +18,4 @@ tags:
 - [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA

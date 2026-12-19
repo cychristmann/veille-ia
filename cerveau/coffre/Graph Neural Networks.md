@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09 : Recherche, données et outils scientifiques"
+community: "Graph Neural Networks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques
+  - community/Graph_Neural_Networks
 ---
 
 # Graph Neural Networks
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques
+#graphify/concept #graphify/EXTRACTED #community/Graph_Neural_Networks

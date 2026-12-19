@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t4.md"
 type: "document"
-community: "NSA"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/FBI
 ---
 
 # Veille États-Unis 2026-12-02 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/FBI

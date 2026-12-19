@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AI Literacy Framework (2026 Edition)
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Security Regulation]] - concept - veilles/veille-ia-sec-2026-12-13-t5.md
-- [[Veille Sécurité IA 2026-12-13 (T5)]] - document - veilles/veille-ia-sec-2026-12-13-t5.md
+- [[GPT-6 Cyber]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - document - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[orjson]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-13-t2.md"
+source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "concept"
 community: "Veille Outils & code 2026-12-07"
 tags:
@@ -16,6 +16,7 @@ tags:
 - [[Ascend]] - `references` [EXTRACTED]
 - [[DualEntry Accounting AI Benchmark]] - `conceptually_related_to` [EXTRACTED]
 - [[Ryan Lee]] - `references` [EXTRACTED]
+- [[Tencent WorkBuddy]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-07  Programmation et outils IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-15]] - `cites` [EXTRACTED]

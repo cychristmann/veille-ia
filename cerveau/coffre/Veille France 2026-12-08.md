@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t4.md"
 type: "document"
-community: "SeedRealtime 1.0"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/SAP
 ---
 
 # Veille France 2026-12-08
@@ -15,4 +15,4 @@ tags:
 - [[Google Gemini Pricing Increase]] - `references` [EXTRACTED]
 - [[OpenAI Training Incident]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/document #graphify/EXTRACTED #community/SAP

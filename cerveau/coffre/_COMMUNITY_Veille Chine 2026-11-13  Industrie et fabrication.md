@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-13 : Industrie et fabrication
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Incident de triche à l'examen coréen via IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Initiatives d'éducation et de recherche en IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Risques de bulle et volatilité du marché de l'IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

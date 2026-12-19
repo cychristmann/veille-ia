@@ -23,10 +23,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Snowflake]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
 - 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_FBI_1]]
 
 ## Top bridge nodes
 - [[Orange]] - degree 4, connects to 2 communities

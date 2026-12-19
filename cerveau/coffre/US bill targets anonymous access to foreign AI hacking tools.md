@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "document"
-community: "Mistral"
+community: "US Legislation on AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/US_Legislation_on_AI
 ---
 
 # US bill targets anonymous access to foreign AI hacking tools
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislation on AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral
+#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI

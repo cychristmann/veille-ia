@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "SCMP Tech"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/SCMP_Tech
 ---
 
 # skills.sh
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[智东西]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech

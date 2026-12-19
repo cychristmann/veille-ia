@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Airtable"
+community: "WSJ"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Airtable
+  - community/WSJ
 ---
 
 # PentAGI
 
-#graphify/concept #graphify/EXTRACTED #community/Airtable
+#graphify/concept #graphify/EXTRACTED #community/WSJ

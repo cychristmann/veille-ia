@@ -22,13 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Muse]]
-- 1 edge to [[_COMMUNITY_Siemens]]
 - 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Baidu]]
 - 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Discovery Loop]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Muse_1]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-02]] - degree 10, connects to 7 communities

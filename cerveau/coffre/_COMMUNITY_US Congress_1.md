@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # US Congress
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Palo Alto Networks]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Semgrep]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - document - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +20,3 @@ members: 7
 TABLE source_file, type FROM #community/US_Congress
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Cisco_1]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - degree 5, connects to 3 communities

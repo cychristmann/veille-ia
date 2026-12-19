@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-13-t3.md"
 type: "document"
-community: "Veille France 2026-12-05"
+community: "AI Market Volatility"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/AI_Market_Volatility
 ---
 
 # Veille Sécurité IA 2026-12-13 (Attaques)
@@ -14,4 +14,4 @@ tags:
 - [[ARTEX]] - `references` [EXTRACTED]
 - [[NemesIIS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/AI_Market_Volatility

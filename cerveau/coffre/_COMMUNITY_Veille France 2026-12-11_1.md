@@ -31,15 +31,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_AI Infrastructure_2]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-11]] - degree 17, connects to 9 communities

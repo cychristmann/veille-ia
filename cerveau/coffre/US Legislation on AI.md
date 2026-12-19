@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "concept"
-community: "Mistral"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/US_Legislation_on_AI
 ---
 
 # US Legislation on AI
@@ -23,4 +23,4 @@ tags:
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - `references` [EXTRACTED]
 - [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

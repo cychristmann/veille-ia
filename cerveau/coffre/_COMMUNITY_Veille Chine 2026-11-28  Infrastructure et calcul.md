@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  IA agentique accélère les cyber‑attaques à grande échelle]] - document - feuilletons/f-0076.md
+- [[Brevis Arca AI]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

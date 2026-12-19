@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t5.md"
 type: "document"
-community: "PRISM Benchmark"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PRISM_Benchmark
+  - community/Tuhao_Yingyuan
 ---
 
 # Veille Chine 2026-12-16 : Sécurité, risques et cyber‑menaces
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[日经指数收跌0.83% AI投资警惕情绪引发卖盘]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PRISM_Benchmark
+#graphify/document #graphify/EXTRACTED #community/Tuhao_Yingyuan

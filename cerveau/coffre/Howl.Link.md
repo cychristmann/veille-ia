@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Feuilleton: Compromission du Microsoft Agent Framework"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Howl.Link
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Compromission du Microsoft Agent Framework]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

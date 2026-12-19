@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
-- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Bristol Myers Squibb (BMS)]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Medra]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 

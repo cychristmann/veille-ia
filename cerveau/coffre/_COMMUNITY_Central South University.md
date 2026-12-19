@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Directive UE sur les images d'abus sexuels générées par IA]] - concept - dossiers/2026-12-15-2.md
+- [[Dossier  Criminalisation par l'UE des images d'abus sexuels générées par IA]] - document - dossiers/2026-12-15-2.md
+- [[Interdiction des deepfakes intimes non consentis]] - concept - dossiers/2026-12-15-2.md
 
 ## Live Query (requires Dataview plugin)
 

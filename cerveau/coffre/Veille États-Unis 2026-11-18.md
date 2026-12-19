@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t6.md"
 type: "document"
-community: "Ollama"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Veille États-Unis 2026-11-18
@@ -23,4 +23,4 @@ tags:
 - [[U-M School of Information]] - `references` [EXTRACTED]
 - [[Wolters Kluwer]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ollama
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

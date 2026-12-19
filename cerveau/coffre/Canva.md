@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "concept"
-community: "Qwen"
+community: "Veille États-Unis 2026-11-15 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_États-Unis_2026-11-15__Autres_articles
 ---
 
 # Canva
@@ -14,4 +14,4 @@ tags:
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Autres_articles

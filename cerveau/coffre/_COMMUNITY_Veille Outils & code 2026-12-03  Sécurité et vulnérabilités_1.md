@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Central South University]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Veille Chine 2026-11-19  Recherche et Éthique]] - document - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Fiorano AI Shield]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[Rapid7]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[Veille Sécurité IA 2026-12-19 (Solutions)]] - document - veilles/veille-ia-sec-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

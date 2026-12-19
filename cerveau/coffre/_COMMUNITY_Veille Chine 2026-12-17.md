@@ -1,14 +1,15 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Veille Chine 2026-12-17
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
 - [[Feuilleton Replit acquiert Cline]] - document - feuilletons/f-0094.md
+- [[GPT]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
 - [[HappyWan]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
 - [[Perplexity for Engineering]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
 - [[Replit]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
@@ -28,12 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
 - 1 edge to [[_COMMUNITY_Datasette Agent]]
 
 ## Top bridge nodes
+- [[Perplexity for Engineering]] - degree 5, connects to 3 communities
 - [[Veille Chine 2026-12-17]] - degree 7, connects to 2 communities
 - [[Replit]] - degree 4, connects to 1 community
 - [[HappyWan]] - degree 3, connects to 1 community

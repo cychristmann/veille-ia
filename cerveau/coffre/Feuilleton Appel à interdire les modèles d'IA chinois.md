@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0037.md"
 type: "document"
-community: "Veille Outils & code 2026-12-11"
+community: "Veille France 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11
+  - community/Veille_France_2026-11-17
 ---
 
 # Feuilleton: Appel à interdire les modèles d'IA chinois
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anadolu Ajansı]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-17

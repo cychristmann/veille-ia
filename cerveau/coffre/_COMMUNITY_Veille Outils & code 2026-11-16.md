@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
-- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
-- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
-- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
-- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
-- [[DGA]] - concept - dossiers/2026-11-15-3.md
-- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
-- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
-- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Rennes]] - concept - dossiers/2026-11-15-3.md
-- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
-- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
+- [[AWS Quick]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[CentralSquare Technologies]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Claude Meetings]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Meta Ads]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,10 +30,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-18]]
 
 ## Top bridge nodes
-- [[ICAID]] - degree 13, connects to 3 communities
-- [[OTAN]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 5 communities
+- [[AWS Quick]] - degree 7, connects to 4 communities
+- [[Claude Meetings]] - degree 4, connects to 2 communities
+- [[Amplitude Wave]] - degree 2, connects to 1 community
+- [[dspy-wsp]] - degree 2, connects to 1 community

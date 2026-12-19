@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-04"
+community: "Nscale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-04
+  - community/Nscale
 ---
 
 # Cloudflare
@@ -17,4 +17,4 @@ tags:
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Investissements et marchés]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Nscale

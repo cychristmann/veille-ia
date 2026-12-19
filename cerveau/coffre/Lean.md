@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Datasette"
+community: "LeftToSolve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/LeftToSolve
 ---
 
 # Lean
@@ -15,4 +15,4 @@ tags:
 - [[LeftToSolve]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette
+#graphify/concept #graphify/EXTRACTED #community/LeftToSolve

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Apple at Work Event"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple_at_Work_Event
+  - community/Veille_France_2026-12-05
 ---
 
 # Apple at Work Event
@@ -17,4 +17,4 @@ tags:
 - [[哈啰 (Hello Bike)]] - `references` [EXTRACTED]
 - [[汪氏皮影 (Wang's Shadow Puppetry)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple_at_Work_Event
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

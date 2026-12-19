@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Your Algorithm"
+community: "Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Your_Algorithm
+  - community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
 ---
 
 # Cyber Resilience Act
 
-#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques

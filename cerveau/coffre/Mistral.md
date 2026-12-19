@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
 type: "concept"
-community: "Snowflake"
+community: "Mistral"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Snowflake
+  - community/Mistral
 ---
 
 # Mistral
 
 ## Connections
+- [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Cloudera]] - `references` [EXTRACTED]
 - [[Crashtral]] - `references` [EXTRACTED]
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Snowflake
+#graphify/concept #graphify/EXTRACTED #community/Mistral

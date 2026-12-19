@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
-community: "Dell"
+source_file: "veilles/veille-ia-cn-2026-12-10-t3.md"
+type: "concept"
+community: "Veille Chine 2026-11-29"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Dell
+  - community/Veille_Chine_2026-11-29
 ---
 
 # AI Glasses
@@ -15,4 +15,4 @@ tags:
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dell
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

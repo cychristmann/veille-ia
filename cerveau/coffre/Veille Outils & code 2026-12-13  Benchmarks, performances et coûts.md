@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t3.md"
 type: "document"
-community: "Agence du médicament"
+community: "UK ICO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/UK_ICO
 ---
 
 # Veille Outils & code 2026-12-13 : Benchmarks, performances et coûts
 
-#graphify/document #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/document #graphify/EXTRACTED #community/UK_ICO

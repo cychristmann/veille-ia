@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "document"
-community: "Bedrock AgentCore"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bedrock_AgentCore
+  - community/Veille_France_2026-12-11
 ---
 
 # Dossier: Risques systémiques de l’IA pour la stabilité financière
@@ -19,4 +19,4 @@ tags:
 - [[leconomistemaghrebin.com]] - `cites` [EXTRACTED]
 - [[zonebourse.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bedrock_AgentCore
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

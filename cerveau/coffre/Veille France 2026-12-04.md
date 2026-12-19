@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
 type: "document"
-community: "Model 7"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_7
+  - community/Veille_France_2026-12-04
 ---
 
 # Veille France 2026-12-04
@@ -22,11 +22,11 @@ tags:
 - [[Doctolib]] - `references` [EXTRACTED]
 - [[ISOIEC 42001]] - `references` [EXTRACTED]
 - [[Mistral]] - `references` [EXTRACTED]
+- [[NSA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
-- [[National Security Agency (NSA)]] - `references` [EXTRACTED]
 - [[Nuance Labs]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[The AI Summit New York]] - `references` [EXTRACTED]
 - [[UniCredit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_7
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04

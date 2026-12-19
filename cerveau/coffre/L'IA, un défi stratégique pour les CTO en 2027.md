@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t6.md"
 type: "concept"
-community: "AMD"
+community: "Feuilleton: Compromission du Microsoft Agent Framework"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
 ---
 
 # L'IA, un défi stratégique pour les CTO en 2027
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AMD
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[EVA-Bench]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
 
 ## Live Query (requires Dataview plugin)
 

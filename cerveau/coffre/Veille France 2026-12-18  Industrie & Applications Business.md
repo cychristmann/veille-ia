@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-18-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "Mistral AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Mistral_AI
 ---
 
 # Veille France 2026-12-18 : Industrie & Applications Business
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/document #graphify/EXTRACTED #community/Mistral_AI

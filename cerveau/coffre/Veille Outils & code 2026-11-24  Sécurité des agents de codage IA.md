@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t2.md"
 type: "document"
-community: "ChatGPT"
+community: "Datasette Agent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Datasette_Agent
 ---
 
 # Veille Outils & code 2026-11-24 : Sécurité des agents de codage IA
@@ -13,6 +13,6 @@ tags:
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
-- [[OpenAI]] - `references` [EXTRACTED]
+- [[Codex]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Datasette_Agent

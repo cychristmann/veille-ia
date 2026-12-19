@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t3.md"
 type: "concept"
-community: "Allspring Global Investments"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allspring_Global_Investments
+  - community/Gouvernement_chinois
 ---
 
 # AlphaProof Code
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[libsignal]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

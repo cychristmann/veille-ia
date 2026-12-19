@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Suez]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[Veille Outils & code 2026-12-13  Benchmarks, performances et coûts]] - document - veilles/veille-ia-dev-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t3.md"
 type: "document"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
 ---
 
 # Veille Outils & code 2026-12-14 : Vulnérabilités
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités

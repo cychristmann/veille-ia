@@ -1,35 +1,28 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # Meta
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Adversa AI AIDR platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Blitzy]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Brex]] - code - veilles/veille-ia-dev-2026-12-17-t3.md
-- [[Copado Agentia Headless]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Daybreak]] - code - veilles/veille-ia-dev-2026-12-17-t3.md
-- [[Ergo (Amazon)]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Guardian 1 Decider]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
-- [[Hydra 1 Flash]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
-- [[Microsoft Freehand Framework]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Momentic AI Platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Perplexity]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
-- [[RawTrail]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
-- [[Veille Outils & code 2026-12-09]] - document - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Zscaler AI agent security tools]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[theCloaq]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Donald Trump]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
+- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Federal Cybersecurity Review]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Feuilleton  Renforcement de la lutte européenne contre les abus par IA]] - document - feuilletons/f-0063.md
+- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - document - feuilletons/f-0077.md
+- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - document - feuilletons/f-0070.md
+- [[G20]] - concept - feuilletons/f-0077.md
+- [[IA générative (abus)]] - concept - feuilletons/f-0063.md
+- [[Trump]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Union Européenne]] - concept - veilles/veille-ia-fr-2026-12-15-t1.md
+- [[Veille France 2026-12-15  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-15-t1.md
+- [[Veille Sécurité IA 2026-12-14]] - document - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
+- [[Xi Jinping]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,25 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Datasette Agent]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Copilot Fusion]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
+- 5 edges to [[_COMMUNITY_ICAID]]
+- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
 
 ## Top bridge nodes
-- [[Perplexity]] - degree 12, connects to 8 communities
-- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 5 communities
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 2 communities
-- [[Daybreak]] - degree 3, connects to 1 community
-- [[Trainium]] - degree 2, connects to 1 community
+- [[Donald Trump]] - degree 10, connects to 7 communities
+- [[Union Européenne]] - degree 8, connects to 4 communities
+- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - degree 7, connects to 4 communities
+- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - degree 3, connects to 2 communities
+- [[Veille France 2026-12-15  Régulation et politique]] - degree 3, connects to 1 community

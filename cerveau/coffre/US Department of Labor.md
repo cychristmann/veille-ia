@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "Veille France 2026-12-10"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-10
+  - community/FBI
 ---
 
 # US Department of Labor
@@ -14,4 +14,4 @@ tags:
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 - [[US Unemployment Systems]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10
+#graphify/concept #graphify/EXTRACTED #community/FBI

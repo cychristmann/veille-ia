@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Consommation d'eau de l'IA
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
-- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[Consommation d'eau de l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-09 : Régulation et politiques publiques"
+community: "Gemini 4 Live"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques
+  - community/Gemini_4_Live
 ---
 
 # AI Agent Human Approval Threshold
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques
+#graphify/concept #graphify/EXTRACTED #community/Gemini_4_Live

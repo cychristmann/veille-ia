@@ -1,48 +1,24 @@
 ---
 type: community
-members: 35
+members: 11
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 35 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI International Standards]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[AI Witch Hunt in Publishing]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Adyen]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
-- [[Amazon SageMaker]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[Anthropic CEO backs AI hotline]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Bitdefender]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Boltz]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[China’s First Judicial Rules On AI Disputes]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Chinese AI Chip Stocks]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Dragos]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[ECCN Classification Practice]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Haiguang (海光)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[Klarna]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
-- [[New York Times Photoshop 2027 Policy]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[NordLayer]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Nothing Essential App]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[Nvidia Export Compliance Statement]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Nvidia Full Stack AI Strategy]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[OpenRouter]] - concept - dossiers/2026-11-28-3.md
-- [[Oxford Dictionary Word of the Year AI Spam]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Ploy AI Gateway]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[Pékin]] - concept - dossiers/2026-11-12-1.md
-- [[RunPod]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Sinochem (中国中化)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[Supermicro]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[Together AI]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[USA]] - concept - dossiers/2026-11-28-3.md
-- [[VAST AI OS]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[VAST Data]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Veille Chine 2026-12-01]] - document - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Veille France 2026-11-22]] - document - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Veille IA Dev 2026-11-20 T3]] - document - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - document - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[How much of the AI hype is real]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Iowa’s prison system is using AI to try to reduce recidivism]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Microsoft AI chief alarmed at pace of development]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[New AI Agent Added to Meredith.edu]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Robot dogs, drones and data China’s AI-driven, connected vision of future warfare]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[The AI winners and losers of 2026]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Veille États-Unis 2026-12-14]] - document - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Victorian election AI audit finds chatbots could influence how people vote]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,26 +26,3 @@ members: 35
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-01
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Dell_1]]
-- 1 edge to [[_COMMUNITY_Signal_1]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-
-## Top bridge nodes
-- [[OpenRouter]] - degree 7, connects to 4 communities
-- [[Veille Chine 2026-12-01]] - degree 19, connects to 3 communities
-- [[Veille France 2026-11-22]] - degree 5, connects to 3 communities
-- [[Veille IA Dev 2026-11-20 T3]] - degree 5, connects to 2 communities
-- [[USA]] - degree 3, connects to 2 communities

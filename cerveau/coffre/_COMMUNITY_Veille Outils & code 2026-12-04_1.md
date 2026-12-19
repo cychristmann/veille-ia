@@ -1,32 +1,23 @@
 ---
 type: community
-members: 19
+members: 10
 ---
 
 # Veille Outils & code 2026-12-04
 
-**Members:** 19 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
-- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,19 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Datasette Agent]]
-- 2 edges to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Copilot Fusion]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Doubao_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
-- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 5 communities
-- [[Amazon SageMaker HyperPod]] - degree 4, connects to 1 community
-- [[NightFalcon]] - degree 3, connects to 1 community
+- [[Foro3D]] - degree 4, connects to 2 communities
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

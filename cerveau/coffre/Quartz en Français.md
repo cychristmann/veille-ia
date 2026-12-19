@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Dossier: Drones IA Seneca AX-1"
+community: "Veille Chine 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Drones_IA_Seneca_AX-1
+  - community/Veille_Chine_2026-12-06
 ---
 
 # Quartz en Français
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-06

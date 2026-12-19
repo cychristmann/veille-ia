@@ -25,11 +25,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
 - 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-10]] - degree 8, connects to 5 communities

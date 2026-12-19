@@ -30,11 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-04  Industrie et applications sectorielles]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-21]] - degree 10, connects to 4 communities

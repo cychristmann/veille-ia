@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "concept"
-community: "Siemens"
+community: "Discovery Loop"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/Discovery_Loop
 ---
 
 # Discovery Loop
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2026-12-06  Recherche, industrie et matériel]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Siemens
+#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop

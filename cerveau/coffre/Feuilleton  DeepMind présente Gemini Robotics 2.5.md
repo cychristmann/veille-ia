@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "document"
-community: "Mon assistant numérique"
+community: "Lumbra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mon_assistant_numérique
+  - community/Lumbra
 ---
 
 # Feuilleton : DeepMind présente Gemini Robotics 2.5
 
-#graphify/document #graphify/EXTRACTED #community/Mon_assistant_numérique
+#graphify/document #graphify/EXTRACTED #community/Lumbra

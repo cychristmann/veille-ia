@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t1.md"
 type: "concept"
-community: "JPMorgan"
+community: "Veille Outils & code 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Veille_Outils__code_2026-11-18
 ---
 
 # ASML Holding
@@ -15,4 +15,4 @@ tags:
 - [[JPMorgan]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Marché et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-18

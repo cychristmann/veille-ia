@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-18 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-19 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -16,14 +16,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-18 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-19 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-18 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-19 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -803,10 +803,6 @@
  },
  "lecons": [
   {
-   "date": "2026-11-29",
-   "texte": "Lorsque le taux de liens directs est très bas, augmenter le nombre de candidats soumis à l’IA (ou diversifier les sources) permet d’améliorer le score global de la veille."
-  },
-  {
    "date": "2026-12-01",
    "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
   },
@@ -841,6 +837,10 @@
   {
    "date": "2026-12-17",
    "texte": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-12-19",
+   "texte": "Lorsque le taux de liens directs d’une section est très bas, il faut prioriser la découverte de nouveaux médias dans cette région et augmenter le nombre de candidats soumis à l’IA pour cette section."
   }
  ],
  "derniere_decouverte": "2026-12-18",

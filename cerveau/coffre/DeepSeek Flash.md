@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-13-2.md"
 type: "concept"
-community: "Veille France 2026-12-05"
+community: "AI Market Volatility"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/AI_Market_Volatility
 ---
 
 # DeepSeek Flash
@@ -14,4 +14,4 @@ tags:
 - [[ARTEX]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility

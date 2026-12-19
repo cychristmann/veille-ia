@@ -26,10 +26,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities

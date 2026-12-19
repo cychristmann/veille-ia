@@ -1,17 +1,19 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "code"
-community: "Greenlight"
+community: "US Congress"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Greenlight
+  - community/US_Congress
 ---
 
 # US Congress
 
 ## Connections
 - [[FIS]] - `references` [EXTRACTED]
+- [[Federal Aviation Administration (FAA)]] - `references` [EXTRACTED]
+- [[Government Accountability Project]] - `references` [EXTRACTED]
 - [[Jensen Huang]] - `conceptually_related_to` [EXTRACTED]
 - [[Jensen Huang]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
@@ -21,4 +23,4 @@ tags:
 - [[Veille Chine 2026-12-10  Chips & Infrastructure]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Greenlight
+#graphify/code #graphify/EXTRACTED #community/US_Congress

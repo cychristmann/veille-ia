@@ -1,16 +1,17 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "ASML"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Veille_France_2026-12-04
 ---
 
 # ASML
 
 ## Connections
+- [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Christophe Fouquet]] - `references` [EXTRACTED]
 - [[EUV Lithography]] - `references` [EXTRACTED]
@@ -26,4 +27,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Zeiss]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04

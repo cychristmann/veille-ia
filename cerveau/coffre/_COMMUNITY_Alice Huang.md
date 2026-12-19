@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Alice Huang
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[AlphaFold]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[BlueForge Marketing]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Democrat and Chronicle]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[EdTech Innovation Hub]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kottke.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kurzgesagt]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Medical Xpress]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[OpenAI Foundation]] - concept - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Phys.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Times Higher Education]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Veille États-Unis 2026-11-15  Régulation, sécurité et éthique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - document - veilles/veille-ia-us-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Datasette Agent]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
-- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
-- [[PostHog]] - degree 2, connects to 1 community
-- [[Codex Persistent Mode]] - degree 2, connects to 1 community
-- [[vLLM]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community

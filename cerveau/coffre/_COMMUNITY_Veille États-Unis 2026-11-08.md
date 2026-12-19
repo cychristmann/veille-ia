@@ -27,12 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-08]] - degree 5, connects to 3 communities

@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # Veille France 2026-12-15
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Business Adoption]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Overland AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Positron AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - document - veilles/veille-ia-us-2026-12-08-t5.md
+- [[Brave]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
+- [[David Baker]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
+- [[Derik Kauffman]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Federal Reserve Bank of New York]] - concept - veilles/veille-ia-fr-2026-12-15-t6.md
+- [[NEAR AI]] - concept - veilles/veille-ia-us-2026-11-09-t6.md
+- [[Nature]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
+- [[Rutgers University]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
+- [[Veille France 2026-12-15]] - document - veilles/veille-ia-fr-2026-12-15-t6.md
+- [[Veille États-Unis 2026-11-09  Autres articles]] - document - veilles/veille-ia-us-2026-11-09-t6.md
+- [[Williams]] - concept - veilles/veille-ia-fr-2026-12-15-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +25,19 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-12-15
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Ollama_1]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-15]] - degree 13, connects to 8 communities
+- [[Veille États-Unis 2026-11-09  Autres articles]] - degree 3, connects to 1 community
+- [[Derik Kauffman]] - degree 2, connects to 1 community

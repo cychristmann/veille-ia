@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Ant
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Amazon AI Trap for Hackers]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Amazon Alexa (Shopping)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Apple Connected Glasses]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Apple Mac AI Agents]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Box]] - concept - veilles/veille-ia-fr-2026-11-17-t1.md
-- [[Cyberattaque Crédit Mutuel Arkéa]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Cécile Pierrot]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[DORA 2025 Report]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Google Project Zero]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Instinct (AI Agent)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Olala mini]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Arduino]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
+- [[Arista Networks]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Brian Armstrong]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[DDR5 1-gamma]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Databricks]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
+- [[David Tepper]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Micron]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - document - veilles/veille-ia-us-2026-11-14-t3.md
+- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - document - veilles/veille-ia-us-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,19 +26,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Dell_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_Commission européenne]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-17]] - degree 23, connects to 9 communities
-- [[Mubadala]] - degree 3, connects to 2 communities
-- [[Olala mini]] - degree 2, connects to 1 community
+- [[David Tepper]] - degree 6, connects to 4 communities
+- [[Micron]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - degree 6, connects to 2 communities
+- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - degree 4, connects to 2 communities
+- [[Brian Armstrong]] - degree 2, connects to 1 community

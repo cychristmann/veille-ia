@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
+source_file: "veilles/veille-ia-dev-2026-11-27-t1.md"
 type: "concept"
-community: "Alice Huang"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alice_Huang
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # vLLM
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[ZAYA1.5 Diffusion]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alice_Huang
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

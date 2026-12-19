@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Veille Outils & code 2026-12-05 (t4)
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
-- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Dossier  Prolifération des agents IA en entreprise]] - document - dossiers/2026-12-08-1.md
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
-- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
-- [[Okta]] - concept - dossiers/2026-12-14-1.md
-- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
-- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
-- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
+- [[ChatGPT Agent]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[LinkedIn]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille France 2026-12-19  Agents IA et intégration]] - document - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,16 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Snowflake]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
 
 ## Top bridge nodes
-- [[Commission européenne]] - degree 8, connects to 5 communities
-- [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 4 communities
-- [[Okta]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities
+- [[Veille France 2026-12-19  Agents IA et intégration]] - degree 4, connects to 2 communities

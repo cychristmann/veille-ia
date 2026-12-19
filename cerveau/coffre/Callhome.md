@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-17 : Plateformes et extensions"
+community: "Veille France 2026-11-22 : Industrie et infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
 ---
 
 # Callhome
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure

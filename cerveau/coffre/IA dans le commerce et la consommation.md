@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t3.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Jensen_Huang
 ---
 
 # IA dans le commerce et la consommation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

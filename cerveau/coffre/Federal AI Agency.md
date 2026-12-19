@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t2.md"
 type: "concept"
-community: "YouTube"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Sam_Altman
 ---
 
 # Federal AI Agency
@@ -22,4 +22,4 @@ tags:
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
 - [[Ted Cruz]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

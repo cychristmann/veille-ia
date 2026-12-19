@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-1.md"
 type: "document"
-community: "Exploitation Agent"
+community: "HexStrike"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Exploitation_Agent
+  - community/HexStrike
 ---
 
 # Dossier: L'IA menace la cryptographie
 
-#graphify/document #graphify/EXTRACTED #community/Exploitation_Agent
+#graphify/document #graphify/EXTRACTED #community/HexStrike

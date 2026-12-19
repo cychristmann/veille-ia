@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-11-17"
+community: "Veille Outils & code 2026-11-18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17
+  - community/Veille_Outils__code_2026-11-18
 ---
 
 # Veille États-Unis 2026-11-23 : Marchés et investissements IA
@@ -19,4 +19,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-18

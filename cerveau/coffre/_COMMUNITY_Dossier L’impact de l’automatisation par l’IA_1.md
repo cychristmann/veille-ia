@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +21,3 @@ members: 6
 TABLE source_file, type FROM #community/Dossier_Limpact_de_lautomatisation_par_lIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-
-## Top bridge nodes
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community

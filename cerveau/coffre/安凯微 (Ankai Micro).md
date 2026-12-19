@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+  - community/Veille_Chine_2026-12-15
 ---
 
 # 安凯微 (Ankai Micro)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-15]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

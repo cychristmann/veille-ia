@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-16-t3.md"
 type: "concept"
-community: "Model Context Protocol"
+community: "AI Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/AI_Infrastructure
 ---
 
 # GameRefinery Model Context Protocol Server
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Model Context Protocol]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure

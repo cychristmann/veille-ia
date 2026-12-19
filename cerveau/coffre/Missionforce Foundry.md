@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t5.md"
 type: "code"
-community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+  - community/Veille_France_2026-11-25
 ---
 
 # Missionforce Foundry
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Salesforce]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-25

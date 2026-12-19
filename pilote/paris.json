@@ -2256,7 +2256,7 @@
    "id": "2026-12-16-1",
    "date": "2026-12-16",
    "echeance": "2026-12-19",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Trump",
    "sections": [
     "fr",
@@ -2276,13 +2276,15 @@
    "probabilite_ia": 0.72,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 7,
+   "resolu_le": "2026-12-19"
   },
   {
    "id": "2026-12-16-2",
    "date": "2026-12-16",
    "echeance": "2026-12-19",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "GitHub",
    "sections": [
     "dev"
@@ -2298,13 +2300,15 @@
    "probabilite_ia": 0.65,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 14,
+   "resolu_le": "2026-12-19"
   },
   {
    "id": "2026-12-16-3",
    "date": "2026-12-16",
    "echeance": "2026-12-19",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Microsoft",
    "sections": [
     "fr",
@@ -2324,7 +2328,9 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 13,
+   "resolu_le": "2026-12-19"
   },
   {
    "id": "2026-12-17-1",
@@ -2462,6 +2468,80 @@
    "phrase_ia": "",
    "rejoue": false,
    "probabilite_ia": 0.66,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-19-1",
+   "date": "2026-12-19",
+   "echeance": "2026-12-22",
+   "statut": "en_cours",
+   "entite": "Agents IA",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.65,
+   "enonce": "Agents IA : au moins 4 articles (France) sur les 3 prochains jours",
+   "raisonnement": "Les IA Agents sont très présents dans les actualités US depuis la conférence AI Summit de Seattle, mais le pic de mentions devrait redescendre légèrement dans les prochains jours, ce qui rend le pari \"au plus 8 articles (France)\" plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-19-2",
+   "date": "2026-12-19",
+   "echeance": "2026-12-22",
+   "statut": "en_cours",
+   "entite": "Artificial",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 25,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "Artificial : au moins 25 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Le terme \"Artificial\" (toutes sections) a connu une hausse suite au lancement du nouveau modèle d'OpenAI, et aucune annonce majeure n'est prévue, donc on s'attend à ce que le minimum de 25 articles soit atteint.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-19-3",
+   "date": "2026-12-19",
+   "echeance": "2026-12-22",
+   "statut": "en_cours",
+   "entite": "Claude Code",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 16,
+   "horizon": 3,
+   "probabilite": 0.59,
+   "enonce": "Claude Code : au moins 16 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Claude Code bénéficie d'une visibilité accrue grâce à la sortie imminente d'une mise à jour majeure sur GitHub, ce qui rend probable le dépassement du seuil de 16 articles (toutes sections) dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.73,
    "probabilite_stat": 0.59,
    "historique": "12/20",
    "methode": "melange"

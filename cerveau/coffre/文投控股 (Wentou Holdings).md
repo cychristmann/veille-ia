@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t4.md"
 type: "concept"
-community: "AWS AI productivity tools"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AI_productivity_tools
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # 文投控股 (Wentou Holdings)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-11 Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AI_productivity_tools
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

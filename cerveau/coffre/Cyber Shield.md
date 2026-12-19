@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Cyber Shield"
+community: "village-justice.com"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cyber_Shield
+  - community/village-justicecom
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/Cyber_Shield
+#graphify/concept #graphify/EXTRACTED #community/village-justicecom

@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille Chine 2026-11-23
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Ant Afu Client]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[ChuanYun AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Honor 700  Pro Smartphone]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Goke Microelectronics (国科微)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[ModelScope (魔搭社区)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[Veille Chine 2026-12-12]] - document - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[Yuanguang Software]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[作家马伯庸：不担心AI侵占写作领域]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[快手 Vision 设计 Agent 的多智能体与人机协同实践]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[篆刻笔墨遇上 AI 动画，虹口校园美育成果登陆中华艺术宫]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[马斯克抛出1000倍预言：AI智能体疯狂吞Token 人类只算零头]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities
-- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community
-- [[Hub]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-12]] - degree 13, connects to 4 communities

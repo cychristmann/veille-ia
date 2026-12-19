@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t4.md"
 type: "concept"
-community: "US Congress"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Shirudo
 ---
 
 # Palo Alto Networks
@@ -14,4 +14,4 @@ tags:
 - [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Vero Security]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Congress
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

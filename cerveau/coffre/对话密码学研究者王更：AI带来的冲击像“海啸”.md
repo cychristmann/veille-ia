@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t3.md"
 type: "concept"
-community: "NSA"
+community: "Muse"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Muse
 ---
 
 # 对话密码学研究者王更：AI带来的冲击像“海啸”
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Muse

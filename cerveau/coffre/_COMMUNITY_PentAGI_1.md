@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # PentAGI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Ce que l’IA change dans le métier d’expert en cybersécurité]] - concept - veilles/veille-ia-sec-2026-12-18-t4.md
-- [[Veille Sécurité IA 2026-12-18]] - document - veilles/veille-ia-sec-2026-12-18-t4.md
+- [[Feuilleton Snowflake lance Cortex IA générative]] - document - feuilletons/f-0013.md
 
 ## Live Query (requires Dataview plugin)
 

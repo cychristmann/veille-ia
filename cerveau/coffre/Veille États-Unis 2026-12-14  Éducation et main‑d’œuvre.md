@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t1.md"
 type: "document"
-community: "SAP"
+community: "Codex"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Codex
 ---
 
 # Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre
@@ -21,4 +21,4 @@ tags:
 - [[Parents Who Distrust AI in Classrooms Have a Point]] - `cites` [EXTRACTED]
 - [[Which US cities use AI the most]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Codex

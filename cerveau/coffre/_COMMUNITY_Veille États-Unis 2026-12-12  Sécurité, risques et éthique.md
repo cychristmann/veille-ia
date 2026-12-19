@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille États-Unis 2026-12-12 : Sécurité, risques et éthique
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[247 Wall St.]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
+- [[NPR]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
+- [[Semafor]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
+- [[Superpower Daily]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
+- [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - document - veilles/veille-ia-us-2026-12-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 1 community
-- [[Central Economic Work Conference]] - degree 3, connects to 1 community
+- [[247 Wall St.]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - degree 5, connects to 1 community
+- [[Superpower Daily]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05 (t4)"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05_t4
+  - community/AI_Act
 ---
 
 # Dossier : Prolifération des agents IA en entreprise
@@ -17,4 +17,4 @@ tags:
 - [[Mistral]] - `references` [EXTRACTED]
 - [[Okta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4
+#graphify/document #graphify/EXTRACTED #community/AI_Act

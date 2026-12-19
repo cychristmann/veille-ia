@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Mistral
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
-- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
-- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
-- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
-- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
-- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
-- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
-- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
-- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
-- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
-- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
-- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
+- [[CIANum]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Figma]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Gist LLM Defects]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Mistral Large 4]] - concept - dossiers/2026-12-11-3.md
+- [[OVH]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Olala]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
+- [[SkipLabs]] - concept - dossiers/2026-12-08-1.md
+- [[Taylor Finley]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[Veille France 2026-12-07]] - document - veilles/veille-ia-fr-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +30,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-04]]
+- 2 edges to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 
 ## Top bridge nodes
-- [[US Legislation on AI]] - degree 11, connects to 4 communities
+- [[Mistral]] - degree 13, connects to 6 communities
+- [[Veille France 2026-12-07]] - degree 10, connects to 5 communities
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
+- [[Gist LLM Defects]] - degree 2, connects to 1 community
+- [[Olala]] - degree 2, connects to 1 community

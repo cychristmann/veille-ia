@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "village-justice.com"
+community: "Ripik.ai"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/village-justicecom
+  - community/Ripikai
 ---
 
 # village-justice.com
 
-#graphify/document #graphify/EXTRACTED #community/village-justicecom
+#graphify/document #graphify/EXTRACTED #community/Ripikai

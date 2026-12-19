@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Cisco
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Clubic]] - concept - feuilletons/f-0058.md
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
-- [[Gizmodo]] - document - feuilletons/f-0035.md
-- [[Mac4Ever]] - document - feuilletons/f-0035.md
-- [[MacGeneration]] - document - feuilletons/f-0035.md
-- [[Nacionale]] - document - feuilletons/f-0035.md
-- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
+- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Dossier Drones IA Seneca AX-1]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
 
 ## Top bridge nodes
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
-- [[Clubic]] - degree 2, connects to 1 community
-- [[Gizmodo]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community

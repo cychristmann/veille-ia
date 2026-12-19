@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille États-Unis 2026-11-27 : Applications industrielles et technologiques
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
-- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
-- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
-- [[France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
-- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
-- [[Sud global]] - concept - dossiers/2026-11-24-1.md
+- [[DPC Ireland]] - concept - dossiers/2026-12-08-3.md
+- [[Emi]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[TikTok]] - code - dossiers/2026-12-08-3.md
+- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Veille France 2026-11-20]] - document - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Zevra]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
+- 2 edges to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
-- [[France]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-20]] - degree 9, connects to 6 communities
+- [[DPC Ireland]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community

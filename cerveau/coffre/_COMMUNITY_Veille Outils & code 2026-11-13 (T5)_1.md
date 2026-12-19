@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Outils & code 2026-11-13 (T5)
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Aolian (Shanghai) Supply Chain Management]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Goertek]] - concept - dossiers/2026-12-11-1.md
-- [[Luxshare]] - concept - dossiers/2026-12-11-1.md
-- [[OAI International]] - concept - dossiers/2026-12-11-1.md
-- [[Stephen Anthony Bonovich]] - concept - dossiers/2026-12-11-1.md
-- [[io Products]] - concept - dossiers/2026-12-11-1.md
+- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[Aolian (Shanghai) Supply Chain Management]] - degree 6, connects to 1 community
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 1 community
+- [[llm-gemini]] - degree 2, connects to 1 community

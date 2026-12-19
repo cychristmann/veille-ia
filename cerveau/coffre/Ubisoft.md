@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Veille_France_2026-11-26
 ---
 
 # Ubisoft
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

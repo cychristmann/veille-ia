@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t5.md"
 type: "concept"
-community: "Nemotron 3 Nano"
+community: "Retail VR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nemotron_3_Nano
+  - community/Retail_VR
 ---
 
 # Retail VR
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-13  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nemotron_3_Nano
+#graphify/concept #graphify/EXTRACTED #community/Retail_VR

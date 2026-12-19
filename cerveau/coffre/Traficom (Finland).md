@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque"
+community: "Traficom (Finland)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
+  - community/Traficom_Finland
 ---
 
 # Traficom (Finland)
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
+#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t3.md"
 type: "concept"
-community: "Codex"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Codex
+  - community/Veille_France_2026-11-26
 ---
 
 # Métiers manuels
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-07  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Codex
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

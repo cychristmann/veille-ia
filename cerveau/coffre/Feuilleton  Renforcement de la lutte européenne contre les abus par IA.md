@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Meta
 ---
 
 # Feuilleton : Renforcement de la lutte européenne contre les abus par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA générative (abus)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Meta

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t5.md"
 type: "document"
-community: "Claude Duet"
+community: "Dossier: L’impact de l’automatisation par l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Duet
+  - community/Dossier_Limpact_de_lautomatisation_par_lIA
 ---
 
 # Veille Chine 2026-11-13 : Applications et services IA
@@ -17,4 +17,4 @@ tags:
 - [[Orphan AI Agents Management]] - `references` [EXTRACTED]
 - [[PPIO OpenDesign]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Duet
+#graphify/document #graphify/EXTRACTED #community/Dossier_Limpact_de_lautomatisation_par_lIA

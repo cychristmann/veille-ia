@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI算力需求驱动高端覆铜板扩产潮]] - concept - veilles/veille-ia-cn-2026-12-07-t4.md
-- [[Veille Chine 2026-12-07  Infrastructure et puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-12-07-t4.md
+- [[Pentera Apps]] - concept - veilles/veille-ia-sec-2026-12-11-t4.md
+- [[Veille Sécurité IA 2026-12-11 T4]] - document - veilles/veille-ia-sec-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

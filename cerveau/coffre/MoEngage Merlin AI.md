@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Model Context Protocol"
+community: "AI Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/AI_Infrastructure
 ---
 
 # MoEngage Merlin AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure

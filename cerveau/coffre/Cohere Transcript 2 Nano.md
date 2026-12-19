@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Cohere Transcript 2 Nano"
+community: "U.S. Department of Justice"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/US_Department_of_Justice
 ---
 
 # Cohere Transcript 2 Nano
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Earshot]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/concept #graphify/EXTRACTED #community/US_Department_of_Justice

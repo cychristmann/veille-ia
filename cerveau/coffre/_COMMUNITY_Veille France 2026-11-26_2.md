@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alibaba Domestic Computing Power Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Grab AI Code Security Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Linger Project (Open Source)]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[OpenAI Chip Redesign Breakthroughs]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[SpaceX AI Chip Debt Financing Conflict]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Veille Chine 2026-11-20]] - document - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Claude Plugins API]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[FXCubic MCP Server]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Nanolize]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Oracle Database]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Tabular Foundation Models]] - concept - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Veille Outils & code 2026-12-15 T6]] - document - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Xcode 27.3]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,11 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-26
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
+
+## Top bridge nodes
+- [[Xcode 27.3]] - degree 3, connects to 1 community
+- [[FXCubic MCP Server]] - degree 2, connects to 1 community

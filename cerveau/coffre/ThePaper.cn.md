@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Veille Chine 2026-12-08"
+community: "Kimi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-08
+  - community/Kimi
 ---
 
 # ThePaper.cn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08
+#graphify/concept #graphify/EXTRACTED #community/Kimi

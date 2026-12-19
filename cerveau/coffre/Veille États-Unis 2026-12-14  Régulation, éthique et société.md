@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t3.md"
 type: "document"
-community: "Tim Sweeney"
+community: "Sun Junhan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tim_Sweeney
+  - community/Sun_Junhan
 ---
 
 # Veille États-Unis 2026-12-14 : Régulation, éthique et société
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Global observatory for AI-enabled biological threats]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tim_Sweeney
+#graphify/document #graphify/EXTRACTED #community/Sun_Junhan

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t2.md"
 type: "document"
-community: "National Security Agency (NSA)"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/National_Security_Agency_NSA
+  - community/NSA
 ---
 
 # Veille France 2026-12-04 : Sécurité et cyber‑menaces
@@ -19,4 +19,4 @@ tags:
 - [[NSA]] - `references` [EXTRACTED]
 - [[RSA 2048 bits]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/National_Security_Agency_NSA
+#graphify/document #graphify/EXTRACTED #community/NSA

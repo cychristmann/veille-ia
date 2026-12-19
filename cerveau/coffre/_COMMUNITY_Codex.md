@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Codex
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Codex
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-
-## Top bridge nodes
-- [[Centres antipoison]] - degree 2, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-29-1.md"
 type: "concept"
-community: "UK ICO"
+community: "Geoffrey Irving"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Geoffrey_Irving
 ---
 
 # Geoffrey Irving
 
-#graphify/concept #graphify/EXTRACTED #community/UK_ICO
+#graphify/concept #graphify/EXTRACTED #community/Geoffrey_Irving

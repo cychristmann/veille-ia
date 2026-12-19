@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t5.md"
 type: "concept"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Comité_dexperts_français
 ---
 
 # Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque
@@ -14,4 +14,4 @@ tags:
 - [[Tracebit]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-14  Sécurité et cybermenaces liées à l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

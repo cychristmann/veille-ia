@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t3.md"
 type: "document"
-community: "Dell"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dell
+  - community/Veille_Chine_2026-11-29
 ---
 
 # Veille Chine 2026-12-10
@@ -19,4 +19,4 @@ tags:
 - [[McKinsey AI Report]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dell
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

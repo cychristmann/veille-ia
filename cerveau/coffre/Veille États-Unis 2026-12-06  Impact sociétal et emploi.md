@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t4.md"
 type: "document"
-community: "Feuilleton: Amazon lève 13 milliards de dollars"
+community: "Veille Chine 2026-11-18 : Applications sectorielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+  - community/Veille_Chine_2026-11-18__Applications_sectorielles
 ---
 
 # Veille États-Unis 2026-12-06 : Impact sociétal et emploi
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Robert Kiyosaki]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Applications_sectorielles

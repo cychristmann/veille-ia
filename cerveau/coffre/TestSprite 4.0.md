@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t1.md"
 type: "concept"
-community: "Datasette Agent"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # TestSprite 4.0
@@ -15,4 +15,4 @@ tags:
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "concept"
 community: "Apple"
 tags:
@@ -30,6 +30,7 @@ tags:
 - [[MiniMax]] - `references` [EXTRACTED]
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI and Apple Lawsuit]] - `references` [EXTRACTED]
 - [[OpenAI vs Apple Legal Dispute]] - `references` [EXTRACTED]

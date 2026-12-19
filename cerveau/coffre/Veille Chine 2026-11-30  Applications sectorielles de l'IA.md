@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-08"
+community: "Kimi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-08
+  - community/Kimi
 ---
 
 # Veille Chine 2026-11-30 : Applications sectorielles de l'IA
@@ -19,4 +19,4 @@ tags:
 - [[至顶网]] - `cites` [EXTRACTED]
 - [[西藏自治区科学技术厅]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08
+#graphify/document #graphify/EXTRACTED #community/Kimi

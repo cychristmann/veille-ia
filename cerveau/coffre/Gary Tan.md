@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "concept"
-community: "Gouvernement chinois"
+community: "Allspring Global Investments"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gouvernement_chinois
+  - community/Allspring_Global_Investments
 ---
 
 # Gary Tan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allspring Global Investments]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois
+#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments

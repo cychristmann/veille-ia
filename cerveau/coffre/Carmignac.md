@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t1.md"
 type: "concept"
-community: "NVIDIA"
+community: "AWS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/AWS
 ---
 
 # Carmignac
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-24  Marché et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/AWS

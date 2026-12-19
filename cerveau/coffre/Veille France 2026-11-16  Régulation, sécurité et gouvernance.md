@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t1.md"
 type: "document"
-community: "E310 Starcore Pro AI"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/E310_Starcore_Pro_AI
+  - community/Meta
 ---
 
 # Veille France 2026-11-16 : Régulation, sécurité et gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[Arnaques à l’IA]] - `references` [EXTRACTED]
 - [[Cybersécurité et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/E310_Starcore_Pro_AI
+#graphify/document #graphify/EXTRACTED #community/Meta

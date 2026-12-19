@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Snowflake lance Cortex IA générative]] - document - feuilletons/f-0013.md
+- [[Cyber Resilience Act]] - concept - dossiers/2026-12-04-3.md
 
 ## Live Query (requires Dataview plugin)
 

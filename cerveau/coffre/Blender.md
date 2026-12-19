@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Agent Investigations"
+community: "复旦发展研究院"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Investigations
+  - community/复旦发展研究院
 ---
 
 # Blender
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Blaze AutoPose 2.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations
+#graphify/concept #graphify/EXTRACTED #community/复旦发展研究院

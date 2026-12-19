@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Hôpital Émile-Muller"
+community: "RailCall"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hôpital_Émile-Muller
+  - community/RailCall
 ---
 
 # Gusto
 
-#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller
+#graphify/concept #graphify/EXTRACTED #community/RailCall

@@ -25,5 +25,6 @@ tags:
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-08  Agents IA & Applications]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24 (T4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Muse

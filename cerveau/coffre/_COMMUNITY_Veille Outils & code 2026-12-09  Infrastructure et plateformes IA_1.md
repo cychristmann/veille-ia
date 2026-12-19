@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-09  Infrastructure et plateformes IA]] - document - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Ternary Bonsai 2.5]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

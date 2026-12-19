@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t5.md"
 type: "concept"
-community: "Projet de loi KYC"
+community: "Veille États-Unis 2026-11-14 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_KYC
+  - community/Veille_États-Unis_2026-11-14__Autres_articles
 ---
 
 # Zhao Liying
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-12  Contenus et médias IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_KYC
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles

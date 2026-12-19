@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Nemotron 3.5 Super VL]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
-- [[NextLM]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[Deletion Tuning]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
+- [[New York University]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 

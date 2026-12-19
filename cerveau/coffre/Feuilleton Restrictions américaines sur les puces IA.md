@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "Veille États-Unis 2026-11-17 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Veille_États-Unis_2026-11-17__Autres_articles
 ---
 
 # Feuilleton: Restrictions américaines sur les puces IA
@@ -18,4 +18,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles

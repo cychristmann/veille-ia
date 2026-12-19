@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "concept"
-community: "Dossier: Escalade des cyberattaques assistées par IA"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
+  - community/Robin_Li
 ---
 
 # numerama.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

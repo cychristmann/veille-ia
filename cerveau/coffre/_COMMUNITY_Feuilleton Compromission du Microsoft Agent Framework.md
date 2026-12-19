@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Feuilleton: Compromission du Microsoft Agent Framework
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
+- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 2 edges to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_AI Market Volatility]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
 
 ## Top bridge nodes
-- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
-- [[Dan Ives]] - degree 2, connects to 1 community
-- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
-- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-30]] - degree 12, connects to 4 communities
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
+- [[IA agentique]] - degree 2, connects to 1 community
+- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

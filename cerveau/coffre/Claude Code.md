@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
-type: "code"
+source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
+type: "concept"
 community: "Datasette Agent"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Datasette_Agent
 ---
@@ -38,6 +38,7 @@ tags:
 - [[Flint]] - `conceptually_related_to` [EXTRACTED]
 - [[Flint]] - `references` [EXTRACTED]
 - [[GitHits]] - `references` [EXTRACTED]
+- [[Glean]] - `references` [EXTRACTED]
 - [[Haiku 5.5]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
@@ -110,6 +111,7 @@ tags:
 - [[Veille Outils & code 2026-12-13  Agents et assistants de codage]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 - [[WeftCut]] - `references` [EXTRACTED]
@@ -118,4 +120,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent

@@ -1,24 +1,23 @@
 ---
-source_file: "dossiers/2026-12-16-2.md"
-type: "code"
-community: "Skydive"
+source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
+type: "concept"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Skydive
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Skydive
 
 ## Connections
-- [[Feuilleton  Lancement de Skydive par OpenAI]] - `references` [EXTRACTED]
+- [[Feuilleton OpenAI Skydive sur Windows]] - `references` [EXTRACTED]
 - [[Frontier Interfaces]] - `references` [EXTRACTED]
 - [[GPT-6.1 Terra]] - `references` [EXTRACTED]
 - [[OSWorld 2.1]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
-- [[Sam Altman]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skydive
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

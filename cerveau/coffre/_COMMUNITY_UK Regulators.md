@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[UK Regulators]] - concept - veilles/veille-ia-us-2026-12-08-t1.md
+- [[Trust3 AI]] - code - veilles/veille-ia-us-2026-11-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

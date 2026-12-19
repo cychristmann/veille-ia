@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
-- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Rhea1 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[SiPearl]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

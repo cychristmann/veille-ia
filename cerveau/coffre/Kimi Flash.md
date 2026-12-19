@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t4.md"
 type: "concept"
-community: "Kimi"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kimi
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Kimi Flash
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Moonshot AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Kimi
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

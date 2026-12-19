@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Impact sociétal et perception"
+community: "Propriété intellectuelle et IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Impact_sociétal_et_perception
+  - community/Propriété_intellectuelle_et_IA
 ---
 
 # Propriété intellectuelle et IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Impact_sociétal_et_perception
+#graphify/concept #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA

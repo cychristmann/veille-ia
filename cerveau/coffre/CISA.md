@@ -14,7 +14,7 @@ tags:
 - [[CNSA 2.0]] - `references` [EXTRACTED]
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
-- [[National Security Agency (NSA)]] - `references` [EXTRACTED]
+- [[NSA]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
 - [[Wired]] - `references` [EXTRACTED]

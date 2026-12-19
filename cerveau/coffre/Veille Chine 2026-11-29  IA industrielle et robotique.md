@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA"
+community: "Veille Chine 2026-11-25 : Culture, Loisirs et Sport"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Régulation_éthique_et_impact_sociétal_de_lIA
+  - community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
 ---
 
 # Veille Chine 2026-11-29 : IA industrielle et robotique
@@ -15,4 +15,4 @@ tags:
 - [[芯海科技 K7 系列车规 ASIL-D MCU]] - `references` [EXTRACTED]
 - [[银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Régulation_éthique_et_impact_sociétal_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport

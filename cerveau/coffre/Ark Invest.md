@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t1.md"
 type: "concept"
-community: "Veille France 2026-11-25 : Médias, divertissement et communication"
+community: "SeedRealtime 1.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25__Médias_divertissement_et_communication
+  - community/SeedRealtime_10
 ---
 
 # Ark Invest
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Médias_divertissement_et_communication
+#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10

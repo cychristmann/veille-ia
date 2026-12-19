@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t2.md"
 type: "concept"
-community: "Microsoft Outlook Outage"
+community: "Veille États-Unis 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft_Outlook_Outage
+  - community/Veille_États-Unis_2026-12-15
 ---
 
 # South Korean Ministry of Education
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft_Outlook_Outage
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-15

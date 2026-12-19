@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t4.md"
 type: "document"
-community: "AI Governance"
+community: "US Legislation on AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/US_Legislation_on_AI
 ---
 
 # Veille Chine 2026-12-14 : Politique, régulation et enjeux éthiques
@@ -15,4 +15,4 @@ tags:
 - [[China AI Innovation Development Index]] - `references` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI

@@ -1,23 +1,19 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
-- [[Datasette Enrichments]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[GLM-5.4]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
-- [[Google Cloud]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[HoloAgent-1]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Pydantic Logfire]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Simon Willison]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
-- [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
-- [[Veille Outils & code 2026-12-17]] - document - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[termix_ai]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +21,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_France_2026-11-26
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-
-## Top bridge nodes
-- [[Datasette Agent]] - degree 4, connects to 2 communities
-- [[Google Cloud]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t2.md"
 type: "concept"
-community: "YouTube"
+community: "Veille France 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Veille_France_2026-12-06
 ---
 
 # Nemotron 3.5 Decision
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-15  Modèles et performances]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06

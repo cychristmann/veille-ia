@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ringleader]] - code - veilles/veille-ia-dev-2026-12-09-t4.md
+- [[GPT-6 Luna]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

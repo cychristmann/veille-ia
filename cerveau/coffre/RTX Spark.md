@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
 type: "concept"
-community: "Dossier: Google TV 100% IA"
+community: "Skydive"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Skydive
 ---
 
 # RTX Spark
@@ -15,4 +15,4 @@ tags:
 - [[Grace CPU]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/concept #graphify/EXTRACTED #community/Skydive

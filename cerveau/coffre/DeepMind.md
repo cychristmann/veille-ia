@@ -19,6 +19,7 @@ tags:
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[Gemini Decisions]] - `references` [EXTRACTED]
+- [[Gemini Helium]] - `references` [EXTRACTED]
 - [[Gemini Robotics 2.5]] - `references` [EXTRACTED]
 - [[Google]] - `references` [INFERRED]
 - [[Google]] - `references` [INFERRED]

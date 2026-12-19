@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-18-t2.md"
 type: "document"
-community: "Veille France 2026-11-29"
+community: "Ascend"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-29
+  - community/Ascend
 ---
 
 # Veille Chine 2026-12-18
@@ -21,4 +21,4 @@ tags:
 - [[Xi-Trump private dinner at G20; Chinese student’s AI solve claim SCMP’s 7 highlights]] - `cites` [EXTRACTED]
 - [[中国经济面面观丨解读中央经济工作会议：AI赋能构建就业友好型发展]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-29
+#graphify/document #graphify/EXTRACTED #community/Ascend

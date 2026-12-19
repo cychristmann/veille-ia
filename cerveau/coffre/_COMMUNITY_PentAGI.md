@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # PentAGI
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Hermes Agent]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

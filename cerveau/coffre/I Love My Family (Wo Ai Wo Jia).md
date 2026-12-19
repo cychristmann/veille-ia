@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t5.md"
 type: "concept"
-community: "Hetzner"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hetzner
+  - community/Tuhao_Yingyuan
 ---
 
 # I Love My Family (Wo Ai Wo Jia)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tuhao Yingyuan]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hetzner
+#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-13-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-15 : Politiques publiques et gouvernance de l’IA"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Politiques_publiques_et_gouvernance_de_lIA
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # GitHub Bug Bounty Program
@@ -14,4 +14,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-12]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Politiques_publiques_et_gouvernance_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

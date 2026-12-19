@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Ethereum AI Cyberattack Resilience]] - concept - veilles/veille-ia-us-2026-12-13-t1.md
-- [[Lockheed Martin AI Drone Swarm]] - concept - veilles/veille-ia-us-2026-12-13-t1.md
-- [[Tracebit Game Decoys]] - concept - veilles/veille-ia-us-2026-12-13-t1.md
-- [[Veille États-Unis 2026-12-13 (T1)]] - document - veilles/veille-ia-us-2026-12-13-t1.md
+- [[AI Business Adoption]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
+- [[Overland AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
+- [[Positron AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
+- [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - document - veilles/veille-ia-us-2026-12-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 

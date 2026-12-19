@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Veille États-Unis 2026-12-12 : Autres articles
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Didn’t Take Our Jobs. It Turned Them Into Checking]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Commentary Joe Brewer The wisdom AI can’t replace]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Dario Amodei Pledges Human Control of AI at Anthropic’s $83 IPO]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[From Film Sets to Animated Dramas How AI Is Reshaping Film Production]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Raleigh woman says company's AI agent confused her over rent. Now she's evicted.]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Veille États-Unis 2026-11-20  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-11-20-t5.md
-- [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
-- [[You tell AI everything. But who else is listening]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[MaxText]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[OCRia-nano-1]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +22,13 @@ members: 8
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-12__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+
+## Top bridge nodes
+- [[LingSante-3.1-flash]] - degree 2, connects to 1 community
+- [[MaxText]] - degree 2, connects to 1 community
+- [[OCRia-nano-1]] - degree 2, connects to 1 community
+- [[llm.asm]] - degree 2, connects to 1 community

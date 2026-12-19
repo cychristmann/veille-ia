@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Beijing University of Posts and Telecommunications"
+community: "AI Insurance Bill"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_University_of_Posts_and_Telecommunications
+  - community/AI_Insurance_Bill
 ---
 
 # AI Insurance Bill
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislators]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications
+#graphify/concept #graphify/EXTRACTED #community/AI_Insurance_Bill

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
+source_file: "veilles/veille-ia-fr-2026-12-18-t3.md"
 type: "concept"
-community: "Lenovo"
+community: "Ant"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Ant
 ---
 
 # Micron
@@ -17,4 +17,4 @@ tags:
 - [[David Tepper]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/Ant

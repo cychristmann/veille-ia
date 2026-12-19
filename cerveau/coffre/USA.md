@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[China]] - `conceptually_related_to` [EXTRACTED]
+- [[Chine]] - `conceptually_related_to` [INFERRED]
 - [[Donald Trump]] - `references` [INFERRED]
 - [[Megaspeed]] - `references` [INFERRED]
 

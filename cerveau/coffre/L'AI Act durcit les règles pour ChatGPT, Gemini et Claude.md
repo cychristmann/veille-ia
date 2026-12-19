@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "Veille Chine 2026-11-18 : Financement et marché"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Financement_et_marché
+  - community/AI_Act
 ---
 
 # L'AI Act durcit les règles pour ChatGPT, Gemini et Claude
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché
+#graphify/document #graphify/EXTRACTED #community/AI_Act

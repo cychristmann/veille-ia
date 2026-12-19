@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "document"
-community: "Dossier: Drones IA Seneca AX-1"
+community: "Veille Chine 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Drones_IA_Seneca_AX-1
+  - community/Veille_Chine_2026-12-06
 ---
 
 # Feuilleton : Turbulences financières d'OpenAI
@@ -22,4 +22,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[TechCrunch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-06

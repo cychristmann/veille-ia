@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
-- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "Veille Chine 2026-11-18 : Financement et marché"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-18__Financement_et_marché
+  - community/AI_Act
 ---
 
 # Digital Omnibus on AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Veille_Chine_2026-11-18__Financement_et_marché
+#graphify/document #graphify/INFERRED #community/AI_Act

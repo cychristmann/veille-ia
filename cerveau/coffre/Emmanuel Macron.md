@@ -1,17 +1,18 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Baidu"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # Emmanuel Macron
 
 ## Connections
 - [[AI Act]] - `references` [INFERRED]
+- [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[Europe]] - `references` [EXTRACTED]
 - [[French Army]] - `references` [EXTRACTED]
@@ -28,4 +29,4 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[École de guerre]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Baidu
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

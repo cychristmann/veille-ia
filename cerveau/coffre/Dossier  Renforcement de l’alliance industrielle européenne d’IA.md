@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "document"
-community: "Veille France 2026-11-15"
+community: "Claude"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15
+  - community/Claude
 ---
 
 # Dossier : Renforcement de l’alliance industrielle européenne d’IA
@@ -22,4 +22,4 @@ tags:
 - [[Shadow]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-15
+#graphify/document #graphify/EXTRACTED #community/Claude

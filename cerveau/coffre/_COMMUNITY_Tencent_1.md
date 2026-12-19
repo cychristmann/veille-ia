@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Tencent
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ChatGPT Ads]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Elasticsearch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Google AI Mode]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Java4Shell]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Linux]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
-- [[STEWARD]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Veille Outils & code 2026-11-24 (t6)]] - document - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - document - veilles/veille-ia-dev-2026-11-25-t3.md
+- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Science et vie]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Datasette Agent]]
-- 2 edges to [[_COMMUNITY_Cisco_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 2 edges to [[_COMMUNITY_Doubao_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
 
 ## Top bridge nodes
-- [[Shirudo]] - degree 10, connects to 4 communities
-- [[ChatGPT Ads]] - degree 2, connects to 1 community
+- [[BFM]] - degree 5, connects to 1 community
+- [[Ouest-France]] - degree 2, connects to 1 community
+- [[Science et vie]] - degree 2, connects to 1 community

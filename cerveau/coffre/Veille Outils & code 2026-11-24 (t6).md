@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "document"
-community: "Tencent"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Shirudo
 ---
 
 # Veille Outils & code 2026-11-24 (t6)
@@ -16,4 +16,4 @@ tags:
 - [[STEWARD]] - `references` [EXTRACTED]
 - [[Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent
+#graphify/document #graphify/EXTRACTED #community/Shirudo

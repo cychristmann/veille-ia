@@ -1,21 +1,17 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Veille Chine 2026-11-30 : Grandes modèles et recherche IA
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
-- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Jotunn8]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[La Redoute]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Veille France 2026-12-17]] - document - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Vsora]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +21,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11  Développement logiciel assisté]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 4 communities
-- [[Sakana AI]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-17]] - degree 5, connects to 3 communities
+- [[Jotunn8]] - degree 4, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0070.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Meta
 ---
 
 # Feuilleton: Enquête de l’UE sur les fuites d’agents IA
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Meta

@@ -1,36 +1,35 @@
 ---
 type: community
-members: 23
+members: 22
 ---
 
 # Veille France 2026-12-05
 
-**Members:** 23 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[ARTEX]] - concept - veilles/veille-ia-sec-2026-12-14-t2.md
-- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
-- [[Crystal Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[DeepSeek Flash]] - concept - dossiers/2026-12-13-2.md
-- [[European Commission]] - concept - dossiers/2026-11-21-1.md
-- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
-- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[NemesIIS]] - concept - dossiers/2026-12-18-3.md
-- [[Nmap]] - concept - dossiers/2026-11-16-1.md
-- [[ODNI]] - concept - dossiers/2026-11-27-1.md
-- [[Onyx Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
-- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[Storm-0940]] - concept - dossiers/2026-11-21-1.md
-- [[Storm-3358]] - concept - dossiers/2026-11-16-1.md
-- [[Sysper]] - concept - dossiers/2026-11-21-1.md
-- [[Teleport]] - concept - veilles/veille-ia-sec-2026-12-13-t2.md
-- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
-- [[Veille Sécurité IA 2026-12-13 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-13-t3.md
-- [[Veille Sécurité IA 2026-12-13 (Risques)]] - document - veilles/veille-ia-sec-2026-12-13-t2.md
-- [[Veille Sécurité IA 2026-12-14  Attaques AI‑driven sur infrastructures gouvernementales]] - document - veilles/veille-ia-sec-2026-12-14-t2.md
-- [[curl]] - concept - dossiers/2026-11-16-1.md
+- [[AEX360]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
+- [[Apple at Work Event]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[Feuilleton 0049]] - document - feuilletons/f-0049.md
+- [[Physical AI]] - concept - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Turing Architecture]] - concept - feuilletons/f-0049.md
+- [[VLA]] - concept - feuilletons/f-0049.md
+- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Veille Chine 2026-11-27  IA industrielle et automobile]] - document - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Xpeng]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[三顿半 (Saturnbird Coffee)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[何小鹏]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[哈啰 (Hello Bike)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[汪氏皮影 (Wang's Shadow Puppetry)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[泽景股份]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[移远通信 (Quectel)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[腾讯云 (Tencent Cloud)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,25 +39,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_FBI]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Snowflake]]
-- 1 edge to [[_COMMUNITY_DOJ]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-13_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes
-- [[ARTEX]] - degree 32, connects to 10 communities
-- [[NemesIIS]] - degree 7, connects to 2 communities
-- [[Veille Sécurité IA 2026-12-13 (Risques)]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community
-- [[DeepSeek Flash]] - degree 2, connects to 1 community
+- [[Xpeng]] - degree 7, connects to 1 community
+- [[Apple at Work Event]] - degree 5, connects to 1 community

@@ -1,22 +1,15 @@
 ---
 type: community
-members: 9
+members: 2
 ---
 
 # JPMorgan
 
-**Members:** 9 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
+- [[datasette-cluster-map]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[datasette-leaflet]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +17,3 @@ members: 9
 TABLE source_file, type FROM #community/JPMorgan
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
+community: "Corée du Sud : démission du ministre de l'Education après un scandale de triche à l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+  - community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+#graphify/concept #graphify/EXTRACTED #community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA

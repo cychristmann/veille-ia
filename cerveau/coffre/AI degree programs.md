@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Régulation_éthique_et_impact_sociétal_de_lIA
+  - community/Elon_Musk
 ---
 
 # AI degree programs
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Clemson University]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Régulation_éthique_et_impact_sociétal_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

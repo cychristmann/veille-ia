@@ -1,6 +1,575 @@
 {
-  "maj": "2026-12-18",
+  "maj": "2026-12-19",
   "feuilletons": [
+    {
+      "id": "f-0098",
+      "titre": "La FAA explore l’usage de l’IA pour le contrôle du trafic aérien",
+      "resume": "Des responsables de la Federal Aviation Administration (FAA) recommandent en privé que l’IA prenne en charge certaines fonctions de contrôle aérien, ouvrant la voie à une automatisation partielle du trafic.",
+      "statut": "actif",
+      "debut": "2026-12-19",
+      "derniere_activite": "2026-12-19",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-19",
+          "texte": "Recommandations internes de la FAA pour l’intégration de l’IA au contrôle aérien.",
+          "articles": [
+            {
+              "titre": "\"En quelques secondes, l'IA est capable de proposer une trajectoire alternative\": pour le général Philippe Suhr, le vol d'un Mirage 2000D, avec IA embarquée, est une étape essentielle vers des pilotes augmentés, pas remplacés",
+              "source": "BFM",
+              "lien": "https://www.bfmtv.com/tech/innovation/en-quelques-secondes-l-ia-est-capable-de-proposer-une-trajectoire-alternative-pour-le-general-philippe-suhr-le-vol-d-un-mirage-2000d-avec-ia-embarquee-est-une-etape-essentielle-vers-des-pilotes-augmentes-pas-remplaces_AV-202612180744.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des responsables de la FAA préconisent en privé que l'IA prenne certaines tâches de contrôle aérien, selon le NYT",
+              "source": "Reuters",
+              "lien": "https://www.cnbctv18.com/business/aviation/faa-officials-privately-push-for-ai-to-take-some-air-traffic-control-duties-report-20057412.htm",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Des responsables de la FAA poussent en privé pour que l'IA prenne certaines fonctions de contrôle du trafic aérien",
+              "source": "The New York Times",
+              "lien": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Des responsables américains encouragent discrètement l’IA à prendre en charge une partie du contrôle du trafic aérien",
+              "source": "36Kr",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16SHRNT2dtUFJQQlBvRHB6SXRJSkl6WGVxVkVqYThwV2FHdTV5OVpFbW5wajc2b2FCOHdYbDNHSy14TG1ablNpdDdValU4Z2c1TktnaUlDaHpidFBXanpYZw?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0097",
+      "titre": "Google lance Gemini Helium, le successeur de Gemini Hydrogen",
+      "resume": "Google a présenté Gemini Helium, un modèle IA multi‑agents plus rapide et moins cher que son prédécesseur Hydrogen, avec un déploiement mondial imminent.",
+      "statut": "actif",
+      "debut": "2026-12-19",
+      "derniere_activite": "2026-12-19",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-19",
+          "texte": "Lancement officiel de Gemini Helium, remplacement de Gemini Hydrogen.",
+          "articles": [
+            {
+              "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google remplace déjà Gemini 4 Hydrogen après seulement 36 jours : voici Gemini Helium, plus rapide et moins cher",
+              "source": "Frandroid",
+              "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3371979_google-remplace-deja-gemini-4-hydrogen-apres-seulement-36-jours-voici-gemini-helium-plus-rapide-et-moins-cher",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google anuncia Gemini Helium y el inicio de su despliegue global",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/google-anuncia-gemini-helium-y-el-inicio-de-su-despliegue-global",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "Gemini Helium : Google lance son IA qui remplace déjà Hydrogen",
+              "source": "KultureGeek",
+              "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlZmU1pSeU96QTg1NFJkeWU3RldkVi1VRlVVRnVJRi1qSkRDZWdwWnlRbGQxYzhCS0J1X1gzVS1DeUIwa0E0OW10OXBJU0JzWWRsYmpsT0t3a3lfUWRwWmRpNG5jOTNhbFNRa091TXRLNGxkQW1fUnpXUktMZVoxU1VZbkY3Yk5DSnc?oc=5",
+              "region": "fr",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0089",
+      "titre": "Mistral AI dévoile deux nouveaux modèles IA en partenariat avec Nvidia",
+      "resume": "Mistral AI, déjà soutenue par un prêt de 229 M€, lance les modèles Mistral 5 Flash et Mistral 5 Nano, consolidant sa position dans la course européenne à l’IA.",
+      "statut": "actif",
+      "debut": "2026-12-15",
+      "derniere_activite": "2026-12-19",
+      "regions": [
+        "dev",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-15",
+          "texte": "Mistral AI a décroché un prêt de 229 millions d'euros avec garantie d'État.",
+          "articles": [
+            {
+              "titre": "Mistral AI emprunte 229 millions d’euros pour son calcul",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/mistral-ai-emprunte-229-millions-d-euros-pour-son-calcul",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "La start-up d’intelligence artificielle (IA) Mistral obtient une garantie de l’État français pour un prêt de 229 millions d’euros destiné à ses infrastructures",
+              "source": "Zonebourse Suisse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/la-start-up-da-intelligence-artificielle-ia-mistral-obtient-une-garantie-de-la-etat-francais-pou-ce7850dfda89f721",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "texte": "Lancement de deux nouveaux modèles d'IA par Mistral en partenariat avec Nvidia.",
+          "articles": [
+            {
+              "titre": "Mistral dévoile deux nouveaux modèles d'IA en partenariat avec Nvidia",
+              "source": "Les Echos",
+              "lien": "https://www.lesechos.fr/tech-medias/hightech/mistral-devoile-deux-nouveaux-modeles-dia-en-partenariat-avec-nvidia-2268573",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Mistral et Nvidia publient des modèles IA rivalisant avec les plus gros sur un seul GPU H100",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/mistral-nvidia-release-ai-models-matching-larger-ones-on-single-h100-gpu/",
+              "region": "dev",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "texte": "Annonce des modèles Mistral 5 Flash et Nano.",
+          "articles": [
+            {
+              "titre": "Mistral boucle l’année en dégainant deux nouveaux modèles d’IA développés avec Nvidia",
+              "source": "Maddyness",
+              "lien": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0088",
+      "titre": "OpenAI étend Skydive à Windows dans ChatGPT",
+      "resume": "OpenAI déploie la fonctionnalité Skydive, initialement présentée comme une révolution d’interface, sur la plateforme Windows via ChatGPT, élargissant son audience.",
+      "statut": "actif",
+      "debut": "2026-12-15",
+      "derniere_activite": "2026-12-19",
+      "regions": [
+        "cn",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-15",
+          "texte": "OpenAI a officiellement lancé son nouveau produit Skydive.",
+          "articles": [
+            {
+              "titre": "OpenAI lance soudainement Skydive ! Altman le compare au premier iPhone, avec l'ambition de révolutionner notre façon d'utiliser l'ordinateur",
+              "source": "InfoQ.cn",
+              "lien": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+              "region": "cn",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "texte": "OpenAI lance subitement Skydive afin de redéfinir la manière dont les utilisateurs interagissent avec les ordinateurs.",
+          "articles": [
+            {
+              "titre": "OpenAI lance subitement Skydive ! Altman vise le premier iPhone, cette fois‑ci pour transformer notre façon d’utiliser les ordinateurs",
+              "source": "InfoQ.cn",
+              "lien": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "texte": "Extension de Skydive à Windows.",
+          "articles": [
+            {
+              "titre": "OpenAI étend Skydive à Windows dans ChatGPT",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/openai-etend-skydive-a-windows-dans-chatgpt",
+              "region": "fr",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0080",
+      "titre": "Les États‑Unis cherchent à désactiver à distance les puces IA détournées vers la Chine",
+      "resume": "Le gouvernement américain envisage des moyens techniques pour neutraliser à distance les puces d’IA exportées illégalement vers la Chine, renforçant les contrôles de sécurité des technologies IA.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-19",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "articles": [
+            {
+              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+              "source": "01net",
+              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
+          "articles": [
+            {
+              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
+              "source": "Tom's Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
+          "articles": [
+            {
+              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
+              "source": "BFM",
+              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "texte": "Initiative américaine de désactivation à distance des puces IA.",
+          "articles": [
+            {
+              "titre": "Les États-Unis veulent désactiver à distance les puces d'intelligence artificielle détournées vers la Chine",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/nvidia-puces-ia-exportation-chine-desactivation-kill-switch-2086413",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0067",
+      "titre": "OpenAI et Anthropic découvrent des failles cryptographiques critiques",
+      "resume": "Les deux géants de l’IA annoncent la découverte de vulnérabilités majeures dans les algorithmes cryptographiques classiques, accélérant leurs programmes de renforcement de la sécurité IA.",
+      "statut": "actif",
+      "debut": "2026-12-03",
+      "derniere_activite": "2026-12-19",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-03",
+          "texte": "Déclaration de la NSA et mobilisation internationale pour le passage au chiffrement résistant aux quanta.",
+          "articles": [
+            {
+              "titre": "La NSA exhorte à prendre des mesures immédiates pour une cryptographie résistante aux quanta après les découvertes de l'IA.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/nsa-urges-quantum-resistant-encryption-transition-ai-findings-120226",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "NSA, IA et cryptographie : pourquoi l’agence américaine exige une transition post-quantique immédiate",
+              "source": "Planète Grandes Écoles",
+              "lien": "https://www.planetegrandesecoles.com/nsa-ia-cryptographie-post-quantique",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "La NSA exige une mise à jour cryptographique immédiate, invoquant les avancées en IA et en quantique",
+              "source": "The Wall Street Journal (Tech)",
+              "lien": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Quelques jours après la percée cryptographique d'Anthropic, la NSA presse les systèmes de sécurité nationale à accélérer les mises à jour quantiques",
+              "source": "Fortune",
+              "lien": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "La NSA réclame des déploiements plus rapides de la cryptographie post‑quantique face aux avancées de l'IA",
+              "source": "SiliconANGLE",
+              "lien": "https://siliconangle.com/2026/12/02/nsa-urges-faster-post-quantum-cryptography-rollouts-amid-ai-advances/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Les géants de la tech et l'IA soutiennent l'initiative américaine de passage à un chiffrement résistant aux ordinateurs quantiques",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/ai-tech-giants-back-us-push-for-quantum-resistant-encryption-transition/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Alerte d'urgence rare de la NSA : les nouvelles découvertes en IA menacent les systèmes de chiffrement, mise à jour immédiate requise ! - Référence de marché",
+              "source": "金十数据",
+              "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnMEdIUnlCUlpnT0ZibktCY2NYYUtZd2xpOVhGbk5jcVdGX1Y3ZkNOcXA1REk3VEh5blpBb0Z6WHNOaEtMcW90bXZkSXUzUHc?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "texte": "La NSA signale que l'IA pourrait percer le chiffrement avant les ordinateurs quantiques et appelle à une adoption accélérée de la cryptographie post‑quantique.",
+          "articles": [
+            {
+              "titre": "Alerte NSA : et si l’IA cassait notre cryptographie avant l’ordinateur quantique ?",
+              "source": "InformatiqueNews",
+              "lien": "https://www.informatiquenews.fr/anthropic-cryptographie-nsa-migration-post-quantique-252113",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "L’IA a-t-elle brisé le chiffrement bancaire ? OpenAI, Google et Microsoft tirent la sonnette d'alarme",
+              "source": "GinjFo",
+              "lien": "https://www.ginjfo.com/actualites/ia-intelligence-artificielle/lia-a-t-elle-brise-le-chiffrement-bancaire-openai-google-et-microsoft-tirent-la-sonnette-dalarme-20261204",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "NSA : les résultats indiquent que l’IA pourrait percer le chiffrement avancé plus tôt que prévu",
+              "source": "NBC News",
+              "lien": "https://www.nbcnews.com/video/nsa-findings-indicate-ai-may-be-able-to-break-into-advanced-encryption-sooner-than-expected-274625605531",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Les découvertes d’OpenAI et Anthropic déclenchent l’alarme cryptographique de la NSA, selon un rapport",
+              "source": "The Information",
+              "lien": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "La NSA demande aux laboratoires d’IA d’arrêter d’essayer de casser la cryptographie",
+              "source": "Gizmodo",
+              "lien": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Bulletin IA – Le robot humanoïde de XPeng coûtera plus de 300 000 € ; Amazon, Anthropic, Apple et sept autres géants technologiques signent une déclaration commune pour la transition vers la cryptographie post‑quantique",
+              "source": "Jiemian.com",
+              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RcHpTcW5KSlc2TGp2S1otT1hMQnJud1NnX3Y5c3l0Zi1RXzlteDRnREthdGtHRnAzUFZvenRldjlzcWJMellJV2hSZ3hvTnNScDZCLS0tQlk?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "La NSA américaine appelle à une mise à niveau immédiate des technologies de chiffrement, invoquant les avancées en IA et en quantique",
+              "source": "华尔街日报中文网",
+              "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSTNjZFcyUW1aZVh1MXBtb3pNeDlPMFN2TEYzeWtDdWlJbUhna1hXVFpTY3NUSGRLc3U2QW0tN0N0VmM1VmF3SkNDeFhWQmVIUDZKN0g3Q1ByckVKMmxFMnpaWTd0WjBqZmVJYlZXZTNsOUcxQ3dWTTZzQXZFSktrdGtjZ1FaanFqYmU3MkdTdFduWll2X3dRN1Z1SjE4TE5NdV9MSlNJWXFzWktFMXc?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "La NSA alerte et la course au chiffrement post‑quantique s’accélère en Europe.",
+          "articles": [
+            {
+              "titre": "Cybersécurité : après des découvertes de laboratoires d'IA, la course au chiffrement post-quantique s'accélère",
+              "source": "Breizh-info.com",
+              "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV3N6RWxHOUNUbFZmaHFCUndWNUtRWU1BRTllOXVIZm1KUEl0dzQzWnczYkN4MGxSMU1aSDVLTWNSa0hOcHJfLWdxU0VDTlg2a3BLV0NtUEdMWDI0QzJGX3FrcDlKalYwb2tnWDh2WGRudUFOMUlxc1pObHVIdjNsVmdXT01QcTVjU3FDT2EtaThEbTNoUUVEZU9YWW5RaWVpcl9tZGhRSVRUdVM3Q19EOVJ3ZEVOR3NrYTlhZjc4RmJZMnc3RnF0dGxOUmRwSUJYYzZfdmRxdTFVaU96ZDNMSjl0WjBfWk0?oc=5",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "texte": "OpenAI et Anthropic confirment que des chiffrements protégeant internet ont des faiblesses, provoquant des avertissements des autorités.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic taisent les failles de chiffrement trouvées par leurs IA inédites",
+              "source": "Martin Cid Magazine",
+              "lien": "https://fr.martincid.com/technologie/openai-et-anthropic-taisent-les-failles-de-chiffrement-trouvees-par-leurs-ia-inedites/",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI et Anthropic disent avoir identifié des «faiblesses» dans la cryptographie, sans «menace immédiate»",
+              "source": "Le Temps",
+              "lien": "https://www.letemps.ch/cyber/intelligence-artificielle/openai-et-anthropic-disent-avoir-identifie-des-faiblesses-dans-la-cryptographie-sans-menace-immediate",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Messageries, sites internet, banques : l’IA menace-t-elle le chiffrement qui protège nos données",
+              "source": "RTBF",
+              "lien": "https://www.rtbf.be/article/messageries-sites-internet-banques-l-ia-menace-t-elle-le-chiffrement-qui-protege-nos-donnees-11825214",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic et OpenAI confirment : des chiffrements qui protègent internet ont des faiblesses, mais pas au point de nous faire paniquer tout de suite",
+              "source": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/2026/12/05/anthropic-openai-confirment-chiffrements-internet-affaiblis/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des hackers IA déclenchent une nouvelle alerte du FBI sur des failles de chiffrement",
+              "source": "NewsNation",
+              "lien": "https://www.msn.com/en-us/news/other/ai-hackers-trigger-new-fbi-alarm-over-encryption-flaws/ar-AA2iXkC2",
+              "region": "us",
+              "note": 6
+            },
+            {
+              "titre": "OpenAI et Anthropic annoncent que leurs recherches ont conduit les États‑Unis à publier un avertissement sur la cryptographie",
+              "source": "BBC",
+              "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43akFGZzB1OTBwdzVBbWVHVFkzSzZhSTludFcwZ0Rsd0MtaEJuN1lGNHNQOFQ1VDROTVZSMFhtVUVkWHd6ZzZIWGZHSkFvclZkbElyRGxWcWlERGYyMHdpeGMtQ054SE9wc19oS9IBbEFVX3lxTE43akFGZzB1OTBwdzVBbWVHVFkzSzZhSTludFcwZ0Rsd0MtaEJuN1lGNHNQOFQ1VDROTVZSMFhtVUVkWHd6ZzZIWGZHSkFvclZkbElyRGxWcWlERGYyMHdpeGMtQ054SE9wc19oSw?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "texte": "EXCLUSIF : La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l'IA",
+          "articles": [
+            {
+              "titre": "EXCLUSIF : La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l'IA",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/ar-AA2iZXBv",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "texte": "OpenAI et Anthropic renforcent la sécurité de leurs IA suite aux découvertes de faiblesses de la cryptographie classique.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic renforcent la sécurité de leurs IA après leurs découvertes sur les faiblesses de la cryptographie classique",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-643279-openai-et-anthropic-renforcent-la-securite-de-leurs-ia-apres-leurs-decouvertes-sur-les-faiblesses-de-la-cryptographie-classique.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "texte": "OpenAI et Anthropic découvrent des failles critiques dans la cryptographie d'Internet et accélèrent la mise en place de nouveaux systèmes de sécurité.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic découvrent des failles dans la cryptographie d’Internet et accélèrent leur transition vers de nouveaux systèmes de sécurité.",
+              "source": "La Crème Du Gaming",
+              "lien": "https://www.lacremedugaming.fr/high-tech/openai-et-anthropic-decouvrent-des-failles-dans-la-cryptographie-dinternet-et-accelerent-leur-transition-vers-de-nouveaux-systemes-de-securite-237697.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "texte": "Les deux géants de l’IA publient leurs recherches sur des failles cryptographiques majeures.",
+          "articles": [
+            {
+              "titre": "Les modèles d’OpenAI et d’Anthropic auraient découvert des failles cryptographiques",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/openai-anthropic-ai-models-reportedly-find-cryptography-weaknesses/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "texte": "Publication des failles cryptographiques découvertes.",
+          "articles": [
+            {
+              "titre": "Chercheur chinois utilise OpenAI pour casser des mathématiques de chiffrement avant d’être banni",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0096",
       "titre": "Microsoft alerte sur risque d'accident IA imminent",
@@ -114,60 +683,6 @@
               "titre": "Replit achète Cline, l’agent de codage open source, dans une opération d’actions d’environ 110 M$",
               "source": "Startup Fortune",
               "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHZiTUVOLURqSk9MTXdtYmFDVnBxYUtiR093czhSNnI2MHd4OFlyN3IyN2FkYUR2MGJYamRIdEpoaW9sNXN6N1lpaE9zMWxEZEp1cVJDdVByUE5kd2hsSXdEa2h3RktVMEtDMFo5ODFDbG5VaFctRVRMbEVOVFpFV2ZCSE15RlJBcEQ5M3JPSGNnQlRTYXlCdjNNeEs1Y24wUmc?oc=5",
-              "region": "dev",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0089",
-      "titre": "Mistral AI obtient financement et dévoile nouveaux modèles IA",
-      "resume": "Mistral AI, déjà soutenue par un prêt de 229 M€ avec garantie d'État, lance les modèles Mistral 5 Flash et Mistral 5 Nano en partenariat avec Nvidia, renforçant sa position dans la course européenne à l'IA. Le financement et les nouveaux modèles sont liés dans le même fil narratif.",
-      "statut": "actif",
-      "debut": "2026-12-15",
-      "derniere_activite": "2026-12-18",
-      "regions": [
-        "dev",
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-15",
-          "texte": "Mistral AI a décroché un prêt de 229 millions d'euros avec garantie d'État.",
-          "articles": [
-            {
-              "titre": "Mistral AI emprunte 229 millions d’euros pour son calcul",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/mistral-ai-emprunte-229-millions-d-euros-pour-son-calcul",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "La start-up d’intelligence artificielle (IA) Mistral obtient une garantie de l’État français pour un prêt de 229 millions d’euros destiné à ses infrastructures",
-              "source": "Zonebourse Suisse",
-              "lien": "https://www.zonebourse.com/actualite-bourse/la-start-up-da-intelligence-artificielle-ia-mistral-obtient-une-garantie-de-la-etat-francais-pou-ce7850dfda89f721",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "texte": "Lancement de deux nouveaux modèles d'IA par Mistral en partenariat avec Nvidia.",
-          "articles": [
-            {
-              "titre": "Mistral dévoile deux nouveaux modèles d'IA en partenariat avec Nvidia",
-              "source": "Les Echos",
-              "lien": "https://www.lesechos.fr/tech-medias/hightech/mistral-devoile-deux-nouveaux-modeles-dia-en-partenariat-avec-nvidia-2268573",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Mistral et Nvidia publient des modèles IA rivalisant avec les plus gros sur un seul GPU H100",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/mistral-nvidia-release-ai-models-matching-larger-ones-on-single-h100-gpu/",
               "region": "dev",
               "note": 7
             }
@@ -746,45 +1261,6 @@
               "source": "Reuters",
               "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
               "region": "us",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0088",
-      "titre": "Lancement de Skydive par OpenAI",
-      "resume": "OpenAI lance Skydive, présenté par Sam Altman comme une innovation révolutionnaire pour l'interface homme-machine, comparée à l'impact du premier iPhone. Le produit vise à transformer radicalement l'utilisation des ordinateurs.",
-      "statut": "actif",
-      "debut": "2026-12-15",
-      "derniere_activite": "2026-12-16",
-      "regions": [
-        "cn"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-15",
-          "texte": "OpenAI a officiellement lancé son nouveau produit Skydive.",
-          "articles": [
-            {
-              "titre": "OpenAI lance soudainement Skydive ! Altman le compare au premier iPhone, avec l'ambition de révolutionner notre façon d'utiliser l'ordinateur",
-              "source": "InfoQ.cn",
-              "lien": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
-              "region": "cn",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "texte": "OpenAI lance subitement Skydive afin de redéfinir la manière dont les utilisateurs interagissent avec les ordinateurs.",
-          "articles": [
-            {
-              "titre": "OpenAI lance subitement Skydive ! Altman vise le premier iPhone, cette fois‑ci pour transformer notre façon d’utiliser les ordinateurs",
-              "source": "InfoQ.cn",
-              "lien": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
-              "region": "cn",
               "note": 8
             }
           ]
@@ -1470,95 +1946,6 @@
       ]
     },
     {
-      "id": "f-0080",
-      "titre": "Nvidia et les contrôles stricts de puces face aux stratégies chinoises",
-      "resume": "Nvidia continue de durcir sa politique d'exportation de puces d'IA vers la Chine afin de se conformer aux restrictions et d'éviter les détournements d'usage.",
-      "statut": "actif",
-      "debut": "2026-12-11",
-      "derniere_activite": "2026-12-15",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-11",
-          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
-          "articles": [
-            {
-              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
-              "source": "01net",
-              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
-          "articles": [
-            {
-              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
-              "source": "Tom's Hardware",
-              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
-          "articles": [
-            {
-              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
-              "source": "BFM",
-              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
-              "region": "fr",
-              "note": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0063",
       "titre": "Renforcement de la lutte européenne contre les abus par IA",
       "resume": "L'Union européenne intensifie son arsenal législatif pour sanctionner pénalement l'utilisation de l'IA générative dans la création d'images abusives.",
@@ -1721,244 +2108,6 @@
               "source": "IT之家",
               "lien": "https://www.ithome.com/1/041/764.htm",
               "region": "cn",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0067",
-      "titre": "Découverte de failles cryptographiques par OpenAI et Anthropic",
-      "resume": "OpenAI et Anthropic annoncent la découverte de vulnérabilités critiques dans les algorithmes cryptographiques classiques, accélérant leurs programmes de renforcement de la sécurité IA.",
-      "statut": "actif",
-      "debut": "2026-12-03",
-      "derniere_activite": "2026-12-14",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-03",
-          "texte": "Déclaration de la NSA et mobilisation internationale pour le passage au chiffrement résistant aux quanta.",
-          "articles": [
-            {
-              "titre": "La NSA exhorte à prendre des mesures immédiates pour une cryptographie résistante aux quanta après les découvertes de l'IA.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/nsa-urges-quantum-resistant-encryption-transition-ai-findings-120226",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "NSA, IA et cryptographie : pourquoi l’agence américaine exige une transition post-quantique immédiate",
-              "source": "Planète Grandes Écoles",
-              "lien": "https://www.planetegrandesecoles.com/nsa-ia-cryptographie-post-quantique",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "La NSA exige une mise à jour cryptographique immédiate, invoquant les avancées en IA et en quantique",
-              "source": "The Wall Street Journal (Tech)",
-              "lien": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology",
-              "region": "us",
-              "note": 9
-            },
-            {
-              "titre": "Quelques jours après la percée cryptographique d'Anthropic, la NSA presse les systèmes de sécurité nationale à accélérer les mises à jour quantiques",
-              "source": "Fortune",
-              "lien": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "La NSA réclame des déploiements plus rapides de la cryptographie post‑quantique face aux avancées de l'IA",
-              "source": "SiliconANGLE",
-              "lien": "https://siliconangle.com/2026/12/02/nsa-urges-faster-post-quantum-cryptography-rollouts-amid-ai-advances/",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Les géants de la tech et l'IA soutiennent l'initiative américaine de passage à un chiffrement résistant aux ordinateurs quantiques",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/ai-tech-giants-back-us-push-for-quantum-resistant-encryption-transition/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Alerte d'urgence rare de la NSA : les nouvelles découvertes en IA menacent les systèmes de chiffrement, mise à jour immédiate requise ! - Référence de marché",
-              "source": "金十数据",
-              "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnMEdIUnlCUlpnT0ZibktCY2NYYUtZd2xpOVhGbk5jcVdGX1Y3ZkNOcXA1REk3VEh5blpBb0Z6WHNOaEtMcW90bXZkSXUzUHc?oc=5",
-              "region": "cn",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-04",
-          "texte": "La NSA signale que l'IA pourrait percer le chiffrement avant les ordinateurs quantiques et appelle à une adoption accélérée de la cryptographie post‑quantique.",
-          "articles": [
-            {
-              "titre": "Alerte NSA : et si l’IA cassait notre cryptographie avant l’ordinateur quantique ?",
-              "source": "InformatiqueNews",
-              "lien": "https://www.informatiquenews.fr/anthropic-cryptographie-nsa-migration-post-quantique-252113",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "L’IA a-t-elle brisé le chiffrement bancaire ? OpenAI, Google et Microsoft tirent la sonnette d'alarme",
-              "source": "GinjFo",
-              "lien": "https://www.ginjfo.com/actualites/ia-intelligence-artificielle/lia-a-t-elle-brise-le-chiffrement-bancaire-openai-google-et-microsoft-tirent-la-sonnette-dalarme-20261204",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "NSA : les résultats indiquent que l’IA pourrait percer le chiffrement avancé plus tôt que prévu",
-              "source": "NBC News",
-              "lien": "https://www.nbcnews.com/video/nsa-findings-indicate-ai-may-be-able-to-break-into-advanced-encryption-sooner-than-expected-274625605531",
-              "region": "us",
-              "note": 9
-            },
-            {
-              "titre": "Les découvertes d’OpenAI et Anthropic déclenchent l’alarme cryptographique de la NSA, selon un rapport",
-              "source": "The Information",
-              "lien": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "La NSA demande aux laboratoires d’IA d’arrêter d’essayer de casser la cryptographie",
-              "source": "Gizmodo",
-              "lien": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Bulletin IA – Le robot humanoïde de XPeng coûtera plus de 300 000 € ; Amazon, Anthropic, Apple et sept autres géants technologiques signent une déclaration commune pour la transition vers la cryptographie post‑quantique",
-              "source": "Jiemian.com",
-              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RcHpTcW5KSlc2TGp2S1otT1hMQnJud1NnX3Y5c3l0Zi1RXzlteDRnREthdGtHRnAzUFZvenRldjlzcWJMellJV2hSZ3hvTnNScDZCLS0tQlk?oc=5",
-              "region": "cn",
-              "note": 8
-            },
-            {
-              "titre": "La NSA américaine appelle à une mise à niveau immédiate des technologies de chiffrement, invoquant les avancées en IA et en quantique",
-              "source": "华尔街日报中文网",
-              "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSTNjZFcyUW1aZVh1MXBtb3pNeDlPMFN2TEYzeWtDdWlJbUhna1hXVFpTY3NUSGRLc3U2QW0tN0N0VmM1VmF3SkNDeFhWQmVIUDZKN0g3Q1ByckVKMmxFMnpaWTd0WjBqZmVJYlZXZTNsOUcxQ3dWTTZzQXZFSktrdGtjZ1FaanFqYmU3MkdTdFduWll2X3dRN1Z1SjE4TE5NdV9MSlNJWXFzWktFMXc?oc=5",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "texte": "La NSA alerte et la course au chiffrement post‑quantique s’accélère en Europe.",
-          "articles": [
-            {
-              "titre": "Cybersécurité : après des découvertes de laboratoires d'IA, la course au chiffrement post-quantique s'accélère",
-              "source": "Breizh-info.com",
-              "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV3N6RWxHOUNUbFZmaHFCUndWNUtRWU1BRTllOXVIZm1KUEl0dzQzWnczYkN4MGxSMU1aSDVLTWNSa0hOcHJfLWdxU0VDTlg2a3BLV0NtUEdMWDI0QzJGX3FrcDlKalYwb2tnWDh2WGRudUFOMUlxc1pObHVIdjNsVmdXT01QcTVjU3FDT2EtaThEbTNoUUVEZU9YWW5RaWVpcl9tZGhRSVRUdVM3Q19EOVJ3ZEVOR3NrYTlhZjc4RmJZMnc3RnF0dGxOUmRwSUJYYzZfdmRxdTFVaU96ZDNMSjl0WjBfWk0?oc=5",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-06",
-          "texte": "OpenAI et Anthropic confirment que des chiffrements protégeant internet ont des faiblesses, provoquant des avertissements des autorités.",
-          "articles": [
-            {
-              "titre": "OpenAI et Anthropic taisent les failles de chiffrement trouvées par leurs IA inédites",
-              "source": "Martin Cid Magazine",
-              "lien": "https://fr.martincid.com/technologie/openai-et-anthropic-taisent-les-failles-de-chiffrement-trouvees-par-leurs-ia-inedites/",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "OpenAI et Anthropic disent avoir identifié des «faiblesses» dans la cryptographie, sans «menace immédiate»",
-              "source": "Le Temps",
-              "lien": "https://www.letemps.ch/cyber/intelligence-artificielle/openai-et-anthropic-disent-avoir-identifie-des-faiblesses-dans-la-cryptographie-sans-menace-immediate",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Messageries, sites internet, banques : l’IA menace-t-elle le chiffrement qui protège nos données",
-              "source": "RTBF",
-              "lien": "https://www.rtbf.be/article/messageries-sites-internet-banques-l-ia-menace-t-elle-le-chiffrement-qui-protege-nos-donnees-11825214",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Anthropic et OpenAI confirment : des chiffrements qui protègent internet ont des faiblesses, mais pas au point de nous faire paniquer tout de suite",
-              "source": "Journal du Geek",
-              "lien": "https://www.journaldugeek.com/2026/12/05/anthropic-openai-confirment-chiffrements-internet-affaiblis/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Des hackers IA déclenchent une nouvelle alerte du FBI sur des failles de chiffrement",
-              "source": "NewsNation",
-              "lien": "https://www.msn.com/en-us/news/other/ai-hackers-trigger-new-fbi-alarm-over-encryption-flaws/ar-AA2iXkC2",
-              "region": "us",
-              "note": 6
-            },
-            {
-              "titre": "OpenAI et Anthropic annoncent que leurs recherches ont conduit les États‑Unis à publier un avertissement sur la cryptographie",
-              "source": "BBC",
-              "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43akFGZzB1OTBwdzVBbWVHVFkzSzZhSTludFcwZ0Rsd0MtaEJuN1lGNHNQOFQ1VDROTVZSMFhtVUVkWHd6ZzZIWGZHSkFvclZkbElyRGxWcWlERGYyMHdpeGMtQ054SE9wc19oS9IBbEFVX3lxTE43akFGZzB1OTBwdzVBbWVHVFkzSzZhSTludFcwZ0Rsd0MtaEJuN1lGNHNQOFQ1VDROTVZSMFhtVUVkWHd6ZzZIWGZHSkFvclZkbElyRGxWcWlERGYyMHdpeGMtQ054SE9wc19oSw?oc=5",
-              "region": "cn",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "texte": "EXCLUSIF : La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l'IA",
-          "articles": [
-            {
-              "titre": "EXCLUSIF : La NSA américaine envisage des restrictions sur le travail cryptographique alimenté par l'IA",
-              "source": "Reuters",
-              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/ar-AA2iZXBv",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "texte": "OpenAI et Anthropic renforcent la sécurité de leurs IA suite aux découvertes de faiblesses de la cryptographie classique.",
-          "articles": [
-            {
-              "titre": "OpenAI et Anthropic renforcent la sécurité de leurs IA après leurs découvertes sur les faiblesses de la cryptographie classique",
-              "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-643279-openai-et-anthropic-renforcent-la-securite-de-leurs-ia-apres-leurs-decouvertes-sur-les-faiblesses-de-la-cryptographie-classique.html",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-12",
-          "texte": "OpenAI et Anthropic découvrent des failles critiques dans la cryptographie d'Internet et accélèrent la mise en place de nouveaux systèmes de sécurité.",
-          "articles": [
-            {
-              "titre": "OpenAI et Anthropic découvrent des failles dans la cryptographie d’Internet et accélèrent leur transition vers de nouveaux systèmes de sécurité.",
-              "source": "La Crème Du Gaming",
-              "lien": "https://www.lacremedugaming.fr/high-tech/openai-et-anthropic-decouvrent-des-failles-dans-la-cryptographie-dinternet-et-accelerent-leur-transition-vers-de-nouveaux-systemes-de-securite-237697.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "texte": "Les deux géants de l’IA publient leurs recherches sur des failles cryptographiques majeures.",
-          "articles": [
-            {
-              "titre": "Les modèles d’OpenAI et d’Anthropic auraient découvert des failles cryptographiques",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/openai-anthropic-ai-models-reportedly-find-cryptography-weaknesses/",
-              "region": "us",
               "note": 8
             }
           ]
@@ -3055,7 +3204,7 @@
       "id": "f-0069",
       "titre": "Cognition valorisée à 78 milliards $ après une levée de 3 milliards",
       "resume": "Cognition, jeune licorne de l'intelligence artificielle, atteint une valorisation record suite à une levée de 3 milliards de dollars, marquant une étape majeure dans le financement de l'IA en Europe.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-04",
       "derniere_activite": "2026-12-04",
       "regions": [
@@ -3081,7 +3230,7 @@
       "id": "f-0062",
       "titre": "Alliance industrielle européenne d'IA renforcée",
       "resume": "L'alliance industrielle européenne d'IA se consolide avec de nouveaux engagements de plusieurs leaders technologiques, soutenue par le gouvernement français et l'Élysée.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-02",
       "derniere_activite": "2026-12-04",
       "regions": [
@@ -3239,7 +3388,7 @@
       "id": "f-0051",
       "titre": "OpenAI poursuit Apple pour vol de secrets commerciaux",
       "resume": "Le litige juridique entre OpenAI et Apple s'intensifie, OpenAI alléguant que Apple a détourné des informations confidentielles et exercé des pressions commerciales.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-28",
       "derniere_activite": "2026-12-04",
       "regions": [

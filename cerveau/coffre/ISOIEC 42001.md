@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t1.md"
 type: "concept"
-community: "Model 7"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_7
+  - community/Veille_France_2026-12-04
 ---
 
 # ISO/IEC 42001
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_7
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04

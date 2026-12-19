@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Clark Gable]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Dossier  Preuve assistée par IA de l’hypothèse de Riemann]] - document - dossiers/2026-11-22-1.md
 
 ## Live Query (requires Dataview plugin)
 

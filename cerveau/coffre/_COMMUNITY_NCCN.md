@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
+- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
 
 ## Live Query (requires Dataview plugin)
 

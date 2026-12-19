@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-22-t2.md"
 type: "concept"
 community: "Qwen"
 tags:
@@ -21,6 +21,7 @@ tags:
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Qwen4-35B-A3B]] - `conceptually_related_to` [EXTRACTED]
 - [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - `references` [EXTRACTED]
+- [[Tencent WorkBuddy]] - `references` [EXTRACTED]
 - [[Unsloth Desktop]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-16  Modèles et fondations]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - `references` [EXTRACTED]

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Rhea1 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[SiPearl]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Tim Sweeney]] - concept - veilles/veille-ia-fr-2026-12-16-t3.md
+- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

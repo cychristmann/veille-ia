@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[NIO]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
-- [[手机新浪网]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[MoE Lightup]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[OLMoE-1B-7B-0125]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

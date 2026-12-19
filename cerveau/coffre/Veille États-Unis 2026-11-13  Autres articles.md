@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t5.md"
 type: "document"
-community: "Verda"
+community: "Veille États-Unis 2026-12-18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Verda
+  - community/Veille_États-Unis_2026-12-18
 ---
 
 # Veille États-Unis 2026-11-13 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Verda
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18

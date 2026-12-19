@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t5.md"
 type: "document"
-community: "OpenRouter"
+community: "Veille France 2026-11-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenRouter
+  - community/Veille_France_2026-11-26__Autres_articles
 ---
 
 # Veille Chine 2026-12-17 : IA dans l’éducation, la recherche et le secteur public
@@ -15,4 +15,4 @@ tags:
 - [[北京大学新闻网]] - `cites` [EXTRACTED]
 - [[深圳政府在线]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenRouter
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Anthropic findings add urgency to post-quantum crypto migration plans]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
-- [[Nebula UND pilot program]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
-- [[Opinion  An AI ban is a terrible idea. Just look at Dune.]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
-- [[Veille États-Unis 2026-12-15]] - document - veilles/veille-ia-us-2026-12-15-t1.md
+- [[Florida Legislature]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
+- [[South Korea Financial Supervisory Service (FSS)]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
+- [[South Korean Ministry of Education]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
+- [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - document - veilles/veille-ia-us-2026-11-22-t2.md
 
 ## Live Query (requires Dataview plugin)
 

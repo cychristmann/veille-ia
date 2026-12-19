@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "document"
-community: "EnBW Energie Baden-Württemberg AG"
+community: "L&T Technology Services"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/EnBW_Energie_Baden-Württemberg_AG
+  - community/LT_Technology_Services
 ---
 
 # Veille États-Unis 2026-11-14
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CVS Health]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/EnBW_Energie_Baden-Württemberg_AG
+#graphify/document #graphify/EXTRACTED #community/LT_Technology_Services

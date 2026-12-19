@@ -1,22 +1,29 @@
 ---
 type: community
-members: 9
+members: 16
 ---
 
 # Veille Outils & code 2026-12-04
 
-**Members:** 9 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +33,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Neo4j]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA_1]]
+- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_Haiku 5.5]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_DOJ]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Datasette]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
-- [[iFlytek (科大讯飞)]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 5 communities
+- [[Grok Build]] - degree 6, connects to 3 communities
+- [[NightFalcon]] - degree 3, connects to 1 community
+- [[Red Hat AI]] - degree 2, connects to 1 community

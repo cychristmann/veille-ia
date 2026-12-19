@@ -1,17 +1,18 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t3.md"
 type: "concept"
-community: "Meta"
+community: "Lenovo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Lenovo
 ---
 
 # Perplexity
 
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
+- [[Codex]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Daybreak]] - `references` [EXTRACTED]
 - [[Guardian 1 Decider]] - `references` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Lenovo

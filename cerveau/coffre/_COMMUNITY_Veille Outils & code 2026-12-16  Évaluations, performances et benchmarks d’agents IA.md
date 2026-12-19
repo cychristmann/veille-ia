@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Veille Outils & code 2026-12-16 : Évaluations, performances et benchmarks d’agents IA
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Kyber Galaxy]] - concept - dossiers/2026-12-01-3.md
+- [[NVIDIA Space Computing Platform]] - concept - dossiers/2026-12-01-3.md
+- [[Nvidia Rubin GPU]] - concept - dossiers/2026-12-01-3.md
+- [[Nvidia Vera CPU]] - concept - dossiers/2026-12-01-3.md
+- [[Starmind Initiative]] - concept - dossiers/2026-12-01-3.md
+- [[Starship]] - concept - dossiers/2026-11-13-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google_1]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Gemini Decision 2]] - degree 3, connects to 1 community
+- [[Kyber Galaxy]] - degree 7, connects to 2 communities
+- [[Starship]] - degree 2, connects to 1 community

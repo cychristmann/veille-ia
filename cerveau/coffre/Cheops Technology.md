@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-15 T5"
+community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15_T5
+  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
 ---
 
 # Cheops Technology
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Jérémy Voisin]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T5
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques

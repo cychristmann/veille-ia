@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-1.md"
 type: "concept"
-community: "AI Infrastructure"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/Ascend
 ---
 
 # MetaX
@@ -14,4 +14,4 @@ tags:
 - [[EvoInf]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Ascend

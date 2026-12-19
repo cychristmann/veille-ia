@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t4.md"
 type: "concept"
-community: "Alpamayo 2 Edge"
+community: "Enterprise RAG Systems"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/Enterprise_RAG_Systems
 ---
 
 # Women’s College Hospital
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Canadian Medical Association]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/concept #graphify/EXTRACTED #community/Enterprise_RAG_Systems

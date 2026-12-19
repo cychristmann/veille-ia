@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t4.md"
 type: "concept"
-community: "Enterprise RAG Systems"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Enterprise_RAG_Systems
+  - community/JPMorgan
 ---
 
 # datasette-leaflet
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[datasette-cluster-map]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Enterprise_RAG_Systems
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

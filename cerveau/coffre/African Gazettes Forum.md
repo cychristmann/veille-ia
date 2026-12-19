@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : Grandes modèles et recherche IA"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Grandes_modèles_et_recherche_IA
+  - community/SAP
 ---
 
 # African Gazettes Forum
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Grandes_modèles_et_recherche_IA
+#graphify/concept #graphify/EXTRACTED #community/SAP

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t3.md"
 type: "document"
-community: "US Congress"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Shirudo
 ---
 
 # Veille États-Unis 2026-11-19 : Applications sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[Tempus AI]] - `references` [EXTRACTED]
 - [[Vero Security]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/Shirudo

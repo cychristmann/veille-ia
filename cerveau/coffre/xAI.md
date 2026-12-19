@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "concept"
 community: "Elon Musk"
 tags:
@@ -15,6 +15,7 @@ tags:
 - [[Elon Musk]] - `conceptually_related_to` [INFERRED]
 - [[Epochal]] - `references` [EXTRACTED]
 - [[Grok]] - `conceptually_related_to` [INFERRED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 

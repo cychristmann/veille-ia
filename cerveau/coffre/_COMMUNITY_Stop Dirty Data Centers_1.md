@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Projet de loi américain KYC pour modèles IA open source]] - document - feuilletons/f-0079.md
+- [[Feuilleton  Procédures AI Act contre OpenAI et Anthropic]] - document - feuilletons/f-0061.md
 
 ## Live Query (requires Dataview plugin)
 

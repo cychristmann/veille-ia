@@ -12,8 +12,8 @@ tags:
 
 ## Connections
 - [[Astrolabe Studio]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
-- [[Claude Opus]] - `references` [EXTRACTED]
 - [[Claude Ship]] - `references` [EXTRACTED]
 - [[Claude Trading Skills]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]

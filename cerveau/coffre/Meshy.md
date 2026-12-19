@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t7.md"
 type: "concept"
-community: "Suncly"
+community: "Cailianshe"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suncly
+  - community/Cailianshe
 ---
 
 # Meshy
 
-#graphify/concept #graphify/EXTRACTED #community/Suncly
+#graphify/concept #graphify/EXTRACTED #community/Cailianshe

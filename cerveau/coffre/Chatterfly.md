@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "AI Short Dramas"
+community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Short_Dramas
+  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
 ---
 
 # Chatterfly
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-29 Agents et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Short_Dramas
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique

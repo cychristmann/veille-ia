@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
+community: "Bristol Myers Squibb (BMS)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+  - community/Bristol_Myers_Squibb_BMS
 ---
 
 # Central South University
@@ -14,4 +14,4 @@ tags:
 - [[Academic Misconduct]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Recherche et Éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS

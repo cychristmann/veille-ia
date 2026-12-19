@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cailianshe]] - concept - feuilletons/f-0021.md
+- [[Meshy]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
 
 ## Live Query (requires Dataview plugin)
 

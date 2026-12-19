@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-09-t2.md"
+source_file: "veilles/veille-ia-cn-2026-12-19-t1.md"
 type: "concept"
 community: "Claude"
 tags:
@@ -53,9 +53,11 @@ tags:
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Opus 4.6]] - `references` [EXTRACTED]
 - [[Opus 5.5]] - `references` [EXTRACTED]
+- [[Perplexity for Engineering]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 - [[SkatterBencher]] - `references` [EXTRACTED]
+- [[T-Mobile US]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
@@ -68,13 +70,17 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-19  Agents IA et intégration]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T4]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [INFERRED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-28  Autres articles]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-30]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t6)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - `references` [EXTRACTED]
 - [[Vercel]] - `references` [EXTRACTED]
 - [[Why Is Claude So Slow 6 Causes and the Settings That Fix Them]] - `references` [EXTRACTED]

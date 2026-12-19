@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-19-t5.md"
+source_file: "veilles/veille-ia-cn-2026-12-17-t2.md"
 type: "concept"
 community: "Datasette Agent"
 tags:

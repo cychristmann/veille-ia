@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Beijing AI Agent Conference"
+community: "CVS Health"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Beijing_AI_Agent_Conference
+  - community/CVS_Health
 ---
 
 # ARC Mesh
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ArcForge]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference
+#graphify/code #graphify/EXTRACTED #community/CVS_Health

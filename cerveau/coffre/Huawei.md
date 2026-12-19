@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-26-t5.md"
+source_file: "veilles/veille-ia-cn-2026-11-10-t5.md"
 type: "concept"
 community: "Huawei"
 tags:
@@ -30,6 +30,7 @@ tags:
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 - [[Zhang Xiwei]] - `references` [EXTRACTED]
 

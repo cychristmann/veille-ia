@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Code-driven AI illustrations are more useful than images from dedicated image models"
+community: "Veille Outils & code 2026-12-09 : Recherche, données et outils scientifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+  - community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques
 ---
 
 # GitHub Pull Request Artifacts
 
-#graphify/concept #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques

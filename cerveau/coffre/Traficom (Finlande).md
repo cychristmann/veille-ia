@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t2.md"
 type: "concept"
-community: "National Security Agency (NSA)"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/National_Security_Agency_NSA
+  - community/NSA
 ---
 
 # Traficom (Finlande)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA et Cybersécurité]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/National_Security_Agency_NSA
+#graphify/concept #graphify/EXTRACTED #community/NSA

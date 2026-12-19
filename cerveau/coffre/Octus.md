@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t2.md"
 type: "concept"
-community: "Veille France 2026-11-16 : Régulation, sécurité et gouvernance"
+community: "London Stock Exchange Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
+  - community/London_Stock_Exchange_Group
 ---
 
 # Octus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[London Stock Exchange Group]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/London_Stock_Exchange_Group

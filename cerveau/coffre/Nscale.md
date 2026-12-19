@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Nscale"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nscale
+  - community/Elon_Musk
 ---
 
 # Nscale
@@ -17,4 +17,4 @@ tags:
 - [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Marchés, financement et enjeux économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nscale
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

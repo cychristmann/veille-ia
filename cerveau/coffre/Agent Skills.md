@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "Commission européenne"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Commission_européenne
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Agent Skills
@@ -16,4 +16,4 @@ tags:
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [INFERRED]
 - [[Veille Outils & code 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Commission_européenne
+#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-21

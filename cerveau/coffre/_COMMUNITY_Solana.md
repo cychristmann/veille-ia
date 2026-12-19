@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Nature NeurIPS AI Research Analysis]] - concept - veilles/veille-ia-cn-2026-12-19-t4.md
+- [[Veille Chine 2026-12-19  IA et société  culture]] - document - veilles/veille-ia-cn-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 

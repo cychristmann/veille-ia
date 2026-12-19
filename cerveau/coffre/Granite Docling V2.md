@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "Granite Docling V2"
+community: "Veille Outils & code 2026-12-17 : Sécurité et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Granite_Docling_V2
+  - community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
 ---
 
 # Granite Docling V2
 
-#graphify/concept #graphify/EXTRACTED #community/Granite_Docling_V2
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Cohere Transcript 2 Nano"
+community: "Sun Junhan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/Sun_Junhan
 ---
 
 # Agent Effectiveness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan

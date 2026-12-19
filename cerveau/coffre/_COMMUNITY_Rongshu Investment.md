@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Intimissimi]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Lectra]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Vector 35]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
+- [[Xusheng Li]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

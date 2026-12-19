@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
 type: "document"
-community: "NSA"
+community: "Veille États-Unis 2026-12-12 : Sécurité, risques et éthique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Veille_États-Unis_2026-12-12__Sécurité_risques_et_éthique
 ---
 
 # Veille États-Unis 2026-12-12 : Sécurité, risques et éthique
@@ -17,4 +17,4 @@ tags:
 - [[Superpower Daily]] - `cites` [EXTRACTED]
 - [[Wired]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Sécurité_risques_et_éthique

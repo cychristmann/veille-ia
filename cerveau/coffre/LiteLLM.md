@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-19 (Attaques)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

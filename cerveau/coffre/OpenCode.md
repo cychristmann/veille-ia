@@ -16,5 +16,6 @@ tags:
 - [[GitHub Copilot CLI]] - `conceptually_related_to` [INFERRED]
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Qwen

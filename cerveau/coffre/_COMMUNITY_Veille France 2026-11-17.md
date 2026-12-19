@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Veille France 2026-11-17
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
+- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
+- 1 edge to [[_COMMUNITY_Doubao_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
+- [[Veille France 2026-12-03]] - degree 16, connects to 8 communities

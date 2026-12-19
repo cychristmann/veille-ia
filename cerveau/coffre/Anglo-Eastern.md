@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "Anglo-Eastern"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/Anglo-Eastern
 ---
 
 # Anglo-Eastern
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cybersecurity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/Anglo-Eastern

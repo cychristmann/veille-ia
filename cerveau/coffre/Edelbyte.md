@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "Veille France 2026-11-18"
+community: "XAIStack"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/XAIStack
 ---
 
 # Edelbyte
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/code #graphify/EXTRACTED #community/XAIStack

@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Veille États-Unis 2026-11-18 (T2)
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
-- [[Jotunn8]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[La Redoute]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[Mistral Vibe]] - concept - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Veille France 2026-12-17]] - document - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Vsora]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Cerence]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
+- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Qualcomm]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[SpaceX AI Unit]] - concept - feuilletons/f-0068.md
+- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Veille France 2026-12-16]] - document - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)_1]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
 
 ## Top bridge nodes
-- [[Jotunn8]] - degree 4, connects to 3 communities
-- [[Veille France 2026-12-17]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 2 communities
+- [[Veille France 2026-12-16]] - degree 6, connects to 4 communities
+- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community
+- [[The New York Times]] - degree 4, connects to 1 community
+- [[SpaceX AI Unit]] - degree 2, connects to 1 community
+- [[Qualcomm]] - degree 2, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "Delaware Proposal"
+community: "Bay Security"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Delaware_Proposal
+  - community/Bay_Security
 ---
 
 # EVA-Bench
 
-#graphify/concept #graphify/EXTRACTED #community/Delaware_Proposal
+#graphify/concept #graphify/EXTRACTED #community/Bay_Security

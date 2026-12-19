@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # GPT-6.3 Astra
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Donald Trump]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
-- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Federal Cybersecurity Review]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
-- [[Feuilleton  Renforcement de la lutte européenne contre les abus par IA]] - document - feuilletons/f-0063.md
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - document - feuilletons/f-0077.md
-- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - document - feuilletons/f-0070.md
-- [[G20]] - concept - feuilletons/f-0077.md
-- [[IA générative (abus)]] - concept - feuilletons/f-0063.md
-- [[Trump]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
-- [[Union Européenne]] - concept - veilles/veille-ia-fr-2026-12-15-t1.md
-- [[Veille France 2026-12-15  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-15-t1.md
-- [[Veille Sécurité IA 2026-12-14]] - document - veilles/veille-ia-sec-2026-12-14-t3.md
-- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
-- [[Xi Jinping]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
+- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Directive NIS 2]] - concept - dossiers/2026-12-14-2.md
+- [[Feuilleton GPT-6.3 Astra détourné]] - document - feuilletons/f-0085.md
+- [[FreeDroid]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[GPT-6.3 Astra]] - concept - veilles/veille-ia-cn-2026-12-14-t4.md
+- [[Gemini 4 Argon]] - concept - feuilletons/f-0010.md
+- [[HKUDSGame-Anything]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
+- [[INESIA]] - concept - dossiers/2026-12-14-2.md
+- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
+- [[Neon]] - concept - dossiers/2026-12-13-3.md
+- [[QUELLE IA]] - concept - veilles/veille-ia-fr-2026-12-14-t1.md
+- [[Qwen-SVG]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
+- [[RGPD]] - concept - dossiers/2026-11-28-3.md
+- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
+- [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - document - veilles/veille-ia-fr-2026-12-18-t2.md
+- [[Veille Outils & code 2026-12-12]] - document - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[aiXcoder Open-Sources aiXdecision-4B]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,22 +35,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ICAID]]
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T5]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 3 edges to [[_COMMUNITY_Copilot]]
+- 3 edges to [[_COMMUNITY_Gemini_1]]
+- 2 edges to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Datasette Agent]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]]
 
 ## Top bridge nodes
-- [[Donald Trump]] - degree 10, connects to 7 communities
-- [[Union Européenne]] - degree 8, connects to 4 communities
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - degree 7, connects to 4 communities
-- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - degree 3, connects to 2 communities
-- [[Veille France 2026-12-15  Régulation et politique]] - degree 3, connects to 1 community
+- [[GPT-6.3 Astra]] - degree 29, connects to 14 communities
+- [[Gemini 4 Argon]] - degree 4, connects to 2 communities
+- [[Veille Outils & code 2026-12-12]] - degree 7, connects to 1 community
+- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community
+- [[Molmo 3]] - degree 4, connects to 1 community

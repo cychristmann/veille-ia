@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Blue J
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

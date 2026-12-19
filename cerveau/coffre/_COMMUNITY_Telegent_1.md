@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ramp]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
+- [[Veille Chine 2026-12-19  Politiques, régulation et standards IA]] - document - veilles/veille-ia-cn-2026-12-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 

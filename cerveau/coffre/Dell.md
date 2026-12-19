@@ -12,9 +12,11 @@ tags:
 
 ## Connections
 - [[AI Data Platform]] - `references` [EXTRACTED]
+- [[Feuilleton Désactivation à distance des puces IA]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `calls` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
+- [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nvidia GTC DC conference]] - `references` [EXTRACTED]
 - [[Nvidia HGX B300]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - `references` [EXTRACTED]

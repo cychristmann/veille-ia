@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0045.md"
 type: "concept"
-community: "Claude Data"
+community: "Arcade"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Data
+  - community/Arcade
 ---
 
 # AI Chatbot Toys
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Data
+#graphify/concept #graphify/EXTRACTED #community/Arcade

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t3.md"
 type: "concept"
-community: "Alibaba"
+community: "Sohu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Sohu
 ---
 
 # Macy's
@@ -14,4 +14,4 @@ tags:
 - [[Alilo Smart AI Bunny]] - `references` [EXTRACTED]
 - [[Contixo Pixie Paw Plush Cat]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Sohu

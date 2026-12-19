@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-15 T6"
+community: "Dossier: Drones IA Seneca AX-1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15_T6
+  - community/Dossier_Drones_IA_Seneca_AX-1
 ---
 
 # Seco
@@ -14,4 +14,4 @@ tags:
 - [[Arrow Electronics]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T6
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1

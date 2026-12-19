@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Veille Outils & code 2026-12-08
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Dario Amodei (Anthropic)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[Entire Git Forge：面向编码智能体重构 Git 协作方式]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Milwood Hobbs Jr. (Oaktree)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - document - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[智能体 AI 架构：当前挑战与未来机遇]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Agent Investigations]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Artificial Analysis Coding Agent Index]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Copilot Fusion]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Groundcover]] - code - veilles/veille-ia-dev-2026-12-15-t4.md
+- [[HarnessKG]] - code - veilles/veille-ia-dev-2026-12-15-t4.md
+- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Terminal-Bench 4.1]] - concept - veilles/veille-ia-dev-2026-12-15-t4.md
+- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Veille Outils & code 2026-12-15 T4]] - document - veilles/veille-ia-dev-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +30,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
 
 ## Top bridge nodes
-- [[Dario Amodei (Anthropic)]] - degree 3, connects to 1 community
-- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 5 communities
+- [[Copilot Fusion]] - degree 8, connects to 4 communities
+- [[Emergent]] - degree 2, connects to 1 community
+- [[Terminal-Bench 4.1]] - degree 2, connects to 1 community

@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
-- [[OpenAI]] - `references` [EXTRACTED]
+- [[Codex]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Datasette_Agent

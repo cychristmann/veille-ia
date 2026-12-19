@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0066.md"
 type: "document"
-community: "Dossier: Drones IA Seneca AX-1"
+community: "Veille Chine 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Drones_IA_Seneca_AX-1
+  - community/Veille_Chine_2026-12-06
 ---
 
 # Feuilleton : Nvidia envisage d'acheter Hugging Face
@@ -15,4 +15,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-06

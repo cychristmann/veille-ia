@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-27"
+community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-27
+  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
 ---
 
 # Microsoft
@@ -15,7 +15,8 @@ tags:
 - [[AI Transparency Initiative]] - `references` [EXTRACTED]
 - [[AWS]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
-- [[Azure]] - `references` [INFERRED]
+- [[Azure]] - `references` [EXTRACTED]
+- [[Azure]] - `shares_data_with` [INFERRED]
 - [[Azure AI Gateway Reaches General Availability]] - `references` [EXTRACTED]
 - [[Azure Cobalt 200]] - `references` [EXTRACTED]
 - [[Brad Smith]] - `references` [EXTRACTED]
@@ -53,12 +54,14 @@ tags:
 - [[Model Risk Bench]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
+- [[Neural AI]] - `references` [EXTRACTED]
 - [[Neuralese]] - `conceptually_related_to` [EXTRACTED]
 - [[Nvidia HGX B300]] - `references` [EXTRACTED]
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Playwright CLI]] - `references` [EXTRACTED]
 - [[Salesforce in Copilot]] - `references` [EXTRACTED]
+- [[Satya Nadella]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]
@@ -80,6 +83,7 @@ tags:
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
@@ -99,4 +103,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs

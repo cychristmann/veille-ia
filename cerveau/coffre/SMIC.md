@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t1.md"
 type: "concept"
-community: "NVIDIA"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Intel
 ---
 
 # SMIC
@@ -17,4 +17,4 @@ tags:
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-15  Industrie & matériel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/Intel

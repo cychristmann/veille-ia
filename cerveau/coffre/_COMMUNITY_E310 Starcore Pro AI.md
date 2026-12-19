@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Pan Gongsheng]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[People's Bank of China (PBOC)]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[Veille Chine 2026-12-04 Politique et régulation]] - document - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
+- [[Intelligence Artificielle]] - concept - feuilletons/f-0047.md
+- [[LibreOffice]] - concept - veilles/veille-ia-fr-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

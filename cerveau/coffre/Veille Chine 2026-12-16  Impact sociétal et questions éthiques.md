@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t4.md"
 type: "document"
-community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
+community: "Veille Chine 2026-11-27 : IA industrielle et automobile"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+  - community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
 ---
 
 # Veille Chine 2026-12-16 : Impact sociétal et questions éthiques
@@ -21,4 +21,4 @@ tags:
 - [[清华教授刘嘉称AI时代考清北已没意义]] - `references` [EXTRACTED]
 - [[莫言谈AI写作：“它没有人味儿”]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile

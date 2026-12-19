@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-18-t4.md"
+source_file: "veilles/veille-ia-sec-2026-12-18-t3.md"
 type: "document"
-community: "PentAGI"
+community: "Veille Sécurité IA 2026-12-18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PentAGI
+  - community/Veille_Sécurité_IA_2026-12-18
 ---
 
 # Veille Sécurité IA 2026-12-18
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ce que l’IA change dans le métier d’expert en cybersécurité]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PentAGI
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-18

@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0010.md"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
 community: "Gemini"
 tags:
@@ -29,6 +29,7 @@ tags:
 - [[Google Traduction]] - `references` [EXTRACTED]
 - [[Nano Banana]] - `conceptually_related_to` [EXTRACTED]
 - [[Opus 5.5]] - `conceptually_related_to` [EXTRACTED]
+- [[Perplexity for Engineering]] - `references` [EXTRACTED]
 - [[QUELLE IA]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]

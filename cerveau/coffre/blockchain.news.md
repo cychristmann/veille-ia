@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "Gemini Spark"
+community: "blockchain.news"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_Spark
+  - community/blockchainnews
 ---
 
 # blockchain.news
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_Spark
+#graphify/document #graphify/EXTRACTED #community/blockchainnews

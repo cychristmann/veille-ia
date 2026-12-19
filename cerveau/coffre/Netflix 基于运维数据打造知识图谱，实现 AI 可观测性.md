@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-12 : Sécurité et gouvernance"
+community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12__Sécurité_et_gouvernance
+  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
 ---
 
 # Netflix 基于运维数据打造知识图谱，实现 AI 可观测性
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12__Sécurité_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles

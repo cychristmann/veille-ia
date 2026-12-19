@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0084.md"
 type: "document"
-community: "Replit Agent"
+community: "Inspect"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Replit_Agent
+  - community/Inspect
 ---
 
 # Feuilleton f-0084
 
-#graphify/document #graphify/EXTRACTED #community/Replit_Agent
+#graphify/document #graphify/EXTRACTED #community/Inspect

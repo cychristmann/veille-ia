@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-26"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26
+  - community/Ollama
 ---
 
 # Veille États-Unis 2026-11-10 : Agents IA et plateformes
@@ -14,4 +14,4 @@ tags:
 - [[IBM]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/Ollama

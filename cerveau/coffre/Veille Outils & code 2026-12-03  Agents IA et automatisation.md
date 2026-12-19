@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t4.md"
 type: "document"
-community: "Blaze AutoPose 2.0"
+community: "AWS AgentCore"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Blaze_AutoPose_20
+  - community/AWS_AgentCore
 ---
 
 # Veille Outils & code 2026-12-03 : Agents IA et automatisation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AWS AgentCore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Blaze_AutoPose_20
+#graphify/document #graphify/EXTRACTED #community/AWS_AgentCore

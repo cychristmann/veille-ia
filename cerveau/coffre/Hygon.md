@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-18-t2.md"
 type: "concept"
-community: "AI Infrastructure"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/Ascend
 ---
 
 # Hygon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EvoInf]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Ascend

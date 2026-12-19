@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t1.md"
 type: "code"
-community: "altspark Inc."
+community: "思特威"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/altspark_Inc
+  - community/思特威
 ---
 
 # Replit Agent
 
-#graphify/code #graphify/EXTRACTED #community/altspark_Inc
+#graphify/code #graphify/EXTRACTED #community/思特威

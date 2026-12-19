@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Fujitsu
@@ -15,4 +15,4 @@ tags:
 - [[Priyanka Sharma]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

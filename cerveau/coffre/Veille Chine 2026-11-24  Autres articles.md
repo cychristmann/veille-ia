@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t6.md"
 type: "document"
-community: "Veille France 2026-12-08 : Autres articles"
+community: "Veille Outils & code 2026-12-09 : Recherche, données et outils scientifiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-08__Autres_articles
+  - community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques
 ---
 
 # Veille Chine 2026-11-24 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-08__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques

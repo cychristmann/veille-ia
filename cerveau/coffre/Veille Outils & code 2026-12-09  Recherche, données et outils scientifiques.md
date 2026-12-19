@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t5.md"
 type: "document"
-community: "Edelbyte"
+community: "HPE"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/HPE
 ---
 
 # Veille Outils & code 2026-12-09 : Recherche, données et outils scientifiques
 
-#graphify/document #graphify/EXTRACTED #community/Edelbyte
+#graphify/document #graphify/EXTRACTED #community/HPE

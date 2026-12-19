@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t4.md"
 type: "document"
-community: "UT Health San Antonio"
+community: "Saviynt"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/UT_Health_San_Antonio
+  - community/Saviynt
 ---
 
 # Veille Sécurité IA 2026-12-14 : Produits et stratégies de sécurisation des agents IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Saviynt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/UT_Health_San_Antonio
+#graphify/document #graphify/EXTRACTED #community/Saviynt

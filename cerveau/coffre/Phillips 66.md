@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Bland"
+community: "datasette-cluster-map"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bland
+  - community/datasette-cluster-map
 ---
 
 # Phillips 66
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Arkestro AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bland
+#graphify/concept #graphify/EXTRACTED #community/datasette-cluster-map

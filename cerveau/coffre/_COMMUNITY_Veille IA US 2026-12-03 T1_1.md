@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[HexStrike]] - concept - dossiers/2026-11-26-1.md
+- [[MarkTechPost]] - concept - feuilletons/f-0031.md
 
 ## Live Query (requires Dataview plugin)
 

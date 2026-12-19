@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[battle.training]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[reyxnal-vector]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

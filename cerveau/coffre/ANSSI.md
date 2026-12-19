@@ -11,6 +11,7 @@ tags:
 # ANSSI
 
 ## Connections
+- [[Dossier Failles cryptographiques critiques découvertes par OpenAI et Anthropic]] - `references` [EXTRACTED]
 - [[ICAID]] - `references` [INFERRED]
 - [[PANAME]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]

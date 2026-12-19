@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0077.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Meta
 ---
 
 # Feuilleton: Débat intensifié et divergences internationales sur le contrôle de l'IA
@@ -19,4 +19,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Xi Jinping]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Meta

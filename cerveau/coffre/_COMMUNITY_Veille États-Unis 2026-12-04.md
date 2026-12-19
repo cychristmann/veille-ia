@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Veille États-Unis 2026-12-04
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Claude Duet]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[LLM]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
-- [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille France 2026-12-11  Agents IA et applications grand public]] - document - veilles/veille-ia-fr-2026-12-11-t3.md
-- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - document - veilles/veille-ia-dev-2026-12-11-t7.md
+- [[Agentic Shield]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[F5]] - concept - feuilletons/f-0074.md
+- [[Feuilleton F5 rachète Zenity]] - document - feuilletons/f-0074.md
+- [[Ironscales]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Veille Sécurité IA 2026-12-11 T1]] - document - veilles/veille-ia-sec-2026-12-11-t1.md
+- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t1.md
+- [[Zenity]] - concept - veilles/veille-ia-sec-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,15 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 2 edges to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Nscale]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
 
 ## Top bridge nodes
-- [[Claude Duet]] - degree 4, connects to 2 communities
-- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
-- [[LLM]] - degree 3, connects to 1 community
-- [[Nimble]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 8 communities
+- [[Microsoft 365 Copilot]] - degree 4, connects to 1 community
+- [[Agentic Shield]] - degree 3, connects to 1 community

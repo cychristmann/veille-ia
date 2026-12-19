@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "concept"
-community: "Veille France 2026-12-05"
+community: "AI Market Volatility"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/AI_Market_Volatility
 ---
 
 # NemesIIS
@@ -19,4 +19,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-14  Attaques AI‑driven sur infrastructures gouvernementales]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility

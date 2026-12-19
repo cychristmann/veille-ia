@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Veille France 2026-12-09 : Régulation et gouvernance
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
-- [[Formal]] - concept - dossiers/2026-12-18-3.md
-- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
-- [[Journal du Net]] - concept - dossiers/2026-12-09-2.md
-- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,19 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA_1]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 
 ## Top bridge nodes
-- [[Boursorama]] - degree 4, connects to 3 communities
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 2 communities
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 2 communities
-- [[Formal]] - degree 5, connects to 2 communities
-- [[Banque centrale européenne]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
+- [[Andrej Karpathy]] - degree 5, connects to 1 community

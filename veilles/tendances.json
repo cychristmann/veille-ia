@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-18T06:20+01:00",
+  "genere_a": "2026-12-19T06:13+01:00",
   "periode": {
-    "du": "2026-12-12",
-    "au": "2026-12-18",
+    "du": "2026-12-13",
+    "au": "2026-12-19",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,28 +13,37 @@
     "sec",
     "us"
   ],
-  "synthese": "Cette semaine a été marquée par une accélération majeure de l'actualité autour de l'intelligence artificielle, combinant lancements de nouveaux modèles et vagues de cyberattaques sophistiquées. Les États et les régulateurs renforcent leurs pressions, illustrées par des actions en justice aux États-Unis et des accords avec des géants comme Google. Parallèlement, le secteur de la sécurité s'organise face à l'essor des menaces pilotées par l'IA ciblant les gouvernements et les infrastructures. Les acteurs majeurs tels qu'OpenAI et Anthropic continuent de dominer les annonces, notamment dans le domaine de la biologie et de la régulation. Enfin, la course aux investissements massifs et au développement de puces spécialisées se poursuit activement à l'échelle internationale.",
+  "synthese": "Cette semaine a été marquée par une accélération majeure des lancements de nouveaux modèles d'intelligence artificielle et d'outils de codage par les géants du secteur comme OpenAI, Anthropic et Google. Les questions de régulation, de gouvernance mondiale et de sécurité sont devenues centrales, avec une multiplication des attaques et des failles ciblant directement les systèmes d'IA, les agents et les infrastructures cloud. Parallèlement, les investissements massifs dans les infrastructures, notamment les centres de données et les besoins énergétiques, continuent d'alimenter les débats économiques et politiques. Des initiatives scientifiques remarquables ont également vu le jour, notamment dans le domaine de la biologie moléculaire et des mathématiques appliquées. Enfin, les tensions autour de l'utilisation de l'IA dans les écoles et le marché du travail ont suscité des actions en justice et des accords financiers notables aux États-Unis.",
   "montants": [
     {
-      "nom": "Cyberattaques et sécurité de l'IA",
-      "explication": "Les menaces alimentées par l'intelligence artificielle se multiplient et ciblent directement les agences gouvernementales, les infrastructures critiques et les outils de développement. Cette augmentation des intrusions met en lumière de nouvelles failles exploitées par des agents IA.",
+      "nom": "Sécurité et failles des systèmes d'IA",
+      "explication": "Les cyberattaques ciblant directement les outils de codage, les proxys et les serveurs d'IA se multiplient, posant des risques accrus pour la chaîne d'approvisionnement logicielle. Cette menace croissante pousse les entreprises à renforcer rapidement leurs mesures de protection et à développer de nouveaux outils de défense.",
       "regions": [
-        "us",
         "fr",
-        "sec"
+        "us",
+        "cn"
       ]
     },
     {
       "nom": "Régulation et actions juridiques",
-      "explication": "Les gouvernements, les parquets et les autorités multiplient les poursuites et les initiatives pour encadrer les géants de l'IA. Entre lois strictes, accords avec la justice et volonté de créer de nouvelles agences de surveillance, la pression institutionnelle s'accentue.",
+      "explication": "Les États américains et divers organismes multiplient les actions en justice et les propositions de régulation pour encadrer le développement des technologies ultra-dangereuses. Ces mesures visent à imposer des limites strictes, notamment dans le secteur éducatif et pour la protection des données.",
       "regions": [
-        "us",
-        "fr"
+        "fr",
+        "us"
       ]
     },
     {
-      "nom": "Progrès en biologie et sciences",
-      "explication": "Les laboratoires et les grands acteurs de l'IA annoncent des percées significatives en biologie moléculaire et en modélisation scientifique, appuyées par des programmes de financement d'envergure. Ces avancées visent à résoudre des problèmes complexes en santé et en recherche.",
+      "nom": "IA en biologie et sciences",
+      "explication": "Les modèles d'intelligence artificielle démontrent des avancées significatives en biologie moléculaire et en mathématiques, avec des initiatives de recherche majeures financées par des acteurs de premier plan. Ces progrès ouvrent de nouvelles perspectives pour la résolution de problèmes scientifiques complexes.",
+      "regions": [
+        "fr",
+        "cn",
+        "us"
+      ]
+    },
+    {
+      "nom": "Investissements et infrastructures",
+      "explication": "La construction de centres de données et les besoins colossaux en puissance de calcul et en énergie mobilisent des financements de plusieurs milliards de dollars. Les entreprises technologiques sécurisent des partenariats massifs pour soutenir la croissance de leurs architectures d'IA.",
       "regions": [
         "us",
         "fr",
@@ -44,95 +53,101 @@
   ],
   "retombes": [
     {
-      "nom": "Puces Nvidia",
-      "explication": "Les mentions relatives à Nvidia et à ses livraisons de puces en Chine ont connu un net recul par rapport à la période précédente. Le débat s'est temporairement déplacé vers d'autres priorités stratégiques et matérielles.",
+      "nom": "Hugging Face",
+      "explication": "Alors qu'il était présent dans les mentions lors de la période précédente avec plusieurs occurrences, cet acteur ne fait plus l'objet de titres marquants dans la veille récente.",
       "regions": [
-        "cn",
-        "fr"
+        "us"
+      ]
+    },
+    {
+      "nom": "Alibaba",
+      "explication": "Les discussions et actualités autour d'Alibaba, qui étaient notables lors de la période précédente, ont fortement diminué au profit d'autres acteurs du marché.",
+      "regions": [
+        "cn"
       ]
     }
   ],
   "a_surveiller": [
-    "L'évolution des poursuites judiciaires engagées par les États américains contre OpenAI, Anthropic et Google.",
-    "La mise en place potentielle de nouvelles agences fédérales de surveillance de l'IA aux États-Unis.",
-    "Les répercussions des cyberattaques récentes pilotées par l'IA sur la sécurité des infrastructures critiques.",
-    "Les suites données aux initiatives d'Anthropic et d'OpenAI en matière de recherche biologique et de sécurité des modèles."
+    "L'évolution des négociations réglementaires et des poursuites judiciaires engagées par les États américains contre les entreprises d'intelligence artificielle.",
+    "La persistance des failles de sécurité et des attaques ciblant les agents de codage et les infrastructures d'IA.",
+    "Les retombées des investissements massifs dans les centres de données et l'approvisionnement énergétique pour les infrastructures de calcul.",
+    "Les avancées des nouveaux modèles multimodaux et de leurs applications dans les secteurs scientifiques et professionnels."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 107,
-      "mentions_precedentes": 103
+      "mentions": 126,
+      "mentions_precedentes": 100
     },
     {
       "nom": "OpenAI",
-      "mentions": 95,
-      "mentions_precedentes": 78
+      "mentions": 107,
+      "mentions_precedentes": 72
     },
     {
       "nom": "Google",
-      "mentions": 79,
-      "mentions_precedentes": 65
+      "mentions": 91,
+      "mentions_precedentes": 63
     },
     {
       "nom": "Microsoft",
-      "mentions": 61,
+      "mentions": 56,
       "mentions_precedentes": 57
     },
     {
       "nom": "Nvidia",
-      "mentions": 31,
-      "mentions_precedentes": 46
+      "mentions": 33,
+      "mentions_precedentes": 39
+    },
+    {
+      "nom": "Meta",
+      "mentions": 23,
+      "mentions_precedentes": 18
     },
     {
       "nom": "Amazon",
-      "mentions": 25,
-      "mentions_precedentes": 46
+      "mentions": 20,
+      "mentions_precedentes": 50
     },
     {
       "nom": "DeepSeek",
       "mentions": 20,
-      "mentions_precedentes": 6
+      "mentions_precedentes": 7
     },
     {
       "nom": "Apple",
-      "mentions": 15,
+      "mentions": 17,
       "mentions_precedentes": 9
     },
     {
-      "nom": "Meta",
-      "mentions": 14,
-      "mentions_precedentes": 18
-    },
-    {
       "nom": "xAI",
-      "mentions": 13,
-      "mentions_precedentes": 8
+      "mentions": 10,
+      "mentions_precedentes": 11
     },
     {
       "nom": "Mistral",
-      "mentions": 6,
-      "mentions_precedentes": 5
+      "mentions": 9,
+      "mentions_precedentes": 4
     },
     {
       "nom": "Alibaba",
-      "mentions": 4,
-      "mentions_precedentes": 17
+      "mentions": 3,
+      "mentions_precedentes": 14
     },
     {
       "nom": "ByteDance",
       "mentions": 2,
-      "mentions_precedentes": 8
-    },
-    {
-      "nom": "Hugging Face",
-      "mentions": 1,
-      "mentions_precedentes": 5
+      "mentions_precedentes": 6
     },
     {
       "nom": "Union européenne",
       "mentions": 1,
       "mentions_precedentes": 5
+    },
+    {
+      "nom": "Hugging Face",
+      "mentions": 0,
+      "mentions_precedentes": 4
     }
   ]
 }

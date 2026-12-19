@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[GPT-6 Cyber]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
-- [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - document - veilles/veille-ia-dev-2026-12-12-t3.md
-- [[orjson]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

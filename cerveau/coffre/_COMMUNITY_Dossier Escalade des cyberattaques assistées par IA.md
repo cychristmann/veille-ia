@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Dossier: Escalade des cyberattaques assistées par IA
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI-Assisted Cyberattacks]] - concept - dossiers/2026-12-12-1.md
-- [[Cyberattaque  les sites de l'Assurance chômage piratés dans 17 États américains]] - document - dossiers/2026-12-12-1.md
-- [[Dossier Escalade des cyberattaques assistées par IA]] - document - dossiers/2026-12-12-1.md
-- [[Face aux pirates dopés à l'IA, les Etats cherchent la parade et misent sur une riposte technologique]] - document - dossiers/2026-12-12-1.md
-- [[L'armée américaine affirme que ses systèmes informatiques sont sécurisés, après une possible cyberattaque]] - document - dossiers/2026-12-12-1.md
-- [[Pentagon]] - concept - dossiers/2026-12-12-1.md
-- [[Trump Federal Cybersecurity Memorandum]] - concept - dossiers/2026-12-12-1.md
-- [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - document - dossiers/2026-12-12-1.md
+- [[AI Omnibus]] - concept - dossiers/2026-12-02-2.md
+- [[Commission LIBE]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act (DSA)]] - concept - dossiers/2026-12-02-2.md
+- [[Directive européenne de 2024 sur les violences faites aux femmes]] - concept - dossiers/2026-12-02-2.md
+- [[Dossier Impact des nouvelles régulations européennes]] - document - dossiers/2026-12-08-3.md
+- [[EU AI Act]] - concept - dossiers/2026-12-08-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +22,14 @@ members: 8
 TABLE source_file, type FROM #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Commission LIBE]] - degree 6, connects to 4 communities
+- [[EU AI Act]] - degree 2, connects to 1 community

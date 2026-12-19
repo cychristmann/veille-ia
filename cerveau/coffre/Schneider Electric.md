@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t3.md"
 type: "concept"
-community: "Veille France 2026-12-09 : Régulation et gouvernance"
+community: "Veille France 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
+  - community/Veille_France_2026-12-09
 ---
 
 # Schneider Electric
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-09

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t3.md"
 type: "code"
-community: "Cisco"
+community: "Shirudo"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Shirudo
 ---
 
 # Crimson Ray
@@ -14,4 +14,4 @@ tags:
 - [[Cisco]] - `conceptually_related_to` [EXTRACTED]
 - [[Splunk]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Cisco
+#graphify/code #graphify/EXTRACTED #community/Shirudo

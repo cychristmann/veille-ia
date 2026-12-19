@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "concept"
-community: "FBI"
+community: "CVE-2026-140097"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/CVE-2026-140097
 ---
 
 # AI Hulud
@@ -19,4 +19,4 @@ tags:
 - [[Veille Chine 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097

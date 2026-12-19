@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Nscale
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Caterpillar]] - concept - veilles/veille-ia-us-2026-12-10-t2.md
-- [[Nscale]] - concept - dossiers/2026-11-19-3.md
-- [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - document - veilles/veille-ia-us-2026-12-10-t2.md
-- [[Veille États-Unis 2026-12-11  Marchés, financement et enjeux économiques]] - document - veilles/veille-ia-us-2026-12-11-t2.md
+- [[Cloudflare]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Cloudflare Search for Agents]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Harvey C. Jones]] - concept - dossiers/2026-11-12-1.md
+- [[Nebius]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Pfizer]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Synopsys]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Veille États-Unis 2026-12-09  Investissements et marchés]] - document - veilles/veille-ia-us-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Nscale]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - degree 2, connects to 1 community
+- [[Cloudflare]] - degree 5, connects to 2 communities
+- [[Nebius]] - degree 3, connects to 1 community
+- [[Harvey C. Jones]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t6.md"
 type: "document"
-community: "Hugging Face"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Veille_France_2026-12-10
 ---
 
 # Veille États-Unis 2026-12-11 T6
@@ -20,4 +20,4 @@ tags:
 - [[Randstad]] - `references` [EXTRACTED]
 - [[Sakana AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-10

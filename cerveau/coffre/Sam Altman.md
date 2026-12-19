@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
+source_file: "veilles/veille-ia-us-2026-12-07-t2.md"
 type: "concept"
-community: "YouTube"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Sam_Altman
 ---
 
 # Sam Altman
@@ -20,7 +20,6 @@ tags:
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `references` [EXTRACTED]
-- [[Skydive]] - `references` [EXTRACTED]
 - [[Sénat australien]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-07]] - `references` [EXTRACTED]
@@ -28,4 +27,4 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

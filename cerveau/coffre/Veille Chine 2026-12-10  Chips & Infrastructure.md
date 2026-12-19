@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t1.md"
 type: "document"
-community: "Greenlight"
+community: "US Congress"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Greenlight
+  - community/US_Congress
 ---
 
 # Veille Chine 2026-12-10 : Chips & Infrastructure
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Greenlight
+#graphify/document #graphify/EXTRACTED #community/US_Congress

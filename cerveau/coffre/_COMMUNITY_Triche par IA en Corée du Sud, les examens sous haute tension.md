@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Triche par IA en Corée du Sud, les examens sous haute tension
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LG]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
-- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[CAC 40]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 

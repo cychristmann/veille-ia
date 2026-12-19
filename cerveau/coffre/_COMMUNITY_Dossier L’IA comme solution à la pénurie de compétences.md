@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Dossier: L’IA comme solution à la pénurie de compétences
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dossier L’IA comme solution à la pénurie de compétences]] - document - dossiers/2026-12-06-3.md
-- [[devdiscourse.com]] - document - dossiers/2026-12-06-3.md
-- [[digitaljournal.com]] - document - dossiers/2026-12-06-3.md
-- [[hr.economictimes.indiatimes.com]] - document - dossiers/2026-12-06-3.md
-- [[lemondeinformatique.fr]] - concept - dossiers/2026-11-28-2.md
+- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Dossier Escalade des cyberattaques assistées par IA_1]]
-- 1 edge to [[_COMMUNITY_Dossier L’impact de l’automatisation par l’IA]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Dossier L’IA comme solution à la pénurie de compétences]] - degree 6, connects to 2 communities
-- [[lemondeinformatique.fr]] - degree 2, connects to 1 community
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community

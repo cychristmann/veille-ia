@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t3.md"
 type: "concept"
-community: "Epic Games"
+community: "Agent Investigations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Agent_Investigations
 ---
 
 # Epic Games
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GTA 6]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Epic_Games
+#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations

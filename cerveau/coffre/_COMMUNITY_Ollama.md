@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Ollama
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[LinkedIn]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Claude Duet]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[LLM]] - code - veilles/veille-ia-dev-2026-12-11-t7.md
+- [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille France 2026-12-11  Agents IA et applications grand public]] - document - veilles/veille-ia-fr-2026-12-11-t3.md
+- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - document - veilles/veille-ia-dev-2026-12-11-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 3 communities
-- [[Gasgoo]] - degree 3, connects to 1 community
+- [[Claude Duet]] - degree 4, connects to 2 communities
+- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
+- [[Ollama]] - degree 5, connects to 1 community
+- [[LLM]] - degree 3, connects to 1 community

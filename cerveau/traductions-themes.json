@@ -46,6 +46,7 @@
  "Enterprise AI Software": "logiciels IA pour entreprises",
  "F5 BIG-IP APM": "gestionnaire d'accès F5",
  "Fabula Rasa": "table rase sur les récits",
+ "Feuilleton : Découverte de failles cryptographiques par OpenAI et Anthropic": "failles cryptographiques chez OpenAI et Anthropic",
  "Feuilleton: Crise de direction chez Nvidia et scandale des puces IA": "Crise de direction chez Nvidia",
  "Feuilleton: Interdiction des applications et IA de deepfakes non consentis dans l'UE": "interdiction des deepfakes non consentis",
  "Feuilleton: Nouvelles régulations européennes sur les deepfakes": "dossier sur les régulations européennes",
@@ -62,6 +63,8 @@
  "MCP": "protocole de connexion machine",
  "Media Streaming AI": "IA pour streaming média",
  "Military AI Center (Rennes)": "Centre d'IA militaire de Rennes",
+ "National Security Agency (NSA)": "agence de sécurité nationale",
+ "Notebookcheck.fr": "site d'actualités technologiques",
  "Nvidia": "Nvidia",
  "Qwen4-Max": "modèle qwen4-max",
  "Régulation de l'IA en Chine": "régulation de l'IA chinoise",
@@ -72,5 +75,6 @@
  "Veille États-Unis 2026-11-10 T7": "veille états-unis thème 7",
  "Wentou Holdings": "Wentou Holdings",
  "rotek.fr": "Actualités technologiques rotek.fr",
+ "每日经济新闻": "actualités économiques quotidiennes",
  "西北农林科技大学": "université d'agriculture et sylviculture"
 }

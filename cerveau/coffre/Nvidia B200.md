@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "Greenlight"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Greenlight
+  - community/US_Congress
 ---
 
 # Nvidia B200
@@ -14,4 +14,4 @@ tags:
 - [[Gigabyte]] - `references` [EXTRACTED]
 - [[KT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Greenlight
+#graphify/concept #graphify/EXTRACTED #community/US_Congress

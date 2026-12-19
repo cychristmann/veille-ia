@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t5.md"
 type: "document"
-community: "Gemini 4 Live"
+community: "Veille États-Unis 2026-11-09 : Régulation et politiques publiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Live
+  - community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques
 ---
 
 # Veille États-Unis 2026-12-09 : Éducation et société
@@ -18,4 +18,4 @@ tags:
 - [[AI is changing what it means to be educated. Schools need to catch up]] - `references` [EXTRACTED]
 - [[Impact of AI on Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Live
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques

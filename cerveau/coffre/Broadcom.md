@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-17-2.md"
-type: "concept"
-community: "SpaceX"
+source_file: "feuilletons/f-0003.md"
+type: "code"
+community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 ---
 
 # Broadcom
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA

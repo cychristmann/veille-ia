@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t6.md"
 type: "document"
-community: "Commission européenne"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Commission_européenne
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Veille Outils & code 2026-12-18 (t6)
@@ -16,4 +16,4 @@ tags:
 - [[Nemotron 3.5]] - `references` [EXTRACTED]
 - [[fal (acquisition of Stencil Labs)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Commission_européenne
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

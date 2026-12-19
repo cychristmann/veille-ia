@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05 (t4)"
+community: "AI Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05_t4
+  - community/AI_Infrastructure
 ---
 
 # Bureau de la sécurité nationale (Corée du Sud)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Escalade des cyber-attaques assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4
+#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure

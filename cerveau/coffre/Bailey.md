@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Bailey"
+community: "Sécurité et risques de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bailey
+  - community/Sécurité_et_risques_de_lIA
 ---
 
 # Bailey
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bank of England]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bailey
+#graphify/concept #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
