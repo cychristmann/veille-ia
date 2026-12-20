@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Veille France 2026-11-19
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Cyera Ltd.]] - concept - veilles/veille-ia-us-2026-12-17-t2.md
+- [[DOJ]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-14-t4.md
+- [[Getty Images]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Gov. Abigail Spanberger]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[PromptArmor]] - concept - veilles/veille-ia-us-2026-12-17-t2.md
+- [[Stability AI]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - document - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - document - veilles/veille-ia-us-2026-12-17-t2.md
+- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +26,19 @@ members: 9
 TABLE source_file, type FROM #community/Veille_France_2026-11-19
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+
+## Top bridge nodes
+- [[DOJ]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - degree 4, connects to 1 community
+- [[Ethereum]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
-community: "Hugging Face"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/NSA
 ---
 
 # US States
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hugging_Face
+#graphify/concept #graphify/EXTRACTED #community/NSA

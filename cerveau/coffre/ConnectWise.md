@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-16-1.md"
 type: "concept"
-community: "Your Algorithm"
+community: "altspark Inc."
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Your_Algorithm
+  - community/altspark_Inc
 ---
 
 # ConnectWise
 
-#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm
+#graphify/concept #graphify/EXTRACTED #community/altspark_Inc

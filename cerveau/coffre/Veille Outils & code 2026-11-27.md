@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
+community: "Veille France 2026-12-09 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
 ---
 
 # Veille Outils & code 2026-11-27
@@ -26,4 +26,4 @@ tags:
 - [[nexos.ai]] - `references` [EXTRACTED]
 - [[vLLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
-- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
+- [[Odystoria]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[William Mocaër]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

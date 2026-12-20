@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[How much of the AI hype is real]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Iowa’s prison system is using AI to try to reduce recidivism]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Microsoft AI chief alarmed at pace of development]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[New AI Agent Added to Meredith.edu]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Robot dogs, drones and data China’s AI-driven, connected vision of future warfare]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[The AI winners and losers of 2026]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Veille États-Unis 2026-12-14]] - document - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Victorian election AI audit finds chatbots could influence how people vote]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 

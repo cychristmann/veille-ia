@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+  - community/SpaceX
 ---
 
 # Open Secure AI Alliance
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

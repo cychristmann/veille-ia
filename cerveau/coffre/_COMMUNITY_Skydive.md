@@ -1,16 +1,20 @@
 ---
 type: community
-members: 3
+members: 7
 ---
 
 # Skydive
 
-**Members:** 3 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Blackwell GPU]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[Grace CPU]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[RTX Spark]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
+- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
+- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
+- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
+- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
+- [[Skydive]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
+- [[macOS]] - concept - dossiers/2026-12-16-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
 
 ## Top bridge nodes
-- [[RTX Spark]] - degree 3, connects to 1 community
+- [[Skydive]] - degree 8, connects to 3 communities
+- [[macOS]] - degree 2, connects to 1 community
+- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community

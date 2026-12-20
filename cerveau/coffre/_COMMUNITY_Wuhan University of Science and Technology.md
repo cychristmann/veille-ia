@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[UNISOC]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Veille France 2026-12-19  Autres articles]] - document - veilles/veille-ia-fr-2026-12-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 

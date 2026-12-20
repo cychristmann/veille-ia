@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t2.md"
 type: "document"
-community: "Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine"
+community: "Propriété intellectuelle et IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine
+  - community/Propriété_intellectuelle_et_IA
 ---
 
 # Veille Chine 2026-12-09 : Modèles et performances
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Modèles d'IA et Benchmarks]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine
+#graphify/document #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA

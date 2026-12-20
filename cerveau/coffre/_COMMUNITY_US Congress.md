@@ -28,9 +28,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_SMART AI System]]
+- 1 edge to [[_COMMUNITY_FAA]]
 
 ## Top bridge nodes
 - [[US Congress]] - degree 11, connects to 4 communities

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Sun Junhan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
-- [[Yann LeCun]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Anti-AI Movement]] - concept - veilles/veille-ia-cn-2026-12-20-t5.md
+- [[Veille Chine 2026-12-20  Sécurité et risques]] - document - veilles/veille-ia-cn-2026-12-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 

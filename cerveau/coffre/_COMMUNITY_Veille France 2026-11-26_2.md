@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Claude Plugins API]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[FXCubic MCP Server]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Nanolize]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Oracle Database]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Tabular Foundation Models]] - concept - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Veille Outils & code 2026-12-15 T6]] - document - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Xcode 27.3]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Discovery Loop]] - concept - feuilletons/f-0072.md
+- [[Feuilleton  Discovery Loop lève 1,2 milliard de dollars pour la science par l'IA]] - document - feuilletons/f-0072.md
+- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
 
 ## Top bridge nodes
-- [[Xcode 27.3]] - degree 3, connects to 1 community
-- [[FXCubic MCP Server]] - degree 2, connects to 1 community
+- [[Discovery Loop]] - degree 8, connects to 3 communities
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community

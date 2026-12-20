@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t4.md"
 type: "document"
-community: "AI Infrastructure"
+community: "Ascend"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/Ascend
 ---
 
 # Veille États-Unis 2026-11-27 : Marchés financiers et investissements IA
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `cites` [EXTRACTED]
 - [[Oracle]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/document #graphify/EXTRACTED #community/Ascend

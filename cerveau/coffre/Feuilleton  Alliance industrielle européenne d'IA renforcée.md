@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "document"
-community: "Veille France 2026-12-04"
+community: "ASML"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/ASML
 ---
 
 # Feuilleton : Alliance industrielle européenne d'IA renforcée
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alliance européenne de l'IA industrielle]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/ASML

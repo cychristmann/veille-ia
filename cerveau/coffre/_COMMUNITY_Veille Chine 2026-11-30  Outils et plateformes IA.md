@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Gemini Decisions]] - concept - feuilletons/f-0010.md
+- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Snowflake]]
+- 1 edge to [[_COMMUNITY_Kimi]]
+- 1 edge to [[_COMMUNITY_Signal]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 3 communities
-- [[WPS]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-12]] - degree 14, connects to 4 communities
+- [[Gemini Decisions]] - degree 3, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  DeepMind présente Gemini Robotics 2.5]] - document - feuilletons/f-0010.md
+- [[AirPlus]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 

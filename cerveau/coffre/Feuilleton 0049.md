@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "document"
-community: "Veille France 2026-12-05"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Lenovo
 ---
 
 # Feuilleton 0049
@@ -14,4 +14,4 @@ tags:
 - [[Turing Architecture]] - `references` [EXTRACTED]
 - [[Xpeng]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Lenovo

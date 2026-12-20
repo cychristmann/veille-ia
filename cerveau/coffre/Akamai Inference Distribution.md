@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-06 : Infrastructure, déploiement et monitoring"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Akamai Inference Distribution
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-06__Infrastructure_déploiement_et_monitoring
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

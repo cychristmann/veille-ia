@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Crunchbase]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Veille France 2026-12-14  Investissements, marchés et compétitivité]] - document - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[CVE-2025-3248]] - concept - dossiers/2026-11-21-1.md
+- [[JadePuffer]] - concept - dossiers/2026-11-21-1.md
 
 ## Live Query (requires Dataview plugin)
 

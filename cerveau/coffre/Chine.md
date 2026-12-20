@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-15-1.md"
 type: "concept"
-community: "Veille Chine 2026-12-01"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01
+  - community/YouTube
 ---
 
 # Chine
@@ -18,4 +18,4 @@ tags:
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01
+#graphify/concept #graphify/EXTRACTED #community/YouTube

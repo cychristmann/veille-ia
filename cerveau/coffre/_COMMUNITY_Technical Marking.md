@@ -1,18 +1,24 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Technical Marking
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - document - dossiers/2026-12-01-1.md
-- [[Article 50]] - concept - dossiers/2026-11-17-1.md
-- [[JDN]] - concept - dossiers/2026-11-17-1.md
-- [[Midjourney]] - concept - dossiers/2026-12-04-2.md
-- [[Technical Marking]] - concept - dossiers/2026-12-04-2.md
+- [[AI-assisted Cybersecurity Threats]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Bill Gates]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
+- [[CGI]] - concept - dossiers/2026-12-10-2.md
+- [[Dossier Cyberattaques massives assistées par IA]] - document - dossiers/2026-12-10-2.md
+- [[MI6]] - concept - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[Relevé AWS du 3 décembre 2026]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[US Department of Labor]] - concept - dossiers/2026-12-10-2.md
+- [[US Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-06-t2.md
+- [[Veille États-Unis 2026-12-10]] - document - veilles/veille-ia-us-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Dossier  IA générative  un nouveau vecteur de menaces nucléaires_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
 
 ## Top bridge nodes
-- [[Technical Marking]] - degree 6, connects to 4 communities
-- [[Article 50]] - degree 5, connects to 1 community
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
+- [[Bill Gates]] - degree 5, connects to 2 communities
+- [[Dossier Cyberattaques massives assistées par IA]] - degree 4, connects to 2 communities

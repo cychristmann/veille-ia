@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Nature NeurIPS AI Research Analysis]] - concept - veilles/veille-ia-cn-2026-12-19-t4.md
-- [[Veille Chine 2026-12-19  IA et société  culture]] - document - veilles/veille-ia-cn-2026-12-19-t4.md
+- [[Oku Dating Platform]] - concept - veilles/veille-ia-dev-2026-11-16-t6.md
+- [[Veille Outils & code 2026-11-16  Autres articles]] - document - veilles/veille-ia-dev-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

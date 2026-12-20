@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Barracuda]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[博迈科]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

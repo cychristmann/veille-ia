@@ -1,19 +1,30 @@
 ---
 type: community
-members: 6
+members: 17
 ---
 
 # Veille Chine 2026-12-02
 
-**Members:** 6 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[CISA Warning on Agentic Offensive Frameworks]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[EU AI Act Nudification Ban]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Microsoft CyberStrikeAI ISP Breach]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[NSA Post-Quantum Cryptography Advisory]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Patients Before Algorithms Act]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
-- [[Veille États-Unis 2026-12-02  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-02-t1.md
+- [[AI Omnibus]] - concept - dossiers/2026-12-02-2.md
+- [[Commission LIBE]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act (DSA)]] - concept - dossiers/2026-12-02-2.md
+- [[Directive européenne de 2024 sur les violences faites aux femmes]] - concept - dossiers/2026-12-02-2.md
+- [[Dossier Impact des nouvelles régulations européennes]] - document - dossiers/2026-12-08-3.md
+- [[EU AI Act]] - concept - dossiers/2026-12-08-3.md
+- [[Gemini 4 Live Translate]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
+- [[NVIDIA GTC]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
+- [[PICO Space Pro]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
+- [[Qoder]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
+- [[Quick BI]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[Veille Chine 2026-12-02]] - document - veilles/veille-ia-cn-2026-12-02-t4.md
+- [[中旗股份]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[深圳华强]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[瀚海学堂]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[雅砻江公司]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +32,17 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-02
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-02]] - degree 14, connects to 4 communities
+- [[Commission LIBE]] - degree 6, connects to 4 communities

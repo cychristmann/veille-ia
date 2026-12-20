@@ -18,7 +18,7 @@ members: 12
 - [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
 - [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
 - [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
 - [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
 
 ## Live Query (requires Dataview plugin)
@@ -29,12 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
 - [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities

@@ -1,23 +1,31 @@
 ---
 type: community
-members: 10
+members: 18
 ---
 
 # Veille Chine 2026-11-26
 
-**Members:** 10 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
+- [[AI and Humanoid Robot Psychology]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Bilibili AI Open Source Pioneer Program]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Cairn AI Platform]] - concept - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Doubao AI Colleague]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Mengyuan AI]] - concept - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Nengke Technology]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Veille Chine 2026-11-23  Santé et médecine assistées par l'IA]] - document - veilles/veille-ia-cn-2026-11-23-t2.md
+- [[Veille Chine 2026-11-24  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[Veille Chine 2026-12-05  Applications de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Veille Chine 2026-12-05  Autres articles]] - document - veilles/veille-ia-cn-2026-12-05-t6.md
+- [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - document - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[Zhong Nanshan]] - concept - veilles/veille-ia-cn-2026-12-05-t3.md
+- [[Zu Jun]] - concept - veilles/veille-ia-cn-2026-12-05-t4.md
+- [[大连理工大学应用人工智能联合实验室]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[江西上线具身智能软件工厂]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[简知科技]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[蚂蚁阿福]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
+- [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - concept - veilles/veille-ia-cn-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +33,9 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-26
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude Code]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-05  Autres articles]] - degree 5, connects to 1 community

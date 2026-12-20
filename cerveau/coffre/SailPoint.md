@@ -1,16 +1,17 @@
 ---
 source_file: "feuilletons/f-0076.md"
-type: "concept"
-community: "GPT-6.3 Astra"
+type: "code"
+community: "Apple"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Apple
 ---
 
 # SailPoint
 
 ## Connections
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
+- [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/code #graphify/EXTRACTED #community/Apple

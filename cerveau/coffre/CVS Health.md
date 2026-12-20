@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "code"
-community: "L&T Technology Services"
+community: "Epic Games"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LT_Technology_Services
+  - community/Epic_Games
 ---
 
 # CVS Health
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LT_Technology_Services
+#graphify/code #graphify/EXTRACTED #community/Epic_Games

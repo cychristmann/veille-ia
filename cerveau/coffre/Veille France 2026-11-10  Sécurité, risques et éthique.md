@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t5.md"
 type: "document"
-community: "Mistral AI"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # Veille France 2026-11-10 : Sécurité, risques et éthique
@@ -15,4 +15,4 @@ tags:
 - [[Mistral AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t5.md"
 type: "document"
-community: "Enterprise RAG Systems"
+community: "Beijing University of Posts and Telecommunications"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Enterprise_RAG_Systems
+  - community/Beijing_University_of_Posts_and_Telecommunications
 ---
 
 # Veille Outils & code 2026-11-16 : Recherche, méthodologies et analyses d’agents IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Enterprise RAG Systems]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Enterprise_RAG_Systems
+#graphify/document #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications

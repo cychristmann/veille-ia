@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-09-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-08"
+community: "Copilot Fusion"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-08
+  - community/Copilot_Fusion
 ---
 
 # Copilot Fusion
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-12-15 T4]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08
+#graphify/concept #graphify/EXTRACTED #community/Copilot_Fusion

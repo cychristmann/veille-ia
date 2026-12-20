@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t2.md"
 type: "concept"
-community: "Granite Docling V2"
+community: "Edge0-145B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Granite_Docling_V2
+  - community/Edge0-145B
 ---
 
 # Edge0-145B
 
-#graphify/concept #graphify/EXTRACTED #community/Granite_Docling_V2
+#graphify/concept #graphify/EXTRACTED #community/Edge0-145B

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t6.md"
 type: "concept"
-community: "Impact sociétal de l'IA"
+community: "Allspring Global Investments"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Impact_sociétal_de_lIA
+  - community/Allspring_Global_Investments
 ---
 
 # Beijing AI Agent Conference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments

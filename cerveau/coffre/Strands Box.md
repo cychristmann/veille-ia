@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "GPT-6.3 Astra"
+community: "Apple"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Apple
 ---
 
 # Strands Box
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/code #graphify/EXTRACTED #community/Apple

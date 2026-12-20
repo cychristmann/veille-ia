@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Feuilleton: Compromission du Microsoft Agent Framework
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
-- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
-- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Global Funds Bet on ‘New India’ in Search of Growth Beyond AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Global education leaders gather at UH Mānoa to explore AI‘s impact]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[KU pursues its first AI bachelor’s degree]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Kaiser nurses plan holiday strike at California hospitals over AI use]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Retail AI Done Right Balancing Smart Automation with Human Connection]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Saint Mary’s joins Indiana colleges in $30.2 million AI initiative]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Should AI chatbots be integrated into children's toys]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[The AI Elite Are Preparing for Eternal Life, While Writing Off Yours]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[USI Alumnus Combines Computer Science, AI and Entrepreneurship to Build Financial Literacy App for Kids]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - document - veilles/veille-ia-us-2026-12-19-t4.md
+- [[What Will It Take to Trust AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +29,3 @@ members: 15
 TABLE source_file, type FROM #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_AI Market Volatility]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-30]] - degree 12, connects to 4 communities
-- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
-- [[IA agentique]] - degree 2, connects to 1 community
-- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

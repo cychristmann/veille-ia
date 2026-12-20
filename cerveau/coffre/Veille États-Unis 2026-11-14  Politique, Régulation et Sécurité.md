@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t5.md"
 type: "document"
-community: "AI Agents"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Google
 ---
 
 # Veille États-Unis 2026-11-14 : Politique, Régulation et Sécurité
@@ -14,4 +14,4 @@ tags:
 - [[Coinbase]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Agents
+#graphify/document #graphify/EXTRACTED #community/Google

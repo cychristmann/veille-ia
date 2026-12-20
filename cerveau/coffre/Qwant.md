@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Claude"
+community: "AI Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/AI_Infrastructure
 ---
 
 # Qwant
@@ -19,4 +19,4 @@ tags:
 - [[Staan]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure

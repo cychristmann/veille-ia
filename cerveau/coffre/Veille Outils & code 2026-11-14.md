@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t2.md"
 type: "document"
-community: "Datasette"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Copilot
 ---
 
 # Veille Outils & code 2026-11-14
@@ -22,4 +22,4 @@ tags:
 - [[NVIDIA NeMo Switchyard]] - `references` [EXTRACTED]
 - [[Perplexity Decider v1.3]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette
+#graphify/document #graphify/EXTRACTED #community/Copilot

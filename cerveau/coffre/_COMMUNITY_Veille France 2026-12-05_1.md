@@ -1,23 +1,18 @@
 ---
 type: community
-members: 10
+members: 5
 ---
 
 # Veille France 2026-12-05
 
-**Members:** 10 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Claude Apps]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[GPTZero]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[RTX 3050]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[San José State University]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[SkatterBencher]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Veille France 2026-12-05]] - document - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[daa International]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,17 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Datasette Agent]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-05]] - degree 19, connects to 8 communities
-- [[SkatterBencher]] - degree 4, connects to 2 communities
-- [[daa International]] - degree 3, connects to 1 community
+- [[Débats à Saint-Tropez]] - degree 5, connects to 1 community

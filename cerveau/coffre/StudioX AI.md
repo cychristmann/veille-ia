@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "Veille Chine 2026-11-27 : IA industrielle et automobile"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
 ---
 
 # StudioX AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile

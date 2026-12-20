@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[Florida Legislature]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
+- [[South Korea Financial Supervisory Service (FSS)]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
+- [[South Korean Ministry of Education]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
+- [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - document - veilles/veille-ia-us-2026-11-22-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[États-Unis]] - degree 3, connects to 1 community

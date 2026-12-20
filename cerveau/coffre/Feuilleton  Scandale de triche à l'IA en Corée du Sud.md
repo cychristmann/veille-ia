@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0040.md"
 type: "document"
-community: "FBI"
+community: "Veille Outils & code 2026-12-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Outils__code_2026-12-16
 ---
 
 # Feuilleton : Scandale de triche à l'IA en Corée du Sud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Scandale de triche à l'IA en Corée du Sud]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16

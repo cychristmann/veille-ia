@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t1.md"
 type: "concept"
-community: "Parallel AI"
+community: "CVE-2025-3248"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Parallel_AI
+  - community/CVE-2025-3248
 ---
 
 # Black Falcon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Wan 4.0]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Parallel_AI
+#graphify/concept #graphify/INFERRED #community/CVE-2025-3248

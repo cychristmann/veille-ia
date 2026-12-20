@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-15 T5"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15_T5
+  - community/SpaceX
 ---
 
 # Veille États-Unis 2026-12-12
@@ -19,4 +19,4 @@ tags:
 - [[Rivian]] - `references` [EXTRACTED]
 - [[TrustHouse.AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T5
+#graphify/document #graphify/EXTRACTED #community/SpaceX

@@ -10,7 +10,7 @@ members: 7
 ## Members
 - [[John Williams]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
 - [[Tiff Macklem]] - concept - veilles/veille-ia-fr-2026-12-16-t4.md
-- [[Veille Chine 2026-12-15]] - document - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Veille Chine 2026-12-15]] - document - veilles/veille-ia-cn-2026-12-15-t4.md
 - [[Veille France 2026-12-16  IA et cybersécurité  risques]] - document - veilles/veille-ia-fr-2026-12-16-t4.md
 - [[安凯微 (Ankai Micro)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
 - [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-15]] - degree 7, connects to 3 communities

@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
+- [[iFlytek (科大讯飞)]] - degree 2, connects to 1 community

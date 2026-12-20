@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t1.md"
 type: "document"
-community: "AI Infrastructure"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/SAP
 ---
 
 # Veille France 2026-12-07 : Régulation et politique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Commission européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/document #graphify/EXTRACTED #community/SAP

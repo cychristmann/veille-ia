@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille France 2026-12-09 : Régulation et gouvernance
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_SAP]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
-- [[Andrej Karpathy]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 3 communities
+- [[WPS]] - degree 2, connects to 1 community

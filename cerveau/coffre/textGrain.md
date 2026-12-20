@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # textGrain
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

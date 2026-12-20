@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Verda"
+community: "DERM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Verda
+  - community/DERM
 ---
 
 # Lumbra
 
-#graphify/concept #graphify/EXTRACTED #community/Verda
+#graphify/concept #graphify/EXTRACTED #community/DERM

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-13-2.md"
 type: "concept"
-community: "Intel"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/NVIDIA
 ---
 
 # US Restrictions on AI Chips
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[SMIC]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

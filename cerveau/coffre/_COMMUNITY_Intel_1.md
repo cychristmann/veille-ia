@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Intel
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Feuilleton SMIC anticipe une pénurie de capacité IA jusqu’en 2028]] - document - feuilletons/f-0016.md
-- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SMIC]] - concept - veilles/veille-ia-fr-2026-11-15-t1.md
-- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[US Restrictions on AI Chips]] - concept - dossiers/2026-11-13-2.md
-- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille France 2026-11-15  Industrie & matériel]] - document - veilles/veille-ia-fr-2026-11-15-t1.md
-- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[CIANum]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Figma]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Gist LLM Defects]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Mistral Large 4]] - concept - dossiers/2026-12-11-3.md
+- [[OVH]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Olala]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
+- [[SkipLabs]] - concept - dossiers/2026-12-08-1.md
+- [[Taylor Finley]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[Veille France 2026-12-07]] - document - veilles/veille-ia-fr-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,18 +30,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T5]]
+- 2 edges to [[_COMMUNITY_AI Infrastructure]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-13]] - degree 17, connects to 8 communities
-- [[Veille France 2026-11-15  Industrie & matériel]] - degree 4, connects to 3 communities
-- [[SMIC]] - degree 5, connects to 1 community
-- [[US Restrictions on AI Chips]] - degree 2, connects to 1 community
+- [[Mistral]] - degree 13, connects to 7 communities
+- [[Veille France 2026-12-07]] - degree 10, connects to 5 communities
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
+- [[Gist LLM Defects]] - degree 2, connects to 1 community
+- [[Olala]] - degree 2, connects to 1 community

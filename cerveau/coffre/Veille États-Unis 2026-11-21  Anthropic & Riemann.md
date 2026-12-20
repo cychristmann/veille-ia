@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t1.md"
 type: "document"
-community: "SeedRealtime 1.0"
+community: "OpenRouter"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/OpenRouter
 ---
 
 # Veille États-Unis 2026-11-21 : Anthropic & Riemann
@@ -17,4 +17,4 @@ tags:
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 - [[Signal]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/document #graphify/EXTRACTED #community/OpenRouter

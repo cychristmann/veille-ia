@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Datasette Agent"
+community: "Claude Ship"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Ship
 ---
 
 # GitHub
@@ -16,4 +16,4 @@ tags:
 - [[US Legislation on AI]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/concept #graphify/EXTRACTED #community/Claude_Ship

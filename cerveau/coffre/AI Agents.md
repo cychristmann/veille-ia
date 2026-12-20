@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "AI Agents"
+community: "Google"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Google
 ---
 
 # AI Agents
@@ -37,6 +37,7 @@ tags:
 - [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
+- [[Zenity]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Agents
+#graphify/code #graphify/EXTRACTED #community/Google

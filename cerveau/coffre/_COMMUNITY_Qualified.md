@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Retail IA Agents]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[Risks of IA Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[SpaceX Satellite IA Project]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
-- [[Veille France 2026-11-26  Autres articles]] - document - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[ParaTTT]] - concept - veilles/veille-ia-dev-2026-12-20-t3.md
+- [[Rattle]] - concept - veilles/veille-ia-dev-2026-12-20-t3.md
+- [[Veille Outils & code 2026-12-20 (T3)]] - document - veilles/veille-ia-dev-2026-12-20-t3.md
+- [[rust-blender-mcp]] - concept - veilles/veille-ia-dev-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

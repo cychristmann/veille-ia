@@ -24,10 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Ollama_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities

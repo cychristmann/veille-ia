@@ -1,27 +1,32 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Tencent
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[DFly2]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Hunyuan AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Hy4 flash]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[IA-native Strategy]] - concept - dossiers/2026-11-12-2.md
-- [[LG Energy Solution]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[MotrixSim1.0]] - concept - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Samsung SDI]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[Sanmina]] - concept - veilles/veille-ia-us-2026-11-10-t6.md
-- [[Tencent]] - concept - veilles/veille-ia-cn-2026-11-20-t2.md
-- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t6.md
-- [[Veille Chine 2026-11-16  Modèles et fondations]] - document - veilles/veille-ia-cn-2026-11-16-t1.md
-- [[Veille Chine 2026-11-20  Finances & Investissements]] - document - veilles/veille-ia-cn-2026-11-20-t3.md
-- [[Veille États-Unis 2026-11-10  Marché, concurrence et tendances]] - document - veilles/veille-ia-us-2026-11-10-t6.md
-- [[Yuanbao AI App]] - concept - veilles/veille-ia-cn-2026-11-19-t2.md
+- [[AI“暖男”专坑阿姨，50多人被骗！快提醒长辈]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[AI编程工具烧钱真相：1700美元账单背后的成本控制指南]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[AI趋势速写：推理成本骤降、多模态操作与Agent落地]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[Token都花在哪儿了？OpenRouter最新报告揭示AI账单变化]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[Veille Chine 2026-12-13]] - document - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[WAICY]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[东亚银行]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[以AI赋能健康传播，湖南这场年会培育“品牌医生”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[北大附中]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[华东师大]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[四川农业大学]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[对AI极度悲观？大摩相信“最坏情景”已不会发生了]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[对话密码学研究者王更：AI带来的冲击像“海啸”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[湖北：AI赋能电网筑牢“寒战”防线]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[章庆元]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[边看边答，还会挑开口时机，首个流式视频理解模型发布]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[金山办公]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
+- [[香港WAIC当楼宇开始思考：AI正在重构一栋楼的价值]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,22 +36,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
-- [[Tencent]] - degree 19, connects to 10 communities
-- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - degree 4, connects to 1 community
-- [[Hy4 flash]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-11-16  Modèles et fondations]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-13]] - degree 20, connects to 3 communities

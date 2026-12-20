@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
-type: "concept"
-community: "Datasette Agent"
+source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
+type: "code"
+community: "Claude Code"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # Claude Code
@@ -18,6 +18,7 @@ tags:
 - [[Amap]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
+- [[Anthropic]] - `references` [INFERRED]
 - [[Apiiro]] - `references` [EXTRACTED]
 - [[Astrolabe Studio]] - `references` [EXTRACTED]
 - [[CAM Software]] - `references` [EXTRACTED]
@@ -26,7 +27,6 @@ tags:
 - [[Capitec]] - `references` [EXTRACTED]
 - [[CentralSquare Technologies]] - `references` [EXTRACTED]
 - [[Chasseurs d'essaim]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [INFERRED]
 - [[Claude Enterprise]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Ship]] - `conceptually_related_to` [INFERRED]
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
@@ -51,6 +51,7 @@ tags:
 - [[Obsidian]] - `shares_data_with` [INFERRED]
 - [[Opus 5.6]] - `references` [EXTRACTED]
 - [[Perplexity]] - `references` [EXTRACTED]
+- [[Perplexity AI Coding Agent]] - `references` [EXTRACTED]
 - [[Preliminary Claude Code benchmark reports a bad bargain longer sessions, fewer GPU wins]] - `references` [EXTRACTED]
 - [[RawTrail]] - `references` [EXTRACTED]
 - [[SEOpen]] - `references` [EXTRACTED]
@@ -112,6 +113,7 @@ tags:
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 - [[WeftCut]] - `references` [EXTRACTED]
@@ -120,4 +122,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

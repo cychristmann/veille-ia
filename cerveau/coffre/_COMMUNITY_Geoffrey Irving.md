@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Geoffrey Irving]] - concept - dossiers/2026-11-29-1.md
+- [[CSIRT européens]] - concept - dossiers/2026-11-27-1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-13 : Industrie et fabrication
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Incident de triche à l'examen coréen via IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Initiatives d'éducation et de recherche en IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Risques de bulle et volatilité du marché de l'IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Veille Outils & code 2026-12-10
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Google Cloud TPUs]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[H2O.ai]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[MFlashKV]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Nemotron Models]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Olmo]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[OpenMed]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Veille Outils & code 2026-12-10]] - document - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +29,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-10
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05_1]]
-
-## Top bridge nodes
-- [[Cuttlefish]] - degree 2, connects to 1 community
-- [[Nemotron Models]] - degree 2, connects to 1 community

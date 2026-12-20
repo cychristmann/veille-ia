@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t4.md"
 type: "code"
-community: "Hugging Face Transformers"
+community: "Ringleader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/Ringleader
 ---
 
 # Ringleader
 
-#graphify/code #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/code #graphify/EXTRACTED #community/Ringleader

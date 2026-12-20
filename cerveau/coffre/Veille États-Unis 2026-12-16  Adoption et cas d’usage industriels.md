@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t4.md"
 type: "document"
-community: "SAP"
+community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
 ---
 
 # Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels
@@ -16,4 +16,4 @@ tags:
 - [[Pentagon AI Computing Power Request]] - `references` [EXTRACTED]
 - [[Stanford AI Lab Accountability Proposal]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie

@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-15-t2.md"
+source_file: "veilles/veille-ia-dev-2026-11-15-t3.md"
 type: "document"
-community: "Datasette"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Copilot
 ---
 
 # Veille Outils & code 2026-11-15
 
 ## Connections
+- [[Claude]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Fable]] - `references` [EXTRACTED]
 - [[CoReMem]] - `references` [EXTRACTED]
@@ -22,9 +23,8 @@ tags:
 - [[Google Modern Web Guidance 1.0]] - `references` [EXTRACTED]
 - [[NVIDIA NeMo Switchyard]] - `references` [EXTRACTED]
 - [[OpenFold3]] - `references` [EXTRACTED]
-- [[Opus 5.5]] - `references` [EXTRACTED]
 - [[Vercel UI SDK]] - `references` [EXTRACTED]
 - [[datasette-vega]] - `references` [EXTRACTED]
 - [[dspy-wsp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette
+#graphify/document #graphify/EXTRACTED #community/Copilot

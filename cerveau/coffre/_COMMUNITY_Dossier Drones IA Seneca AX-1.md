@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Dossier: Drones IA Seneca AX-1
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - document - veilles/veille-ia-cn-2026-12-07-t6.md
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Foro3D]] - document - feuilletons/f-0039.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  IA industrielle et technologique]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 6 communities
-- [[SoftBank]] - degree 4, connects to 2 communities
+- [[Foro3D]] - degree 4, connects to 2 communities
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

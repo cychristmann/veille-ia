@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Central South University]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Veille Chine 2026-11-19  Recherche et Éthique]] - document - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[GPT-6 Cyber]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - document - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[orjson]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

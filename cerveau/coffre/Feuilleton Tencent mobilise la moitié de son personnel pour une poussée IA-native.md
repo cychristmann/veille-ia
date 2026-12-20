@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0014.md"
 type: "document"
-community: "Studocu Ace"
+community: "Arcade"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Studocu_Ace
+  - community/Arcade
 ---
 
 # Feuilleton: Tencent mobilise la moitié de son personnel pour une poussée IA-native
 
-#graphify/document #graphify/EXTRACTED #community/Studocu_Ace
+#graphify/document #graphify/EXTRACTED #community/Arcade

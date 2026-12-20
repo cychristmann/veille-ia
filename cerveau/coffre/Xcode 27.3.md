@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-15-t6.md"
-type: "code"
-community: "Veille France 2026-11-26"
+source_file: "veilles/veille-ia-dev-2026-12-16-t2.md"
+type: "concept"
+community: "Model Context Protocol"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Model_Context_Protocol
 ---
 
 # Xcode 27.3
@@ -15,4 +15,4 @@ tags:
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-15 T6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol

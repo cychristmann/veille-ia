@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t5.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Tracebit"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Tracebit
 ---
 
 # La sécurisation des données pour l'IA reste un coût indésirable
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-14  Sécurité et cybermenaces liées à l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/Tracebit

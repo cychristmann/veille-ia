@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-3.md"
 type: "document"
-community: "SCMP Tech"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SCMP_Tech
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Dossier: Projet de loi américain KYC pour les modèles IA open source
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Projet de loi américain KYC pour modèles IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SCMP_Tech
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

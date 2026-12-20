@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # OpenAI
@@ -30,9 +30,11 @@ tags:
 - [[Apple]] - `references` [EXTRACTED]
 - [[Apple]] - `references` [EXTRACTED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
+- [[Apple Watch]] - `references` [EXTRACTED]
 - [[Arizona Attorney General]] - `cites` [EXTRACTED]
 - [[Astra]] - `references` [EXTRACTED]
 - [[Astra (GPT-6.2)]] - `references` [EXTRACTED]
+- [[BSD Rank Conjecture]] - `conceptually_related_to` [EXTRACTED]
 - [[Blue Origin]] - `references` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
@@ -50,6 +52,8 @@ tags:
 - [[Codex]] - `references` [EXTRACTED]
 - [[Commerce Partner Playbook]] - `references` [EXTRACTED]
 - [[Commission européenne]] - `conceptually_related_to` [EXTRACTED]
+- [[Conjecture abc]] - `references` [EXTRACTED]
+- [[Conjecture de Birch–Swinnerton-Dyer]] - `references` [EXTRACTED]
 - [[Control Room]] - `references` [EXTRACTED]
 - [[Cowboy Labs]] - `references` [EXTRACTED]
 - [[Cryptographic Vulnerabilities]] - `conceptually_related_to` [EXTRACTED]
@@ -67,6 +71,7 @@ tags:
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
+- [[Dots]] - `references` [EXTRACTED]
 - [[Dynamic Weird Machine Programming]] - `references` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
@@ -76,10 +81,12 @@ tags:
 - [[Federal AI Agency]] - `conceptually_related_to` [EXTRACTED]
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 - [[Federal AI Regulatory Agency]] - `references` [EXTRACTED]
+- [[Feuilleton 0099 OpenAI Dots Launch]] - `references` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
 - [[Feuilleton Création de la première filiale OpenAI en Chine]] - `references` [EXTRACTED]
 - [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
+- [[Feuilleton OpenAI BSD Conjecture]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI Skydive sur Windows]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI et Anthropic découvrent des failles cryptographiques critiques]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI pousse pour la création d'une agence fédérale américaine de régulation de l'IA]] - `references` [EXTRACTED]
@@ -103,6 +110,8 @@ tags:
 - [[Jony Ive]] - `conceptually_related_to` [EXTRACTED]
 - [[July 2026 AI Incident]] - `references` [EXTRACTED]
 - [[LVMH]] - `references` [EXTRACTED]
+- [[Lawsuit OpenAI vs Apple]] - `references` [EXTRACTED]
+- [[Lean]] - `references` [EXTRACTED]
 - [[Legal Advocates for Science & Technology (LASST)]] - `references` [EXTRACTED]
 - [[Legislative Regulation of AI]] - `references` [EXTRACTED]
 - [[Leopold Aschenbrenner]] - `references` [EXTRACTED]
@@ -111,7 +120,6 @@ tags:
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
 - [[Medicare (Australie)]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
-- [[Meta]] - `conceptually_related_to` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Mira Murati]] - `references` [EXTRACTED]
@@ -165,6 +173,7 @@ tags:
 - [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -203,6 +212,8 @@ tags:
 - [[Veille France 2026-12-16  Régulation et gouvernance de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-20  Recherche & Mathématiques]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-20  Sécurité, Éthique & Controverses]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -213,6 +224,7 @@ tags:
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
@@ -234,11 +246,11 @@ tags:
 - [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 - [[Ziff Davis]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
-- [[dots]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

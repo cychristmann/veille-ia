@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-17  Régulation et litiges]] - document - veilles/veille-ia-us-2026-11-17-t1.md
+- [[Veille États-Unis 2026-12-01  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-12-01-t5.md
 
 ## Live Query (requires Dataview plugin)
 

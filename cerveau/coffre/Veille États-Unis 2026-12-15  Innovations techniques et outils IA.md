@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-15-t4.md"
 type: "document"
-community: "SeedRealtime 1.0"
+community: "OpenRouter"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/OpenRouter
 ---
 
 # Veille États-Unis 2026-12-15 : Innovations techniques et outils IA
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[QumulusAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/document #graphify/EXTRACTED #community/OpenRouter

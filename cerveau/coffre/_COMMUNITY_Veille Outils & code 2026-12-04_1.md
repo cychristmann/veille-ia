@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
-- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
-- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
-- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
-- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
-- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Seneca]] - concept - dossiers/2026-12-12-3.md
-- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
-- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
-- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
+- [[985高校：严禁这些信息，上传AI]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI时代，没有灵魂的“爱”，能否温暖人心？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI漫剧“抽卡师”：在“盲盒”里找镜头的人]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI短剧角色换脸“撞脸”知名演员]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - document - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[一张AI账单，折射人工智能消费新趋势]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[当学校发展速度跟不上AI时，谁会被甩出去？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[把 AI 塞进原有的研发流程，就能提效吗？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[清华教授刘嘉称AI时代考清北已没意义]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[莫言谈AI写作：“它没有人味儿”]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +25,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-04
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Doubao_1]]
-
-## Top bridge nodes
-- [[Foro3D]] - degree 4, connects to 2 communities
-- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

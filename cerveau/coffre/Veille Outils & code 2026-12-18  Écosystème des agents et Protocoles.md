@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t4.md"
 type: "document"
-community: "AI Agents"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Google
 ---
 
 # Veille Outils & code 2026-12-18 : Écosystème des agents et Protocoles
@@ -15,4 +15,4 @@ tags:
 - [[Coinbase]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Agents
+#graphify/document #graphify/EXTRACTED #community/Google

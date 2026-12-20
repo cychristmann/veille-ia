@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Elon Musk
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
+- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 

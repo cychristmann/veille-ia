@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0050.md"
 type: "concept"
-community: "SAP"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_France_2026-11-25
 ---
 
 # AI Transformation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton 0050]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

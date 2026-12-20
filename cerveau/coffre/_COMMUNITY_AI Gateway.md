@@ -22,10 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Nano Banana]]
-- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 
 ## Top bridge nodes
 - [[AI Gateway]] - degree 5, connects to 3 communities

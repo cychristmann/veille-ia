@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Veille États-Unis 2026-12-01 : Sécurité et confiance IA
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Clubic]] - concept - feuilletons/f-0058.md
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
+- [[Gizmodo]] - document - feuilletons/f-0035.md
+- [[Mac4Ever]] - document - feuilletons/f-0035.md
+- [[MacGeneration]] - document - feuilletons/f-0035.md
+- [[Nacionale]] - document - feuilletons/f-0035.md
+- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +22,13 @@ members: 9
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+
+## Top bridge nodes
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
+- [[Clubic]] - degree 2, connects to 1 community
+- [[Gizmodo]] - degree 2, connects to 1 community

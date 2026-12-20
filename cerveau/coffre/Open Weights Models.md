@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t2.md"
 type: "concept"
-community: "Mistral"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Mistral
+  - community/Intel
 ---
 
 # Open Weights Models
@@ -14,4 +14,4 @@ tags:
 - [[DeepSeek]] - `conceptually_related_to` [INFERRED]
 - [[Mistral]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Mistral
+#graphify/concept #graphify/INFERRED #community/Intel

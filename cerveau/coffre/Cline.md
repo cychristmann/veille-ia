@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t2.md"
 type: "concept"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # Cline
@@ -15,4 +15,4 @@ tags:
 - [[Replit]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

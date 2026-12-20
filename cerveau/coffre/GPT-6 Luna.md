@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Ringleader"
+community: "GPT-6 Luna"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ringleader
+  - community/GPT-6_Luna
 ---
 
 # GPT-6 Luna
 
-#graphify/concept #graphify/EXTRACTED #community/Ringleader
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna

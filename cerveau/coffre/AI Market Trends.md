@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t3.md"
 type: "concept"
-community: "Baidu"
+community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Baidu
+  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
 ---
 
 # AI Market Trends
@@ -18,4 +18,4 @@ tags:
 - [[SpaceX]] - `conceptually_related_to` [INFERRED]
 - [[Suno]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Baidu
+#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique

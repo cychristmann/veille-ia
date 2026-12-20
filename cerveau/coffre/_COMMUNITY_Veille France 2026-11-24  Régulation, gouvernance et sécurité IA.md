@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Clubic]] - concept - feuilletons/f-0058.md
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
-- [[Gizmodo]] - document - feuilletons/f-0035.md
-- [[Mac4Ever]] - document - feuilletons/f-0035.md
-- [[MacGeneration]] - document - feuilletons/f-0035.md
-- [[Nacionale]] - document - feuilletons/f-0035.md
-- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
+- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ANSSI]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Autres articles]]
 
 ## Top bridge nodes
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
-- [[Clubic]] - degree 2, connects to 1 community
-- [[Gizmodo]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community
+- [[CNIL]] - degree 3, connects to 1 community

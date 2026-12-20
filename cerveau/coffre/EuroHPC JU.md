@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Claude"
+community: "AI Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/AI_Infrastructure
 ---
 
 # EuroHPC JU
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Gigafactory Northern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure

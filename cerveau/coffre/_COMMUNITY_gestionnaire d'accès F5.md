@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Claude BugHunter]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Clark Gable]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

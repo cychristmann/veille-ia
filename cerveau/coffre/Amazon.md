@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
+source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -18,9 +18,9 @@ tags:
 - [[Amazon Bedrock Guardrails]] - `conceptually_related_to` [INFERRED]
 - [[Amazon Bedrock Trusted Access API]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon Employees for Climate Justice]] - `references` [EXTRACTED]
+- [[Anthropic]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]
-- [[Claude]] - `references` [EXTRACTED]
 - [[Comité d'experts français]] - `references` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
 - [[Enterprise Data Controls]] - `references` [EXTRACTED]

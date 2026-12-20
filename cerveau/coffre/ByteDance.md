@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+  - community/Alibaba
 ---
 
 # ByteDance
@@ -18,4 +18,4 @@ tags:
 - [[Veille France 2026-12-14]] - `references` [EXTRACTED]
 - [[梁汝波]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

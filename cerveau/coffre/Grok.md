@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-18-t4.md"
-type: "concept"
+source_file: "dossiers/2026-12-02-2.md"
+type: "code"
 community: "Elon Musk"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Elon_Musk
 ---
@@ -20,7 +20,8 @@ tags:
 - [[Signal House SMS Plugin]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-20  Applications et produits IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/code #graphify/EXTRACTED #community/Elon_Musk

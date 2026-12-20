@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t3.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Veille Outils & code 2026-12-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Outils__code_2026-12-12
 ---
 
 # Molmo 3
@@ -16,4 +16,4 @@ tags:
 - [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-12]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12

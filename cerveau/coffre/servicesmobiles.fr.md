@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-30-2.md"
 type: "document"
-community: "ICEBERG 2.0"
+community: "HexStrike"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICEBERG_20
+  - community/HexStrike
 ---
 
 # servicesmobiles.fr
 
-#graphify/document #graphify/EXTRACTED #community/ICEBERG_20
+#graphify/document #graphify/EXTRACTED #community/HexStrike

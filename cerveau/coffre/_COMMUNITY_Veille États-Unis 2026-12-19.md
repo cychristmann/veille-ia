@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Are the recent tech outages connected Ex-NSA hacker points to AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Meta's AI ambitions circle back to advertising]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Need To Improve Your AI Skillset Create An ‘AI Fingerprint.’]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Privacy And Security Considerations When Deploying Agentic AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[UW Nobel laureate apologizes after AI review flags papers]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Veille États-Unis 2026-12-19]] - document - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Alibaba Domestic Computing Power Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Grab AI Code Security Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Linger Project (Open Source)]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[OpenAI Chip Redesign Breakthroughs]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[SpaceX AI Chip Debt Financing Conflict]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Veille Chine 2026-11-20]] - document - veilles/veille-ia-cn-2026-11-20-t7.md
 
 ## Live Query (requires Dataview plugin)
 

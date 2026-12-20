@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "复旦发展研究院"
+community: "Impact sociétal de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/复旦发展研究院
+  - community/Impact_sociétal_de_lIA
 ---
 
 # Blender
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Blaze AutoPose 2.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/复旦发展研究院
+#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA

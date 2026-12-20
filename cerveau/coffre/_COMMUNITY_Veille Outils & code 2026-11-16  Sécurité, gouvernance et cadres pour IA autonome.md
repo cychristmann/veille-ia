@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
+- [[Europe]] - concept - feuilletons/f-0078.md
+- [[French Army]] - concept - feuilletons/f-0078.md
+- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
 - 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17  Industrie et financement]]
+- 1 edge to [[_COMMUNITY_Dossier  IA générative  un nouveau vecteur de menaces nucléaires_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities
+- [[Emmanuel Macron]] - degree 17, connects to 11 communities

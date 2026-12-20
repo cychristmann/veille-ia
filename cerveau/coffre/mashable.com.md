@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "mashable.com"
+community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mashablecom
+  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
 ---
 
 # mashable.com
 
-#graphify/document #graphify/EXTRACTED #community/mashablecom
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA

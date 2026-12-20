@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-12-02]] - document - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Francis Ouellette]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

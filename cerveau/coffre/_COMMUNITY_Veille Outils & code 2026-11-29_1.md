@@ -1,26 +1,32 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AI证明了黎曼猜想？一份只有机器能读懂的证明，意义何在]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[AI遭遇血洗！英伟达蒸发18万亿，AI盛宴要落幕了吗？]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[All in AI，产业再造——中欧创业营15期正式启航]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Anthropic上市是AI的明斯基时刻]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[A股奇迹日！超150只个股涨停，物理AI板块全天强势]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - document - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[“AI赋能·电商助农”花都区2026年数字农业直播（短视频）技能竞赛]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[亚太市场周一全线走弱，全球AI交易继续挤泡沫]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[北汽产投刘培龙：AI热潮之下，盲目出手往往铩羽而归]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[大摩重算Meta(META.US)这本账：AI投入推高费用]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[美国多领域接连发生技术故障，专家：2027年AI网络风险或集中显现]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
-- [[美股崩跌、纳指全年涨幅归零：AI牛市迎来价值重估]] - concept - veilles/veille-ia-cn-2026-11-23-t5.md
+- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Donald Trump]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
+- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Federal Cybersecurity Review]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Feuilleton  Renforcement de la lutte européenne contre les abus par IA]] - document - feuilletons/f-0063.md
+- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - document - feuilletons/f-0077.md
+- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - document - feuilletons/f-0070.md
+- [[G20]] - concept - feuilletons/f-0077.md
+- [[IA générative (abus)]] - concept - feuilletons/f-0063.md
+- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Trump]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Union Européenne]] - concept - veilles/veille-ia-fr-2026-12-15-t1.md
+- [[Veille France 2026-12-15  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-15-t1.md
+- [[Veille Sécurité IA 2026-12-14]] - document - veilles/veille-ia-sec-2026-12-14-t3.md
+- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
+- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
+- [[Xi Jinping]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +34,24 @@ members: 13
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-29
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Lenovo_2]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_2]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
+
+## Top bridge nodes
+- [[Donald Trump]] - degree 10, connects to 6 communities
+- [[Union Européenne]] - degree 8, connects to 4 communities
+- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - degree 7, connects to 4 communities
+- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 1 community

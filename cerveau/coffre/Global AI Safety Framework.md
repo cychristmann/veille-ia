@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0043.md"
 type: "concept"
-community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
+community: "Veille États-Unis 2026-12-12 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+  - community/Veille_États-Unis_2026-12-12__Autres_articles
 ---
 
 # Global AI Safety Framework
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[António Guterres]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles

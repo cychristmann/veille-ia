@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[CNRS]] - concept - dossiers/2026-12-04-3.md
+- [[Dossier L'IA menace la cryptographie]] - document - dossiers/2026-12-04-1.md
 
 ## Live Query (requires Dataview plugin)
 

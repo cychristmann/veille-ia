@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0089.md"
 type: "document"
-community: "Mistral AI"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # Feuilleton: Mistral AI dévoile deux nouveaux modèles IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

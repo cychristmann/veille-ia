@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t1.md"
 type: "concept"
-community: "Veille France 2026-12-04"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/US_Legislation_on_AI
 ---
 
 # ISO/IEC 42001
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

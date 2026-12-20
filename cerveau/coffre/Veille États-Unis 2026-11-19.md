@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t6.md"
 type: "document"
-community: "Cisco"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille États-Unis 2026-11-19
@@ -22,4 +22,4 @@ tags:
 - [[markets.businessinsider.com]] - `cites` [EXTRACTED]
 - [[vatcalc.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cisco
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

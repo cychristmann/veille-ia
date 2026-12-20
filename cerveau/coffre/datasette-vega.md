@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-15-t3.md"
 type: "code"
-community: "Datasette"
+community: "Copilot"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Copilot
 ---
 
 # datasette-vega
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Datasette
+#graphify/code #graphify/EXTRACTED #community/Copilot

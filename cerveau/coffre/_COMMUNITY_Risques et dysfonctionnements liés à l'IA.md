@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Amazon EC2 P6-B200]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Odyssey]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Feuilleton  Microsoft alerte sur risque d'accident IA imminent]] - document - feuilletons/f-0096.md
+- [[Surveillance des risques IA]] - concept - feuilletons/f-0096.md
 
 ## Live Query (requires Dataview plugin)
 

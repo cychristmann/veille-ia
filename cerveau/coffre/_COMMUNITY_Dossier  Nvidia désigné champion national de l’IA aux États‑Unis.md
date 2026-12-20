@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Dossier : Nvidia désigné champion national de l’IA aux États‑Unis
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
-- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
-- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
-- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
-- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
-- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
+- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Fitch Ratings (惠誉)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[University of British Columbia]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Kimi]]
 
 ## Top bridge nodes
-- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 2 communities

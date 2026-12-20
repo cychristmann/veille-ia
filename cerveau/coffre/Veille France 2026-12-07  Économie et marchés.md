@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "document"
-community: "Zendesk"
+community: "Veille États-Unis 2026-11-26 : Éthique et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Zendesk
+  - community/Veille_États-Unis_2026-11-26__Éthique_et_société
 ---
 
 # Veille France 2026-12-07 : Économie et marchés
 
-#graphify/document #graphify/EXTRACTED #community/Zendesk
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Éthique_et_société

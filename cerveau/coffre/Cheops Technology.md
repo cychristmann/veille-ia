@@ -1,16 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
-type: "concept"
-community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
+type: "code"
+community: "China AI Regulation and Compliance"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+  - community/China_AI_Regulation_and_Compliance
 ---
 
 # Cheops Technology
 
-## Connections
-- [[Jérémy Voisin]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+#graphify/code #graphify/EXTRACTED #community/China_AI_Regulation_and_Compliance

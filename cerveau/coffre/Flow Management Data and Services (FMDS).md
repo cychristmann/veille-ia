@@ -1,0 +1,16 @@
+---
+source_file: "dossiers/2026-12-20-1.md"
+type: "concept"
+community: "FAA"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/FAA
+---
+
+# Flow Management Data and Services (FMDS)
+
+## Connections
+- [[SMART Program]] - `shares_data_with` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/FAA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t3.md"
 type: "document"
-community: "Ollama"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_France_2026-12-15
 ---
 
 # Veille États-Unis 2026-11-17 : Développements technologiques et infrastructure
@@ -16,4 +16,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[IBM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ollama
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15

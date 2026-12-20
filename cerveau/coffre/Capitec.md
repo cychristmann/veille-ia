@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # Capitec
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

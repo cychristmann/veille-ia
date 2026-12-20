@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Hexatrust
 
-#graphify/concept #graphify/EXTRACTED #community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

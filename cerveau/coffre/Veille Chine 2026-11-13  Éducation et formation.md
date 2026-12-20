@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t1.md"
 type: "document"
-community: "Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine"
+community: "IA dans l'enseignement supérieur"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine
+  - community/IA_dans_lenseignement_supérieur
 ---
 
 # Veille Chine 2026-11-13 : Éducation et formation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA dans l'enseignement supérieur]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine
+#graphify/document #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur

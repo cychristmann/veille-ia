@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "gestionnaire d'accès F5"
+community: "Your Algorithm"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gestionnaire_daccès_F5
+  - community/Your_Algorithm
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/gestionnaire_daccès_F5
+#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm

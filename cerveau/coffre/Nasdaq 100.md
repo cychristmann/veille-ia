@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-18"
+community: "Hugging Face"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-18
+  - community/Hugging_Face
 ---
 
 # Nasdaq 100
@@ -18,4 +18,4 @@ tags:
 - [[Medline]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face

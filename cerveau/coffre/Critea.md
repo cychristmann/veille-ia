@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "actualités économiques quotidiennes"
+community: "Suncly"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/actualités_économiques_quotidiennes
+  - community/Suncly
 ---
 
 # Critea
 
-#graphify/concept #graphify/EXTRACTED #community/actualités_économiques_quotidiennes
+#graphify/concept #graphify/EXTRACTED #community/Suncly

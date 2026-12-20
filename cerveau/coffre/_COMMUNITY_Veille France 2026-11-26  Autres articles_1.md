@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
+- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
+- [[Russie]] - concept - dossiers/2026-11-25-1.md
+- [[États-Unis]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-11-26__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+
+## Top bridge nodes
+- [[États-Unis]] - degree 3, connects to 1 community

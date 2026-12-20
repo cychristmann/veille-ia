@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-21-3.md"
-type: "code"
-community: "Fable 5.2"
+source_file: "dossiers/2026-12-09-3.md"
+type: "concept"
+community: "GPT-6 Astra"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/GPT-6_Astra
 ---
 
 # MIT
@@ -15,4 +15,4 @@ tags:
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

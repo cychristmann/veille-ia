@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-15-1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Autres articles"
+community: "CVE-2026-140097"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Autres_articles
+  - community/CVE-2026-140097
 ---
 
 # Reuters
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097

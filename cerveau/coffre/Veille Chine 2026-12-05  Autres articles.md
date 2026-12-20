@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "document"
-community: "Riemann Hypothesis"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Veille Chine 2026-12-05 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Mengyuan AI]] - `references` [EXTRACTED]
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "document"
-community: "Veille Chine 2026-12-06"
+community: "Feuilleton : Turbulences financières d'OpenAI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-06
+  - community/Feuilleton__Turbulences_financières_dOpenAI
 ---
 
 # Feuilleton : Turbulences financières d'OpenAI
@@ -22,4 +22,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[TechCrunch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-06
+#graphify/document #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI

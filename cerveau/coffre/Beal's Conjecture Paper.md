@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t2.md"
 type: "document"
-community: "Veille France 2026-12-06"
+community: "Veille Outils & code 2026-12-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/Veille_Outils__code_2026-12-20
 ---
 
 # Beal's Conjecture Paper
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-15  Modèles et performances]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20

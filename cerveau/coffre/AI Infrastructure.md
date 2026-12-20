@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t4.md"
 type: "concept"
-community: "AI Infrastructure"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/Ascend
 ---
 
 # AI Infrastructure
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - `conceptually_related_to` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Ascend

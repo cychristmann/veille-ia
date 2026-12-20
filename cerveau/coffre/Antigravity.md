@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-19-t2.md"
-type: "concept"
-community: "Veille Outils & code 2026-11-21"
+source_file: "feuilletons/f-0076.md"
+type: "code"
+community: "Veille Outils & code 2026-12-02"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Antigravity
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI-Driven Hiring Freeze]] - concept - veilles/veille-ia-us-2026-12-16-t5.md
-- [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-12-16-t5.md
+- [[Kyndryl]] - concept - veilles/veille-ia-sec-2026-12-15-t2.md
+- [[Veille Sécurité IA 2026-12-15  Services IA pour systèmes legacy]] - document - veilles/veille-ia-sec-2026-12-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 

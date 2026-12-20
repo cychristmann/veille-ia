@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t3.md"
 type: "concept"
-community: "Intel"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/Ascend
 ---
 
 # Zhang Qiuming
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anshi China]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/Ascend

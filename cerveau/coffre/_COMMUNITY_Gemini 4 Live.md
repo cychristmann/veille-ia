@@ -30,7 +30,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
 - 1 edge to [[_COMMUNITY_Datasette]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
 
 ## Top bridge nodes
 - [[Gemini 4 Live]] - degree 6, connects to 2 communities

@@ -1,16 +1,17 @@
 ---
-source_file: "dossiers/2026-11-21-3.md"
-type: "code"
-community: "Riemann Hypothesis"
+source_file: "veilles/veille-ia-us-2026-12-20-t6.md"
+type: "concept"
+community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
 ---
 
 # Clay Institute
 
 ## Connections
+- [[BSD Rank Conjecture]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA"
+community: "AI-Guided Drug Discovery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
+  - community/AI-Guided_Drug_Discovery
 ---
 
 # AI-Guided Drug Discovery
@@ -14,4 +14,4 @@ tags:
 - [[Enamine]] - `references` [EXTRACTED]
 - [[NamuICT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery

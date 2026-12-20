@@ -1,0 +1,16 @@
+---
+source_file: "dossiers/2026-12-20-1.md"
+type: "concept"
+community: "FAA"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/FAA
+---
+
+# Jennifer Homendy
+
+## Connections
+- [[NTSB (National Transportation Safety Board)]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/FAA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t5.md"
 type: "concept"
-community: "Projet de loi KYC"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Projet_de_loi_KYC
+  - community/Gouvernement_chinois
 ---
 
 # Impact sociétal de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-21  Société & culture]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Projet_de_loi_KYC
+#graphify/concept #graphify/INFERRED #community/Gouvernement_chinois

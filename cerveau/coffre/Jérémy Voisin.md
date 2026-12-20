@@ -11,7 +11,6 @@ tags:
 # Jérémy Voisin
 
 ## Connections
-- [[Cheops Technology]] - `references` [EXTRACTED]
 - [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques

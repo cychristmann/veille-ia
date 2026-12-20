@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t3.md"
 type: "concept"
-community: "Lenovo"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/GPT-63_Astra
 ---
 
 # Perplexity
@@ -25,4 +25,4 @@ tags:
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

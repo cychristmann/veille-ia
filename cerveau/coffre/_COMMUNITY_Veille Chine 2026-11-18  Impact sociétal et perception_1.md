@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[PRISM Benchmark]] - concept - veilles/veille-ia-dev-2026-12-04-t5.md
-- [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - document - veilles/veille-ia-dev-2026-12-04-t5.md
+- [[Tim Sweeney]] - concept - veilles/veille-ia-fr-2026-12-16-t3.md
+- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

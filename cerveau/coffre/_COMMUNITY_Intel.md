@@ -26,10 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
 - 1 edge to [[_COMMUNITY_Dossier  Désactivation à distance des puces IA]]
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
 - [[Intel]] - degree 9, connects to 3 communities

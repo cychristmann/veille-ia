@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-17 (T3)"
+community: "Veille Chine 2026-11-30 : Outils et plateformes IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
 ---
 
 # Veille France 2026-11-12
@@ -26,4 +26,4 @@ tags:
 - [[Omnii Defense]] - `references` [EXTRACTED]
 - [[United Airlines]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA

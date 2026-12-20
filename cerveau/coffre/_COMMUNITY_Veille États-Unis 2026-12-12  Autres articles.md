@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Veille États-Unis 2026-12-12 : Autres articles
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[MaxText]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[OCRia-nano-1]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[António Guterres]] - concept - feuilletons/f-0043.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
+- [[ONU]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]]
 
 ## Top bridge nodes
-- [[LingSante-3.1-flash]] - degree 2, connects to 1 community
-- [[MaxText]] - degree 2, connects to 1 community
-- [[OCRia-nano-1]] - degree 2, connects to 1 community
-- [[llm.asm]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
+- [[António Guterres]] - degree 4, connects to 1 community
+- [[ONU]] - degree 3, connects to 1 community

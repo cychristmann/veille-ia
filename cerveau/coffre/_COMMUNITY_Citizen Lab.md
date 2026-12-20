@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[BADFRIEND (Zero-click exploit)]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
-- [[Citizen Lab]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
-- [[Fresno County Sheriff's Office]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
-- [[Veille États-Unis 2026-12-19  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Cyberattaques menées par l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Tetris]] - concept - feuilletons/f-0086.md
+- [[Veille France 2026-12-13  Société et culture]] - document - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Veille France 2026-12-13  Sécurité et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Citizen_Lab
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google_1]]
+
+## Top bridge nodes
+- [[Tetris]] - degree 4, connects to 1 community

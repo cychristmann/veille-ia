@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-3.md"
 type: "document"
-community: "Comité d'experts français"
+community: "Tracebit"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Tracebit
 ---
 
 # Dossier: Jeux vidéo comme déflecteurs contre les agents IA malveillants
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tracebit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/Tracebit

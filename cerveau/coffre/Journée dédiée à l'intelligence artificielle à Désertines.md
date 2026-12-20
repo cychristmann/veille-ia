@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t6.md"
 type: "concept"
-community: "Dossier: L'IA menace la cryptographie"
+community: "AI in Health and Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/AI_in_Health_and_Medicine
 ---
 
 # Journée dédiée à l'intelligence artificielle à Désertines
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine

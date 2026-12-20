@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-19-1.md"
 type: "concept"
-community: "SMART AI System"
+community: "FAA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SMART_AI_System
+  - community/FAA
 ---
 
 # SMART AI System
@@ -13,9 +13,9 @@ tags:
 ## Connections
 - [[Bryan Bedford]] - `references` [EXTRACTED]
 - [[Chicago O'Hare Airport]] - `references` [EXTRACTED]
-- [[Federal Aviation Administration (FAA)]] - `conceptually_related_to` [INFERRED]
+- [[FAA]] - `conceptually_related_to` [INFERRED]
 - [[Michael Rejent]] - `references` [EXTRACTED]
 - [[Office of Special Counsel]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SMART_AI_System
+#graphify/concept #graphify/EXTRACTED #community/FAA

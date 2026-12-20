@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-13 (T5)"
+community: "Skydive"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-13_T5
+  - community/Skydive
 ---
 
 # Skydive
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5
+#graphify/concept #graphify/EXTRACTED #community/Skydive

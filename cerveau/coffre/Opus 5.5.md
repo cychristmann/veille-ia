@@ -1,24 +1,18 @@
 ---
-source_file: "feuilletons/f-0010.md"
+source_file: "dossiers/2026-12-13-3.md"
 type: "concept"
-community: "Gemini"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/GPT-63_Astra
 ---
 
 # Opus 5.5
 
 ## Connections
-- [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
-- [[Elon Musk]] - `references` [EXTRACTED]
-- [[Fable 5.2]] - `conceptually_related_to` [EXTRACTED]
-- [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
-- [[Gemini]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-11  Technologie et infrastructure]] - `references` [EXTRACTED]
-- [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
 type: "concept"
-community: "CVE-2026-140097"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Agents.md
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Hulud]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

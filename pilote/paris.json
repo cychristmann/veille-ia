@@ -2336,7 +2336,7 @@
    "id": "2026-12-17-1",
    "date": "2026-12-17",
    "echeance": "2026-12-20",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Google",
    "sections": [
     "dev"
@@ -2352,13 +2352,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 14,
+   "resolu_le": "2026-12-20"
   },
   {
    "id": "2026-12-17-2",
    "date": "2026-12-17",
    "echeance": "2026-12-20",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "ChatGPT",
    "sections": [
     "fr"
@@ -2374,13 +2376,15 @@
    "probabilite_ia": 0.73,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 10,
+   "resolu_le": "2026-12-20"
   },
   {
    "id": "2026-12-17-3",
    "date": "2026-12-17",
    "echeance": "2026-12-20",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "AI Security",
    "sections": [
     "fr",
@@ -2400,7 +2404,9 @@
    "probabilite_ia": 0.61,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "historique"
+   "methode": "historique",
+   "observe": 8,
+   "resolu_le": "2026-12-20"
   },
   {
    "id": "2026-12-18-1",
@@ -2544,6 +2550,76 @@
    "probabilite_ia": 0.73,
    "probabilite_stat": 0.59,
    "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-20-1",
+   "date": "2026-12-20",
+   "echeance": "2026-12-23",
+   "statut": "en_cours",
+   "entite": "Google",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 11,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "Google : au plus 11 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Google Outils & code, au plus 11 articles, recent dip after a surge suggests a pull‑back, making the upper bound plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-20-2",
+   "date": "2026-12-20",
+   "echeance": "2026-12-23",
+   "statut": "en_cours",
+   "entite": "ChatGPT",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.65,
+   "enonce": "ChatGPT : au moins 4 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "ChatGPT toutes sections, au moins 16 articles, upcoming OpenAI developer conference will boost coverage sharply.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-20-3",
+   "date": "2026-12-20",
+   "echeance": "2026-12-23",
+   "statut": "en_cours",
+   "entite": "Meta",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "Meta : au moins 8 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Meta toutes sections, au moins 8 articles, Meta’s new AI‑assistant rollout next week is expected to generate a spike in mentions.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
    "methode": "melange"
   }
  ]

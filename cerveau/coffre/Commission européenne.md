@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t1.md"
 type: "concept"
-community: "AI Infrastructure"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/SAP
 ---
 
 # Commission européenne
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  IA et société  emploi]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/SAP

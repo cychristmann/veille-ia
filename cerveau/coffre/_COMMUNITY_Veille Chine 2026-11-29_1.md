@@ -1,33 +1,18 @@
 ---
 type: community
-members: 20
+members: 5
 ---
 
 # Veille Chine 2026-11-29
 
-**Members:** 20 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[2027款深蓝L07 AI激光版]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[AIGC Detection Systems]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[Black Myth Wukong]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
-- [[Peking University]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Tsinghua University]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of California, Berkeley]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of Hong Kong]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of Science and Technology of China]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Veille Chine 2026-12-12  IA dans l’éducation et la formation]] - document - veilles/veille-ia-cn-2026-12-12-t2.md
-- [[Zhang Chaoyang]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[“一带一路”能源合作伙伴关系]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[中文在线]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[常州工程职院]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[搜狐]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[李德仁]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[李政道研究所]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
+- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +22,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Baidu]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-29]] - degree 15, connects to 4 communities
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - degree 6, connects to 1 community
-- [[University of Science and Technology of China]] - degree 2, connects to 1 community
+- [[Orange]] - degree 4, connects to 2 communities
+- [[Nokia]] - degree 4, connects to 1 community
+- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
+- [[Neysa Networks]] - degree 2, connects to 1 community

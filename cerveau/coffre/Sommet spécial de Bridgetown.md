@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "ASML"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Hypothèse_de_Riemann
 ---
 
 # Sommet spécial de Bridgetown
@@ -14,4 +14,4 @@ tags:
 - [[Appel à l’action de Bridgetown]] - `references` [EXTRACTED]
 - [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "U.S. Department of Justice"
+community: "Hetzner"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Department_of_Justice
+  - community/Hetzner
 ---
 
 # Cohere Transcript 2 Nano
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Earshot]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Department_of_Justice
+#graphify/concept #graphify/EXTRACTED #community/Hetzner

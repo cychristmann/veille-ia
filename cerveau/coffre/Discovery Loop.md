@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "concept"
-community: "Discovery Loop"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/Veille_France_2026-11-26
 ---
 
 # Discovery Loop
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2026-12-06  Recherche, industrie et matériel]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

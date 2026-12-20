@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
+community: "Kairos Materials"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+  - community/Kairos_Materials
 ---
 
 # Hai
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials

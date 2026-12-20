@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[AWS AI productivity tools]] - concept - veilles/veille-ia-dev-2026-12-01-t3.md
+- [[Veille Outils & code 2026-12-01  Infrastructure et plateformes cloud IA]] - document - veilles/veille-ia-dev-2026-12-01-t3.md
 
 ## Live Query (requires Dataview plugin)
 

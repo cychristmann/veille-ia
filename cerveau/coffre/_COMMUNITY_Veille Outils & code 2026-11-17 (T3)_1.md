@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
-- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
-- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
-- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
-- [[Rubin]] - concept - dossiers/2026-11-20-2.md
-- [[US Department of Commerce]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_This Is Unreal (Spectacle)]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
-- [[US Department of Commerce]] - degree 4, connects to 1 community
-- [[Rubin]] - degree 4, connects to 1 community
-- [[Blackwell]] - degree 3, connects to 1 community
-- [[Fleet Intelligence]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-15]] - degree 18, connects to 7 communities

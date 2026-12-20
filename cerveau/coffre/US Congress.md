@@ -11,8 +11,8 @@ tags:
 # US Congress
 
 ## Connections
+- [[FAA]] - `references` [EXTRACTED]
 - [[FIS]] - `references` [EXTRACTED]
-- [[Federal Aviation Administration (FAA)]] - `references` [EXTRACTED]
 - [[Government Accountability Project]] - `references` [EXTRACTED]
 - [[Jensen Huang]] - `conceptually_related_to` [EXTRACTED]
 - [[Jensen Huang]] - `references` [EXTRACTED]

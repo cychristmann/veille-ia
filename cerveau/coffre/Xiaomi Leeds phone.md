@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t6.md"
 type: "concept"
-community: "Dossier: Google TV 100% IA"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Qwen4-35B-A3B
 ---
 
 # Xiaomi Leeds phone
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Qualcomm Firewheel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B

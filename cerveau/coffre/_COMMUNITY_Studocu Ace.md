@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Tencent mobilise la moitié de son personnel pour une poussée IA-native]] - document - feuilletons/f-0014.md
+- [[Feuilleton Jensen Huang et Nvidia]] - document - feuilletons/f-0001.md
 
 ## Live Query (requires Dataview plugin)
 

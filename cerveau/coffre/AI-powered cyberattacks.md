@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-16-3.md"
 type: "concept"
-community: "Kairos Materials"
+community: "AI-powered cyberattacks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kairos_Materials
+  - community/AI-powered_cyberattacks
 ---
 
 # AI-powered cyberattacks
 
-#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials
+#graphify/concept #graphify/EXTRACTED #community/AI-powered_cyberattacks

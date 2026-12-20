@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Dossier: L’impact de l’automatisation par l’IA
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[01net.com]] - concept - dossiers/2026-11-17-3.md
-- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
-- [[Dossier L’impact de l’automatisation par l’IA]] - document - dossiers/2026-11-17-3.md
-- [[OCDE]] - concept - dossiers/2026-12-06-3.md
-- [[PwC]] - concept - dossiers/2026-11-17-3.md
-- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
-- [[latribune.fr]] - concept - dossiers/2026-11-17-3.md
-- [[rts.ch]] - document - dossiers/2026-11-28-3.md
-- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
+- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +21,3 @@ members: 9
 TABLE source_file, type FROM #community/Dossier_Limpact_de_lautomatisation_par_lIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Robin Li_1]]
-
-## Top bridge nodes
-- [[journaldunet.com]] - degree 3, connects to 1 community
-- [[PwC]] - degree 2, connects to 1 community
-- [[OCDE]] - degree 2, connects to 1 community

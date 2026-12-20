@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Telia]] - concept - dossiers/2026-11-19-3.md
+- [[Software Analyst Cyber Research (SACR)]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton OpenAI poursuit Apple pour vol de secrets commerciaux]] - document - feuilletons/f-0051.md
+- [[Feuilleton  L’IA agentique intensifie les cyber‑attaques massives]] - document - feuilletons/f-0076.md
 
 ## Live Query (requires Dataview plugin)
 

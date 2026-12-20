@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cohere Transcribe 2]] - concept - veilles/veille-ia-dev-2026-12-08-t6.md
+- [[Figma Multiplayer Agent Platform]] - concept - veilles/veille-ia-dev-2026-12-02-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
-- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

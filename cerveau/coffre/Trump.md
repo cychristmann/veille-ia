@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t3.md"
 type: "concept"
-community: "Meta"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Trump
@@ -15,4 +15,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-14]] - `references` [EXTRACTED]
 - [[Xi Jinping]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

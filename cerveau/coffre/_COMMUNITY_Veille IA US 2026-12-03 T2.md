@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille IA US 2026-12-03 T2
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
-- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[Veille IA US 2026-12-03 T2]] - document - veilles/veille-ia-us-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

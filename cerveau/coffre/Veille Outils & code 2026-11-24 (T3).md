@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t3.md"
 type: "document"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Veille États-Unis 2026-11-25 : Régulation, éthique et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
 ---
 
 # Veille Outils & code 2026-11-24 (T3)
@@ -15,4 +15,4 @@ tags:
 - [[Attentive Model Context Protocol]] - `references` [EXTRACTED]
 - [[Strands Decider v2]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société

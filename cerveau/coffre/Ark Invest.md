@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t1.md"
 type: "concept"
-community: "SeedRealtime 1.0"
+community: "OpenRouter"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/OpenRouter
 ---
 
 # Ark Invest
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/concept #graphify/EXTRACTED #community/OpenRouter

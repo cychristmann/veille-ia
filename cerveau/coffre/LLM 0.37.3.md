@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Veille France 2026-12-02 : Régulation, éthique et sécurité de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA
 ---
 
 # LLM 0.37.3
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SQLite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA

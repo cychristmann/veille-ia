@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t6.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Veille États-Unis 2026-12-19 : Financement et marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
 ---
 
 # Betty AI Film
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-10  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché

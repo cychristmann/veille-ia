@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-14-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-14-t2.md"
 type: "document"
 community: "Copilot"
 tags:

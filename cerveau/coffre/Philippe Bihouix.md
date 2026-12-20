@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t1.md"
 type: "concept"
-community: "Lunit"
+community: "Philippe Bihouix"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lunit
+  - community/Philippe_Bihouix
 ---
 
 # Philippe Bihouix
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Techno-prophètes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lunit
+#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix

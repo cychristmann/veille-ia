@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Riemann Hypothesis"
+community: "GPT-6 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/GPT-6_Astra
 ---
 
 # Mathlib
@@ -14,4 +14,4 @@ tags:
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

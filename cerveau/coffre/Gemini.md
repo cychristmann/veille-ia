@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
 community: "Gemini"
 tags:
@@ -16,6 +16,7 @@ tags:
 - [[Agentic Shield]] - `references` [EXTRACTED]
 - [[Antigravity]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Darren Mowry]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [EXTRACTED]
@@ -28,7 +29,6 @@ tags:
 - [[Google]] - `references` [INFERRED]
 - [[Google Traduction]] - `references` [EXTRACTED]
 - [[Nano Banana]] - `conceptually_related_to` [EXTRACTED]
-- [[Opus 5.5]] - `conceptually_related_to` [EXTRACTED]
 - [[Perplexity for Engineering]] - `references` [EXTRACTED]
 - [[QUELLE IA]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]

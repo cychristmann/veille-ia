@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AMD GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[Nvidia GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[VRAMShare]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
 
 ## Live Query (requires Dataview plugin)
 

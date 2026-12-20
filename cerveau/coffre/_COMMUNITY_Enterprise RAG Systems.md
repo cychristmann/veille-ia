@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Bland]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Tofu-1]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[CircleCI Smarter Testing]] - concept - veilles/veille-ia-dev-2026-12-06-t5.md
+- [[Veille Outils & code 2026-12-06  Autres articles]] - document - veilles/veille-ia-dev-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 

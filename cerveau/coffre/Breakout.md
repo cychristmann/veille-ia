@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "AI Agents"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Google
 ---
 
 # Breakout
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Agents]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agents
+#graphify/concept #graphify/EXTRACTED #community/Google

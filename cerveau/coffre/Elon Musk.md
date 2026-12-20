@@ -19,7 +19,6 @@ tags:
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[John Mulaney]] - `references` [EXTRACTED]
 - [[Nebius]] - `references` [EXTRACTED]
-- [[Opus 5.5]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]

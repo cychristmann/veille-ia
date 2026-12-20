@@ -1,21 +1,21 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t5.md"
 type: "document"
-community: "Muse"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Meta
 ---
 
 # Veille France 2026-11-09 : Autres articles
 
 ## Connections
 - [[Adobe]] - `references` [EXTRACTED]
-- [[Claude Opus 4.8]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
 - [[Disney]] - `references` [EXTRACTED]
 - [[Goldman Sachs]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Muse
+#graphify/document #graphify/EXTRACTED #community/Meta

@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Dossier: Google TV 100% IA
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[George Hotz]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - document - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille Outils & code 2026-12-11  Infrastructure, puces et passerelles]] - document - veilles/veille-ia-dev-2026-12-11-t6.md
-- [[Xiaomi Leeds phone]] - concept - veilles/veille-ia-dev-2026-12-11-t6.md
-- [[sqlite-utils]] - code - veilles/veille-ia-dev-2026-12-11-t6.md
+- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
+- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
+- [[Google Gemini Pricing Increase]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
+- [[Le Monde Pixels]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
+- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
+- [[ZDNet]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Discovery Loop]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - degree 5, connects to 2 communities
-- [[Qualcomm Firewheel]] - degree 4, connects to 1 community
+- [[ZDNet]] - degree 3, connects to 1 community
+- [[Proposition de loi Darcos]] - degree 2, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[大华股份]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
+- [[Veille Chine 2026-11-28  Infrastructure et calcul]] - document - veilles/veille-ia-cn-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

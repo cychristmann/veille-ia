@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
+source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
 type: "concept"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # Codex
@@ -27,6 +27,7 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Perplexity]] - `references` [EXTRACTED]
+- [[Perplexity AI Coding Agent]] - `references` [EXTRACTED]
 - [[Shirudo]] - `references` [EXTRACTED]
 - [[TaroBird]] - `references` [EXTRACTED]
 - [[TestSprite 4.0]] - `conceptually_related_to` [EXTRACTED]
@@ -40,8 +41,9 @@ tags:
 - [[Veille Outils & code 2026-12-13  Agents et assistants de codage]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-20]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

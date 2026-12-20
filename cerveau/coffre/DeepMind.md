@@ -33,5 +33,6 @@ tags:
 - [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-25 (T3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/DeepMind

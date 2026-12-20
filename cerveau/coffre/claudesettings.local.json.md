@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "code"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # claude/settings.local.json
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

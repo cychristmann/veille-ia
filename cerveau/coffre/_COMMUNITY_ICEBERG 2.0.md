@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[思特威]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
+- [[Geoffrey Irving]] - concept - dossiers/2026-11-29-1.md
 
 ## Live Query (requires Dataview plugin)
 

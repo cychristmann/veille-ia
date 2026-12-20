@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t1.md"
 type: "code"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # AWS Aurora PostgreSQL
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Datasette_Agent
+#graphify/code #graphify/INFERRED #community/Claude_Code

@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-16
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
-- [[Gemini Decision 2]] - degree 3, connects to 1 community
+- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community

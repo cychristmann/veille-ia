@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t5.md"
 type: "document"
-community: "Epic Games"
+community: "IA militaire"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/IA_militaire
 ---
 
 # Veille Outils & code 2026-11-30 : Lancements de produits IA orientés marché
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Parallel AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Epic_Games
+#graphify/document #graphify/EXTRACTED #community/IA_militaire

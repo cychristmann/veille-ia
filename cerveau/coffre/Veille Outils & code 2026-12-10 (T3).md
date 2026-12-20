@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t3.md"
 type: "document"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # Veille Outils & code 2026-12-10 (T3)
@@ -16,4 +16,4 @@ tags:
 - [[Copilot]] - `references` [EXTRACTED]
 - [[GitHub Desktop]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

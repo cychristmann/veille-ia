@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "concept"
-community: "Cohere Transcript 2 Nano"
+community: "Projet de loi KYC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/Projet_de_loi_KYC
 ---
 
 # Congrès américain
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Projet de loi KYC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_KYC

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-07-t3.md"
 type: "concept"
-community: "Datasette Agent"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Datasette_Agent
+  - community/Claude_Code
 ---
 
 # Scion
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Datasette_Agent
+#graphify/concept #graphify/INFERRED #community/Claude_Code

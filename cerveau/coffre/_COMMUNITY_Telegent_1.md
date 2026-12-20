@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-19  Politiques, régulation et standards IA]] - document - veilles/veille-ia-cn-2026-12-19-t3.md
+- [[Veille Chine 2026-12-04  Finance, crypto et marché]] - document - veilles/veille-ia-cn-2026-12-04-t2.md
 
 ## Live Query (requires Dataview plugin)
 

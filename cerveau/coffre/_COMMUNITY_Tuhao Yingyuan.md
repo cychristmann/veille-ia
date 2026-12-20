@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[I Love My Family (Wo Ai Wo Jia)]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
-- [[Tuhao Yingyuan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Agentic VOC]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[I-TRACING]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

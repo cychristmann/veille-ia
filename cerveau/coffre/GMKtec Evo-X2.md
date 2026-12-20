@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "GMKtec Evo-X2"
+community: "Glifa"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GMKtec_Evo-X2
+  - community/Glifa
 ---
 
 # GMKtec Evo-X2
 
-#graphify/concept #graphify/EXTRACTED #community/GMKtec_Evo-X2
+#graphify/concept #graphify/EXTRACTED #community/Glifa

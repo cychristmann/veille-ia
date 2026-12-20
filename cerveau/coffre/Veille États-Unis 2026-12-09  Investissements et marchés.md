@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t2.md"
 type: "document"
-community: "Nscale"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nscale
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Veille États-Unis 2026-12-09 : Investissements et marchés
@@ -16,4 +16,4 @@ tags:
 - [[Pfizer]] - `references` [EXTRACTED]
 - [[Synopsys]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nscale
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

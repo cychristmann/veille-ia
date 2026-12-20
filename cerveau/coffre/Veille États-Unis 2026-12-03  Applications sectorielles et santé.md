@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t4.md"
 type: "document"
-community: "E310 Starcore Pro AI"
+community: "Central South University"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/E310_Starcore_Pro_AI
+  - community/Central_South_University
 ---
 
 # Veille États-Unis 2026-12-03 : Applications sectorielles et santé
@@ -14,4 +14,4 @@ tags:
 - [[ERIS2]] - `references` [EXTRACTED]
 - [[Novo Nordisk Autonomous AI Lab]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/E310_Starcore_Pro_AI
+#graphify/document #graphify/EXTRACTED #community/Central_South_University

@@ -1,46 +1,22 @@
 ---
 type: community
-members: 33
+members: 9
 ---
 
 # Veille France 2026-12-11
 
-**Members:** 33 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Market Volatility]] - concept - veilles/veille-ia-us-2026-11-26-t2.md
-- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
-- [[Autorités chinoises]] - concept - dossiers/2026-11-14-2.md
-- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
-- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Comité de l'usage de l'intelligence artificielle (Santé)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Comité de stabilité financière (FSB)]] - concept - dossiers/2026-11-16-3.md
-- [[Cyber-risques]] - concept - dossiers/2026-11-16-3.md
-- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
-- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - document - dossiers/2026-11-16-3.md
-- [[Federal Reserve]] - concept - feuilletons/f-0021.md
-- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
-- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
-- [[Financement des data-centers]] - concept - dossiers/2026-11-16-3.md
-- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
-- [[Fonds Monétaire International (FMI)]] - concept - dossiers/2026-11-16-3.md
-- [[Impact économique de l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
-- [[Inquiétudes sur la dette liée à l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
-- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[National Financial Regulatory Administration (China)]] - concept - dossiers/2026-11-16-3.md
-- [[Risque financier lié à l'IA]] - concept - dossiers/2026-11-16-3.md
-- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
-- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
-- [[Règlement DORA]] - concept - dossiers/2026-11-16-3.md
-- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Veille France 2026-11-23  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Veille États-Unis 2026-11-25  Impact économique et marchés]] - document - veilles/veille-ia-us-2026-11-25-t1.md
-- [[Veille États-Unis 2026-11-26  Impact économique et marché]] - document - veilles/veille-ia-us-2026-11-26-t2.md
-- [[fr.businessam.be]] - document - dossiers/2026-11-16-3.md
-- [[leconomistemaghrebin.com]] - document - dossiers/2026-11-16-3.md
-- [[zonebourse.com]] - document - dossiers/2026-11-16-3.md
+- [[AIR Security]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[Amazon Mobile AI Devices]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[Apple HomeView Software 27.3]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[ChatGPT Health]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[Hangzhou Pipiivo Technology]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[Nscale Anthropic Datacenter Project]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[PettiChat]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[SAS AI Predictions 2027]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[Veille France 2026-12-11]] - document - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,12 +26,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Gavin Newsom]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
-- [[AI Market Volatility]] - degree 5, connects to 2 communities
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 1 community
-- [[Cyber-risques]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-11]] - degree 17, connects to 10 communities
+- [[ChatGPT Health]] - degree 2, connects to 1 community

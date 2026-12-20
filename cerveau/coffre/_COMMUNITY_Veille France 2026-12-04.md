@@ -1,39 +1,24 @@
 ---
 type: community
-members: 26
+members: 11
 ---
 
 # Veille France 2026-12-04
 
-**Members:** 26 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[ASML]] - concept - feuilletons/f-0062.md
-- [[Airbus]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
-- [[Alliance européenne de l'IA industrielle]] - concept - feuilletons/f-0062.md
-- [[BMW]] - concept - feuilletons/f-0062.md
-- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[EFAI (Laboratoire de recherche IA)]] - concept - veilles/veille-ia-fr-2026-12-03-t1.md
-- [[Feuilleton  Alliance industrielle européenne d'IA renforcée]] - document - feuilletons/f-0062.md
-- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[InterContinental Energy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Mescada]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Roland Busch (博乐仁)]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Siemens]] - concept - feuilletons/f-0062.md
-- [[Terafab]] - concept - dossiers/2026-11-24-2.md
-- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[VML]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
-- [[Veille France 2026-12-01  Industrie et entreprises]] - document - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Veille France 2026-12-02  Initiatives industrielles et européennes autour de l'IA]] - document - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - document - veilles/veille-ia-fr-2026-12-03-t1.md
-- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[WPP]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
-- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
+- [[Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[How much of the AI hype is real]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Iowa’s prison system is using AI to try to reduce recidivism]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Microsoft AI chief alarmed at pace of development]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[New AI Agent Added to Meredith.edu]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Robot dogs, drones and data China’s AI-driven, connected vision of future warfare]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[The AI winners and losers of 2026]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Veille États-Unis 2026-12-14]] - document - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Victorian election AI audit finds chatbots could influence how people vote]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,29 +26,3 @@ members: 26
 TABLE source_file, type FROM #community/Veille_France_2026-12-04
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude_1]]
-- 3 edges to [[_COMMUNITY_Mistral AI]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Mistral]]
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  IA industrielle et technologique]]
-
-## Top bridge nodes
-- [[ASML]] - degree 15, connects to 8 communities
-- [[Veille France 2026-12-04]] - degree 17, connects to 7 communities
-- [[Alliance européenne de l'IA industrielle]] - degree 13, connects to 3 communities
-- [[Siemens]] - degree 9, connects to 2 communities
-- [[Airbus]] - degree 7, connects to 1 community

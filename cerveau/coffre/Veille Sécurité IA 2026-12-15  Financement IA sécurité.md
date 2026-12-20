@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-15-t1.md"
 type: "document"
-community: "Deletion Tuning"
+community: "Aurascape"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Deletion_Tuning
+  - community/Aurascape
 ---
 
 # Veille Sécurité IA 2026-12-15 : Financement IA sécurité
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aurascape]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Deletion_Tuning
+#graphify/document #graphify/EXTRACTED #community/Aurascape

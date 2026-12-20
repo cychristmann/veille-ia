@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Edelbyte"
+community: "Veille France 2026-12-01 : Autres articles"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/Veille_France_2026-12-01__Autres_articles
 ---
 
 # LlamaFactory
 
-#graphify/code #graphify/EXTRACTED #community/Edelbyte
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-01__Autres_articles

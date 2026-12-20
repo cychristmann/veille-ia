@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-22 : Régulation, politique et éthique"
+community: "SMART"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
+  - community/SMART
 ---
 
 # Veille États-Unis 2026-12-19 : Régulation et gouvernance
 
 ## Connections
 - [[Portland City Council]] - `references` [EXTRACTED]
-- [[SMART (AI routing tool)]] - `references` [EXTRACTED]
+- [[SMART]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
+#graphify/document #graphify/EXTRACTED #community/SMART

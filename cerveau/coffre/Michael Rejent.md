@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-19-1.md"
 type: "concept"
-community: "SMART AI System"
+community: "FAA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SMART_AI_System
+  - community/FAA
 ---
 
 # Michael Rejent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SMART AI System]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SMART_AI_System
+#graphify/concept #graphify/EXTRACTED #community/FAA

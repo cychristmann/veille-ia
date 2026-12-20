@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Marvell
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI46]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[CNTXT]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Capgemini]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[JIEC]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Veille France 2026-12-14]] - document - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
+- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +21,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 2 edges to [[_COMMUNITY_Amazon]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-14]] - degree 8, connects to 4 communities
+- [[Decart]] - degree 7, connects to 4 communities
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 2 communities

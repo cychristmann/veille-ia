@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "AI Market Volatility"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Market_Volatility
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # Crystal Typhoon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Market_Volatility
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "RailCall"
+community: "Veille États-Unis 2026-11-14 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/RailCall
+  - community/Veille_États-Unis_2026-11-14__Autres_articles
 ---
 
 # Gusto
 
-#graphify/concept #graphify/EXTRACTED #community/RailCall
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles

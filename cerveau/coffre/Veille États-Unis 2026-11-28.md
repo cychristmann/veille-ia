@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
+source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
 type: "document"
 community: "Veille États-Unis 2026-11-28"
 tags:

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "document"
-community: "AI Infrastructure"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/SAP
 ---
 
 # Dossier: Escalade des cyber-attaques assistées par IA
@@ -18,4 +18,4 @@ tags:
 - [[Portail canadien des licences d'exportation militaire]] - `references` [EXTRACTED]
 - [[Unité cyber iranienne]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/document #graphify/EXTRACTED #community/SAP

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-19 : Régulation & Gouvernance IA"
+community: "Kimi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
+  - community/Kimi
 ---
 
 # Morgan Stanley
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-12-08  Industrie & Infrastructure]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
+#graphify/concept #graphify/EXTRACTED #community/Kimi

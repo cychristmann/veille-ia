@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t4.md"
 type: "document"
-community: "Nano Banana"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nano_Banana
+  - community/Gemini
 ---
 
 # Veille Outils & code 2026-11-24 (T4)
@@ -20,4 +20,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI and Cisco Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nano_Banana
+#graphify/document #graphify/EXTRACTED #community/Gemini

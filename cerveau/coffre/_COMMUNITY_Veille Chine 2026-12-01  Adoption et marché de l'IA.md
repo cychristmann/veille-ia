@@ -30,10 +30,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence]]
-- 1 edge to [[_COMMUNITY_SCMP Tech]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 2 communities

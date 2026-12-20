@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-10-2.md"
-type: "concept"
-community: "Hugging Face"
+source_file: "feuilletons/f-0076.md"
+type: "code"
+community: "NSA"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/NSA
 ---
 
 # Trump Administration
@@ -21,4 +21,4 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-11-16 (Gouvernance)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hugging_Face
+#graphify/code #graphify/EXTRACTED #community/NSA

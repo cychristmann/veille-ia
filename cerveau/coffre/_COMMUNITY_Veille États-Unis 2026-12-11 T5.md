@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Intel_1]]
+- 1 edge to [[_COMMUNITY_Ascend_1]]
 
 ## Top bridge nodes
 - [[RISC-V]] - degree 3, connects to 1 community

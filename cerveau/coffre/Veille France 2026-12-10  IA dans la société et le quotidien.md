@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-11"
+community: "Claude"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11
+  - community/Claude
 ---
 
 # Veille France 2026-12-10 : IA dans la société et le quotidien
@@ -16,4 +16,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/Claude

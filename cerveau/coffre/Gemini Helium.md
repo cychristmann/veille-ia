@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-19-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "concept"
-community: "DeepMind"
+community: "Gemini Helium"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemini_Helium
 ---
 
 # Gemini Helium
@@ -16,5 +16,6 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Google Antigravity Robotics Plugins]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Gemini_Helium

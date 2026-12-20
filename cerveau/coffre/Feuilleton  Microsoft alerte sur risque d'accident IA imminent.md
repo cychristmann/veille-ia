@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0096.md"
 type: "document"
-community: "Miss France 2027"
+community: "Risques et dysfonctionnements liés à l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Miss_France_2027
+  - community/Risques_et_dysfonctionnements_liés_à_lIA
 ---
 
 # Feuilleton : Microsoft alerte sur risque d'accident IA imminent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Surveillance des risques IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Miss_France_2027
+#graphify/document #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA

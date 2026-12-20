@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-14 : Autres articles"
+community: "Gouvernement chinois"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Autres_articles
+  - community/Gouvernement_chinois
 ---
 
 # Veille Chine 2026-11-12 : Contenus et médias IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Zhao Liying]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Gouvernement_chinois

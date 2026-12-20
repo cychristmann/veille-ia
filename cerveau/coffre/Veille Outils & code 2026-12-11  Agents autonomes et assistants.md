@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t2.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Apple
 ---
 
 # Veille Outils & code 2026-12-11 : Agents autonomes et assistants
@@ -14,4 +14,4 @@ tags:
 - [[Amazon IVS]] - `references` [EXTRACTED]
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Apple

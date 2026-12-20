@@ -1,39 +1,45 @@
 ---
 type: community
-members: 26
+members: 32
 ---
 
 # Claude
 
-**Members:** 26 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Adobe Creative Cloud]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Adobe Firefly]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Anthropic PBC]] - concept - veilles/veille-ia-us-2026-12-18-t5.md
-- [[Apple Watch]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Claude]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Claude Conjectures]] - concept - dossiers/2026-12-18-2.md
-- [[Claude Skills to Master in 2027 The 8 That Pay Off]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
-- [[Clear Rules Curbed Claude’s Sandbox Probing in Tests]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
-- [[Cognizant]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Danfoss]] - concept - dossiers/2026-11-18-2.md
-- [[FRIDGE]] - concept - dossiers/2026-12-18-2.md
-- [[Feuilleton  L'IA bouleverse la recherche scientifique et mathématique]] - document - feuilletons/f-0036.md
-- [[Gemini Live]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
-- [[Lean & Mathlib]] - concept - veilles/veille-ia-dev-2026-11-28-t5.md
-- [[Opus 4.6]] - concept - veilles/veille-ia-fr-2026-12-14-t1.md
-- [[T-Mobile US]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
-- [[Travelport]] - code - veilles/veille-ia-us-2026-12-08-t3.md
-- [[TypeSafe AI Jev]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
-- [[Veille Chine 2026-11-10]] - document - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - document - veilles/veille-ia-fr-2026-11-29-t5.md
-- [[Veille Outils & code 2026-11-28  Autres articles]] - document - veilles/veille-ia-dev-2026-11-28-t5.md
-- [[Veille Outils & code 2026-11-29  Performance, sécurité et études sur les LLM]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
-- [[Veille Outils & code 2026-12-18 (t5)]] - document - veilles/veille-ia-dev-2026-12-18-t5.md
-- [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - document - veilles/veille-ia-us-2026-12-08-t3.md
-- [[Vercel]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Why Is Claude So Slow 6 Causes and the Settings That Fix Them]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[ARPA-H]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Affaire Thélyson Orélien]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
+- [[Andy Burnham]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Counsel Health]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Docusign]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
+- [[EPFL]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
+- [[Feuilleton  Exclusion de la musique générée par IA en Nouvelle-Zélande]] - document - feuilletons/f-0071.md
+- [[Fusemachines Inc.]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
+- [[Gabriel Attal]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Gods Don't Give Gifts (Film)]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
+- [[HireFoundry.ai]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
+- [[IA Souveraine]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
+- [[Jean-Paul Charpin]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
+- [[Musique générée par IA]] - concept - veilles/veille-ia-fr-2026-12-06-t3.md
+- [[Nouvelle-Zélande]] - concept - feuilletons/f-0071.md
+- [[Oura]] - concept - veilles/veille-ia-us-2026-12-13-t7.md
+- [[Régulation de l'IA]] - concept - veilles/veille-ia-cn-2026-12-09-t1.md
+- [[Sarah El Haïry]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
+- [[Veille Chine 2026-12-03  Autres articles]] - document - veilles/veille-ia-cn-2026-12-03-t6.md
+- [[Veille Chine 2026-12-03  Politiques, régulation et standards]] - document - veilles/veille-ia-cn-2026-12-03-t3.md
+- [[Veille Chine 2026-12-09  Régulation et sécurité]] - document - veilles/veille-ia-cn-2026-12-09-t1.md
+- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - document - veilles/veille-ia-fr-2026-11-14-t3.md
+- [[Veille France 2026-11-14  Société, éducation et culture]] - document - veilles/veille-ia-fr-2026-11-14-t1.md
+- [[Veille France 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - document - veilles/veille-ia-fr-2026-12-06-t3.md
+- [[Veille France 2026-12-06  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-06-t2.md
+- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - document - veilles/veille-ia-fr-2026-12-10-t4.md
+- [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - document - veilles/veille-ia-us-2026-12-05-t4.md
+- [[Veille États-Unis 2026-12-13  Régulation, Entreprises et Adoption]] - document - veilles/veille-ia-us-2026-12-13-t7.md
+- [[Waleed Diab]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
+- [[YouTube]] - code - dossiers/2026-12-08-3.md
+- [[Élection présidentielle 2027]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,52 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 4 edges to [[_COMMUNITY_ICAID]]
-- 4 edges to [[_COMMUNITY_ChatGPT]]
-- 4 edges to [[_COMMUNITY_Riemann Hypothesis_1]]
-- 3 edges to [[_COMMUNITY_Hypothèse de Riemann]]
-- 3 edges to [[_COMMUNITY_Datasette Agent]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-04]]
-- 2 edges to [[_COMMUNITY_Qwen]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_AI Infrastructure_1]]
-- 2 edges to [[_COMMUNITY_Gemini_1]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-15]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25_1]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)_1]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
-- 1 edge to [[_COMMUNITY_Muse_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Infrastructure et performances techniques]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Technical Marking]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
-- [[Claude]] - degree 73, connects to 38 communities
-- [[Vercel]] - degree 6, connects to 3 communities
-- [[Adobe Creative Cloud]] - degree 5, connects to 2 communities
-- [[Veille Chine 2026-11-10]] - degree 4, connects to 2 communities
-- [[Veille Outils & code 2026-12-18 (t5)]] - degree 4, connects to 2 communities
+- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 3 communities
+- [[YouTube]] - degree 8, connects to 2 communities
+- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - degree 2, connects to 1 community

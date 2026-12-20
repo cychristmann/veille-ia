@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Veille Outils & code 2026-12-05
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[AWS Quick and Kiro]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Akamai Inference Distribution]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Azure HorizonDB]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Copilot usage metrics API]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[FLUX 3.1 Image]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Google Cloud deferred Gemini tier]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Google DeepMind AI Safety Paper]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Gradio]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[HaishanDB]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Hugging Face ZeroGPU]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Microsoft Foundry Local]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[PostgreSQL]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Veille Outils & code 2026-12-05]] - document - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - document - veilles/veille-ia-dev-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Datasette Agent]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra_1]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_AI Infrastructure_1]]
+- 3 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
-- [[PostHog]] - degree 2, connects to 1 community
-- [[Codex Persistent Mode]] - degree 2, connects to 1 community
-- [[vLLM]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-05]] - degree 16, connects to 9 communities
+- [[VS Code]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - degree 7, connects to 1 community
+- [[Azure HorizonDB]] - degree 4, connects to 1 community
+- [[Copilot usage metrics API]] - degree 3, connects to 1 community

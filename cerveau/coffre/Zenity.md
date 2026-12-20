@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-11-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "concept"
 community: "Veille États-Unis 2026-12-04"
 tags:
@@ -11,6 +11,7 @@ tags:
 # Zenity
 
 ## Connections
+- [[AI Agents]] - `references` [EXTRACTED]
 - [[F5]] - `references` [EXTRACTED]
 - [[Feuilleton F5 rachète Zenity]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-11 T1]] - `references` [EXTRACTED]

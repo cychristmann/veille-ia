@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Applications sectorielles"
+community: "Veille France 2026-12-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Applications_sectorielles
+  - community/Veille_France_2026-12-12
 ---
 
 # Impact of AI on Labor Market
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-12

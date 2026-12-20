@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
 type: "document"
-community: "Intel"
+community: "Ascend"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Intel
+  - community/Ascend
 ---
 
 # Veille Chine 2026-11-13
@@ -29,4 +29,4 @@ tags:
 - [[Unisound]] - `references` [EXTRACTED]
 - [[Zhipu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Intel
+#graphify/document #graphify/EXTRACTED #community/Ascend

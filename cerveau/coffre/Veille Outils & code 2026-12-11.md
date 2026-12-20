@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # Veille Outils & code 2026-12-11
@@ -21,4 +21,4 @@ tags:
 - [[Sakana AI AutoSim]] - `references` [EXTRACTED]
 - [[ZAYA1.5-8B-Diffusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Alexander Stubb]] - concept - dossiers/2026-12-16-1.md
+- [[village-justice.com]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

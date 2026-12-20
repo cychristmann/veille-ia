@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t1.md"
 type: "concept"
-community: "AI in Urban Governance"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Urban_Governance
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # AI in Urban Governance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-02 Gouvernance et services publics]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Urban_Governance
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

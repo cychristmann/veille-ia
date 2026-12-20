@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t6.md"
 type: "concept"
-community: "SeedRealtime 1.0"
+community: "OpenRouter"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/OpenRouter
 ---
 
 # METR
@@ -18,4 +18,4 @@ tags:
 - [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-15  Sécurité, éthique et risques de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/concept #graphify/EXTRACTED #community/OpenRouter

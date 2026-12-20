@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t4.md"
 type: "concept"
-community: "Riemann Hypothesis"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Nengke Technology
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - `references` [EXTRACTED]
 - [[Zu Jun]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

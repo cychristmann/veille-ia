@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Financement et dépenses IA"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Data Centers
@@ -18,4 +18,4 @@ tags:
 - [[Samsung]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Financement_et_dépenses_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

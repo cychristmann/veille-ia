@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t1.md"
 type: "document"
-community: "Veille France 2026-12-11"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Federal_Reserve
 ---
 
 # Veille États-Unis 2026-11-25 : Impact économique et marchés
@@ -15,4 +15,4 @@ tags:
 - [[Impact économique de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Inquiétudes sur la dette liée à l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

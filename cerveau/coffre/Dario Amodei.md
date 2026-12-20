@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-20-3.md"
+source_file: "veilles/veille-ia-us-2026-12-20-t5.md"
 type: "concept"
 community: "Sam Altman"
 tags:
@@ -21,5 +21,6 @@ tags:
 - [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-20  Perception publique et backlash]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Sam_Altman

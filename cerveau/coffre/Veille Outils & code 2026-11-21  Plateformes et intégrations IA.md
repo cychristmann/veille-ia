@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "document"
-community: "SageMaker AI Optimizer"
+community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SageMaker_AI_Optimizer
+  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
 ---
 
 # Veille Outils & code 2026-11-21 : Plateformes et intégrations IA
 
-#graphify/document #graphify/EXTRACTED #community/SageMaker_AI_Optimizer
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA

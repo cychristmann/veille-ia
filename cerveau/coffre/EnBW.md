@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "Veille IA US 2026-12-03 T2"
+community: "EnBW"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T2
+  - community/EnBW
 ---
 
 # EnBW
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2
+#graphify/code #graphify/EXTRACTED #community/EnBW

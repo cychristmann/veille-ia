@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-14-1.md"
+source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "NSA"
+community: "ANSSI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/ANSSI
 ---
 
 # ANSSI
@@ -18,4 +18,4 @@ tags:
 - [[Veille France 2026-12-12  Sécurité & Cybermenaces]] - `references` [EXTRACTED]
 - [[lemagit.fr]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/ANSSI

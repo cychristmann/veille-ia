@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "Zendesk"
+community: "Agence du médicament"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zendesk
+  - community/Agence_du_médicament
 ---
 
 # Muru
 
-#graphify/concept #graphify/EXTRACTED #community/Zendesk
+#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament

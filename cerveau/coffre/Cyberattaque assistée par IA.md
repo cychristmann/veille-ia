@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "concept"
-community: "Dossier: Intensification des cyberattaques assistées par IA"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
+  - community/FBI
 ---
 
 # Cyberattaque assistée par IA
@@ -18,4 +18,4 @@ tags:
 - [[Google]] - `conceptually_related_to` [INFERRED]
 - [[IBM]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
+#graphify/concept #graphify/INFERRED #community/FBI

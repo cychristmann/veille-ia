@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-10-t5.md"
+source_file: "dossiers/2026-12-17-2.md"
 type: "concept"
 community: "Huawei"
 tags:

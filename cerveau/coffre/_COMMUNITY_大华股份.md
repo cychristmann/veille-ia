@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Studocu Ace]] - concept - veilles/veille-ia-dev-2026-12-14-t5.md
+- [[Ripik.ai]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 

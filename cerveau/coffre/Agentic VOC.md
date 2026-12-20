@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "Veille France 2026-12-02 : Recherche, performances et infrastructure IA"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02__Recherche_performances_et_infrastructure_IA
+  - community/Tuhao_Yingyuan
 ---
 
 # Agentic VOC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[I-TRACING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02__Recherche_performances_et_infrastructure_IA
+#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan

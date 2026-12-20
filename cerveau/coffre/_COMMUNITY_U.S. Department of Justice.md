@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Cohere Transcript 2 Nano]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Earshot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Nemotron 3.5 Super VL]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[NextLM]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 

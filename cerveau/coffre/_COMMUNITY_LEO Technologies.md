@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
-- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Sun Junhan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Yann LeCun]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 

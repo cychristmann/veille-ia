@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "document"
-community: "Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine"
+community: "Muse"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+  - community/Muse
 ---
 
 # Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine
@@ -24,4 +24,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[YTL Power]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+#graphify/document #graphify/EXTRACTED #community/Muse

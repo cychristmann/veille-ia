@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t1.md"
 type: "document"
-community: "Lenovo"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/GPT-63_Astra
 ---
 
 # Veille Outils & code 2026-12-09
@@ -28,4 +28,4 @@ tags:
 - [[Zscaler AI agent security tools]] - `references` [EXTRACTED]
 - [[theCloaq]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lenovo
+#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra

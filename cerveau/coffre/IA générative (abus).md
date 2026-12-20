@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "concept"
-community: "Meta"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # IA générative (abus)
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton  Renforcement de la lutte européenne contre les abus par IA]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

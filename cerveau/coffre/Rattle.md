@@ -1,0 +1,16 @@
+---
+source_file: "veilles/veille-ia-dev-2026-12-20-t3.md"
+type: "concept"
+community: "Qualified"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Qualified
+---
+
+# Rattle
+
+## Connections
+- [[Veille Outils & code 2026-12-20 (T3)]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Qualified

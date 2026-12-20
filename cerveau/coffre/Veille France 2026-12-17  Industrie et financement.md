@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-24 (T4)"
+community: "Veille France 2026-12-17 : Industrie et financement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T4
+  - community/Veille_France_2026-12-17__Industrie_et_financement
 ---
 
 # Veille France 2026-12-17 : Industrie et financement
@@ -22,4 +22,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Toobit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-17__Industrie_et_financement

@@ -1,33 +1,24 @@
 ---
 type: community
-members: 20
+members: 11
 ---
 
 # GPT-6.3 Astra
 
-**Members:** 20 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
-- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Bedrock AgentCore]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
-- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[SailPoint]] - concept - feuilletons/f-0076.md
-- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
-- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
-- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Directive NIS 2]] - concept - dossiers/2026-12-14-2.md
+- [[Feuilleton GPT-6.3 Astra détourné]] - document - feuilletons/f-0085.md
+- [[GPT-6.3 Astra]] - concept - veilles/veille-ia-cn-2026-12-14-t4.md
+- [[INESIA]] - concept - dossiers/2026-12-14-2.md
+- [[Neon]] - concept - dossiers/2026-12-13-3.md
+- [[Opus 5.5]] - concept - dossiers/2026-12-13-3.md
+- [[QUELLE IA]] - concept - veilles/veille-ia-fr-2026-12-14-t1.md
+- [[RGPD]] - concept - dossiers/2026-11-28-3.md
+- [[Shengquan Group]] - concept - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[Veille Chine 2026-11-11  Technologie et infrastructure]] - document - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - document - veilles/veille-ia-fr-2026-12-18-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,24 +28,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10]]
+- 3 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Gemini]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_AI Act_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12_1]]
+- 1 edge to [[_COMMUNITY_Siri]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 10 communities
-- [[Bedrock AgentCore]] - degree 15, connects to 5 communities
-- [[Tokendoctor]] - degree 2, connects to 1 community
+- [[GPT-6.3 Astra]] - degree 29, connects to 15 communities
+- [[Opus 5.5]] - degree 3, connects to 1 community
+- [[QUELLE IA]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - degree 2, connects to 1 community

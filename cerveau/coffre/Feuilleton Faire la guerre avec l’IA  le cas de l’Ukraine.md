@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0027.md"
 type: "document"
-community: "ISO/IEC 42001:2026"
+community: "Agent Investigations"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ISO/IEC_420012026
+  - community/Agent_Investigations
 ---
 
 # Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA dans le conflit ukrainien]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ISO/IEC_420012026
+#graphify/document #graphify/EXTRACTED #community/Agent_Investigations

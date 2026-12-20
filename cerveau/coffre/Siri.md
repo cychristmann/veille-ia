@@ -1,18 +1,20 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-09-t4.md"
+source_file: "veilles/veille-ia-cn-2026-12-20-t4.md"
 type: "concept"
-community: "Veille France 2026-11-09 : Applications sociétales et culturelles de l’IA"
+community: "Siri"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
+  - community/Siri
 ---
 
 # Siri
 
 ## Connections
 - [[Apple]] - `references` [EXTRACTED]
+- [[Apple Siri AI Agents]] - `semantically_similar_to` [INFERRED]
+- [[Veille Chine 2026-12-20  Applications et produits IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - `references` [EXTRACTED]
 - [[iOS 27.4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Applications_sociétales_et_culturelles_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Siri

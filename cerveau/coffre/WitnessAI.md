@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-18-t1.md"
 type: "code"
-community: "WitnessAI"
+community: "36Kr"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WitnessAI
+  - community/36Kr
 ---
 
 # WitnessAI
 
-#graphify/code #graphify/EXTRACTED #community/WitnessAI
+#graphify/code #graphify/EXTRACTED #community/36Kr

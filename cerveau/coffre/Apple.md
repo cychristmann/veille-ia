@@ -56,6 +56,7 @@ tags:
 - [[Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
 - [[iOS 27.4]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Apple

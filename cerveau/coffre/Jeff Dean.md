@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "Discovery Loop"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/Veille_France_2026-11-26
 ---
 
 # Jeff Dean
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Discovery Loop]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-26

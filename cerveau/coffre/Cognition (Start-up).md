@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0069.md"
 type: "concept"
-community: "ISO/IEC 42001:2026"
+community: "Feuilleton: Cognition valorisée à 78 milliards $"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ISO/IEC_420012026
+  - community/Feuilleton_Cognition_valorisée_à_78_milliards_
 ---
 
 # Cognition (Start-up)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Cognition valorisée à 78 milliards $]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Cognition_valorisée_à_78_milliards_

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "Veille Outils & code 2026-12-15 T5"
+community: "SpaceX"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15_T5
+  - community/SpaceX
 ---
 
 # Ayar Labs
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[TSMC]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T5
+#graphify/code #graphify/EXTRACTED #community/SpaceX

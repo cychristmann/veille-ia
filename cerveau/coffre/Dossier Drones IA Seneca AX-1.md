@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04"
+community: "Dossier: Drones IA Seneca AX-1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Dossier_Drones_IA_Seneca_AX-1
 ---
 
 # Dossier: Drones IA Seneca AX-1
@@ -17,4 +17,4 @@ tags:
 - [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - `cites` [EXTRACTED]
 - [[claimsjournal.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1

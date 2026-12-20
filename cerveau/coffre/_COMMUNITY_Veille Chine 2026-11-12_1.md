@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille Chine 2026-11-12
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LG]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
-- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[Inspect]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t7.md"
 type: "document"
-community: "Signal"
+community: "Veille États-Unis 2026-12-19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Signal
+  - community/Veille_États-Unis_2026-12-19
 ---
 
 # Veille Chine 2026-11-20
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI Chip Redesign Breakthroughs]] - `references` [EXTRACTED]
 - [[SpaceX AI Chip Debt Financing Conflict]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Signal
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19

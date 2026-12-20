@@ -1,16 +1,18 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[AI Governance and Regulation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
 - [[AI Misinformation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
 - [[Academic Integrity and AI Detection]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Alipay]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
 - [[Huawei Xingmang]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
 - [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
 - [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
@@ -30,12 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-21]] - degree 10, connects to 4 communities
+- [[Veille Chine 2026-11-21]] - degree 10, connects to 3 communities
 - [[Huawei Xingmang]] - degree 2, connects to 1 community
+- [[Alipay]] - degree 2, connects to 1 community

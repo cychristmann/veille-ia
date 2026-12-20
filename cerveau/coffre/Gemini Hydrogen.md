@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0097.md"
 type: "concept"
-community: "DeepMind"
+community: "Gemini Helium"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemini_Helium
 ---
 
 # Gemini Hydrogen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini Helium]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Gemini_Helium

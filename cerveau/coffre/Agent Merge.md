@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Industrie et infrastructure"
+community: "Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
+  - community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
 ---
 
 # Agent Merge
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027

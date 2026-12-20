@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-11-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-11 : Développement logiciel assisté"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11__Développement_logiciel_assisté
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # F5 Networks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-11 T2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11__Développement_logiciel_assisté
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

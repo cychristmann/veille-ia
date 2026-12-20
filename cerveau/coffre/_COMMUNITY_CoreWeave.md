@@ -1,30 +1,35 @@
 ---
 type: community
-members: 17
+members: 22
 ---
 
 # CoreWeave
 
-**Members:** 17 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
-- [[Docker]] - concept - veilles/veille-ia-us-2026-11-26-t5.md
-- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
-- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
-- [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
-- [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[UBS]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t2.md
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
-- [[Veille États-Unis 2026-11-26]] - document - veilles/veille-ia-us-2026-11-26-t5.md
+- [[AI Chips]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
+- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[DeepSeek AI Risk Management Policy]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
+- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Gemma 4]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[GitLab Duo Agent Platform]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
+- [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
+- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[LiteRT]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
+- [[MedGemma 2]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Veille Chine 2026-12-04  Recherche, modèles et technologies avancées]] - document - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Veille Outils & code 2026-12-19 T3]] - document - veilles/veille-ia-dev-2026-12-19-t3.md
+- [[openJiuwen]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,25 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA_1]]
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Régulation & Gouvernance IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Ollama]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
 
 ## Top bridge nodes
-- [[CoreWeave]] - degree 12, connects to 6 communities
-- [[Veille France 2026-11-11]] - degree 7, connects to 5 communities
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-26]] - degree 5, connects to 3 communities
-- [[Veille Chine 2026-11-11  Marchés et investissements]] - degree 6, connects to 1 community
+- [[MedGemma 2]] - degree 5, connects to 2 communities
+- [[Nimble]] - degree 2, connects to 1 community
+- [[EUV Lithography]] - degree 2, connects to 1 community

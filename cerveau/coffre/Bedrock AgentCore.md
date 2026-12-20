@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-12-t2.md"
-type: "concept"
-community: "GPT-6.3 Astra"
+source_file: "feuilletons/f-0076.md"
+type: "code"
+community: "Apple"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Apple
 ---
 
 # Bedrock AgentCore
@@ -19,6 +19,7 @@ tags:
 - [[Jamf Agentic AI Assistant]] - `references` [EXTRACTED]
 - [[SWARM]] - `references` [EXTRACTED]
 - [[SailPoint]] - `references` [EXTRACTED]
+- [[SailPoint]] - `references` [EXTRACTED]
 - [[Strands Box]] - `references` [EXTRACTED]
 - [[Strands harness]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - `references` [EXTRACTED]
@@ -27,4 +28,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/code #graphify/EXTRACTED #community/Apple

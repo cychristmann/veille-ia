@@ -27,6 +27,8 @@ tags:
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[datasette-auth-atproto]] - `references` [EXTRACTED]
 - [[datasette-graphql]] - `references` [EXTRACTED]
+- [[datasette-import-from-url]] - `references` [EXTRACTED]
 - [[datasette-maplibre]] - `references` [EXTRACTED]
+- [[datasette-open-data-search]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Datasette

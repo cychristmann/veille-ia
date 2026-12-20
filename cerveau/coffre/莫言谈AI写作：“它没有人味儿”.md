@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : IA industrielle et automobile"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # 莫言谈AI写作：“它没有人味儿”
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__IA_industrielle_et_automobile
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Glifa"
+community: "Arcade"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Glifa
+  - community/Arcade
 ---
 
 # Investing.com
 
-#graphify/concept #graphify/EXTRACTED #community/Glifa
+#graphify/concept #graphify/EXTRACTED #community/Arcade

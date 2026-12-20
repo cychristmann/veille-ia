@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-16-1.md"
 type: "concept"
-community: "site d'actualités technologiques"
+community: "Kairos Materials"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/site_dactualités_technologiques
+  - community/Kairos_Materials
 ---
 
 # Alexander Stubb
 
-#graphify/concept #graphify/EXTRACTED #community/site_dactualités_technologiques
+#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t5.md"
 type: "document"
-community: "Dossier : Effondrement du boom IA et crise des data-centers"
+community: "Veille France 2026-11-19 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+  - community/Veille_France_2026-11-19__Autres_articles
 ---
 
 # Veille Chine 2026-11-19 : Infrastructure et Technologie IA
@@ -15,4 +15,4 @@ tags:
 - [[SenseTime Raccoon (商汤小浣熊)]] - `references` [EXTRACTED]
 - [[Tencent Hy4 Flash Model]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles

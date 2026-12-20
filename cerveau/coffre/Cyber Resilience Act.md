@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques"
+community: "Feuilleton: Tencent mobilise la moitié de son personnel pour une poussée IA-native"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
+  - community/Feuilleton_Tencent_mobilise_la_moitié_de_son_personnel_pour_une_poussée_IA-native
 ---
 
 # Cyber Resilience Act
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Tencent_mobilise_la_moitié_de_son_personnel_pour_une_poussée_IA-native

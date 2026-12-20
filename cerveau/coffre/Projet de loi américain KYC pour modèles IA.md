@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-11-3.md"
 type: "concept"
-community: "SCMP Tech"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SCMP_Tech
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Projet de loi américain KYC pour modèles IA
@@ -16,4 +16,4 @@ tags:
 - [[Ryan Lee]] - `references` [EXTRACTED]
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Cohere Transcript 2 Nano"
+community: "Agent Client Protocol (ACP)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cohere_Transcript_2_Nano
+  - community/Agent_Client_Protocol_ACP
 ---
 
 # DATAW.AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[RWIP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano
+#graphify/concept #graphify/EXTRACTED #community/Agent_Client_Protocol_ACP

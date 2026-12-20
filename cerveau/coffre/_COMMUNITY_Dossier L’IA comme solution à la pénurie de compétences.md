@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
 - [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # IBOU
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

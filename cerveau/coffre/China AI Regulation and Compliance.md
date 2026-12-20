@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t1.md"
 type: "concept"
-community: "China AI Regulation and Compliance"
+community: "AI Safety"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China_AI_Regulation_and_Compliance
+  - community/AI_Safety
 ---
 
 # China AI Regulation and Compliance
 
-#graphify/concept #graphify/EXTRACTED #community/China_AI_Regulation_and_Compliance
+#graphify/concept #graphify/EXTRACTED #community/AI_Safety

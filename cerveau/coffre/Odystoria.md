@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Veille France 2026-12-02 : Régulation, éthique et sécurité de l'IA"
+community: "ISO/IEC 42001:2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA
+  - community/ISO/IEC_420012026
 ---
 
 # Odystoria
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[William Mocaër]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026

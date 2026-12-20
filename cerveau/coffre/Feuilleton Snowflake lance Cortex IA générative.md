@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "document"
-community: "PentAGI"
+community: "Delaware Proposal"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PentAGI
+  - community/Delaware_Proposal
 ---
 
 # Feuilleton: Snowflake lance Cortex IA générative
 
-#graphify/document #graphify/EXTRACTED #community/PentAGI
+#graphify/document #graphify/EXTRACTED #community/Delaware_Proposal
