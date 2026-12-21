@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-20-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Régulation et législation"
+community: "Directive UE sur les images d'abus sexuels générées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+  - community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
 ---
 
 # AI Security University
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-20  Formations]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+#graphify/concept #graphify/EXTRACTED #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "document"
-community: "UT Health San Antonio"
+community: "Central South University"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/UT_Health_San_Antonio
+  - community/Central_South_University
 ---
 
 # Veille Chine 2026-11-19 : Recherche et Éthique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Central South University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/UT_Health_San_Antonio
+#graphify/document #graphify/EXTRACTED #community/Central_South_University

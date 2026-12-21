@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t4.md"
 type: "concept"
-community: "Veille France 2026-11-19"
+community: "DOJ"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-11-19
+  - community/DOJ
 ---
 
 # Ethereum
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 - [[Vitalik Buterin]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-19
+#graphify/concept #graphify/INFERRED #community/DOJ

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t6.md"
 type: "document"
-community: "Federal Reserve"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/YouTube
 ---
 
 # Veille États-Unis 2026-11-29
@@ -26,4 +26,4 @@ tags:
 - [[SK AI Ecosystem]] - `references` [EXTRACTED]
 - [[South Korea Physical AI Strategy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/YouTube

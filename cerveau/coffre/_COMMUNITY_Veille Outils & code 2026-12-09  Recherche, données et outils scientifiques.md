@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[BoodleBox]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[MIT + NO CLAUDE license]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

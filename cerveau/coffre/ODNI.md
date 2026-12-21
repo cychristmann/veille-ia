@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "ARTEX"
 tags:
   - graphify/concept
   - graphify/AMBIGUOUS
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/ARTEX
 ---
 
 # ODNI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/Veille_Outils__code_2026-11-24_T3
+#graphify/concept #graphify/AMBIGUOUS #community/ARTEX

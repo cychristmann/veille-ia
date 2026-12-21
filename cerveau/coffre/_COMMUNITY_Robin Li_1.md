@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Robin Li
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Veille Chine 2026-11-14  IA industrielle et infrastructure]] - document - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[天神之眼系统]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[比亚迪辅助驾驶车型保有量超 419 万辆]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[浙江算力规模超198EFLOPS]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
-- [[百度智能云战略合作]] - concept - veilles/veille-ia-cn-2026-11-14-t2.md
+- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Embodied AI (具身智能)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
+- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +21,9 @@ members: 5
 TABLE source_file, type FROM #community/Robin_Li
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+
+## Top bridge nodes
+- [[Robin Li]] - degree 6, connects to 1 community

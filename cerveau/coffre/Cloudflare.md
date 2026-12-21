@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-04"
+community: "Cloudflare"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-04
+  - community/Cloudflare
 ---
 
 # Cloudflare
@@ -16,5 +16,6 @@ tags:
 - [[Nebius]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Investissements et marchés]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Cloudflare

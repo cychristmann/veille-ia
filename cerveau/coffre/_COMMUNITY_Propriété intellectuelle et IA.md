@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Propriété intellectuelle et IA]] - concept - veilles/veille-ia-cn-2026-12-03-t5.md
-- [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - document - veilles/veille-ia-cn-2026-12-03-t5.md
+- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 

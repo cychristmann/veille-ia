@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-07"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07
+  - community/Veille_France_2026-12-21
 ---
 
 # Veille États-Unis 2026-12-09
@@ -20,4 +20,4 @@ tags:
 - [[NIST]] - `references` [EXTRACTED]
 - [[United Nations]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21

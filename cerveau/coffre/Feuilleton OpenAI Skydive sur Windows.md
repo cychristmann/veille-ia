@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0088.md"
 type: "document"
-community: "Skydive"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skydive
+  - community/Veille_France_2026-11-26
 ---
 
 # Feuilleton: OpenAI Skydive sur Windows
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skydive
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

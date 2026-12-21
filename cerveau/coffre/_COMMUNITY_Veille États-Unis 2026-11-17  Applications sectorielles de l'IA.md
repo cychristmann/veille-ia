@@ -1,23 +1,46 @@
 ---
 type: community
-members: 10
+members: 33
 ---
 
 # Veille États-Unis 2026-11-17 : Applications sectorielles de l'IA
 
-**Members:** 10 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[Bioengineer.org]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Help Net Security]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Jalopnik]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Korea Biomedical Review]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Oncodaily]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[South China Morning Post]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Guardian (IA)]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Japan Times]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Veille États-Unis 2026-11-08  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-17-t4.md
+- [[AI Market Volatility]] - concept - veilles/veille-ia-us-2026-11-26-t2.md
+- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
+- [[Autorités chinoises]] - concept - dossiers/2026-11-14-2.md
+- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
+- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Comité de l'usage de l'intelligence artificielle (Santé)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Comité de stabilité financière (FSB)]] - concept - dossiers/2026-11-16-3.md
+- [[Cyber-risques]] - concept - dossiers/2026-11-16-3.md
+- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
+- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - document - dossiers/2026-11-16-3.md
+- [[Federal Reserve]] - concept - feuilletons/f-0021.md
+- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
+- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
+- [[Financement des data-centers]] - concept - dossiers/2026-11-16-3.md
+- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
+- [[Fonds Monétaire International (FMI)]] - concept - dossiers/2026-11-16-3.md
+- [[Impact économique de l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
+- [[Inquiétudes sur la dette liée à l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
+- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[National Financial Regulatory Administration (China)]] - concept - dossiers/2026-11-16-3.md
+- [[Risque financier lié à l'IA]] - concept - dossiers/2026-11-16-3.md
+- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
+- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
+- [[Règlement DORA]] - concept - dossiers/2026-11-16-3.md
+- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Veille France 2026-11-23  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Veille États-Unis 2026-11-25  Impact économique et marchés]] - document - veilles/veille-ia-us-2026-11-25-t1.md
+- [[Veille États-Unis 2026-11-26  Impact économique et marché]] - document - veilles/veille-ia-us-2026-11-26-t2.md
+- [[fr.businessam.be]] - document - dossiers/2026-11-16-3.md
+- [[leconomistemaghrebin.com]] - document - dossiers/2026-11-16-3.md
+- [[zonebourse.com]] - document - dossiers/2026-11-16-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +50,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Donald Trump_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - degree 7, connects to 1 community
-- [[Veille États-Unis 2026-11-08  Applications sectorielles]] - degree 4, connects to 1 community
+- [[AI Market Volatility]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 1 community
+- [[Cyber-risques]] - degree 3, connects to 1 community

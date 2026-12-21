@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Apple at Work Event"
+community: "Veille Chine 2026-12-03 : Applications sectorielles de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple_at_Work_Event
+  - community/Veille_Chine_2026-12-03__Applications_sectorielles_de_lIA
 ---
 
 # 哈啰 (Hello Bike)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Apple at Work Event]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple_at_Work_Event
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Applications_sectorielles_de_lIA

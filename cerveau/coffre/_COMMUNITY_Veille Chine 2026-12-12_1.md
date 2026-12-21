@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille Chine 2026-12-12
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Huawei Cloud AI Hardware Solution]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[SenseNova 6.9 Flash]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Shanghai Renyimen Technology (任意门)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Shanghai Yuanxi Star Frequency Communication Technology (元汐)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Yuanli Xingxing (元力星星)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +24,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-12
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Skydive]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - degree 4, connects to 2 communities

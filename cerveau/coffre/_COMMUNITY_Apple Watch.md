@@ -1,17 +1,25 @@
 ---
 type: community
-members: 4
+members: 12
 ---
 
 # Apple Watch
 
-**Members:** 4 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Apple Watch]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Dots]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[Feuilleton 0099 OpenAI Dots Launch]] - document - feuilletons/f-0099.md
-- [[Leboncoin]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[AI Agent Retry Backoff Strategy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Agents Liability]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Hacking Tools Tracking]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Toys Safety Concerns]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Anthropic AI Agent Bureaucracy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[GitHub Copilot Cloud Sessions]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Neel Nanda DeepMind Resignation]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[SKKU Next-Generation AI Vision Sensor]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Veille États-Unis 2026-12-21]] - document - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Workplace AI Data Security]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[YouTube AI Shorts Effects]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[iOS 27.3 Siri AI]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,15 +27,3 @@ members: 4
 TABLE source_file, type FROM #community/Apple_Watch
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-
-## Top bridge nodes
-- [[Apple Watch]] - degree 4, connects to 2 communities
-- [[Leboncoin]] - degree 3, connects to 2 communities
-- [[Dots]] - degree 4, connects to 1 community
-- [[Feuilleton 0099 OpenAI Dots Launch]] - degree 3, connects to 1 community

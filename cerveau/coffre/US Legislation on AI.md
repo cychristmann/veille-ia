@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "concept"
-community: "Claude Ship"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Hypothèse_de_Riemann
 ---
 
 # US Legislation on AI
@@ -23,4 +23,4 @@ tags:
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - `references` [EXTRACTED]
 - [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Ship
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

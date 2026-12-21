@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
 
 ## Top bridge nodes

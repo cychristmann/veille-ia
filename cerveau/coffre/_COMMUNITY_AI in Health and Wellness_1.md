@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - document - feuilletons/f-0023.md
-- [[IA militaire]] - concept - feuilletons/f-0023.md
+- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

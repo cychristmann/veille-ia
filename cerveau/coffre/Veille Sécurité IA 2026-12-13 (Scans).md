@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-13-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-12 : IA dans l'éducation et la société"
+community: "Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société
+  - community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
 ---
 
 # Veille Sécurité IA 2026-12-13 (Scans)
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA

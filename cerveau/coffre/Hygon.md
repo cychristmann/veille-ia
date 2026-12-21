@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-18-t2.md"
 type: "concept"
-community: "Ascend"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/NSA
 ---
 
 # Hygon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EvoInf]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/NSA

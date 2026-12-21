@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t3.md"
 type: "document"
-community: "Zendesk"
+community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Zendesk
+  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
 ---
 
 # Veille Outils & code 2026-12-14 : Vulnérabilités
 
-#graphify/document #graphify/EXTRACTED #community/Zendesk
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités

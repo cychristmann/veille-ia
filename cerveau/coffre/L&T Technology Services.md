@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Veille France 2026-12-02 : Recherche, performances et infrastructure IA"
+community: "ISO/IEC 42001:2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02__Recherche_performances_et_infrastructure_IA
+  - community/ISO/IEC_420012026
 ---
 
 # L&T Technology Services
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SDVault.ai]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02__Recherche_performances_et_infrastructure_IA
+#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026

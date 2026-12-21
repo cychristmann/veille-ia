@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Doubao
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Jianying]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
-- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
-- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
+- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
+- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Reuters]] - document - dossiers/2026-12-15-1.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Ascend_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles_1]]
 
 ## Top bridge nodes
-- [[Doubao]] - degree 10, connects to 4 communities
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - degree 7, connects to 1 community
-- [[Deepal L07]] - degree 2, connects to 1 community
-- [[JD.com]] - degree 2, connects to 1 community
+- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
+- [[Reuters]] - degree 4, connects to 2 communities
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
+- [[The Korea Herald]] - degree 2, connects to 1 community

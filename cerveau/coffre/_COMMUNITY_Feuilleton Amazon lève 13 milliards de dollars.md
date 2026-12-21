@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Anaconda]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Fiorano]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Upwind]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Veille Sécurité IA 2026-12-20  Défenses]] - document - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[BADFRIEND (Zero-click exploit)]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Citizen Lab]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Fresno County Sheriff's Office]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Veille États-Unis 2026-12-19  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

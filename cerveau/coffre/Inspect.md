@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12"
+community: "Kong"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12
+  - community/Kong
 ---
 
 # Inspect
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12
+#graphify/concept #graphify/EXTRACTED #community/Kong

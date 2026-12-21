@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-20"
+community: "Veille France 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-20
+  - community/Veille_France_2026-12-02
 ---
 
 # Axa
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02

@@ -26,10 +26,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
 
 ## Top bridge nodes
 - [[Siri]] - degree 5, connects to 2 communities

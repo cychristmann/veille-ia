@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t1.md"
 type: "concept"
-community: "Dell"
+community: "Veille France 2026-11-28 : Société et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dell
+  - community/Veille_France_2026-11-28__Société_et_politique
 ---
 
 # PORTRAIT. Ce n'est pas l'IA qui nous remplacera
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-28  Société et politique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dell
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Société_et_politique

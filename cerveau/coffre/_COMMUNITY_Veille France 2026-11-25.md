@@ -27,11 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Financement et dépenses IA]]
-- 1 edge to [[_COMMUNITY_Salesforce]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  Régulation, éthique et société]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-25]] - degree 14, connects to 5 communities

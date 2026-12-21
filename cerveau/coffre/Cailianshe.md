@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "GMKtec Evo-X2"
+community: "AAAI 2027"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GMKtec_Evo-X2
+  - community/AAAI_2027
 ---
 
 # Cailianshe
 
-#graphify/concept #graphify/EXTRACTED #community/GMKtec_Evo-X2
+#graphify/concept #graphify/EXTRACTED #community/AAAI_2027

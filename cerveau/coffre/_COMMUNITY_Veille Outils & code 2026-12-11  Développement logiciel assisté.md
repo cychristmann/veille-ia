@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton f-0086]] - document - feuilletons/f-0086.md
+- [[france24.com]] - document - dossiers/2026-12-20-1.md
 
 ## Live Query (requires Dataview plugin)
 

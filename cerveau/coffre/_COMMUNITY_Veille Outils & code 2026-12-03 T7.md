@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Veille Outils & code 2026-12-03 T7
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[António Guterres]] - concept - feuilletons/f-0043.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
+- [[ONU]] - concept - dossiers/2026-12-21-3.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,6 +28,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
+- [[António Guterres]] - degree 4, connects to 1 community
+- [[ONU]] - degree 3, connects to 1 community

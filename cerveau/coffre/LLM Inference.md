@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t5.md"
 type: "concept"
-community: "Dossier : Désactivation à distance des puces IA"
+community: "IA dans la production culturelle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Désactivation_à_distance_des_puces_IA
+  - community/IA_dans_la_production_culturelle
 ---
 
 # LLM Inference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NVIDIA MPS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA
+#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle

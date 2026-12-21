@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA_1]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes

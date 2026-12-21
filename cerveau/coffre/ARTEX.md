@@ -1,23 +1,25 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "ARTEX"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/ARTEX
 ---
 
 # ARTEX
 
 ## Connections
 - [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
+- [[Amazon]] - `references` [EXTRACTED]
 - [[Autumn-27]] - `references` [EXTRACTED]
 - [[CIA]] - `references` [AMBIGUOUS]
 - [[Commission européenne]] - `references` [EXTRACTED]
 - [[Crystal Typhoon]] - `references` [EXTRACTED]
 - [[Cyberattaque assistée par IA]] - `conceptually_related_to` [INFERRED]
 - [[DeepSeek Flash]] - `references` [EXTRACTED]
+- [[Dossier Détournement de l’outil de cybersécurité IA ARTEX]] - `references` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
 - [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - `references` [EXTRACTED]
 - [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - `references` [EXTRACTED]
@@ -43,5 +45,6 @@ tags:
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Attaques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-21  Usage malveillant d'outils IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/code #graphify/EXTRACTED #community/ARTEX

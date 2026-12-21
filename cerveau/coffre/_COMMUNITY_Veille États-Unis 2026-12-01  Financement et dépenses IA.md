@@ -25,10 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 3 communities

@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille États-Unis 2026-12-06
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
-- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[AI Stocks]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[AI4.5 Chip]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Data Centers]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
+- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
+- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
+- [[NSF]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Tesla]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Veille États-Unis 2026-12-06]] - document - veilles/veille-ia-us-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
-- [[Legora]] - degree 2, connects to 1 community
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-06]] - degree 11, connects to 7 communities
+- [[Data Centers]] - degree 6, connects to 2 communities
+- [[Tesla]] - degree 4, connects to 2 communities

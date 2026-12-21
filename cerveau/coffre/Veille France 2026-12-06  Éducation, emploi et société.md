@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-30 : Éthique, société et régulation"
+community: "Veille France 2026-12-06 : Éducation, emploi et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation
+  - community/Veille_France_2026-12-06__Éducation_emploi_et_société
 ---
 
 # Veille France 2026-12-06 : Éducation, emploi et société
@@ -15,4 +15,4 @@ tags:
 - [[Rapport IET sur l'ingénierie]] - `references` [EXTRACTED]
 - [[Étude Ifop pour OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06__Éducation_emploi_et_société

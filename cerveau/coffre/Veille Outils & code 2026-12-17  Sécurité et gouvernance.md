@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
 type: "document"
-community: "Veille France 2026-11-22 : Industrie et infrastructure"
+community: "Veille Outils & code 2026-12-17 : Sécurité et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
+  - community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
 ---
 
 # Veille Outils & code 2026-12-17 : Sécurité et gouvernance
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance

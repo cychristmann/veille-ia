@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Veille_France_2026-12-04
 ---
 
 # Bpifrance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04

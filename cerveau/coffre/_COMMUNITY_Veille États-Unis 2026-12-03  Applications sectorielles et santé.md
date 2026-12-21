@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-12-03 : Applications sectorielles et santé
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[Lightroom Classic]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Photoshop]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Gigapixel]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Photo AI]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 

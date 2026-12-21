@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t4.md"
 type: "concept"
-community: "SMART AI System"
+community: "Veille Chine 2026-12-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SMART_AI_System
+  - community/Veille_Chine_2026-12-12
 ---
 
 # Qian Xuesen Library
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SMART_AI_System
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-12

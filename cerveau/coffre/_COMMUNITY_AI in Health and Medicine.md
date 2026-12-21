@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Conférence sur l'IA et la parentalité à Lanta]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Journée dédiée à l'intelligence artificielle à Désertines]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - document - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[Veille Chine 2026-12-20  Développements industriels et économiques]] - document - veilles/veille-ia-cn-2026-12-20-t2.md
+- [[厦门大学人工智能学院]] - concept - veilles/veille-ia-cn-2026-12-20-t2.md
+- [[赛迪顾问 (CCID Consulting)]] - concept - veilles/veille-ia-cn-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

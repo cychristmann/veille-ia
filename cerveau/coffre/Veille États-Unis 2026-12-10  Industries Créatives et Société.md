@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t6.md"
 type: "document"
-community: "Elon Musk"
+community: "Veille États-Unis 2026-12-10 : Industries Créatives et Société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
 ---
 
 # Veille États-Unis 2026-12-10 : Industries Créatives et Société
@@ -21,4 +21,4 @@ tags:
 - [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - `references` [EXTRACTED]
 - [[What does David Fincher's use of AI mean for the film industry]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société

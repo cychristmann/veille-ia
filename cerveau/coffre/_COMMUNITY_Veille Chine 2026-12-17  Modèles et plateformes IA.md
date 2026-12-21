@@ -1,16 +1,27 @@
 ---
 type: community
-members: 3
+members: 14
 ---
 
 # Veille Chine 2026-12-17 : Modèles et plateformes IA
 
-**Members:** 3 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[LinkedIn API]] - concept - veilles/veille-ia-cn-2026-12-17-t1.md
-- [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-17-t1.md
-- [[筑芯 (Zhuxin)]] - concept - veilles/veille-ia-cn-2026-12-17-t1.md
+- [[Cegedim EB6 Datacenter]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Dürr Dental VistaSoft 4.0]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Essai de dépistage du cancer du sein assisté par l'IA (NHS)]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Free Traduction Live]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Gemini voix d'assistant sur mesure]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Genspark SecondBrain VoicePad]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Google Search assistant personnel]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[OptimPharma]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Perplexity Monitor API]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[PulseLife assistant IA urgences Lyon]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Snowflake agents IA autonomes]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Unreal Engine 6]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Veille France 2026-11-24  Applications et produits IA]] - document - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Veille Outils & code 2026-11-23]] - document - veilles/veille-ia-dev-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - degree 7, connects to 5 communities
+- [[Veille France 2026-11-24  Applications et produits IA]] - degree 11, connects to 1 community
+- [[Veille Outils & code 2026-11-23]] - degree 4, connects to 1 community

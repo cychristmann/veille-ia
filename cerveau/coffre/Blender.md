@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Impact sociétal de l'IA"
+community: "Context Studio"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Impact_sociétal_de_lIA
+  - community/Context_Studio
 ---
 
 # Blender
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Blaze AutoPose 2.0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Context_Studio

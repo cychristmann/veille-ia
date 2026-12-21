@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t3.md"
 type: "concept"
-community: "Intelligence Artificielle"
+community: "London Stock Exchange Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intelligence_Artificielle
+  - community/London_Stock_Exchange_Group
 ---
 
 # LibreOffice
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intelligence Artificielle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intelligence_Artificielle
+#graphify/concept #graphify/EXTRACTED #community/London_Stock_Exchange_Group

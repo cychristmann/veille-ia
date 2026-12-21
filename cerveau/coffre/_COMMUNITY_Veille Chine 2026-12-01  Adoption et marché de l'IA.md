@@ -1,25 +1,36 @@
 ---
 type: community
-members: 12
+members: 23
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
 
-**Members:** 12 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[DeepSeek V4.1-Flash-1214]] - concept - feuilletons/f-0084.md
-- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[Veille Chine 2026-12-17  Autres articles]] - document - veilles/veille-ia-cn-2026-12-17-t6.md
-- [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[数字中国建设峰会]] - concept - veilles/veille-ia-cn-2026-12-17-t6.md
-- [[经济观察网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[虎嗅网]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[驱动之家]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
+- [[Directive NIS 2]] - concept - dossiers/2026-12-14-2.md
+- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Feuilleton GPT-6.3 Astra détourné]] - document - feuilletons/f-0085.md
+- [[GPT-6.3 Astra]] - concept - veilles/veille-ia-cn-2026-12-14-t4.md
+- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[INESIA]] - concept - dossiers/2026-12-14-2.md
+- [[Neon]] - concept - dossiers/2026-12-13-3.md
+- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[QCC Legal]] - concept - veilles/veille-ia-cn-2026-12-21-t2.md
+- [[RGPD]] - concept - dossiers/2026-11-28-3.md
+- [[Reality Redemption Mod]] - concept - veilles/veille-ia-cn-2026-12-21-t2.md
+- [[Team Buddies (Steam Release)]] - concept - veilles/veille-ia-cn-2026-12-21-t2.md
+- [[Tianmu Large Model]] - concept - veilles/veille-ia-cn-2026-12-21-t2.md
+- [[Veille Chine 2026-12-21  Applications et produits]] - document - veilles/veille-ia-cn-2026-12-21-t2.md
+- [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - document - veilles/veille-ia-fr-2026-12-18-t2.md
+- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +40,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 4 edges to [[_COMMUNITY_Claude Code]]
+- 4 edges to [[_COMMUNITY_Copilot_1]]
+- 2 edges to [[_COMMUNITY_Datasette]]
+- 2 edges to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Gemini_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-12_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 2 communities
-- [[DeepSeek V4.1-Flash-1214]] - degree 3, connects to 2 communities
-- [[InfoQ.cn]] - degree 4, connects to 1 community
+- [[GPT-6.3 Astra]] - degree 30, connects to 15 communities
+- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
+- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - degree 2, connects to 1 community
+- [[PostHog]] - degree 2, connects to 1 community

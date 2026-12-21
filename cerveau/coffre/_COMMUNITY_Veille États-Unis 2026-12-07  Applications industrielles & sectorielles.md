@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - degree 3, connects to 1 community

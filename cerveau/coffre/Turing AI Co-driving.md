@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "concept"
-community: "Lenovo"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Apple
 ---
 
 # Turing AI Co-driving
@@ -15,4 +15,4 @@ tags:
 - [[X-VMC 2.0]] - `references` [INFERRED]
 - [[Xpeng]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/Apple

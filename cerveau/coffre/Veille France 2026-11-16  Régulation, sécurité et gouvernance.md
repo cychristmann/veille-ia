@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t1.md"
 type: "document"
-community: "London Stock Exchange Group"
+community: "Saviynt"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/London_Stock_Exchange_Group
+  - community/Saviynt
 ---
 
 # Veille France 2026-11-16 : Régulation, sécurité et gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[Arnaques à l’IA]] - `references` [EXTRACTED]
 - [[Cybersécurité et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/London_Stock_Exchange_Group
+#graphify/document #graphify/EXTRACTED #community/Saviynt

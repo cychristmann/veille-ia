@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t4.md"
 type: "concept"
-community: "Claude"
+community: "Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
 ---
 
 # Waleed Diab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine

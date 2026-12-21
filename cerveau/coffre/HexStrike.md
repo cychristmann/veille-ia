@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Keyrus"
+community: "Veille France 2026-12-08 : Investissements & Marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Keyrus
+  - community/Veille_France_2026-12-08__Investissements__Marché
 ---
 
 # HexStrike
 
-#graphify/concept #graphify/EXTRACTED #community/Keyrus
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LG]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
-- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[Spyro A Realm Beyond]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
+- [[Toys For Bob]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
 
 ## Live Query (requires Dataview plugin)
 

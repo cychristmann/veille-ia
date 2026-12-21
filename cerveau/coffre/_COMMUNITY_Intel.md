@@ -1,22 +1,28 @@
 ---
 type: community
-members: 9
+members: 15
 ---
 
 # Intel
 
-**Members:** 9 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
-- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
-- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - concept - dossiers/2026-12-19-2.md
-- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
-- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
+- [[Blackstone]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
+- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Canva]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_Dossier  Désactivation à distance des puces IA]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_AMD]]
+- 3 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_HM Treasury]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
+- 1 edge to [[_COMMUNITY_Cryptography]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
 
 ## Top bridge nodes
-- [[Intel]] - degree 9, connects to 3 communities
-- [[Feuilleton 0038]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 8 communities
+- [[Crux]] - degree 4, connects to 2 communities
+- [[Blackstone]] - degree 4, connects to 2 communities
+- [[Senate Banking Committee]] - degree 3, connects to 1 community
+- [[UNESCO]] - degree 3, connects to 1 community

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[SC Media]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
+- [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - document - veilles/veille-ia-us-2026-11-08-t5.md
+- [[tech-insider.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
+- [[vr.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 

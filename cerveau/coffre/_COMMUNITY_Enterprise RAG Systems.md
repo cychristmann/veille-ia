@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CircleCI Smarter Testing]] - concept - veilles/veille-ia-dev-2026-12-06-t5.md
-- [[Veille Outils & code 2026-12-06  Autres articles]] - document - veilles/veille-ia-dev-2026-12-06-t5.md
+- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 

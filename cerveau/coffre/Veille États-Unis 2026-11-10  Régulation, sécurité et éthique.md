@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
+community: "AAAI 2027"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+  - community/AAAI_2027
 ---
 
 # Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+#graphify/document #graphify/EXTRACTED #community/AAAI_2027

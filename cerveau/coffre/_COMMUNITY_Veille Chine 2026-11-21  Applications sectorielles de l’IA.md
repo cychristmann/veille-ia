@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI46]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[CNTXT]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Capgemini]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[JIEC]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Veille France 2026-12-14]] - document - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-14]] - degree 8, connects to 4 communities
+- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Corée du Sud  démission du ministre de l'Education après un scandale de triche à l'IA]] - document - dossiers/2026-11-22-2.md
+- [[BigGo Finance]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

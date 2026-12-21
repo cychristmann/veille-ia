@@ -8,7 +8,7 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[CNBC]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[CNBC]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
 - [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
 - [[San Francisco Unified School District]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
 - [[USA Today]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
@@ -23,9 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - degree 6, connects to 2 communities

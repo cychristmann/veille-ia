@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-11-19 : Financement et mouvements de marché
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
+- [[AI赋能风险画像 厦门国际银行织牢普惠反洗钱风控网]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Jync v2.4.6 · AI 运维助手]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Netflix 基于运维数据打造知识图谱，实现 AI 可观测性]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]] - document - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[从模型创新到临床获益：全球医学AI专家齐聚上海]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[抖音生活服务推出“豆糕”AI经营一体机]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-19__Financement_et_mouvements_de_marché
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Lenovo_2]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 3 communities

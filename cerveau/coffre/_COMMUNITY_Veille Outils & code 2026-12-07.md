@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Veille Outils & code 2026-12-07
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
-- [[European Union]] - concept - veilles/veille-ia-us-2026-12-09-t1.md
-- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
-- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
-- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
-- [[Google Quantum AI]] - concept - veilles/veille-ia-us-2026-12-09-t6.md
-- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Hugging Face]] - concept - dossiers/2026-11-23-1.md
-- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
-- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
-- [[KPMG]] - concept - veilles/veille-ia-us-2026-12-09-t6.md
-- [[Pope Leo XIV]] - concept - veilles/veille-ia-us-2026-12-15-t2.md
-- [[Veille États-Unis 2026-12-09]] - document - veilles/veille-ia-us-2026-12-09-t1.md
-- [[Veille États-Unis 2026-12-15  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-12-15-t2.md
+- [[A2UI]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[AI Context Flow]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Agents Office]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[CVE-2026-154269]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
+- [[Drupal]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
+- [[Freehand]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Kibo]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[LiteLLM]] - concept - veilles/veille-ia-sec-2026-12-19-t1.md
+- [[MIRACL Vision]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Nemotron 3.5 Embed 8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[OPA Rego]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Podium 0.4]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Qwen3-VL-Embedding-8B]] - concept - veilles/veille-ia-dev-2026-12-07-t1.md
+- [[Veille Outils & code 2026-12-07]] - document - veilles/veille-ia-dev-2026-12-07-t2.md
+- [[Veille Sécurité IA 2026-12-19 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-19-t1.md
+- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - document - veilles/veille-ia-sec-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,25 +33,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
-- 1 edge to [[_COMMUNITY_Ollama]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
+- 1 edge to [[_COMMUNITY_Amazon_2]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
 
 ## Top bridge nodes
-- [[Hugging Face]] - degree 15, connects to 7 communities
-- [[Veille États-Unis 2026-12-09]] - degree 8, connects to 5 communities
-- [[AI Cyberattack]] - degree 7, connects to 5 communities
-- [[European Union]] - degree 5, connects to 2 communities
-- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-07]] - degree 26, connects to 14 communities
+- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - degree 4, connects to 2 communities
+- [[Agents Office]] - degree 2, connects to 1 community

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille États-Unis 2026-12-01 : Infrastructure et matériel IA
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Feuilleton OpenAI poursuit Apple]] - document - feuilletons/f-0051.md
+- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 

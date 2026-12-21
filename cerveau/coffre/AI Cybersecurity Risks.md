@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t4.md"
 type: "concept"
-community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
+community: "DOJ"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+  - community/DOJ
 ---
 
 # AI Cybersecurity Risks
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-14  Avancées techniques et applications concrètes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+#graphify/concept #graphify/INFERRED #community/DOJ

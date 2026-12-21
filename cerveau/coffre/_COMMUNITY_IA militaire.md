@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # IA militaire
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Character.AI Chat Auction Opens Tuesday]] - document - veilles/veille-ia-us-2026-11-30-t4.md
-- [[SpaceX and Anthropic listings flip the US stock supply story]] - document - veilles/veille-ia-us-2026-11-30-t4.md
-- [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - document - veilles/veille-ia-us-2026-11-30-t4.md
+- [[Amazon EC2 P6-B200]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Odyssey]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/IA_militaire
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[SpaceX and Anthropic listings flip the US stock supply story]] - degree 2, connects to 1 community

@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
-- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
-- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
-- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
-- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
-- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
-- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
-- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
+- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
+- [[Europe]] - concept - feuilletons/f-0078.md
+- [[French Army]] - concept - feuilletons/f-0078.md
+- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17  Industrie et financement]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_AI Act]]
 
 ## Top bridge nodes
-- [[Boom de l'intelligence artificielle]] - degree 3, connects to 1 community
+- [[Emmanuel Macron]] - degree 17, connects to 11 communities

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
-- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
-- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
-- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
-- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
-- [[Skydive]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
-- [[macOS]] - concept - dossiers/2026-12-16-2.md
+- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
+- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
+- [[Google Gemini Pricing Increase]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
+- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
+- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
+- [[ZDNet]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
 
 ## Top bridge nodes
-- [[Skydive]] - degree 8, connects to 3 communities
-- [[macOS]] - degree 2, connects to 1 community
-- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community
+- [[ZDNet]] - degree 3, connects to 1 community
+- [[Proposition de loi Darcos]] - degree 2, connects to 1 community
+- [[Google Gemini Pricing Increase]] - degree 2, connects to 1 community

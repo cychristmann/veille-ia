@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[MiniMax Cryptographic Attacks Research]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[Veille Chine 2026-11-23  Matériel & puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[安谋科技 星辰100e (Arm China Xingchen 100e)]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 

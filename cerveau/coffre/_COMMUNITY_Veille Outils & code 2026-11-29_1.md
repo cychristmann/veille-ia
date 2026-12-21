@@ -1,32 +1,21 @@
 ---
 type: community
-members: 19
+members: 8
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 19 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Donald Trump]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
-- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Federal Cybersecurity Review]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
-- [[Feuilleton  Renforcement de la lutte européenne contre les abus par IA]] - document - feuilletons/f-0063.md
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - document - feuilletons/f-0077.md
-- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - document - feuilletons/f-0070.md
-- [[G20]] - concept - feuilletons/f-0077.md
-- [[IA générative (abus)]] - concept - feuilletons/f-0063.md
-- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Trump]] - concept - veilles/veille-ia-sec-2026-12-14-t3.md
-- [[Union Européenne]] - concept - veilles/veille-ia-fr-2026-12-15-t1.md
-- [[Veille France 2026-12-15  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-15-t1.md
-- [[Veille Sécurité IA 2026-12-14]] - document - veilles/veille-ia-sec-2026-12-14-t3.md
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
-- [[WAIC 2026]] - concept - dossiers/2026-11-25-3.md
-- [[Xi Jinping]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
+- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
+- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
+- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
+- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
+- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
+- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
+- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
+- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,22 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 4 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Lenovo_2]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_2]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
 
 ## Top bridge nodes
-- [[Donald Trump]] - degree 10, connects to 6 communities
-- [[Union Européenne]] - degree 8, connects to 4 communities
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - degree 7, connects to 4 communities
-- [[Feuilleton Enquête de l’UE sur les fuites d’agents IA]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 1 community
+- [[Boom de l'intelligence artificielle]] - degree 3, connects to 1 community

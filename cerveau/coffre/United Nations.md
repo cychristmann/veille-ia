@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-20-t1.md"
+source_file: "veilles/veille-ia-us-2026-12-09-t1.md"
 type: "concept"
 community: "Veille États-Unis 2026-12-02 : Autres articles"
 tags:

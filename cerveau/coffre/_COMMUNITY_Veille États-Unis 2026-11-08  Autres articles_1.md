@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[E310 Starcore Pro AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[Haiguang 1000 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[Tiansi Wisdom (SKYSI)]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[GNAT Foundry AI Safety Code]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[OpenAI dot]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[Veille Outils & code 2026-12-05  Autres articles]] - document - veilles/veille-ia-dev-2026-12-05-t7.md
 
 ## Live Query (requires Dataview plugin)
 

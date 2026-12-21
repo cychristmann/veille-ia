@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "concept"
-community: "Intelligence Artificielle"
+community: "London Stock Exchange Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intelligence_Artificielle
+  - community/London_Stock_Exchange_Group
 ---
 
 # Intelligence Artificielle
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - `references` [EXTRACTED]
 - [[LibreOffice]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intelligence_Artificielle
+#graphify/concept #graphify/EXTRACTED #community/London_Stock_Exchange_Group

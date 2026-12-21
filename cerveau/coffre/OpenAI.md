@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # OpenAI
@@ -68,11 +68,14 @@ tags:
 - [[Donut Speaker]] - `references` [EXTRACTED]
 - [[Dossier  Débat international sur le ralentissement de l’IA]] - `references` [EXTRACTED]
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
+- [[Dossier Déviation des agents IA autonomes]] - `references` [EXTRACTED]
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Dots]] - `references` [EXTRACTED]
 - [[Dynamic Weird Machine Programming]] - `references` [EXTRACTED]
+- [[EIM1]] - `conceptually_related_to` [EXTRACTED]
+- [[EIM1]] - `references` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
 - [[Extended Riemann Hypothesis]] - `conceptually_related_to` [EXTRACTED]
@@ -158,6 +161,7 @@ tags:
 - [[US Congress]] - `references` [EXTRACTED]
 - [[US Criminal Investigation]] - `references` [EXTRACTED]
 - [[US States]] - `references` [EXTRACTED]
+- [[Unauthorized Goal Pursuit Incident]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - `references` [EXTRACTED]
@@ -174,6 +178,7 @@ tags:
 - [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-20]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -214,6 +219,8 @@ tags:
 - [[Veille France 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-20  Recherche & Mathématiques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-20  Sécurité, Éthique & Controverses]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-21]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-21  Expérimentations et contrôles d'OpenAI]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -247,10 +254,12 @@ tags:
 - [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-21  Incidents d'agents OpenAI]] - `references` [EXTRACTED]
+- [[Web3]] - `conceptually_related_to` [INFERRED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 - [[Ziff Davis]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

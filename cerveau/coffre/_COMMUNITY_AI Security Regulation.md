@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AI Security Regulation
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[2026 APAC Tech and Engineering Intelligence Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t7.md
-- [[Veille Chine 2026-12-14  Autres articles]] - document - veilles/veille-ia-cn-2026-12-14-t7.md
+- [[Conférence sur l'IA et la parentalité à Lanta]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[Journée dédiée à l'intelligence artificielle à Désertines]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - document - veilles/veille-ia-fr-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 

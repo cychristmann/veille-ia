@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # SAP
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Foro3D]] - concept - feuilletons/f-0083.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Dossier Drones IA Seneca AX-1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
-- [[iFlytek (科大讯飞)]] - degree 2, connects to 1 community
+- [[Foro3D]] - degree 4, connects to 2 communities
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

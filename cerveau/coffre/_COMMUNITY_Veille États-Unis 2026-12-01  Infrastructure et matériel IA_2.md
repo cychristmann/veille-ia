@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[RailCall]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[Dossier Preuve IA de la conjecture du rang BSD]] - document - dossiers/2026-12-20-3.md
 
 ## Live Query (requires Dataview plugin)
 

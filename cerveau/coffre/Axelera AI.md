@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
+community: "Axelera AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+  - community/Axelera_AI
 ---
 
 # Axelera AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Europa AIPU]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+#graphify/concept #graphify/EXTRACTED #community/Axelera_AI

@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Veille Outils & code 2026-12-15 T5
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[BigQuery Data Agents]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Claude Widgets]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Diffusers.js]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Google Computer Use]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Google Flow Music]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Kling 4.5]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Lyria 4]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Manhattan]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Mochi 2]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
-- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - document - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Veille Outils & code 2026-12-15 T5]] - document - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[WeftCut]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
+- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
+- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
+- [[France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
+- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
+- [[Sud global]] - concept - dossiers/2026-11-24-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
 
 ## Top bridge nodes
-- [[Lyria 4]] - degree 4, connects to 2 communities
-- [[WeftCut]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - degree 5, connects to 1 community
-- [[Mochi 2]] - degree 2, connects to 1 community
+- [[France]] - degree 3, connects to 1 community

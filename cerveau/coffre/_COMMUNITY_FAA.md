@@ -11,7 +11,7 @@ members: 13
 - [[AI Air Traffic Control System]] - concept - feuilletons/f-0098.md
 - [[Bryan Bedford]] - concept - dossiers/2026-12-19-1.md
 - [[Chicago O'Hare Airport]] - concept - dossiers/2026-12-19-1.md
-- [[FAA]] - concept - dossiers/2026-12-20-1.md
+- [[FAA]] - concept - feuilletons/f-0098.md
 - [[Feuilleton 0098 FAA AI Integration]] - document - feuilletons/f-0098.md
 - [[Flow Management Data and Services (FMDS)]] - concept - dossiers/2026-12-20-1.md
 - [[Jennifer Homendy]] - concept - dossiers/2026-12-20-1.md
@@ -30,8 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_US Congress]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-10  Autres articles]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
 
 ## Top bridge nodes

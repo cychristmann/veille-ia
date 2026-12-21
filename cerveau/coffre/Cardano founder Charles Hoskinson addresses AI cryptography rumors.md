@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-22 : Régulation, politique et éthique"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Cardano founder Charles Hoskinson addresses AI cryptography rumors
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

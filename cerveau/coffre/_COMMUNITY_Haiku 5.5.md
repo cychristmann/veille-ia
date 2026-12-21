@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Haiku 5.5
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Bedrock]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Foundry]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Haiku 5.5]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Torus]] - code - feuilletons/f-0012.md
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Vertex AI]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities
-- [[Haiku 5.5]] - degree 4, connects to 1 community
-- [[Foundry]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

@@ -1,36 +1,24 @@
 ---
 type: community
-members: 23
+members: 11
 ---
 
 # Apple
 
-**Members:** 23 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
-- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Bedrock AgentCore]] - code - feuilletons/f-0076.md
-- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
-- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[SailPoint]] - code - feuilletons/f-0076.md
-- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
-- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - document - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Veille Outils & code 2026-11-15 (T4)]] - document - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
+- [[Feuilleton 0049]] - document - feuilletons/f-0049.md
+- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Turing Architecture]] - concept - feuilletons/f-0049.md
+- [[VLA]] - concept - feuilletons/f-0049.md
+- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Xpeng]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome_1]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 2 edges to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-03  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
 
 ## Top bridge nodes
-- [[Bedrock AgentCore]] - degree 16, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 1 community
-- [[Gemini Decisions API]] - degree 3, connects to 1 community
-- [[Trainium]] - degree 2, connects to 1 community
+- [[Xpeng]] - degree 7, connects to 3 communities
+- [[VLA]] - degree 6, connects to 1 community

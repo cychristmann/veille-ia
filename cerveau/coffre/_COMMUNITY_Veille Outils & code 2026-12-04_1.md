@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[985高校：严禁这些信息，上传AI]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI时代，没有灵魂的“爱”，能否温暖人心？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI漫剧“抽卡师”：在“盲盒”里找镜头的人]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI短剧角色换脸“撞脸”知名演员]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - document - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[一张AI账单，折射人工智能消费新趋势]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[当学校发展速度跟不上AI时，谁会被甩出去？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[把 AI 塞进原有的研发流程，就能提效吗？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[清华教授刘嘉称AI时代考清北已没意义]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[莫言谈AI写作：“它没有人味儿”]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 

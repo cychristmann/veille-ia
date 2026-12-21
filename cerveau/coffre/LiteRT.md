@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-19-t3.md"
 type: "concept"
-community: "CoreWeave"
+community: "Gemma 4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Gemma_4
 ---
 
 # LiteRT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemma 4]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/Gemma_4

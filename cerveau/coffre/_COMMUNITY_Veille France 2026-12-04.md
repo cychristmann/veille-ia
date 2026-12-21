@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Veille France 2026-12-04
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[How much of the AI hype is real]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Iowa’s prison system is using AI to try to reduce recidivism]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Microsoft AI chief alarmed at pace of development]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[New AI Agent Added to Meredith.edu]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Robot dogs, drones and data China’s AI-driven, connected vision of future warfare]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[The AI winners and losers of 2026]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Veille États-Unis 2026-12-14]] - document - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Victorian election AI audit finds chatbots could influence how people vote]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +23,17 @@ members: 11
 TABLE source_file, type FROM #community/Veille_France_2026-12-04
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
+- 1 edge to [[_COMMUNITY_NSA]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities

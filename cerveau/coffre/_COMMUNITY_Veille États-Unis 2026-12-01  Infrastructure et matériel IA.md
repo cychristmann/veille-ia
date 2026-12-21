@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Veille États-Unis 2026-12-01 : Infrastructure et matériel IA
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Lunit]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[M42]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Veille États-Unis 2026-12-01  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-12-01-t5.md
 
 ## Live Query (requires Dataview plugin)
 

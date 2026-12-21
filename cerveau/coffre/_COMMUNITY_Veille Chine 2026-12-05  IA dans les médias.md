@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[2026 Damo Award]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[5th AI & Future Media Innovation Competition]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[AI + Natural Resources]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[No. 1 Department Store]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Southern Finance Forum]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Veille Chine 2026-12-05  IA dans les médias]] - document - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Are the recent tech outages connected Ex-NSA hacker points to AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Meta's AI ambitions circle back to advertising]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Need To Improve Your AI Skillset Create An ‘AI Fingerprint.’]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Privacy And Security Considerations When Deploying Agentic AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[UW Nobel laureate apologizes after AI review flags papers]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Veille États-Unis 2026-12-19]] - document - veilles/veille-ia-us-2026-12-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 

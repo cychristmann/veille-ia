@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "failles cryptographiques chez OpenAI et Anthropic"
+community: "techniques-ingenieur.fr"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/failles_cryptographiques_chez_OpenAI_et_Anthropic
+  - community/techniques-ingenieurfr
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/failles_cryptographiques_chez_OpenAI_et_Anthropic
+#graphify/concept #graphify/EXTRACTED #community/techniques-ingenieurfr

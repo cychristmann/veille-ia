@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-25 : Régulation, éthique et société"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # Veille Outils & code 2026-11-24 (T3)
@@ -15,4 +15,4 @@ tags:
 - [[Attentive Model Context Protocol]] - `references` [EXTRACTED]
 - [[Strands Decider v2]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "document"
-community: "Veille France 2026-11-15 : Réflexion et éthique"
+community: "Dossier : Alliance européenne pour une IA souveraine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-15__Réflexion_et_éthique
+  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 ---
 
 # Dossier : Alliance européenne pour une IA souveraine
@@ -16,4 +16,4 @@ tags:
 - [[Nokia projette une gigafactory]] - `cites` [EXTRACTED]
 - [[OVHcloud  infrastructure IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-15__Réflexion_et_éthique
+#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine

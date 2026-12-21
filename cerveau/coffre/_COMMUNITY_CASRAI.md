@@ -23,11 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16_1]]
 
 ## Top bridge nodes

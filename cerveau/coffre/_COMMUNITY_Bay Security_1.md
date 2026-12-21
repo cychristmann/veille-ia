@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Glifa]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
+- [[Kong]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 

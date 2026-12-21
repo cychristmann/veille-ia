@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t5.md"
 type: "concept"
-community: "Veille France 2026-12-04"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-14]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

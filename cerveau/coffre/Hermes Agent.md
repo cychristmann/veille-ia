@@ -1,13 +1,16 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-22 : Normes et architectures IA"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Hermes Agent
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
+## Connections
+- [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

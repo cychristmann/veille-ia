@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t5.md"
 type: "document"
-community: "XAIStack"
+community: "Veille France 2026-11-22 : Recherche et santé"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/XAIStack
+  - community/Veille_France_2026-11-22__Recherche_et_santé
 ---
 
 # Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027
 
-#graphify/document #graphify/EXTRACTED #community/XAIStack
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Recherche_et_santé

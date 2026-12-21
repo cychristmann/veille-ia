@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Airia]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
-- [[Governance Action Center]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Elvis Presley]] - concept - veilles/veille-ia-us-2026-11-09-t4.md
-- [[Veille États-Unis 2026-11-09 (Applications)]] - document - veilles/veille-ia-us-2026-11-09-t4.md
+- [[Cohere]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
+- [[North Code]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

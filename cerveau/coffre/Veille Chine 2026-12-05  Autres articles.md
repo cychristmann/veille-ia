@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-26"
+community: "T-Head"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26
+  - community/T-Head
 ---
 
 # Veille Chine 2026-12-05 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Mengyuan AI]] - `references` [EXTRACTED]
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/T-Head

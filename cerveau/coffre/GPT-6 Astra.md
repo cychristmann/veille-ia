@@ -11,6 +11,7 @@ tags:
 # GPT-6 Astra
 
 ## Connections
+- [[Auto-Review]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 - [[Copilot]] - `conceptually_related_to` [EXTRACTED]
 - [[Fable 5.2]] - `conceptually_related_to` [EXTRACTED]

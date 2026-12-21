@@ -12,7 +12,7 @@ members: 10
 - [[Copilot Studio]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[Cédric Villani]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
 - [[GPTZero]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[RTX 3050]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
+- [[RTX 3050]] - concept - veilles/veille-ia-cn-2026-12-03-t1.md
 - [[San José State University]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[SkatterBencher]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
 - [[Uber AutoClean]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
@@ -27,18 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 2 edges to [[_COMMUNITY_Claude Ship]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
+- 4 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-05]] - degree 19, connects to 9 communities
+- [[Veille France 2026-12-05]] - degree 19, connects to 8 communities
 - [[SkatterBencher]] - degree 4, connects to 2 communities
 - [[daa International]] - degree 3, connects to 1 community

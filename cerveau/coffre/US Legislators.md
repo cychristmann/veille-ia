@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "AI Military Integration"
+community: "Axelera AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Military_Integration
+  - community/Axelera_AI
 ---
 
 # US Legislators
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Insurance Bill]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Military_Integration
+#graphify/concept #graphify/EXTRACTED #community/Axelera_AI

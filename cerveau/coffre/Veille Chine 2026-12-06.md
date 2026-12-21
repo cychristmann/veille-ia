@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "document"
-community: "YouTube"
+community: "Chine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Chine
 ---
 
 # Veille Chine 2026-12-06
@@ -18,4 +18,4 @@ tags:
 - [[MiniMax]] - `references` [EXTRACTED]
 - [[Xing4.1-Preview]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/YouTube
+#graphify/document #graphify/EXTRACTED #community/Chine

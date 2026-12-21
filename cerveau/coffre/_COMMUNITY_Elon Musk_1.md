@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Elon Musk
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
-- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +22,11 @@ members: 10
 TABLE source_file, type FROM #community/Elon_Musk
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
+- [[My Channel]] - degree 2, connects to 1 community

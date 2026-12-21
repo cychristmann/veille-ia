@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille France 2026-12-02
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Impact on E-commerce]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Black Friday AI Usage]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[GTA VI AI Porting Challenges]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Google AI TV Patent]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Meta Instagram Muse]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
-- [[Veille France 2026-11-25  Médias, divertissement et communication]] - document - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Axa]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Denis Villeneuve]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Dune 3]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Veille États-Unis 2026-12-20]] - document - veilles/veille-ia-us-2026-12-20-t6.md
+- [[World AI Cooperation Organization]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,14 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-12-02
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-20]] - degree 7, connects to 4 communities
+- [[World AI Cooperation Organization]] - degree 2, connects to 1 community

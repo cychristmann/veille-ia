@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t6.md"
 type: "concept"
-community: "Veille France 2026-12-15"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-15
+  - community/ChatGPT
 ---
 
 # Williams
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Federal Reserve Bank of New York]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-15
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

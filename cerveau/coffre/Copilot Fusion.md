@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-09-t2.md"
 type: "concept"
 community: "Copilot Fusion"
 tags:
@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Artificial Analysis Coding Agent Index]] - `cites` [EXTRACTED]
+- [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Terminal-Bench 4.1]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]

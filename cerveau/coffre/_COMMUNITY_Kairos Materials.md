@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Alexander Stubb]] - concept - dossiers/2026-12-16-1.md
+- [[Feuilleton Jensen Huang et Nvidia]] - document - feuilletons/f-0001.md
 
 ## Live Query (requires Dataview plugin)
 

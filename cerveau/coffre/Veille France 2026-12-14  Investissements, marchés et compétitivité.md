@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t4.md"
 type: "document"
-community: "Projet de loi KYC"
+community: "Agent Investigations"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Projet_de_loi_KYC
+  - community/Agent_Investigations
 ---
 
 # Veille France 2026-12-14 : Investissements, marchés et compétitivité
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Crunchbase]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_KYC
+#graphify/document #graphify/EXTRACTED #community/Agent_Investigations

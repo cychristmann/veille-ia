@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Muse"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Muse
+  - community/Alibaba
 ---
 
 # Counterpoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MN Holdings]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Muse
+#graphify/concept #graphify/INFERRED #community/Alibaba

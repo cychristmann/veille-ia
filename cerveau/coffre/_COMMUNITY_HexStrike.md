@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[servicesmobiles.fr]] - document - dossiers/2026-11-30-2.md
+- [[Deepfake Risks]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

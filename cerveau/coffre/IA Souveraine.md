@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t2.md"
 type: "concept"
-community: "Claude"
+community: "Régulation de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Régulation_de_lIA
 ---
 
 # IA Souveraine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-06  Régulation et politique]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Régulation_de_lIA

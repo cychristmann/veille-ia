@@ -1,24 +1,20 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # Muse
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
-- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
-- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
-- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
-- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
-- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
-- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
-- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
-- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
-- [[Saxo]] - concept - dossiers/2026-11-26-2.md
-- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
+- [[ALL Accor]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Adobe]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[HubSpot]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Muse]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
+- [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - document - veilles/veille-ia-fr-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +24,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Alibaba]]
+- 4 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Tencent_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Signal]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  Régulation, éthique et société]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 3 communities
+- [[Muse]] - degree 15, connects to 9 communities
+- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 4 communities
+- [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - degree 2, connects to 1 community

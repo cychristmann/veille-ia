@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Muse"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Alibaba
 ---
 
 # Critical Holdings
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Muse
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

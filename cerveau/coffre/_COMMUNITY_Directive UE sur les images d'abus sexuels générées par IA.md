@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Directive UE sur les images d'abus sexuels générées par IA]] - concept - dossiers/2026-12-15-2.md
-- [[Dossier  Criminalisation par l'UE des images d'abus sexuels générées par IA]] - document - dossiers/2026-12-15-2.md
-- [[Interdiction des deepfakes intimes non consentis]] - concept - dossiers/2026-12-15-2.md
+- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 

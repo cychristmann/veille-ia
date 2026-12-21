@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "document"
-community: "Claude Ship"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Hypothèse_de_Riemann
 ---
 
 # Nvidia : Hugging Face défend l’IA open source après le départ de Jensen Huang
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislation on AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Ship
+#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann

@@ -1,14 +1,13 @@
 ---
 type: community
-members: 20
+members: 16
 ---
 
 # Veille Outils & code 2026-12-04
 
-**Members:** 20 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
 - [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
 - [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
 - [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
@@ -24,10 +23,7 @@ members: 20
 - [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
 - [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
 - [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t1.md
-- [[Veille États-Unis 2026-12-09  Sécurité et menaces]] - document - veilles/veille-ia-us-2026-12-09-t3.md
-- [[Zscaler]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
-- [[datasette-graphql]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
+- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,22 +33,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 4 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Cursor_1]]
 - 2 edges to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Haiku 5.5]]
-- 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_DOJ]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Datasette]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 5 communities
-- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 4 communities
-- [[Grok Build]] - degree 6, connects to 3 communities
-- [[Zscaler]] - degree 5, connects to 3 communities
+- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 6 communities
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 5 communities
+- [[Grok Build]] - degree 8, connects to 4 communities
 - [[NightFalcon]] - degree 3, connects to 1 community
+- [[Red Hat AI]] - degree 2, connects to 1 community

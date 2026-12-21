@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-11-20-t2.md"
+type: "concept"
 community: "Veille Outils & code 2026-11-21"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Veille_Outils__code_2026-11-21
 ---
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

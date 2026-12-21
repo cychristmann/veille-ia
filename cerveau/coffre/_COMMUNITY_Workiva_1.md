@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-19  Éthique, sécurité et impact sociétal]] - document - veilles/veille-ia-us-2026-11-19-t5.md
+- [[Delaware Proposal]] - concept - veilles/veille-ia-us-2026-12-08-t1.md
 
 ## Live Query (requires Dataview plugin)
 

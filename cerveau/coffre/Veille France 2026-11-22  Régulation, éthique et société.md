@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-12 : Autres articles"
+community: "Veille Outils & code 2026-12-03 T7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Autres_articles
+  - community/Veille_Outils__code_2026-12-03_T7
 ---
 
 # Veille France 2026-11-22 : Régulation, éthique et société
@@ -15,4 +15,4 @@ tags:
 - [[ONU IA armement]] - `references` [EXTRACTED]
 - [[Souveraineté cognitive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03_T7

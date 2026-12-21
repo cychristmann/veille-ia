@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/ICAID
+  - community/Veille_Chine_2026-12-01
 ---
 
 # CERT-FR
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ICAID]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/ICAID
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-12-01

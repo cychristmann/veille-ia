@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t5.md"
 type: "document"
-community: "Model Context Protocol"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Copilot
 ---
 
 # Veille IA Dev 2026-11-20 T5
@@ -15,4 +15,4 @@ tags:
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Shoply AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/document #graphify/EXTRACTED #community/Copilot

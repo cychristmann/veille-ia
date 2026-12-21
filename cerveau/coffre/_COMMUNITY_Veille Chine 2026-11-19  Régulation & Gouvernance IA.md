@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Veille Chine 2026-11-19 : Régulation & Gouvernance IA
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Fraud and Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
-- [[AI Market Dynamics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
-- [[AI Regulation and Ethics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
-- [[Veille Chine 2026-11-16]] - document - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Fitch Ratings (惠誉)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[TCL]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
+- [[University of British Columbia]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +24,10 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 2 communities

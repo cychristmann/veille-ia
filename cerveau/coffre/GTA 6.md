@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t3.md"
 type: "concept"
-community: "Epic Games"
+community: "Intimissimi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Intimissimi
 ---
 
 # GTA 6
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Epic Games]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Epic_Games
+#graphify/concept #graphify/EXTRACTED #community/Intimissimi

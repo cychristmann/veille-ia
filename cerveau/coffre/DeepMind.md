@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "DeepMind"
+community: "Veille Chine 2026-11-11 : Marchés et investissements"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
 ---
 
 # DeepMind
@@ -35,4 +35,4 @@ tags:
 - [[Veille États-Unis 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements

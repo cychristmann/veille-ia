@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Impact sociétal de l'IA
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Blaze AutoPose 2.0]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Blender]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Bank of America]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Brian Moynihan]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - document - veilles/veille-ia-us-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

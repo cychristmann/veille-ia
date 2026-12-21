@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "document"
-community: "Hugging Face"
+community: "GPT-6 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/GPT-6_Astra
 ---
 
 # Veille États-Unis 2026-11-23 : Marchés et investissements IA
@@ -19,4 +19,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

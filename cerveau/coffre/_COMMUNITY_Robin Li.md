@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Robin Li
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Pollution]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Google AI Overviews]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Nvidia Chips]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Stellar Blade AI Controversy]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - document - veilles/veille-ia-cn-2026-11-20-t5.md
-- [[WeChat Short Drama Rules]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +20,3 @@ members: 6
 TABLE source_file, type FROM #community/Robin_Li
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - degree 6, connects to 1 community

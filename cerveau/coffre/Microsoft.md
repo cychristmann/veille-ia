@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "concept"
-community: "Microsoft"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Google
 ---
 
 # Microsoft
@@ -80,11 +80,13 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - `references` [EXTRACTED]
@@ -98,9 +100,10 @@ tags:
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - `references` [EXTRACTED]
 - [[Windows 11]] - `implements` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Google

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Autres articles"
+community: "SCMP Tech"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Autres_articles
+  - community/SCMP_Tech
 ---
 
 # Veille Chine 2026-11-15 : Contenu et divertissement IA
@@ -15,4 +15,4 @@ tags:
 - [[Sanxingdui Future Past]] - `references` [EXTRACTED]
 - [[投资界]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/SCMP_Tech

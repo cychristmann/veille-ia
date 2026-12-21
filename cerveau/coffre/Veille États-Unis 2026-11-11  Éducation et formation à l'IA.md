@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-16 : Gouvernance et politiques publiques"
+community: "Veille France 2026-11-23 : Marchés financiers et économiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-16__Gouvernance_et_politiques_publiques
+  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
 ---
 
 # Veille États-Unis 2026-11-11 : Éducation et formation à l'IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-16__Gouvernance_et_politiques_publiques
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques

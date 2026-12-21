@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # AI Infrastructure
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI Gigafactory Northern]] - concept - dossiers/2026-11-19-3.md
-- [[Blade]] - concept - dossiers/2026-11-19-3.md
-- [[Chips Act européen]] - concept - dossiers/2026-12-03-3.md
-- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - document - dossiers/2026-12-03-3.md
-- [[EUSP]] - concept - dossiers/2026-12-03-3.md
-- [[EuroHPC JU]] - concept - dossiers/2026-11-19-3.md
-- [[Industrial Accelerator Act (IAA)]] - concept - dossiers/2026-12-03-3.md
-- [[OVHai LLM]] - concept - dossiers/2026-11-19-3.md
-- [[OVHcloud]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[Qwant]] - concept - dossiers/2026-12-03-3.md
-- [[Shadow]] - concept - dossiers/2026-11-19-3.md
-- [[Staan]] - concept - dossiers/2026-11-19-3.md
-- [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-19-t3.md
+- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Feuilleton SMIC anticipe une pénurie de capacité IA jusqu’en 2028]] - document - feuilletons/f-0016.md
+- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[SMIC]] - concept - veilles/veille-ia-fr-2026-11-15-t1.md
+- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[US Restrictions on AI Chips]] - concept - dossiers/2026-11-13-2.md
+- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Veille France 2026-11-15  Industrie & matériel]] - document - veilles/veille-ia-fr-2026-11-15-t1.md
+- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +32,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ASML]]
-- 2 edges to [[_COMMUNITY_Intel_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
+- 4 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
 
 ## Top bridge nodes
-- [[OVHcloud]] - degree 10, connects to 4 communities
-- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - degree 10, connects to 2 communities
-- [[Qwant]] - degree 7, connects to 1 community
+- [[Veille Chine 2026-11-13]] - degree 17, connects to 7 communities
+- [[Veille France 2026-11-15  Industrie & matériel]] - degree 4, connects to 3 communities
+- [[SMIC]] - degree 5, connects to 1 community
+- [[US Restrictions on AI Chips]] - degree 2, connects to 1 community

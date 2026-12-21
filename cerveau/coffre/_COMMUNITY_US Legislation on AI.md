@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # US Legislation on AI
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Doctolib]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t5.md
+- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Gemini Decisions]] - concept - feuilletons/f-0010.md
+- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Intel_1]]
+- 1 edge to [[_COMMUNITY_Snowflake]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-24  Marchés financiers & Investissements]]
+- 1 edge to [[_COMMUNITY_CoreWeave_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04]] - degree 17, connects to 8 communities
+- [[Veille France 2026-11-12]] - degree 14, connects to 4 communities
+- [[Gemini Decisions]] - degree 3, connects to 1 community

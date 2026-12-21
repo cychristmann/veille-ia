@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "E310 Starcore Pro AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/E310_Starcore_Pro_AI
 ---
 
 # Haiguang 1000 CPU
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[E310 Starcore Pro AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/E310_Starcore_Pro_AI

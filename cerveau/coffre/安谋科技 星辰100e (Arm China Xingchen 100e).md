@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t1.md"
 type: "concept"
-community: "Mira Murati"
+community: "Entire"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mira_Murati
+  - community/Entire
 ---
 
 # 安谋科技 星辰100e (Arm China Xingchen 100e)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-23  Matériel & puissance de calcul IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mira_Murati
+#graphify/concept #graphify/EXTRACTED #community/Entire

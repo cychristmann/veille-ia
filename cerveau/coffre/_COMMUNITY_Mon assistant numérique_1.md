@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Kalray]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Feuilleton  Procédures AI Act contre OpenAI et Anthropic]] - document - feuilletons/f-0061.md
 
 ## Live Query (requires Dataview plugin)
 

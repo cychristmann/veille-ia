@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "Orange"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Orange
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # Dossier: Escalade des cyberattaques assistées par IA
@@ -19,4 +19,4 @@ tags:
 - [[Trump Federal Cybersecurity Memorandum]] - `references` [EXTRACTED]
 - [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Orange
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "Technical Marking"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_France_2026-12-10
 ---
 
 # CGI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10

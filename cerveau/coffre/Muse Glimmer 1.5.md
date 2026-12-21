@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Meta]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20  Investissements et marché]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

@@ -24,7 +24,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
 
 ## Top bridge nodes
 - [[Dossier  Désactivation à distance des puces IA]] - degree 7, connects to 3 communities

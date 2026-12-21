@@ -1,17 +1,16 @@
 ---
-source_file: "feuilletons/f-0072.md"
+source_file: "veilles/veille-ia-fr-2026-12-02-t3.md"
 type: "concept"
-community: "Veille France 2026-11-26"
+community: "Veille Outils & code 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # Discovery Loop
 
 ## Connections
-- [[Feuilleton  Discovery Loop lève 1,2 milliard de dollars pour la science par l'IA]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Jeff Dean]] - `references` [EXTRACTED]
 - [[Khosla Ventures]] - `references` [EXTRACTED]
@@ -20,4 +19,4 @@ tags:
 - [[Veille France 2026-12-06  Recherche, industrie et matériel]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

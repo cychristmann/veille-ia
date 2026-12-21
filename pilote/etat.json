@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-20 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-21 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -16,14 +16,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-20 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-21 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-20 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-21 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -801,6 +801,24 @@
    "motif": "score actuel 78.4/100",
    "raison": "Diminuer les places réservées aux médias déjà suivis à 0,2 favorise la découverte de nouveaux médias et devrait augmenter le taux de liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-21",
+   "action": "annuler_reglage",
+   "section": "sec",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score 80.1/100 sur 5 nuits, contre 79.3 avant (+0.8 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-21",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score actuel 71.6/100",
+   "raison": "Réduire les places réservées aux médias déjà suivis (0.4→0.2) devrait augmenter la diversité et le taux de liens directs, ce qui est crucial pour la Chine.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -820,10 +838,6 @@
   }
  },
  "lecons": [
-  {
-   "date": "2026-12-01",
-   "texte": "Utiliser le quota Groq disponible pour augmenter le nombre de candidats IA dans les sections où les liens directs sont faibles accélère l'amélioration de la qualité des références."
-  },
   {
    "date": "2026-12-03",
    "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
@@ -859,6 +873,10 @@
   {
    "date": "2026-12-19",
    "texte": "Lorsque le taux de liens directs d’une section est très bas, il faut prioriser la découverte de nouveaux médias dans cette région et augmenter le nombre de candidats soumis à l’IA pour cette section."
+  },
+  {
+   "date": "2026-12-21",
+   "texte": "Diminuer rapidement la part des places réservées aux médias déjà suivis dès la première nuit où le taux de liens directs chute améliore immédiatement le score."
   }
  ],
  "derniere_decouverte": "2026-12-18",
@@ -866,7 +884,7 @@
   "cn": {
    "part_google": 1.0,
    "marge": 1.5,
-   "garantie": 0.4
+   "garantie": 0.2
   },
   "dev": {
    "part_google": 0.35,
@@ -885,19 +903,10 @@
    "marge": 1.8
   },
   "sec": {
-   "marge": 1.8
+   "marge": 1.5
   }
  },
  "experiences": {
-  "sec": {
-   "param": "marge",
-   "avant": 1.5,
-   "apres": 1.8,
-   "base": 79.3,
-   "seuil": 2.0,
-   "depuis": "2026-12-16",
-   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en Sécurité IA permettra d'améliorer la diversité et la qualité des liens."
-  },
   "us": {
    "param": "garantie",
    "avant": 0.4,
@@ -924,6 +933,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-20",
    "hypothese": "Diminuer les places réservées aux médias déjà suivis à 0,2 favorise la découverte de nouveaux médias et devrait augmenter le taux de liens directs."
+  },
+  "cn": {
+   "param": "garantie",
+   "avant": 0.4,
+   "apres": 0.2,
+   "base": 71.6,
+   "seuil": 2.0,
+   "depuis": "2026-12-21",
+   "hypothese": "Réduire les places réservées aux médias déjà suivis (0.4→0.2) devrait augmenter la diversité et le taux de liens directs, ce qui est crucial pour la Chine."
   }
  },
  "experiences_passees": [
@@ -1128,6 +1146,19 @@
    "section": "cn",
    "fin": "2026-12-20",
    "score_apres": 71.1,
+   "verdict": "annule"
+  },
+  {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 79.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-16",
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA en Sécurité IA permettra d'améliorer la diversité et la qualité des liens.",
+   "section": "sec",
+   "fin": "2026-12-21",
+   "score_apres": 80.1,
    "verdict": "annule"
   }
  ],

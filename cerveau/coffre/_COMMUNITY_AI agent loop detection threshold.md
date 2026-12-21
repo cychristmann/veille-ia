@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI agent loop detection threshold]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[WitnessAI]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

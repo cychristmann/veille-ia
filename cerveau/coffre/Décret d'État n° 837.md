@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-02-1.md"
 type: "concept"
-community: "Muse"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Muse
+  - community/Alibaba
 ---
 
 # Décret d'État n° 837
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[NDRC (National Development and Reform Commission)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Muse
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

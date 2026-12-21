@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-19-t3.md"
-type: "concept"
-community: "Veille Outils & code 2026-11-22"
+source_file: "veilles/veille-ia-fr-2026-12-21-t6.md"
+type: "code"
+community: "ICAID"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # GPT-Live-1.2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/code #graphify/EXTRACTED #community/ICAID

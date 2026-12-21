@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-27-1.md"
+source_file: "dossiers/2026-12-21-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "ARTEX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/ARTEX
 ---
 
 # Onyx Sleet
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARTEX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/concept #graphify/EXTRACTED #community/ARTEX

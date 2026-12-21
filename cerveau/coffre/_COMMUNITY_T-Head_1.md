@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[CVE-2026-154269]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[Drupal]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[LiteLLM]] - concept - veilles/veille-ia-dev-2026-12-07-t2.md
-- [[Veille Sécurité IA 2026-12-19 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-19-t1.md
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - document - veilles/veille-ia-sec-2026-12-20-t2.md
+- [[Feuilleton T‑Head d’Alibaba prépare son introduction en bourse à Hong Kong]] - document - feuilletons/f-0008.md
+- [[JL280NJL380NJL681N]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[T-Head]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[Veille Chine 2026-11-10  AI芯片与算力]] - document - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[杰理科技 (Jieli Technology)]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - degree 4, connects to 2 communities
-- [[LiteLLM]] - degree 3, connects to 1 community
+- [[T-Head]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-10  AI芯片与算力]] - degree 3, connects to 1 community

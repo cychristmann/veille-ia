@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t4.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 ---
 
 # GPT-6.3 Astra
@@ -33,6 +33,7 @@ tags:
 - [[Terminal-Bench 4.1]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-12-14  Politique, régulation et enjeux éthiques]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-21  Applications et produits]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-11]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-15  Technologie, modèles et outils IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - `references` [EXTRACTED]
@@ -41,4 +42,4 @@ tags:
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA

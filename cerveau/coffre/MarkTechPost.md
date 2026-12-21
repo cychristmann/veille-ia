@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "MarkTechPost"
+community: "Kairos Materials"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MarkTechPost
+  - community/Kairos_Materials
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/MarkTechPost
+#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials

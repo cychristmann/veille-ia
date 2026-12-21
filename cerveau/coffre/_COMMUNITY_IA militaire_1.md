@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
-- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - document - feuilletons/f-0023.md
+- [[IA militaire]] - concept - feuilletons/f-0023.md
 
 ## Live Query (requires Dataview plugin)
 

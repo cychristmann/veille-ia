@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "Agence du médicament"
+community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
 ---
 
 # Muru
 
-#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul

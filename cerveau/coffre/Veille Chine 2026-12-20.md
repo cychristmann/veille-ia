@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-20-t1.md"
+source_file: "veilles/veille-ia-cn-2026-12-20-t6.md"
 type: "document"
-community: "ChatGPT"
+community: "Veille Chine 2026-12-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_Chine_2026-12-20
 ---
 
 # Veille Chine 2026-12-20
@@ -19,4 +19,4 @@ tags:
 - [[Sina News]] - `cites` [EXTRACTED]
 - [[Wang Yi]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-20

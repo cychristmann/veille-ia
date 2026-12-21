@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI Chatbot Toys]] - concept - feuilletons/f-0045.md
+- [[techniques-ingenieur.fr]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

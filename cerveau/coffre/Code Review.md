@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t1.md"
 type: "concept"
-community: "Claude Ship"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Claude_Code
 ---
 
 # Code Review
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Ship]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Ship
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

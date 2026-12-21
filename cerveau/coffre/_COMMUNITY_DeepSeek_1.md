@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # DeepSeek
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Embodied AI (具身智能)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
-- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[Ghostty]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Mitchell Hashimoto]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Rex]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Veille Outils & code 2026-12-05 (t3)]] - document - veilles/veille-ia-dev-2026-12-05-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Robin Li]] - degree 6, connects to 1 community
+- [[Veille Outils & code 2026-12-05 (t3)]] - degree 5, connects to 3 communities

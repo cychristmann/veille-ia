@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "site d'actualités technologiques"
+community: "village-justice.com"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/site_dactualités_technologiques
+  - community/village-justicecom
 ---
 
 # village-justice.com
 
-#graphify/document #graphify/EXTRACTED #community/site_dactualités_technologiques
+#graphify/document #graphify/EXTRACTED #community/village-justicecom

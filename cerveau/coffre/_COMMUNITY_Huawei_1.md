@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Huawei
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Regulation]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
-- [[Character.ai]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
-- [[Elissa Slotkin]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_YouTube]]
 
 ## Top bridge nodes
-- [[AI Regulation]] - degree 3, connects to 1 community
+- [[Débats à Saint-Tropez]] - degree 5, connects to 1 community

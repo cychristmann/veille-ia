@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Lenovo"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Apple
 ---
 
 # Turing Architecture
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton 0049]] - `references` [EXTRACTED]
 - [[VLA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/Apple

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t4.md"
 type: "document"
-community: "Arvica Cloud"
+community: "EnBW"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Arvica_Cloud
+  - community/EnBW
 ---
 
 # Veille France 2026-12-02 : Régulation, éthique et sécurité de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gouvernement Canadien]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Arvica_Cloud
+#graphify/document #graphify/EXTRACTED #community/EnBW

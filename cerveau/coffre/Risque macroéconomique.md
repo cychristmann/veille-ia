@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Risque macroéconomique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Boom de l'intelligence artificielle]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

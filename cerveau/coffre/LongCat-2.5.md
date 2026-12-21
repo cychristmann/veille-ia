@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "Harbor"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Harbor
+  - community/Ascend
 ---
 
 # LongCat-2.5
@@ -15,4 +15,4 @@ tags:
 - [[Meituan]] - `references` [EXTRACTED]
 - [[Terminal Bench]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Harbor
+#graphify/concept #graphify/EXTRACTED #community/Ascend

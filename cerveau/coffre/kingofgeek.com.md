@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "concept"
-community: "Intelligence Artificielle"
+community: "Synapse Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intelligence_Artificielle
+  - community/Synapse_Medicine
 ---
 
 # kingofgeek.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Failles de chiffrement révélées par les IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intelligence_Artificielle
+#graphify/concept #graphify/EXTRACTED #community/Synapse_Medicine

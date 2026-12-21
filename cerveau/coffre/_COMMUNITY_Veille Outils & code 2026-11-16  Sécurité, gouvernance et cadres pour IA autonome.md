@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
-- [[Europe]] - concept - feuilletons/f-0078.md
-- [[French Army]] - concept - feuilletons/f-0078.md
-- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[DeepSeek V4 Pro]] - concept - dossiers/2026-12-13-2.md
+- [[Dossier Jeux vidéo comme déflecteurs contre les agents IA malveillants]] - document - dossiers/2026-12-14-3.md
+- [[GPT-5.6 Cyber]] - concept - dossiers/2026-12-14-3.md
+- [[La sécurisation des données pour l'IA reste un coût indésirable]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[NetHack]] - concept - dossiers/2026-12-14-3.md
+- [[Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Qwen 3.8 Max]] - concept - dossiers/2026-12-14-3.md
+- [[Tracebit]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Veille France 2026-12-14  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,17 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-17  Industrie et financement]]
-- 1 edge to [[_COMMUNITY_Dossier  IA générative  un nouveau vecteur de menaces nucléaires_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Kimi]]
+- 1 edge to [[_COMMUNITY_AWS]]
 
 ## Top bridge nodes
-- [[Emmanuel Macron]] - degree 17, connects to 11 communities
+- [[Tracebit]] - degree 10, connects to 5 communities
+- [[DeepSeek V4 Pro]] - degree 4, connects to 2 communities

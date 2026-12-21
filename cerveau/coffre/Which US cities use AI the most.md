@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Which US cities use AI the most?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

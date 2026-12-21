@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Sécurité IA 2026-12-18
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[36Kr]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Ce que l’IA change dans le métier d’expert en cybersécurité]] - concept - veilles/veille-ia-sec-2026-12-18-t4.md
+- [[Veille Sécurité IA 2026-12-18]] - document - veilles/veille-ia-sec-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

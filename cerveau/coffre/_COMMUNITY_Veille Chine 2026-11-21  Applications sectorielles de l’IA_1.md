@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[AI46]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[CNTXT]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[Capgemini]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[JIEC]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[Veille France 2026-12-14]] - document - veilles/veille-ia-fr-2026-12-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,12 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-14]] - degree 8, connects to 4 communities

@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/ChatGPT

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
-- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 

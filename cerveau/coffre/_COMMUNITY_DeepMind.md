@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # DeepMind
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Security and Ethics Concerns]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[CellGemma]] - code - veilles/veille-ia-dev-2026-12-09-t5.md
-- [[DeepMind]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
-- [[Dossier L'auto-amélioration chez DeepMind]] - document - dossiers/2026-11-29-1.md
-- [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - document - feuilletons/f-0054.md
-- [[Recursive Self-Improvement (RSI)]] - concept - dossiers/2026-11-29-1.md
-- [[Shane Legg]] - concept - dossiers/2026-11-29-1.md
-- [[USC]] - concept - veilles/veille-ia-us-2026-11-25-t3.md
-- [[Veille États-Unis 2026-11-11]] - document - veilles/veille-ia-us-2026-11-11-t4.md
-- [[Veille États-Unis 2026-11-25 (T3)]] - document - veilles/veille-ia-us-2026-11-25-t3.md
-- [[Veille États-Unis 2026-12-06  Autres articles]] - document - veilles/veille-ia-us-2026-12-06-t5.md
+- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
+- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Feuilleton Mistral AI dévoile deux nouveaux modèles IA]] - document - feuilletons/f-0089.md
+- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Mistral AI]] - concept - dossiers/2026-11-25-2.md
+- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
+- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
+- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
+- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
+- [[Veille France 2026-12-18  Industrie & Applications Business]] - document - veilles/veille-ia-fr-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,22 +29,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_OpenRouter]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Gemini Helium]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_YouTube]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Financement et mouvements de marché]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
+- 2 edges to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_Skydive]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[DeepMind]] - degree 23, connects to 14 communities
-- [[Veille États-Unis 2026-11-11]] - degree 2, connects to 1 community
+- [[Mistral AI]] - degree 22, connects to 11 communities
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community

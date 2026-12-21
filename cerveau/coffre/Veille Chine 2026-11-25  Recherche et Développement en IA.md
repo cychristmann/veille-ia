@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Autres articles"
+community: "UT Health San Antonio"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Autres_articles
+  - community/UT_Health_San_Antonio
 ---
 
 # Veille Chine 2026-11-25 : Recherche et Développement en IA
@@ -14,4 +14,4 @@ tags:
 - [[MAGI-2]] - `references` [EXTRACTED]
 - [[gBench]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/UT_Health_San_Antonio

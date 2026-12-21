@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t5.md"
 type: "document"
-community: "Sun Junhan"
+community: "Veille Chine 2026-12-20 : Sécurité et risques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sun_Junhan
+  - community/Veille_Chine_2026-12-20__Sécurité_et_risques
 ---
 
 # Veille Chine 2026-12-20 : Sécurité et risques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anti-AI Movement]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sun_Junhan
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-20__Sécurité_et_risques

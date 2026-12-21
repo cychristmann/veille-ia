@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t7.md"
 type: "document"
-community: "Aurascape"
+community: "Saviynt"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Aurascape
+  - community/Saviynt
 ---
 
 # Veille Chine 2026-11-26 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Bochuan Data]] - `references` [EXTRACTED]
 - [[Xinghaitu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Aurascape
+#graphify/document #graphify/EXTRACTED #community/Saviynt

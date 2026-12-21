@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[AI Governance]] - `conceptually_related_to` [INFERRED]
+- [[Veille Chine 2026-12-21  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Sécurité et risques liés à l’IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - `conceptually_related_to` [EXTRACTED]

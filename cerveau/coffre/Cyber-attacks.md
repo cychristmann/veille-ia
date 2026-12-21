@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "Google"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/AI_Agents
 ---
 
 # Cyber-attacks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Agents]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

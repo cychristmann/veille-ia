@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Anthropic
@@ -32,6 +32,7 @@ tags:
 - [[Blackstone]] - `references` [EXTRACTED]
 - [[Broadcom]] - `references` [EXTRACTED]
 - [[Broadcom]] - `shares_data_with` [EXTRACTED]
+- [[Bun 1.5]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [INFERRED]
 - [[Claude]] - `references` [EXTRACTED]
@@ -114,6 +115,7 @@ tags:
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Punctua]] - `references` [EXTRACTED]
+- [[Rattle]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 - [[SEC]] - `references` [EXTRACTED]
 - [[Samsung]] - `conceptually_related_to` [INFERRED]
@@ -142,6 +144,7 @@ tags:
 - [[Veille Chine 2026-12-17]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-20  Applications et produits IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Environnement et empreinte carbone de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
@@ -199,7 +202,6 @@ tags:
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
-- [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Régulation, Gouvernance et Éthique]] - `references` [EXTRACTED]
@@ -225,7 +227,8 @@ tags:
 - [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

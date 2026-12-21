@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0057.md"
 type: "document"
-community: "ISO/IEC 42001:2026"
+community: "Retail VR"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ISO/IEC_420012026
+  - community/Retail_VR
 ---
 
 # Feuilleton : IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA médicale (morphologie 3D)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ISO/IEC_420012026
+#graphify/document #graphify/EXTRACTED #community/Retail_VR

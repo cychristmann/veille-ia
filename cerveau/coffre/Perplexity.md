@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t3.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/ChatGPT
 ---
 
 # Perplexity
@@ -23,6 +23,7 @@ tags:
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # SMART
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Air Space Intelligence]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[Portland City Council]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[SMART]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[Veille États-Unis 2026-12-19  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-19-t1.md
+- [[INSEE AI usage statistics 2026]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Jen Easterly cyber mobilization]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Microsoft AI regulation proposals]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Trump 90-day federal cyber vulnerability assessment]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Veille France 2026-12-12  Régulation & Politiques]] - document - veilles/veille-ia-fr-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 

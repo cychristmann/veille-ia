@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-17-t5.md"
-type: "code"
-community: "Dossier : Nvidia désigné champion national de l’IA aux États‑Unis"
+source_file: "veilles/veille-ia-cn-2026-12-19-t2.md"
+type: "concept"
+community: "Veille Chine 2026-11-19 : Régulation & Gouvernance IA"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+  - community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
 ---
 
 # TCL
@@ -14,4 +14,4 @@ tags:
 - [[Li Dongsheng]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier__Nvidia_désigné_champion_national_de_lIA_aux_ÉtatsUnis
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA

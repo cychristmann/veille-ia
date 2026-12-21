@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille États-Unis 2026-12-01 : Sécurité et confiance IA
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Clubic]] - concept - feuilletons/f-0058.md
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
-- [[Gizmodo]] - document - feuilletons/f-0035.md
-- [[Mac4Ever]] - document - feuilletons/f-0035.md
-- [[MacGeneration]] - document - feuilletons/f-0035.md
-- [[Nacionale]] - document - feuilletons/f-0035.md
-- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
+- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
 
 ## Top bridge nodes
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
-- [[Clubic]] - degree 2, connects to 1 community
-- [[Gizmodo]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 7 communities

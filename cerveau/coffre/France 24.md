@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-3.md"
 type: "concept"
-community: "Veille France 2026-11-19 : Autres articles"
+community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Autres_articles
+  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
 ---
 
 # France 24
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anthropic IPO]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société

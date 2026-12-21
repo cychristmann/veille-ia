@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0041.md"
 type: "document"
-community: "Feuilleton : l'IA agentique accélère les cyberattaques"
+community: "Louis Perez"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__lIA_agentique_accélère_les_cyberattaques
+  - community/Louis_Perez
 ---
 
 # Feuilleton: Amazon acquiert la startup IA Decart
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__lIA_agentique_accélère_les_cyberattaques
+#graphify/document #graphify/EXTRACTED #community/Louis_Perez

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 ---
 
 # Directive NIS 2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA

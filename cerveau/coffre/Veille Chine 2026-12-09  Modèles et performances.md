@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t2.md"
 type: "document"
-community: "Propriété intellectuelle et IA"
+community: "Beijing University of Posts and Telecommunications"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/Beijing_University_of_Posts_and_Telecommunications
 ---
 
 # Veille Chine 2026-12-09 : Modèles et performances
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Modèles d'IA et Benchmarks]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/document #graphify/EXTRACTED #community/Beijing_University_of_Posts_and_Telecommunications

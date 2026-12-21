@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t2.md"
 type: "document"
-community: "Veille France 2026-12-09 : Régulation et gouvernance"
+community: "Veille Outils & code 2026-11-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
+  - community/Veille_Outils__code_2026-11-27
 ---
 
 # Veille Outils & code 2026-11-27
@@ -26,4 +26,4 @@ tags:
 - [[nexos.ai]] - `references` [EXTRACTED]
 - [[vLLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27

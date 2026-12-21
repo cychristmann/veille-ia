@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Saviynt"
+community: "AWS AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Saviynt
+  - community/AWS_AgentCore
 ---
 
 # UT Health San Antonio
@@ -14,4 +14,4 @@ tags:
 - [[CPRIT]] - `references` [EXTRACTED]
 - [[Dr. K. Ian White]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Saviynt
+#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t4.md"
 type: "concept"
-community: "SCMP Tech"
+community: "Aolian (Shanghai) Supply Chain Management"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SCMP_Tech
+  - community/Aolian_Shanghai_Supply_Chain_Management
 ---
 
 # Aolian (Shanghai) Supply Chain Management
@@ -18,4 +18,4 @@ tags:
 - [[Stephen Anthony Bonovich]] - `references` [EXTRACTED]
 - [[io Products]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech
+#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management

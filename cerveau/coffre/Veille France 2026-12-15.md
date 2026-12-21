@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t6.md"
 type: "document"
-community: "Veille France 2026-12-15"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-15
+  - community/ChatGPT
 ---
 
 # Veille France 2026-12-15
@@ -25,4 +25,4 @@ tags:
 - [[Perplexity]] - `references` [EXTRACTED]
 - [[Rutgers University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t5.md"
 type: "concept"
-community: "SpaceX"
+community: "TSMC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/TSMC
 ---
 
 # Rivian
@@ -15,4 +15,4 @@ tags:
 - [[TSMC]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/TSMC

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-15-t4.md"
 type: "concept"
-community: "OpenRouter"
+community: "Signal"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenRouter
+  - community/Signal
 ---
 
 # QumulusAI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenRouter
+#graphify/concept #graphify/EXTRACTED #community/Signal

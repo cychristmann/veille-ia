@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-13-2.md"
 type: "concept"
-community: "Kimi"
+community: "CoreWeave"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kimi
+  - community/CoreWeave
 ---
 
 # Chinese Robotics Industry
@@ -14,4 +14,4 @@ tags:
 - [[Barclays Research]] - `cites` [EXTRACTED]
 - [[Morgan Stanley]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Kimi
+#graphify/concept #graphify/EXTRACTED #community/CoreWeave

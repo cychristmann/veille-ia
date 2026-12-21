@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre
@@ -21,4 +21,4 @@ tags:
 - [[Parents Who Distrust AI in Classrooms Have a Point]] - `cites` [EXTRACTED]
 - [[Which US cities use AI the most]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

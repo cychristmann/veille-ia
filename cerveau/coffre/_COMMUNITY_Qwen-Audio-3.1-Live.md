@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Qwen-Audio-3.1-Live]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[协创数据]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

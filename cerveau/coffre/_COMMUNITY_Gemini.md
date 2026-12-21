@@ -1,35 +1,37 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # Gemini
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AA Coding Agent]] - concept - feuilletons/f-0010.md
-- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[CircleCI]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Darren Mowry]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Epoch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Figma Weave]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini]] - concept - feuilletons/f-0010.md
-- [[Gemini API]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini Notebook]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[GitHub Issue Statuses and Repository Boards]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Google Traduction]] - concept - veilles/veille-ia-fr-2026-12-02-t6.md
-- [[Ladybird Browser]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Lian]] - concept - veilles/veille-ia-us-2026-11-29-t3.md
-- [[Nano Banana]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Netflix SDLC]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[OpenAI and Cisco Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Veille Outils & code 2026-11-19]] - document - veilles/veille-ia-dev-2026-11-19-t2.md
-- [[Veille Outils & code 2026-11-24 (T4)]] - document - veilles/veille-ia-dev-2026-11-24-t4.md
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - document - veilles/veille-ia-us-2026-11-29-t3.md
-- [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - document - veilles/veille-ia-us-2026-11-29-t4.md
+- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,45 +39,3 @@ members: 22
 TABLE source_file, type FROM #community/Gemini
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Google]]
-- 3 edges to [[_COMMUNITY_Claude_1]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_AI Gateway]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
-- 1 edge to [[_COMMUNITY_Technical Marking_1]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-
-## Top bridge nodes
-- [[Gemini]] - degree 35, connects to 22 communities
-- [[CircleCI]] - degree 5, connects to 4 communities
-- [[Nano Banana]] - degree 8, connects to 3 communities
-- [[Veille Outils & code 2026-11-24 (T4)]] - degree 8, connects to 2 communities
-- [[Veille Outils & code 2026-11-19]] - degree 3, connects to 2 communities

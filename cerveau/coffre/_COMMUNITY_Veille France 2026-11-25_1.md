@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[AI Transformation]] - concept - feuilletons/f-0050.md
-- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
-- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[SAP]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-19  Agents IA et intégration]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16_1]]
+- 1 edge to [[_COMMUNITY_AWS]]
 
 ## Top bridge nodes
-- [[SAP]] - degree 11, connects to 5 communities
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - degree 3, connects to 1 community

@@ -13,7 +13,7 @@ members: 15
 - [[Black Myth Wukong]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
 - [[Peking University]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
 - [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
 - [[Veille Chine 2026-12-12  IA dans l’éducation et la formation]] - document - veilles/veille-ia-cn-2026-12-12-t2.md
 - [[Zhang Chaoyang]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
@@ -32,11 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-29]] - degree 15, connects to 4 communities

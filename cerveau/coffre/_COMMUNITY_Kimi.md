@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Kimi
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Barclays Research]] - concept - dossiers/2026-11-13-2.md
-- [[Blue Origin]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[CESE]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[Chinese Robotics Industry]] - concept - dossiers/2026-11-13-2.md
-- [[Docker]] - concept - veilles/veille-ia-us-2026-11-26-t5.md
-- [[Hyperscalers]] - concept - veilles/veille-ia-us-2026-12-08-t2.md
-- [[IAB]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[UBS]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Veille France 2026-12-08  Industrie & Infrastructure]] - document - veilles/veille-ia-fr-2026-12-08-t2.md
-- [[Veille États-Unis 2026-11-26]] - document - veilles/veille-ia-us-2026-11-26-t5.md
-- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - document - veilles/veille-ia-us-2026-12-08-t2.md
+- [[2026昇腾开源软件大会]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Kimi]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Kimi Flash]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Kimi for Science Research Program]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
+- [[Meta FAIR]] - concept - veilles/veille-ia-dev-2026-11-20-t4.md
+- [[Moonshot AI]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
+- [[Veille Chine 2026-11-27  Culture, médias et divertissement]] - document - veilles/veille-ia-cn-2026-11-27-t8.md
+- [[Veille IA Dev 2026-11-20 T4]] - document - veilles/veille-ia-dev-2026-11-20-t4.md
+- [[昇腾异构计算架构 CANN]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 2 edges to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-08  Industrie & Infrastructure]] - degree 8, connects to 4 communities
-- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-26]] - degree 5, connects to 3 communities
-- [[Blue Origin]] - degree 3, connects to 2 communities
-- [[Morgan Stanley]] - degree 5, connects to 1 community
+- [[Kimi]] - degree 9, connects to 5 communities
+- [[昇腾异构计算架构 CANN]] - degree 4, connects to 2 communities
+- [[Moonshot AI]] - degree 5, connects to 1 community
+- [[2026昇腾开源软件大会]] - degree 2, connects to 1 community
+- [[Veille IA Dev 2026-11-20 T4]] - degree 2, connects to 1 community

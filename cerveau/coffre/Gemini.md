@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0010.md"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
 community: "Gemini"
 tags:
@@ -42,6 +42,7 @@ tags:
 - [[Veille Outils & code 2026-11-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-15  Modèles et performances]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Infrastructure et data centers]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Recherche, avancées technologiques et sciences]] - `cites` [EXTRACTED]

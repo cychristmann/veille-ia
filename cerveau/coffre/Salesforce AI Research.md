@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-25 : Autres articles"
+community: "Salesforce AI Research"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Autres_articles
+  - community/Salesforce_AI_Research
 ---
 
 # Salesforce AI Research
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Salesforce_AI_Research

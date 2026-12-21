@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
-- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Hôpitaux de Chartres]] - concept - veilles/veille-ia-fr-2026-12-21-t2.md
+- [[Veille France 2026-12-21  Santé et recherche médicale]] - document - veilles/veille-ia-fr-2026-12-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 

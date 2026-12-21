@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "AWS AgentCore"
+community: "Risques et dysfonctionnements liés à l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AgentCore
+  - community/Risques_et_dysfonctionnements_liés_à_lIA
 ---
 
 # Bailey
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bank of England]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA

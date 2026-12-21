@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t5.md"
 type: "document"
-community: "NSA"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Veille_France_2026-12-21
 ---
 
 # Veille États-Unis 2026-12-18 : Recherche, applications spécialisées et performances
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NIST]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21

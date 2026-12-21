@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "concept"
-community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
+community: "DOJ"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+  - community/DOJ
 ---
 
 # Shadow AI
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-12-14  Avancées techniques et applications concrètes]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+#graphify/concept #graphify/EXTRACTED #community/DOJ

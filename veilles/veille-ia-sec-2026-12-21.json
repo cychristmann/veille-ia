@@ -1,0 +1,319 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-21T06:30:57.184039+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Les dernières heures ont vu une multiplication des articles sur la sécurité de l'IA, notamment les risques d'injection de prompts, l'usage malveillant d'outils IA comme Artex et les vulnérabilités de cryptographie détectées par GitHub AI Scan. Des initiatives commerciales et institutionnelles se développent, comme l'expansion du portefeuille de sécurité IA d'icetana et le soutien de KISA et Naru Security à des plateformes d'IA sécurisée. Des menaces concrètes sont signalées, du deepfake de phishing aux attaques via des applications frauduleuses sur l'App Store. Enfin, des réponses sont proposées, comme la limitation des capacités des IA en interaction client et la création de nouveaux langages pour coder de façon plus sûre.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont vu une multiplication des articles sur la sécurité de l'IA, notamment les risques d'injection de prompts, l'usage malveillant d'outils IA comme Artex et les vulnérabilités de cryptographie détectées par GitHub AI Scan. Des initiatives commerciales et institutionnelles se développent, comme l'expansion du portefeuille de sécurité IA d'icetana et le soutien de KISA et Naru Security à des plateformes d'IA sécurisée. Des menaces concrètes sont signalées, du deepfake de phishing aux attaques via des applications frauduleuses sur l'App Store. Enfin, des réponses sont proposées, comme la limitation des capacités des IA en interaction client et la création de nouveaux langages pour coder de façon plus sûre."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      1,
+      3,
+      "2026-12-19"
+    ],
+    "BleepingComputer": [
+      15,
+      1,
+      4,
+      "2026-12-20"
+    ],
+    "SecurityWeek": [
+      10,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "Dark Reading": [
+      50,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "The Register (sécurité)": [
+      50,
+      0,
+      1,
+      "2026-12-19"
+    ],
+    "Help Net Security": [
+      10,
+      3,
+      4,
+      "2026-12-21"
+    ],
+    "CSO Online": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "UnderNews": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Google Actualités": [
+      100,
+      18,
+      18,
+      "2026-12-21"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Vulnérabilités et correctifs IA",
+      "resume": "Des failles liées à l'IA sont mises en avant, comme les prompts contenant des données sensibles et les faiblesses cryptographiques que GitHub AI Scan signale par défaut. Des réponses techniques sont proposées pour corriger ces problèmes.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "GitHub AI Scan ajoute détection cryptographie faible, correctif notable",
+          "couverture": 1,
+          "titre": "GitHub AI Scan now flags weak cryptography by default",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+          "date": "2026-12-21T03:34:26+00:00",
+          "resume": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm n",
+          "titre_fr": "GitHub AI Scan signale désormais par défaut les faiblesses de cryptographie"
+        },
+        {
+          "note": 7,
+          "motif": "Guide contre injection de prompts, pratique utile pour sécuriser IA",
+          "couverture": 1,
+          "titre": "Prompt injection in customer-facing AI: limit what it can do, not only what it can say",
+          "source": "Cybersecurity Insiders",
+          "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUtPT0p5U3ZzSVplRHNaNzYwRHJUUDFVUXFjMG4yS2RvWW5qclNxd0xQYjdLajJRX1hVdVA2YnVKN2I1aW1wSEIxbENiSTc3RXd2YmkwOFJ1RzZPY3MyM09NZmFWcFB2d2QwbkMxd3RCTlUycDJVRGZxZ25WNllKYTNkallBakRkN05Xam1oOGpqbmRHTUY5R09HZXBMbzF1NnJfU3YxY0NiLVJnenluaC03TEVsT0hEZVBkVlFZYWRhUQ?oc=5",
+          "date": "2026-12-20T17:28:42+00:00",
+          "resume": "",
+          "titre_fr": "Injection de prompts dans les IA destinées aux clients : limiter leurs actions, pas seulement leurs réponses"
+        },
+        {
+          "note": 6,
+          "motif": "Fuite de données sensibles via prompts, incident concret mais limité",
+          "couverture": 1,
+          "titre": "Signs of sensitive data keep turning up in workplace AI prompts",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+          "date": "2026-12-21T05:00:17+00:00",
+          "resume": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more app",
+          "titre_fr": "Des traces de données sensibles continuent d’apparaître dans les prompts d’IA en entreprise"
+        },
+        {
+          "note": 5,
+          "motif": "Nouveau langage Rust‑like, innovation mais pas d’incident de sécurité",
+          "couverture": 1,
+          "titre": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+          "date": "2026-12-20T23:12:25+00:00",
+          "resume": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research pr",
+          "titre_fr": "Anthropic lance Rattle, un langage proche de Rust, pour le code généré par l’IA"
+        }
+      ]
+    },
+    {
+      "nom": "Usage malveillant d'outils IA",
+      "resume": "Des outils d'IA destinés à la sécurité sont détournés par des cybercriminels, notamment Artex qui alimente des cyberattaques mondiales, et des applications frauduleuses qui exploitent des IA pour usurper des comptes.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Outil de sécurité détourné pour attaques globales, menace majeure",
+          "couverture": 1,
+          "titre": "​AI security tool ARTEX repurposed by cybercriminals for global attacks",
+          "source": "The 420.in",
+          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYklhQ2FwWGNOaVBRV0RQbWxLOGRsUTZQNHlWa0ZyTzNneVNxN01KTl9fTXZxT1RwVWVxbFZCWU9veVVEVEEzYThPMjNNZWlBaXJPaGlLLTR1b3ItVEQxN2FoUE1QWjV5WXpLNUZLZVNvSTJSbkdiRGVBdmFSNk1nLTFkdGRiRkNzSjg4UEhEb3BpOTA?oc=5",
+          "date": "2026-12-21T02:45:35+00:00",
+          "resume": "",
+          "titre_fr": "L’outil de sécurité IA ARTEX détourné par des cybercriminels pour des attaques mondiales"
+        },
+        {
+          "note": 8,
+          "motif": "Artex open‑source utilisé massivement dans cyberattaques, risque réel",
+          "couverture": 1,
+          "titre": "Open-source AI security tool Artex fuels global cyberattacks",
+          "source": "Chosunbiz",
+          "lien": "https://biz.chosun.com/en/en-it/2026/12/21/M4ZGDRWGNZD3RNFEO6KA6DXQ2M/",
+          "date": "2026-12-21T00:23:00+00:00",
+          "resume": "According to global cybersecurity firm CrowdStrike, the number of AI-powered cyberattacks it responded to rose more than 90-fold, from 5 in July, when Artex was released, to 457 in November. That ...",
+          "titre_fr": "L’outil open‑source de sécurité IA Artex alimente les cyberattaques mondiales"
+        }
+      ]
+    },
+    {
+      "nom": "Initiatives et soutiens institutionnels",
+      "resume": "Des programmes et reconnaissances soutiennent le développement de solutions IA sécurisées, comme le prix R&D de KISA, le soutien Global TIPS à Naru Security et l'expansion du portefeuille IA d'icetana.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Annonce de portefeuille IA, plus stratégie que incident réel",
+          "couverture": 1,
+          "titre": "icetana (ASX:ICE) Broadens AI Security Portfolio as Antara Core Commercial Adoption Develops",
+          "source": "Kalkine",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWEdjbEY4X2QzSUVoYThEU1NMLW16UWwyS2RBTS01aE1hN0xwZ0g5MXZELXNZVnU5SWRxQU84bURSZGJzQnhOdXd6ZXNKNFB0WW9Yc0ZhUjhzM1NpMmtaU19Cc3dzcUhUMXJqSmVxZjk0LWRHZVRkaXdVb21aLWY0UHc4Z25Vek9XLWNlY0tZa2pfb3FGSHB6aHlSRkh0d0FoZzkxd21Za2pwaWgzdzY0dWJCN1IxMEFxejZhTE5HVjl6SUt3WVVOdWZMUkNKMDVkWUJFUVB5WVU?oc=5",
+          "date": "2026-12-21T02:59:00+00:00",
+          "resume": "",
+          "titre_fr": "icetana (ASX:ICE) élargit son portefeuille de sécurité IA alors que l’adoption commerciale d’Antara Core progresse"
+        },
+        {
+          "note": 4,
+          "motif": "Prix R&D national, reconnaissance sans impact direct",
+          "couverture": 1,
+          "titre": "KISA's AI security monitoring technology wins national R&D recognition",
+          "source": "Chosunbiz",
+          "lien": "https://biz.chosun.com/en/en-it/2026/12/21/I4RXWLOBDZDLRBLV7SIYJ5YZDA/",
+          "date": "2026-12-21T00:59:00+00:00",
+          "resume": "The Korea Internet & Security Agency (KISA) said on the 21st that its development and commercialization of core technology for automating cybersecurity monitoring using artificial intelligence (AI) ...",
+          "titre_fr": "La technologie de surveillance de sécurité IA de KISA reçoit une reconnaissance nationale de R&D"
+        },
+        {
+          "note": 4,
+          "motif": "Soutien TIPS, initiative intéressante mais peu d'effet immédiat",
+          "couverture": 1,
+          "titre": "Naru Security wins Global TIPS support to develop AI security platform",
+          "source": "Chosunbiz",
+          "lien": "https://biz.chosun.com/en/en-it/2026/12/21/RQ6J7WRTFNFMREECSZGYKSIDXI/",
+          "date": "2026-12-21T00:31:00+00:00",
+          "resume": "Cybersecurity company Naru Security said on the 21st that it had been selected for a general-track project under the Ministry of SMEs and Startups' \"2026 Global TIPS\" program, which provides research ...",
+          "titre_fr": "Naru Security obtient le soutien Global TIPS pour développer une plateforme de sécurité IA"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Demande de sécurité IA booste actions boursières, impact marché majeur",
+          "couverture": 1,
+          "titre": "AI Security Demand Ignites China A-Shares: Multiple Cybersecurity Stocks Hit Limit-Up; Microsoft Moves Post-Quantum Cryptography Migration Up to 2027",
+          "source": "BigGo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10WU10bzh1MjZRUFktOEdmT0ZHWnNTbHRrSzFvUEhKQzQwS054eU5zVVRuOC1HLXpPNTZ0ZENDUXJiYkllYUNnekVMcUtSV0lyc09CMUMwcnBwbkFFM2dpbDg1Y1YwLTROdUpST3FpY2YwQmV4WkE?oc=5",
+          "date": "2026-12-21T03:39:58+00:00",
+          "resume": "",
+          "titre_fr": "La demande de sécurité IA alimente les A‑Shares chinois : plusieurs actions de cybersécurité atteignent le plafond ; Microsoft décale la migration vers la cryptographie post‑quantique à 2027"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Why Cybersecurity’s Biggest Bottleneck Isn’t Compute, It’s Refusals",
+      "source": "Cybersecurity Insiders",
+      "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUhtajh6SGEyaTZUYW40Tkk5M3RuMkdaV2UtZ21OYlprYWhNNkJtY3c3cy0tQzg0TVdUTmExTzVIRE9YYWpndllvZGZmZmZfYjZCcHN4SXM2SGRTYTg0UGJsVmxNNmZCcTZOLS1YeGtpdW1Zd0s4U3FvT3d1RWFVcGNvazVBN2xlbFl1RFFRU25GdzlDUGFiZUdxaFBGZnBMU0FZRHVR?oc=5",
+      "date": "2026-12-20T18:27:42+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch",
+      "source": "Crypto News",
+      "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEMlplN2wwbmsxbEh3UkpIMDRhOFJEaDNXRXRmWnZwQXlULVpFTjBZRjc4NEtTOF9yRHdtNjRna3k2aDVMU2g1eHhVUk5BbWlWTjlwekdnS3BVdGp5NFUwaWE0d1F4NjJrRlc5c01MeTNaNFl5ODJJX090RUg?oc=5",
+      "date": "2026-12-20T11:03:42+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Free AI Security Courses 2027: AI Security University Offers Online Training, Live Webinars and Professional Certificates",
+      "source": "Global South Opportunities",
+      "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nUWZhcF9YYWFMbWVXOXJ5VW1mNVY5Vjl6QmN0aUp1clJHbXJ6aEVzUjRObFhLN0dCcU5aVVpWcy1SbDd5Sm94OUxSSFdQV3FGOEZyM3pvM09QaV80Ukg4OWxybnFMcDJBRjhsZ1JVb3pzMDFV?oc=5",
+      "date": "2026-12-20T04:33:37+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "date": "2026-12-19T12:27:04+05:30",
+      "resume": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads an",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Outil de sécurité détourné pour attaques globales, menace majeure",
+      "couverture": 1,
+      "titre": "​AI security tool ARTEX repurposed by cybercriminals for global attacks",
+      "source": "The 420.in",
+      "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYklhQ2FwWGNOaVBRV0RQbWxLOGRsUTZQNHlWa0ZyTzNneVNxN01KTl9fTXZxT1RwVWVxbFZCWU9veVVEVEEzYThPMjNNZWlBaXJPaGlLLTR1b3ItVEQxN2FoUE1QWjV5WXpLNUZLZVNvSTJSbkdiRGVBdmFSNk1nLTFkdGRiRkNzSjg4UEhEb3BpOTA?oc=5",
+      "date": "2026-12-21T02:45:35+00:00",
+      "resume": "",
+      "titre_fr": "L’outil de sécurité IA ARTEX détourné par des cybercriminels pour des attaques mondiales"
+    },
+    {
+      "note": 8,
+      "motif": "Demande de sécurité IA booste actions boursières, impact marché majeur",
+      "couverture": 1,
+      "titre": "AI Security Demand Ignites China A-Shares: Multiple Cybersecurity Stocks Hit Limit-Up; Microsoft Moves Post-Quantum Cryptography Migration Up to 2027",
+      "source": "BigGo Finance",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10WU10bzh1MjZRUFktOEdmT0ZHWnNTbHRrSzFvUEhKQzQwS054eU5zVVRuOC1HLXpPNTZ0ZENDUXJiYkllYUNnekVMcUtSV0lyc09CMUMwcnBwbkFFM2dpbDg1Y1YwLTROdUpST3FpY2YwQmV4WkE?oc=5",
+      "date": "2026-12-21T03:39:58+00:00",
+      "resume": "",
+      "titre_fr": "La demande de sécurité IA alimente les A‑Shares chinois : plusieurs actions de cybersécurité atteignent le plafond ; Microsoft décale la migration vers la cryptographie post‑quantique à 2027"
+    },
+    {
+      "note": 8,
+      "motif": "Artex open‑source utilisé massivement dans cyberattaques, risque réel",
+      "couverture": 1,
+      "titre": "Open-source AI security tool Artex fuels global cyberattacks",
+      "source": "Chosunbiz",
+      "lien": "https://biz.chosun.com/en/en-it/2026/12/21/M4ZGDRWGNZD3RNFEO6KA6DXQ2M/",
+      "date": "2026-12-21T00:23:00+00:00",
+      "resume": "According to global cybersecurity firm CrowdStrike, the number of AI-powered cyberattacks it responded to rose more than 90-fold, from 5 in July, when Artex was released, to 457 in November. That ...",
+      "titre_fr": "L’outil open‑source de sécurité IA Artex alimente les cyberattaques mondiales"
+    },
+    {
+      "note": 7,
+      "motif": "GitHub AI Scan ajoute détection cryptographie faible, correctif notable",
+      "couverture": 1,
+      "titre": "GitHub AI Scan now flags weak cryptography by default",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+      "date": "2026-12-21T03:34:26+00:00",
+      "resume": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm n",
+      "titre_fr": "GitHub AI Scan signale désormais par défaut les faiblesses de cryptographie"
+    },
+    {
+      "note": 7,
+      "motif": "Guide contre injection de prompts, pratique utile pour sécuriser IA",
+      "couverture": 1,
+      "titre": "Prompt injection in customer-facing AI: limit what it can do, not only what it can say",
+      "source": "Cybersecurity Insiders",
+      "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUtPT0p5U3ZzSVplRHNaNzYwRHJUUDFVUXFjMG4yS2RvWW5qclNxd0xQYjdLajJRX1hVdVA2YnVKN2I1aW1wSEIxbENiSTc3RXd2YmkwOFJ1RzZPY3MyM09NZmFWcFB2d2QwbkMxd3RCTlUycDJVRGZxZ25WNllKYTNkallBakRkN05Xam1oOGpqbmRHTUY5R09HZXBMbzF1NnJfU3YxY0NiLVJnenluaC03TEVsT0hEZVBkVlFZYWRhUQ?oc=5",
+      "date": "2026-12-20T17:28:42+00:00",
+      "resume": "",
+      "titre_fr": "Injection de prompts dans les IA destinées aux clients : limiter leurs actions, pas seulement leurs réponses"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 4,
+  "videos": null,
+  "podcasts": null
+}

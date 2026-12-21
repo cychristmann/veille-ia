@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Veille France 2026-11-25 : Santé, médecine et recherche"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Veille_France_2026-11-25__Santé_médecine_et_recherche
 ---
 
 # Sber
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GigaChat]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Santé_médecine_et_recherche

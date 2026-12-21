@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "document"
-community: "Feuilleton : DeepMind présente Gemini Robotics 2.5"
+community: "Veille États-Unis 2026-11-30 : Applications industrielles et santé"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__DeepMind_présente_Gemini_Robotics_25
+  - community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé
 ---
 
 # Feuilleton : DeepMind présente Gemini Robotics 2.5
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__DeepMind_présente_Gemini_Robotics_25
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Applications_industrielles_et_santé

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-13-t1.md"
+source_file: "veilles/veille-ia-fr-2026-11-13-t3.md"
 type: "document"
-community: "Jensen Huang"
+community: "Veille Chine 2026-12-07 : Éducation et formation IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
 ---
 
 # Veille France 2026-11-13
@@ -23,4 +23,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[xFusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Crunchbase]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Veille France 2026-12-14  Investissements, marchés et compétitivité]] - document - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Black Falcon]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Wan 4.0]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 

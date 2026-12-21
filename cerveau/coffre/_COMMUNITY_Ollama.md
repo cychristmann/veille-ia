@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Ollama
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
 - [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
@@ -15,6 +15,7 @@ members: 12
 - [[LLM]] - code - veilles/veille-ia-dev-2026-12-11-t7.md
 - [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
 - [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
 - [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
 - [[Veille France 2026-12-11  Agents IA et applications grand public]] - document - veilles/veille-ia-fr-2026-12-11-t3.md
 - [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
@@ -29,15 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
 - 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 
 ## Top bridge nodes
 - [[Claude Duet]] - degree 4, connects to 2 communities
 - [[Inkling 2 Mini]] - degree 3, connects to 2 communities
-- [[Ollama]] - degree 5, connects to 1 community
 - [[LLM]] - degree 3, connects to 1 community
+- [[Nimble]] - degree 2, connects to 1 community

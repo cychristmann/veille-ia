@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Zendesk"
+community: "Bifrost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zendesk
+  - community/Bifrost
 ---
 
 # Bifrost
 
-#graphify/concept #graphify/EXTRACTED #community/Zendesk
+#graphify/concept #graphify/EXTRACTED #community/Bifrost

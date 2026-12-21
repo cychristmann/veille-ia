@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t1.md"
 type: "document"
-community: "NSA"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Veille_France_2026-12-21
 ---
 
 # Veille États-Unis 2026-11-16 (Gouvernance)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trump Administration]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21

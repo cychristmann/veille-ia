@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SpaceXSI]] - concept - veilles/veille-ia-us-2026-12-09-t6.md
+- [[Stop Dirty Data Centers]] - concept - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 

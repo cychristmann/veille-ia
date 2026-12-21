@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-18-t1.md"
-type: "concept"
-community: "Model Context Protocol"
+source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
+type: "code"
+community: "Copilot"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Copilot
 ---
 
 # Model Context Protocol
@@ -38,6 +38,7 @@ tags:
 - [[Veille Outils & code 2026-12-12]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/code #graphify/EXTRACTED #community/Copilot

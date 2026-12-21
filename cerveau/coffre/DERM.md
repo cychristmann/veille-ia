@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t4.md"
 type: "code"
-community: "Wuhan University of Science and Technology"
+community: "Verda"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Verda
 ---
 
 # DERM
 
-#graphify/code #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/code #graphify/EXTRACTED #community/Verda

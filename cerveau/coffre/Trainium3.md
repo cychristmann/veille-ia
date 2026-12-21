@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-3.md"
 type: "concept"
-community: "Marvell"
+community: "Tencent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Marvell
+  - community/Tencent
 ---
 
 # Trainium3
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Decart]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Marvell
+#graphify/concept #graphify/EXTRACTED #community/Tencent

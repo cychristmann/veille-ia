@@ -1,0 +1,879 @@
+{
+  "region": "sujet",
+  "genere_a": "2026-12-21T06:31:33.468939+01:00",
+  "heures": 48,
+  "nombre_demande": 25,
+  "nombre_articles": 9,
+  "synthese": "La veille du jour montre que Perplexity est très actif : il enrichit son offre de codage en intégrant des projets Codex et Claude Code, propose des fonctionnalités multimodèles sur Mac et développe une API capable de créer du contenu visuel. Une équipe de douze ingénieurs est mobilisée pour couvrir tout le cycle de développement logiciel. Enfin, un comparatif avec Gemini tente de positionner Perplexité face à la concurrence, tandis que plusieurs annonces soulignent le lancement de la suite Perplexity for Engineering.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "La veille du jour montre que Perplexity est très actif : il enrichit son offre de codage en intégrant des projets Codex et Claude Code, propose des fonctionnalités multimodèles sur Mac et développe une API capable de créer du contenu visuel. Une équipe de douze ingénieurs est mobilisée pour couvrir tout le cycle de développement logiciel. Enfin, un comparatif avec Gemini tente de positionner Perplexité face à la concurrence, tandis que plusieurs annonces soulignent le lancement de la suite Perplexity for Engineering."
+  },
+  "sources_en_echec": [
+    "SC Media",
+    "TOKENPOST"
+  ],
+  "flux_lus": {
+    "ActuIA": [
+      15,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Le Big Data": [
+      10,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Blog du Modérateur": [
+      30,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Siècle Digital": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Numerama": [
+      15,
+      0,
+      15,
+      "2026-12-20"
+    ],
+    "Frandroid": [
+      15,
+      0,
+      15,
+      "2026-12-20"
+    ],
+    "Journal du Geek": [
+      30,
+      0,
+      30,
+      "2026-12-20"
+    ],
+    "01net": [
+      30,
+      0,
+      3,
+      "2026-12-21"
+    ],
+    "Les Numériques": [
+      40,
+      0,
+      40,
+      "2026-12-21"
+    ],
+    "ZDNet": [
+      50,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "Clubic": [
+      50,
+      0,
+      45,
+      "2026-12-20"
+    ],
+    "Presse-citron": [
+      30,
+      0,
+      23,
+      "2026-12-20"
+    ],
+    "Next": [
+      50,
+      0,
+      2,
+      "2026-12-19"
+    ],
+    "Korben": [
+      62,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "Maddyness": [
+      10,
+      0,
+      1,
+      "2026-12-20"
+    ],
+    "FrenchWeb": [
+      30,
+      0,
+      1,
+      "2026-12-19"
+    ],
+    "JDN": [
+      60,
+      0,
+      4,
+      "2026-12-20"
+    ],
+    "Le Monde Pixels": [
+      20,
+      0,
+      7,
+      "2026-12-21"
+    ],
+    "Brief IA": [
+      50,
+      2,
+      50,
+      "2026-12-21"
+    ],
+    "La Crème Du Gaming": [
+      50,
+      0,
+      40,
+      "2026-12-21"
+    ],
+    "Martin Cid Magazine": [
+      10,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "Foro3D": [
+      200,
+      0,
+      200,
+      "2026-12-21"
+    ],
+    "Servicesmobiles.fr": [
+      20,
+      0,
+      11,
+      "2026-12-20"
+    ],
+    "Le Monde Informatique": [
+      50,
+      0,
+      1,
+      "2026-12-20"
+    ],
+    "Le Figaro (High-Tech)": [
+      20,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "BlogNT": [
+      10,
+      1,
+      10,
+      "2026-12-20"
+    ],
+    "Business AM": [
+      100,
+      0,
+      50,
+      "2026-12-21"
+    ],
+    "Quartz en Français": [
+      50,
+      0,
+      50,
+      "2026-12-21"
+    ],
+    "NeoTeo": [
+      50,
+      0,
+      50,
+      "2026-12-21"
+    ],
+    "lefilia.fr": [
+      50,
+      0,
+      50,
+      "2026-12-21"
+    ],
+    "TechCrunch": [
+      20,
+      0,
+      7,
+      "2026-12-21"
+    ],
+    "The Verge": [
+      10,
+      0,
+      5,
+      "2026-12-20"
+    ],
+    "Wired": [
+      10,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      0,
+      "2026-12-17"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      1,
+      "2026-12-20"
+    ],
+    "Engadget": [
+      20,
+      0,
+      20,
+      "2026-12-21"
+    ],
+    "CNBC": [
+      30,
+      0,
+      8,
+      "2026-12-21"
+    ],
+    "The New York Times": [
+      35,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "The Information": [
+      20,
+      0,
+      4,
+      "2026-12-21"
+    ],
+    "Cisco Blogs": [
+      9,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "SiliconANGLE": [
+      30,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "The Decoder": [
+      10,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "MarkTechPost": [
+      10,
+      0,
+      6,
+      "2026-12-21"
+    ],
+    "Bloomberg Technology": [
+      11,
+      0,
+      11,
+      "2026-12-21"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      0,
+      12,
+      "2026-12-21"
+    ],
+    "CASRAI": [
+      50,
+      0,
+      12,
+      "2026-12-21"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      0,
+      20,
+      "2026-12-21"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Mashable": [
+      100,
+      0,
+      83,
+      "2026-12-21"
+    ],
+    "Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "PYMNTS.com": [
+      10,
+      0,
+      8,
+      "2026-12-21"
+    ],
+    "Startup Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "Benzinga": [
+      25,
+      0,
+      1,
+      "2026-12-19"
+    ],
+    "GeekWire": [
+      35,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "TechTarget": [
+      10,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Crypto Briefing": [
+      0,
+      0,
+      0,
+      ""
+    ],
+    "Superpower Daily": [
+      50,
+      0,
+      50,
+      "2026-12-21"
+    ],
+    "PPC Land": [
+      100,
+      0,
+      100,
+      "2026-12-21"
+    ],
+    "量子位": [
+      10,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "IT之家": [
+      60,
+      0,
+      60,
+      "2026-12-21"
+    ],
+    "TechNode": [
+      2000,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Pandaily": [
+      20,
+      0,
+      13,
+      "2026-12-21"
+    ],
+    "SCMP Tech": [
+      50,
+      0,
+      5,
+      "2026-12-21"
+    ],
+    "InfoQ.cn": [
+      20,
+      0,
+      14,
+      "2026-12-21"
+    ],
+    "智东西": [
+      20,
+      0,
+      2,
+      "2026-12-21"
+    ],
+    "雷峰网": [
+      20,
+      0,
+      20,
+      "2026-12-21"
+    ],
+    "GitHub Changelog": [
+      10,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "GitHub Blog": [
+      10,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Simon Willison": [
+      30,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "Hugging Face": [
+      100,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Latent Space": [
+      20,
+      0,
+      1,
+      "2026-12-19"
+    ],
+    "The New Stack": [
+      26,
+      0,
+      6,
+      "2026-12-20"
+    ],
+    "InfoQ": [
+      15,
+      0,
+      2,
+      "2026-12-20"
+    ],
+    "InfoWorld": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Hacker News": [
+      20,
+      0,
+      20,
+      "2026-12-21"
+    ],
+    "dev.to": [
+      12,
+      0,
+      12,
+      "2026-12-21"
+    ],
+    "OpenAI": [
+      1481,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Product Hunt": [
+      50,
+      0,
+      1,
+      "2026-12-19"
+    ],
+    "Vercel": [
+      100,
+      0,
+      0,
+      "2026-12-19"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      0,
+      "2026-12-10"
+    ],
+    "Cursor": [
+      50,
+      0,
+      0,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Towards Data Science": [
+      20,
+      0,
+      2,
+      "2026-12-20"
+    ],
+    "HackerNoon": [
+      20,
+      0,
+      20,
+      "2026-12-20"
+    ],
+    "DevOps.com": [
+      50,
+      0,
+      1,
+      "2026-12-20"
+    ],
+    "IT Brief Australia": [
+      10,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "news.lavx.hu": [
+      50,
+      0,
+      50,
+      "2026-12-21"
+    ],
+    "KDnuggets": [
+      60,
+      0,
+      32,
+      "2026-12-21"
+    ],
+    "The Register": [
+      50,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "explainx.ai": [
+      60,
+      0,
+      36,
+      "2026-12-21"
+    ],
+    "The Hacker News": [
+      50,
+      0,
+      3,
+      "2026-12-19"
+    ],
+    "BleepingComputer": [
+      15,
+      0,
+      4,
+      "2026-12-20"
+    ],
+    "SecurityWeek": [
+      10,
+      0,
+      3,
+      "2026-12-20"
+    ],
+    "Dark Reading": [
+      50,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "The Register (sécurité)": [
+      50,
+      0,
+      1,
+      "2026-12-19"
+    ],
+    "Help Net Security": [
+      10,
+      0,
+      4,
+      "2026-12-21"
+    ],
+    "CSO Online": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "UnderNews": [
+      20,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Google Actualités": [
+      14,
+      14,
+      14,
+      "2026-12-20"
+    ]
+  },
+  "titre_section": "sujet du moment : Perplexity",
+  "themes": [
+    {
+      "nom": "Fonctionnalités de codage",
+      "resume": "Plusieurs annonces portent sur l’ajout de capacités de programmation à Perplexity, notamment l’import de projets depuis Codex et Claude Code ainsi que des outils multimodèles pour coder sur Mac.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Annonce d'import de projets Codex/Claude, nouveauté technique mais peu de portée",
+          "couverture": 1,
+          "titre": "Perplexity Adds AI Coding Project Import Features from Codex and Claude Code",
+          "source": "VOI.ID",
+          "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWXNxOHBIQjAyRlJFRlpsRWNXVjd4YWg5YlRJM3ZFY2VTQktLWWlLYTBfdW91RDJCVHhiVkxpN0dQOHE5N2JLV2JtTQ?oc=5",
+          "date": "2026-12-20T22:16:46+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity ajoute des fonctions d’importation de projets de codage IA depuis Codex et Claude Code"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse du produit Engineering, explique enjeux multimodaux et remote compute",
+          "couverture": 1,
+          "titre": "Perplexity for Engineering : un agent de code multimodèle et des machines distantes",
+          "source": "BlogNT",
+          "lien": "https://www.blog-nouvelles-technologies.fr/399582/perplexity-for-engineering-agent-code/",
+          "date": "2026-12-19T10:45:00+00:00",
+          "resume": "Perplexity s’invite dans la programmation assistée par agents. L’entreprise lance Perplexity for Engineering, un agent de code destiné aux développeurs et aux équipes d’ingénieurs, accessible depuis l’application Mac et en ligne de commande sous macOS et Linux. Son idée de départ est de ne pas dépen",
+          "titre_fr": "Perplexity for Engineering : un agent de code multimodèle et des machines distantes"
+        },
+        {
+          "note": 5,
+          "motif": "Version française du même lancement, redite sans apport supplémentaire",
+          "couverture": 1,
+          "titre": "Perplexity lance Perplexity for Engineering pour coder",
+          "source": "Brief IA",
+          "lien": "https://www.briefia.fr/article/perplexity-lance-perplexity-for-engineering-pour-coder",
+          "date": "2026-12-20T14:13:07+00:00",
+          "resume": "Perplexity a lancé Perplexity for Engineering, fondé sur Perplexity Computer. L'agent conserve le contexte lors des changements entre Claude, GPT et Gemini. Le rapport de conversion entre crédits et tokens n'est pas divulgué.",
+          "titre_fr": "Perplexity lance Perplexity for Engineering pour coder"
+        },
+        {
+          "note": 5,
+          "motif": "Version anglaise du même lancement, aucune information nouvelle",
+          "couverture": 1,
+          "titre": "Perplexity Launches Perplexity for Engineering for Coding",
+          "source": "Brief IA",
+          "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmJwYmZnbUtQSW9pTDg4Wml3QnF0R0lVYWlVQ1FjRnNYTVo0cnNXVU5nTldmUXltR084elhhQkpGTk9rVmg0YmpuTy1jOVRRT0paTzlYaEdZcVBIUzNrRTYtNjltNmZoQi1BcmZ4NHZpVl9PdGp1VmhlUFdkbC1sUHJjQW9UaDRMUHJqOXA4V25DcTRoWXc?oc=5",
+          "date": "2026-12-20T14:13:07+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity lance Perplexity for Engineering pour le codage"
+        },
+        {
+          "note": 5,
+          "motif": "Application Mac, promotion produit, peu d'innovation",
+          "couverture": 1,
+          "titre": "Perplexity Mac App Brings In Skills From Claude Code and Codex",
+          "source": "iThinkDifferent",
+          "lien": "https://www.ithinkdiff.com/perplexity-mac-app-import-claude-code-codex/",
+          "date": "2026-12-20T09:57:44+00:00",
+          "resume": "The Perplexity Mac app can now import projects, Skills and connectors from Claude Code and Codex, but chat history and secrets stay in the source app.",
+          "titre_fr": "L’application Mac de Perplexity intègre les compétences de Claude Code et Codex"
+        },
+        {
+          "note": 5,
+          "motif": "Redite française du point 1, aucune nouveauté",
+          "couverture": 1,
+          "titre": "Perplexity importe les projets Codex et Claude Code sur Mac",
+          "source": "Brief IA",
+          "lien": "https://www.briefia.fr/article/perplexity-importe-les-projets-codex-et-claude-code-sur-mac",
+          "date": "2026-12-19T18:04:59+00:00",
+          "resume": "Perplexity for Mac importe les projets, compétences et connecteurs de Codex et Claude Code. Les changements réalisés ensuite dans Codex ne sont pas synchronisés avec Perplexity. Depuis la version 26.50.0, les dossiers accessibles en écriture à Computer peuvent être restreints, mais ce réglage est dé",
+          "titre_fr": "Perplexity importe les projets Codex et Claude Code sur Mac"
+        }
+      ]
+    },
+    {
+      "nom": "API et génération multimédia",
+      "resume": "Perplexity développe des API capables de générer des images et des vidéos, et déploie une équipe d’ingénieurs visant à couvrir l’ensemble du cycle de vie du développement logiciel.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Présentation d'une équipe dédiée SDLC, impact potentiel sur le workflow dev",
+          "couverture": 1,
+          "titre": "Perplexity's 12 Engineering Teammates Target the Full SDLC",
+          "source": "futurumgroup.com",
+          "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa285VFBlUVpFYjdZZWgzY3RTc0VLSFdRUFBXQ1JRTEVVMDNHOXRXQkNjZnhpQTdieGJHVVdvNkNaZXNVZnk5U2FnSlFsQnJIRlV0cVYyODFUWXlyNmQyTmRER0NTYllFck5MWGw3WW1JX194RXREalNsNFVPa1lmc3V2SG4tdGdlOXltSEQ0TUFQSlNGV1pv?oc=5",
+          "date": "2026-12-20T12:11:23+00:00",
+          "resume": "",
+          "titre_fr": "Les 12 collègues ingénieurs de Perplexity ciblent l’ensemble du cycle de vie du développement logiciel"
+        },
+        {
+          "note": 6,
+          "motif": "Ajout d'API image/vidéo, extension intéressante mais encore limitée",
+          "couverture": 1,
+          "titre": "Perplexity Orchestrator API Adds Image and Video Generation",
+          "source": "TechnoSports Media Group",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1pGUGR5MDByM0lQbzN2d25JaXFLUkxKUFB6M2NxV1FwbmVLMDI2YVhCb01qb3hIaUNhcDhISmR0V0Q4VTY5UXpzcmpqZlJwTDhtYUpGbmFqejV3RHJJSU9oOU5uTVJTM1BaMEVDWmJwRV82UlpvbUNSZUZlZ1BsT0xzVVQ?oc=5",
+          "date": "2026-12-20T14:07:58+00:00",
+          "resume": "",
+          "titre_fr": "L’API Perplexity Orchestrator ajoute la génération d’images et de vidéos"
+        }
+      ]
+    },
+    {
+      "nom": "Comparaison avec la concurrence",
+      "resume": "Un article compare Perplexity à Gemini pour déterminer quel service mérite l’investissement de 20 $.",
+      "articles": [
+        {
+          "note": 4,
+          "motif": "Comparatif commercial, plus marketing que réel apport technologique",
+          "couverture": 1,
+          "titre": "Perplexity vs Gemini: Which One Actually Deserves Your $20?",
+          "source": "Fello AI",
+          "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kd3hZVHZKdFdNOXNCdVdFWVVyQ1BVR2lHZ2RPRlFTS3VLa3dlU1NYZ2swMUNIQ0p2dnM3Y2dDam1DSDFzQ2phRnpteUJPRU05dnFn?oc=5",
+          "date": "2026-12-20T07:56:34+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity vs Gemini : lequel mérite réellement vos 20 $ ?"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Aravind Srinivas AI brief",
+      "source": "finance.biggo.com",
+      "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
+      "date": "2026-12-20T23:48:10+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "VVV: Private AI Is Priced at 16x Sales. Too Cheap? for BINGX:VVVUSDT by IvanLabrie",
+      "source": "TradingView",
+      "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWxNXzRVakZpQzN2R2lBQmNHSEFhWlR3bDBNbzhtSnNaUFhFUmxGYzZlc2FwbmR5OGc3NzRkRUxKOHdIbXZVQTRreGRScUo4T0xpU3N5SGluVzUzYTBjTFdzWklzTnNFRTl5NFZwODRuV2ZTR2tiVk5RQzQtWG52bzAycTMtckl4LVR0X2NtVmNYWlhWSDVsTHpZdlNFNDh6?oc=5",
+      "date": "2026-12-20T20:33:28+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Arthroplasty Chatbot Answers Missed a Sixth-Grade Reading Benchmark",
+      "source": "Bioengineer.org",
+      "lien": "https://bioengineer.org/arthroplasty-chatbot-answers-missed-a-sixth-grade-reading-benchmark/",
+      "date": "2026-12-20T18:35:25+00:00",
+      "resume": "In a July 2026 comparison of four chatbots, none of 40 arthroplasty answers met the study’s sixth-grade readability benchmark, and transparency scores were limited.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Strategy's 853,500-BTC Stash: A $15,000 Bitcoin? Three AI Chatbots Weigh In",
+      "source": "BigGo Finance",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMzEzR2hwQlg5RWVQUVRVQlBtSkliZWhmaXNmVXE1V2tKUWtMSUp1bEp2dm9kMjU1anZSMkR4ajJWaTZ4YlRZOUZORDVNakJGWGRZaHFWWThjUlROSVYteEJYdkJHSm1uOC1kZzZQQnFBaF9XelE?oc=5",
+      "date": "2026-12-20T18:08:09+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "7 Best AI Search Visibility (GEO/AEO) Tracking Tools in 2027",
+      "source": "SSBCrack",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16cXdKeUR1a24wWTVxUlVBeUtoMzJJZ21OZzdjMy1TLW5ZV0EyVWE3VkIwbl9yZlF4bkhlS1lSV1VzMG9hYi1zUm8zM3R2bk5PU1Z1Z3Z4NjVHUktjdl9zLXdXMHB0NUJlZEV2VHNaYW53TmozMEE?oc=5",
+      "date": "2026-12-20T15:54:27+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Motorola Signature 27 Launched in India: 200MP Camera, Snapdragon Processor and Agentic AI Features",
+      "source": "LiveChennai",
+      "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tczNIN3Y0U2t4aVAwYUV6dHZETEFaUmZYb0VEMk54TW1raWc2dE5TVkNQMjh5WTV4UzdfR0ZTa1BNWXVBM3l0MEFDcXNLV1dTUnFsRlNpcXkxRkhGMjFTX2xkNmRzRFFLb3I5WGxQUl9TQQ?oc=5",
+      "date": "2026-12-20T12:18:26+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Google AI Mode Is Citing Small YouTubers Over Big Names",
+      "source": "TechnoSports Media Group",
+      "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkLWZZdzg3R2pSLVVaemVOMUhJdm5hNHBJYmstUUtscGxkbm9LMlhyMTB0ZDc0WnhxZ2VXUThxNW5WQ1YySmdXbkFhcHRUOHVCemJUeTNqRHdSWEJOTnBBRl9HZC1rVzBXREJF?oc=5",
+      "date": "2026-12-20T06:59:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "MBBS, BDS admission test results out today",
+      "source": "The Daily Star",
+      "lien": "https://www.thedailystar.net/news/education/exams-and-results/news/mbbs-bds-admission-test-results-out-today-4365216",
+      "date": "2026-12-20T06:55:47+00:00",
+      "resume": "The results of the MBBS and BDS admission tests for the 2026-27 academic session will be published this afternoon. Paban Chowdhury, information and public relations officer at the Ministry of Health ...",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Présentation d'une équipe dédiée SDLC, impact potentiel sur le workflow dev",
+      "couverture": 1,
+      "titre": "Perplexity's 12 Engineering Teammates Target the Full SDLC",
+      "source": "futurumgroup.com",
+      "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa285VFBlUVpFYjdZZWgzY3RTc0VLSFdRUFBXQ1JRTEVVMDNHOXRXQkNjZnhpQTdieGJHVVdvNkNaZXNVZnk5U2FnSlFsQnJIRlV0cVYyODFUWXlyNmQyTmRER0NTYllFck5MWGw3WW1JX194RXREalNsNFVPa1lmc3V2SG4tdGdlOXltSEQ0TUFQSlNGV1pv?oc=5",
+      "date": "2026-12-20T12:11:23+00:00",
+      "resume": "",
+      "titre_fr": "Les 12 collègues ingénieurs de Perplexity ciblent l’ensemble du cycle de vie du développement logiciel"
+    },
+    {
+      "note": 7,
+      "motif": "Annonce d'import de projets Codex/Claude, nouveauté technique mais peu de portée",
+      "couverture": 1,
+      "titre": "Perplexity Adds AI Coding Project Import Features from Codex and Claude Code",
+      "source": "VOI.ID",
+      "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWXNxOHBIQjAyRlJFRlpsRWNXVjd4YWg5YlRJM3ZFY2VTQktLWWlLYTBfdW91RDJCVHhiVkxpN0dQOHE5N2JLV2JtTQ?oc=5",
+      "date": "2026-12-20T22:16:46+00:00",
+      "resume": "",
+      "titre_fr": "Perplexity ajoute des fonctions d’importation de projets de codage IA depuis Codex et Claude Code"
+    },
+    {
+      "note": 7,
+      "motif": "Analyse du produit Engineering, explique enjeux multimodaux et remote compute",
+      "couverture": 1,
+      "titre": "Perplexity for Engineering : un agent de code multimodèle et des machines distantes",
+      "source": "BlogNT",
+      "lien": "https://www.blog-nouvelles-technologies.fr/399582/perplexity-for-engineering-agent-code/",
+      "date": "2026-12-19T10:45:00+00:00",
+      "resume": "Perplexity s’invite dans la programmation assistée par agents. L’entreprise lance Perplexity for Engineering, un agent de code destiné aux développeurs et aux équipes d’ingénieurs, accessible depuis l’application Mac et en ligne de commande sous macOS et Linux. Son idée de départ est de ne pas dépen",
+      "titre_fr": "Perplexity for Engineering : un agent de code multimodèle et des machines distantes"
+    }
+  ],
+  "articles_notes": 9,
+  "liens_google": 5,
+  "videos": null,
+  "podcasts": null
+}

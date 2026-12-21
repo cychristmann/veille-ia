@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Are the recent tech outages connected Ex-NSA hacker points to AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Meta's AI ambitions circle back to advertising]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Need To Improve Your AI Skillset Create An ‘AI Fingerprint.’]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Privacy And Security Considerations When Deploying Agentic AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[UW Nobel laureate apologizes after AI review flags papers]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Veille États-Unis 2026-12-19]] - document - veilles/veille-ia-us-2026-12-19-t6.md
+- [[AWS Quick and Kiro]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Akamai Inference Distribution]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Azure HorizonDB]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Copilot usage metrics API]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Google Cloud deferred Gemini tier]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[HaishanDB]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Microsoft Foundry Local]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[PostgreSQL]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - document - veilles/veille-ia-dev-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +24,16 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-26
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_2]]
+
+## Top bridge nodes
+- [[Azure HorizonDB]] - degree 4, connects to 2 communities
+- [[Copilot usage metrics API]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - degree 7, connects to 1 community
+- [[HaishanDB]] - degree 2, connects to 1 community

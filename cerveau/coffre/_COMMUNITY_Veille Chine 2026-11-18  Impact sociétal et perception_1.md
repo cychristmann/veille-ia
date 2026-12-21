@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Tim Sweeney]] - concept - veilles/veille-ia-fr-2026-12-16-t3.md
-- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
+- [[Congrès américain]] - concept - feuilletons/f-0079.md
+- [[Projet de loi KYC]] - concept - feuilletons/f-0079.md
 
 ## Live Query (requires Dataview plugin)
 

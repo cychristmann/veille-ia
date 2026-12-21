@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-1.md"
 type: "concept"
-community: "Microsoft"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft
+  - community/Google
 ---
 
 # Ministère de la Justice
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft
+#graphify/concept #graphify/EXTRACTED #community/Google

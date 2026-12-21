@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Lenovo
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-fr-2026-12-20-t4.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
-- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[IDC]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Lenovo]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[OceanBase]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[PANSTONE GPC]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Tuya Smart]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - document - veilles/veille-ia-cn-2026-11-19-t2.md
+- [[Veille Chine 2026-11-24]] - document - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - document - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Vyoma.AI]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
+- [[Xiamen University]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,19 +27,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_Claude_1]]
-- 2 edges to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]]
-- 1 edge to [[_COMMUNITY_OpenRouter]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
+- 1 edge to [[_COMMUNITY_Donald Trump_1]]
 
 ## Top bridge nodes
-- [[Riemann Hypothesis]] - degree 11, connects to 7 communities
-- [[Levent Alpöge]] - degree 12, connects to 6 communities
-- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 1 community
+- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities
+- [[Lenovo]] - degree 6, connects to 2 communities
+- [[Veille Chine 2026-11-24]] - degree 6, connects to 2 communities
+- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - degree 4, connects to 1 community
+- [[OceanBase]] - degree 2, connects to 1 community

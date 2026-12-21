@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-12-13 : Société, Éducation et Culture
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Deepfakes]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
-- [[AI in Education]] - concept - veilles/veille-ia-cn-2026-12-04-t5.md
-- [[AI-generated content]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
-- [[Veille Chine 2026-12-04  Société, éducation et talents]] - document - veilles/veille-ia-cn-2026-12-04-t5.md
-- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - document - veilles/veille-ia-us-2026-12-13-t4.md
+- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-13__Société_Éducation_et_Culture
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - degree 4, connects to 1 community

@@ -1,9 +1,9 @@
 ---
-source_file: "dossiers/2026-12-02-2.md"
-type: "code"
+source_file: "veilles/veille-ia-fr-2026-12-18-t4.md"
+type: "concept"
 community: "Elon Musk"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Elon_Musk
 ---
@@ -24,4 +24,4 @@ tags:
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

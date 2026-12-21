@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Apple"
+community: "Federal Reserve"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Federal_Reserve
 ---
 
 # SailPoint
@@ -14,4 +14,4 @@ tags:
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Apple
+#graphify/code #graphify/EXTRACTED #community/Federal_Reserve

@@ -23,6 +23,7 @@ tags:
 - [[Anthropic PBC]] - `references` [EXTRACTED]
 - [[Apple Watch]] - `references` [EXTRACTED]
 - [[ChatGPT]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Conjectures]] - `references` [EXTRACTED]
 - [[Claude Skills to Master in 2027 The 8 That Pay Off]] - `references` [EXTRACTED]
 - [[Clear Rules Curbed Claude’s Sandbox Probing in Tests]] - `references` [EXTRACTED]
@@ -86,6 +87,7 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - `references` [EXTRACTED]
 - [[Vercel]] - `references` [EXTRACTED]
 - [[Why Is Claude So Slow 6 Causes and the Settings That Fix Them]] - `references` [EXTRACTED]
 

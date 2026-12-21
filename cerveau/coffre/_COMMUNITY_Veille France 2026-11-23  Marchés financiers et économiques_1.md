@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hugging Face Transformers]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Veille États-Unis 2026-11-30  Applications industrielles et santé]] - document - veilles/veille-ia-us-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 

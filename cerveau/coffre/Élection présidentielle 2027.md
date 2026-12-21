@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t2.md"
 type: "concept"
-community: "Claude"
+community: "Régulation de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Régulation_de_lIA
 ---
 
 # Élection présidentielle 2027
@@ -14,4 +14,4 @@ tags:
 - [[Gabriel Attal]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-12-06  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Régulation_de_lIA

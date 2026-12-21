@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t5.md"
 type: "document"
-community: "Robin Li"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Sam_Altman
 ---
 
 # Veille Chine 2026-11-20 : Régulation, Sécurité & Société
@@ -18,4 +18,4 @@ tags:
 - [[Stellar Blade AI Controversy]] - `references` [EXTRACTED]
 - [[WeChat Short Drama Rules]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Robin_Li
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

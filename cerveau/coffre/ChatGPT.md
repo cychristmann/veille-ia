@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0019.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
+type: "concept"
 community: "ChatGPT"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/ChatGPT
 ---
@@ -29,6 +29,7 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Prusa MCP]] - `references` [EXTRACTED]
+- [[Rozz Games]] - `references` [EXTRACTED]
 - [[Smartsheet]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
 - [[UPLIKE]] - `references` [EXTRACTED]
@@ -50,4 +51,4 @@ tags:
 - [[Visa]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

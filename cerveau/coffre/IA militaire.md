@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0023.md"
 type: "concept"
-community: "AI in Health and Wellness"
+community: "IA militaire"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Wellness
+  - community/IA_militaire
 ---
 
 # IA militaire
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Centre international d’IA militaire français ouvert à Rennes]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Wellness
+#graphify/concept #graphify/EXTRACTED #community/IA_militaire

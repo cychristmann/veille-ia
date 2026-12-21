@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "UK Regulators"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/UK_Regulators
 ---
 
 # Veille France 2026-12-19 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/UK_Regulators

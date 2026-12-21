@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Datasette
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
 - [[Cloudflare Clef 2]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
@@ -18,6 +18,7 @@ members: 12
 - [[Veille Outils & code 2026-12-13 (T4)]] - document - veilles/veille-ia-dev-2026-12-13-t4.md
 - [[Veille Outils & code 2026-12-20 (T4)]] - document - veilles/veille-ia-dev-2026-12-20-t4.md
 - [[datasette-auth-atproto]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[datasette-graphql]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
 - [[datasette-import-from-url]] - concept - veilles/veille-ia-dev-2026-12-20-t4.md
 - [[datasette-open-data-search]] - concept - veilles/veille-ia-dev-2026-12-19-t5.md
 
@@ -29,24 +30,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Model Context Protocol]]
 - 2 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19_1]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Greenlight]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Tencent WorkBuddy]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
 - 1 edge to [[_COMMUNITY_Ollama]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Live]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
 
 ## Top bridge nodes
-- [[Datasette]] - degree 19, connects to 13 communities
+- [[Datasette]] - degree 19, connects to 12 communities
 - [[Veille Outils & code 2026-12-13 (T4)]] - degree 6, connects to 3 communities
 - [[datasette-import-from-url]] - degree 3, connects to 1 community
+- [[datasette-graphql]] - degree 2, connects to 1 community
 - [[datasette-open-data-search]] - degree 2, connects to 1 community

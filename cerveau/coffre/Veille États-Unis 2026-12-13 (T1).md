@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
+community: "Veille États-Unis 2026-12-13 (T1)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+  - community/Veille_États-Unis_2026-12-13_T1
 ---
 
 # Veille États-Unis 2026-12-13 (T1)
@@ -15,4 +15,4 @@ tags:
 - [[Lockheed Martin AI Drone Swarm]] - `references` [EXTRACTED]
 - [[Tracebit Game Decoys]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1

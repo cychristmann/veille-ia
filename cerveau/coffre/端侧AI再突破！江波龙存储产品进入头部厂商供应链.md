@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t3.md"
 type: "document"
-community: "Nscale"
+community: "Tracebit"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nscale
+  - community/Tracebit
 ---
 
 # 端侧AI再突破！江波龙存储产品进入头部厂商供应链
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nscale
+#graphify/document #graphify/EXTRACTED #community/Tracebit

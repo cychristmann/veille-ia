@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "AAAI 2027"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/AAAI_2027
 ---
 
 # Suez
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/concept #graphify/EXTRACTED #community/AAAI_2027

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
-- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
+- [[L&T Technology Services]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[SDVault.ai]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

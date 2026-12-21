@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Bitrix24]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
+- [[altspark Inc.]] - code - veilles/veille-ia-us-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

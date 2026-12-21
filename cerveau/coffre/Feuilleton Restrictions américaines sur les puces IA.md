@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "Doubao"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Doubao
 ---
 
 # Feuilleton: Restrictions américaines sur les puces IA
@@ -18,4 +18,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/Doubao

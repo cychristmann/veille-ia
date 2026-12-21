@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[La percée de 2026 les mathématiques à l’ère de l’IA]] - document - veilles/veille-ia-fr-2026-12-18-t5.md
+- [[DERM]] - code - veilles/veille-ia-us-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t6.md"
 type: "concept"
-community: "Veille France 2026-11-26"
+community: "Veille Chine 2026-12-05 : IA dans les médias"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
 ---
 
 # Meta's AI ambitions circle back to advertising
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-19]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias

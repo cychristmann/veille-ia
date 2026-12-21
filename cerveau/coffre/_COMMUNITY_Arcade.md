@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Tencent mobilise la moitié de son personnel pour une poussée IA-native]] - document - feuilletons/f-0014.md
+- [[Traficom (Finland)]] - concept - dossiers/2026-12-05-2.md
 
 ## Live Query (requires Dataview plugin)
 

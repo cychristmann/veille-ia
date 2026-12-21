@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-01"
+community: "Veille États-Unis 2026-12-19 : Financement et marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01
+  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
 ---
 
 # Veille IA Dev 2026-11-20 T3
@@ -17,4 +17,4 @@ tags:
 - [[Ploy AI Gateway]] - `references` [EXTRACTED]
 - [[Supermicro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-01
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché

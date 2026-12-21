@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-12 : Gouvernance, éthique et régulation de l’IA"
+community: "Citrini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+  - community/Citrini
 ---
 
 # Marvel
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Citrini

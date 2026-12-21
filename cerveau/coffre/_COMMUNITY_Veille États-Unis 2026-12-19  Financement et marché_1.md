@@ -1,23 +1,19 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-14-t5.md
-- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Veille Chine 2026-12-14  Financement et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-14-t5.md
+- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[华为OSTA星芒 O1 Pro]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +21,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-19__Financement_et_marché
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - degree 4, connects to 2 communities
-- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 1 community

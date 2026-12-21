@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0094.md"
 type: "document"
-community: "Veille Outils & code 2026-12-19"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/Gemini
 ---
 
 # Feuilleton: Replit acquiert Cline
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Replit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/document #graphify/EXTRACTED #community/Gemini

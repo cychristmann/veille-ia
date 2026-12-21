@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AI app builders Anything, Rocket shut down]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Florida Supreme Court seeks 24 more judges, citing added work from AI filings]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Google Analytics shows AI search clicks]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Guns, Cash and Air Filters AI Doom Prep Widens Beyond Tech Super Rich]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[OpenAI’s revenue grew 3% from October to November]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Veille États-Unis 2026-12-12  Autres articles]] - document - veilles/veille-ia-us-2026-12-12-t7.md
+- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
+- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
+- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
+- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
+- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
+- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +22,9 @@ members: 7
 TABLE source_file, type FROM #community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude]]
+
+## Top bridge nodes
+- [[Han Won-seok]] - degree 3, connects to 1 community

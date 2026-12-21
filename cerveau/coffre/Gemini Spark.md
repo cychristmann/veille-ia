@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "concept"
-community: "Claude Sheets"
+community: "大华股份"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Sheets
+  - community/大华股份
 ---
 
 # Gemini Spark
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Sheets
+#graphify/concept #graphify/EXTRACTED #community/大华股份

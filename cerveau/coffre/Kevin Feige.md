@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Xero"
+community: "Veille Chine 2026-11-30 : IA industrielle & infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Xero
+  - community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
 ---
 
 # Kevin Feige
 
-#graphify/concept #graphify/EXTRACTED #community/Xero
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure

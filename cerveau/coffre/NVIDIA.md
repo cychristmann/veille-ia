@@ -208,6 +208,7 @@ tags:
 - [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11 T6]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-21  Régulation et politique de l'IA]] - `references` [EXTRACTED]
 - [[Vera Rubin AI systems]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[lerevenu.com]] - `cites` [EXTRACTED]

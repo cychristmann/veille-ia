@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29"
+community: "Donald Trump"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/Donald_Trump
 ---
 
 # Federal Cybersecurity Review
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trump]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Donald_Trump

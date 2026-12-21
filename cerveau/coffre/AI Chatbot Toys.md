@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0045.md"
 type: "concept"
-community: "Feuilleton : Projet de loi américain KYC pour modèles IA open source"
+community: "Veille Chine 2026-12-12 : Gouvernance, éthique et régulation de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+  - community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
 ---
 
 # AI Chatbot Toys
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Projet_de_loi_américain_KYC_pour_modèles_IA_open_source
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "code"
-community: "US Congress"
+community: "Veille États-Unis 2026-11-10 : Autres articles"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Veille_États-Unis_2026-11-10__Autres_articles
 ---
 
 # US Congress
@@ -22,5 +22,6 @@ tags:
 - [[Terence Tao]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-10  Chips & Infrastructure]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-21  Régulation et politique de l'IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/US_Congress
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Autres_articles

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Hetzner"
+community: "AI Swarms"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hetzner
+  - community/AI_Swarms
 ---
 
 # Cohere Transcript 2 Nano
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Earshot]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hetzner
+#graphify/concept #graphify/EXTRACTED #community/AI_Swarms

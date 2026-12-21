@@ -1,18 +1,26 @@
 ---
 type: community
-members: 5
+members: 13
 ---
 
 # Gemini Helium
 
-**Members:** 5 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Gemini Helium]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
-- [[Gemini Hydrogen]] - concept - feuilletons/f-0097.md
-- [[Google Antigravity Robotics Plugins]] - concept - veilles/veille-ia-dev-2026-12-19-t5.md
-- [[Inde]] - concept - veilles/veille-ia-fr-2026-12-19-t4.md
-- [[Veille France 2026-12-19]] - document - veilles/veille-ia-fr-2026-12-19-t4.md
+- [[AI Gigafactory Northern]] - concept - dossiers/2026-11-19-3.md
+- [[Blade]] - concept - dossiers/2026-11-19-3.md
+- [[Chips Act européen]] - concept - dossiers/2026-12-03-3.md
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - document - dossiers/2026-12-03-3.md
+- [[EUSP]] - concept - dossiers/2026-12-03-3.md
+- [[EuroHPC JU]] - concept - dossiers/2026-11-19-3.md
+- [[Industrial Accelerator Act (IAA)]] - concept - dossiers/2026-12-03-3.md
+- [[OVHai LLM]] - concept - dossiers/2026-11-19-3.md
+- [[OVHcloud]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Qwant]] - concept - dossiers/2026-12-03-3.md
+- [[Shadow]] - concept - dossiers/2026-11-19-3.md
+- [[Staan]] - concept - dossiers/2026-11-19-3.md
+- [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,15 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 3 edges to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
+- 2 edges to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
 
 ## Top bridge nodes
-- [[Gemini Helium]] - degree 6, connects to 3 communities
-- [[Veille France 2026-12-19]] - degree 5, connects to 3 communities
-- [[Google Antigravity Robotics Plugins]] - degree 2, connects to 1 community
+- [[OVHcloud]] - degree 10, connects to 4 communities
+- [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - degree 10, connects to 2 communities
+- [[Qwant]] - degree 7, connects to 1 community

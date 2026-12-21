@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
+source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "concept"
 community: "Cursor"
 tags:
@@ -19,6 +19,7 @@ tags:
 - [[Grok]] - `references` [EXTRACTED]
 - [[Grok Build]] - `conceptually_related_to` [EXTRACTED]
 - [[Grok Build]] - `references` [EXTRACTED]
+- [[Grok Build]] - `semantically_similar_to` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
 - [[Jira]] - `references` [EXTRACTED]
 - [[Kimi]] - `references` [EXTRACTED]

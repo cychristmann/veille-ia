@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Intel
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[CIANum]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
-- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Figma]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
-- [[Gist LLM Defects]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
-- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Mistral Large 4]] - concept - dossiers/2026-12-11-3.md
-- [[OVH]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
-- [[Olala]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
-- [[SkipLabs]] - concept - dossiers/2026-12-08-1.md
-- [[Taylor Finley]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
-- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
-- [[Veille France 2026-12-07]] - document - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
+- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
+- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
+- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Intel]] - concept - dossiers/2026-12-19-2.md
+- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
+- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,27 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Infrastructure]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Dossier  Désactivation à distance des puces IA]]
 - 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
 
 ## Top bridge nodes
-- [[Mistral]] - degree 13, connects to 7 communities
-- [[Veille France 2026-12-07]] - degree 10, connects to 5 communities
-- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
-- [[Gist LLM Defects]] - degree 2, connects to 1 community
-- [[Olala]] - degree 2, connects to 1 community
+- [[Intel]] - degree 9, connects to 3 communities
+- [[Feuilleton 0038]] - degree 3, connects to 1 community

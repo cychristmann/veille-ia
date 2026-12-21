@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t6.md"
 type: "document"
-community: "Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+  - community/Alibaba
 ---
 
 # Veille États-Unis 2026-11-22 : Autres articles
@@ -21,4 +21,4 @@ tags:
 - [[Samsung and SK Hynix AI memory market performance]] - `references` [EXTRACTED]
 - [[Tom Lee AI market outlook]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+#graphify/document #graphify/EXTRACTED #community/Alibaba

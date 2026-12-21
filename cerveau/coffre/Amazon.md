@@ -11,6 +11,7 @@ tags:
 # Amazon
 
 ## Connections
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[AWS]] - `references` [EXTRACTED]
 - [[AWS Quick]] - `references` [EXTRACTED]
 - [[AgentCore Gateway]] - `references` [EXTRACTED]

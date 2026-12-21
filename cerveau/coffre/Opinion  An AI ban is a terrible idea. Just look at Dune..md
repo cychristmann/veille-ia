@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-15-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Régulation et législation"
+community: "Veille États-Unis 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+  - community/Veille_États-Unis_2026-12-15
 ---
 
 # Opinion | An AI ban is a terrible idea. Just look at Dune.
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-15]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-15

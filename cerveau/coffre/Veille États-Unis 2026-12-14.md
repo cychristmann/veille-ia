@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "document"
-community: "Veille France 2026-12-04"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Veille États-Unis 2026-12-14
@@ -22,4 +22,4 @@ tags:
 - [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - `cites` [EXTRACTED]
 - [[Victorian election AI audit finds chatbots could influence how people vote]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

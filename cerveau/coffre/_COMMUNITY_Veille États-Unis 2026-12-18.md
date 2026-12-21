@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[altspark Inc.]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[Veille Sécurité IA 2026-12-15  Autres articles]] - document - veilles/veille-ia-sec-2026-12-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 

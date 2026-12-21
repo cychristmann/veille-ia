@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-25 : Culture, Loisirs et Sport"
+community: "Veille États-Unis 2026-11-28 : Régulation et législation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
+  - community/Veille_États-Unis_2026-11-28__Régulation_et_législation
 ---
 
 # Veille Chine 2026-11-22 : Régulation, éthique et impact sociétal de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Initiatives d'éducation et de recherche en IA]] - `references` [EXTRACTED]
 - [[Risques de bulle et volatilité du marché de l'IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Régulation_et_législation

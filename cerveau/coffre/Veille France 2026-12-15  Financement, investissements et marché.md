@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t2.md"
 type: "document"
-community: "Ascend"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/NSA
 ---
 
 # Veille France 2026-12-15 : Financement, investissements et marché
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ascend
+#graphify/document #graphify/EXTRACTED #community/NSA

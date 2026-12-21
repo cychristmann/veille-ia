@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t4.md"
 type: "concept"
-community: "DeepMind"
+community: "Veille Chine 2026-11-11 : Marchés et investissements"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/DeepMind
+  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
 ---
 
 # AI Security and Ethics Concerns
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-06  Autres articles]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/DeepMind
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-11__Marchés_et_investissements

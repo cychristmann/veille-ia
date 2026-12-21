@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "Tuhao Yingyuan"
+community: "Department of Energy (DOE)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tuhao_Yingyuan
+  - community/Department_of_Energy_DOE
 ---
 
 # I-TRACING
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic VOC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan
+#graphify/concept #graphify/EXTRACTED #community/Department_of_Energy_DOE

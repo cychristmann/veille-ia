@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # SAP
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
-- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
-- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
-- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
-- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
-- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
+- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[AI Transformation]] - concept - feuilletons/f-0050.md
+- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
+- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[SAP]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
+- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Skydive]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes
-- [[Commission européenne]] - degree 8, connects to 5 communities
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - degree 6, connects to 1 community
+- [[SAP]] - degree 11, connects to 5 communities

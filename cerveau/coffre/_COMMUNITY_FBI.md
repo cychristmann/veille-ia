@@ -19,7 +19,7 @@ members: 20
 - [[Cryptographic Vulnerabilities]] - concept - veilles/veille-ia-us-2026-12-06-t1.md
 - [[Cyberattaque assistée par IA]] - concept - feuilletons/f-0030.md
 - [[Dossier Intensification des cyberattaques assistées par IA]] - document - dossiers/2026-12-05-2.md
-- [[FBI]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
+- [[FBI]] - concept - dossiers/2026-12-05-2.md
 - [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - document - feuilletons/f-0030.md
 - [[Hôpital Brockton]] - concept - dossiers/2026-12-16-3.md
 - [[In AI-powered cyberattacks, it’s all about speed]] - document - dossiers/2026-12-16-3.md
@@ -37,17 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ICAID]]
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 3 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_Mistral AI]]
+- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 4 edges to [[_COMMUNITY_ARTEX]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Google_1]]
+- 2 edges to [[_COMMUNITY_IBM]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_YouTube]]
-- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_Chine]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
 
 ## Top bridge nodes
 - [[FBI]] - degree 13, connects to 6 communities

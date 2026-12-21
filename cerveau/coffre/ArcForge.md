@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Anglo-Eastern"
+community: "Propriété intellectuelle et IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Anglo-Eastern
+  - community/Propriété_intellectuelle_et_IA
 ---
 
 # ArcForge
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARC Mesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Anglo-Eastern
+#graphify/code #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t1.md"
 type: "concept"
-community: "Technical Marking"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_France_2026-12-10
 ---
 
 # AI-assisted Cybersecurity Threats
@@ -15,4 +15,4 @@ tags:
 - [[US Unemployment Systems]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-10]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10

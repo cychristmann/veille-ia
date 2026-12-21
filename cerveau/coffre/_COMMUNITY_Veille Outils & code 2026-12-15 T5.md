@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Veille Outils & code 2026-12-15 T5
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
+- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
+- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
+- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
+- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Copilot Fusion]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 5 communities
-- [[Amazon SageMaker HyperPod]] - degree 4, connects to 1 community
-- [[Emergent]] - degree 2, connects to 1 community
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community
