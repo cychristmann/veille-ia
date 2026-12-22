@@ -30,10 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17  Industrie et financement]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities

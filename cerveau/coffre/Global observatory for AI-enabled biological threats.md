@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t3.md"
 type: "concept"
-community: "Global observatory for AI-enabled biological threats"
+community: "MoE Lightup"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Global_observatory_for_AI-enabled_biological_threats
+  - community/MoE_Lightup
 ---
 
 # Global observatory for AI-enabled biological threats
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-14  Régulation, éthique et société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Global_observatory_for_AI-enabled_biological_threats
+#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-2.md"
 type: "document"
-community: "Skydive"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skydive
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # Dossier: Google TV 100% IA
@@ -15,4 +15,4 @@ tags:
 - [[Proposition de loi Darcos]] - `references` [EXTRACTED]
 - [[Wavestone]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skydive
+#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

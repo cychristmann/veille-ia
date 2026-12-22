@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-14 : Bibliothèques, outils et releases open‑source"
+community: "Dossier: Poursuites des États américains contre les géants de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource
+  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
 ---
 
 # agent-desktop
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-14  Bibliothèques, outils et releases open‑source]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-28 : Infrastructure et calcul"
+community: "Veille Chine 2026-11-25 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+  - community/Veille_Chine_2026-11-25__Autres_articles
 ---
 
 # Kalray
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles

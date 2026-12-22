@@ -4,18 +4,17 @@ type: "concept"
 community: "FBI"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
+  - graphify/AMBIGUOUS
   - community/FBI
 ---
 
 # CIA
 
 ## Connections
+- [[ARTEX]] - `conceptually_related_to` [INFERRED]
 - [[ARTEX]] - `references` [AMBIGUOUS]
 - [[Artex (IA Tool)]] - `conceptually_related_to` [EXTRACTED]
 - [[Artex (outil de piratage)]] - `conceptually_related_to` [AMBIGUOUS]
-- [[Cyberattaque assistée par IA]] - `conceptually_related_to` [INFERRED]
-- [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/AMBIGUOUS #community/FBI

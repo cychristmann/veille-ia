@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Chine"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Chine
+  - community/Veille_Chine_2026-12-01
 ---
 
 # Gemini Robotics 2.5
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Chine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

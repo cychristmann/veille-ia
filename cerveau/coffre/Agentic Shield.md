@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-18-t1.md"
 type: "code"
-community: "Veille États-Unis 2026-12-04"
+community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-04
+  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
 ---
 
 # Agentic Shield
@@ -15,4 +15,4 @@ tags:
 - [[Ironscales]] - `references` [EXTRACTED]
 - [[Microsoft 365 Copilot]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale

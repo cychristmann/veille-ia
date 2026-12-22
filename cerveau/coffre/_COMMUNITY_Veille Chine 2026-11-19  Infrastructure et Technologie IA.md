@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Chine 2026-11-19 : Infrastructure et Technologie IA
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[DeepSeek API]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
-- [[Moomoo AI]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
-- [[SenseTime Raccoon (商汤小浣熊)]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
-- [[Tencent Hy4 Flash Model]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
-- [[Veille Chine 2026-11-14  Outils, plateformes et applications IA]] - document - veilles/veille-ia-cn-2026-11-14-t6.md
-- [[Veille Chine 2026-11-19  Infrastructure et Technologie IA]] - document - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Jen Easterly]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
 
 ## Top bridge nodes
-- [[Tencent Hy4 Flash Model]] - degree 2, connects to 1 community
+- [[Jen Easterly]] - degree 3, connects to 1 community

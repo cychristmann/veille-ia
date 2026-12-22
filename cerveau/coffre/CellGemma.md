@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t5.md"
 type: "code"
-community: "Veille Chine 2026-11-11 : Marchés et investissements"
+community: "DeepMind"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
+  - community/DeepMind
 ---
 
 # CellGemma
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepMind]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements
+#graphify/code #graphify/EXTRACTED #community/DeepMind

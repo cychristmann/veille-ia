@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-07 : Applications industrielles & sectorielles"
+community: "Veille États-Unis 2026-11-19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles
+  - community/Veille_États-Unis_2026-11-19
 ---
 
 # Veille États-Unis 2026-11-19
@@ -22,4 +22,4 @@ tags:
 - [[markets.businessinsider.com]] - `cites` [EXTRACTED]
 - [[vatcalc.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19

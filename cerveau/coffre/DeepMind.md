@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille Chine 2026-11-11 : Marchés et investissements"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
+  - community/DeepMind
 ---
 
 # DeepMind
@@ -14,6 +14,7 @@ tags:
 - [[CellGemma]] - `references` [EXTRACTED]
 - [[Dossier L'auto-amélioration chez DeepMind]] - `references` [EXTRACTED]
 - [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - `references` [EXTRACTED]
+- [[Frontier Safety Framework]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Argon]] - `references` [EXTRACTED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
@@ -35,4 +36,4 @@ tags:
 - [[Veille États-Unis 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

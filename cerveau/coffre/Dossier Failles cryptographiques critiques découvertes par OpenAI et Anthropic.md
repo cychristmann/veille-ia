@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-19-3.md"
 type: "document"
-community: "CoreWeave"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/NSA
 ---
 
 # Dossier: Failles cryptographiques critiques découvertes par OpenAI et Anthropic
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ANSSI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CoreWeave
+#graphify/document #graphify/EXTRACTED #community/NSA

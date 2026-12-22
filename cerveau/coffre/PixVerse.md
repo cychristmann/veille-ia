@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-20-t1.md"
 type: "code"
-community: "AI Bill of Rights"
+community: "Verda"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Bill_of_Rights
+  - community/Verda
 ---
 
 # PixVerse
 
-#graphify/code #graphify/EXTRACTED #community/AI_Bill_of_Rights
+#graphify/code #graphify/EXTRACTED #community/Verda

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Alliance européenne de l'IA industrielle"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alliance_européenne_de_lIA_industrielle
+  - community/Veille_France_2026-12-04
 ---
 
 # Alliance européenne de l'IA industrielle
@@ -25,4 +25,4 @@ tags:
 - [[Siemens]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-02  Initiatives industrielles et européennes autour de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04

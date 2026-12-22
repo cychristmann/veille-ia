@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Vector 35]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
-- [[Xusheng Li]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
+- [[Odystoria]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[William Mocaër]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t2.md"
 type: "concept"
-community: "Tencent"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Alibaba
 ---
 
 # Yuanbao AI App
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

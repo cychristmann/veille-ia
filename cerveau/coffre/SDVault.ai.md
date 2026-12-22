@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "ISO/IEC 42001:2026"
+community: "L&T Technology Services"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ISO/IEC_420012026
+  - community/LT_Technology_Services
 ---
 
 # SDVault.ai
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[L&T Technology Services]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026
+#graphify/concept #graphify/EXTRACTED #community/LT_Technology_Services

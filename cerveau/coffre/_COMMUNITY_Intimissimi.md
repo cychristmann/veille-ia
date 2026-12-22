@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Intimissimi]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Lectra]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
+- [[US Legislators]] - concept - feuilletons/f-0064.md
 
 ## Live Query (requires Dataview plugin)
 

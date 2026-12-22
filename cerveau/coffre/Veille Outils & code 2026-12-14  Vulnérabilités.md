@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
+community: "DERM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
+  - community/DERM
 ---
 
 # Veille Outils & code 2026-12-14 : Vulnérabilités
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités
+#graphify/document #graphify/EXTRACTED #community/DERM

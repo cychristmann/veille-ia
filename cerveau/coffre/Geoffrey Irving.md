@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-29-1.md"
 type: "concept"
-community: "Lumbra"
+community: "village-justice.com"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lumbra
+  - community/village-justicecom
 ---
 
 # Geoffrey Irving
 
-#graphify/concept #graphify/EXTRACTED #community/Lumbra
+#graphify/concept #graphify/EXTRACTED #community/village-justicecom

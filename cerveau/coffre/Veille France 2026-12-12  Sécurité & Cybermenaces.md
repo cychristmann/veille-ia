@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t2.md"
 type: "document"
-community: "CoreWeave"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/NSA
 ---
 
 # Veille France 2026-12-12 : Sécurité & Cybermenaces
@@ -16,4 +16,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CoreWeave
+#graphify/document #graphify/EXTRACTED #community/NSA

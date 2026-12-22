@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Caixin
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Caixin]] - concept - feuilletons/f-0021.md
+- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
 
 ## Live Query (requires Dataview plugin)
 

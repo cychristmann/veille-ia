@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
-- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Enterprise RAG Systems]] - concept - veilles/veille-ia-dev-2026-11-16-t5.md
+- [[Veille Outils & code 2026-11-16  Recherche, méthodologies et analyses d’agents IA]] - document - veilles/veille-ia-dev-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 

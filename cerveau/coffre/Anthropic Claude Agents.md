@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "code"
-community: "Veille IA US 2026-12-03 T1"
+community: "Anthropic Claude Agents"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T1
+  - community/Anthropic_Claude_Agents
 ---
 
 # Anthropic Claude Agents
 
-#graphify/code #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1
+#graphify/code #graphify/EXTRACTED #community/Anthropic_Claude_Agents

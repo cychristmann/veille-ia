@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
+- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
+- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
+- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,10 @@ members: 5
 TABLE source_file, type FROM #community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities

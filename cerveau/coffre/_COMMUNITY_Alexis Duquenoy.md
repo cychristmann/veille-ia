@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Alexis Duquenoy
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Alexis Duquenoy]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Odile AI]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Alilo Smart AI Bunny]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Contixo Pixie Paw Plush Cat]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Macy's]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

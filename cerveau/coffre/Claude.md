@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-19-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-22-t2.md"
 type: "concept"
 community: "Claude"
 tags:
@@ -25,10 +25,12 @@ tags:
 - [[ChatGPT]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Conjectures]] - `references` [EXTRACTED]
+- [[Claude Constitution]] - `references` [EXTRACTED]
 - [[Claude Skills to Master in 2027 The 8 That Pay Off]] - `references` [EXTRACTED]
 - [[Clear Rules Curbed Claude’s Sandbox Probing in Tests]] - `references` [EXTRACTED]
 - [[Cognizant]] - `references` [EXTRACTED]
 - [[Coinbase]] - `shares_data_with` [INFERRED]
+- [[Copilot]] - `references` [EXTRACTED]
 - [[Danfoss]] - `references` [EXTRACTED]
 - [[Derik Kauffman]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
@@ -61,6 +63,7 @@ tags:
 - [[SkatterBencher]] - `references` [EXTRACTED]
 - [[T-Mobile US]] - `references` [EXTRACTED]
 - [[Technical Marking]] - `conceptually_related_to` [INFERRED]
+- [[Tenable]] - `references` [EXTRACTED]
 - [[Tracebit]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
@@ -86,6 +89,7 @@ tags:
 - [[Veille Outils & code 2026-12-18 (t6)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - `references` [EXTRACTED]
 - [[Vercel]] - `references` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t2.md"
 type: "document"
-community: "Claude Code"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/GPT-63_Astra
 ---
 
 # Veille IA Dev 2026-12-21 T2
 
 ## Connections
 - [[Claude Code]] - `references` [EXTRACTED]
-- [[Codex]] - `references` [EXTRACTED]
+- [[GitHub]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Code
+#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra

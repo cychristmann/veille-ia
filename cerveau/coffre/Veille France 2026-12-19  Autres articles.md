@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "document"
-community: "UK Regulators"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/UK_Regulators
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Veille France 2026-12-19 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/UK_Regulators
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

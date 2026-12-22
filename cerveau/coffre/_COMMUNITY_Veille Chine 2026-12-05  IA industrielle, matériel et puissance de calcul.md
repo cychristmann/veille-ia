@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Muru]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Veille Chine 2026-11-28  Infrastructure et calcul]] - document - veilles/veille-ia-cn-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Modèles d'IA et Benchmarks]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
-- [[Veille Chine 2026-12-09  Modèles et performances]] - document - veilles/veille-ia-cn-2026-12-09-t2.md
+- [[Canadian Medical Association]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Women’s College Hospital]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
+community: "Philippe Bihouix"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+  - community/Philippe_Bihouix
 ---
 
 # Techno-prophètes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Philippe Bihouix]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
+#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix

@@ -1,16 +1,18 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Feuilleton : Turbulences financières d'OpenAI"
+community: "IBM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Turbulences_financières_dOpenAI
+  - community/IBM
 ---
 
 # Le Monde Informatique
 
 ## Connections
+- [[ARTEX]] - `cites` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
+- [[IBM]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI
+#graphify/concept #graphify/EXTRACTED #community/IBM

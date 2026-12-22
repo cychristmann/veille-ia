@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "concept"
-community: "Intel"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/AMD
 ---
 
 # AI Photonic Chips
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton 0038]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/AMD

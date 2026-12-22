@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Parallel AI
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-11-11 Régulation et gouvernance]] - document - veilles/veille-ia-cn-2026-11-11-t4.md
-- [[文投控股 (Wentou Holdings)]] - concept - veilles/veille-ia-cn-2026-11-11-t4.md
-- [[清华大学人工智能国际治理研究院 (Tsinghua IAGI)]] - concept - veilles/veille-ia-cn-2026-11-11-t4.md
+- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0084.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-16"
+community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-16
+  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 ---
 
 # DeepSeek V4.1-Flash-1214
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA

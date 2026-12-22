@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-10 : Autres articles"
+community: "SCMP Tech"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Autres_articles
+  - community/SCMP_Tech
 ---
 
 # Veille Chine 2026-12-10 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[Lixiang Auto]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/SCMP_Tech

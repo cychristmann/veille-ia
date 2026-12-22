@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Nature NeurIPS AI Research Analysis]] - concept - veilles/veille-ia-cn-2026-12-19-t4.md
-- [[Veille Chine 2026-12-19  IA et société  culture]] - document - veilles/veille-ia-cn-2026-12-19-t4.md
+- [[LLM 0.37.3]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[SQLite]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

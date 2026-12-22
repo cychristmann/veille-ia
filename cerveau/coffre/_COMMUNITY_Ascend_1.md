@@ -1,18 +1,28 @@
 ---
 type: community
-members: 5
+members: 15
 ---
 
 # Ascend
 
-**Members:** 5 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Ericsson]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Infrastructure et Technique IA]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - document - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +30,3 @@ members: 5
 TABLE source_file, type FROM #community/Ascend
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - degree 4, connects to 2 communities

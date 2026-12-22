@@ -31,13 +31,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-20]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-09  Régulation et politiques publiques]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17  Sécurité et cybersécurité]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 - 1 edge to [[_COMMUNITY_Régulation de l'IA]]
 
 ## Top bridge nodes

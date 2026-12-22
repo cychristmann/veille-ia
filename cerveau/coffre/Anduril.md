@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t3.md"
 type: "code"
-community: "Veille États-Unis 2026-12-06"
+community: "Veille États-Unis 2026-11-08"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/Veille_États-Unis_2026-11-08
 ---
 
 # Anduril
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shield AI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08

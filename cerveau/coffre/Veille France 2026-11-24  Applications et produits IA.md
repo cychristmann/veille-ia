@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-17 : Modèles et plateformes IA"
+community: "Robin Li"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17__Modèles_et_plateformes_IA
+  - community/Robin_Li
 ---
 
 # Veille France 2026-11-24 : Applications et produits IA
@@ -23,4 +23,4 @@ tags:
 - [[PulseLife assistant IA urgences Lyon]] - `references` [EXTRACTED]
 - [[Snowflake agents IA autonomes]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-17__Modèles_et_plateformes_IA
+#graphify/document #graphify/EXTRACTED #community/Robin_Li

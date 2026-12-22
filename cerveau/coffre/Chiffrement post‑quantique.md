@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-2.md"
 type: "concept"
-community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+  - community/Intel
 ---
 
 # Chiffrement post‑quantique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cyber‑attaques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+#graphify/concept #graphify/EXTRACTED #community/Intel

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t2.md"
 type: "document"
-community: "Nscale"
+community: "Elon Musk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nscale
+  - community/Elon_Musk
 ---
 
 # Veille États-Unis 2026-12-11 : Marchés, financement et enjeux économiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nscale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nscale
+#graphify/document #graphify/EXTRACTED #community/Elon_Musk

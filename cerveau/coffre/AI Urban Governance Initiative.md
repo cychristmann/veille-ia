@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T5"
+community: "Veille Chine 2026-11-13 : Applications et services IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T5
+  - community/Veille_Chine_2026-11-13__Applications_et_services_IA
 ---
 
 # AI Urban Governance Initiative
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-03  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T5
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Applications_et_services_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t1.md"
 type: "concept"
-community: "Dossier: Google TV 100% IA"
+community: "Apple AI Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Apple_AI_Agent
 ---
 
 # SenseNova 6.9 Flash
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/concept #graphify/EXTRACTED #community/Apple_AI_Agent

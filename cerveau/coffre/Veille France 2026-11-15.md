@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
 type: "document"
-community: "YouTube"
+community: "AI Agents"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/AI_Agents
 ---
 
 # Veille France 2026-11-15
@@ -30,4 +30,4 @@ tags:
 - [[This Is Unreal (Spectacle)]] - `references` [EXTRACTED]
 - [[Universités britanniques]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/YouTube
+#graphify/document #graphify/EXTRACTED #community/AI_Agents

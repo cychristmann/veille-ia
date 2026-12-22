@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-1.md"
 type: "concept"
-community: "Google"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/SAP
 ---
 
 # Copilot Code
@@ -14,4 +14,4 @@ tags:
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/SAP

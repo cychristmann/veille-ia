@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SageMaker AI Optimizer]] - concept - veilles/veille-ia-dev-2026-12-16-t2.md
+- [[Mon assistant numérique]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 

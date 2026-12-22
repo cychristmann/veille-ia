@@ -1,25 +1,37 @@
 ---
 type: community
-members: 12
+members: 24
 ---
 
 # DeepMind
 
-**Members:** 12 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
-- [[Digital Wellness Lab]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Feuilleton Mistral AI dévoile deux nouveaux modèles IA]] - document - feuilletons/f-0089.md
-- [[Gallup]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Mistral AI]] - concept - dossiers/2026-11-25-2.md
-- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
-- [[Rejouis]] - concept - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
-- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
-- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
-- [[Veille France 2026-11-18 (T4)]] - document - veilles/veille-ia-fr-2026-11-18-t4.md
-- [[Veille France 2026-12-18  Industrie & Applications Business]] - document - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,23 +39,3 @@ members: 12
 TABLE source_file, type FROM #community/DeepMind
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
-- 2 edges to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Skydive]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-
-## Top bridge nodes
-- [[Mistral AI]] - degree 22, connects to 11 communities
-- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-11  Autres articles]] - degree 2, connects to 1 community

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Festival IA Pau]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Pangram]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
-- [[Veille France 2026-12-01  Impact sociétal et culturel]] - document - veilles/veille-ia-fr-2026-12-01-t4.md
+- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 

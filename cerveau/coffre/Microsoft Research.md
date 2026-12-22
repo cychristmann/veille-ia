@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "concept"
-community: "Veille France 2026-11-25"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Federal_Reserve
 ---
 
 # Microsoft Research
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # 何小鹏
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AEX360]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Physical AI]] - concept - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[Veille Chine 2026-11-27  IA industrielle et automobile]] - document - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[何小鹏]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[泽景股份]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[移远通信 (Quectel)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
-- [[腾讯云 (Tencent Cloud)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
+- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
 
 ## Top bridge nodes
-- [[何小鹏]] - degree 4, connects to 1 community
-- [[AEX360]] - degree 2, connects to 1 community
+- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
+- [[Legora]] - degree 2, connects to 1 community
+- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - degree 2, connects to 1 community

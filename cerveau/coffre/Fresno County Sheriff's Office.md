@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t2.md"
 type: "concept"
-community: "Feuilleton: Amazon lève 13 milliards de dollars"
+community: "Citizen Lab"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+  - community/Citizen_Lab
 ---
 
 # Fresno County Sheriff's Office
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-19  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+#graphify/concept #graphify/EXTRACTED #community/Citizen_Lab

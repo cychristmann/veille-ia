@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "concept"
-community: "Wuhan University of Science and Technology"
+community: "User Access Reviews"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/User_Access_Reviews
 ---
 
 # User Access Reviews
 
-#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/concept #graphify/EXTRACTED #community/User_Access_Reviews

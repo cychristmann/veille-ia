@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Microduck Obstacle Avoidance"
+community: "People's Bank of China (PBOC)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Peoples_Bank_of_China_PBOC
 ---
 
 # Newton
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microduck Obstacle Avoidance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/concept #graphify/EXTRACTED #community/Peoples_Bank_of_China_PBOC

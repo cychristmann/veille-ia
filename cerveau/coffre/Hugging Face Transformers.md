@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Veille Outils & code 2026-12-17 : Intégration d'IA"
+community: "Verda"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Intégration_dIA
+  - community/Verda
 ---
 
 # Hugging Face Transformers
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Intégration_dIA
+#graphify/code #graphify/EXTRACTED #community/Verda

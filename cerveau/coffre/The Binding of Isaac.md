@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t4.md"
 type: "concept"
-community: "Technical Marking"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_France_2026-11-26
 ---
 
 # The Binding of Isaac
@@ -14,4 +14,4 @@ tags:
 - [[Nicalis]] - `references` [EXTRACTED]
 - [[Suno]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Technical_Marking
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26

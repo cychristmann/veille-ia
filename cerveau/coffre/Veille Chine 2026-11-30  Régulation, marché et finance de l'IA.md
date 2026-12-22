@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
+community: "Veille États-Unis 2026-12-19 : Financement et marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
 ---
 
 # Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[虎嗅]] - `cites` [EXTRACTED]
 - [[财联社]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché

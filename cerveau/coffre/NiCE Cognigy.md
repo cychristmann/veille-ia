@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "日经指数收跌0.83% AI投资警惕情绪引发卖盘"
+community: "Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/日经指数收跌083_AI投资警惕情绪引发卖盘
+  - community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine
 ---
 
 # NiCE Cognigy
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EnBW Energie Baden-Württemberg AG]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/日经指数收跌083_AI投资警惕情绪引发卖盘
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine

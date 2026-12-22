@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[Adyen]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[Bitdefender]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[Dragos]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[Klarna]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[NordLayer]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[RunPod]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[Together AI]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
+- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - document - veilles/veille-ia-dev-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - degree 9, connects to 2 communities

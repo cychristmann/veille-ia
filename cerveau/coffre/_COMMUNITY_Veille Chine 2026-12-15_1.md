@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
-- [[Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
-- [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Directive UE sur les images d'abus sexuels générées par IA]] - concept - dossiers/2026-12-15-2.md
+- [[Dossier  Criminalisation par l'UE des images d'abus sexuels générées par IA]] - document - dossiers/2026-12-15-2.md
+- [[Interdiction des deepfakes intimes non consentis]] - concept - dossiers/2026-12-15-2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t3.md"
 type: "document"
-community: "AI Gateway"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Gateway
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # Veille Outils & code 2026-11-28 : Plateformes et services IA
@@ -15,4 +15,4 @@ tags:
 - [[Agent 365]] - `references` [EXTRACTED]
 - [[nexos.ai AI Adoption Platform]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Gateway
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

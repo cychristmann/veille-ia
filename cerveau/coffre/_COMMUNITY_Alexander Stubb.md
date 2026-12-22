@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Alexander Stubb]] - concept - dossiers/2026-12-16-1.md
+- [[servicesmobiles.fr]] - document - dossiers/2026-11-30-2.md
 
 ## Live Query (requires Dataview plugin)
 

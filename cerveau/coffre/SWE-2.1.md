@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-28-t1.md"
-type: "concept"
-community: "Veille Outils & code 2026-11-21"
+source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
+type: "code"
+community: "Devin"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-21
+  - community/Devin
 ---
 
 # SWE-2.1
@@ -14,4 +14,4 @@ tags:
 - [[Cognition]] - `references` [EXTRACTED]
 - [[Show HN Interactive model benchmarks from routing real development work]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21
+#graphify/code #graphify/EXTRACTED #community/Devin

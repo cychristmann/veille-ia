@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t6.md"
 type: "concept"
-community: "Gouvernement chinois"
+community: "Canadian Medical Association"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gouvernement_chinois
+  - community/Canadian_Medical_Association
 ---
 
 # AWS credsd daemon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois
+#graphify/concept #graphify/EXTRACTED #community/Canadian_Medical_Association

@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Federal Reserve
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI can help moms. It can’t replace the village]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Asia’s stock markets dive as doubts swirl over AI boom]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Bond investors see junk-grade risk in Anthropic]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Crypto talent will return ‘when AI implodes,’ Arthur Hayes says]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[How Will AI Shake Up Your Growth Strategy]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Is an ‘A.I. Agent’ Coming for Our Sourdough Starter]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Opinion  America Hits the Brakes on AI]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Rural Nebraska’s AI boom comes with side of skepticism]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Students Say They Don’t Use AI in ‘Harmful’ Ways]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[The Morning Risk Report China’s AI Firms Are Hooked on Nvidia Chips]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[The downside of AI for investment analysis]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Veille États-Unis 2026-11-25  Autres articles]] - document - veilles/veille-ia-us-2026-11-25-t6.md
-- [[Will We Learn to Trust AI Agents]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +22,13 @@ members: 13
 TABLE source_file, type FROM #community/Federal_Reserve
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+
+## Top bridge nodes
+- [[GPT-4.1]] - degree 2, connects to 1 community
+- [[KAIST]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

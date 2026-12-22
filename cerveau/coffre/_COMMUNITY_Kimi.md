@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Kimi
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[2026昇腾开源软件大会]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
-- [[Kimi]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
-- [[Kimi Flash]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Kimi for Science Research Program]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Meta FAIR]] - concept - veilles/veille-ia-dev-2026-11-20-t4.md
-- [[Moonshot AI]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Veille Chine 2026-11-27  Culture, médias et divertissement]] - document - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Veille IA Dev 2026-11-20 T4]] - document - veilles/veille-ia-dev-2026-11-20-t4.md
-- [[昇腾异构计算架构 CANN]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Cyberattaques dopées à l’IA]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA au Stade Brestois]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA autonome et cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA dans les élections espagnoles]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA et travail]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA norvégienne]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[International Energy Agency]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[ShellBench]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Tidal IA ban]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Veille France 2026-11-25]] - document - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 2 edges to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_Ascend]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Salesforce]]
 
 ## Top bridge nodes
-- [[Kimi]] - degree 9, connects to 5 communities
-- [[昇腾异构计算架构 CANN]] - degree 4, connects to 2 communities
-- [[Moonshot AI]] - degree 5, connects to 1 community
-- [[2026昇腾开源软件大会]] - degree 2, connects to 1 community
-- [[Veille IA Dev 2026-11-20 T4]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-25]] - degree 14, connects to 5 communities

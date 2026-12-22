@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Agence du médicament"
+community: "Bay Security"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Bay_Security
 ---
 
 # Tessl
 
-#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/concept #graphify/EXTRACTED #community/Bay_Security

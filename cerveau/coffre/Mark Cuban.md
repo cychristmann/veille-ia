@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-26"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Google
 ---
 
 # Mark Cuban
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Google

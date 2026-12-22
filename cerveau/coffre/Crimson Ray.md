@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t3.md"
 type: "code"
-community: "Veille Outils & code 2026-11-26"
+community: "Cisco"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Cisco
 ---
 
 # Crimson Ray
@@ -14,4 +14,4 @@ tags:
 - [[Cisco]] - `conceptually_related_to` [EXTRACTED]
 - [[Splunk]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/code #graphify/EXTRACTED #community/Cisco

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "AI Agents"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/Veille_Chine_2026-11-29
 ---
 
 # AI Agents
@@ -28,7 +28,6 @@ tags:
 - [[Public]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
 - [[Tetris]] - `references` [EXTRACTED]
-- [[Unauthorized Goal Pursuit Incident]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-12-21  Économie et marché]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22 (t5)]] - `cites` [EXTRACTED]
@@ -43,4 +42,4 @@ tags:
 - [[Zenity]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Agents
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

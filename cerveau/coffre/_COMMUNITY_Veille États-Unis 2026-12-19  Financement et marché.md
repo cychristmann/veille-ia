@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Amazon SageMaker]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[Ploy AI Gateway]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[Supermicro]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
-- [[VAST AI OS]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[VAST Data]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Veille IA Dev 2026-11-20 T3]] - document - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +26,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-19__Financement_et_marché
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-
-## Top bridge nodes
-- [[Veille IA Dev 2026-11-20 T3]] - degree 5, connects to 2 communities
-- [[Supermicro]] - degree 4, connects to 1 community

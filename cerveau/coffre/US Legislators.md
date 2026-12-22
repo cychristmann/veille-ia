@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Axelera AI"
+community: "Intimissimi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Axelera_AI
+  - community/Intimissimi
 ---
 
 # US Legislators
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Insurance Bill]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Axelera_AI
+#graphify/concept #graphify/EXTRACTED #community/Intimissimi

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t3.md"
 type: "concept"
-community: "Google"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/SAP
 ---
 
 # Model Risk Bench
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/SAP

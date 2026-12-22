@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-19-t5.md"
+source_file: "veilles/veille-ia-cn-2026-12-17-t2.md"
 type: "concept"
-community: "Cursor"
+community: "Codex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Codex
 ---
 
 # Cline
@@ -15,4 +15,4 @@ tags:
 - [[Replit]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Codex

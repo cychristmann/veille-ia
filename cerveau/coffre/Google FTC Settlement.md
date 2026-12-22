@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
+community: "Google FTC Settlement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+  - community/Google_FTC_Settlement
 ---
 
 # Google FTC Settlement
@@ -14,4 +14,4 @@ tags:
 - [[Springfield AI Moratorium]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-18 (Régulation)]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
+#graphify/concept #graphify/EXTRACTED #community/Google_FTC_Settlement

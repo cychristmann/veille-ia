@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille États-Unis 2026-12-11 T5
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Urban Governance Initiative]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[NSA Warning on AI and Encryption]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Netskope Skylight AI]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[PBOC AI Policy Evaluation]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Project Solas]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Stripe AI Acquisition]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
-- [[Veille Chine 2026-12-03  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +21,9 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-11_T5
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community

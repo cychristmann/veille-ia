@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/DeepSeek
 ---
 
 # Feuilleton: Compromission du Microsoft Agent Framework
@@ -19,4 +19,4 @@ tags:
 - [[The New Stack]] - `cites` [EXTRACTED]
 - [[wiz.io]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

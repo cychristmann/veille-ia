@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Geoffrey Irving"
+community: "Ripik.ai"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geoffrey_Irving
+  - community/Ripikai
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/Geoffrey_Irving
+#graphify/concept #graphify/EXTRACTED #community/Ripikai

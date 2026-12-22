@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[PRISM Benchmark]] - concept - veilles/veille-ia-dev-2026-12-04-t5.md
-- [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - document - veilles/veille-ia-dev-2026-12-04-t5.md
+- [[Intimissimi]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Lectra]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

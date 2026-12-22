@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Veille Outils & code 2026-12-12
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[FreeDroid]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Gemini 4 Argon]] - concept - feuilletons/f-0010.md
-- [[HKUDSGame-Anything]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
-- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Qwen-SVG]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Veille Outils & code 2026-12-12]] - document - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[aiXcoder Open-Sources aiXdecision-4B]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
+- [[AI Hallucination Challenges]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Baidu AI Models]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Cisco AI Revenue Performance]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[DAI 2026“物理世界AI前沿安全”研讨会]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[Veille Chine 2026-11-13  Régulation, compétition et marché]] - document - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[Veille Chine 2026-11-14  Stratégie, gouvernance et recherche IA]] - document - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[上海市科学数据管理办法]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[吴清：深化人工智能与资本市场双向赋能研究]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[李彦宏：人工智能的下一幕是智能组织]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[第七届中国人工智能大赛]] - concept - veilles/veille-ia-cn-2026-11-13-t4.md
+- [[腾讯闭门会比喻被误读为裁员50%]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
+- [[让人工智能技术潜力更好转化为生产率增长]] - concept - veilles/veille-ia-cn-2026-11-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +27,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-12
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-12]] - degree 7, connects to 2 communities
-- [[Gemini 4 Argon]] - degree 4, connects to 2 communities
-- [[Molmo 3]] - degree 4, connects to 2 communities
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community

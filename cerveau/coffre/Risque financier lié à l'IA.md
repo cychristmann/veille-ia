@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-17 : Applications sectorielles de l'IA"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Applications_sectorielles_de_lIA
+  - community/Federal_Reserve
 ---
 
 # Risque financier lié à l'IA
@@ -17,4 +17,4 @@ tags:
 - [[Fonds Monétaire International (FMI)]] - `conceptually_related_to` [EXTRACTED]
 - [[National Financial Regulatory Administration (China)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Applications_sectorielles_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

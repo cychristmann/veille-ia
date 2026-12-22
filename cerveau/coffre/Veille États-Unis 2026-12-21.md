@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t6.md"
 type: "document"
-community: "Apple Watch"
+community: "Coinbase"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_Watch
+  - community/Coinbase
 ---
 
 # Veille États-Unis 2026-12-21
@@ -23,4 +23,4 @@ tags:
 - [[YouTube AI Shorts Effects]] - `references` [EXTRACTED]
 - [[iOS 27.3 Siri AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_Watch
+#graphify/document #graphify/EXTRACTED #community/Coinbase

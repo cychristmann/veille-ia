@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-16-3.md"
 type: "concept"
-community: "UK ICO"
+community: "Kairos Materials"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/Kairos_Materials
 ---
 
 # AI-powered cyberattacks
 
-#graphify/concept #graphify/EXTRACTED #community/UK_ICO
+#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials

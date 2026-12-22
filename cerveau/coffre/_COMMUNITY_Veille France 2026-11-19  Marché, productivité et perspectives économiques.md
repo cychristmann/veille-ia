@@ -1,16 +1,25 @@
 ---
 type: community
-members: 3
+members: 12
 ---
 
 # Veille France 2026-11-19 : Marché, productivité et perspectives économiques
 
-**Members:** 3 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - document - dossiers/2026-11-16-2.md
-- [[Les résultats de Nvidia pèsent sur la tech  réaction d'une stratège]] - document - dossiers/2026-11-16-2.md
-- [[Nvidia en pleine épreuve  la concurrence de DeepSeek menace sa domination dans l'IA]] - document - dossiers/2026-11-16-2.md
+- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[DeepSeek AI Risk Management Policy]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[MedGemma 2]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Veille Chine 2026-12-04  Recherche, modèles et technologies avancées]] - document - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[openJiuwen]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
 
 ## Top bridge nodes
-- [[Dossier  Nvidia désigné champion national de l’IA aux États‑Unis]] - degree 3, connects to 1 community
+- [[MedGemma 2]] - degree 5, connects to 3 communities

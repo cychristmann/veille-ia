@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t5.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-12 T3"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-12_T3
+  - community/Alibaba
 ---
 
 # Veille Chine 2026-12-04 : Société, éducation et talents
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI in Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12_T3
+#graphify/document #graphify/EXTRACTED #community/Alibaba

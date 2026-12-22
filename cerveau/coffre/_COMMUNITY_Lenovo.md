@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Lenovo
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[IDC]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Lenovo]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[OceanBase]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[PANSTONE GPC]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Tuya Smart]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - document - veilles/veille-ia-cn-2026-11-19-t2.md
-- [[Veille Chine 2026-11-24]] - document - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - document - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Vyoma.AI]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Xiamen University]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,20 +24,3 @@ members: 10
 TABLE source_file, type FROM #community/Lenovo
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Donald Trump_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities
-- [[Lenovo]] - degree 6, connects to 2 communities
-- [[Veille Chine 2026-11-24]] - degree 6, connects to 2 communities
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - degree 4, connects to 1 community
-- [[OceanBase]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Claude"
+community: "Veille États-Unis 2026-11-17 : Applications sectorielles de l'IA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Claude
+  - community/Veille_États-Unis_2026-11-17__Applications_sectorielles_de_lIA
 ---
 
 # Prusa Research
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Prusa MCP]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Claude
+#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-11-17__Applications_sectorielles_de_lIA

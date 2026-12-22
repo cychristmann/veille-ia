@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "document"
-community: "Intel"
+community: "AMD"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Intel
+  - community/AMD
 ---
 
 # Feuilleton 0038
@@ -15,4 +15,4 @@ tags:
 - [[AMD]] - `references` [EXTRACTED]
 - [[Intel]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Intel
+#graphify/document #graphify/EXTRACTED #community/AMD

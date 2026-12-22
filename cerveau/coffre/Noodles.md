@@ -12,6 +12,5 @@ tags:
 
 ## Connections
 - [[Copilot]] - `references` [EXTRACTED]
-- [[Veille Outils & code 2026-12-15]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Copilot

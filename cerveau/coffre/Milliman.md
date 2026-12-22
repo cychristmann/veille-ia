@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Applications industrielles & sectorielles"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles
+  - community/Veille_Chine_2026-11-29
 ---
 
 # Milliman
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

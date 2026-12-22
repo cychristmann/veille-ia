@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # IA dans l'enseignement supérieur
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Deploying AI into Workplaces What Leaders Need to Know]] - document - veilles/veille-ia-us-2026-11-16-t3.md
-- [[Veille États-Unis 2026-11-16  Éducation, formation et environnement professionnel]] - document - veilles/veille-ia-us-2026-11-16-t3.md
+- [[Bank of America]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Brian Moynihan]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - document - veilles/veille-ia-us-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

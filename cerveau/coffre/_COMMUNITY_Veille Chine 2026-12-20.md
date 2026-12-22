@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Andreessen Horowitz (a16z)]] - concept - veilles/veille-ia-cn-2026-12-20-t6.md
-- [[Charts of the Break Fresh Data On Paid Consumer AI]] - document - veilles/veille-ia-cn-2026-12-20-t6.md
-- [[Shangguan News]] - concept - veilles/veille-ia-cn-2026-12-20-t1.md
-- [[Sina News]] - concept - veilles/veille-ia-cn-2026-12-20-t1.md
-- [[Veille Chine 2026-12-20]] - document - veilles/veille-ia-cn-2026-12-20-t6.md
-- [[Wang Yi]] - concept - veilles/veille-ia-cn-2026-12-20-t1.md
+- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +21,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-20
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-20]] - degree 7, connects to 3 communities
-- [[Charts of the Break Fresh Data On Paid Consumer AI]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t2.md"
 type: "document"
-community: "Sécurité et risques de l'IA"
+community: "Propriété intellectuelle et IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/Propriété_intellectuelle_et_IA
 ---
 
 # Veille États-Unis 2026-12-20 : Sécurité et risques
@@ -14,4 +14,4 @@ tags:
 - [[AI-powered Hacking]] - `references` [EXTRACTED]
 - [[Rogue AI Agents]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA

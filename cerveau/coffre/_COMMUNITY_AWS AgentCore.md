@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Brezhoweb]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Marie Demers]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

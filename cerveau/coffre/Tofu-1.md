@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "Miss France 2027"
+community: "Propriété intellectuelle et IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Miss_France_2027
+  - community/Propriété_intellectuelle_et_IA
 ---
 
 # Tofu-1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bland]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Miss_France_2027
+#graphify/concept #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA

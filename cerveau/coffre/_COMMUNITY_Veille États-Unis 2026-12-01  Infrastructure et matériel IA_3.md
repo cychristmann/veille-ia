@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-19  Politiques, régulation et standards IA]] - document - veilles/veille-ia-cn-2026-12-19-t3.md
+- [[QuiverAI Arrow 2.5]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

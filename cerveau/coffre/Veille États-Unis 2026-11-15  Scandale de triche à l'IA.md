@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t1.md"
 type: "document"
-community: "Veille France 2026-11-26 : Recherche, innovation et futur de l’IA"
+community: "Signal"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
+  - community/Signal
 ---
 
 # Veille États-Unis 2026-11-15 : Scandale de triche à l'IA
@@ -14,4 +14,4 @@ tags:
 - [[AI Ethics in Education]] - `conceptually_related_to` [EXTRACTED]
 - [[Han Won-seok]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Recherche_innovation_et_futur_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Signal

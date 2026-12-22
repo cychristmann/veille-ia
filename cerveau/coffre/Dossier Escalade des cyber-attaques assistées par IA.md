@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "document"
-community: "Veille Chine 2026-12-11 : Accélération et productivité IA"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Dossier: Escalade des cyber-attaques assistées par IA
@@ -18,4 +18,4 @@ tags:
 - [[Portail canadien des licences d'exportation militaire]] - `references` [EXTRACTED]
 - [[Unité cyber iranienne]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

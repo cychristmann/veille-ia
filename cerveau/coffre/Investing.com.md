@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Code-driven AI illustrations are more useful than images from dedicated image models"
+community: "Veille Chine 2026-11-22 : Normes et architectures IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+  - community/Veille_Chine_2026-11-22__Normes_et_architectures_IA
 ---
 
 # Investing.com
 
-#graphify/concept #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Normes_et_architectures_IA

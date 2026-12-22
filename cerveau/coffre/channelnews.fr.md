@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "concept"
-community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # channelnews.fr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

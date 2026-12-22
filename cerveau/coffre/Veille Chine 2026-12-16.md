@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
+source_file: "veilles/veille-ia-cn-2026-12-16-t6.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Veille Chine 2026-12-16
@@ -16,4 +16,4 @@ tags:
 - [[Kaiyuan Instruments]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[OpenAI DNS Sandbox Escape]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
-- [[Veille Outils & code 2026-12-11  Sécurité et vulnérabilités des IA]] - document - veilles/veille-ia-dev-2026-12-11-t4.md
-- [[orjson Vulnerabilities]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[HPE AI Governance Tools]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[ScyllaDB]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - document - veilles/veille-ia-dev-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 

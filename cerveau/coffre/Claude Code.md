@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
+source_file: "feuilletons/f-0076.md"
 type: "code"
 community: "Claude Code"
 tags:
@@ -21,6 +21,7 @@ tags:
 - [[Anthropic]] - `references` [INFERRED]
 - [[Apiiro]] - `references` [EXTRACTED]
 - [[Astrolabe Studio]] - `references` [EXTRACTED]
+- [[Boris Cherny]] - `references` [EXTRACTED]
 - [[Bun 1.5]] - `conceptually_related_to` [INFERRED]
 - [[Bun 1.5]] - `references` [EXTRACTED]
 - [[CAM Software]] - `references` [EXTRACTED]
@@ -32,6 +33,7 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[Claude Enterprise]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Ship]] - `conceptually_related_to` [INFERRED]
+- [[Claude Sonnet]] - `references` [INFERRED]
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
 - [[Copilot Fusion]] - `conceptually_related_to` [INFERRED]
 - [[De faux skills Claude Code installent sous Windows un malware]] - `references` [EXTRACTED]
@@ -68,6 +70,7 @@ tags:
 - [[TestSprite 4.0]] - `conceptually_related_to` [EXTRACTED]
 - [[Tokendoctor]] - `references` [EXTRACTED]
 - [[Twelve Weeks]] - `references` [EXTRACTED]
+- [[Unrefuse Plugin]] - `references` [EXTRACTED]
 - [[Varlock]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
@@ -121,6 +124,7 @@ tags:
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
+- [[Veille Outils & code 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]

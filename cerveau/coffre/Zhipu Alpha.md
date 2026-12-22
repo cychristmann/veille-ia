@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
 type: "concept"
-community: "ANSSI"
+community: "USA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ANSSI
+  - community/USA
 ---
 
 # Zhipu Alpha
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ANSSI
+#graphify/concept #graphify/EXTRACTED #community/USA

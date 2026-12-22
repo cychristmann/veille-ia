@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Bifrost"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bifrost
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Bifrost
 
-#graphify/concept #graphify/EXTRACTED #community/Bifrost
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

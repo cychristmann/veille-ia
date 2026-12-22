@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
 type: "concept"
-community: "Claude Code"
+community: "Codex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Codex
 ---
 
 # Codex
@@ -32,7 +32,6 @@ tags:
 - [[TaroBird]] - `references` [EXTRACTED]
 - [[TestSprite 4.0]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-19  Agents IA et intégration]] - `references` [EXTRACTED]
-- [[Veille IA Dev 2026-12-21 T2]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-18  Analyse de performance, coûts et gouvernance]] - `references` [EXTRACTED]
@@ -49,4 +48,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Codex

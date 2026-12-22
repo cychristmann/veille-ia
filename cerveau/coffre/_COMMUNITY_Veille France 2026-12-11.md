@@ -33,13 +33,13 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 - 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-11  Accélération et productivité IA]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-11]] - degree 17, connects to 9 communities

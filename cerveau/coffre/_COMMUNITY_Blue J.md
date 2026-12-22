@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Blue J
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[GitHub AI Scan]] - code - veilles/veille-ia-sec-2026-12-21-t1.md
-- [[Veille Sécurité IA 2026-12-21]] - document - veilles/veille-ia-sec-2026-12-21-t1.md
+- [[Blue J]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 

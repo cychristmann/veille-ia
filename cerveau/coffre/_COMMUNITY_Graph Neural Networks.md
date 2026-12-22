@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Gusto]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Graph Neural Networks]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 

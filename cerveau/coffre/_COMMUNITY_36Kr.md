@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Nemotron 3.5 Super VL]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
-- [[NextLM]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[Alpamayo 2 Edge]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[DRIVE Thor]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 

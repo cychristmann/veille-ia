@@ -1,23 +1,18 @@
 ---
 type: community
-members: 10
+members: 5
 ---
 
 # Veille Outils & code 2026-12-04
 
-**Members:** 10 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[CVE-2026-154269]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
+- [[Drupal]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
+- [[LiteLLM]] - concept - veilles/veille-ia-sec-2026-12-19-t1.md
+- [[Veille Sécurité IA 2026-12-19 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-19-t1.md
+- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - document - veilles/veille-ia-sec-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +20,12 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-04
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+
+## Top bridge nodes
+- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - degree 4, connects to 2 communities
+- [[LiteLLM]] - degree 3, connects to 1 community

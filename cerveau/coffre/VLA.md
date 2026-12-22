@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Apple"
+community: "Ollama"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Ollama
 ---
 
 # VLA
@@ -18,4 +18,4 @@ tags:
 - [[Xpeng]] - `references` [EXTRACTED]
 - [[何小鹏]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Ollama

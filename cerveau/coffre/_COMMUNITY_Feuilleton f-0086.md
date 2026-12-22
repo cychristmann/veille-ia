@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier  Normes IA mondiales]] - document - dossiers/2026-11-25-3.md
+- [[Feuilleton f-0086]] - document - feuilletons/f-0086.md
 
 ## Live Query (requires Dataview plugin)
 

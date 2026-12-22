@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0045.md"
 type: "concept"
-community: "Veille Chine 2026-12-12 : Gouvernance, éthique et régulation de l’IA"
+community: "AI Chatbot Toys"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+  - community/AI_Chatbot_Toys
 ---
 
 # AI Chatbot Toys
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/AI_Chatbot_Toys

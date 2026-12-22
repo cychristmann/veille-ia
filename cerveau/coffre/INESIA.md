@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "concept"
-community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+  - community/GPT-63_Astra
 ---
 
 # INESIA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GPT-6.3 Astra]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+#graphify/concept #graphify/INFERRED #community/GPT-63_Astra

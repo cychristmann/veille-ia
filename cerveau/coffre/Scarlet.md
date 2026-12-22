@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Scarlet"
+community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Scarlet
+  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
 ---
 
 # Scarlet
 
-#graphify/concept #graphify/EXTRACTED #community/Scarlet
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA

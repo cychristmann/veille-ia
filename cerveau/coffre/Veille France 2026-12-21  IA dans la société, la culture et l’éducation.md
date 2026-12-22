@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t4.md"
 type: "document"
-community: "Anglo-Eastern"
+community: "AWS AgentCore"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Anglo-Eastern
+  - community/AWS_AgentCore
 ---
 
 # Veille France 2026-12-21 : IA dans la société, la culture et l’éducation
@@ -14,4 +14,4 @@ tags:
 - [[Brezhoweb]] - `references` [EXTRACTED]
 - [[Marie Demers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Anglo-Eastern
+#graphify/document #graphify/EXTRACTED #community/AWS_AgentCore

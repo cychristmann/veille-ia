@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-26"
+community: "Feuilleton : Turbulences financières d'OpenAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Feuilleton__Turbulences_financières_dOpenAI
 ---
 
 # Clubic
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `cites` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI

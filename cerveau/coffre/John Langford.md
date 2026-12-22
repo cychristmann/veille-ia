@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t5.md"
 type: "concept"
-community: "Dossier: Poursuites des États américains contre les géants de l'IA"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+  - community/SAP
 ---
 
 # John Langford
@@ -14,4 +14,4 @@ tags:
 - [[AI Impact on Finance and Markets]] - `conceptually_related_to` [INFERRED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/SAP

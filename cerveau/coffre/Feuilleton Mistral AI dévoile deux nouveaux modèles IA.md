@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0089.md"
 type: "document"
-community: "DeepMind"
+community: "Mistral AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Mistral_AI
 ---
 
 # Feuilleton: Mistral AI dévoile deux nouveaux modèles IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/Mistral_AI

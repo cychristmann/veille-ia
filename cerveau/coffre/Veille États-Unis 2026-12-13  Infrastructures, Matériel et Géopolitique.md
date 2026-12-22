@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique"
+community: "Orange"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+  - community/Orange
 ---
 
 # Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique
@@ -23,4 +23,4 @@ tags:
 - [[SoundHound AI]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Infrastructures_Matériel_et_Géopolitique
+#graphify/document #graphify/EXTRACTED #community/Orange

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Régulation et législation"
+community: "Veille Chine 2026-11-29 : IA industrielle et robotique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+  - community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
 ---
 
 # 银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-29  IA industrielle et robotique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Régulation_et_législation
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17 (T3)"
+community: "ChatGPT Wallet"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/ChatGPT_Wallet
 ---
 
 # Agent Arena
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-17 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet

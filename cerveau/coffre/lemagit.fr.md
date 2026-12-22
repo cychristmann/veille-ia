@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "CoreWeave"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/NSA
 ---
 
 # lemagit.fr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ANSSI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/NSA

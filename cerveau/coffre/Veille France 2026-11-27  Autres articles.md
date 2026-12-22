@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Marché et performance des actions IA"
+community: "Veille France 2026-11-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
+  - community/Veille_France_2026-11-26__Autres_articles
 ---
 
 # Veille France 2026-11-27 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Collège de France]] - `references` [EXTRACTED]
 - [[Philippe Aghion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-19-t3.md"
 type: "document"
-community: "Gemma 4"
+community: "AI Gateway"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/AI_Gateway
 ---
 
 # Veille Outils & code 2026-12-19 T3
@@ -15,4 +15,4 @@ tags:
 - [[Gemma 4]] - `references` [EXTRACTED]
 - [[GitLab Duo Agent Platform]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemma_4
+#graphify/document #graphify/EXTRACTED #community/AI_Gateway

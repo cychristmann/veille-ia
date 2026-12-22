@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Air Space Intelligence]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[Portland City Council]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[SMART]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[Veille États-Unis 2026-12-19  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-19-t1.md
+- [[BADFRIEND (Zero-click exploit)]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Citizen Lab]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Fresno County Sheriff's Office]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Veille États-Unis 2026-12-19  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

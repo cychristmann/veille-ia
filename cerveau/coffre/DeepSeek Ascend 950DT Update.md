@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "concept"
-community: "Intelligence Artificielle"
+community: "Veille États-Unis 2026-11-20 : Gouvernance, sécurité et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intelligence_Artificielle
+  - community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation
 ---
 
 # DeepSeek Ascend 950DT Update
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intelligence_Artificielle
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Gouvernance_sécurité_et_régulation

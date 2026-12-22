@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "Feuilleton : l'IA agentique accélère les cyberattaques"
+community: "Claude Sheets"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__lIA_agentique_accélère_les_cyberattaques
+  - community/Claude_Sheets
 ---
 
 # mashable.com
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__lIA_agentique_accélère_les_cyberattaques
+#graphify/document #graphify/EXTRACTED #community/Claude_Sheets

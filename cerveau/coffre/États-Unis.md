@@ -1,18 +1,19 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+  - community/SAP
 ---
 
 # États-Unis
 
 ## Connections
+- [[Chine]] - `conceptually_related_to` [EXTRACTED]
 - [[Convention sur certaines armes classiques]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Président Trump]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+#graphify/concept #graphify/EXTRACTED #community/SAP

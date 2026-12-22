@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "Veille France 2026-12-19 : Agents IA et intégration"
+community: "Veille États-Unis 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-19__Agents_IA_et_intégration
+  - community/Veille_États-Unis_2026-11-18
 ---
 
 # ChatGPT Agent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-19  Agents IA et intégration]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-19__Agents_IA_et_intégration
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18

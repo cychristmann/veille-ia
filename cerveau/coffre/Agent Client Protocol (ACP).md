@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t2.md"
 type: "concept"
-community: "Agent Client Protocol (ACP)"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Client_Protocol_ACP
+  - community/Alpamayo_2_Edge
 ---
 
 # Agent Client Protocol (ACP)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Symposium]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Client_Protocol_ACP
+#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge

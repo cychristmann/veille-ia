@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # DeepSeek
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Ghostty]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Mitchell Hashimoto]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Rex]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Veille Outils & code 2026-12-05 (t3)]] - document - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
+- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
+- [[Howl.Link]] - document - feuilletons/f-0032.md
+- [[Les Numériques]] - document - feuilletons/f-0030.md
+- [[OX Security]] - document - feuilletons/f-0032.md
+- [[Suisse]] - code - feuilletons/f-0030.md
+- [[The Hacker News]] - document - feuilletons/f-0032.md
+- [[The New Stack]] - document - feuilletons/f-0032.md
+- [[wiz.io]] - document - feuilletons/f-0032.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t3)]] - degree 5, connects to 3 communities
+- [[Feuilleton Compromission du Microsoft Agent Framework]] - degree 7, connects to 1 community
+- [[Suisse]] - degree 3, connects to 1 community

@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Hypothèse de Riemann
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
-- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Astra]] - concept - veilles/veille-ia-fr-2026-11-29-t5.md
+- [[BSD Conjecture]] - concept - dossiers/2026-12-20-3.md
+- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
+- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[Lean]] - concept - veilles/veille-ia-fr-2026-12-20-t2.md
+- [[LeftToSolve]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
+- [[OEIS]] - concept - dossiers/2026-12-09-3.md
+- [[RSA]] - concept - dossiers/2026-11-28-2.md
+- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
+- [[StateBench]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
+- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Veille Outils & code 2026-11-30 (Part 2)]] - document - veilles/veille-ia-dev-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +28,21 @@ members: 11
 TABLE source_file, type FROM #community/Hypothèse_de_Riemann
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Fable 5.2]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-07  Éducation et formation IA]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+
+## Top bridge nodes
+- [[Hypothèse de Riemann]] - degree 10, connects to 4 communities
+- [[Lean]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-11-30 (Part 2)]] - degree 4, connects to 2 communities
+- [[LeftToSolve]] - degree 4, connects to 1 community
+- [[Astra]] - degree 3, connects to 1 community

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[HappyWan]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[Veille Chine 2026-12-17]] - document - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[中科创达 (ThunderSoft)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
-- [[慧为智能 (Huiwei Intelligent)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
-- [[炬芯科技 (Actions Semiconductor)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
-- [[虎鲸文娱]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[鲸锐 AI]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Formal]] - concept - dossiers/2026-12-18-3.md
+- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-17]] - degree 7, connects to 3 communities
-- [[HappyWan]] - degree 3, connects to 1 community
+- [[Formal]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 2 communities
+- [[Banque centrale européenne]] - degree 2, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Education Week AI Coverage"
+community: "blockchain.news"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Education_Week_AI_Coverage
+  - community/blockchainnews
 ---
 
 # FDJ United
 
-#graphify/concept #graphify/EXTRACTED #community/Education_Week_AI_Coverage
+#graphify/concept #graphify/EXTRACTED #community/blockchainnews

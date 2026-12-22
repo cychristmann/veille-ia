@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Arc]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
+- [[Dia]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -11,7 +11,10 @@ tags:
 # Copilot
 
 ## Connections
+- [[Artificial Analysis Coding Agent Index]] - `cites` [EXTRACTED]
 - [[Azure DevOps]] - `references` [EXTRACTED]
+- [[Claude]] - `references` [EXTRACTED]
+- [[Claude Sonnet]] - `references` [EXTRACTED]
 - [[Copilot Fusion]] - `references` [EXTRACTED]
 - [[Copilot usage metrics API]] - `references` [INFERRED]
 - [[Cypress]] - `references` [EXTRACTED]

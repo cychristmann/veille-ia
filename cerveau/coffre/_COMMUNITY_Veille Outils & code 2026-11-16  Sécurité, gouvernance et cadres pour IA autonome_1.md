@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[FileMaker]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
-- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t2.md
+- [[Chuck Schumer]] - concept - veilles/veille-ia-fr-2026-12-21-t3.md
+- [[Florida Department of Education]] - concept - veilles/veille-ia-us-2026-12-21-t5.md
+- [[John Hickenlooper]] - concept - veilles/veille-ia-us-2026-12-21-t5.md
+- [[Timothée Chalamet]] - concept - veilles/veille-ia-fr-2026-12-21-t3.md
+- [[Veille France 2026-12-21  Régulation et politiques publiques]] - document - veilles/veille-ia-fr-2026-12-21-t3.md
+- [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - document - veilles/veille-ia-us-2026-12-21-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-25  Régulation, éthique et société]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
-- [[FileMaker]] - degree 4, connects to 2 communities
-- [[Varlock]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - degree 5, connects to 2 communities
+- [[Veille France 2026-12-21  Régulation et politiques publiques]] - degree 3, connects to 1 community

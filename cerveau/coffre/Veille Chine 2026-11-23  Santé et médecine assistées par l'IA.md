@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t2.md"
 type: "document"
-community: "T-Head"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Veille Chine 2026-11-23 : Santé et médecine assistées par l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 - [[蚂蚁阿福]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/T-Head
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

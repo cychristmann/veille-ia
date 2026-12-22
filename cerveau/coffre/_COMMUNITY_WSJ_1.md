@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SSHush]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
+- [[Glifa]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

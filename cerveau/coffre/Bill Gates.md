@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-11-t6.md"
+source_file: "dossiers/2026-12-22-3.md"
 type: "concept"
 community: "Veille France 2026-12-10"
 tags:
@@ -12,6 +12,8 @@ tags:
 
 ## Connections
 - [[AI-assisted Cybersecurity Threats]] - `conceptually_related_to` [INFERRED]
+- [[Anthropic]] - `references` [EXTRACTED]
+- [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-06  Sécurité et chiffrement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - `references` [EXTRACTED]

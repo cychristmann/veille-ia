@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-21 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-22 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -16,37 +16,38 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-21 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-22 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-21 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-22 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
     "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-15"
+    "reprise_refusee": "2026-12-22"
    }
   },
   "fr": {
    "Mac4Ever": {
     "depuis": "2026-12-08",
     "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-15"
+    "reprise_refusee": "2026-12-22"
    },
    "Le Revenu": {
     "depuis": "2026-12-08",
     "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-15"
+    "reprise_refusee": "2026-12-22"
    }
   },
   "sec": {
    "Embrace The Red": {
     "depuis": "2026-12-15",
-    "motif": "abandonné : aucun article publié depuis le 2026-10-13"
+    "motif": "abandonné : aucun article publié depuis le 2026-10-13",
+    "dernier_essai": "2026-12-22 : répond, mais rien publié depuis le 2026-10-13"
    },
    "Schneier on Security": {
     "depuis": "2026-12-17",
@@ -819,6 +820,33 @@
    "motif": "score actuel 71.6/100",
    "raison": "Réduire les places réservées aux médias déjà suivis (0.4→0.2) devrait augmenter la diversité et le taux de liens directs, ce qui est crucial pour la Chine.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-22",
+   "action": "fermer_section",
+   "section": "sujet",
+   "source": "Perplexity",
+   "motif": "le sujet retombe : 1 articles en 2 jours, contre 13 au plus fort",
+   "raison": "La rubrique « Perplexity » est quasi inactif (1 article en 2 jours) et doit être fermée.",
+   "resultat": "rubrique fermée (ses veilles restent dans l'historique)"
+  },
+  {
+   "date": "2026-12-22",
+   "action": "annuler_reglage",
+   "section": "us",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score 81.0/100 sur 5 nuits, contre 81.4 avant (-0.4 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-22",
+   "action": "experimenter",
+   "section": "sec",
+   "source": "fenêtre de collecte (heures) 48 → 72",
+   "motif": "score actuel 81.3/100",
+   "raison": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -838,10 +866,6 @@
   }
  },
  "lecons": [
-  {
-   "date": "2026-12-03",
-   "texte": "Augmenter la part des places réservées aux médias suivis dans les sections à faible lien direct aide à court-circuiter les agrégateurs."
-  },
   {
    "date": "2026-12-04",
    "texte": "Augmenter rapidement le nombre de nouveaux médias découverts dans une section où les liens directs sont très faibles améliore le taux de références directes dès les premières nuits."
@@ -877,6 +901,10 @@
   {
    "date": "2026-12-21",
    "texte": "Diminuer rapidement la part des places réservées aux médias déjà suivis dès la première nuit où le taux de liens directs chute améliore immédiatement le score."
+  },
+  {
+   "date": "2026-12-22",
+   "texte": "Allonger la fenêtre de collecte d'une section peut augmenter le nombre d'articles récupérés et améliorer le score global."
   }
  ],
  "derniere_decouverte": "2026-12-18",
@@ -895,7 +923,7 @@
    "part_google": 1.0,
    "heures_min": 24,
    "marge": 1.5,
-   "garantie": 0.2
+   "garantie": 0.4
   },
   "fr": {
    "part_google": 0.8,
@@ -903,19 +931,11 @@
    "marge": 1.8
   },
   "sec": {
-   "marge": 1.5
+   "marge": 1.5,
+   "heures_min": 72
   }
  },
  "experiences": {
-  "us": {
-   "param": "garantie",
-   "avant": 0.4,
-   "apres": 0.2,
-   "base": 81.4,
-   "seuil": 2.0,
-   "depuis": "2026-12-17",
-   "hypothese": "Réduire les places réservées aux médias suivis aux États‑Unis devrait augmenter la diversité des sources et améliorer encore le taux de liens directs."
-  },
   "fr": {
    "param": "part_google",
    "avant": 1.0,
@@ -942,6 +962,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-21",
    "hypothese": "Réduire les places réservées aux médias déjà suivis (0.4→0.2) devrait augmenter la diversité et le taux de liens directs, ce qui est crucial pour la Chine."
+  },
+  "sec": {
+   "param": "heures_min",
+   "avant": 48,
+   "apres": 72,
+   "base": 81.3,
+   "seuil": 2.6,
+   "depuis": "2026-12-22",
+   "hypothese": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA."
   }
  },
  "experiences_passees": [
@@ -1160,6 +1189,19 @@
    "fin": "2026-12-21",
    "score_apres": 80.1,
    "verdict": "annule"
+  },
+  {
+   "param": "garantie",
+   "avant": 0.4,
+   "apres": 0.2,
+   "base": 81.4,
+   "seuil": 2.0,
+   "depuis": "2026-12-17",
+   "hypothese": "Réduire les places réservées aux médias suivis aux États‑Unis devrait augmenter la diversité des sources et améliorer encore le taux de liens directs.",
+   "section": "us",
+   "fin": "2026-12-22",
+   "score_apres": 81.0,
+   "verdict": "annule"
   }
  ],
  "sections_passees": [
@@ -1187,20 +1229,22 @@
    "raison": "L'ouverture de la rubrique « LLM » apporte un afflux d'articles (12 en 2 jours) pertinent pour la veille actuelle.",
    "fin": "2026-12-10",
    "motif_fin": "le sujet retombe : 4 articles en 2 jours, contre 12 au plus fort"
+  },
+  {
+   "entite": "Perplexity",
+   "termes": [
+    "Perplexity",
+    "Perplexity AI"
+   ],
+   "depuis": "2026-12-18",
+   "pic": 13,
+   "motif": "13 articles en 2 jours, 6.5 fois plus que d'habitude (0.2 par jour)",
+   "raison": "Perplexity génère beaucoup d'articles rapidement, sujet d'actualité pertinent.",
+   "fin": "2026-12-22",
+   "motif_fin": "le sujet retombe : 1 articles en 2 jours, contre 13 au plus fort"
   }
  ],
  "decouvertes_ciblees": {
   "cn": "2026-12-16"
- },
- "section_ephemere": {
-  "entite": "Perplexity",
-  "termes": [
-   "Perplexity",
-   "Perplexity AI"
-  ],
-  "depuis": "2026-12-18",
-  "pic": 13,
-  "motif": "13 articles en 2 jours, 6.5 fois plus que d'habitude (0.2 par jour)",
-  "raison": "Perplexity génère beaucoup d'articles rapidement, sujet d'actualité pertinent."
  }
 }

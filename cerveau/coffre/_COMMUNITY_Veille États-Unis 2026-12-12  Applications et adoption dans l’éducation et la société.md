@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Ant Group Lingbo Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Anthropic IPO]] - concept - dossiers/2026-11-19-1.md
-- [[Cryptoast]] - concept - dossiers/2026-11-20-3.md
-- [[Dr. Hendrik Leber]] - concept - dossiers/2026-11-19-1.md
-- [[France 24]] - concept - dossiers/2026-11-20-3.md
-- [[Lenovo AI Servers]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Moneyvox]] - concept - dossiers/2026-11-20-3.md
-- [[Nasdaq]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Qwen AI Hardware]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[RFI]] - concept - dossiers/2026-11-20-3.md
-- [[SEC]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[Veille Chine 2026-11-19  Autres articles]] - document - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[Courrier international]] - concept - feuilletons/f-0058.md
+- [[Kimi Flash]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Kimi for Science Research Program]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
+- [[Moonshot AI]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
+- [[Politique Matin]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
+- [[Veille Chine 2026-11-27  Culture, médias et divertissement]] - document - veilles/veille-ia-cn-2026-11-27-t8.md
+- [[Veille France 2026-12-22  Régulation et fiscalité]] - document - veilles/veille-ia-fr-2026-12-22-t1.md
+- [[gbv-dillenburg.de]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Union Européenne]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[Anthropic IPO]] - degree 12, connects to 4 communities
-- [[Nasdaq]] - degree 4, connects to 3 communities
-- [[SEC]] - degree 2, connects to 1 community
+- [[Moonshot AI]] - degree 9, connects to 5 communities
+- [[Veille France 2026-12-22  Régulation et fiscalité]] - degree 5, connects to 1 community
+- [[Courrier international]] - degree 2, connects to 1 community

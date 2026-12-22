@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Arkestro AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Phillips 66]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[AI in Health and Medicine]] - concept - veilles/veille-ia-cn-2026-12-02-t2.md
+- [[Veille Chine 2026-12-02 Santé et médecine]] - document - veilles/veille-ia-cn-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

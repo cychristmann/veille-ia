@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +25,3 @@ members: 10
 TABLE source_file, type FROM #community/GPT-6_Astra
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
-- [[Nasdaq 100]] - degree 6, connects to 1 community

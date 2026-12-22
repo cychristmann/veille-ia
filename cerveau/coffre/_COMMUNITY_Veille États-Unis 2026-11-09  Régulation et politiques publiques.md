@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Veille États-Unis 2026-11-09 : Régulation et politiques publiques
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Jen Easterly]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
+- [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-14-t5.md
+- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
+- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
+- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
+- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
+- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
+- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
+- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
+- [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
+- [[Veille Chine 2026-12-14  Financement et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Donald Trump_1]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  Modèles et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Applications sectorielles_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Régulation et politique]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
 
 ## Top bridge nodes
-- [[Jen Easterly]] - degree 3, connects to 1 community
+- [[US Legislation on AI]] - degree 11, connects to 4 communities
+- [[Veille Chine 2026-12-10  Politique & Régulation]] - degree 4, connects to 2 communities

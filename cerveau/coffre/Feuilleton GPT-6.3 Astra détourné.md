@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0085.md"
 type: "document"
-community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+  - community/GPT-63_Astra
 ---
 
 # Feuilleton: GPT-6.3 Astra détourné
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra

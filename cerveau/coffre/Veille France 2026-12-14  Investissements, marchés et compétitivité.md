@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t4.md"
 type: "document"
-community: "Agent Investigations"
+community: "Crunchbase"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agent_Investigations
+  - community/Crunchbase
 ---
 
 # Veille France 2026-12-14 : Investissements, marchés et compétitivité
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Crunchbase]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agent_Investigations
+#graphify/document #graphify/EXTRACTED #community/Crunchbase

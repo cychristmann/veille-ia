@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # Veille France 2026-11-27
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +25,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-11-27
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google_1]]
-
-## Top bridge nodes
-- [[Gemini Decision 2]] - degree 3, connects to 1 community

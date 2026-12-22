@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Comité de Bâle]] - concept - dossiers/2026-12-21-3.md
+- [[AI agent loop detection threshold]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

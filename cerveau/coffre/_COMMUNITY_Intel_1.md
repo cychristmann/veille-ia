@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Intel
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
-- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
-- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - concept - dossiers/2026-12-19-2.md
-- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
-- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
+- [[ChannelNews]] - document - dossiers/2026-12-20-2.md
+- [[Chiffrement post‑quantique]] - concept - dossiers/2026-12-20-2.md
+- [[Cyber‑attaques]] - concept - dossiers/2026-12-20-2.md
+- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
+- [[Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]] - document - dossiers/2026-12-20-2.md
+- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[Rapport IBM & Ponemon 2026]] - document - dossiers/2026-12-20-2.md
+- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
+- [[rts.ch]] - document - dossiers/2026-11-28-3.md
+- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier  Désactivation à distance des puces IA]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Sécurité & cryptographie]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
 
 ## Top bridge nodes
-- [[Intel]] - degree 9, connects to 3 communities
-- [[Feuilleton 0038]] - degree 3, connects to 1 community
+- [[IA agentique]] - degree 5, connects to 2 communities
+- [[journaldunet.com]] - degree 4, connects to 2 communities
+- [[SAS]] - degree 2, connects to 1 community

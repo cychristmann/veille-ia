@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t5.md"
 type: "concept"
-community: "Doubao"
+community: "Tencent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/Tencent
 ---
 
 # The Korea Herald
@@ -14,4 +14,4 @@ tags:
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Doubao
+#graphify/concept #graphify/EXTRACTED #community/Tencent

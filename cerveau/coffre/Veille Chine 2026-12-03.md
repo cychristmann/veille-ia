@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
 type: "document"
-community: "AWS"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS
+  - community/ICAID
 ---
 
 # Veille Chine 2026-12-03
@@ -17,4 +17,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS
+#graphify/document #graphify/EXTRACTED #community/ICAID

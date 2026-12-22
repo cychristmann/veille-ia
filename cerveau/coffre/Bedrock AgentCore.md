@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Federal Reserve"
+community: "Veille Outils & code 2026-11-17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_Outils__code_2026-11-17
 ---
 
 # Bedrock AgentCore
@@ -28,4 +28,4 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17

@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille Chine 2026-12-11 : Accélération et productivité IA
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
-- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
-- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
-- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
-- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
-- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
+- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-
-## Top bridge nodes
-- [[Commission européenne]] - degree 8, connects to 5 communities
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - degree 6, connects to 1 community

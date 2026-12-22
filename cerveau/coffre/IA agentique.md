@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t3.md"
 type: "concept"
-community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+  - community/Intel
 ---
 
 # IA agentique
@@ -17,4 +17,4 @@ tags:
 - [[SAS]] - `conceptually_related_to` [EXTRACTED]
 - [[Shadow AI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+#graphify/concept #graphify/EXTRACTED #community/Intel

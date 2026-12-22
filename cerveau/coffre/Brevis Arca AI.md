@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "concept"
-community: "Brevis Arca AI"
+community: "Veille Outils & code 2026-12-14 : SaaS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brevis_Arca_AI
+  - community/Veille_Outils__code_2026-12-14__SaaS
 ---
 
 # Brevis Arca AI
 
-#graphify/concept #graphify/EXTRACTED #community/Brevis_Arca_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__SaaS

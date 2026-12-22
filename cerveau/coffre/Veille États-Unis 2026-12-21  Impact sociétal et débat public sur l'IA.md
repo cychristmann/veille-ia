@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-21 : Impact sociétal et débat public sur l'IA"
+community: "Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-21__Impact_sociétal_et_débat_public_sur_lIA
+  - community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome
 ---
 
 # Veille États-Unis 2026-12-21 : Impact sociétal et débat public sur l'IA
@@ -17,4 +17,4 @@ tags:
 - [[John Hickenlooper]] - `references` [EXTRACTED]
 - [[Timothée Chalamet]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-21__Impact_sociétal_et_débat_public_sur_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16__Sécurité_gouvernance_et_cadres_pour_IA_autonome

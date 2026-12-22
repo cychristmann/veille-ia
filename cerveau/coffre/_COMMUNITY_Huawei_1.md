@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Huawei
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[BigQuery Data Agents]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
+- [[Claude Widgets]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Google Computer Use]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
+- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - document - veilles/veille-ia-dev-2026-12-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes
-- [[Débats à Saint-Tropez]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - degree 5, connects to 2 communities

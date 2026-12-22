@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "document"
-community: "Doubao"
+community: "Tencent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/Tencent
 ---
 
 # Feuilleton: Restrictions américaines sur les puces IA
@@ -18,4 +18,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Doubao
+#graphify/document #graphify/EXTRACTED #community/Tencent

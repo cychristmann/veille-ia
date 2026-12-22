@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Hypothèse de Riemann
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
-- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
-- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
-- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
-- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
-- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
-- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
-- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
-- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
-- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
-- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
-- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
+- [[Bitcoin at $50,000 Is AI a Real Threat to Its Encryption]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[How AI could affect your holiday return refunds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Milan Becomes Europe’s First Agentic-AI City Testbed]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[So I Hired an AI Wife]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Veille États-Unis 2026-12-12  Perception publique et culture]] - document - veilles/veille-ia-us-2026-12-12-t6.md
+- [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +22,3 @@ members: 12
 TABLE source_file, type FROM #community/Hypothèse_de_Riemann
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles]]
-
-## Top bridge nodes
-- [[US Legislation on AI]] - degree 11, connects to 4 communities

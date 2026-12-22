@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-14  Vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-14-t3.md
+- [[Ramp]] - concept - veilles/veille-ia-dev-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 

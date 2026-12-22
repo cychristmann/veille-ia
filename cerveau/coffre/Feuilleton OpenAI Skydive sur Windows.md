@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0088.md"
 type: "document"
-community: "Veille France 2026-11-26"
+community: "Apple AI Agent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Apple_AI_Agent
 ---
 
 # Feuilleton: OpenAI Skydive sur Windows
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/Apple_AI_Agent

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-3.md"
 type: "code"
-community: "Dossier : Impact des nouvelles restrictions américaines sur les budgets IA en Chine"
+community: "YouTube"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+  - community/YouTube
 ---
 
 # YouTube
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - `references` [EXTRACTED]
 - [[Waleed Diab]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier__Impact_des_nouvelles_restrictions_américaines_sur_les_budgets_IA_en_Chine
+#graphify/code #graphify/EXTRACTED #community/YouTube

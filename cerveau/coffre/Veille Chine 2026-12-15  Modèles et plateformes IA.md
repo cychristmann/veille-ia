@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t1.md"
 type: "document"
-community: "Dossier: Google TV 100% IA"
+community: "Apple AI Agent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Apple_AI_Agent
 ---
 
 # Veille Chine 2026-12-15 : Modèles et plateformes IA
@@ -16,4 +16,4 @@ tags:
 - [[SenseNova 6.9 Flash]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/document #graphify/EXTRACTED #community/Apple_AI_Agent

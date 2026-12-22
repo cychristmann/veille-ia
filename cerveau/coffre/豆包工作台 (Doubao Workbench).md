@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t3.md"
 type: "concept"
-community: "VERIMORPH"
+community: "豆包工作 (Doubao Work)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/VERIMORPH
+  - community/豆包工作_Doubao_Work
 ---
 
 # 豆包工作台 (Doubao Workbench)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[豆包工作 (Doubao Work)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/VERIMORPH
+#graphify/concept #graphify/EXTRACTED #community/豆包工作_Doubao_Work

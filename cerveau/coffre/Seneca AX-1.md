@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0083.md"
 type: "concept"
-community: "SAP"
+community: "Veille Outils & code 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_Outils__code_2026-11-27
 ---
 
 # Seneca AX-1
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - `references` [EXTRACTED]
 - [[Seneca]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27

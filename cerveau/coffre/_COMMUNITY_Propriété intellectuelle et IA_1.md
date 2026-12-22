@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[ARC Mesh]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[ArcForge]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Bland]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Tofu-1]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

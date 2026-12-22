@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-11-12  Régulation, géopolitique et politique]] - document - veilles/veille-ia-cn-2026-11-12-t4.md
-- [[中信证券]] - concept - veilles/veille-ia-cn-2026-11-12-t4.md
+- [[Genesis Molecular AI]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Gilead Sciences]] - code - veilles/veille-ia-us-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

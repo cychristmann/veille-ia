@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Feuilleton: Amazon lève 13 milliards de dollars
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[BADFRIEND (Zero-click exploit)]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
-- [[Citizen Lab]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
-- [[Fresno County Sheriff's Office]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
-- [[Veille États-Unis 2026-12-19  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-19-t2.md
+- [[23 predictions for AI in 2027 and what they mean for you]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Can Google win the AI race without killing its cash cow]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Veille États-Unis 2026-12-22  Autres articles]] - document - veilles/veille-ia-us-2026-12-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 

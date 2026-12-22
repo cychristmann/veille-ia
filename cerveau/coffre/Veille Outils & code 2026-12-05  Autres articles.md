@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "Taotian Group"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/Taotian_Group
 ---
 
 # Veille Outils & code 2026-12-05 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[GNAT Foundry AI Safety Code]] - `references` [EXTRACTED]
 - [[OpenAI dot]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Taotian_Group

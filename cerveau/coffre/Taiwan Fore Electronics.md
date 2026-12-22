@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "AI in Health and Wellness"
+community: "Miss France 2027"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Wellness
+  - community/Miss_France_2027
 ---
 
 # Taiwan Fore Electronics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASE Technology]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Wellness
+#graphify/concept #graphify/EXTRACTED #community/Miss_France_2027

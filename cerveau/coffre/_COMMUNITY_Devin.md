@@ -1,0 +1,41 @@
+---
+type: community
+members: 9
+---
+
+# Devin
+
+**Members:** 9 nodes
+
+## Members
+- [[AWS Transform]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
+- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Cognition]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Devin]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[OpenComputer]] - concept - veilles/veille-ia-dev-2026-11-21-t1.md
+- [[SWE-2.1]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Show HN Interactive model benchmarks from routing real development work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Devin
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+
+## Top bridge nodes
+- [[Devin]] - degree 7, connects to 3 communities
+- [[Cognition]] - degree 4, connects to 2 communities
+- [[Code-driven AI illustrations beat image models for editable design work]] - degree 3, connects to 1 community
+- [[OpenComputer]] - degree 2, connects to 1 community

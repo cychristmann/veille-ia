@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t6.md"
 type: "document"
-community: "Copilot"
+community: "Model Context Protocol"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Model_Context_Protocol
 ---
 
 # Veille Outils & code 2026-12-15 T6
@@ -18,4 +18,4 @@ tags:
 - [[Tabular Foundation Models]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol

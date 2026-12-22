@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
+- [[George Hotz]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - document - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Veille Outils & code 2026-12-11  Infrastructure, puces et passerelles]] - document - veilles/veille-ia-dev-2026-12-11-t6.md
+- [[Xiaomi Leeds phone]] - concept - veilles/veille-ia-dev-2026-12-11-t6.md
+- [[sqlite-utils]] - code - veilles/veille-ia-dev-2026-12-11-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community
+- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - degree 5, connects to 2 communities
+- [[Qualcomm Firewheel]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Gemini Helium"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini_Helium
+  - community/Google
 ---
 
 # AI Gigafactory Northern
@@ -14,4 +14,4 @@ tags:
 - [[EuroHPC JU]] - `references` [EXTRACTED]
 - [[Qwant]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini_Helium
+#graphify/concept #graphify/EXTRACTED #community/Google

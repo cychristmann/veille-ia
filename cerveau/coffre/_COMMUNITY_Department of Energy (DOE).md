@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agentic VOC]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
-- [[I-TRACING]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[Feuilleton Discovery Loop lève 1,2 milliard]] - document - feuilletons/f-0072.md
+- [[L'Usine Digitale]] - document - feuilletons/f-0072.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "concept"
-community: "Veille France 2026-12-21"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-21
+  - community/NSA
 ---
 
 # ML-KEM
@@ -14,4 +14,4 @@ tags:
 - [[NIST]] - `references` [INFERRED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21
+#graphify/concept #graphify/EXTRACTED #community/NSA

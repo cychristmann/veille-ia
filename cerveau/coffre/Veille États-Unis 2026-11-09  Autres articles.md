@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t6.md"
 type: "document"
-community: "ChatGPT"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_France_2026-12-15
 ---
 
 # Veille États-Unis 2026-11-09 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[NEAR AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15

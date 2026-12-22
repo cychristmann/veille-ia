@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0017.md"
 type: "concept"
-community: "Veille France 2026-12-17 : Industrie et financement"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17__Industrie_et_financement
+  - community/Gemini
 ---
 
 # Bioreactors
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CLARA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-17__Industrie_et_financement
+#graphify/concept #graphify/EXTRACTED #community/Gemini

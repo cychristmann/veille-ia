@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Edge0-145B"
+community: "Veille Outils & code 2026-12-03 : Économie et infrastructure de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edge0-145B
+  - community/Veille_Outils__code_2026-12-03__Économie_et_infrastructure_de_lIA
 ---
 
 # GoSearch GoAI
 
-#graphify/concept #graphify/EXTRACTED #community/Edge0-145B
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Économie_et_infrastructure_de_lIA

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-16-1.md"
 type: "concept"
-community: "Alexander Stubb"
+community: "GPT-6 Luna"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alexander_Stubb
+  - community/GPT-6_Luna
 ---
 
 # Alexander Stubb
 
-#graphify/concept #graphify/EXTRACTED #community/Alexander_Stubb
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna

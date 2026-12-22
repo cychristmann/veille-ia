@@ -17,7 +17,7 @@ tags:
 - [[Agents Office]] - `references` [EXTRACTED]
 - [[Chronos-3]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
-- [[Claude Sonnet 5.5]] - `references` [EXTRACTED]
+- [[Claude Sonnet]] - `references` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Copilot Fusion]] - `references` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]

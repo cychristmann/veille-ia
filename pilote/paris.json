@@ -2488,7 +2488,7 @@
    "id": "2026-12-19-1",
    "date": "2026-12-19",
    "echeance": "2026-12-22",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Agents IA",
    "sections": [
     "fr"
@@ -2504,13 +2504,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2026-12-22"
   },
   {
    "id": "2026-12-19-2",
    "date": "2026-12-19",
    "echeance": "2026-12-22",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Artificial",
    "sections": [
     "fr",
@@ -2530,13 +2532,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 31,
+   "resolu_le": "2026-12-22"
   },
   {
    "id": "2026-12-19-3",
    "date": "2026-12-19",
    "echeance": "2026-12-22",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Claude Code",
    "sections": [
     "fr",
@@ -2556,7 +2560,9 @@
    "probabilite_ia": 0.73,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 24,
+   "resolu_le": "2026-12-22"
   },
   {
    "id": "2026-12-20-1",
@@ -2700,6 +2706,76 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.59,
    "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-22-1",
+   "date": "2026-12-22",
+   "echeance": "2026-12-25",
+   "statut": "en_cours",
+   "entite": "Anthropic",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 11,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "Anthropic : au plus 11 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Anthropic a déjà atteint le plafond de 11 articles Outils & code ces trois derniers jours et aucune annonce majeure n’est prévue, ce qui rend le plafond probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-22-2",
+   "date": "2026-12-22",
+   "echeance": "2026-12-25",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 16,
+   "horizon": 3,
+   "probabilite": 0.6,
+   "enonce": "Gemini : au moins 16 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Gemini montre une forte hausse récente (16 articles hier) suite au lancement d’une nouvelle version, il est donc très probable qu’il dépasse les 16 articles sur les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.74,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-22-3",
+   "date": "2026-12-22",
+   "echeance": "2026-12-25",
+   "statut": "en_cours",
+   "entite": "Microsoft",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Microsoft : au moins 4 articles (France) sur les 3 prochains jours",
+   "raisonnement": "Microsoft a annoncé un partenariat avec un grand groupe français la semaine prochaine, ce qui devrait stimuler la couverture en France au moins 4 articles dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.62,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
    "methode": "melange"
   }
  ]

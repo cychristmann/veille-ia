@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t6.md"
 type: "concept"
-community: "LG"
+community: "Spyro: A Realm Beyond"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LG
+  - community/Spyro_A_Realm_Beyond
 ---
 
 # Toys For Bob
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Spyro A Realm Beyond]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LG
+#graphify/concept #graphify/EXTRACTED #community/Spyro_A_Realm_Beyond

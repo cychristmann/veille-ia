@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
+community: "Edelbyte"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
+  - community/Edelbyte
 ---
 
 # Veille France 2026-12-08 : Investissements & Marché
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
+#graphify/document #graphify/EXTRACTED #community/Edelbyte

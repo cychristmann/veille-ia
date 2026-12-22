@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
-type: "concept"
-community: "NSA"
+source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
+type: "code"
+community: "Ascend"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Ascend
 ---
 
 # Oracle
@@ -19,4 +19,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/code #graphify/EXTRACTED #community/Ascend

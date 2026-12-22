@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t6.md"
 type: "concept"
-community: "Veille Chine 2026-12-10 : Autres articles"
+community: "SCMP Tech"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Autres_articles
+  - community/SCMP_Tech
 ---
 
 # Betty AI Film
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-10  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech

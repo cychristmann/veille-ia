@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-11-24 : Marchés financiers & Investissements
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Franklin Templeton]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
-- [[JPMorgan Chase]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
-- [[United Airlines]] - concept - veilles/veille-ia-us-2026-11-13-t3.md
-- [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-13-t3.md
-- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - document - veilles/veille-ia-us-2026-11-24-t3.md
+- [[Are the recent tech outages connected Ex-NSA hacker points to AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Meta's AI ambitions circle back to advertising]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Need To Improve Your AI Skillset Create An ‘AI Fingerprint.’]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Privacy And Security Considerations When Deploying Agentic AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[UW Nobel laureate apologizes after AI review flags papers]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Veille États-Unis 2026-12-19]] - document - veilles/veille-ia-us-2026-12-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Signal]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - degree 5, connects to 2 communities
-- [[United Airlines]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t2.md"
 type: "concept"
-community: "Gemini Helium"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini_Helium
+  - community/Google
 ---
 
 # OVHcloud
@@ -22,4 +22,4 @@ tags:
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Applications industrielles & produits]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini_Helium
+#graphify/concept #graphify/EXTRACTED #community/Google

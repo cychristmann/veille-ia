@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Veille France 2026-12-08 : Investissements & Marché"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-08__Investissements__Marché
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # HexStrike
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

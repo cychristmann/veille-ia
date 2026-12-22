@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0054.md"
 type: "document"
-community: "Veille Chine 2026-11-11 : Marchés et investissements"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
+  - community/DeepMind
 ---
 
 # Feuilleton: DeepMind attribue le bond des capacités IA à l’auto‑amélioration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepMind]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements
+#graphify/document #graphify/EXTRACTED #community/DeepMind

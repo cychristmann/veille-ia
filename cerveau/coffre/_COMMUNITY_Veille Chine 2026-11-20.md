@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Alibaba Domestic Computing Power Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Grab AI Code Security Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Linger Project (Open Source)]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[OpenAI Chip Redesign Breakthroughs]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[SpaceX AI Chip Debt Financing Conflict]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Veille Chine 2026-11-20]] - document - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
+- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
+- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
+- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 

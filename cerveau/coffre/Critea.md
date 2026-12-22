@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Your Algorithm"
+community: "Dossier : IA et découvertes scientifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Your_Algorithm
+  - community/Dossier__IA_et_découvertes_scientifiques
 ---
 
 # Critea
 
-#graphify/concept #graphify/EXTRACTED #community/Your_Algorithm
+#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t1.md"
 type: "document"
-community: "SMART"
+community: "Applications biomédicales de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SMART
+  - community/Applications_biomédicales_de_lIA
 ---
 
 # Veille France 2026-12-12 : Régulation & Politiques
@@ -16,4 +16,4 @@ tags:
 - [[Microsoft AI regulation proposals]] - `references` [EXTRACTED]
 - [[Trump 90-day federal cyber vulnerability assessment]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SMART
+#graphify/document #graphify/EXTRACTED #community/Applications_biomédicales_de_lIA

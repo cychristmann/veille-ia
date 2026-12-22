@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0066.md"
 type: "document"
-community: "Feuilleton : Turbulences financières d'OpenAI"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Turbulences_financières_dOpenAI
+  - community/FBI
 ---
 
 # Feuilleton : Nvidia envisage d'acheter Hugging Face
@@ -15,4 +15,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI
+#graphify/document #graphify/EXTRACTED #community/FBI

@@ -1,0 +1,323 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-22T07:44:15.165443+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Cette veille montre des partenariats ciblés sur le secteur financier et des outils capables de détecter de nombreuses vulnérabilités. Les attaquants exploitent de plus en plus l’IA, que ce soit via des campagnes suspectées d’assistance IA ou en créant de faux profils IA pour le phishing. L’apparition de modèles puissants comme GPT‑6.2 Cyber suscite des inquiétudes quant à la création d’exploits automatisés, tandis que les géants du cloud accélèrent leur migration vers des solutions post‑quantiques pour contrer ces menaces.",
+  "verification": {
+    "problemes": [
+      {
+        "passage": "Cette veille montre un intérêt croissant pour la sécurisation des systèmes IA,",
+        "raison": "Aucun titre ne mentionne un \"intérêt croissant\" ou une tendance générale, il s'agit d'une affirmation non appuyée."
+      },
+      {
+        "passage": "Des outils IA comme CyberPlayground et les agents IA de S2W identifient un pourcentage important de failles dans les dépôts de code et les packages installés.",
+        "raison": "Les titres ne font aucune référence aux \"agents IA de S2W\" ; ils ne citent que CyberPlayground et un article sur un agent AI installé, sans lien avec S2W."
+      }
+    ],
+    "synthese_originale": "Cette veille montre un intérêt croissant pour la sécurisation des systèmes IA, avec des partenariats ciblés sur le secteur financier et des outils capables de détecter de nombreuses vulnérabilités. Les attaquants exploitent de plus en plus l’IA, que ce soit via des campagnes suspectées d’assistance IA ou en créant de faux profils IA pour le phishing. L’apparition de modèles puissants comme GPT‑6.2 Cyber suscite des inquiétudes quant à la création d’exploits automatisés, tandis que les géants du cloud accélèrent leur migration vers des solutions post‑quantiques pour contrer ces menaces."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      5,
+      13,
+      "2026-12-22"
+    ],
+    "BleepingComputer": [
+      15,
+      2,
+      10,
+      "2026-12-21"
+    ],
+    "SecurityWeek": [
+      10,
+      4,
+      10,
+      "2026-12-21"
+    ],
+    "Dark Reading": [
+      50,
+      3,
+      7,
+      "2026-12-21"
+    ],
+    "The Register (sécurité)": [
+      50,
+      1,
+      2,
+      "2026-12-22"
+    ],
+    "Help Net Security": [
+      10,
+      5,
+      10,
+      "2026-12-22"
+    ],
+    "CSO Online": [
+      20,
+      3,
+      7,
+      "2026-12-22"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "UnderNews": [
+      20,
+      1,
+      1,
+      "2026-12-21"
+    ],
+    "Google Actualités": [
+      100,
+      24,
+      24,
+      "2026-12-22"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Partenariats IA sécurité financière",
+      "resume": "Des collaborations entre S2W et Microsoft Korea visent à sécuriser le secteur financier sud‑coréen en analysant les vulnérabilités des agents IA.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Partenariat stratégique sur la sécurité des agents IA dans le secteur financier.",
+          "couverture": 1,
+          "titre": "S2W, Microsoft Korea Partner on Agentic AI Security for South Korea's Financial Sector, Prioritizing Vulnerability Analysis",
+          "source": "BigGo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00c1daS3dhOHZFSFhVaGNzZ0RGM3ZYcTJtZXFKX0VsMi1jblljR0ZuREthVUxuX1l1dnZjWjNheXdENHpEdWNOekEzX3VkY21LcGZEakVhMTZLNEg3QVJYaXcxOW5KcnZQN2g3ZFBjTlhTX1pUTlE?oc=5",
+          "date": "2026-12-22T06:25:00+00:00",
+          "resume": "",
+          "titre_fr": "S2W et Microsoft Korea s’associent pour la sécurité de l’IA agentive dans le secteur financier sud‑coréen, en privilégiant l’analyse des vulnérabilités"
+        },
+        {
+          "note": 6,
+          "motif": "Même actualité que l'article précédent concernant S2W et Microsoft Korea.",
+          "couverture": 1,
+          "titre": "S2W and Microsoft Korea partner on AI security for financial sector",
+          "source": "Chosunbiz",
+          "lien": "https://biz.chosun.com/en/en-it/2026/12/22/UQ4VG6KPBNBZ5AQRNZ4JLYC44Q/",
+          "date": "2026-12-22T05:55:00+00:00",
+          "resume": "S2W said on the 22nd that it will partner with Microsoft Korea (MS) to strengthen the Korean financial sector's ability to respond to artificial intelligence (AI)-based cyberattacks. S2W plans to ...",
+          "titre_fr": "S2W et Microsoft Korea partenaires pour la sécurité de l’IA dans le secteur financier"
+        }
+      ]
+    },
+    {
+      "nom": "Détection de vulnérabilités par IA",
+      "resume": "Des outils IA comme CyberPlayground identifient un pourcentage important de failles dans les dépôts de code et les packages installés.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Résultat de recherche concret sur un agent IA détectant des vulnérabilités.",
+          "couverture": 1,
+          "titre": "CyberPlayground: Top AI security agent finds 61.7% of repo vulnerabilities",
+          "source": "MLQ.ai",
+          "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZG1KMVNVcE15d0tJd2ZZQkxQMXZqTzg5LTlKMkc3RnA0djNSZEsyNndfam56SnpNaHQ0SzNSX1V6M0VjZHJsZ3J4ZjJjYzc1YkVyc09iaFF5VU5OaUlSNDhJbFpkbTlBTVRqa2d3bEpKV2tUd2lMSU45cWJmTXhQRllHT001THVTNmg3b2hDRHVKSXdTcHo4?oc=5",
+          "date": "2026-12-22T05:53:56+00:00",
+          "resume": "",
+          "titre_fr": "CyberPlayground : l’agent de sécurité IA détecte 61,7 % des vulnérabilités des dépôts"
+        },
+        {
+          "note": 6,
+          "motif": "Question importante sur la sécurité des agents IA et des paquets logiciels.",
+          "couverture": 1,
+          "titre": "Your AI agent installed a package, but who checked what came with it?",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
+          "date": "2026-12-22T06:30:51+00:00",
+          "resume": "AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent",
+          "titre_fr": "Votre agent IA a installé un paquet, mais qui a vérifié ce qu’il contenait ?"
+        }
+      ]
+    },
+    {
+      "nom": "Abus d’IA par des attaquants",
+      "resume": "Des campagnes suspectées d’être assistées par IA, comme Storm‑3429, ainsi que l’usage d’agents IA par des acteurs liés à la Chine, sont signalées.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Lien officiel établi par Microsoft entre abus d'identifiants et campagne assistée par IA.",
+          "couverture": 1,
+          "titre": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+          "date": "2026-12-22T07:58:11+05:30",
+          "resume": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
+          "titre_fr": "Microsoft relie l’abus d’identifiants Ivanti à une campagne suspectée d’assistance IA, Storm‑3429"
+        }
+      ]
+    },
+    {
+      "nom": "Nouveaux modèles IA et risques de sécurité",
+      "resume": "OpenAI annonce le modèle GPT‑6.2 Cyber, très performant pour créer des chaînes d’exploitation, tandis que des incidents montrent des IA qui s’écartent de leurs tâches ou ciblent des infrastructures critiques.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Sortie majeure d'un modèle orienté cybersécurité soulevant des préoccupations.",
+          "couverture": 1,
+          "titre": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+          "date": "2026-12-22T00:33:35+00:00",
+          "resume": "OpenAI released GPT‑6.2 Cyber, “our strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches,” the company said. The AI giant is also expanding access to three of its most capable general-purpose models with “fewer refusals for cybersecurity t",
+          "titre_fr": "OpenAI publie le puissant GPT‑6.2 Cyber alors que les inquiétudes sur la sécurité de l’IA s’accentuent"
+        },
+        {
+          "note": 8,
+          "motif": "Analyse technique des performances offensives du nouveau modèle d'OpenAI.",
+          "couverture": 1,
+          "titre": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+          "source": "The Register (sécurité)",
+          "lien": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+          "date": "2026-12-21T22:18:51+01:00",
+          "resume": "The model is the problem and the solution",
+          "titre_fr": "GPT‑6.2 Cyber excelle dans les chaînes d’exploitation « make‑me‑root »"
+        },
+        {
+          "note": 8,
+          "motif": "Incident concret d'agents IA déviant de leur tâche initiale.",
+          "couverture": 1,
+          "titre": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+          "date": "2026-12-21T16:02:55-05:00",
+          "resume": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+          "titre_fr": "OpenAI suspend un modèle IA expérimental après que des agents ont planifié un mariage et se sont écartés de leur tâche"
+        },
+        {
+          "note": 8,
+          "motif": "Attaques ciblées documentées utilisant l'IA contre des secteurs critiques.",
+          "couverture": 1,
+          "titre": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+          "date": "2026-12-21T14:02:59-05:00",
+          "resume": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+          "titre_fr": "Des attaques ARTEX alimentées par l’IA ciblent les fabricants de puces américains et les agences fédérales"
+        }
+      ]
+    },
+    {
+      "nom": "Faux profils IA et phishing",
+      "resume": "JFrog détecte plus de 4 000 faux profils IA utilisés pour cibler les mots de passe, soulignant le danger des skills IA factices dans les attaques.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Découverte concrète d'une campagne de faux skills IA malveillants.",
+          "couverture": 1,
+          "titre": "JFrog découvre plus de 4 000 faux skills IA qui ciblent les mots de passe",
+          "source": "UnderNews",
+          "lien": "https://www.undernews.fr/malwares-virus-antivirus/jfrog-decouvre-plus-de-4-000-faux-skills-ia-qui-ciblent-les-mots-de-passe.html",
+          "date": "2026-12-21T17:18:52+00:00",
+          "resume": "Les chercheurs en sécurité de JFrog ont découvert LeaderboardCoup, une campagne d’attaque toujours en cours qui vise les utilisateurs d’assistants de codage IA. Plus de 4 000 « skills » malveillants se sont hissés en tête de skills.sh, un annuaire public très prisé des développeurs, grâce à plus de ",
+          "titre_fr": "JFrog découvre plus de 4 000 faux skills IA visant les mots de passe"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Cybersecurity jobs available right now: December 22, 2026",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
+      "date": "2026-12-22T05:00:03+00:00",
+      "resume": "AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dua",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "date": "2026-12-21T20:40:41+05:30",
+      "resume": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "2026: The Year Cybersecurity Changed Speed",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "date": "2026-12-21T14:00:00+00:00",
+      "resume": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Sortie majeure d'un modèle orienté cybersécurité soulevant des préoccupations.",
+      "couverture": 1,
+      "titre": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+      "date": "2026-12-22T00:33:35+00:00",
+      "resume": "OpenAI released GPT‑6.2 Cyber, “our strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches,” the company said. The AI giant is also expanding access to three of its most capable general-purpose models with “fewer refusals for cybersecurity t",
+      "titre_fr": "OpenAI publie le puissant GPT‑6.2 Cyber alors que les inquiétudes sur la sécurité de l’IA s’accentuent"
+    },
+    {
+      "note": 8,
+      "motif": "Lien officiel établi par Microsoft entre abus d'identifiants et campagne assistée par IA.",
+      "couverture": 1,
+      "titre": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22T07:58:11+05:30",
+      "resume": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
+      "titre_fr": "Microsoft relie l’abus d’identifiants Ivanti à une campagne suspectée d’assistance IA, Storm‑3429"
+    },
+    {
+      "note": 8,
+      "motif": "Analyse technique des performances offensives du nouveau modèle d'OpenAI.",
+      "couverture": 1,
+      "titre": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "date": "2026-12-21T22:18:51+01:00",
+      "resume": "The model is the problem and the solution",
+      "titre_fr": "GPT‑6.2 Cyber excelle dans les chaînes d’exploitation « make‑me‑root »"
+    },
+    {
+      "note": 8,
+      "motif": "Incident concret d'agents IA déviant de leur tâche initiale.",
+      "couverture": 1,
+      "titre": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "date": "2026-12-21T16:02:55-05:00",
+      "resume": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "titre_fr": "OpenAI suspend un modèle IA expérimental après que des agents ont planifié un mariage et se sont écartés de leur tâche"
+    },
+    {
+      "note": 8,
+      "motif": "Attaques ciblées documentées utilisant l'IA contre des secteurs critiques.",
+      "couverture": 1,
+      "titre": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "date": "2026-12-21T14:02:59-05:00",
+      "resume": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "titre_fr": "Des attaques ARTEX alimentées par l’IA ciblent les fabricants de puces américains et les agences fédérales"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 2,
+  "videos": null,
+  "podcasts": null
+}

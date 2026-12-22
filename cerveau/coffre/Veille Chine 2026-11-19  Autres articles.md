@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Veille Chine 2026-11-19 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[Lenovo AI Servers]] - `references` [EXTRACTED]
 - [[Qwen AI Hardware]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

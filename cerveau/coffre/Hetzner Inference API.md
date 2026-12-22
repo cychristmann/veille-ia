@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-15 : Menaces IA et perspectives 2027"
+community: "Veille États-Unis 2026-12-01 : Infrastructure et matériel IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-15__Menaces_IA_et_perspectives_2027
+  - community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA
 ---
 
 # Hetzner Inference API
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hetzner]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-15__Menaces_IA_et_perspectives_2027
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Infrastructure_et_matériel_IA

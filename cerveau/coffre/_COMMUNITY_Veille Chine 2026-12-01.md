@@ -1,28 +1,21 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
-- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
-- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
-- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
-- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
-- [[DGA]] - concept - dossiers/2026-11-15-3.md
-- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
-- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
-- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Rennes]] - concept - dossiers/2026-11-15-3.md
-- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
-- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
+- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Gemini Robotics 2.5]] - concept - feuilletons/f-0010.md
+- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,10 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_YouTube]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
 
 ## Top bridge nodes
-- [[ICAID]] - degree 13, connects to 3 communities
-- [[OTAN]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-06]] - degree 6, connects to 3 communities
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
+- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
+- [[China Telecom]] - degree 3, connects to 1 community
+- [[Xing4.1-Preview]] - degree 3, connects to 1 community

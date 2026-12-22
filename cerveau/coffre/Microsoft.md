@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "concept"
-community: "Google"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/SAP
 ---
 
 # Microsoft
@@ -47,9 +47,11 @@ tags:
 - [[John Langford]] - `references` [EXTRACTED]
 - [[Journal du Net]] - `cites` [EXTRACTED]
 - [[Legislative Regulation of AI]] - `references` [EXTRACTED]
+- [[Microsoft Defender]] - `references` [EXTRACTED]
 - [[Microsoft Ignite]] - `references` [EXTRACTED]
 - [[Microsoft Ignite 2026]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Outlook Outage]] - `conceptually_related_to` [EXTRACTED]
+- [[Microsoft Perception]] - `references` [EXTRACTED]
 - [[Ministère de la Justice]] - `references` [EXTRACTED]
 - [[Model Risk Bench]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
@@ -60,6 +62,8 @@ tags:
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Playwright CLI]] - `references` [EXTRACTED]
+- [[Post-Quantum Encryption]] - `references` [EXTRACTED]
+- [[Recursive Self-Improvement (RSI)]] - `references` [EXTRACTED]
 - [[Salesforce in Copilot]] - `references` [EXTRACTED]
 - [[Satya Nadella]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
@@ -81,6 +85,7 @@ tags:
 - [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-21]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
@@ -101,9 +106,10 @@ tags:
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-22  IA et cybersécurité]] - `references` [EXTRACTED]
 - [[Windows 11]] - `implements` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/SAP

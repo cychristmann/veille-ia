@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Doubao"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Doubao
 ---
 
 # Topo Solutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bureau Veritas]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/concept #graphify/EXTRACTED #community/Doubao

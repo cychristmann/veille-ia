@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[思特威]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
+- [[Veille France 2026-11-22  Industrie et infrastructure]] - document - veilles/veille-ia-fr-2026-11-22-t2.md
 
 ## Live Query (requires Dataview plugin)
 

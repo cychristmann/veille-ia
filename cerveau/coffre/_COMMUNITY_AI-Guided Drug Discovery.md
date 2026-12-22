@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Coopérative U]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
+- [[Strava]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
+- [[Veille France 2026-12-20  Adoption industrielle & économique]] - document - veilles/veille-ia-fr-2026-12-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-11 : Éducation et formation à l'IA"
+community: "Veille Chine 2026-12-07 : Infrastructure et puissance de calcul IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+  - community/Veille_Chine_2026-12-07__Infrastructure_et_puissance_de_calcul_IA
 ---
 
 # Verus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LEO Technologies]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Infrastructure_et_puissance_de_calcul_IA

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Isaac Lab]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Microduck Obstacle Avoidance]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Newton]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Fiorano AI Shield]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[Rapid7]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[Veille Sécurité IA 2026-12-19 (Solutions)]] - document - veilles/veille-ia-sec-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

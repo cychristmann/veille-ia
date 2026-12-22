@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t3.md"
 type: "document"
-community: "Rongshu Investment"
+community: "米哈游"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Rongshu_Investment
+  - community/米哈游
 ---
 
 # Veille Chine 2026-11-10 : Régulation et gouvernance de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[复旦发展研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Rongshu_Investment
+#graphify/document #graphify/EXTRACTED #community/米哈游

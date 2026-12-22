@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-19-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-10 : Autres articles"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-10__Autres_articles
+  - community/Hypothèse_de_Riemann
 ---
 
 # Government Accountability Project
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Congress]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "document"
-community: "Ripik.ai"
+community: "Citrini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ripikai
+  - community/Citrini
 ---
 
 # Feuilleton : Projet de loi américain KYC pour modèles IA open source
 
-#graphify/document #graphify/EXTRACTED #community/Ripikai
+#graphify/document #graphify/EXTRACTED #community/Citrini

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t3.md"
 type: "concept"
-community: "Sun Junhan"
+community: "Hetzner"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sun_Junhan
+  - community/Hetzner
 ---
 
 # Dictator (Telegram Assistant)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Telegram]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan
+#graphify/concept #graphify/EXTRACTED #community/Hetzner

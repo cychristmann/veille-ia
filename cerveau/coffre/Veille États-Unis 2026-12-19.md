@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-05 : IA dans les médias"
+community: "Veille États-Unis 2026-11-24 : Marchés financiers & Investissements"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
+  - community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
 ---
 
 # Veille États-Unis 2026-12-19
@@ -17,4 +17,4 @@ tags:
 - [[Privacy And Security Considerations When Deploying Agentic AI]] - `references` [EXTRACTED]
 - [[UW Nobel laureate apologizes after AI review flags papers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements

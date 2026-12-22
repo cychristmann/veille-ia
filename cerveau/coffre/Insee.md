@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-26 : Applications industrielles"
+community: "Veille IA US 2026-12-03 T2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
+  - community/Veille_IA_US_2026-12-03_T2
 ---
 
 # Insee
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2

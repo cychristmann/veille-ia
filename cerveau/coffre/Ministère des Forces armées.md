@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-3.md"
 type: "concept"
-community: "Veille France 2026-12-17 : Industrie et financement"
+community: "Veille Sécurité IA 2026-12-12 T3"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-12-17__Industrie_et_financement
+  - community/Veille_Sécurité_IA_2026-12-12_T3
 ---
 
 # Ministère des Forces armées
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[HypAIRion]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-17__Industrie_et_financement
+#graphify/concept #graphify/INFERRED #community/Veille_Sécurité_IA_2026-12-12_T3

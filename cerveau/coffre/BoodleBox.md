@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Delaware Proposal"
+community: "Veille France 2026-12-01 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Delaware_Proposal
+  - community/Veille_France_2026-12-01__Autres_articles
 ---
 
 # BoodleBox
 
-#graphify/concept #graphify/EXTRACTED #community/Delaware_Proposal
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Autres_articles

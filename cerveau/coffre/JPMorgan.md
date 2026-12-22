@@ -21,5 +21,6 @@ tags:
 - [[Veille États-Unis 2026-11-18 (T1)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/JPMorgan

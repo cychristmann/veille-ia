@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-18-t4.md"
+source_file: "veilles/veille-ia-dev-2026-12-15-t2.md"
 type: "concept"
 community: "Elon Musk"
 tags:

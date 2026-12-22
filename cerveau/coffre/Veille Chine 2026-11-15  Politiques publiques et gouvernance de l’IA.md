@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t6.md"
 type: "document"
-community: "Tencent"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Alibaba
 ---
 
 # Veille Chine 2026-11-15 : Politiques publiques et gouvernance de l’IA
@@ -16,4 +16,4 @@ tags:
 - [[Samsung SDI]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent
+#graphify/document #graphify/EXTRACTED #community/Alibaba

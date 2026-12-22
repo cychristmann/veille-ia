@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t1.md"
 type: "document"
-community: "Veille France 2026-11-10 : Financement, marchés et IPO"
+community: "Dossier : IA générative : un nouveau vecteur de menaces nucléaires"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+  - community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires
 ---
 
 # Veille États-Unis 2026-11-19 : Financement et mouvements de marché
@@ -18,4 +18,4 @@ tags:
 - [[Lenovo]] - `references` [EXTRACTED]
 - [[Noetik]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+#graphify/document #graphify/EXTRACTED #community/Dossier__IA_générative__un_nouveau_vecteur_de_menaces_nucléaires

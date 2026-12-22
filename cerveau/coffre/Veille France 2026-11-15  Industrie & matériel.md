@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t1.md"
 type: "document"
-community: "AI Infrastructure"
+community: "NVIDIA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Infrastructure
+  - community/NVIDIA
 ---
 
 # Veille France 2026-11-15 : Industrie & matériel
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[SMIC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Infrastructure
+#graphify/document #graphify/EXTRACTED #community/NVIDIA

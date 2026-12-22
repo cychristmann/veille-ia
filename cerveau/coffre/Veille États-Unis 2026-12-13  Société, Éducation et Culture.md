@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t4.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-12 T3"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-12_T3
+  - community/Alibaba
 ---
 
 # Veille États-Unis 2026-12-13 : Société, Éducation et Culture
@@ -16,4 +16,4 @@ tags:
 - [[AI-generated content]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12_T3
+#graphify/document #graphify/EXTRACTED #community/Alibaba

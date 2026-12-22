@@ -12,7 +12,7 @@ members: 13
 - [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-20-t5.md
 - [[Claude Duet]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
 - [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[LLM]] - code - veilles/veille-ia-dev-2026-12-11-t7.md
+- [[LLM]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
 - [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
 - [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
 - [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
@@ -30,11 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_3]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Datasette_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  Modèles et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 
 ## Top bridge nodes

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "concept"
-community: "ChatGPT"
+community: "Veille États-Unis 2026-11-17 : Applications sectorielles de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_États-Unis_2026-11-17__Applications_sectorielles_de_lIA
 ---
 
 # ChatGPT
@@ -44,11 +44,13 @@ tags:
 - [[Veille France 2026-12-10  IA et économiefinance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-14  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-22  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Impact culturel et médiatique de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-10  Santé et Médecine]] - `references` [EXTRACTED]
 - [[Visa]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Applications_sectorielles_de_lIA

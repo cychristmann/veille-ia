@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-13 (T5)"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-13_T5
+  - community/Veille_Chine_2026-11-20
 ---
 
 # Gabbo (AI Toy)
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Jouets dotés de chatbots IA]] - `references` [EXTRACTED]
 - [[Université de Cambridge]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

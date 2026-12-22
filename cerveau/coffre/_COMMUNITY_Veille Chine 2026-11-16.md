@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[AI Fraud and Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
-- [[AI Market Dynamics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
-- [[AI Regulation and Ethics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
-- [[Veille Chine 2026-11-16]] - document - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 

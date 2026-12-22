@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # USA
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
-- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
-- [[Pékin]] - concept - dossiers/2026-11-12-1.md
-- [[USA]] - concept - dossiers/2026-11-28-3.md
+- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[AIVA]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,13 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Donald Trump_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
 
 ## Top bridge nodes
-- [[USA]] - degree 4, connects to 3 communities
-- [[Megaspeed]] - degree 3, connects to 1 community
-- [[Alice Huang]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
+- [[Volcano Engine]] - degree 2, connects to 1 community

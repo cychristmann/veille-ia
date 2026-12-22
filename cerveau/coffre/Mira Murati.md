@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t3.md"
 type: "concept"
-community: "Mira Murati"
+community: "Veille États-Unis 2026-11-16 : Sécurité, éthique et marché financier"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mira_Murati
+  - community/Veille_États-Unis_2026-11-16__Sécurité_éthique_et_marché_financier
 ---
 
 # Mira Murati
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Thinking Machines]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mira_Murati
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16__Sécurité_éthique_et_marché_financier

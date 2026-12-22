@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-20-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
 community: "Ant"
 tags:
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Ant]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Éducation & Médias]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-22]] - `cites` [EXTRACTED]
 - [[Xiaomi AI Glasses Pro]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Ant

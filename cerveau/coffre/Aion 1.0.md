@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-27-t1.md"
 type: "concept"
-community: "Spyro: A Realm Beyond"
+community: "Aion 1.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Spyro_A_Realm_Beyond
+  - community/Aion_10
 ---
 
 # Aion 1.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Phi Silica]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Spyro_A_Realm_Beyond
+#graphify/concept #graphify/EXTRACTED #community/Aion_10

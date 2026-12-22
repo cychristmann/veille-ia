@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "YouTube"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/YouTube
+  - community/AI_Agents
 ---
 
 # Examen des comptables fiscalistes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Corée du Sud]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/YouTube
+#graphify/concept #graphify/INFERRED #community/AI_Agents

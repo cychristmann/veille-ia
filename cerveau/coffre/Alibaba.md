@@ -14,6 +14,7 @@ tags:
 - [[Apex Enterprise Solutions]] - `references` [EXTRACTED]
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[HappyWan]] - `references` [EXTRACTED]
+- [[Moonshot AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OPPO]] - `conceptually_related_to` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
@@ -30,5 +31,6 @@ tags:
 - [[Veille Chine 2026-12-09  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-09  Infrastructure et industrie]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-22]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Alibaba

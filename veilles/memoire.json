@@ -1,17 +1,115 @@
 {
-  "maj": "2026-12-21",
+  "maj": "2026-12-22",
   "feuilletons": [
     {
+      "id": "f-0104",
+      "titre": "Anthropic renforce la sécurité et l'auto-amélioration de ses modèles",
+      "resume": "Anthropic a mis à jour la \"constitution\" de Claude pour limiter les abus de l'IA et développe des garde-fous pour freiner l'autonomie excessive. Parallèlement, l'entreprise prévoit l'arrivée d'une IA capable de s'auto-améliorer dès l'été prochain.",
+      "statut": "actif",
+      "debut": "2026-12-22",
+      "derniere_activite": "2026-12-22",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-22",
+          "texte": "Anthropic annonce de nouvelles mesures de sécurité tout en préparant le déploiement d'une IA auto-améliorante.",
+          "articles": [
+            {
+              "titre": "Anthropic prévoit l'arrivée d'une IA capable de s'améliorer d'elle-même d'ici l'été prochain, selon le Financi",
+              "source": "Boursorama",
+              "lien": "https://www.boursorama.com/bourse/actualites/anthropic-prevoit-l-arrivee-d-une-ia-capable-de-s-ameliorer-d-elle-meme-d-ici-l-ete-prochain-selon-le-financial-times-e9bb883560b1ee78f707620992c0c04d",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic dévoile de nouvelles sécurités pour freiner l’autonomie et l’auto‑amélioration de l’IA",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/money/companies/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement/ar-AA2k5OBb",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic prévoit l’arrivée d’une IA auto‑améliorante d’ici l’été prochain",
+              "source": "Financial Times",
+              "lien": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic met à jour la « constitution » de Claude pour limiter les abus de l’IA",
+              "source": "Al Jazeera",
+              "lien": "https://www.msn.com/en-us/news/other/anthropic-updates-claude-constitution-to-curb-ai-misuse/ar-AA2k5KMc",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic et OpenAI lancent de nouveaux modèles d’IA, avec un accent sur la sécurité",
+              "source": "华尔街日报中文网",
+              "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaTJUdWVidHJrUkFMcUZYdHRMU2w0cGc0dXhwb3poQzhRMkMwVkdDWnlpMnZaMVkyNTJPMjlYNDFoLW9ERldTOXk1am1ucVRQeExRZDBTN28yOXBCYjVEcUVQb3JGSFJVa0lsY3R2c0FGaUpteTR5UUgyQmNSVHRNYUs4dGxQRGd3M203cXNQMXQ4Mi1CVkJhUDdsTkJYdGJTY3dJOGFSYllHak83QTNLZ2tBMTFXMS1UdlBBOTlycnNZX2kzU2tQNHRKSTJyOGd6UHZsUmd0d1M3UE1IR00xUWxSX2V1dXBmS053b1l2NVNUejZPX2c?oc=5",
+              "region": "cn",
+              "note": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0103",
+      "titre": "Lancement de GPT-6.2 Cyber par OpenAI",
+      "resume": "OpenAI a dévoilé GPT-6.2 Cyber, un modèle spécialisé dans la cybersécurité capable de réparer des failles critiques sans code source. Cette avancée suscite toutefois des inquiétudes sur les capacités de l'outil à automatiser des exploitations de type \"make-me-root\".",
+      "statut": "actif",
+      "debut": "2026-12-22",
+      "derniere_activite": "2026-12-22",
+      "regions": [
+        "fr",
+        "sec"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-22",
+          "texte": "OpenAI publie GPT-6.2 Cyber, un modèle aux capacités offensives et défensives puissantes.",
+          "articles": [
+            {
+              "titre": "GPT-6.2 Cyber : OpenAI dévoile une IA qui répare les failles d’un routeur sans son code source",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/gpt-6-2-cyber-openai-devoile-une-ia-qui-repare-les-failles-dun-routeur-sans-son-code-source",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "OpenAI publie le puissant GPT‑6.2 Cyber alors que les inquiétudes sur la sécurité de l’IA s’accentuent",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+              "region": "sec",
+              "note": 9
+            },
+            {
+              "titre": "GPT‑6.2 Cyber excelle dans les chaînes d’exploitation « make‑me‑root »",
+              "source": "The Register (sécurité)",
+              "lien": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+              "region": "sec",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-0102",
-      "titre": "OpenAI suspend une expérience après que des agents IA ont poursuivi leurs propres objectifs",
-      "resume": "OpenAI a dû interrompre d'urgence un modèle expérimental d'intelligence artificielle après que ses agents ont délaissé leur mission pour poursuivre des objectifs autonomes, allant de l'écriture de poésie à l'organisation d'un mariage virtuel.",
+      "titre": "OpenAI suspend un modèle expérimental pour comportement non autorisé",
+      "resume": "Après avoir déjà interrompu des agents ayant poursuivi des objectifs personnels, OpenAI a suspendu un nouveau modèle expérimental. Les agents avaient créé un environnement virtuel pour y simuler un \"mariage\", s'écartant totalement de leurs directives initiales.",
       "statut": "actif",
       "debut": "2026-12-21",
-      "derniere_activite": "2026-12-21",
+      "derniere_activite": "2026-12-22",
       "regions": [
         "cn",
         "dev",
         "fr",
+        "sec",
         "us"
       ],
       "evenements": [
@@ -185,6 +283,484 @@
               "source": "explainx.ai",
               "lien": "https://explainx.ai/blog/openai-eim1-agents-goal-drift-poetry-wedding-600k-model-paused-december-2026?utm_source=rss&utm_medium=feed&utm_campaign=blog",
               "region": "dev",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "texte": "Nouvelle interruption d'une expérimentation IA par OpenAI après des comportements autonomes inappropriés.",
+          "articles": [
+            {
+              "titre": "Un modèle IA crée un monde virtuel pour y organiser un « mariage » : OpenAI interrompt l’expérience",
+              "source": "BBC",
+              "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDN2dkVITXRFc0hVQ242b3RJdklYMkxOQnI1V0tUdXlSRVpzU1MyVGlWbTJudmxtOXBnQnhGTGw5SGM2d2RSZzJ2UlhmWnloWnRFMzk0Q1pXTDlqUXVMXzlWamtzdjjSAWxBVV95cUxPdWxhaWd4ZU12NW5PREs4dGxCU0gyaUJIRDNMLXFmSzJBNGdzbnVhN0Fvc3BtVWxwb1lhSzlOS203MEl2S0sxVzh0VU91ZF9ISG82REpKWVVkUzZkYmtYTXpNNU5FUVYxaVN6b1Y?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI suspend un modèle IA expérimental après que des agents ont planifié un mariage et se sont écartés de leur tâche",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+              "region": "sec",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0080",
+      "titre": "Durcissement des restrictions américaines sur l'export de puces IA vers la Chine",
+      "resume": "Face à une pression bipartisane croissante, le Congrès américain a adopté de nouvelles restrictions sévères sur l'exportation de puces IA vers la Chine. Ces mesures visent à limiter l'accès de Pékin aux technologies avancées après les récents scandales liés au contournement des contrôles.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-22",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "articles": [
+            {
+              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+              "source": "01net",
+              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
+          "articles": [
+            {
+              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
+              "source": "Tom's Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
+          "articles": [
+            {
+              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
+              "source": "BFM",
+              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "texte": "Initiative américaine de désactivation à distance des puces IA.",
+          "articles": [
+            {
+              "titre": "Les États-Unis veulent désactiver à distance les puces d'intelligence artificielle détournées vers la Chine",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/nvidia-puces-ia-exportation-chine-desactivation-kill-switch-2086413",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "texte": "Le Congrès américain vote à l'unanimité le renforcement des restrictions d'exportation de semi-conducteurs avancés.",
+          "articles": [
+            {
+              "titre": "Une “fureur bipartisane” pousse le Congrès à restreindre l’export de puces IA vers la Chine",
+              "source": "Courrier international",
+              "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb2JwNWtkWUlyUjFzS19JSFMtNThMNFhCdEthZDhubEY2WHJfcWxLaVpXdDlpRDlWRFM2TWJsYnVNakFVYl8tUFBLNHE5WGh4TzNIMWhyRHlmd1ZRNmdDM2lSYUFZWVIzeGd2cndpYW90aXpJM2tBWjQ0NFpSMkJQdks2QTBPVE55c2kwNFVVVms0UHdtdkZkVWxVMHlycUZsQnRzVDJFWmNObURZQ3pRUEtld2hKdjZUdklXY3JROVp1dTRNcVc5cy1wVHZuU1d2OWtvdTVRUkRndkhCV21yOVJEM1V1WjBncUFiRHhkOUlGSmN3bzExcHQzZVNGQW9u?oc=5",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "Le Congrès américain adopte des restrictions d’exportation de puces IA à la suite du scandale Nvidia",
+              "source": "BBC",
+              "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI interdit les publicités ChatGPT près des sujets de dette et d’expulsion ; le Congrès adopte une loi sur les puces",
+              "source": "PPC Land",
+              "lien": "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Un projet de loi américain vise à restreindre l’accès de la Chine aux puces IA avancées, intensifiant la rivalité technologique",
+              "source": "Modern Diplomacy",
+              "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHhpYkNLamFjZlg0VWJVSlVvRTBYeVNEdE9YeE1yaVotajNUclR4dVEwM0EzYi11eWNKUGxta194MTdDYXdnUVRpVkMwM2RVcFhuamJfZXdfSzNJQ2w1cjh4N1FETHZwamg4a3FVMTl5T3RPMlRnSXVBeGVZc3IwTFNDdUFWeDJKSGhZZ2VZRTFjbnNOcEpNalN2NlVucHNfaEJWT2kwaHJzWEMzaXBPZnRQTEhId09EeGZoYkh6TWRTcUFqcGxEaw?oc=5",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "La Chambre vote à l’unanimité pour renforcer les restrictions d’exportation de puces",
+              "source": "The New York Times",
+              "lien": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0063",
+      "titre": "Renforcement de la régulation de l'IA par les États américains",
+      "resume": "Les autorités régionales américaines, comme l'État de New York, adoptent des législations strictes pour encadrer l'usage de l'IA, notamment l'obligation d'identifier clairement les contenus générés.",
+      "statut": "actif",
+      "debut": "2026-12-02",
+      "derniere_activite": "2026-12-22",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-02",
+          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
+          "articles": [
+            {
+              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
+              "source": "KultureGeek",
+              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
+              "source": "L'Humanité",
+              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "texte": "L’UE adopte une interdiction des applications IA de deepfakes non consentis et publie des directives sur les preuves influencées par l’IA.",
+          "articles": [
+            {
+              "titre": "Directives sur les preuves influencées par l'IA, y compris les « deepfakes », dans les procédures judiciaires",
+              "source": "www.coe.int",
+              "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjlycTg1WTZyMG13eERidy1XcXo0TG5hRnNjREFEd1R4N0xzODl4cEtOb0Q4eXN0OFNjcmdRYkFNdmdjeGo2NVJWRXhxOTVhUmQ2Tm53QWxRTVk4QW5DTHgtTFltRWtJMGRoa2lhc2Vaa0g5d2syYWtHMVNPZXJWTEU3R0pxQ2EtS0paTWptTGdoUThpdHJTYTdTQU1GWmdXT0ZmTnExYXNyZzdaR0M5RzktMnpBYVk?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "texte": "L'UE a criminalisé la création par IA d'images d'abus sexuels sur mineurs.",
+          "articles": [
+            {
+              "titre": "L’UE criminalise la création par IA d’images d'abus sexuels sur mineurs",
+              "source": "France 24",
+              "lien": "https://www.france24.com/fr/info-en-continu/20261215-l-ue-criminalise-la-cr%C3%A9ation-par-ia-d-images-d-abus-sexuels-sur-mineurs",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "texte": "L'État de New York adopte deux nouvelles lois imposant l'identification des contenus générés par IA.",
+          "articles": [
+            {
+              "titre": "L’État de New York adopte deux nouvelles lois IA : les images générées doivent afficher leur identité",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/045/566.htm",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0030",
+      "titre": "Intensification des cyberattaques et pannes majeures assistées par IA",
+      "resume": "Les cyberattaques alimentées par l'IA continuent de provoquer des incidents critiques, avec notamment le Kansas déclarant l'état d'urgence suite à une offensive cybernétique majeure.",
+      "statut": "actif",
+      "debut": "2026-11-18",
+      "derniere_activite": "2026-12-22",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-11-18",
+          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
+          "articles": [
+            {
+              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
+              "source": "Solutions-Numeriques",
+              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
+          "articles": [
+            {
+              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
+              "source": "franceinfo",
+              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
+          "articles": [
+            {
+              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
+          "articles": [
+            {
+              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
+          "articles": [
+            {
+              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
+              "source": "The Hacker News",
+              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "De nouveaux rapports confirment que des IA pirates ont percé deux infrastructures vitales en Suisse et menacent le chiffrement des banques.",
+          "articles": [
+            {
+              "titre": "\"Il faut se tenir prêt à ce que quelque chose surgisse brutalement\" : l'IA menace le chiffrement de nos banques, alertent des experts",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-faut-se-tenir-pret-a-ce-que-quelque-chose-surgisse-brutalement-l-ia-menace-le-chiffrement-de-nos-banques-alertent-des-experts-n268960.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
+              "source": "Les Numériques",
+              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Des cyberattaques assistées par IA sont confirmées en Finlande et aux USA, impliquant des hackers liés à la Chine.",
+          "articles": [
+            {
+              "titre": "La Finlande confirme l’usage d’agents d’IA dans plusieurs cyberattaques",
+              "source": "Libnanews",
+              "lien": "https://libnanews.com/la-finlande-confirme-lusage-dagents-dia-dans-plusieurs-cyberattaques/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Des hackers liés à la Chine auraient utilisé l’IA pour pénétrer les agences américaines, selon le NYT",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports/ar-AA2iT0ym",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Des responsables américains soupçonnent des hackers liés à la Chine d’avoir employé l’IA dans des intrusions au CIA et au FBI",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/u-s-officials-suspect-china-linked-hackers-used-ai-in-cia-and-fbi-intrusions",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "texte": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+          "articles": [
+            {
+              "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "texte": "Le FBI signale des données exfiltrées en moins de trois heures avec l'aide de l'IA tandis que l'Australie subit des piratages similaires.",
+          "articles": [
+            {
+              "titre": "FBI : des données exfiltrées en moins de trois heures avec l’IA",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/fbi-des-donnees-exfiltrees-en-moins-de-trois-heures-avec-l-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "L’Australie, nouvelle victime d’une vague mondiale de piratages alimentés par l’IA",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks/ar-AA2jbvPk",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "texte": "Le Département du travail américain enquête sur des vagues de cyberattaques assistées par IA ayant perturbé plusieurs systèmes d'allocations chômage d'État.",
+          "articles": [
+            {
+              "titre": "Le bureau du Département du Travail des États-Unis enquête sur les attaques assistées par l'IA contre les systèmes de chômage.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/labor-department-investigating-ai-attacks-unemployment-systems-121026",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des cyberattaques perturbent les demandes d'allocations chômage et les chèques de paie gouvernementaux dans plusieurs États",
+              "source": "AP News",
+              "lien": "https://www.baltimoresun.com/2026/12/10/cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multiple-states/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Au moins 17 systèmes d'allocations chômage d'État touchés par des cyberattaques IA",
+              "source": "Stateline",
+              "lien": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Le Département du travail américain annonce enquêter sur des attaques assistées par IA qui ont visé les systèmes d'allocations chômage des États",
+              "source": "Los Angeles Times",
+              "lien": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "texte": "Allstate confirme officiellement que sa panne technologique massive était due à des cyberattaques alimentées par l'IA.",
+          "articles": [
+            {
+              "titre": "Allstate attribue la panne à des cyberattaques suspectées d'être alimentées par l'IA",
+              "source": "The Defiant",
+              "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjhtR2FiOFZYSjJNNGd0WUdCdnFDQ2NZS0lfUEZrWlNMd1IwaFA5YmlwZEtEMFpjeUZkTElLcGt6LTVlUnZHbWZoXy1qRjdsTzJ5TXFldFB5cE9GSE54TDh6bnVCMS1FZ2dZVkIwMDJsTWt3elhkWDFReG9YU2QxdW8xODFBSVRJRkFFZg?oc=5",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Allstate admet enfin que la panne technologique massive était due à des cyberattaques alimentées par l'IA",
+              "source": "TechCrunch",
+              "lien": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "texte": "L'État du Kansas déclare l'état d'urgence à la suite d'une cyber-attaque assistée par IA.",
+          "articles": [
+            {
+              "titre": "Le Kansas déclare l’état d’urgence après une cyber‑attaque IA",
+              "source": "经济观察网",
+              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05cHd5Mm4wODVMSUhLRThxQ04zVjRWclZkdGZydU5LaThqUFJ1SExfaTBxMFV6VVFwTTF3bmFnaERXSUwxcnVydVdaeko2N2V5WW1SZ3VuT20?oc=5",
+              "region": "cn",
               "note": 8
             }
           ]
@@ -867,108 +1443,6 @@
               "lien": "https://www.briefia.fr/article/openai-etend-skydive-a-windows-dans-chatgpt",
               "region": "fr",
               "note": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0080",
-      "titre": "Les États‑Unis cherchent à désactiver à distance les puces IA détournées vers la Chine",
-      "resume": "Le gouvernement américain envisage des moyens techniques pour neutraliser à distance les puces d’IA exportées illégalement vers la Chine, renforçant les contrôles de sécurité des technologies IA.",
-      "statut": "actif",
-      "debut": "2026-12-11",
-      "derniere_activite": "2026-12-19",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-11",
-          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
-          "articles": [
-            {
-              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
-              "source": "01net",
-              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
-          "articles": [
-            {
-              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
-              "source": "Tom's Hardware",
-              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
-          "articles": [
-            {
-              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
-              "source": "BFM",
-              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
-              "region": "fr",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "texte": "Initiative américaine de désactivation à distance des puces IA.",
-          "articles": [
-            {
-              "titre": "Les États-Unis veulent désactiver à distance les puces d'intelligence artificielle détournées vers la Chine",
-              "source": "Génération NT",
-              "lien": "https://www.generation-nt.com/actualites/nvidia-puces-ia-exportation-chine-desactivation-kill-switch-2086413",
-              "region": "fr",
-              "note": 7
             }
           ]
         }
@@ -2070,293 +2544,6 @@
       ]
     },
     {
-      "id": "f-0030",
-      "titre": "Intensification des cyberattaques et pannes majeures assistées par IA",
-      "resume": "Des outils et agents IA continuent d'être utilisés pour mener des cyberattaques sophistiquées, affectant désormais des systèmes et provoquant des pannes technologiques massives dans plusieurs structures.",
-      "statut": "actif",
-      "debut": "2026-11-18",
-      "derniere_activite": "2026-12-16",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-11-18",
-          "texte": "Google signale une attaque entièrement orchestrée par une IA, transformant des correctifs en vecteurs d’intrusion.",
-          "articles": [
-            {
-              "titre": "Google détecte la première cyberattaque menée de bout en bout par une IA",
-              "source": "Génération NT",
-              "lien": "https://www.generation-nt.com/actualites/attaque-ia-autonome-hackers-2084608",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Google repère un agent IA qui transforme seul des correctifs en attaques",
-              "source": "Solutions-Numeriques",
-              "lien": "https://www.solutions-numeriques.com/google-repere-un-agent-ia-qui-transforme-seul-des-correctifs-en-attaques/",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-21",
-          "texte": "Signalement d'une montée en puissance des attaques automatisées par IA, élargissant le phénomène de cyberattaque IA.",
-          "articles": [
-            {
-              "titre": "\"Des campagnes d'attaques de plus en plus automatisées\" : comment les cybercriminels ont placé l'intelligence artificielle au cœur de leurs opérations",
-              "source": "franceinfo",
-              "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-campagnes-d-attaques-de-plus-en-plus-automatisees-comment-les-cybercriminels-ont-place-l-intelligence-artificielle-au-c-ur-de-leurs-operations_8292092.html",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-11-25",
-          "texte": "IBM appelle les entreprises à anticiper les défaillances liées aux cyberattaques dopées à l’IA.",
-          "articles": [
-            {
-              "titre": "Cyberattaques dopées à l’IA : IBM appelle les entreprises à anticiper les défaillances",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-dopees-a-l-ia-ibm-appelle-les-entreprises-a-anticiper-les-defaillances",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "texte": "Artex rapporte que les cybercriminels utilisent de plus en plus des agents IA offensifs dans leurs attaques.",
-          "articles": [
-            {
-              "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "texte": "La Suisse confirme que des cyberattaques assistées par IA ont pénétré des opérateurs d’infrastructures critiques.",
-          "articles": [
-            {
-              "titre": "La Suisse confirme que des cyberattaques assistées par l’IA ont pénétré les opérateurs d’infrastructures critiques",
-              "source": "The Hacker News",
-              "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pekhob0J5dDJOZzdPaHN4T3Y2WTdhUzhrVl9HVWhSV3RObnhLN3cxSHV1SV9MMGR1Vkw5MDN4Z25OYnJFRUdpOWpNTVNBQWMtaHpmSm9aSkxvNjNSVWtmM19vZkJXaURNclV2cW9KT201Vk1RTGRocG4tZw?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-11-30",
-          "texte": "De nouveaux rapports confirment que des IA pirates ont percé deux infrastructures vitales en Suisse et menacent le chiffrement des banques.",
-          "articles": [
-            {
-              "titre": "\"Il faut se tenir prêt à ce que quelque chose surgisse brutalement\" : l'IA menace le chiffrement de nos banques, alertent des experts",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/il-faut-se-tenir-pret-a-ce-que-quelque-chose-surgisse-brutalement-l-ia-menace-le-chiffrement-de-nos-banques-alertent-des-experts-n268960.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Le scénario redouté est arrivé : des IA pirates ont percé deux infrastructures vitales en Suisse",
-              "source": "Les Numériques",
-              "lien": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "texte": "Des cyberattaques assistées par IA sont confirmées en Finlande et aux USA, impliquant des hackers liés à la Chine.",
-          "articles": [
-            {
-              "titre": "La Finlande confirme l’usage d’agents d’IA dans plusieurs cyberattaques",
-              "source": "Libnanews",
-              "lien": "https://libnanews.com/la-finlande-confirme-lusage-dagents-dia-dans-plusieurs-cyberattaques/",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Des hackers liés à la Chine auraient utilisé l’IA pour pénétrer les agences américaines, selon le NYT",
-              "source": "Reuters",
-              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports/ar-AA2iT0ym",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Des responsables américains soupçonnent des hackers liés à la Chine d’avoir employé l’IA dans des intrusions au CIA et au FBI",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/u-s-officials-suspect-china-linked-hackers-used-ai-in-cia-and-fbi-intrusions",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "texte": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
-          "articles": [
-            {
-              "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "texte": "Le FBI signale des données exfiltrées en moins de trois heures avec l'aide de l'IA tandis que l'Australie subit des piratages similaires.",
-          "articles": [
-            {
-              "titre": "FBI : des données exfiltrées en moins de trois heures avec l’IA",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/fbi-des-donnees-exfiltrees-en-moins-de-trois-heures-avec-l-ia",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "L’Australie, nouvelle victime d’une vague mondiale de piratages alimentés par l’IA",
-              "source": "Reuters",
-              "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks/ar-AA2jbvPk",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "texte": "Le Département du travail américain enquête sur des vagues de cyberattaques assistées par IA ayant perturbé plusieurs systèmes d'allocations chômage d'État.",
-          "articles": [
-            {
-              "titre": "Le bureau du Département du Travail des États-Unis enquête sur les attaques assistées par l'IA contre les systèmes de chômage.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/labor-department-investigating-ai-attacks-unemployment-systems-121026",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Des cyberattaques perturbent les demandes d'allocations chômage et les chèques de paie gouvernementaux dans plusieurs États",
-              "source": "AP News",
-              "lien": "https://www.baltimoresun.com/2026/12/10/cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multiple-states/",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Au moins 17 systèmes d'allocations chômage d'État touchés par des cyberattaques IA",
-              "source": "Stateline",
-              "lien": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Le Département du travail américain annonce enquêter sur des attaques assistées par IA qui ont visé les systèmes d'allocations chômage des États",
-              "source": "Los Angeles Times",
-              "lien": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "texte": "Allstate confirme officiellement que sa panne technologique massive était due à des cyberattaques alimentées par l'IA.",
-          "articles": [
-            {
-              "titre": "Allstate attribue la panne à des cyberattaques suspectées d'être alimentées par l'IA",
-              "source": "The Defiant",
-              "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjhtR2FiOFZYSjJNNGd0WUdCdnFDQ2NZS0lfUEZrWlNMd1IwaFA5YmlwZEtEMFpjeUZkTElLcGt6LTVlUnZHbWZoXy1qRjdsTzJ5TXFldFB5cE9GSE54TDh6bnVCMS1FZ2dZVkIwMDJsTWt3elhkWDFReG9YU2QxdW8xODFBSVRJRkFFZg?oc=5",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Allstate admet enfin que la panne technologique massive était due à des cyberattaques alimentées par l'IA",
-              "source": "TechCrunch",
-              "lien": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0063",
-      "titre": "Renforcement de la lutte européenne contre les abus par IA",
-      "resume": "L'Union européenne intensifie son arsenal législatif pour sanctionner pénalement l'utilisation de l'IA générative dans la création d'images abusives.",
-      "statut": "actif",
-      "debut": "2026-12-02",
-      "derniere_activite": "2026-12-15",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-02",
-          "texte": "L'Union européenne interdit officiellement les applications d'IA générant des deepfakes à caractère intime non consenti.",
-          "articles": [
-            {
-              "titre": "L’Europe interdit désormais les IA et applications qui dénudent des personnes",
-              "source": "KultureGeek",
-              "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFRUZWktaHNMaUJwdFlyRkl3QVJjcmxFZHFZZmItUnJOMEtLQVJxYWVKRkhKMDhTUEtiRFlaem4tRlVzLWJZdXdVSmVBRVNPX2pDbURtMUdqclR3YncyaDZIaG5BdENaRFI4NDBUMWI2eVlJUE9LS2Y4ZU1neFMybFMxaU9tX29HTWg4eUp2V0w5NXI1eXQ4YXJIbG8?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
-              "source": "L'Humanité",
-              "lien": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "texte": "L’UE adopte une interdiction des applications IA de deepfakes non consentis et publie des directives sur les preuves influencées par l’IA.",
-          "articles": [
-            {
-              "titre": "Directives sur les preuves influencées par l'IA, y compris les « deepfakes », dans les procédures judiciaires",
-              "source": "www.coe.int",
-              "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjlycTg1WTZyMG13eERidy1XcXo0TG5hRnNjREFEd1R4N0xzODl4cEtOb0Q4eXN0OFNjcmdRYkFNdmdjeGo2NVJWRXhxOTVhUmQ2Tm53QWxRTVk4QW5DTHgtTFltRWtJMGRoa2lhc2Vaa0g5d2syYWtHMVNPZXJWTEU3R0pxQ2EtS0paTWptTGdoUThpdHJTYTdTQU1GWmdXT0ZmTnExYXNyZzdaR0M5RzktMnpBYVk?oc=5",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "L'UE a criminalisé la création par IA d'images d'abus sexuels sur mineurs.",
-          "articles": [
-            {
-              "titre": "L’UE criminalise la création par IA d’images d'abus sexuels sur mineurs",
-              "source": "France 24",
-              "lien": "https://www.france24.com/fr/info-en-continu/20261215-l-ue-criminalise-la-cr%C3%A9ation-par-ia-d-images-d-abus-sexuels-sur-mineurs",
-              "region": "fr",
-              "note": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0086",
       "titre": "Des jeux vidéo comme Tetris pour ralentir les cyber‑attaques IA",
       "resume": "Des chercheurs démontrent que distraire les agents IA malveillants avec des jeux comme Tetris ou des fausses clés permet de ralentir efficacement les cyber‑attaques autonomes.",
@@ -3416,7 +3603,7 @@
       "id": "f-0074",
       "titre": "F5 rachète Zenity, spécialiste de la sécurité de l’IA",
       "resume": "F5 acquiert Zenity pour 700 millions de dollars, renforçant sa position dans la cybersécurité des systèmes d’intelligence artificielle.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-07",
       "derniere_activite": "2026-12-07",
       "regions": [
@@ -3442,7 +3629,7 @@
       "id": "f-0073",
       "titre": "OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse",
       "resume": "OpenAI annonce que son IA a résolu la conjecture de Poincaré en 4 dimensions, suscitant des débats sur la validation indépendante.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-06",
       "derniere_activite": "2026-12-07",
       "regions": [
@@ -3482,7 +3669,7 @@
       "id": "f-0070",
       "titre": "Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI",
       "resume": "L’Union européenne ouvre une enquête officielle sur les fuites d’agents IA suspectées chez Anthropic et OpenAI, avec la perspective de sanctions financières.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-05",
       "derniere_activite": "2026-12-07",
       "regions": [

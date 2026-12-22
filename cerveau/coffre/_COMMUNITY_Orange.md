@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Orange
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t6.md
+- [[AST SpaceMobile]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Amnon Shashua]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Corma]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Gina Raimondo]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Rocket Lab]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
+- [[SoundHound AI]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - document - veilles/veille-ia-us-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Amazon]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Ollama_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-10]] - degree 8, connects to 4 communities
-- [[Orange]] - degree 4, connects to 1 community
-- [[Nokia]] - degree 4, connects to 1 community
-- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
-- [[Neysa Networks]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - degree 11, connects to 4 communities
+- [[Decart]] - degree 7, connects to 3 communities
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 2 communities

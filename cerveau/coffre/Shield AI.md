@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-12-t3.md"
-type: "code"
-community: "Veille États-Unis 2026-12-06"
+source_file: "feuilletons/f-0020.md"
+type: "concept"
+community: "Veille États-Unis 2026-11-08"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/Veille_États-Unis_2026-11-08
 ---
 
 # Shield AI
@@ -16,4 +16,4 @@ tags:
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-12 (Défense)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "GMKtec Evo-X2"
+community: "Feuilleton : l'IA agentique accélère les cyberattaques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GMKtec_Evo-X2
+  - community/Feuilleton__lIA_agentique_accélère_les_cyberattaques
 ---
 
 # IBOU
 
-#graphify/concept #graphify/EXTRACTED #community/GMKtec_Evo-X2
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__lIA_agentique_accélère_les_cyberattaques

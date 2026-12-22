@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-06"
+community: "MiniMax"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/MiniMax
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
@@ -20,4 +20,4 @@ tags:
 - [[科达利]] - `references` [EXTRACTED]
 - [[诺华 (Novartis)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/document #graphify/EXTRACTED #community/MiniMax

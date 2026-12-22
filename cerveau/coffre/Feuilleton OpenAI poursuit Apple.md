@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "document"
-community: "Hootsuite"
+community: "RailCall"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hootsuite
+  - community/RailCall
 ---
 
 # Feuilleton: OpenAI poursuit Apple
 
-#graphify/document #graphify/EXTRACTED #community/Hootsuite
+#graphify/document #graphify/EXTRACTED #community/RailCall

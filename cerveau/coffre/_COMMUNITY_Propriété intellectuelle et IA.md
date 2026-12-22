@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Propriété intellectuelle et IA
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[AI-powered Hacking]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
+- [[Rogue AI Agents]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
+- [[Veille États-Unis 2026-12-20  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

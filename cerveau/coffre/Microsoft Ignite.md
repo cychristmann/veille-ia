@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Google"
+community: "SAP"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Google
+  - community/SAP
 ---
 
 # Microsoft Ignite
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Google
+#graphify/code #graphify/EXTRACTED #community/SAP

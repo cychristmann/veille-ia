@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t5.md"
 type: "concept"
-community: "Nano Banana"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nano_Banana
+  - community/Gemini
 ---
 
 # Nano Banana
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nano_Banana
+#graphify/concept #graphify/EXTRACTED #community/Gemini

@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Veille États-Unis 2026-12-06
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anduril]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Feuilleton Shield AI dévoile le prototype X‑BAT et délègue la navigation à GPT‑6 Astra]] - document - feuilletons/f-0020.md
-- [[Helsing]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Shield AI]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-12 (Défense)]] - document - veilles/veille-ia-us-2026-11-12-t3.md
-- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[AI Stocks]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[AI4.5 Chip]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Data Centers]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
+- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
+- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
+- [[NSF]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Tesla]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Veille États-Unis 2026-12-06]] - document - veilles/veille-ia-us-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17  Industrie et financement_1]]
+- 1 edge to [[_COMMUNITY_Ollama_1]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_Marvell]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
-- [[Shield AI]] - degree 4, connects to 1 community
-- [[Palantir]] - degree 3, connects to 1 community
-- [[Helsing]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-06]] - degree 11, connects to 7 communities
+- [[Data Centers]] - degree 6, connects to 2 communities
+- [[Tesla]] - degree 4, connects to 2 communities

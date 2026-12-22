@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
+community: "Epic Games"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+  - community/Epic_Games
 ---
 
 # Veille France 2026-12-16 : IA créative et médias
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tim Sweeney]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+#graphify/document #graphify/EXTRACTED #community/Epic_Games

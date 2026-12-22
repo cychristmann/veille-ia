@@ -1,0 +1,1108 @@
+{
+  "region": "sujet",
+  "genere_a": "2026-12-22T07:45:26.568463+01:00",
+  "heures": 48,
+  "nombre_demande": 25,
+  "nombre_articles": 19,
+  "synthese": "Les dernières heures ont été marquées par une série d’annonces autour de Perplexity, dont de nombreuses améliorations produit et de nouvelles capacités techniques. L’entreprise renforce aussi son positionnement commercial grâce à des partenariats stratégiques et des financements importants. Parallèlement, le débat sur la sécurité et le contrôle de l’IA s’intensifie, Perplexity étant citée comme possible levier de régulation. L’ensemble montre une dynamique de croissance rapide tout en soulevant des questions de gouvernance.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont été marquées par une série d’annonces autour de Perplexity, dont de nombreuses améliorations produit et de nouvelles capacités techniques. L’entreprise renforce aussi son positionnement commercial grâce à des partenariats stratégiques et des financements importants. Parallèlement, le débat sur la sécurité et le contrôle de l’IA s’intensifie, Perplexity étant citée comme possible levier de régulation. L’ensemble montre une dynamique de croissance rapide tout en soulevant des questions de gouvernance."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "ActuIA": [
+      15,
+      0,
+      0,
+      "2026-12-18"
+    ],
+    "Le Big Data": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "Blog du Modérateur": [
+      30,
+      0,
+      5,
+      "2026-12-22"
+    ],
+    "Siècle Digital": [
+      20,
+      0,
+      6,
+      "2026-12-21"
+    ],
+    "Numerama": [
+      15,
+      0,
+      15,
+      "2026-12-22"
+    ],
+    "Frandroid": [
+      15,
+      0,
+      15,
+      "2026-12-22"
+    ],
+    "Journal du Geek": [
+      30,
+      0,
+      30,
+      "2026-12-22"
+    ],
+    "01net": [
+      30,
+      0,
+      30,
+      "2026-12-22"
+    ],
+    "Les Numériques": [
+      40,
+      0,
+      40,
+      "2026-12-22"
+    ],
+    "ZDNet": [
+      50,
+      0,
+      23,
+      "2026-12-21"
+    ],
+    "Clubic": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "Presse-citron": [
+      30,
+      0,
+      30,
+      "2026-12-22"
+    ],
+    "Next": [
+      50,
+      0,
+      15,
+      "2026-12-21"
+    ],
+    "Korben": [
+      57,
+      0,
+      11,
+      "2026-12-21"
+    ],
+    "Maddyness": [
+      10,
+      0,
+      2,
+      "2026-12-21"
+    ],
+    "FrenchWeb": [
+      30,
+      0,
+      0,
+      "2026-12-19"
+    ],
+    "JDN": [
+      60,
+      0,
+      33,
+      "2026-12-22"
+    ],
+    "Le Monde Pixels": [
+      20,
+      0,
+      12,
+      "2026-12-22"
+    ],
+    "Brief IA": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "La Crème Du Gaming": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "Martin Cid Magazine": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "Foro3D": [
+      200,
+      0,
+      200,
+      "2026-12-22"
+    ],
+    "Servicesmobiles.fr": [
+      20,
+      0,
+      17,
+      "2026-12-21"
+    ],
+    "Le Monde Informatique": [
+      50,
+      0,
+      12,
+      "2026-12-21"
+    ],
+    "Le Figaro (High-Tech)": [
+      20,
+      0,
+      6,
+      "2026-12-21"
+    ],
+    "BlogNT": [
+      10,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "Business AM": [
+      100,
+      0,
+      92,
+      "2026-12-22"
+    ],
+    "Quartz en Français": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "NeoTeo": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "lefilia.fr": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "TechCrunch": [
+      20,
+      1,
+      16,
+      "2026-12-21"
+    ],
+    "The Verge": [
+      10,
+      0,
+      7,
+      "2026-12-21"
+    ],
+    "Wired": [
+      10,
+      0,
+      6,
+      "2026-12-21"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      4,
+      "2026-12-21"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      1,
+      "2026-12-21"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      8,
+      "2026-12-21"
+    ],
+    "Engadget": [
+      20,
+      0,
+      20,
+      "2026-12-22"
+    ],
+    "CNBC": [
+      30,
+      0,
+      16,
+      "2026-12-22"
+    ],
+    "The New York Times": [
+      32,
+      0,
+      5,
+      "2026-12-21"
+    ],
+    "The Information": [
+      20,
+      0,
+      13,
+      "2026-12-22"
+    ],
+    "Cisco Blogs": [
+      9,
+      0,
+      8,
+      "2026-12-21"
+    ],
+    "SC Media": [
+      10,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "SiliconANGLE": [
+      30,
+      0,
+      17,
+      "2026-12-22"
+    ],
+    "The Decoder": [
+      10,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "MarkTechPost": [
+      10,
+      0,
+      2,
+      "2026-12-21"
+    ],
+    "Bloomberg Technology": [
+      20,
+      0,
+      20,
+      "2026-12-22"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      0,
+      25,
+      "2026-12-22"
+    ],
+    "CASRAI": [
+      50,
+      0,
+      46,
+      "2026-12-22"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      0,
+      20,
+      "2026-12-22"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      13,
+      "2026-12-21"
+    ],
+    "Mashable": [
+      100,
+      0,
+      83,
+      "2026-12-22"
+    ],
+    "Fortune": [
+      10,
+      0,
+      9,
+      "2026-12-21"
+    ],
+    "PYMNTS.com": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "Startup Fortune": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "Benzinga": [
+      25,
+      0,
+      25,
+      "2026-12-22"
+    ],
+    "GeekWire": [
+      35,
+      0,
+      6,
+      "2026-12-22"
+    ],
+    "TechTarget": [
+      10,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "Crypto Briefing": [
+      0,
+      0,
+      0,
+      ""
+    ],
+    "Superpower Daily": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "PPC Land": [
+      100,
+      0,
+      100,
+      "2026-12-22"
+    ],
+    "量子位": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "IT之家": [
+      60,
+      0,
+      60,
+      "2026-12-22"
+    ],
+    "TechNode": [
+      2000,
+      0,
+      8,
+      "2026-12-22"
+    ],
+    "Pandaily": [
+      20,
+      0,
+      16,
+      "2026-12-22"
+    ],
+    "SCMP Tech": [
+      50,
+      0,
+      12,
+      "2026-12-22"
+    ],
+    "InfoQ.cn": [
+      20,
+      0,
+      20,
+      "2026-12-22"
+    ],
+    "智东西": [
+      20,
+      0,
+      9,
+      "2026-12-22"
+    ],
+    "雷峰网": [
+      20,
+      0,
+      20,
+      "2026-12-22"
+    ],
+    "GitHub Changelog": [
+      10,
+      0,
+      5,
+      "2026-12-21"
+    ],
+    "GitHub Blog": [
+      10,
+      0,
+      2,
+      "2026-12-21"
+    ],
+    "Simon Willison": [
+      30,
+      0,
+      4,
+      "2026-12-21"
+    ],
+    "Hugging Face": [
+      100,
+      0,
+      2,
+      "2026-12-21"
+    ],
+    "Latent Space": [
+      20,
+      0,
+      3,
+      "2026-12-22"
+    ],
+    "The New Stack": [
+      26,
+      0,
+      14,
+      "2026-12-21"
+    ],
+    "InfoQ": [
+      15,
+      0,
+      2,
+      "2026-12-21"
+    ],
+    "InfoWorld": [
+      20,
+      0,
+      3,
+      "2026-12-21"
+    ],
+    "Hacker News": [
+      20,
+      0,
+      20,
+      "2026-12-22"
+    ],
+    "dev.to": [
+      12,
+      0,
+      12,
+      "2026-12-22"
+    ],
+    "OpenAI": [
+      1487,
+      0,
+      5,
+      "2026-12-21"
+    ],
+    "Product Hunt": [
+      50,
+      0,
+      10,
+      "2026-12-20"
+    ],
+    "Vercel": [
+      100,
+      0,
+      11,
+      "2026-12-21"
+    ],
+    "JetBrains AI": [
+      12,
+      0,
+      1,
+      "2026-12-21"
+    ],
+    "Cursor": [
+      50,
+      0,
+      0,
+      "2026-12-07"
+    ],
+    "Ollama": [
+      64,
+      0,
+      0,
+      "2026-11-16"
+    ],
+    "AWS Machine Learning": [
+      20,
+      0,
+      7,
+      "2026-12-21"
+    ],
+    "Towards Data Science": [
+      20,
+      0,
+      3,
+      "2026-12-21"
+    ],
+    "HackerNoon": [
+      20,
+      0,
+      20,
+      "2026-12-21"
+    ],
+    "DevOps.com": [
+      50,
+      0,
+      6,
+      "2026-12-21"
+    ],
+    "IT Brief Australia": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "news.lavx.hu": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "TOKENPOST": [
+      50,
+      0,
+      50,
+      "2026-12-22"
+    ],
+    "KDnuggets": [
+      60,
+      0,
+      54,
+      "2026-12-22"
+    ],
+    "The Register": [
+      50,
+      0,
+      16,
+      "2026-12-22"
+    ],
+    "explainx.ai": [
+      60,
+      0,
+      60,
+      "2026-12-22"
+    ],
+    "The Hacker News": [
+      50,
+      0,
+      13,
+      "2026-12-22"
+    ],
+    "BleepingComputer": [
+      15,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "SecurityWeek": [
+      10,
+      0,
+      10,
+      "2026-12-21"
+    ],
+    "Dark Reading": [
+      50,
+      0,
+      7,
+      "2026-12-21"
+    ],
+    "The Register (sécurité)": [
+      50,
+      0,
+      2,
+      "2026-12-22"
+    ],
+    "Help Net Security": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "CSO Online": [
+      20,
+      0,
+      7,
+      "2026-12-22"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "UnderNews": [
+      20,
+      0,
+      1,
+      "2026-12-21"
+    ],
+    "Google Actualités": [
+      38,
+      38,
+      38,
+      "2026-12-22"
+    ]
+  },
+  "titre_section": "sujet du moment : Perplexity",
+  "themes": [
+    {
+      "nom": "Mises à jour produit et performances",
+      "resume": "Plusieurs titres annoncent des évolutions techniques de Perplexity : mise à jour Decider, refonte de l’API de recherche, ajout de fonctionnalités d’ingénierie, intégration sur Mac, visibilité Falcon, mesures Gemini Helium, lancement du NIM avec NVIDIA et une version générique de la plateforme.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Collaboration majeure avec NVIDIA, fort impact",
+          "couverture": 1,
+          "titre": "NVIDIA announces Perplexity’s NIM debut with Decider",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1NSTJIZ0ZOS3g1c2hXd3BSSHNGOGhKQkRwcWRtekpaME82RlZZb1doSmJHbUxJaHc3dFVBdlgwakkxUQ?oc=5",
+          "date": "2026-12-21T09:06:16+00:00",
+          "resume": "",
+          "titre_fr": "NVIDIA annonce les débuts du NIM de Perplexity avec Decider"
+        },
+        {
+          "note": 7,
+          "motif": "Amélioration majeure de l'indexation avec 100 M de documents",
+          "couverture": 1,
+          "titre": "Perplexity Rebuilds Search API Around a 100B-Document Live Index",
+          "source": "Unite.AI",
+          "lien": "https://www.unite.ai/perplexity-rebuilds-search-api-around-a-100b-document-live-index/",
+          "date": "2026-12-21T17:30:06+00:00",
+          "resume": "Perplexity has released a rebuilt Search API that gives developers a 100-billion-document live index while keeping the pplx fast tier at $1 per 1,000 requests. The December 21, 2026 update targets AI ...",
+          "titre_fr": "Perplexity reconstruit son API de recherche autour d’un index en direct de 100 milliards de documents"
+        },
+        {
+          "note": 6,
+          "motif": "Mise à jour fonctionnelle du produit, peu d'impact majeur",
+          "couverture": 1,
+          "titre": "Perplexity’s Decider update cuts to the passage",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9zRXJRSzVHbWdrbUhGbFZpNm9nZjVRYzRFa0phOHpiaXlqZmJ2WFRYblN2ZVJkM0M0d1VhMFhjWm9tUQ?oc=5",
+          "date": "2026-12-21T22:27:59+00:00",
+          "resume": "",
+          "titre_fr": "Mise à jour Decider de Perplexity : réduction du passage"
+        },
+        {
+          "note": 5,
+          "motif": "Nouvelle fonctionnalité ciblée développeurs Mac",
+          "couverture": 1,
+          "titre": "Perplexity for Mac Lets Developers Import Projects From Codex and Claude Code - AppleMagazine",
+          "source": "AppleMagazine",
+          "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VZmQ5SkptNzlCSGpUcFh2bW82XzUyc1JzcFFzUUtRRHlnSU9JckxQbEtpd2tQcjd2WjlfMF96T0hrUjZlcHhLYWYzTDAtYVM5QWFjbl8xVngwb0lrbzJJVHQxQVZhTG5xWEtGMDBzV3V1b3FvUWpqMERn0gF_QVVfeXFMTjIzdW5uMFMxMy1zQmU0NkpmVERNUUNhandDLWtoUE9YMEJHUkstc05kUzZxc2pYMnNoMmxBRENqMkhqV05sMXRSbVJXVV8xa0l5SUZEeDVXdlh5WXdSbHhMY3NZTUxSTllVczFPdkREazJ4SE9USlR6VXlMZHFsMA?oc=5",
+          "date": "2026-12-21T15:03:04+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity pour Mac permet aux développeurs d’importer des projets depuis Codex et Claude Code – AppleMagazine"
+        },
+        {
+          "note": 5,
+          "motif": "Amélioration technique du sandbox IA, source niche",
+          "couverture": 1,
+          "titre": "Perplexity Adds Falcon Visibility to Its Agentic AI Sandbox",
+          "source": "futurumgroup.com",
+          "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmtveTZ0VkZPZXMxaERTREk1cnRpSU54alJkRHNKLXl2YnpiMjZJU1NVMm5od0VrUFV0RGJvSUtDQ0s4UnA2OERpWm9PTTlXQzl6RXVrVG1zOUNnajJZSk9VNEhhSHJtTmpLblhfX0pNWWVndTI4ZWxTWm5LcU9iZEE5eGRaampucUYzSGt6ZWEwU2FRUDlzc09R?oc=5",
+          "date": "2026-12-21T12:10:56+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity ajoute la visibilité Falcon à son bac à sable d’IA agentique"
+        },
+        {
+          "note": 4,
+          "motif": "Information interne peu d'impact externe",
+          "couverture": 1,
+          "titre": "Perplexity pitches 12 engineering Teammates for code review and on-call chores",
+          "source": "Digg",
+          "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE91cGxUN2NJMHRNbklCTHpfV0cxUXdaTjB1SFJQWVpHT24yS0UzVjg4Y2FreFFfT1FPbWkzazJTUTNYUQ?oc=5",
+          "date": "2026-12-21T17:00:55+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity mobilise 12 ingénieurs pour la révision de code et les tâches d’astreinte"
+        },
+        {
+          "note": 4,
+          "motif": "Analyse statistique peu centrale",
+          "couverture": 1,
+          "titre": "Gemini Helium on Perplexity: What 23.3% vs 16.3% Means",
+          "source": "OrcaRouter",
+          "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ0g4cDdETkRVdWNocWVKRFNlMzhvdzJBMWk1LTVXRkd4UGMtLWhCNm1KUUdvZi1WY21IZUtxTXRCQzBVcTE3Z291NEJZbW1jVlBCb1MzT2dSR3VUNFNwOS1aSFhjbUhjekFSOGExZVFnN3BIcTFiVDNxLXlrNnVtbmhTMU1Cdw?oc=5",
+          "date": "2026-12-21T10:38:29+00:00",
+          "resume": "",
+          "titre_fr": "Gemini Helium sur Perplexity : que signifient 23,3 % contre 16,3 % ?"
+        },
+        {
+          "note": 2,
+          "motif": "Mention très limitée, peu d'information",
+          "couverture": 1,
+          "titre": "Perplexity",
+          "source": "TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcWYxREFWTFYxbzFJYzNrY2RVZTliUGtsLVJCQk9KcVU1SzdTb0ZPQUpCbDIyVmhqdmJJcGt6YzlYM1dlbXd3OGRKa24yOEVWT0J4d2ZSS2tNeGtVTnA4ZnJ5MlJ3WlRSekpzc0E5YkhTNl9xcWpvZUw5ZWJ4RmNvMW1MVk1oa3BqY1hXTmMyWl91U1ZRY3VLQk4wUlBJcmNMbERkQ3VfVEE0dG9lY2dPMEpydXNSWVNCa1ZwMF9WTlZtMTNrZEE?oc=5",
+          "date": "2026-12-21T09:15:29+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity"
+        }
+      ]
+    },
+    {
+      "nom": "Partenariats, financements et expansion commerciale",
+      "resume": "Perplexity développe son activité via des alliances et des levées de fonds : collaboration avec CrowdStrike, offre financière de 550 K $, reconnaissance de ses API de recherche, intégration de SnapTrade et le rôle de Johnny Ho dans la croissance interne.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Financement important qui booste l'entreprise",
+          "couverture": 1,
+          "titre": "Perplexity Offers Up to $550K, 4x the US Coder’s Median",
+          "source": "FourWeekMBA",
+          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFFDb0x6Wk1TcXN0UnpTeHhSR0g5dWtzMFE0UDJSczhnNHBHU1VQaXQ5Tm9PS21yWUhyd0dhaEF2MDdWRGdpRm5vUEl4S3phZzd5bXhNaUdqTHpPWEJsQzBvZm9YelFPOGx1NGwxMFFKU1lpU0JIOEdaTFFSekJrWE1xVmlrRGM?oc=5",
+          "date": "2026-12-21T19:32:58+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity propose jusqu’à 550 000 $, soit 4 fois la médiane des programmeurs américains"
+        },
+        {
+          "note": 7,
+          "motif": "Alliance stratégique entre deux acteurs majeurs du secteur",
+          "couverture": 1,
+          "titre": "CrowdStrike Holdings (CRWD) Joins Perplexity Computer, Is The Stock Fully Valued?",
+          "source": "Yahoo Finance",
+          "lien": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-joins-perplexity-220603037.html",
+          "date": "2026-12-21T22:06:03+00:00",
+          "resume": "CrowdStrike Holdings (CRWD) is back in focus after announcing that its Falcon security platform will run inside Perplexity Computer, protecting autonomous AI agents directly where their workloads ...",
+          "titre_fr": "CrowdStrike Holdings (CRWD) rejoint Perplexity Computer : l'action est‑elle pleinement valorisée ?"
+        },
+        {
+          "note": 6,
+          "motif": "Intégration de Perplexity dans le trading, portée financière",
+          "couverture": 1,
+          "titre": "SnapTrade Brings Brokerage Trading to Perplexity",
+          "source": "Akron Beacon Journal",
+          "lien": "https://www.indystar.com/press-release/story/163791/snaptrade-brings-brokerage-trading-to-perplexity/",
+          "date": "2026-12-21T13:50:50+00:00",
+          "resume": "Investors can connect their brokerage accounts, research their holdings and place supported trades in the same ...",
+          "titre_fr": "SnapTrade apporte le trading de courtage à Perplexity"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse culturelle de la diffusion IA, intérêt modéré",
+          "couverture": 1,
+          "titre": "Perplexity's Johnny Ho on Perplexity for Engineering, quadrupling internal PR volume in six months, and why AI diffusion is a cultural problem",
+          "source": "Dealroom",
+          "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVUtwcGNzR2JGR2JSSkxNWko5bmNPUTVTNmRNR2xsUjBvYUxOc0RBS0VFZEdYSjlhb1k4azBLTTgzdmRmS1UzcWRFYlBDaktnT3BTQjZraEJjdFctbjV5UmFGN0hOSXROM2NOY1pBYkdqdlhMU2FDMXFKaWQ1WV90dE9nT3Q4UEJmSll6RDBmZ2lPcllhWXlicDFmQkU3ZkV5bGNjQzR2N0ZwSHVWVXlJSHVKVmVkaHNLT042cDE0VHNMR2hSYnpGdjZSd0Ffb1hGY3VieEtwZUoxUHlQQ0ZjejJMdFBkbUF0VDVCd28zdmw1NFJTdm5iRFVRZHBLSkthNUFqWQ?oc=5",
+          "date": "2026-12-21T13:07:22+00:00",
+          "resume": "",
+          "titre_fr": "Johnny Ho de Perplexity sur Perplexity for Engineering, quadruplement du volume interne de RP en six mois, et pourquoi la diffusion de l’IA est un problème culturel"
+        },
+        {
+          "note": 3,
+          "motif": "Promotion sans preuve d'innovation réelle",
+          "couverture": 1,
+          "titre": "Perplexity has best search APIs worldwide, Aravind Srinivas says",
+          "source": "Traders Union",
+          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEI3WW9ZMTdPal9xQjBSUmd4Y3lTSllJbUlUc2kwbmlVdEJDUHRDUzJPWjZoM05lb3FZMkRUZEVSSTBwVnhqMkt1eWVYWHVGczNIMjhKRzdFak1UaGlZeWZsN0FsdHAwUVNlMGJYSU56REZSTlFkMEZXRkNHZ05aWHpRdmtXVWEzM2ZCcVl1Zw?oc=5",
+          "date": "2026-12-21T17:30:33+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity possède les meilleures API de recherche au monde, selon Aravind Srinivas"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité, gouvernance et limites de l'IA",
+      "resume": "Des articles s’interrogent sur la détectabilité de Perplexity, son usage comme métrique de pacing par OpenAI, les limites perçues, les risques et les ateliers de discussion autour de la régulation et de la sécurité de l’IA.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Proposition majeure de régulation IA par OpenAI, source reconnue",
+          "couverture": 2,
+          "titre": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+          "source": "TechCrunch",
+          "lien": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "date": "2026-12-21T14:34:10+00:00",
+          "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "titre_fr": "OpenAI pense que la « perplexité » pourrait imposer une vitesse limite à l’IA — les chercheurs pointent des angles morts"
+        },
+        {
+          "note": 6,
+          "motif": "Débat sur régulation IA, pertinence sectorielle",
+          "couverture": 1,
+          "titre": "OpenAI wants perplexity to pace AI development, but researchers see blind spots",
+          "source": "Crypto Briefing",
+          "lien": "https://cryptobriefing.com/openai-perplexity-ai-speed-limit-blind-spots/",
+          "date": "2026-12-21T15:29:03+00:00",
+          "resume": "OpenAI's Jakub Pachocki proposes perplexity as a shared AI speed limit, but METR found GPT-4o and o1 scored identically despite big skill gaps.",
+          "titre_fr": "OpenAI souhaite que Perplexity régule le développement de l’IA, mais les chercheurs soulignent des angles morts"
+        },
+        {
+          "note": 6,
+          "motif": "Évaluation des limites de Perplexity avec données OpenAI/Anthropic",
+          "couverture": 1,
+          "titre": "OpenAI and Anthropic data highlight perplexity’s limits as a proposed measure for pacing AI development.",
+          "source": "Pluang",
+          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM216VDJ5UHNCaEtYSEFPR1M5akdQS041Z3JuMVBtTUo0TXFOYkZjUlctNlJVQVg1N0VqYnFWUi1YeEc4dkd6eUZmdHR4WG9YM3JXdmFyb1lWRDZCM3Y1SGhxN2pSaGRUemRaR1JsVC14UW40YWpKc1VBbHptVUF2ck8tZk92bTA?oc=5",
+          "date": "2026-12-21T14:44:24+00:00",
+          "resume": "",
+          "titre_fr": "Les données d’OpenAI et d’Anthropic soulignent les limites de Perplexity comme mesure proposée pour réguler le développement de l’IA"
+        },
+        {
+          "note": 4,
+          "motif": "Discussion sur détectabilité, peu d'impact concret",
+          "couverture": 1,
+          "titre": "Is Perplexity Detectable? What AI Detectors and Teachers See in 2026",
+          "source": "Undetectable AI",
+          "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FUWVGOEtsSG56N3RFTjZpdTZGQXIxUDlmSVBILU5Lc0JpX2d1REUtVDVqaHNaX3JsQjJOVFFmN1dOYURQS2ZzWW5KWndWTWxXczJBYkVTN3l0aW9WVEhhcjhRUU0?oc=5",
+          "date": "2026-12-21T20:00:00+00:00",
+          "resume": "",
+          "titre_fr": "Perplexity est‑elle détectable ? Ce que les détecteurs d'IA et les enseignants voient en 2026"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion peu fiable, source douteuse",
+          "couverture": 1,
+          "titre": "OpenAI and perplexity: limits on AI development and safety",
+          "source": "KarloBag.eu",
+          "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObi1UcXV1ZUdHVFdiVTRTX2dYb1BTT1NxbEN6TWo1S1VWNnpoZWMzSVBaNFYzY05hTUNFV2g3NmZ1aFZ1OXRESWg0SlkxcTF5WTdNczBXNGxKR01Tcm9qaEdBS1hFLTFRam45MmhYMkhwQ0FrOThaU0xlZjJJcm9ONWRrOHpfcUJCdlpsN0NRbVhVWHpKMUNTeHpRVlpTejB5WjJvNHN1OHk4Sjd0YzFzLUpDUFVlMjFlRUNVS0Jn?oc=5",
+          "date": "2026-12-21T15:27:48+00:00",
+          "resume": "",
+          "titre_fr": "OpenAI et Perplexity : limites du développement et de la sécurité de l’IA"
+        },
+        {
+          "note": 4,
+          "motif": "Atelier informatif sans nouveauté substantielle",
+          "couverture": 1,
+          "titre": "A workshop on ChatGPT, Claude and Perplexity",
+          "source": "The Tech Buzz",
+          "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVlSRGlDcWxjRUMzcDVUUkF6bnBTLWtRNmo3U3JCTTRnQmpnWkNTeTZ3T3JoSm9pUmhVQlhNMGlYeERmcTl4cE4wa1lpOFBQaGpBUmJlQnV2SlBTa3dqZUZ1Skl1ZzZ1TnA3VzEtNU5KVW91Y1VCbmlyZGhEQWpmdjJKQ1NZRXh1RV9Cazc2a3IzTHRMZGMycnJMSGJjSWVTSmo0?oc=5",
+          "date": "2026-12-21T14:16:56+00:00",
+          "resume": "",
+          "titre_fr": "Atelier sur ChatGPT, Claude et Perplexity"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "MBBS, BDS admission test results out today",
+      "source": "The Daily Star",
+      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlZqM3VMNWdMN21kRUx2T2loVURlcFVSNHBjZFlQdXlQMlZhSVdtNnF5UWppNjB4VGF3TzliZ3hSQUVJTEFuRVhBT1pZM2V5YkVSaXNibVQ2UV9IbWw3cENFZDlpdlFtc25pWndaT0pRRHZTOW9XRm1SUFNYY00xZjN0bmxSazM3ZzA1X3FDMkdabmZHcF9SeUMtZkZsaHVHXzlIYmFBY0dYRjRXaXoybXp2NzB1UVk?oc=5",
+      "date": "2026-12-22T06:15:13+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "CrowdStrike Falcon Perplexity Computer Integration: What It Covers",
+      "source": "OrcaRouter",
+      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORGpzbThBOGRNNWIxeXFrVTBRSEU4Mm4ydmNzV1ZCRDFNQmFjRUxKTnAzaGg4dkpWa25qWWhYOVIxQ196NXIxb0xzVkY5dE5yZUZiWnFwdXlwQzE5ZWxSWG15cEViTEFqZlhXTmtBMlV0c0tkbG9FNFlVTDBwQ3hCXzBhR1ppUE90cEhsSWdJMmxLOGVINGV2Wk1BX3FNZTBkRnNR?oc=5",
+      "date": "2026-12-22T01:03:24+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Post claims Claude Code update includes Opus 5.6 and Sonnet 5.6 names",
+      "source": "Digg",
+      "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9LUHRMcExxUTdHSms0bFFDWkZsUVJodVBuRWotWmN2VWpZcGVONVFJV01JSV9lUzhZYmZpcGt2amZKUQ?oc=5",
+      "date": "2026-12-21T23:17:14+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "'Hey ChatGPT' Wake Word Spotted for Samsung Galaxy Phones",
+      "source": "DealNTech",
+      "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYT1FJanZxMDBTR2NCcUlYSWh3R0JjS3FHNzJtOENfcXlVaFlqRmpuTjFEZTN0VElMZTZNYXA5Qm9tZTVTckVDTWpMR2M1cGlCSl8ySm9LZzU1MlowRWU4NGJCbDg4MGUyalVqcHh0clA?oc=5",
+      "date": "2026-12-21T19:26:07+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Another AI employee leaves Google over frontier pacing concerns",
+      "source": "TechCrunch",
+      "lien": "https://www.msn.com/en-us/technology/tech-companies/another-ai-employee-leaves-google-over-frontier-pacing-concerns/ar-AA2k3LuB",
+      "date": "2026-12-21T18:13:37+00:00",
+      "resume": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "7 Best AI Research Assistants in 2027 (Compared)",
+      "source": "SSBCrack",
+      "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oRHpOMVFsRW44bGZuMi1QSmE5NnE0a1F1dHhCYld2UmVLSWVQaWhCUzgyRzhJeGFGUGR4b0JKNlhGLU9VeWQ4dU9rTHVuZ19ScTl4SnVzbTU4cEFWZEN1T1ZXU2E?oc=5",
+      "date": "2026-12-21T15:53:39+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "Statino Adds AI Reporting to Its Cookieless Web Analytics Platform",
+      "source": "USA Today",
+      "lien": "https://www.usatoday.com/press-release/story/63043/statino-adds-ai-reporting-to-its-cookieless-web-analytics-platform/",
+      "date": "2026-12-21T15:39:19+00:00",
+      "resume": "The AI analyst explains traffic in plain language and tracks visits from ChatGPT, Perplexity, and other AI assistants PLOVDIV, Bulgaria, December 21, 2026 (EZ Newswire) — Statino, a cookieless web ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Amazon Opens Door to AI Agent Instinct",
+      "source": "Newsmax",
+      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUFpZXVzQTBOOGxrTXhBZ2xrVmdLYkVOZk5pemI2TnF6UEN3dkJndW16NGFDM0YtZWd4MlpUekpRS1kzUEZSRm1HVHlrVU5XLTNqSUJlY1oxOWV3eUp3U3dNcjd1MFFqdFdJTXdTNmtIX2xGam9kM0tSeVpnYkxIcURGZEdoWk8xM3BjdW1mRmpUdkwt?oc=5",
+      "date": "2026-12-21T15:20:26+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "METR Finds GPT-4o and o1 Had the Same Pretraining Score",
+      "source": "www.tokenpost.com",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PLVcyMzBZUjZ5LXM5cUNULVNuUF81MVlnLTl6LVJuVGU2M3o1ZU1ZY1l4U1FQQ2dLVHdlU0NId3NnTjJPLWg5aXRhTWZxOE1td0g5WFFZMHFLMU0?oc=5",
+      "date": "2026-12-21T14:37:49+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "What Makes a Hotel Website AI-Native? Evidence From Five Independent Hotels Scoring 100/100 in AI-Agent Readiness",
+      "source": "Hospitality Net",
+      "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXVQZE51aWV0a0dTa1l2RzQ4eUwwYjlpQ1pINnYxWEVXWmZwdnBXc2tLQTBJVTNpQWF6dU11T0tMVGgtdlhXM1RuWkhFUDlPQ1VGdzRJUV95NmFIaC1CbTF3YmJVbi1xM3BKOVFlVU1MODVUR3R6cXRTQzU3SjUxQWI2UGFxTW9pRExXSmtiVEVqTFZDUWFtNGpLNnMtRUR3RlRjeXpuNkUzMDNtUFpqNkpOUjNKU0VOWDhtYkR0c0tRX3FPTXZ2OUpPR1R1YlNhek5sNW83OVp5dVFrclN1Sk1PRi1qY1pCdTlET1RSSUhoZw?oc=5",
+      "date": "2026-12-21T14:00:44+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "Chargezen Launches Bellwether, an AI Visibility and Consensus Intelligence Platform for Brands and Agencies",
+      "source": "Newswire",
+      "lien": "https://www.usatoday.com/press-release/story/63027/chargezen-launches-bellwether-an-ai-visibility-and-consensus-intelligence-platform-for-brands-and-agencies/",
+      "date": "2026-12-21T14:00:00+00:00",
+      "resume": "Buyers trust ChatGPT, Claude, Perplexity, and other AI chatbots to decide what to buy. Bellwether helps brands track ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Dipuck Jones, Founder of MentionX, Analyzes 6.7M Tokens of AI Answers About Brands",
+      "source": "Bergen Record",
+      "lien": "https://www.tennessean.com/press-release/story/275065/dipuck-jones-founder-of-mentionx-analyzes-6-7m-tokens-of-ai-answers-about-brands/",
+      "date": "2026-12-21T12:49:58+00:00",
+      "resume": "Across 4,000+ AI answers, 190+ scans and 48,000+ captured citations, MentionX found AI engines name even its own brand ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Seed-Noise Paper: 3-Seed Pretraining Budgets Misread Variance by 1.5x to 7x Across Discrete Accuracy and Perplexity",
+      "source": "AI Weekly",
+      "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlBSWGNKWWtsTms0WVdiVW1sMk84VldxZkNwMHVQMHRTX2ZEUWJtWWw5Nm9zanlfTkVXeUhMLWVCVmxmbVNSX0hMamhuSFh2VTRDQ1EwblR3R1o1ak1jbzBvaWp1Y05JZXBsNWNjUnZ5bUEtal9JYi0tcnhWeXpBS3ptVHJRTFl0NVpQVmlacWhDNkRVa3lvY21CVC11bktqOUE?oc=5",
+      "date": "2026-12-21T12:26:28+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Weekly Recap: CrowdStrike's net new recurring revenue rises 58% and trademark dismissal sought",
+      "source": "TradingView",
+      "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVpZUkZhbTVwalM5dXd5RGpFN1NLbVoxSXpxNmFNTm9rempyLWRJZmxOS2REbTQyLXh0bUw2dkIxTkhsWGlxckNyTWpqb3hOTm9uLTFZa0RRRDJwYUY2eC1DTGtpMC1WVE9Nd2RFOVZqdHFQQUJaZ3lfTExLNUtOVnpUeC1iXzBFZGFLMEVjQjlEOXZNNEphUFZDUFFUSktzR1A3NkJ0bUVRaHF4LWZRVE9zMERQSHZaUDBBUkRyZFEzWk85NUNhS0RGRkpaanRXT1ZsVTNJRHlSaTNuTUhMNTlSaWRSVlBBM3c?oc=5",
+      "date": "2026-12-21T11:00:00+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The AI Insider Funding Pulse",
+      "source": "AI Insider",
+      "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TczFqcWtVM2JqR3czY05UQjl6SnQ4b3NYNUtEc2QzckJ5U1hoSFdpTEJPck82YjdOV05KRTF5OEEzNUZfQWM4dmY1TlRVamZwWmNRUjRyeFJpWkUwNVMtcHpIakJZVGN1NGpzamxmZnNrUlF1TWdV?oc=5",
+      "date": "2026-12-21T06:58:31+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Best AI visibility tools in 2027: 8 platforms compared",
+      "source": "Techloy",
+      "lien": "https://www.techloy.com/best-ai-visibility-tools-in-2027-8-platforms-compared/",
+      "date": "2026-12-21T06:57:30+00:00",
+      "resume": "AI visibility tools, also called AI search visibility or GEO (generative engine optimization) tools, monitor brand mentions in ChatGPT, Perplexity and Gemini answers.",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Proposition majeure de régulation IA par OpenAI, source reconnue",
+      "couverture": 2,
+      "titre": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-21T14:34:10+00:00",
+      "resume": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "titre_fr": "OpenAI pense que la « perplexité » pourrait imposer une vitesse limite à l’IA — les chercheurs pointent des angles morts"
+    },
+    {
+      "note": 8,
+      "motif": "Financement important qui booste l'entreprise",
+      "couverture": 1,
+      "titre": "Perplexity Offers Up to $550K, 4x the US Coder’s Median",
+      "source": "FourWeekMBA",
+      "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFFDb0x6Wk1TcXN0UnpTeHhSR0g5dWtzMFE0UDJSczhnNHBHU1VQaXQ5Tm9PS21yWUhyd0dhaEF2MDdWRGdpRm5vUEl4S3phZzd5bXhNaUdqTHpPWEJsQzBvZm9YelFPOGx1NGwxMFFKU1lpU0JIOEdaTFFSekJrWE1xVmlrRGM?oc=5",
+      "date": "2026-12-21T19:32:58+00:00",
+      "resume": "",
+      "titre_fr": "Perplexity propose jusqu’à 550 000 $, soit 4 fois la médiane des programmeurs américains"
+    },
+    {
+      "note": 8,
+      "motif": "Collaboration majeure avec NVIDIA, fort impact",
+      "couverture": 1,
+      "titre": "NVIDIA announces Perplexity’s NIM debut with Decider",
+      "source": "Digg",
+      "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1NSTJIZ0ZOS3g1c2hXd3BSSHNGOGhKQkRwcWRtekpaME82RlZZb1doSmJHbUxJaHc3dFVBdlgwakkxUQ?oc=5",
+      "date": "2026-12-21T09:06:16+00:00",
+      "resume": "",
+      "titre_fr": "NVIDIA annonce les débuts du NIM de Perplexity avec Decider"
+    },
+    {
+      "note": 7,
+      "motif": "Alliance stratégique entre deux acteurs majeurs du secteur",
+      "couverture": 1,
+      "titre": "CrowdStrike Holdings (CRWD) Joins Perplexity Computer, Is The Stock Fully Valued?",
+      "source": "Yahoo Finance",
+      "lien": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-joins-perplexity-220603037.html",
+      "date": "2026-12-21T22:06:03+00:00",
+      "resume": "CrowdStrike Holdings (CRWD) is back in focus after announcing that its Falcon security platform will run inside Perplexity Computer, protecting autonomous AI agents directly where their workloads ...",
+      "titre_fr": "CrowdStrike Holdings (CRWD) rejoint Perplexity Computer : l'action est‑elle pleinement valorisée ?"
+    },
+    {
+      "note": 7,
+      "motif": "Amélioration majeure de l'indexation avec 100 M de documents",
+      "couverture": 1,
+      "titre": "Perplexity Rebuilds Search API Around a 100B-Document Live Index",
+      "source": "Unite.AI",
+      "lien": "https://www.unite.ai/perplexity-rebuilds-search-api-around-a-100b-document-live-index/",
+      "date": "2026-12-21T17:30:06+00:00",
+      "resume": "Perplexity has released a rebuilt Search API that gives developers a 100-billion-document live index while keeping the pplx fast tier at $1 per 1,000 requests. The December 21, 2026 update targets AI ...",
+      "titre_fr": "Perplexity reconstruit son API de recherche autour d’un index en direct de 100 milliards de documents"
+    }
+  ],
+  "articles_notes": 19,
+  "liens_google": 14,
+  "videos": null,
+  "podcasts": null
+}

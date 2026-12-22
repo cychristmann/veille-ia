@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Autres articles"
+community: "Tetris"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Autres_articles
+  - community/Tetris
 ---
 
 # Tetris
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-13  Société et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Tetris

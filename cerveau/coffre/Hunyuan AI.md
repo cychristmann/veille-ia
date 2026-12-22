@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t6.md"
 type: "concept"
-community: "Tencent"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Alibaba
 ---
 
 # Hunyuan AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

@@ -1,17 +1,25 @@
 ---
 type: community
-members: 4
+members: 12
 ---
 
 # Coinbase
 
-**Members:** 4 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Veille Outils & code 2026-12-18  Sécurité et menaces de l'IA]] - document - veilles/veille-ia-dev-2026-12-18-t3.md
-- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - document - veilles/veille-ia-dev-2026-12-18-t4.md
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - document - veilles/veille-ia-us-2026-11-14-t5.md
+- [[AI Agent Retry Backoff Strategy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Agents Liability]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Hacking Tools Tracking]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Toys Safety Concerns]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Anthropic AI Agent Bureaucracy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[GitHub Copilot Cloud Sessions]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Neel Nanda DeepMind Resignation]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[SKKU Next-Generation AI Vision Sensor]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Veille États-Unis 2026-12-21]] - document - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Workplace AI Data Security]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[YouTube AI Shorts Effects]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[iOS 27.3 Siri AI]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,16 +27,3 @@ members: 4
 TABLE source_file, type FROM #community/Coinbase
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_CoreWeave_1]]
-
-## Top bridge nodes
-- [[Coinbase]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-12-18  Sécurité et menaces de l'IA]] - degree 2, connects to 1 community
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - degree 2, connects to 1 community

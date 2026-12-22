@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[Pentera]] - concept - veilles/veille-ia-sec-2026-12-12-t2.md
+- [[VERIMORPH]] - concept - veilles/veille-ia-sec-2026-12-11-t3.md
+- [[Veille Sécurité IA 2026-12-11 T3]] - document - veilles/veille-ia-sec-2026-12-11-t3.md
+- [[Veille Sécurité IA 2026-12-12 T2]] - document - veilles/veille-ia-sec-2026-12-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 

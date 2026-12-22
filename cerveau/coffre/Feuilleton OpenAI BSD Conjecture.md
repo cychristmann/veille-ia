@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0101.md"
 type: "document"
-community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+  - community/Cursor
 ---
 
 # Feuilleton: OpenAI BSD Conjecture
@@ -16,4 +16,4 @@ tags:
 - [[Startup Fortune]] - `cites` [EXTRACTED]
 - [[unite.ai]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Cursor

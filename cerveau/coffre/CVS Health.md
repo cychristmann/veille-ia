@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "code"
-community: "JPMorgan"
+community: "Saft"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Saft
 ---
 
 # CVS Health
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JPMorgan
+#graphify/code #graphify/EXTRACTED #community/Saft

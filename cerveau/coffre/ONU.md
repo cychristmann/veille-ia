@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-21-3.md"
+source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-03 T7"
+community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03_T7
+  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
 ---
 
 # ONU
@@ -15,4 +15,4 @@ tags:
 - [[ONU IA armement]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03_T7
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA

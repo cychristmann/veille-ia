@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "AI Swarms"
+community: "EnBW"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Swarms
+  - community/EnBW
 ---
 
 # Cohere Transcript 2 Nano
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Earshot]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Swarms
+#graphify/concept #graphify/EXTRACTED #community/EnBW

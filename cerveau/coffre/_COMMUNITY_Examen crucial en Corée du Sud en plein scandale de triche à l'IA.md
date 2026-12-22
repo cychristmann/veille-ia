@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Examen crucial en Corée du Sud en plein scandale de triche à l'IA
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CAC 40]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[LG]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 

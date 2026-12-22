@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-19 : Financement et marché"
+community: "Aolian (Shanghai) Supply Chain Management"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
+  - community/Aolian_Shanghai_Supply_Chain_Management
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
@@ -17,4 +17,4 @@ tags:
 - [[Is VGT an AI Bubble Waiting to Pop]] - `references` [EXTRACTED]
 - [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché
+#graphify/document #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management

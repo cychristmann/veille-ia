@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027"
+community: "Hugging Face Transformers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+  - community/Hugging_Face_Transformers
 ---
 
 # Keyrus
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers

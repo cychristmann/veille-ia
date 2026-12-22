@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t8.md"
 type: "code"
-community: "Meta"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Datasette Lite
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-21 (T8)]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Meta
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

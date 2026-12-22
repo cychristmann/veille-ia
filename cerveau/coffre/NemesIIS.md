@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-12-18-3.md"
+source_file: "veilles/veille-ia-sec-2026-12-14-t2.md"
 type: "concept"
 community: "ARTEX"
 tags:

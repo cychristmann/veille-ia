@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Doubao
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
-- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
-- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Reuters]] - document - dossiers/2026-12-15-1.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Rebellions]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
+- [[SK Hynix]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - document - veilles/veille-ia-cn-2026-12-07-t6.md
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,15 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_SCMP Tech]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles_1]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_CASRAI_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
 
 ## Top bridge nodes
-- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
-- [[Reuters]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
-- [[The Korea Herald]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 6 communities
+- [[SK Hynix]] - degree 6, connects to 3 communities
+- [[SoftBank]] - degree 4, connects to 1 community
+- [[Rebellions]] - degree 2, connects to 1 community

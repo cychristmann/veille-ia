@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t1.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "何小鹏"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/何小鹏
 ---
 
 # Veille Sécurité IA 2026-12-16
@@ -15,4 +15,4 @@ tags:
 - [[Hewlett-Packard Enterprise]] - `references` [EXTRACTED]
 - [[Microsoft 365]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/何小鹏

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "concept"
-community: "Gemma 4"
+community: "AI Gateway"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/AI_Gateway
 ---
 
 # Gemma 4
@@ -18,4 +18,4 @@ tags:
 - [[Nimble]] - `shares_data_with` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemma_4
+#graphify/concept #graphify/EXTRACTED #community/AI_Gateway

@@ -1,25 +1,42 @@
 ---
 type: community
-members: 12
+members: 29
 ---
 
 # Federal Reserve
 
-**Members:** 12 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
-- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Bedrock AgentCore]] - code - feuilletons/f-0076.md
-- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
-- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[SailPoint]] - code - feuilletons/f-0076.md
-- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
-- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[AI Market Volatility]] - concept - veilles/veille-ia-us-2026-11-26-t2.md
+- [[Andrew Bailey]] - concept - dossiers/2026-11-14-2.md
+- [[Autorités chinoises]] - concept - dossiers/2026-11-14-2.md
+- [[Banque Centrale Européenne (BCE)]] - concept - dossiers/2026-11-14-2.md
+- [[Centre international dédié à l'intelligence artificielle militaire (Rennes)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Comité de l'usage de l'intelligence artificielle (Santé)]] - concept - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Comité de stabilité financière (FSB)]] - concept - dossiers/2026-11-16-3.md
+- [[Cyber-risques]] - concept - dossiers/2026-11-16-3.md
+- [[Dossier  IA  risque systémique pour la stabilité financière]] - document - dossiers/2026-11-14-2.md
+- [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - document - dossiers/2026-11-16-3.md
+- [[Federal Reserve]] - concept - feuilletons/f-0021.md
+- [[Feng Runhuan]] - concept - feuilletons/f-0021.md
+- [[Feuilleton L'IA en tête des risques pour la stabilité financière]] - document - feuilletons/f-0021.md
+- [[Financement des data-centers]] - concept - dossiers/2026-11-16-3.md
+- [[Financial Stability Board (FSB)]] - concept - dossiers/2026-11-14-2.md
+- [[Fonds Monétaire International (FMI)]] - concept - dossiers/2026-11-16-3.md
+- [[Impact économique de l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
+- [[Inquiétudes sur la dette liée à l'IA]] - concept - veilles/veille-ia-us-2026-11-25-t1.md
+- [[National Financial Regulatory Administration (China)]] - concept - dossiers/2026-11-16-3.md
+- [[Risque financier lié à l'IA]] - concept - dossiers/2026-11-16-3.md
+- [[Risque systémique de l'IA]] - concept - dossiers/2026-11-14-2.md
+- [[Risques financiers liés à l'IA]] - concept - feuilletons/f-0021.md
+- [[Règlement DORA]] - concept - dossiers/2026-11-16-3.md
+- [[Veille France 2026-11-23  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-25  Impact économique et marchés]] - document - veilles/veille-ia-us-2026-11-25-t1.md
+- [[Veille États-Unis 2026-11-26  Impact économique et marché]] - document - veilles/veille-ia-us-2026-11-26-t2.md
+- [[fr.businessam.be]] - document - dossiers/2026-11-16-3.md
+- [[leconomistemaghrebin.com]] - document - dossiers/2026-11-16-3.md
+- [[zonebourse.com]] - document - dossiers/2026-11-16-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +46,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Amazon_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
 
 ## Top bridge nodes
-- [[Bedrock AgentCore]] - degree 16, connects to 6 communities
+- [[AI Market Volatility]] - degree 5, connects to 2 communities
+- [[Federal Reserve]] - degree 8, connects to 1 community
+- [[Cyber-risques]] - degree 3, connects to 1 community

@@ -1,18 +1,17 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t1.md"
 type: "concept"
-community: "Union Européenne"
+community: "Veille France 2026-12-01 : Régulation et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Union_Européenne
+  - community/Veille_France_2026-12-01__Régulation_et_politique
 ---
 
 # Deepfakes
 
 ## Connections
 - [[Equity (Syndicat)]] - `conceptually_related_to` [INFERRED]
-- [[IA générative (abus)]] - `conceptually_related_to` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Union_Européenne
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-12-16 : Évaluations, performances et benchmarks d’agents IA"
+community: "US Legislation on AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-16__Évaluations_performances_et_benchmarks_dagents_IA
+  - community/US_Legislation_on_AI
 ---
 
 # Veille États-Unis 2026-11-12
@@ -27,4 +27,4 @@ tags:
 - [[PODCAST Anthropic heads for the ultimate AI benchmark]] - `cites` [EXTRACTED]
 - [[US and China are failing the same AI race, only differently]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16__Évaluations_performances_et_benchmarks_dagents_IA
+#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI

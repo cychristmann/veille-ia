@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t3.md"
 type: "concept"
-community: "AlphaProof Code"
+community: "Agent Investigations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AlphaProof_Code
+  - community/Agent_Investigations
 ---
 
 # AlphaProof Code
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[libsignal]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AlphaProof_Code
+#graphify/concept #graphify/EXTRACTED #community/Agent_Investigations

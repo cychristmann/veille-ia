@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Hypothèse de Riemann
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Astra]] - concept - veilles/veille-ia-fr-2026-11-29-t5.md
-- [[BSD Conjecture]] - concept - dossiers/2026-12-20-3.md
-- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
-- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Lean]] - concept - veilles/veille-ia-fr-2026-12-20-t2.md
-- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
-- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
-- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
-- [[P-256]] - concept - dossiers/2026-12-12-2.md
-- [[RSA]] - concept - dossiers/2026-11-28-2.md
-- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
-- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[X25519]] - concept - dossiers/2026-12-04-1.md
+- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Government Accountability Project]] - concept - dossiers/2026-12-19-1.md
+- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[MATCH Act]] - concept - dossiers/2026-12-22-1.md
+- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[US Congress]] - code - feuilletons/f-0001.md
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - document - veilles/veille-ia-us-2026-12-16-t2.md
+- [[Veille États-Unis 2026-12-21  Régulation et politique de l'IA]] - document - veilles/veille-ia-us-2026-12-21-t2.md
+- [[Veille États-Unis 2026-12-22  Régulation et législation]] - document - veilles/veille-ia-us-2026-12-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_NVIDIA]]
 - 3 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_Claude]]
-- 2 edges to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Lenovo_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-21]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_FAA]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 10, connects to 4 communities
-- [[Lean]] - degree 5, connects to 3 communities
-- [[P-256]] - degree 3, connects to 2 communities
-- [[NSA (National Security Agency)]] - degree 6, connects to 1 community
-- [[Astra]] - degree 3, connects to 1 community
+- [[US Congress]] - degree 14, connects to 4 communities
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 1 community
+- [[MATCH Act]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-21  Régulation et politique de l'IA]] - degree 2, connects to 1 community

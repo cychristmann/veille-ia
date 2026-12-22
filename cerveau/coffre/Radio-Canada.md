@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-17-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
+community: "Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+  - community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
 ---
 
 # Radio-Canada
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Poursuites des États américains contre les géants de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA

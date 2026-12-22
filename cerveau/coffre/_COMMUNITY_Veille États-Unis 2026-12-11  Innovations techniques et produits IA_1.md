@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[AI Regulation]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Character.ai]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
+- [[Elissa Slotkin]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
+- [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[États-Unis]] - degree 3, connects to 1 community
+- [[AI Regulation]] - degree 3, connects to 1 community

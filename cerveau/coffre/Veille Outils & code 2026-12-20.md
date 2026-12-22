@@ -1,18 +1,18 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "document"
-community: "Claude Code"
+community: "Veille Outils & code 2026-12-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Veille_Outils__code_2026-12-20
 ---
 
 # Veille Outils & code 2026-12-20
 
 ## Connections
 - [[Codex]] - `references` [EXTRACTED]
-- [[DeepSeek V4.1-Flash]] - `references` [EXTRACTED]
+- [[DeepSeek Flash]] - `references` [EXTRACTED]
 - [[GLM-5.4]] - `references` [EXTRACTED]
 - [[Gemini Helium]] - `references` [EXTRACTED]
 - [[Mistral 5 Flash]] - `references` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Qwen3.8 Flash]] - `references` [EXTRACTED]
 - [[SpannerCG]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Code
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20

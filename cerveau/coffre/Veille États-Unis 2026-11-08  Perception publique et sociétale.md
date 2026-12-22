@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-03 : Modèles et performances des LLM"
+community: "Veille Chine 2026-11-16 : Infrastructure et puissance de calcul"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+  - community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
 ---
 
 # Veille États-Unis 2026-11-08 : Perception publique et sociétale
@@ -15,4 +15,4 @@ tags:
 - [[tech-insider.org]] - `cites` [EXTRACTED]
 - [[vr.org]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul

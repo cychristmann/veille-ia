@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # JPMorgan
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
-- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
+- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Discovery Loop]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +21,12 @@ members: 2
 TABLE source_file, type FROM #community/JPMorgan
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Applications sectorielles de l’IA]]
+
+## Top bridge nodes
+- [[Discovery Loop]] - degree 7, connects to 3 communities
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community

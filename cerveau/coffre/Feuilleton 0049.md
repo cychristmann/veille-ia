@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "document"
-community: "Apple"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Ollama
 ---
 
 # Feuilleton 0049
@@ -14,4 +14,4 @@ tags:
 - [[Turing Architecture]] - `references` [EXTRACTED]
 - [[Xpeng]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Ollama

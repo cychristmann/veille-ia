@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "document"
-community: "Gemini Helium"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_Helium
+  - community/Google
 ---
 
 # Dossier : Renforcement de l’alliance industrielle européenne d’IA
@@ -22,4 +22,4 @@ tags:
 - [[Shadow]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_Helium
+#graphify/document #graphify/EXTRACTED #community/Google

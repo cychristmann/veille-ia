@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-21"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-21
+  - community/Alibaba
 ---
 
 # ColorOS 17
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OPPO]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-21
+#graphify/concept #graphify/INFERRED #community/Alibaba

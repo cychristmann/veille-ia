@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t2.md"
 type: "document"
-community: "Cloudflare"
+community: "Veille Chine 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cloudflare
+  - community/Veille_Chine_2026-11-26
 ---
 
 # Veille États-Unis 2026-12-09 : Investissements et marchés
@@ -16,4 +16,4 @@ tags:
 - [[Pfizer]] - `references` [EXTRACTED]
 - [[Synopsys]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cloudflare
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26

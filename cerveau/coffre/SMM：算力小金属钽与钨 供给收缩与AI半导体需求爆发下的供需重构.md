@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t7.md"
 type: "document"
-community: "Hypothèse de Riemann"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # SMM：算力小金属钽与钨 供给收缩与AI/半导体需求爆发下的供需重构
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-18  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Affaire de triche IA au baccalauréat sud‑coréen : le ministre de l’Éducation démissionne
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI Literacy]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[AI-Driven Hiring Freeze]] - concept - veilles/veille-ia-us-2026-12-16-t5.md
+- [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 

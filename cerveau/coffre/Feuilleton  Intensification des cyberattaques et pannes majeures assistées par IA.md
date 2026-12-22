@@ -1,21 +1,13 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "FBI"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/DeepSeek_V41_Pro
 ---
 
 # Feuilleton : Intensification des cyberattaques et pannes majeures assistées par IA
 
-## Connections
-- [[ARTEX]] - `references` [EXTRACTED]
-- [[Allstate]] - `references` [EXTRACTED]
-- [[CIA]] - `references` [EXTRACTED]
-- [[FBI]] - `references` [EXTRACTED]
-- [[Google]] - `references` [EXTRACTED]
-- [[IBM]] - `references` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro

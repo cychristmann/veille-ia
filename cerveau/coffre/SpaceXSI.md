@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t6.md"
 type: "concept"
-community: "Barracuda"
+community: "Bifrost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Barracuda
+  - community/Bifrost
 ---
 
 # SpaceXSI
 
-#graphify/concept #graphify/EXTRACTED #community/Barracuda
+#graphify/concept #graphify/EXTRACTED #community/Bifrost

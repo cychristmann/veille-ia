@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "document"
-community: "Veille France 2026-11-18"
+community: "Delaware Proposal"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/Delaware_Proposal
 ---
 
 # Veille France 2026-12-07 : Économie et marchés
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/document #graphify/EXTRACTED #community/Delaware_Proposal

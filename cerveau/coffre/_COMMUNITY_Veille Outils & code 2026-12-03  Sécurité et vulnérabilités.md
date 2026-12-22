@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Cryptopolitan]] - concept - dossiers/2026-12-17-1.md
-- [[Dossier Poursuites des États américains contre les géants de l'IA]] - document - dossiers/2026-12-17-1.md
-- [[Radio-Canada]] - concept - dossiers/2026-12-17-1.md
+- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

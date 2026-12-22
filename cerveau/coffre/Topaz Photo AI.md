@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t6.md"
 type: "code"
-community: "Veille États-Unis 2026-12-03 : Applications sectorielles et santé"
+community: "Lightroom Classic"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+  - community/Lightroom_Classic
 ---
 
 # Topaz Photo AI
@@ -14,4 +14,4 @@ tags:
 - [[Lightroom Classic]] - `references` [EXTRACTED]
 - [[Photoshop]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+#graphify/code #graphify/EXTRACTED #community/Lightroom_Classic

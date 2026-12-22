@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
-- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
-- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 

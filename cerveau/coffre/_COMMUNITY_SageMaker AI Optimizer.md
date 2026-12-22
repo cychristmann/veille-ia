@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[UNISOC]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Qwen-Audio-3.1-Live]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

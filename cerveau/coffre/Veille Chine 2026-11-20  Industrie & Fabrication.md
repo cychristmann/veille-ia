@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t1.md"
 type: "document"
-community: "NSA"
+community: "Ascend"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Ascend
 ---
 
 # Veille Chine 2026-11-20 : Industrie & Fabrication
@@ -14,4 +14,4 @@ tags:
 - [[AI Infrastructure]] - `conceptually_related_to` [EXTRACTED]
 - [[Alibaba]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/Ascend

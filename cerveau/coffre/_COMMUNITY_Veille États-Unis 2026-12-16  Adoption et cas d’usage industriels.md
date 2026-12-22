@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_SAP_2]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community

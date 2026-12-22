@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-1.md"
 type: "document"
-community: "Studocu Ace"
+community: "UK ICO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Studocu_Ace
+  - community/UK_ICO
 ---
 
 # Dossier: L'IA menace la cryptographie
 
-#graphify/document #graphify/EXTRACTED #community/Studocu_Ace
+#graphify/document #graphify/EXTRACTED #community/UK_ICO

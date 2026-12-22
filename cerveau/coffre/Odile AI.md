@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-20-t6.md"
 type: "concept"
-community: "Alexis Duquenoy"
+community: "Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alexis_Duquenoy
+  - community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine
 ---
 
 # Odile AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alexis Duquenoy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alexis_Duquenoy
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Faire_la_guerre_avec_lIA__le_cas_de_lUkraine

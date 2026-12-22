@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-22"
+community: "Dossier : Désactivation à distance des puces IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-22
+  - community/Dossier__Désactivation_à_distance_des_puces_IA
 ---
 
 # AI4 Chip
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA

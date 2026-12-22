@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t5.md"
 type: "concept"
-community: "AWS"
+community: "Veille France 2026-12-06 : Éducation, emploi et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Veille_France_2026-12-06__Éducation_emploi_et_société
 ---
 
 # TrustedSec
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[WKYC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06__Éducation_emploi_et_société

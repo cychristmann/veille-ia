@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
+source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "CoreWeave"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/NSA
 ---
 
 # ANSSI
@@ -16,6 +16,7 @@ tags:
 - [[PANAME]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-12  Sécurité & Cybermenaces]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-22  Applications sectorielles]] - `references` [EXTRACTED]
 - [[lemagit.fr]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/NSA

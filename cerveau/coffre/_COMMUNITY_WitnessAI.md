@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # WitnessAI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Cohere]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
-- [[North Code]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
+- [[WitnessAI]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

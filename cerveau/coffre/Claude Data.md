@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "Veille France 2026-11-24"
+community: "Insee"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/Insee
 ---
 
 # Claude Data
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/concept #graphify/EXTRACTED #community/Insee

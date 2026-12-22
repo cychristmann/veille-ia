@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t4.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Veille France 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_France_2026-12-09
 ---
 
 # Veille France 2026-11-26 : Impact sociétal et économique
@@ -18,4 +18,4 @@ tags:
 - [[IA dans le recrutement]] - `conceptually_related_to` [EXTRACTED]
 - [[IA et Responsabilité Sociétale des Entreprises]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09

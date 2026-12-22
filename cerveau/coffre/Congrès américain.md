@@ -1,16 +1,18 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Impact sociétal et perception"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Impact_sociétal_et_perception
+  - community/Baidu
 ---
 
 # Congrès américain
 
 ## Connections
+- [[Chine]] - `conceptually_related_to` [EXTRACTED]
+- [[Feuilleton  Durcissement des restrictions américaines sur l'export de puces IA vers la Chine]] - `references` [EXTRACTED]
 - [[Projet de loi KYC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Impact_sociétal_et_perception
+#graphify/concept #graphify/EXTRACTED #community/Baidu

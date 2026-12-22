@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[JouéClub]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Veille France 2026-12-20]] - document - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Wikimedia Foundation]] - concept - dossiers/2026-11-19-2.md
-- [[Wikipedia]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[Cardano founder Charles Hoskinson addresses AI cryptography rumors]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - document - veilles/veille-ia-us-2026-11-30-t3.md
+- [[‘Like Being Friends With Your Drug Dealer’ Inside AA for AI]] - document - veilles/veille-ia-us-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +22,6 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
 
 ## Top bridge nodes
-- [[Wikimedia Foundation]] - degree 3, connects to 2 communities
-- [[Veille France 2026-12-20]] - degree 3, connects to 1 community
+- [[Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work]] - degree 2, connects to 1 community

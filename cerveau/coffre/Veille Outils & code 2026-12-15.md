@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "document"
-community: "Copilot"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/GPT-63_Astra
 ---
 
 # Veille Outils & code 2026-12-15
 
 ## Connections
-- [[Noodles]] - `cites` [EXTRACTED]
+- [[GitHub]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra

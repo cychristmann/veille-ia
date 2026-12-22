@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-20-t2.md"
+source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "concept"
-community: "Tencent"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Alibaba
 ---
 
 # Tencent
@@ -29,6 +29,7 @@ tags:
 - [[Veille Chine 2026-11-30  Outils et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Marché, concurrence et tendances]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 - [[Yuanbao AI App]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tencent
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

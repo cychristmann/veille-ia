@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "techniques-ingenieur.fr"
+community: "Mon assistant numérique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/techniques-ingenieurfr
+  - community/Mon_assistant_numérique
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/techniques-ingenieurfr
+#graphify/concept #graphify/EXTRACTED #community/Mon_assistant_numérique

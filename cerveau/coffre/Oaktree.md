@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "思特威"
+community: "Veille Chine 2026-11-30 : IA industrielle & infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/思特威
+  - community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
 ---
 
 # Oaktree
 
-#graphify/concept #graphify/EXTRACTED #community/思特威
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure

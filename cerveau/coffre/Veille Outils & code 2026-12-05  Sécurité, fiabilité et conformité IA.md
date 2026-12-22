@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t5.md"
 type: "document"
-community: "Tencent WorkBuddy"
+community: "Siri"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent_WorkBuddy
+  - community/Siri
 ---
 
 # Veille Outils & code 2026-12-05 : Sécurité, fiabilité et conformité IA
@@ -15,4 +15,4 @@ tags:
 - [[Datasette Agent]] - `references` [EXTRACTED]
 - [[Greenlight]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent_WorkBuddy
+#graphify/document #graphify/EXTRACTED #community/Siri

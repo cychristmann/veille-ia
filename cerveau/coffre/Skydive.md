@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
 type: "concept"
-community: "Veille France 2026-11-26"
+community: "Apple AI Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Apple_AI_Agent
 ---
 
 # Skydive
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Apple_AI_Agent

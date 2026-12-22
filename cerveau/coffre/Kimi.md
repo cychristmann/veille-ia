@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-13-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-19-t1.md"
 type: "concept"
-community: "Kimi"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kimi
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Kimi
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Kimi
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

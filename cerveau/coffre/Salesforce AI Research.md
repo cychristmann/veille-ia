@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t1.md"
 type: "concept"
-community: "Salesforce AI Research"
+community: "Edge0-145B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Salesforce_AI_Research
+  - community/Edge0-145B
 ---
 
 # Salesforce AI Research
 
-#graphify/concept #graphify/EXTRACTED #community/Salesforce_AI_Research
+#graphify/concept #graphify/EXTRACTED #community/Edge0-145B

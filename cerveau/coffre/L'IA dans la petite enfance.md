@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-13 (T5)"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-13_T5
+  - community/Veille_Chine_2026-11-20
 ---
 
 # L'IA dans la petite enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Université de Cambridge]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

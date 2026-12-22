@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t2.md"
 type: "concept"
-community: "Deletion Tuning"
+community: "Consommation d'eau de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deletion_Tuning
+  - community/Consommation_deau_de_lIA
 ---
 
 # New York University
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Deletion Tuning]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Deletion_Tuning
+#graphify/concept #graphify/EXTRACTED #community/Consommation_deau_de_lIA

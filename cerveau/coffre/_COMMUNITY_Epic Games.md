@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Epic Games
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Impact sociétal de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t5.md
-- [[Veille France 2026-11-21  Société & culture]] - document - veilles/veille-ia-fr-2026-11-21-t5.md
+- [[Epic Games]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
+- [[Fortnite]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
+- [[GTA 6]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
+- [[Tim Sweeney]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
+- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 
