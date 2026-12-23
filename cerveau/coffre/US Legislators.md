@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "Intimissimi"
+community: "Hetzner"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intimissimi
+  - community/Hetzner
 ---
 
 # US Legislators
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Insurance Bill]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intimissimi
+#graphify/concept #graphify/EXTRACTED #community/Hetzner

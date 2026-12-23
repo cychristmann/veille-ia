@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
-- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
+- [[Impact sociétal de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t5.md
+- [[Veille France 2026-11-21  Société & culture]] - document - veilles/veille-ia-fr-2026-11-21-t5.md
 
 ## Live Query (requires Dataview plugin)
 

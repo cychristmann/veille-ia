@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t3.md"
 type: "document"
-community: "Donald Trump"
+community: "US Congress"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/US_Congress
 ---
 
 # Veille Sécurité IA 2026-12-14
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trump]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Donald_Trump
+#graphify/document #graphify/EXTRACTED #community/US_Congress

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "document"
-community: "Federal Reserve"
+community: "Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
 ---
 
 # Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft Research]] - `references` [EXTRACTED]
 - [[NIH]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA

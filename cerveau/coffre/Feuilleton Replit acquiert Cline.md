@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0094.md"
 type: "document"
-community: "Veille Chine 2026-12-17"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17
+  - community/Alibaba
 ---
 
 # Feuilleton: Replit acquiert Cline
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Replit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-17
+#graphify/document #graphify/EXTRACTED #community/Alibaba

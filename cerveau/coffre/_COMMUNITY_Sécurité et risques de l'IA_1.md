@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Sécurité et risques de l'IA
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[OpenAI DNS Sandbox Escape]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[Veille Outils & code 2026-12-11  Sécurité et vulnérabilités des IA]] - document - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[orjson Vulnerabilities]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

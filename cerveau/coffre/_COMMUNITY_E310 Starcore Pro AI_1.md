@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
-- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
-- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[Entire]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Sarvam]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - document - veilles/veille-ia-dev-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "document"
-community: "大华股份"
+community: "Veille États-Unis 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/大华股份
+  - community/Veille_États-Unis_2026-12-02
 ---
 
 # Feuilleton : DeepMind présente Gemini Robotics 2.5
 
-#graphify/document #graphify/EXTRACTED #community/大华股份
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02

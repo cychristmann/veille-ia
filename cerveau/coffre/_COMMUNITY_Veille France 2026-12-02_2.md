@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-12-02
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community

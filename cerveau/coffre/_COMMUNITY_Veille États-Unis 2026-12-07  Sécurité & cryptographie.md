@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Veille États-Unis 2026-12-07 : Sécurité & cryptographie
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Cybersecurity Risks]] - concept - veilles/veille-ia-us-2026-12-14-t4.md
-- [[AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
-- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-14-t4.md
-- [[Shadow AI]] - concept - dossiers/2026-12-18-3.md
-- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Veille États-Unis 2026-12-09  Sécurité et menaces]] - document - veilles/veille-ia-us-2026-12-09-t3.md
-- [[Veille États-Unis 2026-12-14  Avancées techniques et applications concrètes]] - document - veilles/veille-ia-us-2026-12-14-t4.md
-- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Zscaler]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
+- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Un diplômé de Princeton se heurte au mur de l’IA]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,21 +23,3 @@ members: 9
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_DOJ_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Intel_1]]
-- 1 edge to [[_COMMUNITY_Ascend]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 3 communities
-- [[Zscaler]] - degree 5, connects to 2 communities
-- [[AI Cybersecurity Risks]] - degree 4, connects to 2 communities
-- [[Shadow AI]] - degree 4, connects to 2 communities
-- [[AI Guard]] - degree 2, connects to 1 community

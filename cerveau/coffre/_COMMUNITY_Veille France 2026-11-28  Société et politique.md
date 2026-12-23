@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Veille France 2026-11-28 : Société et politique
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Un diplômé de Princeton se heurte au mur de l’IA]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
+- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
+- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +27,18 @@ members: 8
 TABLE source_file, type FROM #community/Veille_France_2026-11-28__Société_et_politique
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+
+## Top bridge nodes
+- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
+- [[Dan Ives]] - degree 2, connects to 1 community
+- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
+- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community

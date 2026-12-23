@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Investing.com]] - concept - feuilletons/f-0025.md
+- [[itsocial.fr]] - concept - dossiers/2026-12-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

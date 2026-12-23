@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Ollama
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-20-t5.md
-- [[Claude Duet]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[LLM]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
-- [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille France 2026-12-11  Agents IA et applications grand public]] - document - veilles/veille-ia-fr-2026-12-11-t3.md
-- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - document - veilles/veille-ia-dev-2026-12-11-t7.md
-- [[Veille Outils & code 2026-12-20 (T5)]] - document - veilles/veille-ia-dev-2026-12-20-t5.md
+- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +24,3 @@ members: 13
 TABLE source_file, type FROM #community/Ollama
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Gateway]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Datasette_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
-
-## Top bridge nodes
-- [[Claude Duet]] - degree 4, connects to 2 communities
-- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
-- [[LLM]] - degree 3, connects to 1 community
-- [[Nimble]] - degree 2, connects to 1 community

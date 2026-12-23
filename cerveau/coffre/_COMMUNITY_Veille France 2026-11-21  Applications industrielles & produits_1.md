@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille France 2026-11-21 : Applications industrielles & produits
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Acer Aspire 14 AI]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Architect Labs]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Frostbite]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Praxis Tech]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
-- [[Veille France 2026-11-21  Applications industrielles & produits]] - document - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Aolian (Shanghai) Supply Chain Management]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Goertek]] - concept - dossiers/2026-12-11-1.md
+- [[Luxshare]] - concept - dossiers/2026-12-11-1.md
+- [[OAI International]] - concept - dossiers/2026-12-11-1.md
+- [[Stephen Anthony Bonovich]] - concept - dossiers/2026-12-11-1.md
+- [[io Products]] - concept - dossiers/2026-12-11-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +24,6 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Google_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-21  Applications industrielles & produits]] - degree 7, connects to 4 communities
+- [[Aolian (Shanghai) Supply Chain Management]] - degree 6, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Allspring Global Investments]] - concept - dossiers/2026-11-20-2.md
-- [[Gary Tan]] - concept - dossiers/2026-11-20-2.md
+- [[AWS AgentCore]] - concept - veilles/veille-ia-dev-2026-12-03-t4.md
+- [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - document - veilles/veille-ia-dev-2026-12-03-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,33 +1,28 @@
 ---
 type: community
-members: 20
+members: 15
 ---
 
 # Veille Chine 2026-11-29
 
-**Members:** 20 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI Agents]] - code - feuilletons/f-0009.md
-- [[AI Market and Valuation]] - concept - veilles/veille-ia-cn-2026-12-21-t4.md
-- [[Breakout]] - concept - feuilletons/f-0086.md
-- [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Cyber-attacks]] - concept - feuilletons/f-0086.md
-- [[Frogger]] - concept - feuilletons/f-0086.md
-- [[Hailiang Kefu]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
-- [[Kia]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
-- [[Lovesac]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[Milliman]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
-- [[Pong]] - concept - feuilletons/f-0086.md
-- [[Public]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[Sanqi Huyu (002555.SZ)]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
-- [[Veille Chine 2026-12-21  Économie et marché]] - document - veilles/veille-ia-cn-2026-12-21-t4.md
-- [[Veille Outils & code 2026-12-18  Sécurité et menaces de l'IA]] - document - veilles/veille-ia-dev-2026-12-18-t3.md
-- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - document - veilles/veille-ia-dev-2026-12-18-t4.md
-- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
-- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - document - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - document - veilles/veille-ia-us-2026-12-07-t4.md
+- [[2027款深蓝L07 AI激光版]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[AIGC Detection Systems]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Black Myth Wukong]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[Peking University]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[Veille Chine 2026-12-12  IA dans l’éducation et la formation]] - document - veilles/veille-ia-cn-2026-12-12-t2.md
+- [[Zhang Chaoyang]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
+- [[“一带一路”能源合作伙伴关系]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[中文在线]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[常州工程职院]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[搜狐]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[李德仁]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[李政道研究所]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,29 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_Ascend]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Formal Verification]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Apple AI Agent]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Tetris]]
-- 1 edge to [[_COMMUNITY_Snowflake_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
 
 ## Top bridge nodes
-- [[AI Agents]] - degree 30, connects to 15 communities
-- [[Coinbase]] - degree 5, connects to 2 communities
-- [[Veille Chine 2026-12-21  Économie et marché]] - degree 5, connects to 1 community
-- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-29]] - degree 15, connects to 4 communities
+- [[Peking University]] - degree 4, connects to 1 community

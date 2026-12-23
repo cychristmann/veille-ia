@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Hôpital Émile-Muller"
+community: "Keeper Developer Centre"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hôpital_Émile-Muller
+  - community/Keeper_Developer_Centre
 ---
 
 # LocalAI
 
-#graphify/code #graphify/EXTRACTED #community/Hôpital_Émile-Muller
+#graphify/code #graphify/EXTRACTED #community/Keeper_Developer_Centre

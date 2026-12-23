@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0037.md"
-type: "document"
-community: "Meta"
+source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
+type: "concept"
+community: "Qwen"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Qwen
 ---
 
 # Anadolu Ajansı
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Appel à interdire les modèles d'IA chinois]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Qwen

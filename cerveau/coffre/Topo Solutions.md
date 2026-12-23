@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Doubao"
+community: "ChatGPT Wallet"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/ChatGPT_Wallet
 ---
 
 # Topo Solutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bureau Veritas]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Doubao
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet

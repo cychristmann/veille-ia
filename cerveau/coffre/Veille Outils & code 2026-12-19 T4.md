@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-19-t4.md"
 type: "document"
-community: "SAP"
+community: "Veille Outils & code 2026-12-19 T4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_Outils__code_2026-12-19_T4
 ---
 
 # Veille Outils & code 2026-12-19 T4
@@ -19,4 +19,4 @@ tags:
 - [[Rattle]] - `references` [EXTRACTED]
 - [[ai-inventory]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19_T4

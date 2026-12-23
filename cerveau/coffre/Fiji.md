@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "concept"
-community: "Veille France 2026-12-17 : Industrie et financement"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17__Industrie_et_financement
+  - community/Baidu
 ---
 
 # Fiji
@@ -14,4 +14,4 @@ tags:
 - [[UNESCO]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-17__Industrie_et_financement
+#graphify/concept #graphify/EXTRACTED #community/Baidu

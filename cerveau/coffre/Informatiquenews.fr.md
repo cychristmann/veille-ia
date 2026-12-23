@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-2.md"
 type: "concept"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/AI_Act
 ---
 
 # Informatiquenews.fr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

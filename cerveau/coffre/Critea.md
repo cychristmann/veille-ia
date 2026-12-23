@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Dossier : IA et découvertes scientifiques"
+community: "AAAI 2027"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__IA_et_découvertes_scientifiques
+  - community/AAAI_2027
 ---
 
 # Critea
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques
+#graphify/concept #graphify/EXTRACTED #community/AAAI_2027

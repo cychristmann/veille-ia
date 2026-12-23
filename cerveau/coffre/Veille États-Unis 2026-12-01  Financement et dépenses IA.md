@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t2.md"
 type: "document"
-community: "Alibaba"
+community: "Veille France 2026-12-17 : Sécurité et cybersécurité"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_France_2026-12-17__Sécurité_et_cybersécurité
 ---
 
 # Veille États-Unis 2026-12-01 : Financement et dépenses IA
@@ -20,4 +20,4 @@ tags:
 - [[Nuvacore]] - `references` [EXTRACTED]
 - [[OOAK]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-17__Sécurité_et_cybersécurité

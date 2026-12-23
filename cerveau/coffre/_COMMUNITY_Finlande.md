@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Finlande]] - code - feuilletons/f-0030.md
-- [[Libnanews]] - document - feuilletons/f-0030.md
+- [[datasette-cluster-map]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[datasette-leaflet]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 

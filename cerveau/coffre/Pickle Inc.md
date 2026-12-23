@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "concept"
-community: "Union Européenne"
+community: "Veille Chine 2026-11-11 : Marchés et investissements"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Union_Européenne
+  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
 ---
 
 # Pickle Inc
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Union_Européenne
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements

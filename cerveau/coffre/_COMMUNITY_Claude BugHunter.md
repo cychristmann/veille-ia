@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Claude BugHunter
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude BugHunter]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[GitHub AI Scan]] - code - veilles/veille-ia-sec-2026-12-21-t1.md
+- [[Veille Sécurité IA 2026-12-21]] - document - veilles/veille-ia-sec-2026-12-21-t1.md
 
 ## Live Query (requires Dataview plugin)
 

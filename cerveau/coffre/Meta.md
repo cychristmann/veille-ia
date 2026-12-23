@@ -36,6 +36,7 @@ tags:
 - [[Muse Ember]] - `references` [EXTRACTED]
 - [[Muse Glimmer 1.5]] - `references` [EXTRACTED]
 - [[Muse Image 2]] - `references` [EXTRACTED]
+- [[Muse Network]] - `references` [EXTRACTED]
 - [[Muse Video 2]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Skala Technologies]] - `references` [EXTRACTED]

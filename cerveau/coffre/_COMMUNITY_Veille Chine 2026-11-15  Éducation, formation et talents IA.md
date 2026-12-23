@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[OpenAI DNS Sandbox Escape]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
-- [[Veille Outils & code 2026-12-11  Sécurité et vulnérabilités des IA]] - document - veilles/veille-ia-dev-2026-12-11-t4.md
-- [[orjson Vulnerabilities]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[Directive UE sur les images d'abus sexuels générées par IA]] - concept - dossiers/2026-12-15-2.md
+- [[Dossier  Criminalisation par l'UE des images d'abus sexuels générées par IA]] - document - dossiers/2026-12-15-2.md
+- [[Interdiction des deepfakes intimes non consentis]] - concept - dossiers/2026-12-15-2.md
 
 ## Live Query (requires Dataview plugin)
 

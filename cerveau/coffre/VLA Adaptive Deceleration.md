@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "concept"
-community: "Ollama"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # VLA Adaptive Deceleration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Turing AI Co-driving]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ollama
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

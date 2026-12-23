@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
 type: "concept"
-community: "Alliance européenne de l'IA industrielle"
+community: "Tencent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alliance_européenne_de_lIA_industrielle
+  - community/Tencent
 ---
 
 # Yuewen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-19  Applications industrielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle
+#graphify/concept #graphify/EXTRACTED #community/Tencent

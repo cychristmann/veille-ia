@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Veille Outils & code 2026-11-12
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[CopilotKit]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[Nemotron 3.5]] - concept - veilles/veille-ia-dev-2026-12-18-t6.md
-- [[OpenBot]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
-- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Veille Outils & code 2026-12-18 (t6)]] - document - veilles/veille-ia-dev-2026-12-18-t6.md
-- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[fal (acquisition of Stencil Labs)]] - concept - veilles/veille-ia-dev-2026-12-18-t6.md
+- [[2026昇腾开源软件大会]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
+- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[MiniMax]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[昇腾异构计算架构 CANN]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +26,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-13]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Ascend_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO]]
+- 1 edge to [[_COMMUNITY_Tencent WorkBuddy]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 3 communities
-- [[Veille Outils & code 2026-12-18 (t6)]] - degree 4, connects to 1 community
-- [[Nemotron 3.5]] - degree 2, connects to 1 community
-- [[OpenBot]] - degree 2, connects to 1 community
+- [[MiniMax]] - degree 15, connects to 9 communities
+- [[昇腾异构计算架构 CANN]] - degree 4, connects to 2 communities
+- [[2026昇腾开源软件大会]] - degree 2, connects to 1 community

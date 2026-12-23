@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[battle.training]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[reyxnal-vector]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

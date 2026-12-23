@@ -1,28 +1,21 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
-- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
-- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
-- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
-- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
-- [[DGA]] - concept - dossiers/2026-11-15-3.md
-- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
-- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
-- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Rennes]] - concept - dossiers/2026-11-15-3.md
-- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
-- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
+- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
+- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
+- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
+- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
+- [[Rubin]] - code - feuilletons/f-0080.md
+- [[US Department of Commerce]] - code - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,10 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 6 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Alibaba_2]]
 
 ## Top bridge nodes
-- [[ICAID]] - degree 13, connects to 3 communities
-- [[OTAN]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
+- [[Rubin]] - degree 5, connects to 1 community
+- [[US Department of Commerce]] - degree 4, connects to 1 community
+- [[Blackwell]] - degree 3, connects to 1 community
+- [[Fleet Intelligence]] - degree 3, connects to 1 community

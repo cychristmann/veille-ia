@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-22-t2.md"
+source_file: "veilles/veille-ia-cn-2026-12-19-t1.md"
 type: "concept"
 community: "Claude"
 tags:
@@ -25,8 +25,8 @@ tags:
 - [[ChatGPT]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Conjectures]] - `references` [EXTRACTED]
-- [[Claude Constitution]] - `references` [EXTRACTED]
 - [[Claude Skills to Master in 2027 The 8 That Pay Off]] - `references` [EXTRACTED]
+- [[Claude's Constitution]] - `references` [EXTRACTED]
 - [[Clear Rules Curbed Claude’s Sandbox Probing in Tests]] - `references` [EXTRACTED]
 - [[Cognizant]] - `references` [EXTRACTED]
 - [[Coinbase]] - `shares_data_with` [INFERRED]
@@ -36,6 +36,7 @@ tags:
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[Fable 5.2]] - `conceptually_related_to` [EXTRACTED]
 - [[Feuilleton  L'IA bouleverse la recherche scientifique et mathématique]] - `references` [EXTRACTED]
+- [[Feuilleton Anthropic confronté à des risques accrus d'autonomie et de tricherie de ses agents IA]] - `references` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini]] - `conceptually_related_to` [EXTRACTED]
@@ -48,6 +49,7 @@ tags:
 - [[Lean 4]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `conceptually_related_to` [INFERRED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
+- [[METR]] - `references` [EXTRACTED]
 - [[ML-DSA-87]] - `references` [EXTRACTED]
 - [[ML-KEM-1024]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `conceptually_related_to` [EXTRACTED]
@@ -90,9 +92,11 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-23 (T1)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - `references` [EXTRACTED]
 - [[Vercel]] - `references` [EXTRACTED]
 - [[Why Is Claude So Slow 6 Causes and the Settings That Fix Them]] - `references` [EXTRACTED]
+- [[llm-anthropic]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Claude

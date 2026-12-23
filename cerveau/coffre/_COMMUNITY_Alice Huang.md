@@ -1,16 +1,22 @@
 ---
 type: community
-members: 3
+members: 9
 ---
 
 # Alice Huang
 
-**Members:** 3 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
-- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
-- [[Pékin]] - concept - dossiers/2026-11-12-1.md
+- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,12 +24,3 @@ members: 3
 TABLE source_file, type FROM #community/Alice_Huang
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
-
-## Top bridge nodes
-- [[Megaspeed]] - degree 3, connects to 2 communities
-- [[Alice Huang]] - degree 3, connects to 1 community

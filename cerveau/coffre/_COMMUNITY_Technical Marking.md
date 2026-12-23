@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[How much of the AI hype is real]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Iowa’s prison system is using AI to try to reduce recidivism]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Microsoft AI chief alarmed at pace of development]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[New AI Agent Added to Meredith.edu]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Robot dogs, drones and data China’s AI-driven, connected vision of future warfare]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[The AI winners and losers of 2026]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
-- [[Veille États-Unis 2026-12-14]] - document - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Victorian election AI audit finds chatbots could influence how people vote]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "document"
-community: "Saft"
+community: "Intimissimi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Saft
+  - community/Intimissimi
 ---
 
 # Veille États-Unis 2026-11-14
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CVS Health]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Saft
+#graphify/document #graphify/EXTRACTED #community/Intimissimi

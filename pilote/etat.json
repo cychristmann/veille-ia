@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-22 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-23 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -16,14 +16,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-22 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-23 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-22 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-23 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -47,7 +47,7 @@
    "Embrace The Red": {
     "depuis": "2026-12-15",
     "motif": "abandonné : aucun article publié depuis le 2026-10-13",
-    "dernier_essai": "2026-12-22 : répond, mais rien publié depuis le 2026-10-13"
+    "dernier_essai": "2026-12-23 : répond, mais rien publié depuis le 2026-10-13"
    },
    "Schneier on Security": {
     "depuis": "2026-12-17",
@@ -847,6 +847,24 @@
    "motif": "score actuel 81.3/100",
    "raison": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-23",
+   "action": "annuler_reglage",
+   "section": "fr",
+   "source": "part de Google Actualités 1.0 → 0.8",
+   "motif": "score 78.8/100 sur 5 nuits, contre 80.3 avant (-1.5 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-23",
+   "action": "experimenter",
+   "section": "us",
+   "source": "fenêtre de collecte (heures) 24 → 36",
+   "motif": "score actuel 80.9/100",
+   "raison": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -921,12 +939,12 @@
   },
   "us": {
    "part_google": 1.0,
-   "heures_min": 24,
+   "heures_min": 36,
    "marge": 1.5,
    "garantie": 0.4
   },
   "fr": {
-   "part_google": 0.8,
+   "part_google": 1.0,
    "heures_min": 24,
    "marge": 1.8
   },
@@ -936,15 +954,6 @@
   }
  },
  "experiences": {
-  "fr": {
-   "param": "part_google",
-   "avant": 1.0,
-   "apres": 0.8,
-   "base": 80.3,
-   "seuil": 2.0,
-   "depuis": "2026-12-18",
-   "hypothese": "Réduire la part de Google Actualités à 0,8 a déjà montré un impact positif sur les liens directs."
-  },
   "dev": {
    "param": "garantie",
    "avant": 0.4,
@@ -971,6 +980,15 @@
    "seuil": 2.6,
    "depuis": "2026-12-22",
    "hypothese": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA."
+  },
+  "us": {
+   "param": "heures_min",
+   "avant": 24,
+   "apres": 36,
+   "base": 80.9,
+   "seuil": 2.0,
+   "depuis": "2026-12-23",
+   "hypothese": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs."
   }
  },
  "experiences_passees": [
@@ -1201,6 +1219,19 @@
    "section": "us",
    "fin": "2026-12-22",
    "score_apres": 81.0,
+   "verdict": "annule"
+  },
+  {
+   "param": "part_google",
+   "avant": 1.0,
+   "apres": 0.8,
+   "base": 80.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-18",
+   "hypothese": "Réduire la part de Google Actualités à 0,8 a déjà montré un impact positif sur les liens directs.",
+   "section": "fr",
+   "fin": "2026-12-23",
+   "score_apres": 78.8,
    "verdict": "annule"
   }
  ],

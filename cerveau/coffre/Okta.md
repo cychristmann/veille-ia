@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "concept"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "Dossier: Escalade des cyber-attaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
 ---
 
 # Okta
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier Escalade des cyber-attaques assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA

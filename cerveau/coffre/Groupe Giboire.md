@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "YouTube"
+community: "Model Context Protocol"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Model_Context_Protocol
 ---
 
 # Groupe Giboire
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Le Moniteur]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol

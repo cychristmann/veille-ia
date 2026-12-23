@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "Veille Chine 2026-11-29"
+community: "Huawei"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Huawei
 ---
 
 # AI Agents
@@ -18,7 +18,6 @@ tags:
 - [[Bitcoin]] - `conceptually_related_to` [INFERRED]
 - [[Breakout]] - `references` [EXTRACTED]
 - [[Cyber-attacks]] - `references` [EXTRACTED]
-- [[EIM1]] - `references` [EXTRACTED]
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
 - [[Frogger]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
@@ -42,4 +41,4 @@ tags:
 - [[Zenity]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/code #graphify/EXTRACTED #community/Huawei

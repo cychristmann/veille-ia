@@ -13,9 +13,11 @@ tags:
 ## Connections
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
 - [[Apollo Go (萝卜快跑)]] - `references` [EXTRACTED]
+- [[B30Z Cluster]] - `conceptually_related_to` [EXTRACTED]
 - [[Dossier Nvidia, les contrôles de puces et l’évasion chinoise]] - `references` [EXTRACTED]
-- [[Feuilleton  Durcissement des restrictions américaines sur l'export de puces IA vers la Chine]] - `references` [EXTRACTED]
+- [[Feuilleton Examen présidentiel des restrictions américaines sur l'export de puces IA vers la Chine]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
+- [[Nvidia B300]] - `conceptually_related_to` [INFERRED]
 - [[Robin Li]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - `references` [EXTRACTED]

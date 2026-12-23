@@ -1,18 +1,16 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "concept"
-community: "Baidu"
+community: "MoE Lightup"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/MoE_Lightup
 ---
 
 # Congrès américain
 
 ## Connections
-- [[Chine]] - `conceptually_related_to` [EXTRACTED]
-- [[Feuilleton  Durcissement des restrictions américaines sur l'export de puces IA vers la Chine]] - `references` [EXTRACTED]
 - [[Projet de loi KYC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Baidu
+#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup

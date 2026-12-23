@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # CNRS
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Examen crucial en Corée du Sud en plein scandale de triche à l'IA]] - document - dossiers/2026-11-22-2.md
+- [[alphaXiv]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[子午线 (Ziwuxian)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

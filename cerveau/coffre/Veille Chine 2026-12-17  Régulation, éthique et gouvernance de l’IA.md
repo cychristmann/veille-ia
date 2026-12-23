@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t4.md"
 type: "document"
-community: "Huawei"
+community: "Veille Chine 2026-12-10 : Sécurité, éthique et risques"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Huawei
+  - community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
 ---
 
 # Veille Chine 2026-12-17 : Régulation, éthique et gouvernance de l’IA
@@ -16,4 +16,4 @@ tags:
 - [[AI Market Sustainability and Risks]] - `references` [INFERRED]
 - [[NeurIPS 2026 AI Alignment and Fairness]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/Huawei
+#graphify/document #graphify/INFERRED #community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques

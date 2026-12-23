@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Consommation d'eau de l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Inspect]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

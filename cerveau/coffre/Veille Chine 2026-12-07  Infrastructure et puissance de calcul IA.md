@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t4.md"
 type: "document"
-community: "CAIRN"
+community: "Lumbra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CAIRN
+  - community/Lumbra
 ---
 
 # Veille Chine 2026-12-07 : Infrastructure et puissance de calcul IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI算力需求驱动高端覆铜板扩产潮]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CAIRN
+#graphify/document #graphify/EXTRACTED #community/Lumbra

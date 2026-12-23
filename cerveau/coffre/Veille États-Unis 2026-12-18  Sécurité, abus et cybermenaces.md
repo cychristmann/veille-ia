@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t4.md"
 type: "document"
-community: "XAIStack"
+community: "Veille États-Unis 2026-12-18 : Sécurité, abus et cybermenaces"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/XAIStack
+  - community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces
 ---
 
 # Veille États-Unis 2026-12-18 : Sécurité, abus et cybermenaces
 
-#graphify/document #graphify/EXTRACTED #community/XAIStack
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "Kairos Materials"
+community: "Meshy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kairos_Materials
+  - community/Meshy
 ---
 
 # Deepfake Risks
 
-#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials
+#graphify/concept #graphify/EXTRACTED #community/Meshy

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille Chine 2026-12-15
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[John Williams]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
-- [[Tiff Macklem]] - concept - veilles/veille-ia-fr-2026-12-16-t4.md
-- [[Veille Chine 2026-12-15]] - document - veilles/veille-ia-cn-2026-12-15-t4.md
-- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - document - veilles/veille-ia-fr-2026-12-16-t4.md
-- [[安凯微 (Ankai Micro)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
-- [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
-- [[银河通用 (Galaxy General)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[Axa]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Denis Villeneuve]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Dune 3]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Veille États-Unis 2026-12-20]] - document - veilles/veille-ia-us-2026-12-20-t6.md
+- [[World AI Cooperation Organization]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-15]] - degree 7, connects to 3 communities
-- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-20]] - degree 7, connects to 4 communities
+- [[World AI Cooperation Organization]] - degree 2, connects to 1 community

@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Aolian (Shanghai) Supply Chain Management
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Indian AI Funding $399M in 9 Rounds, 87% to Sarvam]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Is VGT an AI Bubble Waiting to Pop]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Veille États-Unis 2026-12-19  Financement et marché]] - document - veilles/veille-ia-us-2026-12-19-t5.md
+- [[AI Urban Governance Initiative]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[NSA Warning on AI and Encryption]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Netskope Skylight AI]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[PBOC AI Policy Evaluation]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Project Solas]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Stripe AI Acquisition]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Veille Chine 2026-12-03  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels"
+community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
 ---
 
 # Veille États-Unis 2026-12-16 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[OpenAI Federal Regulatory Agency Proposal]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance

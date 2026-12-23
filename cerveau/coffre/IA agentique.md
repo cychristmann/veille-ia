@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t3.md"
 type: "concept"
-community: "Intel"
+community: "IA dans la production culturelle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/IA_dans_la_production_culturelle
 ---
 
 # IA agentique
@@ -17,4 +17,4 @@ tags:
 - [[SAS]] - `conceptually_related_to` [EXTRACTED]
 - [[Shadow AI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle

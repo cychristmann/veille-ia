@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[ICEBERG 2.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

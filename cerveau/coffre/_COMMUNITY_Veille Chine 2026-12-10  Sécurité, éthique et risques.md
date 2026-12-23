@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-12-10 : Sécurité, éthique et risques
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Business Adoption]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Overland AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Positron AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - document - veilles/veille-ia-us-2026-12-08-t5.md
+- [[AI Governance and Policy]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
+- [[AI Infrastructure and Industrial Development]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
+- [[AI Market Sustainability and Risks]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
+- [[NeurIPS 2026 AI Alignment and Fairness]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
+- [[Veille Chine 2026-12-17  Régulation, éthique et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

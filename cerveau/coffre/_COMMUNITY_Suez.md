@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Nanjing University of Aeronautics and Astronautics]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
+- [[Feuilleton Snowflake lance Cortex IA générative]] - document - feuilletons/f-0013.md
 
 ## Live Query (requires Dataview plugin)
 

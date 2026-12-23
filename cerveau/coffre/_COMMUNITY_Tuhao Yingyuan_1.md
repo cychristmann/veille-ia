@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Retail VR]] - concept - veilles/veille-ia-fr-2026-11-13-t5.md
-- [[Veille France 2026-11-13  Autres articles]] - document - veilles/veille-ia-fr-2026-11-13-t5.md
+- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
+- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ming-Chi Kuo]] - concept - dossiers/2026-11-13-1.md
+- [[AI-powered cyberattacks]] - concept - dossiers/2026-12-16-3.md
 
 ## Live Query (requires Dataview plugin)
 

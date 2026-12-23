@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "Wuhan University of Science and Technology"
+community: "MarkTechPost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/MarkTechPost
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/concept #graphify/EXTRACTED #community/MarkTechPost

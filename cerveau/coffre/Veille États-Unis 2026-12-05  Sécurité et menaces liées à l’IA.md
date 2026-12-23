@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t5.md"
 type: "document"
-community: "Morningstar"
+community: "Veille États-Unis 2026-12-05 : Sécurité et menaces liées à l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Morningstar
+  - community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA
 ---
 
 # Veille États-Unis 2026-12-05 : Sécurité et menaces liées à l’IA
 
-#graphify/document #graphify/EXTRACTED #community/Morningstar
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA

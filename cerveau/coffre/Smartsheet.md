@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Cursor
 ---
 
 # Smartsheet
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/Cursor

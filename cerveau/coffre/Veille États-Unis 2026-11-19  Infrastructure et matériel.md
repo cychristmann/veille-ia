@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-07 : Éducation et formation IA"
+community: "Cisco"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+  - community/Cisco
 ---
 
 # Veille États-Unis 2026-11-19 : Infrastructure et matériel
@@ -17,4 +17,4 @@ tags:
 - [[Palo Alto Networks]] - `references` [EXTRACTED]
 - [[Semgrep]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+#graphify/document #graphify/EXTRACTED #community/Cisco

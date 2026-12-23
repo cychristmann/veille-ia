@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Hypothèse de Riemann
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Bitcoin at $50,000 Is AI a Real Threat to Its Encryption]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[How AI could affect your holiday return refunds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[Milan Becomes Europe’s First Agentic-AI City Testbed]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[So I Hired an AI Wife]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[Veille États-Unis 2026-12-12  Perception publique et culture]] - document - veilles/veille-ia-us-2026-12-12-t6.md
-- [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Alipay]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Hangzhou AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[OPPO]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[Southern Power Grid]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[Wuxi AI Industry]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +23,14 @@ members: 7
 TABLE source_file, type FROM #community/Hypothèse_de_Riemann
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Alibaba_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - degree 7, connects to 3 communities
+- [[OPPO]] - degree 4, connects to 1 community
+- [[Alibaba Cloud]] - degree 2, connects to 1 community

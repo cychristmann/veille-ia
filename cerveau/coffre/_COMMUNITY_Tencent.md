@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Tencent
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
-- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
-- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
-- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
-- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
-- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
-- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
-- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
+- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
 
 ## Top bridge nodes
-- [[Boom de l'intelligence artificielle]] - degree 3, connects to 1 community
+- [[SeedRealtime 1.0]] - degree 4, connects to 1 community
+- [[RISC-V]] - degree 3, connects to 1 community

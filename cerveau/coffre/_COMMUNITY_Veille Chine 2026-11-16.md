@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
-- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 

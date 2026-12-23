@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t4.md"
 type: "document"
-community: "Veille France 2026-12-02"
+community: "Veille Outils & code 2026-12-10 (T6)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Veille_Outils__code_2026-12-10_T6
 ---
 
 # Veille Outils & code 2026-11-12 : Sécurité et gouvernance
@@ -17,4 +17,4 @@ tags:
 - [[Kiji Inspector]] - `references` [EXTRACTED]
 - [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10_T6

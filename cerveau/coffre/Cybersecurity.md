@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Sécurité et risques de l'IA"
+community: "ISO/IEC 42001:2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/ISO/IEC_420012026
 ---
 
 # Cybersecurity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anglo-Eastern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026

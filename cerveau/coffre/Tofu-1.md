@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "Propriété intellectuelle et IA"
+community: "Bland"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/Bland
 ---
 
 # Tofu-1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bland]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/concept #graphify/EXTRACTED #community/Bland

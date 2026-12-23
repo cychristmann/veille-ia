@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Veille Chine 2026-11-11 : Marchés et investissements
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
-- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
-- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
-- [[NCSC]] - concept - dossiers/2026-11-18-2.md
-- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
-- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
-- [[Threat Intelligence Group]] - concept - dossiers/2026-11-30-1.md
-- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
-- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
+- [[ASM]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Besi]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Earendil]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[IndiGo Ventures]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Kaiser Permanente]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[NuPlay AI]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Pickle Inc]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Third Intelligence]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Veille États-Unis 2026-12-22]] - document - veilles/veille-ia-us-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Alibaba_2]]
 
 ## Top bridge nodes
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 3 communities
-- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - degree 5, connects to 1 community
-- [[NCSC]] - degree 2, connects to 1 community
-- [[Threat Intelligence Group]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-22]] - degree 12, connects to 5 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "US Legislation on AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/US_Legislation_on_AI
 ---
 
 # Veille France 2026-12-19
@@ -17,4 +17,4 @@ tags:
 - [[Inde]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI

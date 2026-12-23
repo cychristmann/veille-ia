@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Dots
@@ -16,4 +16,4 @@ tags:
 - [[Leboncoin]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

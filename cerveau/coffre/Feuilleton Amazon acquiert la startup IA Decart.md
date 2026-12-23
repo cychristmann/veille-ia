@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0041.md"
 type: "document"
-community: "Code-driven AI illustrations are more useful than images from dedicated image models"
+community: "Feuilleton: Amazon acquiert la startup IA Decart"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+  - community/Feuilleton_Amazon_acquiert_la_startup_IA_Decart
 ---
 
 # Feuilleton: Amazon acquiert la startup IA Decart
 
-#graphify/document #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_acquiert_la_startup_IA_Decart

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
 type: "concept"
-community: "FBI"
+community: "Veille France 2026-11-28 : Société et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_France_2026-11-28__Société_et_politique
 ---
 
 # Federal Filings
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-28]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Société_et_politique

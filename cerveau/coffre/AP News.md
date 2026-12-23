@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Quartz en Français"
+community: "Veille France 2026-12-12 : Régulation & Politiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quartz_en_Français
+  - community/Veille_France_2026-12-12__Régulation__Politiques
 ---
 
 # AP News
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Département du travail américain]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quartz_en_Français
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-12__Régulation__Politiques

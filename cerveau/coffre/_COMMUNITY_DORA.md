@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[DORA]] - concept - dossiers/2026-12-04-3.md
+- [[Cheops Technology]] - code - feuilletons/f-0076.md
 
 ## Live Query (requires Dataview plugin)
 

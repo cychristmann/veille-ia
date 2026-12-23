@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[23 predictions for AI in 2027 and what they mean for you]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Can Google win the AI race without killing its cash cow]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Veille États-Unis 2026-12-22  Autres articles]] - document - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 

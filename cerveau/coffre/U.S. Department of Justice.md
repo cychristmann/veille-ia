@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t3.md"
 type: "concept"
-community: "U.S. Department of Justice"
+community: "Traficom (Finland)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Department_of_Justice
+  - community/Traficom_Finland
 ---
 
 # U.S. Department of Justice
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NemesIIS Vulnerability]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Department_of_Justice
+#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland

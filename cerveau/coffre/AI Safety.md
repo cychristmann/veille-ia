@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "AI Safety"
+community: "Hugging Face Transformers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Safety
+  - community/Hugging_Face_Transformers
 ---
 
 # AI Safety
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Safety
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers

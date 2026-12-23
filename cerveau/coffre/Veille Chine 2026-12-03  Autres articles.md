@@ -1,16 +1,16 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t6.md"
 type: "document"
-community: "Régulation de l'IA"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Régulation_de_lIA
+  - community/AI_Governance
 ---
 
 # Veille Chine 2026-12-03 : Autres articles
 
 ## Connections
-- [[Régulation de l'IA]] - `references` [INFERRED]
+- [[AI Regulation]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Régulation_de_lIA
+#graphify/document #graphify/INFERRED #community/AI_Governance

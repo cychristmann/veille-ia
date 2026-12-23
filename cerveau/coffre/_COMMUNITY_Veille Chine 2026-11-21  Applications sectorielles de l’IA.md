@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[George Hotz]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - document - veilles/veille-ia-fr-2026-12-06-t4.md
-- [[Veille Outils & code 2026-12-11  Infrastructure, puces et passerelles]] - document - veilles/veille-ia-dev-2026-12-11-t6.md
-- [[Xiaomi Leeds phone]] - concept - veilles/veille-ia-dev-2026-12-11-t6.md
-- [[sqlite-utils]] - code - veilles/veille-ia-dev-2026-12-11-t6.md
+- [[Huawei Cloud AI Hardware Solution]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[SenseNova 6.9 Flash]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Shanghai Renyimen Technology (任意门)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Shanghai Yuanxi Star Frequency Communication Technology (元汐)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Yuanli Xingxing (元力星星)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_JPMorgan_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]]
+- 1 edge to [[_COMMUNITY_Cursor]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - degree 5, connects to 2 communities
-- [[Qualcomm Firewheel]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - degree 4, connects to 2 communities

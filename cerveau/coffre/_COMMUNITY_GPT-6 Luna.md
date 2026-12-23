@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # GPT-6 Luna
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Alexander Stubb]] - concept - dossiers/2026-12-16-1.md
+- [[LG]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 

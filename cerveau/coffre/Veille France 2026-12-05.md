@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Jensen_Huang
 ---
 
 # Veille France 2026-12-05
@@ -31,4 +31,4 @@ tags:
 - [[YouTube]] - `references` [EXTRACTED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-12-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-12"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-12
+  - community/Veille_France_2026-12-11
 ---
 
 # Veille Chine 2026-12-12
@@ -25,4 +25,4 @@ tags:
 - [[美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储]] - `cites` [EXTRACTED]
 - [[马斯克抛出1000倍预言：AI智能体疯狂吞Token 人类只算零头]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-12
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

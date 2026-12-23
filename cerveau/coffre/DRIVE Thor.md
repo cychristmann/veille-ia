@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "36Kr"
+community: "China AI Regulation and Compliance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/36Kr
+  - community/China_AI_Regulation_and_Compliance
 ---
 
 # DRIVE Thor
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alpamayo 2 Edge]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/36Kr
+#graphify/concept #graphify/EXTRACTED #community/China_AI_Regulation_and_Compliance

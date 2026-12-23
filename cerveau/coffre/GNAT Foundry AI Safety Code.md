@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t7.md"
 type: "concept"
-community: "Taotian Group"
+community: "Anglo-Eastern"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Taotian_Group
+  - community/Anglo-Eastern
 ---
 
 # GNAT Foundry AI Safety Code
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Taotian_Group
+#graphify/concept #graphify/EXTRACTED #community/Anglo-Eastern

@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Gouvernement chinois
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Propriété intellectuelle et IA]] - concept - veilles/veille-ia-cn-2026-12-03-t5.md
-- [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - document - veilles/veille-ia-cn-2026-12-03-t5.md
+- [[GPT-6 Cyber]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - document - veilles/veille-ia-dev-2026-12-12-t3.md
+- [[orjson]] - concept - veilles/veille-ia-dev-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

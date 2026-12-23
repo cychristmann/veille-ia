@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-3.md"
 type: "document"
-community: "Snowflake"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Snowflake
+  - community/Amazon
 ---
 
 # Dossier: Jeux vidéo comme déflecteurs contre les agents IA malveillants
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tracebit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Snowflake
+#graphify/document #graphify/EXTRACTED #community/Amazon

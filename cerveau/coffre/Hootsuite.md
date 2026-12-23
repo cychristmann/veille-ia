@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Recherche et santé"
+community: "Hôpital Émile-Muller"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Recherche_et_santé
+  - community/Hôpital_Émile-Muller
 ---
 
 # Hootsuite
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Recherche_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Hôpital_Émile-Muller

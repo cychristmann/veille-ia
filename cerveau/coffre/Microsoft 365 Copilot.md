@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-04-t2.md"
-type: "concept"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+source_file: "veilles/veille-ia-sec-2026-12-18-t1.md"
+type: "code"
+community: "Fable 5.2"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Fable_52
 ---
 
 # Microsoft 365 Copilot
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/code #graphify/EXTRACTED #community/Fable_52

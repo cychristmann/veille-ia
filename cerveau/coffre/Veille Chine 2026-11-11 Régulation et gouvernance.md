@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t4.md"
 type: "document"
-community: "CircleCI Smarter Testing"
+community: "Miss France 2027"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CircleCI_Smarter_Testing
+  - community/Miss_France_2027
 ---
 
 # Veille Chine 2026-11-11: Régulation et gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[文投控股 (Wentou Holdings)]] - `references` [EXTRACTED]
 - [[清华大学人工智能国际治理研究院 (Tsinghua IAGI)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CircleCI_Smarter_Testing
+#graphify/document #graphify/EXTRACTED #community/Miss_France_2027

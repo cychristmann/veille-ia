@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Veille Sécurité IA 2026-12-12 T3
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Blacklight Science]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[Generali]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[Général Philippe Suhr]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
-- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
-- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
-- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Projet HypAIRion]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
-- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Toobit]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Veille France 2026-12-17  Industrie et financement]] - document - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
+- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
+- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
+- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +27,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02  Économie, marché et compétitivité IA]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 1 edge to [[_COMMUNITY_Intel_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-17  Industrie et financement]] - degree 10, connects to 6 communities
-- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
-- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community
+- [[AMD]] - degree 14, connects to 8 communities
+- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities
+- [[Feuilleton 0038]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-29 : IA dans les secteurs financiers et économiques"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29__IA_dans_les_secteurs_financiers_et_économiques
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # Veille Chine 2026-11-29 : IA dans les secteurs financiers et économiques
@@ -22,4 +22,4 @@ tags:
 - [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - `cites` [EXTRACTED]
 - [[美股AI风向变了：软件硬件？]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_dans_les_secteurs_financiers_et_économiques
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

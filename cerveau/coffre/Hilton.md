@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "DOJ"
+community: "Qwen"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DOJ
+  - community/Qwen
 ---
 
 # Hilton
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DOJ
+#graphify/concept #graphify/EXTRACTED #community/Qwen

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t3.md"
 type: "concept"
-community: "Gemini"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/AI_Agents
 ---
 
 # Google DeepMind Hurricane Model
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-11  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-17 : Sécurité et gouvernance"
+community: "Corvic AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
+  - community/Corvic_AI
 ---
 
 # Corvic AI
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Corvic_AI

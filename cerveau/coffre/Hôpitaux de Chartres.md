@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t2.md"
 type: "concept"
-community: "米哈游"
+community: "Axelera AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/米哈游
+  - community/Axelera_AI
 ---
 
 # Hôpitaux de Chartres
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-21  Santé et recherche médicale]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/米哈游
+#graphify/concept #graphify/EXTRACTED #community/Axelera_AI

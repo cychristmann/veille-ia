@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-16"
+community: "Dossier: Poursuites des États américains contre les géants de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-16
+  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
 ---
 
 # Veille France 2026-12-12
@@ -15,4 +15,4 @@ tags:
 - [[Sans AI (Font)]] - `references` [EXTRACTED]
 - [[Zoma (Film)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA

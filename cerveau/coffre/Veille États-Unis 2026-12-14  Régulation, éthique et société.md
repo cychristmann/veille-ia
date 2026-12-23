@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t3.md"
 type: "document"
-community: "MoE Lightup"
+community: "Cohere"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/Cohere
 ---
 
 # Veille États-Unis 2026-12-14 : Régulation, éthique et société
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Global observatory for AI-enabled biological threats]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/document #graphify/EXTRACTED #community/Cohere

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t5.md"
 type: "concept"
-community: "Deep Insight"
+community: "AWS AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deep_Insight
+  - community/AWS_AgentCore
 ---
 
 # Lv Chengfei (Lv Xing)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Taotian Group]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Deep_Insight
+#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore

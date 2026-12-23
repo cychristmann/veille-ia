@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Informotion]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
-- [[ThinkingStreams]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[Saft]] - concept - dossiers/2026-12-03-3.md
+- [[TotalEnergies]] - concept - dossiers/2026-12-03-3.md
 
 ## Live Query (requires Dataview plugin)
 

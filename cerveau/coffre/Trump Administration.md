@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "NSA"
+community: "Trump Administration"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Trump_Administration
 ---
 
 # Trump Administration
@@ -21,4 +21,4 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-11-16 (Gouvernance)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NSA
+#graphify/code #graphify/EXTRACTED #community/Trump_Administration

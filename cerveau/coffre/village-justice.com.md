@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "Glifa"
+community: "Citrini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Glifa
+  - community/Citrini
 ---
 
 # village-justice.com
 
-#graphify/document #graphify/EXTRACTED #community/Glifa
+#graphify/document #graphify/EXTRACTED #community/Citrini

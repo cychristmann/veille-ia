@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Codex"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Codex
+  - community/Veille_Chine_2026-11-29
 ---
 
 # textGrain
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Codex
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

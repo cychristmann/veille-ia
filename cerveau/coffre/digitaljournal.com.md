@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-05"
+community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
 ---
 
 # digitaljournal.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier L’IA comme solution à la pénurie de compétences]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA

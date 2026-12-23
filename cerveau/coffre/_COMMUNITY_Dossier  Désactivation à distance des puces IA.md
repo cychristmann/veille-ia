@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Dossier : Désactivation à distance des puces IA
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
-- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
-- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
-- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Cyera Ltd.]] - concept - veilles/veille-ia-us-2026-12-17-t2.md
+- [[DOJ]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-14-t4.md
+- [[Getty Images]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Gov. Abigail Spanberger]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[PromptArmor]] - concept - veilles/veille-ia-us-2026-12-17-t2.md
+- [[Stability AI]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - document - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - document - veilles/veille-ia-us-2026-12-17-t2.md
+- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Régulation et politique]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_IA dans la production culturelle]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Ascend_2]]
 
 ## Top bridge nodes
-- [[Sanxingdui Future Past]] - degree 2, connects to 1 community
+- [[DOJ]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - degree 4, connects to 1 community
+- [[Ethereum]] - degree 3, connects to 1 community

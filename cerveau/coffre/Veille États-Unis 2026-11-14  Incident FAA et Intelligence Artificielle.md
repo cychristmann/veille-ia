@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t1.md"
 type: "document"
-community: "FAA"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FAA
+  - community/JPMorgan
 ---
 
 # Veille États-Unis 2026-11-14 : Incident FAA et Intelligence Artificielle
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[SMART AI System]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FAA
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

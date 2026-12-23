@@ -1,18 +1,33 @@
 ---
 type: community
-members: 5
+members: 20
 ---
 
 # Veille Outils & code 2026-12-04
 
-**Members:** 5 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[CVE-2026-154269]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[Drupal]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[LiteLLM]] - concept - veilles/veille-ia-sec-2026-12-19-t1.md
-- [[Veille Sécurité IA 2026-12-19 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-19-t1.md
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - document - veilles/veille-ia-sec-2026-12-20-t2.md
+- [[AI Guard]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[AI SDK]] - concept - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[AWS DevOps Agent]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[DigitalOcean MicroVMs]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Forma]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Intuit]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[InvisiSpeech]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[NightFalcon]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Rockwell & Nvidia]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[RuxyTrace]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Veille Outils & code 2026-12-04]] - document - veilles/veille-ia-dev-2026-12-04-t6.md
+- [[Veille États-Unis 2026-12-09  Sécurité et menaces]] - document - veilles/veille-ia-us-2026-12-09-t3.md
+- [[Zscaler]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
+- [[datasette-graphql]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +37,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Cursor_1]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_IBM]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_IA dans la production culturelle]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - degree 4, connects to 2 communities
-- [[LiteLLM]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-04]] - degree 15, connects to 5 communities
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 4 communities
+- [[Grok Build]] - degree 8, connects to 4 communities
+- [[Zscaler]] - degree 5, connects to 3 communities
+- [[NightFalcon]] - degree 3, connects to 1 community

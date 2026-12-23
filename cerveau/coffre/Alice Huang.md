@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-12-1.md"
 type: "concept"
-community: "Alice Huang"
+community: "Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alice_Huang
+  - community/Chine
 ---
 
 # Alice Huang
@@ -15,4 +15,4 @@ tags:
 - [[Megaspeed]] - `references` [EXTRACTED]
 - [[Pékin]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alice_Huang
+#graphify/concept #graphify/EXTRACTED #community/Chine

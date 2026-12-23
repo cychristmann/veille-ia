@@ -27,10 +27,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
-- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Qwen_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-21]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 3 communities

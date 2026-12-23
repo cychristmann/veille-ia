@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Agent Merge"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Merge
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Cyber Resilience Act
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Merge
+#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

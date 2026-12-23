@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t6.md"
 type: "document"
-community: "Ascend"
+community: "Veille Chine 2026-12-17 : Modèles et plateformes IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Veille_Chine_2026-12-17__Modèles_et_plateformes_IA
 ---
 
 # Veille États-Unis 2026-11-29
@@ -26,4 +26,4 @@ tags:
 - [[SK AI Ecosystem]] - `references` [EXTRACTED]
 - [[South Korea Physical AI Strategy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ascend
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-17__Modèles_et_plateformes_IA

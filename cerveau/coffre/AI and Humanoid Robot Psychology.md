@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-02"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-02
+  - community/Robin_Li
 ---
 
 # AI and Humanoid Robot Psychology
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

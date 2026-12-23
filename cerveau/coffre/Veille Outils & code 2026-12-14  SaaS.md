@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-14 : SaaS"
+community: "Verda"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-14__SaaS
+  - community/Verda
 ---
 
 # Veille Outils & code 2026-12-14 : SaaS
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__SaaS
+#graphify/document #graphify/EXTRACTED #community/Verda

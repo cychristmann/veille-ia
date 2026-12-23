@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-05"
+community: "Dossier: Escalade des cyber-attaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
 ---
 
 # Dossier: Escalade des cyber-attaques assistées par IA
@@ -18,4 +18,4 @@ tags:
 - [[Portail canadien des licences d'exportation militaire]] - `references` [EXTRACTED]
 - [[Unité cyber iranienne]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA

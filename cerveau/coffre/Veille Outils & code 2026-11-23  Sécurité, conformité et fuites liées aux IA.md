@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t3.md"
 type: "document"
-community: "Gemini 4 Hydrogen"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/DeepSeek
 ---
 
 # Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA
@@ -21,4 +21,4 @@ tags:
 - [[RunPod]] - `references` [EXTRACTED]
 - [[Together AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

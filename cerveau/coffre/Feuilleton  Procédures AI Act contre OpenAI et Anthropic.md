@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0061.md"
 type: "document"
-community: "Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+  - community/DeepSeek_V41_Pro
 ---
 
 # Feuilleton : Procédures AI Act contre OpenAI et Anthropic
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro

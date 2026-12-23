@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Intel
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ChannelNews]] - document - dossiers/2026-12-20-2.md
-- [[Chiffrement post‑quantique]] - concept - dossiers/2026-12-20-2.md
-- [[Cyber‑attaques]] - concept - dossiers/2026-12-20-2.md
-- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
-- [[Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]] - document - dossiers/2026-12-20-2.md
-- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[Rapport IBM & Ponemon 2026]] - document - dossiers/2026-12-20-2.md
-- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
-- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
-- [[rts.ch]] - document - dossiers/2026-11-28-3.md
-- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
+- [[Lightroom Classic]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Photoshop]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Gigapixel]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Photo AI]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +19,3 @@ members: 11
 TABLE source_file, type FROM #community/Intel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Sécurité & cryptographie]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
-
-## Top bridge nodes
-- [[IA agentique]] - degree 5, connects to 2 communities
-- [[journaldunet.com]] - degree 4, connects to 2 communities
-- [[SAS]] - degree 2, connects to 1 community

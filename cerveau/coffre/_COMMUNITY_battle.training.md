@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS Budgets]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[IAM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
+- [[Vector 35]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
+- [[Xusheng Li]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

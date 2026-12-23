@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-13 : Applications et services IA"
+community: "Aolian (Shanghai) Supply Chain Management"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Applications_et_services_IA
+  - community/Aolian_Shanghai_Supply_Chain_Management
 ---
 
 # Veille Chine 2026-12-03 : Applications sectorielles de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Project Solas]] - `references` [EXTRACTED]
 - [[Stripe AI Acquisition]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Applications_et_services_IA
+#graphify/document #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management

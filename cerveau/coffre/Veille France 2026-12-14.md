@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-11-10 : Autres articles"
+community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-10__Autres_articles
+  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
 ---
 
 # Veille France 2026-12-14
@@ -20,4 +20,4 @@ tags:
 - [[JIEC]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years

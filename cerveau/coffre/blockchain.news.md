@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "Education Week AI Coverage"
+community: "Veille Chine 2026-11-30 : IA industrielle & infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Education_Week_AI_Coverage
+  - community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
 ---
 
 # blockchain.news
 
-#graphify/document #graphify/EXTRACTED #community/Education_Week_AI_Coverage
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure

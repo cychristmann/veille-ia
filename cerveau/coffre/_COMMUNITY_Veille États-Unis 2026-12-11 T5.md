@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille États-Unis 2026-12-11 T5
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
+- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
+- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6_1]]
 - 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 4 communities
+- [[Sakana AI]] - degree 4, connects to 1 community

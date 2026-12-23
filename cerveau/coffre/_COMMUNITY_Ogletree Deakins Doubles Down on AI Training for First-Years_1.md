@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Ogletree Deakins Doubles Down on AI Training for First-Years
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[AI46]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[CNTXT]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[Capgemini]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[JIEC]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[Veille France 2026-12-14]] - document - veilles/veille-ia-fr-2026-12-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Alibaba_2]]
 
 ## Top bridge nodes
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-14]] - degree 8, connects to 4 communities

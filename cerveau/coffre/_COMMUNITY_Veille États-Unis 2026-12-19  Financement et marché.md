@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
-- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
-- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[DPC Ireland]] - concept - dossiers/2026-12-08-3.md
+- [[Emi]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[TikTok]] - code - dossiers/2026-12-08-3.md
+- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Veille France 2026-11-20]] - document - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Zevra]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +23,18 @@ members: 11
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-19__Financement_et_marché
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Alibaba_2]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-20]] - degree 9, connects to 6 communities
+- [[DPC Ireland]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community

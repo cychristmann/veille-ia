@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Cursor
 ---
 
 # Directive NIS 2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Cursor

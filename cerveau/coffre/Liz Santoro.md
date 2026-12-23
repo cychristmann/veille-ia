@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "AI Agents"
+community: "This Is Unreal (Spectacle)"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AI_Agents
+  - community/This_Is_Unreal_Spectacle
 ---
 
 # Liz Santoro
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[This Is Unreal (Spectacle)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AI_Agents
+#graphify/concept #graphify/INFERRED #community/This_Is_Unreal_Spectacle

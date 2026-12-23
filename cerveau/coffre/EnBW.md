@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "248 Ventures"
+community: "EnBW"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/248_Ventures
+  - community/EnBW
 ---
 
 # EnBW
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/248_Ventures
+#graphify/code #graphify/EXTRACTED #community/EnBW

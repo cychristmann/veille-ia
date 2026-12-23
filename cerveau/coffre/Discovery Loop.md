@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t3.md"
 type: "concept"
-community: "JPMorgan"
+community: "DOJ"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/DOJ
 ---
 
 # Discovery Loop
@@ -19,4 +19,4 @@ tags:
 - [[Veille France 2026-12-06  Recherche, industrie et matériel]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/DOJ

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agent Client Protocol (ACP)]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
-- [[Symposium]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
+- [[Cognition (Start-up)]] - concept - feuilletons/f-0069.md
+- [[Feuilleton Cognition valorisée à 78 milliards $]] - document - feuilletons/f-0069.md
 
 ## Live Query (requires Dataview plugin)
 

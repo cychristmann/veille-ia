@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "Veille Outils & code 2026-12-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_Outils__code_2026-12-12
 ---
 
 # Dossier: L’essor de l’IA agentique dans les cyber‑attaques
@@ -21,4 +21,4 @@ tags:
 - [[hackernoon.com]] - `cites` [EXTRACTED]
 - [[journaldunet.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12

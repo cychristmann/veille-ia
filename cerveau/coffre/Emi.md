@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t2.md"
 type: "concept"
-community: "Veille France 2026-11-20"
+community: "Veille États-Unis 2026-12-19 : Financement et marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20
+  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
 ---
 
 # Emi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché

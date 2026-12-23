@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t4.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-15 : Services IA pour systèmes legacy"
+community: "Veille France 2026-12-02 : Régulation, éthique et sécurité de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-15__Services_IA_pour_systèmes_legacy
+  - community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA
 ---
 
 # Gouvernement Canadien
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-02  Régulation, éthique et sécurité de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-15__Services_IA_pour_systèmes_legacy
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA

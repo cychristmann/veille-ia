@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-18-t1.md"
 type: "code"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "Fable 5.2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/Fable_52
 ---
 
 # Ironscales
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic Shield]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/code #graphify/EXTRACTED #community/Fable_52

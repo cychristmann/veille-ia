@@ -25,15 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_ICAID]]
 - 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-23 (T1)]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 
 ## Top bridge nodes
-- [[Claude Sonnet]] - degree 7, connects to 5 communities
+- [[Claude Sonnet]] - degree 8, connects to 6 communities
 - [[Veille Outils & code 2026-12-22]] - degree 5, connects to 3 communities
 - [[Rattle]] - degree 5, connects to 2 communities

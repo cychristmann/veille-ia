@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-09 : Régulation et politiques publiques"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques
+  - community/AI_Governance
 ---
 
 # US Legislation on AI
@@ -23,4 +23,4 @@ tags:
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - `references` [EXTRACTED]
 - [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09__Régulation_et_politiques_publiques
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

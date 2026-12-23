@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Cursor
 ---
 
 # Hydra 1 Flash
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Perplexity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/concept #graphify/EXTRACTED #community/Cursor

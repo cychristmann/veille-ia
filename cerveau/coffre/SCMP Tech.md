@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-02 : Régulation et politique"
+community: "Veille France 2026-11-10 : Financement, marchés et IPO"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-02__Régulation_et_politique
+  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
 ---
 
 # SCMP Tech
@@ -17,4 +17,4 @@ tags:
 - [[Sanxingdui Future Past]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO

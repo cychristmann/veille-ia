@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "document"
-community: "Veille France 2026-12-17 : Industrie et financement"
+community: "Baidu"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17__Industrie_et_financement
+  - community/Baidu
 ---
 
 # Veille États-Unis 2026-12-03
@@ -34,4 +34,4 @@ tags:
 - [[UNESCO]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-17__Industrie_et_financement
+#graphify/document #graphify/EXTRACTED #community/Baidu

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Gemini 4 Hydrogen"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Antigravity
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

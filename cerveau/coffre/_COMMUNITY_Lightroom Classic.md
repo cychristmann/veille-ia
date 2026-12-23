@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Lightroom Classic]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Photoshop]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Topaz Gigapixel]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Topaz Photo AI]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[IBM Z Atlas]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Sanofi]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Soitec]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Veille France 2026-11-19  Applications sectorielles de l'IA]] - document - veilles/veille-ia-fr-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

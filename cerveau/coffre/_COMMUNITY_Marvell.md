@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[IONOS]] - concept - dossiers/2026-11-27-2.md
-- [[Marvell]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Puces photoniques IA]] - concept - dossiers/2026-11-27-2.md
-- [[Q.ANT]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Tower Semiconductor]] - concept - dossiers/2026-11-27-2.md
+- [[Acer Aspire 14 AI]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Architect Labs]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Frostbite]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Praxis Tech]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - document - veilles/veille-ia-fr-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Salesforce]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
 
 ## Top bridge nodes
-- [[Marvell]] - degree 3, connects to 2 communities
-- [[Q.ANT]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - degree 7, connects to 4 communities

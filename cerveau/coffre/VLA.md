@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Ollama"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # VLA
@@ -18,4 +18,4 @@ tags:
 - [[Xpeng]] - `references` [EXTRACTED]
 - [[何小鹏]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ollama
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

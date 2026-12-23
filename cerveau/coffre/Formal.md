@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "concept"
-community: "Veille Chine 2026-12-17"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17
+  - community/AI_Act
 ---
 
 # Formal
@@ -17,4 +17,4 @@ tags:
 - [[Mokhtar Bacha]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-17
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

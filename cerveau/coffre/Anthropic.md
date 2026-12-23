@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # Anthropic
@@ -38,6 +38,7 @@ tags:
 - [[Claude]] - `conceptually_related_to` [INFERRED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [INFERRED]
+- [[Claude 3D Builds]] - `references` [EXTRACTED]
 - [[Claude API]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Claude Code]] - `references` [EXTRACTED]
@@ -63,6 +64,7 @@ tags:
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
+- [[Dossier Risques d’autonomie et de tricherie chez Anthropic]] - `references` [EXTRACTED]
 - [[ETH Zurich]] - `conceptually_related_to` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
@@ -74,7 +76,6 @@ tags:
 - [[Fermat's Last Theorem]] - `references` [EXTRACTED]
 - [[Feuilleton  Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic Nvidia Deal]] - `references` [EXTRACTED]
-- [[Feuilleton Anthropic Safety Updates]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic migre son API en Rust]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic prépare un centre de données IA en Corée du Sud]] - `references` [EXTRACTED]
 - [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
@@ -93,10 +94,12 @@ tags:
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[Luke Hallard]] - `references` [EXTRACTED]
 - [[METR]] - `conceptually_related_to` [EXTRACTED]
+- [[METR]] - `references` [EXTRACTED]
 - [[ML-DSA]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
+- [[Model 4]] - `conceptually_related_to` [INFERRED]
 - [[Model 8]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Mubadala]] - `references` [EXTRACTED]
@@ -113,6 +116,7 @@ tags:
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 - [[Needham]] - `references` [EXTRACTED]
 - [[Nscale]] - `references` [EXTRACTED]
+- [[OSS Scanner]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[P-256]] - `references` [EXTRACTED]
 - [[Pause opérationnelle (Claude)]] - `references` [EXTRACTED]
@@ -152,6 +156,7 @@ tags:
 - [[Veille Chine 2026-12-20  Applications et produits IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-23  Sécurité, éthique et gouvernance de l’IA]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Environnement et empreinte carbone de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
@@ -205,6 +210,8 @@ tags:
 - [[Veille France 2026-12-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-20  Sécurité, Éthique & Controverses]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-23]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-23  Régulation & gouvernance]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
@@ -241,4 +248,4 @@ tags:
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

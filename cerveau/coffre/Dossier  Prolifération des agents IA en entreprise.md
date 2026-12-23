@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-1.md"
 type: "document"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "Dossier: Escalade des cyber-attaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
 ---
 
 # Dossier : Prolifération des agents IA en entreprise
@@ -17,4 +17,4 @@ tags:
 - [[Mistral]] - `references` [EXTRACTED]
 - [[Okta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA

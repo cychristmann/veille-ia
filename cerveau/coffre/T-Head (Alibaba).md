@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t2.md"
 type: "concept"
-community: "Veille Chine 2026-12-15 : Applications sectorielles"
+community: "Veille Chine 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-15__Applications_sectorielles
+  - community/Veille_Chine_2026-12-09
 ---
 
 # T-Head (Alibaba)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-10  Financement, marchés et IPO]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-09

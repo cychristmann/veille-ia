@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t4.md"
 type: "concept"
-community: "IA dans l'enseignement supérieur"
+community: "Epic Games"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_dans_lenseignement_supérieur
+  - community/Epic_Games
 ---
 
 # Bank of America
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur
+#graphify/concept #graphify/EXTRACTED #community/Epic_Games

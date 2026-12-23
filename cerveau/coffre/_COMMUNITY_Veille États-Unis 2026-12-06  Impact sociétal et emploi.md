@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille États-Unis 2026-12-06 : Impact sociétal et emploi
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI in Healthcare]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Impact of AI on Labor Market]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Robert Kiyosaki]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - document - veilles/veille-ia-us-2026-12-06-t4.md
+- [[FINOS CALM]] - concept - veilles/veille-ia-cn-2026-12-23-t1.md
+- [[Muse Network]] - concept - veilles/veille-ia-cn-2026-12-23-t1.md
+- [[Robinhood’s AI retail trading leap]] - concept - veilles/veille-ia-cn-2026-12-23-t1.md
+- [[Uber AI agent skill validation]] - concept - veilles/veille-ia-cn-2026-12-23-t1.md
+- [[Veille Chine 2026-12-23  Agents et systèmes autonomes]] - document - veilles/veille-ia-cn-2026-12-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community
+- [[Muse Network]] - degree 2, connects to 1 community

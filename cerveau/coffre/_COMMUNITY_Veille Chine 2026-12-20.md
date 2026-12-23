@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 

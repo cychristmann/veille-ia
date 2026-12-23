@@ -30,9 +30,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-21]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-21_1]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 
 ## Top bridge nodes
 - [[Ouest-France]] - degree 4, connects to 3 communities

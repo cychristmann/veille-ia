@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0098.md"
 type: "concept"
-community: "FAA"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FAA
+  - community/JPMorgan
 ---
 
 # AI Air Traffic Control System
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[FAA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FAA
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

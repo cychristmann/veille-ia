@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Dossier : Gouvernance sécurisée des agents IA en entreprise
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
-- [[Dossier  Prolifération des agents IA en entreprise]] - document - dossiers/2026-12-08-1.md
-- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
-- [[Journal du Net]] - document - dossiers/2026-11-18-1.md
-- [[Okta]] - concept - dossiers/2026-12-14-1.md
+- [[Bulle spéculative de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Dollar IA (ROI)]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Déploiement de l'IA à l'échelle]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Gains de productivité de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Recrutement en IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Startups IA azuréennes]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - document - veilles/veille-ia-fr-2026-11-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,22 +22,3 @@ members: 6
 TABLE source_file, type FROM #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Siri]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_SAP_2]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-
-## Top bridge nodes
-- [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 4 communities
-- [[Boursorama]] - degree 4, connects to 3 communities
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 2 communities
-- [[Okta]] - degree 3, connects to 1 community
-- [[Journal du Net]] - degree 2, connects to 1 community

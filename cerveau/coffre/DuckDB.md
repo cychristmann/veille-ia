@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t4.md"
 type: "concept"
-community: "Mon assistant numérique"
+community: "Skeleton"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mon_assistant_numérique
+  - community/Skeleton
 ---
 
 # DuckDB
 
-#graphify/concept #graphify/EXTRACTED #community/Mon_assistant_numérique
+#graphify/concept #graphify/EXTRACTED #community/Skeleton

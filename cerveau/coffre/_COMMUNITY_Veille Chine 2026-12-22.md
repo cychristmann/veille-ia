@@ -29,13 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_AMD]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_Ant_1]]
 - 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Éducation & Médias]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-22]] - degree 8, connects to 4 communities

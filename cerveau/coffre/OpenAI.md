@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # OpenAI
@@ -36,8 +36,8 @@ tags:
 - [[Astra (GPT-6.2)]] - `references` [EXTRACTED]
 - [[BSD Rank Conjecture]] - `conceptually_related_to` [EXTRACTED]
 - [[Bill Gates]] - `references` [EXTRACTED]
-- [[Blue Origin]] - `references` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
+- [[CRITTERZ]] - `references` [EXTRACTED]
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[California]] - `references` [EXTRACTED]
 - [[California Attorney General]] - `references` [EXTRACTED]
@@ -49,6 +49,7 @@ tags:
 - [[ChatGPT Health]] - `references` [INFERRED]
 - [[ChatGPT Wallet]] - `references` [EXTRACTED]
 - [[ChatGPT Wallet]] - `references` [INFERRED]
+- [[ChatGPT for Marketing]] - `references` [EXTRACTED]
 - [[ChatGPTforce]] - `conceptually_related_to` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 - [[Commerce Partner Playbook]] - `references` [EXTRACTED]
@@ -86,10 +87,10 @@ tags:
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 - [[Federal AI Regulatory Agency]] - `references` [EXTRACTED]
 - [[Feuilleton 0099 OpenAI Dots Launch]] - `references` [EXTRACTED]
-- [[Feuilleton  Durcissement des restrictions américaines sur l'export de puces IA vers la Chine]] - `references` [EXTRACTED]
 - [[Feuilleton  Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse]] - `references` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
+- [[Feuilleton F-0102]] - `references` [EXTRACTED]
 - [[Feuilleton Création de la première filiale OpenAI en Chine]] - `references` [EXTRACTED]
 - [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI BSD Conjecture]] - `references` [EXTRACTED]
@@ -103,6 +104,7 @@ tags:
 - [[Future of Life Institute]] - `references` [EXTRACTED]
 - [[GPT-5.6]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `conceptually_related_to` [INFERRED]
+- [[GPT-6.2]] - `references` [EXTRACTED]
 - [[GPT-6.2 Cyber]] - `references` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `references` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
@@ -125,6 +127,7 @@ tags:
 - [[Leopold Aschenbrenner]] - `references` [EXTRACTED]
 - [[METR]] - `references` [EXTRACTED]
 - [[ML-KEM]] - `references` [EXTRACTED]
+- [[Martel]] - `conceptually_related_to` [INFERRED]
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
 - [[Medicare (Australie)]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
@@ -151,6 +154,7 @@ tags:
 - [[Radeon Linux Driver]] - `references` [EXTRACTED]
 - [[Rob Bonta (California Attorney General)]] - `references` [EXTRACTED]
 - [[RubyGems]] - `references` [EXTRACTED]
+- [[Safety Cases]] - `references` [EXTRACTED]
 - [[Salesforce]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [INFERRED]
 - [[Sam Altman]] - `references` [EXTRACTED]
@@ -159,7 +163,6 @@ tags:
 - [[Shirudo]] - `conceptually_related_to` [EXTRACTED]
 - [[Skala Technologies]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
-- [[SpaceX AI Unit]] - `references` [EXTRACTED]
 - [[Superpower Daily]] - `references` [EXTRACTED]
 - [[Tribunal fédéral de San Jose]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
@@ -227,6 +230,8 @@ tags:
 - [[Veille France 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-21  Expérimentations et contrôles d'OpenAI]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-23]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-23  Régulation & gouvernance]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -261,6 +266,7 @@ tags:
 - [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Incidents d'agents OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22  Régulation et législation]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-23  Avancées techniques et outils IA]] - `cites` [EXTRACTED]
 - [[Web3]] - `conceptually_related_to` [INFERRED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
@@ -268,4 +274,4 @@ tags:
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

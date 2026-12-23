@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Bay Security]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[User Access Reviews]] - concept - veilles/veille-ia-dev-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

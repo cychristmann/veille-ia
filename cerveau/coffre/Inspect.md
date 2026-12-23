@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Industrie et infrastructure"
+community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
+  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
 ---
 
 # Inspect
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA

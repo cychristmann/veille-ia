@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-19 : Financement et marché"
+community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
+  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
 ---
 
 # 亚洲日报 (Asia Daily)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché
+#graphify/concept #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years

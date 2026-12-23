@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "JPMorgan"
+community: "DOJ"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/DOJ
 ---
 
 # Jeff Dean
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Discovery Loop]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JPMorgan
+#graphify/code #graphify/EXTRACTED #community/DOJ

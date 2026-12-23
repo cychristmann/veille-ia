@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t5.md"
 type: "document"
-community: "AWS"
+community: "Veille Outils & code 2026-12-08"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Veille_Outils__code_2026-12-08
 ---
 
 # Veille France 2026-11-26 : Recherche, innovation et futur de l’IA
@@ -19,4 +19,4 @@ tags:
 - [[Uttar Pradesh IA Initiative]] - `references` [EXTRACTED]
 - [[WikiAgritech Enquêtes]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08

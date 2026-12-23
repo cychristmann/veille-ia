@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-11-24]] - document - veilles/veille-ia-fr-2026-11-24-t5.md
+- [[AI Bill of Rights]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

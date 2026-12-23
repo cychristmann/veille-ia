@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Sécurité et risques de l'IA"
+community: "Crunchbase"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/Crunchbase
 ---
 
 # ArcForge
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARC Mesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Crunchbase

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton OpenAI poursuit Apple]] - document - feuilletons/f-0051.md
+- [[RailCall]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

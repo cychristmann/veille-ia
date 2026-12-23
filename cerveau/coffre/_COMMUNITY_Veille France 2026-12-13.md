@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Bigger coding-agent patches don’t prove over-editing, study finds]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[NCCN]] - code - veilles/veille-ia-us-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

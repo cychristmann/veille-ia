@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-16"
+community: "Dossier: Poursuites des États américains contre les géants de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-16
+  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
 ---
 
 # Sans AI (Font)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-16
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Veille_France_2026-12-11
 ---
 
 # Commission européenne
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  IA et société  emploi]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

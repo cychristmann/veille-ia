@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t1.md"
 type: "document"
-community: "FAA"
+community: "Veille États-Unis 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FAA
+  - community/Veille_États-Unis_2026-12-09
 ---
 
 # Veille États-Unis 2026-12-20 : Régulation et gouvernance
@@ -16,4 +16,4 @@ tags:
 - [[Kathy Hochul]] - `references` [EXTRACTED]
 - [[United Nations]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FAA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09

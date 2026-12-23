@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-16-t4.md"
 type: "document"
-community: "Google"
+community: "Wikimedia Foundation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google
+  - community/Wikimedia_Foundation
 ---
 
 # Veille Outils & code 2026-12-16 : Évaluations, performances et benchmarks d’agents IA
@@ -15,4 +15,4 @@ tags:
 - [[Groundcover Investigations]] - `references` [EXTRACTED]
 - [[OpenJob]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google
+#graphify/document #graphify/EXTRACTED #community/Wikimedia_Foundation

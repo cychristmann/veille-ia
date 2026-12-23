@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Superpowers Plugin"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Superpowers_Plugin
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Astra 6.2
 
-#graphify/concept #graphify/EXTRACTED #community/Superpowers_Plugin
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

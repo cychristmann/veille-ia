@@ -1,13 +1,14 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Epic Games
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
+- [[Epic]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
 - [[Epic Games]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
 - [[Fortnite]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
 - [[GTA 6]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md

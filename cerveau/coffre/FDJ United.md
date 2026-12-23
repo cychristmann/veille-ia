@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "blockchain.news"
+community: "FDJ United"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blockchainnews
+  - community/FDJ_United
 ---
 
 # FDJ United
 
-#graphify/concept #graphify/EXTRACTED #community/blockchainnews
+#graphify/concept #graphify/EXTRACTED #community/FDJ_United

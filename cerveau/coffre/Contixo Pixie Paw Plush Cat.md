@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t3.md"
 type: "concept"
-community: "Alexis Duquenoy"
+community: "Macy's"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alexis_Duquenoy
+  - community/Macys
 ---
 
 # Contixo Pixie Paw Plush Cat
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Macy's]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alexis_Duquenoy
+#graphify/concept #graphify/EXTRACTED #community/Macys

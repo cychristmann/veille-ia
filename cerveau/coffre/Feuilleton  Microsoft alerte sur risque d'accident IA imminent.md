@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0096.md"
 type: "document"
-community: "Surveillance des risques IA"
+community: "Hetzner"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Surveillance_des_risques_IA
+  - community/Hetzner
 ---
 
 # Feuilleton : Microsoft alerte sur risque d'accident IA imminent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Surveillance des risques IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Surveillance_des_risques_IA
+#graphify/document #graphify/EXTRACTED #community/Hetzner

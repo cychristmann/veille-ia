@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-19 : Financement et marché"
+community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
+  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
 ---
 
 # Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[虎嗅]] - `cites` [EXTRACTED]
 - [[财联社]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché
+#graphify/document #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agentic Commerce Measurement]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[NIQ and Similarweb]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Congrès américain]] - concept - feuilletons/f-0079.md
+- [[Projet de loi KYC]] - concept - feuilletons/f-0079.md
 
 ## Live Query (requires Dataview plugin)
 

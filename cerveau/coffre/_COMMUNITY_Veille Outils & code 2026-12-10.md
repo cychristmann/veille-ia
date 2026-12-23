@@ -1,21 +1,15 @@
 ---
 type: community
-members: 8
+members: 2
 ---
 
 # Veille Outils & code 2026-12-10
 
-**Members:** 8 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Google Cloud TPUs]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[H2O.ai]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[MFlashKV]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Nemotron Models]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Olmo]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[OpenMed]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
-- [[Veille Outils & code 2026-12-10]] - document - veilles/veille-ia-dev-2026-12-10-t2.md
+- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +17,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-10
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
-
-## Top bridge nodes
-- [[Cuttlefish]] - degree 2, connects to 1 community
-- [[Nemotron Models]] - degree 2, connects to 1 community

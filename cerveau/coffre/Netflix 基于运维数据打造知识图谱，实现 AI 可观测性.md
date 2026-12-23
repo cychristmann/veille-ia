@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t4.md"
 type: "concept"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Veille Outils & code 2026-12-18 (t7)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Veille_Outils__code_2026-12-18_t7
 ---
 
 # Netflix 基于运维数据打造知识图谱，实现 AI 可观测性
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t7

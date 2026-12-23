@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-09 : Éducation et société"
+community: "Veille France 2026-12-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-09__Éducation_et_société
+  - community/Veille_France_2026-12-16
 ---
 
 # Veille États-Unis 2026-12-08
@@ -17,4 +17,4 @@ tags:
 - [[South Korea Defense Ministry]] - `references` [EXTRACTED]
 - [[SpaceX Super Intelligence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09__Éducation_et_société
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-16

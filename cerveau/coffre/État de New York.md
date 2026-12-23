@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "concept"
-community: "Donald Trump"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/US_Congress
 ---
 
 # État de New York
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Renforcement de la régulation de l'IA par les États américains]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/US_Congress

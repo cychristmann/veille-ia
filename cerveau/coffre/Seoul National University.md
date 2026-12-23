@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t6.md"
 type: "concept"
-community: "Examen crucial en Corée du Sud en plein scandale de triche à l'IA"
+community: "GPT-6 Luna"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Examen_crucial_en_Corée_du_Sud_en_plein_scandale_de_triche_à_lIA
+  - community/GPT-6_Luna
 ---
 
 # Seoul National University
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LG]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Examen_crucial_en_Corée_du_Sud_en_plein_scandale_de_triche_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna

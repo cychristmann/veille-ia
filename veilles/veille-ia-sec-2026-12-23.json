@@ -1,0 +1,445 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-23T07:02:15.068656+01:00",
+  "heures": 72,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Une intensification des attaques exploitant l'intelligence artificielle, allant des agents malveillants aux vers ciblant les dépôts de code, a été observée. Les fournisseurs de sécurité développent des solutions de détection en temps réel pour contrer ces menaces émergentes. Parallèlement, des failles dans les modèles IA ont été identifiées, incitant à renforcer les contrôles d'identité et de délégation. Enfin, le secteur anticipe une croissance considérable des dépenses en cybersécurité IA, soulignant l'importance croissante de ce domaine.",
+  "verification": {
+    "problemes": [
+      {
+        "passage": "Les dernières heures ont été marquées par",
+        "raison": "Aucun titre ne précise de période récente ou indique que les événements se sont produits \"les dernières heures\""
+      }
+    ],
+    "synthese_originale": "Les dernières heures ont été marquées par une intensification des attaques exploitant l'intelligence artificielle, allant des agents malveillants aux vers ciblant les dépôts de code. Les fournisseurs de sécurité développent des solutions de détection en temps réel pour contrer ces menaces émergentes. Parallèlement, des failles dans les modèles IA ont été identifiées, incitant à renforcer les contrôles d'identité et de délégation. Enfin, le secteur anticipe une croissance considérable des dépenses en cybersécurité IA, soulignant l'importance croissante de ce domaine."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      8,
+      20,
+      "2026-12-22"
+    ],
+    "BleepingComputer": [
+      15,
+      5,
+      15,
+      "2026-12-22"
+    ],
+    "SecurityWeek": [
+      10,
+      4,
+      10,
+      "2026-12-22"
+    ],
+    "Dark Reading": [
+      50,
+      4,
+      10,
+      "2026-12-22"
+    ],
+    "The Register (sécurité)": [
+      50,
+      4,
+      5,
+      "2026-12-22"
+    ],
+    "Help Net Security": [
+      10,
+      6,
+      10,
+      "2026-12-23"
+    ],
+    "CSO Online": [
+      20,
+      5,
+      11,
+      "2026-12-23"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      10,
+      "2026-12-22"
+    ],
+    "UnderNews": [
+      20,
+      2,
+      4,
+      "2026-12-22"
+    ],
+    "Google Actualités": [
+      100,
+      51,
+      51,
+      "2026-12-23"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Attaques et malwares alimentés par l'IA",
+      "resume": "Plusieurs articles signalent une montée des menaces où l'IA est utilisée pour automatiser ou améliorer des attaques, notamment des agents IA malveillants, des livraisons de malware via des agents de codage et des vers ciblant les agents IA sur GitHub.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Exploitation d'une chaîne CI/CD IA, menace crédible pour développeurs",
+          "couverture": 1,
+          "titre": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+          "date": "2026-12-22T20:23:38+05:30",
+          "resume": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been foun",
+          "titre_fr": "Des hackers exploitent la chaîne de diffusion PyMilvus pour viser les identifiants cloud et développeurs IA"
+        },
+        {
+          "note": 7,
+          "motif": "Worm ciblant agents IA, première fois observée",
+          "couverture": 1,
+          "titre": "Shai-Hulud-like worm targeting AI agents via GitHub",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+          "date": "2026-12-22T17:01:17+00:00",
+          "resume": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents. More than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still ca",
+          "titre_fr": "Ver de type Shai‑Hulud ciblant les agents IA via GitHub"
+        },
+        {
+          "note": 7,
+          "motif": "Suppression massive de compétences IA malveillantes, impact réel",
+          "couverture": 1,
+          "titre": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+          "date": "2026-12-22T11:32:08-05:00",
+          "resume": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+          "titre_fr": "Vercel supprime 9 100 compétences IA malveillantes qui volaient des identifiants Windows"
+        },
+        {
+          "note": 6,
+          "motif": "Risque potentiel de malware via agents, mais spéculatif",
+          "couverture": 1,
+          "titre": "Your AI coding agent’s next skill could be a malware delivery system",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html",
+          "date": "2026-12-23T02:11:00+00:00",
+          "resume": "Developers want to put AI coding agents to work, and they’re turning to reusable, easy-to-install, peer-trusted skills to do so. But those skills are quickly becoming malware delivery systems. Researchers have discovered a “massive” campaign that dresses malicious skills up as legitimate ones to del",
+          "titre_fr": "La prochaine compétence de votre agent de codage IA pourrait être un système de diffusion de logiciels malveillants"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse de responsabilité, pas d'attaque concrète",
+          "couverture": 1,
+          "titre": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
+          "date": "2026-12-23T05:30:12+00:00",
+          "resume": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 tec",
+          "titre_fr": "La responsabilité du mauvais comportement des agents IA incombe aux fournisseurs et au personnel à parts égales"
+        },
+        {
+          "note": 5,
+          "motif": "Lancement de modèles offensifs, mais manque de détails concrets",
+          "couverture": 1,
+          "titre": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+          "date": "2026-12-22T17:31:04+05:30",
+          "resume": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their",
+          "titre_fr": "Anthropic et OpenAI lancent de nouveaux modèles IA aux capacités offensives cyber renforcées"
+        }
+      ]
+    },
+    {
+      "nom": "Détection et réponse aux menaces IA",
+      "resume": "Un article décrit une approche en temps réel pour détecter et répondre aux menaces générées par l'IA, soulignant l'importance de solutions dédiées à la protection contre les attaques basées sur l'IA.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Recherche sur détection temps réel, pas encore déploiée",
+          "couverture": 1,
+          "titre": "Abstract introduces real-time detection and response for AI-driven threats",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+          "date": "2026-12-22T14:34:10+00:00",
+          "resume": "Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the ",
+          "titre_fr": "Un article introduit la détection et la réponse en temps réel aux menaces pilotées par l’IA"
+        }
+      ]
+    },
+    {
+      "nom": "Vulnérabilités et correctifs des modèles IA",
+      "resume": "Des publications mettent en avant des failles découvertes dans des modèles IA, ainsi que des mécanismes de contrôle d'identité et de délégation pour renforcer la sécurité des agents IA.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Nouvelle fonction de contrôle d'agents IA, pertinence sécuritaire",
+          "couverture": 1,
+          "titre": "Airia expands AI control plane with agent identity and delegation controls",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+          "date": "2026-12-22T13:33:50+00:00",
+          "resume": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, M",
+          "titre_fr": "Airia élargit son plan de contrôle IA avec des fonctions d’identité et de délégation d’agents"
+        },
+        {
+          "note": 4,
+          "motif": "Annonce non vérifiable, possible hype promotionnel",
+          "couverture": 1,
+          "titre": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+          "date": "2026-12-22T13:47:29+00:00",
+          "resume": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+          "titre_fr": "Le nouveau GPT‑6.2 d’OpenAI détecte et corrige les failles sans code source"
+        }
+      ]
+    },
+    {
+      "nom": "Perspectives et régulation du marché de la sécurité IA",
+      "resume": "Le marché de la cybersécurité IA est en forte croissance, avec des prévisions de dépenses atteignant plusieurs dizaines de milliards d'ici 2027, et les acteurs du secteur sont en alerte face à cette dynamique.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Signal d'augmentation des cyberattaques IA et gros marché",
+          "couverture": 1,
+          "titre": "AI-Powered Cyberattacks Surge, Putting Security Vendors on Alert; AI Security Spending Seen Reaching $58.3 Billion by 2027",
+          "source": "finance.biggo.com",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVdDByaHY4bDByNEI4NjdJUHVaNUdhWXJLdGlSdEw2S0xmNlM1eE9oOTNfNTJnZk5Welc4VjJvOVZ0ZmlOdWtHbWtsODJfTzFyaGhVeXhzWnR1WmZKb3BjRklrSTJoR3hHYnNYd3hvV3UyQUJPSlE?oc=5",
+          "date": "2026-12-23T03:25:00+00:00",
+          "resume": "",
+          "titre_fr": "Les cyberattaques alimentées par l’IA explosent, mettant les fournisseurs de sécurité en alerte ; les dépenses en sécurité IA devraient atteindre 58,3 milliards de dollars d’ici 2027"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI, security, digital innovation to shape retail in 2027",
+      "source": "Retailbiz",
+      "lien": "https://www.retailbiz.com.au/latest-news/ai-security-digital-innovation-to-shape-retail-in-2027/",
+      "date": "2026-12-23T00:11:20+00:00",
+      "resume": "Artificial intelligence, cybersecurity resilience and the growing risks associated with employee-built software will be among the key challenges confronting Australian retailers in 2027, according to ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
+      "source": "www.stonex.com",
+      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUpSeTZEYzUtQ3dzODY3bXVtNnNPMkRfXzR3azlJVGlWRkhoS0lNNFZCdDQ1M25CMGhaZmJjc1VUZEdzTUl0bnZ6MWJwYTFTVkRWQzRJRGV1bFRBMlV0eW5OQkEzMHNLYmxZbzRUWnF5ZVhSLTZuWjVLekJUY2dzdERjOTRvanpLeENWMDJ0cFJLa19jMHhCY0NfcUczdVgwVi1zdzdFZFYzcVJmdy1XcGI0YlRnaGJj?oc=5",
+      "date": "2026-12-22T23:39:43+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "If someone you love is freaking out about AI, have them read this article",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "date": "2026-12-22T23:48:00+01:00",
+      "resume": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "German police investigate teen behind AI-built Prime Market drug platform",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "date": "2026-12-22T13:50:58-05:00",
+      "resume": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Brava Voyage brings real-world SecOps to the CTF arena",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
+      "date": "2026-12-22T13:00:15+00:00",
+      "resume": "Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has b",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "date": "2026-12-22T13:18:08+01:00",
+      "resume": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Cybersécurité mobile : Zimperium alerte sur l’intensification des attaques ciblant iOS via des centaines de sites web de confiance",
+      "source": "UnderNews",
+      "lien": "https://www.undernews.fr/telephonie-phreaking-voip/cybersecurite-mobile-zimperium-alerte-sur-lintensification-des-attaques-ciblant-ios-via-des-centaines-de-sites-web-de-confiance.html",
+      "date": "2026-12-22T11:23:23+00:00",
+      "resume": "Une nouvelle étude de zLabs identifie 245 indicateurs de compromission ainsi que l’émergence de nouvelles variantes de menaces et techniques d’exploitation visant iOS 26. Tribune – Zimperium, spécialiste de la sécurité mobile basée sur l’IA, publie une nouvelle étude de son équipe de recherche zLabs",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "date": "2026-12-22T10:50:26+00:00",
+      "resume": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "date": "2026-12-22T07:06:58+00:00",
+      "resume": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "date": "2026-12-21T16:02:55-05:00",
+      "resume": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Nadella warns AI could impose a ‘permanent tax’ on cyber defense",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html",
+      "date": "2026-12-21T11:50:49+00:00",
+      "resume": "Microsoft CEO Satya Nadella has warned that each new frontier AI model could force businesses to spend more on cyber defense just to stay as secure as they were, and has called for a multi-model defense system priced at the cost of compute. Nadella set out the argument in a post on his personal blog",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "date": "2026-12-21T11:30:35+00:00",
+      "resume": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Okta (OKTA) Named A Top AI Security Beneficiary By Analysts",
+      "source": "Yahoo Finance",
+      "lien": "https://uk.finance.yahoo.com/news/okta-okta-named-top-ai-211120960.html",
+      "date": "2026-12-22T21:11:20+00:00",
+      "resume": "Okta (NasdaqGS:OKTA) was highlighted by Bank of America analysts as a top cybersecurity beneficiary of the AI-driven security cycle. The analysts pointed to rising AI-related threats as a key driver ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Building with AI: Elastic × AI Security Engineers",
+      "source": "Superpower Daily",
+      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWtiMUo1cDQ4dGN4YWhHdEI3V1ZMbFZMcjg5cTl1c0dWU0lLREJoNGlPcmhBWXZoQ3VJR3JVTTc3SnNnSXBXTHlaMmpJck5scXMyRm0tSFZDTmx5ZmdGclJvYjNaajBDNVF5WGFxZWtCbHpad1hpZ2J1VlJtdXVIVlFJTEpPdkx5SV9nVU9RZE5vVldiWjZGQzNDeWRNcERoRzdVcmNER0p1YkYxYXV6UWlYQzJhdmZhemc?oc=5",
+      "date": "2026-12-22T20:49:11+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Stocks Continue Lower as AI Security Fears Trigger Restrictions",
+      "source": "Schaeffer's Investment Research",
+      "lien": "https://www.schaeffersresearch.com/content/ezines/2026/12/22/stocks-continue-lower-as-ai-security-fears-trigger-restrictions",
+      "date": "2026-12-22T16:57:28+00:00",
+      "resume": "Plus, clothing maker options pop; energy stock surging; and a hardware concern dragging lower.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Integrated Quantum Engages Wellington Dupont Public Affairs to Advance Government and National Security Market Opportunities",
+      "source": "TradingView",
+      "lien": "https://markets.businessinsider.com/news-release/2026/12/22/3426402/0/en/integrated-quantum-engages-wellington-dupont-public-affairs-to-advance-government-and-national-security-market-opportunities-w8ydwb",
+      "date": "2026-12-22T15:12:44+00:00",
+      "resume": "Integrated Quantum Technologies Inc. (CSE:VEIL) (OTCQB: IGCRF) (FSE: Y4G1) (“Integrated Quantum,” “IQT” or the “Company”), an enterprise AI security and infrastructure technology company, is pleased ...",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Signal d'augmentation des cyberattaques IA et gros marché",
+      "couverture": 1,
+      "titre": "AI-Powered Cyberattacks Surge, Putting Security Vendors on Alert; AI Security Spending Seen Reaching $58.3 Billion by 2027",
+      "source": "finance.biggo.com",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVdDByaHY4bDByNEI4NjdJUHVaNUdhWXJLdGlSdEw2S0xmNlM1eE9oOTNfNTJnZk5Welc4VjJvOVZ0ZmlOdWtHbWtsODJfTzFyaGhVeXhzWnR1WmZKb3BjRklrSTJoR3hHYnNYd3hvV3UyQUJPSlE?oc=5",
+      "date": "2026-12-23T03:25:00+00:00",
+      "resume": "",
+      "titre_fr": "Les cyberattaques alimentées par l’IA explosent, mettant les fournisseurs de sécurité en alerte ; les dépenses en sécurité IA devraient atteindre 58,3 milliards de dollars d’ici 2027"
+    },
+    {
+      "note": 8,
+      "motif": "Exploitation d'une chaîne CI/CD IA, menace crédible pour développeurs",
+      "couverture": 1,
+      "titre": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "date": "2026-12-22T20:23:38+05:30",
+      "resume": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been foun",
+      "titre_fr": "Des hackers exploitent la chaîne de diffusion PyMilvus pour viser les identifiants cloud et développeurs IA"
+    },
+    {
+      "note": 7,
+      "motif": "Worm ciblant agents IA, première fois observée",
+      "couverture": 1,
+      "titre": "Shai-Hulud-like worm targeting AI agents via GitHub",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+      "date": "2026-12-22T17:01:17+00:00",
+      "resume": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents. More than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still ca",
+      "titre_fr": "Ver de type Shai‑Hulud ciblant les agents IA via GitHub"
+    },
+    {
+      "note": 7,
+      "motif": "Suppression massive de compétences IA malveillantes, impact réel",
+      "couverture": 1,
+      "titre": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "date": "2026-12-22T11:32:08-05:00",
+      "resume": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "titre_fr": "Vercel supprime 9 100 compétences IA malveillantes qui volaient des identifiants Windows"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 1,
+  "videos": null,
+  "podcasts": null
+}

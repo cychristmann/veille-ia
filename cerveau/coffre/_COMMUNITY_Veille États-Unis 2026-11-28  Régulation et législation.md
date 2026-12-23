@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Qoder (Aliyun)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
-- [[Talkie]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Turing Embodied AI Architecture (Xiaopeng)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
-- [[Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[AI in Healthcare]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Impact of AI on Labor Market]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Robert Kiyosaki]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - document - veilles/veille-ia-us-2026-12-06-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Talkie]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community

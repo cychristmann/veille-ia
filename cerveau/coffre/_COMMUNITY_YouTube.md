@@ -1,21 +1,29 @@
 ---
 type: community
-members: 8
+members: 16
 ---
 
 # YouTube
 
-**Members:** 8 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Feuilleton  Exclusion de la musique générée par IA en Nouvelle-Zélande]] - document - feuilletons/f-0071.md
-- [[Fusemachines Inc.]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[HireFoundry.ai]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Musique générée par IA]] - concept - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Nouvelle-Zélande]] - concept - feuilletons/f-0071.md
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - document - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Waleed Diab]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[YouTube]] - code - dossiers/2026-12-08-3.md
+- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Cortex]] - concept - feuilletons/f-0013.md
+- [[Feuilleton 0042]] - document - feuilletons/f-0042.md
+- [[Gemini Decisions]] - concept - feuilletons/f-0010.md
+- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Snowflake]] - concept - feuilletons/f-0013.md
+- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-14  Société, éducation et culture]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
 
 ## Top bridge nodes
-- [[YouTube]] - degree 8, connects to 4 communities
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-12]] - degree 14, connects to 3 communities
+- [[Gemini Decisions]] - degree 3, connects to 1 community
+- [[Snowflake]] - degree 3, connects to 1 community
+- [[Feuilleton 0042]] - degree 2, connects to 1 community

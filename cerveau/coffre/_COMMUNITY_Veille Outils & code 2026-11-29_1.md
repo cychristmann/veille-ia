@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[FileMaker]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
-- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t2.md
+- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Threat Intelligence Group]] - concept - veilles/veille-ia-us-2026-11-18-t5.md
+- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Siri]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
-- [[FileMaker]] - degree 4, connects to 3 communities
-- [[Varlock]] - degree 2, connects to 1 community
+- [[AI Cyberattack]] - degree 7, connects to 5 communities
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 3 communities
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - degree 5, connects to 1 community
+- [[Threat Intelligence Group]] - degree 2, connects to 1 community

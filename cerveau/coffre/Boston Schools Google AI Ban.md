@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels"
+community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
 ---
 
 # Boston Schools Google AI Ban
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-16  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance

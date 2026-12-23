@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t4.md"
 type: "concept"
-community: "Bristol Myers Squibb (BMS)"
+community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bristol_Myers_Squibb_BMS
+  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
 ---
 
 # GitGuardian Good Samaritan Program
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-17 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités

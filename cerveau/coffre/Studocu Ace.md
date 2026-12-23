@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
+community: "Zendesk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+  - community/Zendesk
 ---
 
 # Studocu Ace
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+#graphify/concept #graphify/EXTRACTED #community/Zendesk

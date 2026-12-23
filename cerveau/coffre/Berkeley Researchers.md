@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-13 (T1)"
+community: "Veille Chine 2026-11-16 : Infrastructure et puissance de calcul"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13_T1
+  - community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
 ---
 
 # Berkeley Researchers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Neuralese]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul

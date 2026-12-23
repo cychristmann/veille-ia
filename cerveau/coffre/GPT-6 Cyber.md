@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t3.md"
 type: "concept"
-community: "Anglo-Eastern"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Anglo-Eastern
+  - community/Gouvernement_chinois
 ---
 
 # GPT-6 Cyber
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Anglo-Eastern
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

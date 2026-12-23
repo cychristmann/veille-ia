@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Microsoft Korea]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
-- [[S2W]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
-- [[South Korean Financial Sector]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

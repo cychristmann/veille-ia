@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI Bill of Rights]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
+- [[GoSearch GoAI]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Anthropic findings add urgency to post-quantum crypto migration plans]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Nebula UND pilot program]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Opinion  An AI ban is a terrible idea. Just look at Dune.]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Veille États-Unis 2026-12-15]] - document - veilles/veille-ia-us-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

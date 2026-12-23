@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t1.md"
 type: "document"
-community: "Dossier : Désactivation à distance des puces IA"
+community: "Veille France 2026-11-10 : Financement, marchés et IPO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Désactivation_à_distance_des_puces_IA
+  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
 ---
 
 # Veille Chine 2026-11-15 : Contenu et divertissement IA
@@ -15,4 +15,4 @@ tags:
 - [[Sanxingdui Future Past]] - `references` [EXTRACTED]
 - [[投资界]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO

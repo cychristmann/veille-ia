@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t6.md"
 type: "code"
-community: "Lightroom Classic"
+community: "Intel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Lightroom_Classic
+  - community/Intel
 ---
 
 # Photoshop
@@ -14,4 +14,4 @@ tags:
 - [[Topaz Gigapixel]] - `references` [EXTRACTED]
 - [[Topaz Photo AI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Lightroom_Classic
+#graphify/code #graphify/EXTRACTED #community/Intel

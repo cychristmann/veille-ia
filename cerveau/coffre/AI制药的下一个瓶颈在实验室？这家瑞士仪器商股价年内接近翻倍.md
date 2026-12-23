@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-08-t3.md"
 type: "concept"
-community: "Lenovo"
+community: "Ollama"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Ollama
 ---
 
 # AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/Ollama

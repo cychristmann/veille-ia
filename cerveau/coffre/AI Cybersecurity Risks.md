@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
+community: "IA dans la production culturelle"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+  - community/IA_dans_la_production_culturelle
 ---
 
 # AI Cybersecurity Risks
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-14  Avancées techniques et applications concrètes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+#graphify/concept #graphify/INFERRED #community/IA_dans_la_production_culturelle

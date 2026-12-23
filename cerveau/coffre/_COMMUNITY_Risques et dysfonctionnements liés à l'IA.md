@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Risques et dysfonctionnements liés à l'IA
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Bionic]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
+- [[LM Link]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
+- [[LM Studio]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 

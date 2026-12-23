@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[MoE Lightup]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[OLMoE-1B-7B-0125]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Hôpitaux de Chartres]] - concept - veilles/veille-ia-fr-2026-12-21-t2.md
+- [[Veille France 2026-12-21  Santé et recherche médicale]] - document - veilles/veille-ia-fr-2026-12-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 

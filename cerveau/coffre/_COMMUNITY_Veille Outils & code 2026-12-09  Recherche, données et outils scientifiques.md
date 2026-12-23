@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cailianshe]] - concept - feuilletons/f-0021.md
+- [[Veille Outils & code 2026-12-09  Recherche, données et outils scientifiques]] - document - veilles/veille-ia-dev-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 

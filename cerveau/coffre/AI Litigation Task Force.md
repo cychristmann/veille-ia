@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-17-1.md"
 type: "concept"
-community: "NSA"
+community: "Trump Administration"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Trump_Administration
 ---
 
 # AI Litigation Task Force
@@ -14,4 +14,4 @@ tags:
 - [[Trump Administration]] - `references` [EXTRACTED]
 - [[US States]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Trump_Administration

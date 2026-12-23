@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille France 2026-12-12 : Régulation & Politiques
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Jizhou Biotech]] - concept - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Meituan Tabbit 2.0 (Yewen)]] - code - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Meta WhatsApp AI Agents]] - concept - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Southeast University Zhuxin Model]] - concept - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Veille Chine 2026-12-15  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-15-t2.md
+- [[AP News]] - document - feuilletons/f-0030.md
+- [[Département du travail américain]] - code - feuilletons/f-0030.md
+- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Los Angeles Times]] - document - feuilletons/f-0030.md
+- [[Quartz en Français]] - concept - feuilletons/f-0058.md
+- [[Stateline]] - document - feuilletons/f-0030.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +22,11 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-12-12__Régulation__Politiques
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
+- 1 edge to [[_COMMUNITY_Qwen_2]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+
+## Top bridge nodes
+- [[Quartz en Français]] - degree 5, connects to 3 communities

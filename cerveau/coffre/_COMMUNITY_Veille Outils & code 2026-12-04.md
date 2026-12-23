@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Veille Outils & code 2026-12-04
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[AI Overwatch Act]] - concept - dossiers/2026-11-15-1.md
+- [[China]] - concept - dossiers/2026-12-22-1.md
+- [[Chip Security Act]] - concept - dossiers/2026-11-15-1.md
+- [[Dossier Exportation de puces IA vers la Chine]] - document - dossiers/2026-12-22-1.md
+- [[Dossier Guerre technologique et restrictions puces IA]] - document - dossiers/2026-12-23-2.md
+- [[MATCH Act]] - concept - dossiers/2026-12-22-1.md
+- [[Orbital AI Infrastructure]] - concept - dossiers/2026-11-13-3.md
+- [[S.6088]] - concept - dossiers/2026-12-22-1.md
+- [[Tom Cotton]] - concept - dossiers/2026-12-22-1.md
+- [[United States]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
+- [[linformatique.org]] - concept - dossiers/2026-12-23-2.md
+- [[miamiherald.com]] - concept - dossiers/2026-12-23-2.md
+- [[sixactualites.fr]] - concept - dossiers/2026-12-23-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 6 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Chine]]
+- 1 edge to [[_COMMUNITY_US Congress]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
-- [[Andrej Karpathy]] - degree 5, connects to 1 community
+- [[China]] - degree 11, connects to 5 communities
+- [[MATCH Act]] - degree 3, connects to 2 communities
+- [[Orbital AI Infrastructure]] - degree 3, connects to 2 communities
+- [[Dossier Guerre technologique et restrictions puces IA]] - degree 5, connects to 1 community
+- [[AI Overwatch Act]] - degree 4, connects to 1 community

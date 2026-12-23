@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
-- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-14  IA industrielle et infrastructure]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société_2]]
 
 ## Top bridge nodes
-- [[GPT-4.1]] - degree 2, connects to 1 community
-- [[KAIST]] - degree 2, connects to 1 community
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 2 communities
+- [[Pony.ai]] - degree 2, connects to 1 community

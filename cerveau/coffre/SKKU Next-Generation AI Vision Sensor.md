@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t6.md"
 type: "concept"
-community: "Coinbase"
+community: "Veille États-Unis 2026-12-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Coinbase
+  - community/Veille_États-Unis_2026-12-20
 ---
 
 # SKKU Next-Generation AI Vision Sensor
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Coinbase
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20

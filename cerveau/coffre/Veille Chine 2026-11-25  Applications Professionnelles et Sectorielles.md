@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t4.md"
 type: "document"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "Veille Outils & code 2026-12-18 (t7)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/Veille_Outils__code_2026-12-18_t7
 ---
 
 # Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles
@@ -17,4 +17,4 @@ tags:
 - [[从模型创新到临床获益：全球医学AI专家齐聚上海]] - `references` [EXTRACTED]
 - [[抖音生活服务推出“豆糕”AI经营一体机]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t7

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "London Stock Exchange Group"
+community: "Saviynt"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/London_Stock_Exchange_Group
+  - community/Saviynt
 ---
 
 # AI-Guided Drug Discovery
@@ -14,4 +14,4 @@ tags:
 - [[Enamine]] - `references` [EXTRACTED]
 - [[NamuICT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/London_Stock_Exchange_Group
+#graphify/concept #graphify/EXTRACTED #community/Saviynt

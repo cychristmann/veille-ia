@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-20-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-21-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-20"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-20
+  - community/Claude_Code
 ---
 
 # SpannerCG
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Veille Outils & code 2026-12-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

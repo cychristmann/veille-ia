@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[JouéClub]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Veille France 2026-12-20]] - document - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Wikimedia Foundation]] - concept - dossiers/2026-11-19-2.md
-- [[Wikipedia]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Ascend]]
+- 2 edges to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Wikimedia Foundation]] - degree 3, connects to 2 communities
-- [[Veille France 2026-12-20]] - degree 3, connects to 1 community
+- [[Gemini Decision 2]] - degree 3, connects to 1 community

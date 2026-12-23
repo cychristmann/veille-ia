@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[London Stock Exchange Group]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
-- [[Octus]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
-- [[Reflexivity]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

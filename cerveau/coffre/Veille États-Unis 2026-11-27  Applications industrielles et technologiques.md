@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t3.md"
 type: "document"
-community: "Salesforce"
+community: "Veille Chine 2026-11-15 : Finances, valorisation et marché de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Veille_Chine_2026-11-15__Finances_valorisation_et_marché_de_lIA
 ---
 
 # Veille États-Unis 2026-11-27 : Applications industrielles et technologiques
@@ -18,4 +18,4 @@ tags:
 - [[Q.ANT]] - `cites` [EXTRACTED]
 - [[Salesforce]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Finances_valorisation_et_marché_de_lIA

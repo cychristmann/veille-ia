@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
+community: "Dossier: Failles de chiffrement révélées par les IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
 ---
 
 # Veille France 2026-11-29
@@ -17,4 +17,4 @@ tags:
 - [[Universidad Federal de los Urales]] - `references` [EXTRACTED]
 - [[Yona Rouach]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA

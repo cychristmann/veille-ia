@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Zendesk]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Feuilleton f-0084]] - document - feuilletons/f-0084.md
 
 ## Live Query (requires Dataview plugin)
 

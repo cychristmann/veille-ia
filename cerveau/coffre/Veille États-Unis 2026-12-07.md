@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-07"
+community: "Feuilleton: Amazon lève 13 milliards de dollars"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07
+  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
 ---
 
 # Veille États-Unis 2026-12-07
@@ -16,4 +16,4 @@ tags:
 - [[Hoel and Aguirre Paper on AI Accountability]] - `references` [EXTRACTED]
 - [[NSA AI-powered Cryptography Restrictions]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars

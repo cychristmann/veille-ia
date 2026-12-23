@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[2026 Node Kunpeng List]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[AI Training Data Disclosure Act (A6578BS6955A)]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[Digital Content Provenance Act (S6954BA6540E)]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[New York AI Laws]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[Token as AI Currency]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[UK AI Taxation]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[Veille Chine 2026-12-22  Régulation, fiscalité et gouvernance publique]] - document - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[AI Didn’t Take Our Jobs. It Turned Them Into Checking]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Commentary Joe Brewer The wisdom AI can’t replace]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Dario Amodei Pledges Human Control of AI at Anthropic’s $83 IPO]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[From Film Sets to Animated Dramas How AI Is Reshaping Film Production]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Raleigh woman says company's AI agent confused her over rent. Now she's evicted.]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Veille États-Unis 2026-11-20  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-11-20-t5.md
+- [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
+- [[You tell AI everything. But who else is listening]] - concept - veilles/veille-ia-us-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 

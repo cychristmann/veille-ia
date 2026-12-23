@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17
+  - community/Google
 ---
 
 # Jamf Agentic AI Assistant
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17
+#graphify/concept #graphify/EXTRACTED #community/Google

@@ -1,16 +1,20 @@
 ---
 type: community
-members: 3
+members: 7
 ---
 
 # Veille Chine 2026-12-15
 
-**Members:** 3 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Directive UE sur les images d'abus sexuels générées par IA]] - concept - dossiers/2026-12-15-2.md
-- [[Dossier  Criminalisation par l'UE des images d'abus sexuels générées par IA]] - document - dossiers/2026-12-15-2.md
-- [[Interdiction des deepfakes intimes non consentis]] - concept - dossiers/2026-12-15-2.md
+- [[John Williams]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[Tiff Macklem]] - concept - veilles/veille-ia-fr-2026-12-16-t4.md
+- [[Veille Chine 2026-12-15]] - document - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - document - veilles/veille-ia-fr-2026-12-16-t4.md
+- [[安凯微 (Ankai Micro)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
+- [[王鹤]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
+- [[银河通用 (Galaxy General)]] - concept - veilles/veille-ia-cn-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +22,12 @@ members: 3
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-15
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-15]] - degree 7, connects to 3 communities
+- [[Veille France 2026-12-16  IA et cybersécurité  risques]] - degree 3, connects to 1 community

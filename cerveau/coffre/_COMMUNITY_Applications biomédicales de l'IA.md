@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[INSEE AI usage statistics 2026]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Jen Easterly cyber mobilization]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Microsoft AI regulation proposals]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Trump 90-day federal cyber vulnerability assessment]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
-- [[Veille France 2026-12-12  Régulation & Politiques]] - document - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Google FTC Settlement]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Nvidia AI Chip Exports]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Springfield AI Moratorium]] - concept - veilles/veille-ia-us-2026-12-18-t2.md
+- [[Veille États-Unis 2026-12-18 (Régulation)]] - document - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Veille États-Unis 2026-12-18 (Éducation)]] - document - veilles/veille-ia-us-2026-12-18-t2.md
 
 ## Live Query (requires Dataview plugin)
 

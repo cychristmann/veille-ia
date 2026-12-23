@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "Dossier : Désactivation à distance des puces IA"
+community: "AI Short Dramas"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Désactivation_à_distance_des_puces_IA
+  - community/AI_Short_Dramas
 ---
 
 # Tesla FSD v15
@@ -15,4 +15,4 @@ tags:
 - [[Tesla Reality View]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA
+#graphify/concept #graphify/EXTRACTED #community/AI_Short_Dramas

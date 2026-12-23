@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Dossier: Intensification des cyberattaques assistées par IA"
+community: "Allstate"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
+  - community/Allstate
 ---
 
 # The Defiant
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allstate]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
+#graphify/document #graphify/EXTRACTED #community/Allstate

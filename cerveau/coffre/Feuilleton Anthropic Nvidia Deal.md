@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0100.md"
 type: "document"
-community: "NVIDIA"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/ICAID
 ---
 
 # Feuilleton: Anthropic Nvidia Deal
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NeoTeo]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NVIDIA
+#graphify/document #graphify/EXTRACTED #community/ICAID

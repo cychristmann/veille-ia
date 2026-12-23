@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Veille Chine 2026-12-07 : Éducation et formation IA"
+community: "Veille États-Unis 2026-12-12 : Autres articles"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+  - community/Veille_États-Unis_2026-12-12__Autres_articles
 ---
 
 # Riemann Hypothesis
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles

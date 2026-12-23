@@ -1,18 +1,24 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Veille Outils & code 2026-11-24 (T3)
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Amazon Bedrock Trusted Access API]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Attentive Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Snowflake Marketplace]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Strands Decider v2]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Veille Outils & code 2026-11-24 (T3)]] - document - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
+- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-13]]
 
 ## Top bridge nodes
-- [[Amazon Bedrock Trusted Access API]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 5 communities
+- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
+- [[PostHog]] - degree 2, connects to 1 community
+- [[Codex Persistent Mode]] - degree 2, connects to 1 community

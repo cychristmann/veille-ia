@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
+community: "IA dans la production culturelle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+  - community/IA_dans_la_production_culturelle
 ---
 
 # Shadow AI
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-12-14  Avancées techniques et applications concrètes]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle

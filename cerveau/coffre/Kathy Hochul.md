@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t1.md"
 type: "concept"
-community: "FAA"
+community: "Veille États-Unis 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FAA
+  - community/Veille_États-Unis_2026-12-09
 ---
 
 # Kathy Hochul
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-20  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FAA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09

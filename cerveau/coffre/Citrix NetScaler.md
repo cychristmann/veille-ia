@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t1.md"
 type: "concept"
-community: "何小鹏"
+community: "Apple AI Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/Apple_AI_Agent
 ---
 
 # Citrix NetScaler
@@ -14,4 +14,4 @@ tags:
 - [[CVE-2026-141110]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/何小鹏
+#graphify/concept #graphify/EXTRACTED #community/Apple_AI_Agent

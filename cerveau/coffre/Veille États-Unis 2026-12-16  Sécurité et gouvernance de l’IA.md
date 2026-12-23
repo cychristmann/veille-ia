@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t5.md"
 type: "document"
-community: "Affaire de triche IA au baccalauréat sud‑coréen : le ministre de l’Éducation démissionne"
+community: "Veille États-Unis 2026-12-16 : Sécurité et gouvernance de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Affaire_de_triche_IA_au_baccalauréat_sudcoréen__le_ministre_de_lÉducation_démissionne
+  - community/Veille_États-Unis_2026-12-16__Sécurité_et_gouvernance_de_lIA
 ---
 
 # Veille États-Unis 2026-12-16 : Sécurité et gouvernance de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI-Driven Hiring Freeze]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Affaire_de_triche_IA_au_baccalauréat_sudcoréen__le_ministre_de_lÉducation_démissionne
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Sécurité_et_gouvernance_de_lIA

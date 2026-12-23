@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Traficom (Finland)
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[China AI Regulation and Compliance]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[NemesIIS Vulnerability]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[U.S. Department of Justice]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

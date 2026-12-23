@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Lumbra]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[SambaNova SN50]] - code - veilles/veille-ia-dev-2026-12-22-t7.md
 
 ## Live Query (requires Dataview plugin)
 

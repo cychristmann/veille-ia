@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t5.md"
 type: "document"
-community: "Veille France 2026-12-06 : Éducation, emploi et société"
+community: "Veille États-Unis 2026-12-04 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06__Éducation_emploi_et_société
+  - community/Veille_États-Unis_2026-12-04__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-04 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[SRN News]] - `references` [EXTRACTED]
 - [[WKYC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06__Éducation_emploi_et_société
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04__Autres_articles

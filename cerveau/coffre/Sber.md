@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-04"
+community: "Andrej Karpathy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Andrej_Karpathy
 ---
 
 # Sber
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GigaChat]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy

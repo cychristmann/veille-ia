@@ -1,24 +1,40 @@
 ---
 type: community
-members: 11
+members: 27
 ---
 
 # Gemini 4 Hydrogen
 
-**Members:** 11 nodes
+**Members:** 27 nodes
 
 ## Members
+- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
 - [[Agent Skills]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Antigravity]] - code - feuilletons/f-0076.md
-- [[GPT-6.1 Sol]] - concept - feuilletons/f-0010.md
-- [[Gemini 4 Carbon]] - concept - feuilletons/f-0010.md
+- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[CopilotKit]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
 - [[Gemini 4 Hydrogen]] - concept - feuilletons/f-0010.md
 - [[Google Antigravity Orchestrator]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 - [[Google Maps]] - concept - feuilletons/f-0010.md
-- [[MathArena]] - concept - feuilletons/f-0010.md
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - document - veilles/veille-ia-dev-2026-11-14-t3.md
+- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Nemotron 3.5]] - concept - veilles/veille-ia-dev-2026-12-18-t6.md
+- [[OpenBot]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
+- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Veille Outils & code 2026-11-13]] - document - veilles/veille-ia-dev-2026-11-13-t1.md
+- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Veille Outils & code 2026-12-18 (t6)]] - document - veilles/veille-ia-dev-2026-12-18-t6.md
+- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[fal (acquisition of Stencil Labs)]] - concept - veilles/veille-ia-dev-2026-12-18-t6.md
+- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[os.neu]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,31 +44,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_DeepMind_1]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-12]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Claude Sonnet]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
+- 6 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
 - 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17_1]]
-- 1 edge to [[_COMMUNITY_AWS Emulator]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12_1]]
+- 1 edge to [[_COMMUNITY_Claude Sonnet]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
 - [[Gemini 4 Hydrogen]] - degree 14, connects to 8 communities
-- [[Antigravity]] - degree 9, connects to 6 communities
-- [[Gemini 4 Carbon]] - degree 8, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - degree 6, connects to 3 communities
-- [[Agent Skills]] - degree 4, connects to 3 communities
+- [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
+- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 2 communities
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 1 community
+- [[Agent Skills]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t4.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Hypothèse_de_Riemann
 ---
 
 # Veille France 2026-11-25 : Société, éthique et éducation
@@ -19,4 +19,4 @@ tags:
 - [[Impact IA sur l'information locale]] - `references` [EXTRACTED]
 - [[Protection des données personnelles avec IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann

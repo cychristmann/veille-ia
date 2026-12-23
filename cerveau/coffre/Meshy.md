@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t7.md"
 type: "concept"
-community: "Feuilleton f-0084"
+community: "Hugging Face Transformers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_f-0084
+  - community/Hugging_Face_Transformers
 ---
 
 # Meshy
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_f-0084
+#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers

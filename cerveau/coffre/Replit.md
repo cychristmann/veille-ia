@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-17"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17
+  - community/Alibaba
 ---
 
 # Replit
@@ -16,4 +16,4 @@ tags:
 - [[Veille Chine 2026-12-17]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-17
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

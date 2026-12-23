@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "AI Agents"
+community: "Débats à Saint-Tropez"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AI_Agents
+  - community/Débats_à_Saint-Tropez
 ---
 
 # Grégoire Colombet
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Débats à Saint-Tropez]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AI_Agents
+#graphify/concept #graphify/INFERRED #community/Débats_à_Saint-Tropez

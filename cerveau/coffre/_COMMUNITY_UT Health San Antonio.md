@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
-- [[Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
-- [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Abstract Agentic Detection and Response]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Astro AI]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Veille Sécurité IA 2026-12-23 (T2)]] - document - veilles/veille-ia-sec-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

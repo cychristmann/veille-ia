@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Ming-Chi Kuo
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Cheops Technology]] - code - feuilletons/f-0076.md
+- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

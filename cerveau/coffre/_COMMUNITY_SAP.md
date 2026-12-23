@@ -1,17 +1,30 @@
 ---
 type: community
-members: 4
+members: 17
 ---
 
 # SAP
 
-**Members:** 4 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[AI-assisted Cybersecurity Threats]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Bill Gates]] - concept - dossiers/2026-12-22-3.md
+- [[CGI]] - concept - dossiers/2026-12-10-2.md
+- [[Dossier Cyberattaques massives assistées par IA]] - document - dossiers/2026-12-10-2.md
+- [[Epita]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[France Tourisme Tech]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Institut national pour l’évaluation et la sécurité de l’intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[MI6]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Meta AI Data Center (Louisiana)]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Relevé AWS du 3 décembre 2026]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[US Department of Labor]] - concept - dossiers/2026-12-10-2.md
+- [[US Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
+- [[Veille France 2026-12-10]] - document - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-06-t2.md
+- [[Veille États-Unis 2026-12-10]] - document - veilles/veille-ia-us-2026-12-10-t1.md
+- [[Virage AI]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_FBI_1]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6_1]]
 
 ## Top bridge nodes
-- [[États-Unis]] - degree 4, connects to 2 communities
+- [[Veille France 2026-12-10]] - degree 9, connects to 4 communities
+- [[Bill Gates]] - degree 7, connects to 3 communities
+- [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
+- [[Dossier Cyberattaques massives assistées par IA]] - degree 4, connects to 2 communities

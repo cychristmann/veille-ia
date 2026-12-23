@@ -1,20 +1,16 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Veille Chine 2026-12-01 : Adoption et marché de l'IA
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[DeepSeek V4.1-Flash-1214]] - concept - feuilletons/f-0084.md
 - [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
 - [[Kansas]] - code - feuilletons/f-0030.md
 - [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
 - [[Veille Chine 2026-12-17  Autres articles]] - document - veilles/veille-ia-cn-2026-12-17-t6.md
 - [[上观新闻]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
 - [[数字中国建设峰会]] - concept - veilles/veille-ia-cn-2026-12-17-t6.md
@@ -30,13 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Régulation et politique]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 2 communities
-- [[DeepSeek V4.1-Flash-1214]] - degree 3, connects to 2 communities
-- [[InfoQ.cn]] - degree 4, connects to 1 community
+- [[InfoQ.cn]] - degree 4, connects to 2 communities
+- [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - degree 6, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-21-t3.md"
 type: "concept"
-community: "SMART"
+community: "Veille Sécurité IA 2026-12-20 : Défenses"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SMART
+  - community/Veille_Sécurité_IA_2026-12-20__Défenses
 ---
 
 # icetana
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-21  Initiatives et soutiens institutionnels]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SMART
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Défenses

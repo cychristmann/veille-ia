@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t5.md"
 type: "document"
-community: "Alibaba"
+community: "Epic Games"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Epic_Games
 ---
 
 # Veille Chine 2026-12-04 : Société, éducation et talents
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI in Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Epic_Games

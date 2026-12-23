@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille Sécurité IA 2026-12-20 : Gouvernance
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Gemini Titanium]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Kaspersky]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Sella Nevo]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Veille Sécurité IA 2026-12-15  Menaces IA et perspectives 2027]] - document - veilles/veille-ia-sec-2026-12-15-t4.md
-- [[Veille Sécurité IA 2026-12-20  Gouvernance]] - document - veilles/veille-ia-sec-2026-12-20-t4.md
+- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
 
 ## Top bridge nodes
-- [[Gemini Titanium]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community

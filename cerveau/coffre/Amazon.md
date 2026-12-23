@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -50,6 +50,7 @@ tags:
 - [[Veille France 2026-11-30  Infrastructure et performances techniques]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-23]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - `references` [EXTRACTED]

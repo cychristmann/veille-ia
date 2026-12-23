@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t4.md"
 type: "document"
-community: "Datasette"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # Veille Outils & code 2026-12-05 (t4)
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Yinka Omole]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

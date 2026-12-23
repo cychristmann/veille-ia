@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Agence du médicament"
+community: "Veille France 2026-11-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Veille_France_2026-11-24
 ---
 
 # Airtable
 
-#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24

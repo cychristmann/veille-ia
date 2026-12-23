@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0076.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
+type: "concept"
 community: "Claude Code"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -125,13 +125,15 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-23]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 - [[WeftCut]] - `references` [EXTRACTED]
 - [[Work Louder]] - `references` [EXTRACTED]
+- [[blender-anything]] - `references` [EXTRACTED]
 - [[claudesettings.local.json]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

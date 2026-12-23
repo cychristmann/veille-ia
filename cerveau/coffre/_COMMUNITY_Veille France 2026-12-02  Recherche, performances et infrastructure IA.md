@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Institut EuropIA]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
-- [[Laurent Caron]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[OVGcloud]] - concept - dossiers/2026-12-11-3.md
+- [[Olala mini 7A1B]] - concept - dossiers/2026-12-11-3.md
 
 ## Live Query (requires Dataview plugin)
 

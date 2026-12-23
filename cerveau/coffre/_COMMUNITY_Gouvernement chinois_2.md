@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
-- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[CircleCI Smarter Testing]] - concept - veilles/veille-ia-dev-2026-12-06-t5.md
+- [[Veille Outils & code 2026-12-06  Autres articles]] - document - veilles/veille-ia-dev-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 

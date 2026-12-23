@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t1.md"
 type: "concept"
-community: "Veille France 2026-12-17 : Industrie et financement"
+community: "HM Treasury"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17__Industrie_et_financement
+  - community/HM_Treasury
 ---
 
 # HM Treasury
@@ -15,4 +15,4 @@ tags:
 - [[Harriet Rees]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-17__Industrie_et_financement
+#graphify/concept #graphify/EXTRACTED #community/HM_Treasury

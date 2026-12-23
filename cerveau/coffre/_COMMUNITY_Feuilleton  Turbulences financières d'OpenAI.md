@@ -31,16 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_1]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
 - 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Dossier Intensification des cyberattaques assistées par IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA_1]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-- 1 edge to [[_COMMUNITY_Quartz en Français]]
-- 1 edge to [[_COMMUNITY_YouTube_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-12  Régulation & Politiques]]
+- 1 edge to [[_COMMUNITY_Allstate]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 
 ## Top bridge nodes
 - [[Feuilleton  Turbulences financières d'OpenAI]] - degree 10, connects to 6 communities

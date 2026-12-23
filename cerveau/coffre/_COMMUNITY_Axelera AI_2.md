@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Axelera AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[Europa AIPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Nature NeurIPS AI Research Analysis]] - concept - veilles/veille-ia-cn-2026-12-19-t4.md
+- [[Veille Chine 2026-12-19  IA et société  culture]] - document - veilles/veille-ia-cn-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 

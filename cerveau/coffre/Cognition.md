@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
 type: "code"
-community: "Devin"
+community: "Veille Outils & code 2026-12-08"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Veille_Outils__code_2026-12-08
 ---
 
 # Cognition
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Devin
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08

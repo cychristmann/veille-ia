@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "Veille Outils & code 2026-12-12 : Sécurité et conformité des IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
 ---
 
 # LibreOffice
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intelligence Artificielle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA

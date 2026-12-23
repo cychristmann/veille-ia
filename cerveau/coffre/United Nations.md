@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t1.md"
 type: "concept"
-community: "Veille France 2026-12-21"
+community: "Veille États-Unis 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-21
+  - community/Veille_États-Unis_2026-12-09
 ---
 
 # United Nations
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09

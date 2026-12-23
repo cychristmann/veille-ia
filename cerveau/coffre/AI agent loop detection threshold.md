@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
+community: "Dossier : IA et découvertes scientifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+  - community/Dossier__IA_et_découvertes_scientifiques
 ---
 
 # AI agent loop detection threshold
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
+#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques

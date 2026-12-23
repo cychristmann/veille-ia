@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[FAA Whistleblower AI Air Traffic Control System Increases Risk]] - document - dossiers/2026-12-19-1.md
+- [[Veille Chine 2026-12-03  Marché, investissements et financement]] - document - veilles/veille-ia-cn-2026-12-03-t4.md
 
 ## Live Query (requires Dataview plugin)
 

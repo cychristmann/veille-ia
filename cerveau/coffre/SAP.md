@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0050.md"
+source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
 community: "SAP"
 tags:
@@ -13,7 +13,9 @@ tags:
 ## Connections
 - [[ECC]] - `references` [EXTRACTED]
 - [[Feuilleton 0050]] - `references` [EXTRACTED]
+- [[Feuilleton SAP acquiert la société française d'IA Pigment]] - `references` [EXTRACTED]
 - [[Next]] - `cites` [EXTRACTED]
+- [[Pigment]] - `conceptually_related_to` [EXTRACTED]
 - [[S4HANA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t1.md"
 type: "concept"
-community: "SAP"
+community: "Veille Chine 2026-11-17"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/SAP
+  - community/Veille_Chine_2026-11-17
 ---
 
 # Windows 11 Copilot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/SAP
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-17

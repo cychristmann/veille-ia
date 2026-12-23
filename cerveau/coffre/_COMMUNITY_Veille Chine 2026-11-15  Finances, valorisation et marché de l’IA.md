@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Chine 2026-11-15 : Finances, valorisation et marché de l’IA
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[Boeing]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Everful]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Fujitsu]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[IONOS]] - concept - dossiers/2026-11-27-2.md
+- [[Priyanka Sharma]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Puces photoniques IA]] - concept - dossiers/2026-11-27-2.md
+- [[Q.ANT]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - document - veilles/veille-ia-us-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes
-- [[Moomoo]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - degree 6, connects to 2 communities
+- [[Fujitsu]] - degree 3, connects to 1 community
+- [[Puces photoniques IA]] - degree 2, connects to 1 community

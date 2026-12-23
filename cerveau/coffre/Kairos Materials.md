@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "concept"
-community: "Skeleton"
+community: "Lumbra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Skeleton
+  - community/Lumbra
 ---
 
 # Kairos Materials
 
-#graphify/concept #graphify/EXTRACTED #community/Skeleton
+#graphify/concept #graphify/EXTRACTED #community/Lumbra

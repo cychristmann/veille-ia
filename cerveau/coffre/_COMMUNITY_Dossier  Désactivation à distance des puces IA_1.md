@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Dossier : Désactivation à distance des puces IA
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Bloomberg]] - document - dossiers/2026-12-19-2.md
-- [[Dossier  Désactivation à distance des puces IA]] - document - dossiers/2026-12-19-2.md
-- [[Kill-switch technology]] - concept - dossiers/2026-12-19-2.md
-- [[The Next Web]] - document - dossiers/2026-12-19-2.md
-- [[cryptobriefing.com]] - document - dossiers/2026-12-19-2.md
+- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[Alpheva AI]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[Extended Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[LLM Training]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - document - veilles/veille-ia-us-2026-12-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Intel]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 
 ## Top bridge nodes
-- [[Dossier  Désactivation à distance des puces IA]] - degree 7, connects to 3 communities
+- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - degree 4, connects to 1 community
+- [[Extended Riemann Hypothesis]] - degree 2, connects to 1 community

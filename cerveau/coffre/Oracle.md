@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
-type: "code"
+source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
+type: "concept"
 community: "Ascend"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Ascend
 ---
@@ -19,4 +19,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/Ascend

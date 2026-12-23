@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
+- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
+- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
+- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
+- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
+- [[Skydive]] - code - dossiers/2026-12-16-2.md
+- [[macOS]] - concept - dossiers/2026-12-16-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SAP_2]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Applications sectorielles de l’IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community
+- [[Skydive]] - degree 8, connects to 3 communities
+- [[macOS]] - degree 2, connects to 1 community
+- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community

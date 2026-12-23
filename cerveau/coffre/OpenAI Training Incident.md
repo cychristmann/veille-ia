@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t4.md"
 type: "concept"
-community: "Dossier: Google TV 100% IA"
+community: "Veille France 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Veille_France_2026-12-08
 ---
 
 # OpenAI Training Incident
@@ -14,4 +14,4 @@ tags:
 - [[Quartz]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-08]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08

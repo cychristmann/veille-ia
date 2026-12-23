@@ -18,6 +18,7 @@ tags:
 - [[Kinexys]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-23  Financement & marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T1)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18 (T2)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - `references` [EXTRACTED]

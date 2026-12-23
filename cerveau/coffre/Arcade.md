@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Barracuda"
+community: "Agence du médicament"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Barracuda
+  - community/Agence_du_médicament
 ---
 
 # Arcade
 
-#graphify/concept #graphify/EXTRACTED #community/Barracuda
+#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament

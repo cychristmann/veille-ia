@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Veille Chine 2026-12-17
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Formal]] - concept - dossiers/2026-12-18-3.md
-- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[AI agent data leak incident]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[APA guidance on deploying AI in workplaces]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Financial Supervisory Service AI loan review deployment]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Global system outages and AI conspiracy theories]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Lean AI proof of Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[MiniMax founder fortune loss]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Outrage over military AI event at Berlin arts complex]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Samsung and SK Hynix AI memory market performance]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Tom Lee AI market outlook]] - concept - veilles/veille-ia-us-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-22  Autres articles]] - document - veilles/veille-ia-us-2026-11-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,15 +25,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-17
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30]]
-- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
-
-## Top bridge nodes
-- [[Formal]] - degree 5, connects to 3 communities
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 2 communities
-- [[Banque centrale européenne]] - degree 2, connects to 1 community

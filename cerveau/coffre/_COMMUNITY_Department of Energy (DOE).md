@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Discovery Loop lève 1,2 milliard]] - document - feuilletons/f-0072.md
-- [[L'Usine Digitale]] - document - feuilletons/f-0072.md
+- [[CyberPlayground]] - concept - veilles/veille-ia-sec-2026-12-22-t2.md
+- [[Veille Sécurité IA 2026-12-22  Détection de vulnérabilités par IA]] - document - veilles/veille-ia-sec-2026-12-22-t2.md
 
 ## Live Query (requires Dataview plugin)
 

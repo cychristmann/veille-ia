@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
+- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
-type: "concept"
-community: "Apple AI Agent"
+source_file: "dossiers/2026-12-16-2.md"
+type: "code"
+community: "Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Apple_AI_Agent
+  - community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
 ---
 
 # Skydive
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple_AI_Agent
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels

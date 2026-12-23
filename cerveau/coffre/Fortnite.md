@@ -11,6 +11,7 @@ tags:
 # Fortnite
 
 ## Connections
+- [[Epic]] - `references` [EXTRACTED]
 - [[Epic Games]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Epic_Games

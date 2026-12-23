@@ -11,7 +11,7 @@ tags:
 # Veille Chine 2026-12-21 : Régulation et gouvernance
 
 ## Connections
+- [[AI Regulation]] - `references` [EXTRACTED]
 - [[AI Security]] - `references` [EXTRACTED]
-- [[Régulation de l'IA]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AI_Governance

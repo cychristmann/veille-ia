@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # FBI
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
+- [[AI is helping power large-scale cyberattacks. What can be done about them]] - document - dossiers/2026-12-16-3.md
+- [[AI-Powered Tools Fuel Healthcare Cyber Attacks in Connecticut]] - document - dossiers/2026-12-16-3.md
+- [[Artex (IA Tool)]] - concept - dossiers/2026-12-05-2.md
+- [[Artex (outil de piratage)]] - concept - dossiers/2026-12-16-3.md
+- [[CIA]] - concept - dossiers/2026-12-05-2.md
+- [[Cierant Corporation]] - concept - dossiers/2026-12-16-3.md
+- [[Cryptographic Vulnerabilities]] - concept - veilles/veille-ia-us-2026-12-06-t1.md
+- [[Dossier Intensification des cyberattaques assistées par IA]] - document - dossiers/2026-12-05-2.md
+- [[FBI]] - concept - dossiers/2026-12-05-2.md
+- [[Hôpital Brockton]] - concept - dossiers/2026-12-16-3.md
+- [[In AI-powered cyberattacks, it’s all about speed]] - document - dossiers/2026-12-16-3.md
+- [[National Crime Information Center]] - concept - dossiers/2026-12-05-2.md
+- [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - document - veilles/veille-ia-cn-2026-11-26-t6.md
+- [[Veille États-Unis 2026-12-06  Sécurité et cryptographie]] - document - veilles/veille-ia-us-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +31,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_SAP_2]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 4 edges to [[_COMMUNITY_ARTEX]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
+- 1 edge to [[_COMMUNITY_Chine]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Allstate]]
 
 ## Top bridge nodes
-- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
-- [[Dan Ives]] - degree 2, connects to 1 community
-- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
-- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community
+- [[FBI]] - degree 13, connects to 7 communities
+- [[Cryptographic Vulnerabilities]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-06  Sécurité et cryptographie]] - degree 3, connects to 2 communities
+- [[Dossier Intensification des cyberattaques assistées par IA]] - degree 8, connects to 1 community
+- [[Artex (IA Tool)]] - degree 5, connects to 1 community

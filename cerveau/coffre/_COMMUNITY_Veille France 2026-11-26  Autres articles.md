@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Air Space Intelligence]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[Portland City Council]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[SMART]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[Veille États-Unis 2026-12-19  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 

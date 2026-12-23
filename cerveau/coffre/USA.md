@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-28-3.md"
+source_file: "veilles/veille-ia-fr-2026-12-19-t4.md"
 type: "concept"
-community: "Donald Trump"
+community: "Chine"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Donald_Trump
+  - community/Chine
 ---
 
 # USA
@@ -19,4 +19,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[Superpower Daily]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Donald_Trump
+#graphify/concept #graphify/INFERRED #community/Chine

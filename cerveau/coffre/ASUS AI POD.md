@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t7.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-18 (t7)"
+community: "Claude Sonnet"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-18_t7
+  - community/Claude_Sonnet
 ---
 
 # ASUS AI POD
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA Vera Rubin NVL72]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t7)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t7
+#graphify/concept #graphify/EXTRACTED #community/Claude_Sonnet

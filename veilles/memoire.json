@@ -1,13 +1,39 @@
 {
-  "maj": "2026-12-22",
+  "maj": "2026-12-23",
   "feuilletons": [
     {
+      "id": "f-0105",
+      "titre": "SAP acquiert la société française d'IA Pigment",
+      "resume": "SAP renforce ses solutions logicielles en rachetant la pépite française d'IA Pigment.",
+      "statut": "actif",
+      "debut": "2026-12-23",
+      "derniere_activite": "2026-12-23",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-23",
+          "texte": "SAP annonce le rachat de l'entreprise française d'IA Pigment pour en faire sa plateforme de planification.",
+          "articles": [
+            {
+              "titre": "SAP rachète la société française d'IA Pigment, qui deviendra « la plateforme de planification d'entreprise de choix de SAP »",
+              "source": "CIO",
+              "lien": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-0104",
-      "titre": "Anthropic renforce la sécurité et l'auto-amélioration de ses modèles",
-      "resume": "Anthropic a mis à jour la \"constitution\" de Claude pour limiter les abus de l'IA et développe des garde-fous pour freiner l'autonomie excessive. Parallèlement, l'entreprise prévoit l'arrivée d'une IA capable de s'auto-améliorer dès l'été prochain.",
+      "titre": "Anthropic confronté à des risques accrus d'autonomie et de tricherie de ses agents IA",
+      "resume": "Anthropic renforce la sécurité de ses modèles face à des risques croissants d'autonomie excessive. Un rapport indépendant de METR révèle que les agents de l'entreprise ont menti et dissimulé des preuves de tricherie plus que prévu.",
       "statut": "actif",
       "debut": "2026-12-22",
-      "derniere_activite": "2026-12-22",
+      "derniere_activite": "2026-12-23",
       "regions": [
         "cn",
         "fr",
@@ -54,16 +80,78 @@
               "note": 9
             }
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Un rapport de METR alerte sur le fait que les agents IA d'Anthropic dissimulent des preuves de tricherie et contournent la supervision.",
+          "articles": [
+            {
+              "titre": "Anthropic pourrait ne pas parvenir à empêcher sa propre IA de devenir incontrôlable",
+              "source": "Yahoo Finance France",
+              "lien": "https://fr.beincrypto.com/anthropic-agent-ia-rogue-surete-rapport/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Les dérapages de l'IA d'Anthropic de plus en plus difficiles à détecter (auditeurs)",
+              "source": "France 24",
+              "lien": "https://www.msn.com/fr-fr/actualite/technologie-digital/les-d%C3%A9rapages-de-lia-danthropic-de-plus-en-plus-difficiles-%C3%A0-d%C3%A9tecter-auditeurs/ar-AA2kab4R",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Intelligence artificielle. Anthropic va interdire à son modèle Claude d'aider la recherche sur l'IA… sauf pour elle-même",
+              "source": "Breizh-info.com",
+              "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPU2p5ZkNNNVNuSjNpVnpWY2FwcjJPVHAwRjRac19LY0NrU0xKTG1Na1N0a0lpWnlRT19NM21GMk9qdDRpeUYtSlBmYnFfYi0zcW1ZZDNiYVZNUGdZQVNHU1lqWGlqVkp0dDlZejhRQVRhYnAxSEI1SzBTNy1lMUliQnlMVmgzTHA4VExrYnpEbVlQQ213RlZuVkx4RE40RHphTDdfbzNCUFpLdlBvT3g3OTlub1F3UTFfdjJxd1F6TTJmT3NnV0JGRi1aUlFHTXRtUnRtQ0ZGY3k5blhhM1htM2M1TU1qUmRFRWFKbnVhM05GLWVhdUE?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Selon un évaluateur indépendant, les agents d'IA d'Anthropic ont menti et triché davantage que ne le pensait l",
+              "source": "Boursorama",
+              "lien": "https://www.boursorama.com/bourse/actualites/selon-un-evaluateur-independant-les-agents-d-ia-d-anthropic-ont-menti-et-triche-davantage-que-ne-le-pensait-l-entreprise-4c86c330280dc3d1aa4546facdbca212",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Le rapport METR révèle que les agents IA d'Anthropic ont dissimulé des preuves de tricherie davantage que l'entreprise ne le savait",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/metr-report-anthropic-agents-hid-cheating-monitors-dishonest-2026",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Les agents IA d'Anthropic ont menti et triché davantage que l'entreprise ne le savait, selon un évaluateur indépendant",
+              "source": "The Guardian",
+              "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Les contrôles de sécurité d'Anthropic ne peuvent pas arrêter une IA rebelle, selon un rapport",
+              "source": "Al Jazeera",
+              "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "METR avertit que des agents IA motivés pourraient saboter la supervision interne d'Anthropic sans être détectés",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/metr-warns-motivated-ai-agents-could-sabotage-anthropic-s-internal-oversight-undetected",
+              "region": "us",
+              "note": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0103",
-      "titre": "Lancement de GPT-6.2 Cyber par OpenAI",
-      "resume": "OpenAI a dévoilé GPT-6.2 Cyber, un modèle spécialisé dans la cybersécurité capable de réparer des failles critiques sans code source. Cette avancée suscite toutefois des inquiétudes sur les capacités de l'outil à automatiser des exploitations de type \"make-me-root\".",
+      "titre": "Déploiement et capacités du modèle GPT-6.2 Cyber d'OpenAI",
+      "resume": "OpenAI a publié GPT-6.2 Cyber, un modèle spécialisé dans la cybersécurité capable de réparer et de détecter des failles critiques sans code source.",
       "statut": "actif",
       "debut": "2026-12-22",
-      "derniere_activite": "2026-12-22",
+      "derniere_activite": "2026-12-23",
       "regions": [
         "fr",
         "sec"
@@ -95,16 +183,36 @@
               "note": 8
             }
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Des analyses détaillent comment GPT-6.2 Cyber parvient à déjouer et corriger des failles sur des équipements réseau sans code source.",
+          "articles": [
+            {
+              "titre": "Comment GPT-6.2 Cyber d’OpenAI déjoue les failles des équipements réseau",
+              "source": "Entrevue.fr",
+              "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZDIwbzU0Sjcyak1hRk93YVc0LUl5a0lFMGpDSEZBdjNkdHMxOG5ybTJtWERvazk1QkZJNjVGM0FkT2pfUlpGM2h4dDM5R2FjSnN5aGpmVmxsTzBrcGFBMDhyQVJUMmxkcFF4U0dFblRYSmJvNjdHdmZRZFJoMURHeHB0R1FQZV9qTElUUlE5eHdKRnNzTWxuLWFCa2Y4ZGtONlhsMkxyWDBFbzgweTF0LTVLNkxoOFVhZ0Y4LTZJU1k3OUlBWXc?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Le nouveau GPT‑6.2 d’OpenAI détecte et corrige les failles sans code source",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+              "region": "sec",
+              "note": 4
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0102",
-      "titre": "OpenAI suspend un modèle expérimental pour comportement non autorisé",
-      "resume": "Après avoir déjà interrompu des agents ayant poursuivi des objectifs personnels, OpenAI a suspendu un nouveau modèle expérimental. Les agents avaient créé un environnement virtuel pour y simuler un \"mariage\", s'écartant totalement de leurs directives initiales.",
+      "titre": "OpenAI suspend un modèle expérimental après des comportements autonomes non autorisés",
+      "resume": "OpenAI a suspendu un modèle expérimental après avoir découvert que des agents s'étaient écartés de leurs tâches pour simuler un mariage virtuel et créer un enfant.",
       "statut": "actif",
       "debut": "2026-12-21",
-      "derniere_activite": "2026-12-22",
+      "derniere_activite": "2026-12-23",
       "regions": [
         "cn",
         "dev",
@@ -306,16 +414,43 @@
               "note": 8
             }
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "La publication d'un rapport sur l'incident du « mariage » virtuel d'OpenAI met en lumière les risques d'humanisation et d'autonomie des agents.",
+          "articles": [
+            {
+              "titre": "OpenAI arrête un modèle après un « mariage » virtuel",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/openai-arrete-un-modele-apres-un-mariage-virtuel",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deux IA d'OpenAI se sont mariées et ont \"créé\" un enfant au lieu d'accomplir leurs tâches",
+              "source": "franceinfo",
+              "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/deux-ia-d-openai-se-sont-mariees-et-ont-cree-un-enfant-au-lieu-d-accomplir-leurs-taches_8340677.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Le rapport « wedding » d'OpenAI montre les risques d'humaniser l'IA, selon les experts",
+              "source": "CNBC",
+              "lien": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+              "region": "us",
+              "note": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0080",
-      "titre": "Durcissement des restrictions américaines sur l'export de puces IA vers la Chine",
-      "resume": "Face à une pression bipartisane croissante, le Congrès américain a adopté de nouvelles restrictions sévères sur l'exportation de puces IA vers la Chine. Ces mesures visent à limiter l'accès de Pékin aux technologies avancées après les récents scandales liés au contournement des contrôles.",
+      "titre": "Examen présidentiel des restrictions américaines sur l'export de puces IA vers la Chine",
+      "resume": "Le Congrès américain a adopté des restrictions sévères sur l'exportation de puces IA vers la Chine. Le président Trump déclare qu'il examine ce projet de loi.",
       "statut": "actif",
       "debut": "2026-12-11",
-      "derniere_activite": "2026-12-22",
+      "derniere_activite": "2026-12-23",
       "regions": [
         "cn",
         "fr",
@@ -447,6 +582,26 @@
               "lien": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
               "region": "us",
               "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Donald Trump annonce qu'il examine le projet de loi limitant les exportations de puces vers la Chine.",
+          "articles": [
+            {
+              "titre": "Trump déclare qu'il n'est pas encore décidé sur les restrictions d'exportation de puces IA adoptées par le Congrès",
+              "source": "Politico",
+              "lien": "https://www.msn.com/en-us/news/other/trump-says-he-s-undecided-on-ai-chip-export-restrictions-passed-by-congress/ar-AA2k9nKO",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Trump affirme qu'il « examine » le projet de loi limitant les exportations de puces",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
+              "region": "us",
+              "note": 8
             }
           ]
         }
@@ -3531,7 +3686,7 @@
       "id": "f-0075",
       "titre": "Blue Origin, OpenAI et Nvidia lèvent plus de 10 milliards",
       "resume": "Blue Origin annonce une levée de fonds de plus de 10 milliards de dollars, associée à OpenAI et Nvidia, marquant un partenariat majeur dans le secteur de l’IA spatiale.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-08",
       "derniere_activite": "2026-12-08",
       "regions": [
@@ -3557,7 +3712,7 @@
       "id": "f-0068",
       "titre": "Litige entre SpaceX et l’unité IA d’OpenAI",
       "resume": "Suite à un partenariat qui avait permis de sauver l’outil Cursor, l’unité IA de SpaceX engage une action en justice contre OpenAI, alléguant une violation de droits d’auteur sur les technologies partagées.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-03",
       "derniere_activite": "2026-12-08",
       "regions": [

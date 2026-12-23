@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Sécurité & cryptographie"
+community: "Dossier : Désactivation à distance des puces IA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+  - community/Dossier__Désactivation_à_distance_des_puces_IA
 ---
 
 # Ethereum
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 - [[Vitalik Buterin]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-12-07__Sécurité__cryptographie
+#graphify/concept #graphify/INFERRED #community/Dossier__Désactivation_à_distance_des_puces_IA

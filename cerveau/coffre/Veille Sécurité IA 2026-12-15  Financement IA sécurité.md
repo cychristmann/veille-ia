@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-15-t1.md"
 type: "document"
-community: "Macy's"
+community: "Saft"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Macys
+  - community/Saft
 ---
 
 # Veille Sécurité IA 2026-12-15 : Financement IA sécurité
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aurascape]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Macys
+#graphify/document #graphify/EXTRACTED #community/Saft

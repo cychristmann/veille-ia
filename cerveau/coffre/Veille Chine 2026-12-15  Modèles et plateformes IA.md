@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t1.md"
 type: "document"
-community: "Apple AI Agent"
+community: "Veille Chine 2026-11-21 : Applications sectorielles de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_AI_Agent
+  - community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA
 ---
 
 # Veille Chine 2026-12-15 : Modèles et plateformes IA
@@ -16,4 +16,4 @@ tags:
 - [[SenseNova 6.9 Flash]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_AI_Agent
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA

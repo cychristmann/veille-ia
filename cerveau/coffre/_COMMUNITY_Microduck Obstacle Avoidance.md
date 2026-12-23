@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Fiorano AI Shield]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
-- [[Rapid7]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
-- [[Veille Sécurité IA 2026-12-19 (Solutions)]] - document - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[MiniMax Cryptographic Attacks Research]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[Veille Chine 2026-11-23  Matériel & puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[安谋科技 星辰100e (Arm China Xingchen 100e)]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 

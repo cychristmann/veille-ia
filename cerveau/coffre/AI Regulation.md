@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-27-t1.md"
+source_file: "veilles/veille-ia-us-2026-12-23-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+  - community/AI_Governance
 ---
 
 # AI Regulation
@@ -13,6 +13,11 @@ tags:
 ## Connections
 - [[Elissa Slotkin]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-03  Autres articles]] - `references` [INFERRED]
+- [[Veille Chine 2026-12-03  Politiques, régulation et standards]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-09  Régulation et sécurité]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille Chine 2026-12-21  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-23  Régulation et gouvernance]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

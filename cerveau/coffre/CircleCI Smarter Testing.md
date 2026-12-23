@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t5.md"
 type: "concept"
-community: "IA militaire"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_militaire
+  - community/Gouvernement_chinois
 ---
 
 # CircleCI Smarter Testing
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_militaire
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

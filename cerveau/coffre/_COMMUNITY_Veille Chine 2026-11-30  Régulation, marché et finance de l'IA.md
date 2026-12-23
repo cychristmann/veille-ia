@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Bulle spéculative de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Dollar IA (ROI)]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Déploiement de l'IA à l'échelle]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Gains de productivité de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Recrutement en IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Startups IA azuréennes]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - document - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[AI app builders Anything, Rocket shut down]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Florida Supreme Court seeks 24 more judges, citing added work from AI filings]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Google Analytics shows AI search clicks]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Guns, Cash and Air Filters AI Doom Prep Widens Beyond Tech Super Rich]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[OpenAI’s revenue grew 3% from October to November]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Veille États-Unis 2026-12-12  Autres articles]] - document - veilles/veille-ia-us-2026-12-12-t7.md
 
 ## Live Query (requires Dataview plugin)
 

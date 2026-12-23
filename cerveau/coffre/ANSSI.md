@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "NSA"
+community: "ANSSI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/ANSSI
 ---
 
 # ANSSI
@@ -19,4 +19,4 @@ tags:
 - [[Veille France 2026-12-22  Applications sectorielles]] - `references` [EXTRACTED]
 - [[lemagit.fr]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/ANSSI

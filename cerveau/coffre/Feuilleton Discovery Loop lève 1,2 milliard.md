@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "document"
-community: "Department of Energy (DOE)"
+community: "Hetzner"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Department_of_Energy_DOE
+  - community/Hetzner
 ---
 
 # Feuilleton: Discovery Loop lève 1,2 milliard
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[L'Usine Digitale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Department_of_Energy_DOE
+#graphify/document #graphify/EXTRACTED #community/Hetzner

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t4.md"
 type: "document"
-community: "Apple AI Agent"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_AI_Agent
+  - community/Apple
 ---
 
 # Veille États-Unis 2026-11-20 : Développements technologiques et agents IA
@@ -15,4 +15,4 @@ tags:
 - [[Apple AI Agent]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_AI_Agent
+#graphify/document #graphify/EXTRACTED #community/Apple

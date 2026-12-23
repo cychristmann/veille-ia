@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Florida Court]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
-- [[SRN News]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
-- [[TrustedSec]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
-- [[Veille États-Unis 2026-12-04  Autres articles]] - document - veilles/veille-ia-us-2026-12-04-t5.md
-- [[WKYC]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[Anne Josiane Kouam]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[IA agentique  de l'artisanat du code à l'industrialisation souveraine]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Lumo (Proton)]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Samsung QuickStar]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-12-06__Éducation_emploi_et_société
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - degree 5, connects to 1 community

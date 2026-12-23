@@ -1,24 +1,18 @@
 ---
 type: community
-members: 11
+members: 5
 ---
 
 # Orange
 
-**Members:** 11 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AST SpaceMobile]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Amnon Shashua]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Corma]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Gina Raimondo]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Rocket Lab]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
-- [[SoundHound AI]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
-- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
-- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - document - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
+- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +23,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_SAP_2]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - degree 11, connects to 4 communities
-- [[Decart]] - degree 7, connects to 3 communities
-- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 2 communities
+- [[Orange]] - degree 4, connects to 2 communities
+- [[Nokia]] - degree 4, connects to 1 community
+- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
+- [[Neysa Networks]] - degree 2, connects to 1 community

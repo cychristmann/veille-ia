@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
+source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "Codex"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Codex
+  - community/Claude_Code
 ---
 
 # Codex
@@ -48,4 +48,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Codex
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

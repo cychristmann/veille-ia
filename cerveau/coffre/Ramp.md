@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
+community: "AI Bill of Rights"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
+  - community/AI_Bill_of_Rights
 ---
 
 # Ramp
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités
+#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights

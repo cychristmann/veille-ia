@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
 type: "concept"
-community: "Kimi"
+community: "Veille Outils & code 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kimi
+  - community/Veille_Outils__code_2026-12-01
 ---
 
 # International Energy Agency
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-25]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Kimi
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-01

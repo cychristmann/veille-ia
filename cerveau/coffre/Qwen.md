@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-22-t2.md"
+source_file: "veilles/veille-ia-cn-2026-12-23-t3.md"
 type: "concept"
 community: "Qwen"
 tags:
@@ -32,5 +32,6 @@ tags:
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 - [[Vercel]] - `references` [EXTRACTED]
 - [[llm.asm]] - `conceptually_related_to` [EXTRACTED]
+- [[古茗 (Guming)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Qwen

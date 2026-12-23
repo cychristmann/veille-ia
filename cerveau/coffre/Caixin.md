@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Caixin"
+community: "CNRS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Caixin
+  - community/CNRS
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/Caixin
+#graphify/concept #graphify/EXTRACTED #community/CNRS

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "Huawei"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # China
@@ -23,4 +23,4 @@ tags:
 - [[United States]] - `conceptually_related_to` [EXTRACTED]
 - [[World AI Cooperation Organization]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t6.md"
 type: "document"
-community: "SCMP Tech"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SCMP_Tech
+  - community/AI_Governance
 ---
 
 # Veille Chine 2026-12-10 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[Lixiang Auto]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SCMP_Tech
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

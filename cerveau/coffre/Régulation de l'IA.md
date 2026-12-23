@@ -1,21 +1,17 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-09-t1.md"
+source_file: "veilles/veille-ia-fr-2026-11-14-t3.md"
 type: "concept"
-community: "Régulation de l'IA"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Régulation_de_lIA
+  - community/YouTube
 ---
 
 # Régulation de l'IA
 
 ## Connections
-- [[Veille Chine 2026-12-03  Autres articles]] - `references` [INFERRED]
-- [[Veille Chine 2026-12-03  Politiques, régulation et standards]] - `references` [EXTRACTED]
-- [[Veille Chine 2026-12-09  Régulation et sécurité]] - `conceptually_related_to` [EXTRACTED]
-- [[Veille Chine 2026-12-21  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-06  Régulation et politique]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Régulation_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/YouTube

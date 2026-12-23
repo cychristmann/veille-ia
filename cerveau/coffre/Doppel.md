@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t3.md"
 type: "concept"
-community: "AI-powered cyberattacks"
+community: "Glifa"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI-powered_cyberattacks
+  - community/Glifa
 ---
 
 # Doppel
 
-#graphify/concept #graphify/EXTRACTED #community/AI-powered_cyberattacks
+#graphify/concept #graphify/EXTRACTED #community/Glifa

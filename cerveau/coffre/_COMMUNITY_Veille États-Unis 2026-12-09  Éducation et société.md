@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[SpaceX AI Unit]] - concept - feuilletons/f-0068.md
-- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Datasette Lite]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[InfoHawk]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Martin Casado]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Satya Nadella]] - concept - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille Outils & code 2026-12-21 (T8)]] - document - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - document - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Yubikey-Agent]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Ascend]]
 
 ## Top bridge nodes
-- [[The New York Times]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community
-- [[SpaceX AI Unit]] - degree 2, connects to 1 community
+- [[Satya Nadella]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-12-21 (T8)]] - degree 4, connects to 1 community

@@ -2568,7 +2568,7 @@
    "id": "2026-12-20-1",
    "date": "2026-12-20",
    "echeance": "2026-12-23",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Google",
    "sections": [
     "dev"
@@ -2584,13 +2584,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 7,
+   "resolu_le": "2026-12-23"
   },
   {
    "id": "2026-12-20-2",
    "date": "2026-12-20",
    "echeance": "2026-12-23",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "ChatGPT",
    "sections": [
     "dev"
@@ -2606,13 +2608,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 4,
+   "resolu_le": "2026-12-23"
   },
   {
    "id": "2026-12-20-3",
    "date": "2026-12-20",
    "echeance": "2026-12-23",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Meta",
    "sections": [
     "fr",
@@ -2632,7 +2636,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2026-12-23"
   },
   {
    "id": "2026-12-21-1",
@@ -2776,6 +2782,80 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-23-1",
+   "date": "2026-12-23",
+   "echeance": "2026-12-26",
+   "statut": "en_cours",
+   "entite": "Google",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Google : au plus 12 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Google : le pic d’articles sur les outils & code a commencé à redescendre après la conférence Cloud Next, donc le plafond de 12 articles est plus probable que le minimum.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-23-2",
+   "date": "2026-12-23",
+   "echeance": "2026-12-26",
+   "statut": "en_cours",
+   "entite": "Claude Code",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 15,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Claude Code : au moins 15 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Claude Code : un nouveau module d’extension pour VS Code a été annoncé pour la semaine prochaine, ce qui devrait relancer fortement les mentions, dépassant le seuil de 15 articles.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.74,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-23-3",
+   "date": "2026-12-23",
+   "echeance": "2026-12-26",
+   "statut": "en_cours",
+   "entite": "AI Security",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "AI Security : au moins 8 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "AI Security : la sortie imminente d’une réglementation européenne sur la cybersécurité IA crée un engouement, mais le débat reste limité, rendant le minimum de 8 articles plausible mais incertain.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.62,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
    "methode": "melange"
   }
  ]

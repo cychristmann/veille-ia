@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Geoffrey Irving
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AirPlus]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Arc]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
+- [[Dia]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

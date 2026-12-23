@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Veille France 2026-12-17 : Sécurité et cybersécurité
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Adesso AI Agents Myths]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
-- [[Fortinet FortiAI]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
-- [[Project Vellum]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
-- [[Veille France 2026-12-17  Sécurité et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Biolojic]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[College Board]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[Gartner]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Hut 8]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[Lilly]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t7.md
+- [[Veille États-Unis 2026-12-01  Autres articles]] - document - veilles/veille-ia-us-2026-12-01-t7.md
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - document - veilles/veille-ia-us-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-17  Sécurité et cybersécurité]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 3 communities
+- [[Gartner]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-01  Autres articles]] - degree 2, connects to 1 community

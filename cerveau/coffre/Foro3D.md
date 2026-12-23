@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0083.md"
+source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-27"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-27
+  - community/Veille_France_2026-12-21
 ---
 
 # Foro3D
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21

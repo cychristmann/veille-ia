@@ -22,10 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_AI Act]]
 - 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
 - 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes

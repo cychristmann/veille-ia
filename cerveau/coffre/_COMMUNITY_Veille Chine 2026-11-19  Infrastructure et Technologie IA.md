@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Veille Chine 2026-11-19 : Infrastructure et Technologie IA
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Jen Easterly]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
+- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
+- [[DeepSeek V4.1-Flash-1214]] - concept - feuilletons/f-0084.md
+- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Interim Measures for the Management of Generative AI Services]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - document - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
+- [[skills.sh]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[智东西]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[闲鱼]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[雷峰网]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Huawei Mate 90]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
 
 ## Top bridge nodes
-- [[Jen Easterly]] - degree 3, connects to 1 community
+- [[IT之家]] - degree 5, connects to 2 communities
+- [[DeepSeek V4.1-Flash-1214]] - degree 3, connects to 2 communities
+- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 1 community
+- [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - degree 4, connects to 1 community
+- [[21财经]] - degree 2, connects to 1 community

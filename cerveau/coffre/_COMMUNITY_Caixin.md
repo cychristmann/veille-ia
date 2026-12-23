@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
-- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Airia]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Governance Action Center]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

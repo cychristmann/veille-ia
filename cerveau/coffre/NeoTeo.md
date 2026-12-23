@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0100.md"
 type: "concept"
-community: "NVIDIA"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/ICAID
 ---
 
 # NeoTeo
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Anthropic Nvidia Deal]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/ICAID

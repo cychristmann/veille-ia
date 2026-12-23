@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
+community: "Dossier: Failles de chiffrement révélées par les IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
 ---
 
 # Universidad Federal de los Urales
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA

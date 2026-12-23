@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-19-2.md"
+source_file: "veilles/veille-ia-cn-2026-11-10-t1.md"
 type: "concept"
-community: "AMD"
+community: "Veille Sécurité IA 2026-12-12 T3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Veille_Sécurité_IA_2026-12-12_T3
 ---
 
 # AMD
@@ -26,4 +26,4 @@ tags:
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12 T2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AMD
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12_T3

@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Datasette
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Issue artifacts]] - concept - veilles/veille-ia-dev-2026-12-12-t4.md
-- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Sakana AI AutoSim]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - document - veilles/veille-ia-dev-2026-12-12-t4.md
-- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Cloudflare Clef 2]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
+- [[Datasette]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Datasette Apps]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[Grafana AI models]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
+- [[HeyGen Identity Vault]] - concept - veilles/veille-ia-dev-2026-12-20-t4.md
+- [[LLM CLI]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Resquad AI]] - concept - veilles/veille-ia-dev-2026-12-20-t4.md
+- [[Veille Outils & code 2026-12-13 (T4)]] - document - veilles/veille-ia-dev-2026-12-13-t4.md
+- [[Veille Outils & code 2026-12-20 (T4)]] - document - veilles/veille-ia-dev-2026-12-20-t4.md
+- [[datasette-auth-atproto]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[datasette-import-from-url]] - concept - veilles/veille-ia-dev-2026-12-20-t4.md
+- [[datasette-open-data-search]] - concept - veilles/veille-ia-dev-2026-12-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,15 +29,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Neo4j]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Cursor]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
-- [[Lovable]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - degree 4, connects to 1 community
-- [[Sakana AI AutoSim]] - degree 2, connects to 1 community
+- [[Datasette]] - degree 19, connects to 13 communities
+- [[Veille Outils & code 2026-12-13 (T4)]] - degree 6, connects to 3 communities
+- [[datasette-import-from-url]] - degree 3, connects to 1 community
+- [[datasette-open-data-search]] - degree 2, connects to 1 community

@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Amazon EC2 P6-B200
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Amazon EC2 P6-B200]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Odyssey]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Brezhoweb]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Marie Demers]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

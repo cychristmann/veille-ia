@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Goldman Sachs AI Employment Report]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
-- [[Veille France 2026-12-17  Impact sociétal et emploi]] - document - veilles/veille-ia-fr-2026-12-17-t5.md
-- [[YOLO Algorithms]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
+- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t2.md"
 type: "concept"
-community: "WSJ"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Glifa
 
-#graphify/concept #graphify/EXTRACTED #community/WSJ
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

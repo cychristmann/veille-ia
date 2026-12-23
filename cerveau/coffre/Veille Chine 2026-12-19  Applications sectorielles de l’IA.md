@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-19-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-19 : Régulation & Gouvernance IA"
+community: "Veille Outils & code 2026-12-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
+  - community/Veille_Outils__code_2026-12-16
 ---
 
 # Veille Chine 2026-12-19 : Applications sectorielles de l’IA
@@ -14,4 +14,4 @@ tags:
 - [[TCL]] - `references` [EXTRACTED]
 - [[University of British Columbia]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16
