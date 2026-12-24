@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Keeper Developer Centre]] - concept - veilles/veille-ia-dev-2026-12-22-t6.md
+- [[Veille Outils & code 2026-12-14  SaaS]] - document - veilles/veille-ia-dev-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 

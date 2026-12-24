@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
-- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
-- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[Blacklight Science]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Generali]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Général Philippe Suhr]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
+- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
+- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
+- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Projet HypAIRion]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
+- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Toobit]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-17  Industrie et financement]] - document - veilles/veille-ia-fr-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T1)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_ARTEX_1]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 5 communities
-- [[Vibe Coding]] - degree 4, connects to 1 community
-- [[MAI Code 2]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-17  Industrie et financement]] - degree 10, connects to 6 communities
+- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community

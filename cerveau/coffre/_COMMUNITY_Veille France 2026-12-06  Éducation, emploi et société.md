@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Anne Josiane Kouam]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[IA agentique  de l'artisanat du code à l'industrialisation souveraine]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Lumo (Proton)]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Samsung QuickStar]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
-- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Veille Chine 2026-12-09]] - document - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[北京市促进人工智能+视听”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[新老侨商广西南宁共话AI时代跨境合作]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[第三届“京沪论坛”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[较真局 AI学习机批改出错算不算产品缺陷？]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-12-06__Éducation_emploi_et_société
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - degree 5, connects to 1 community

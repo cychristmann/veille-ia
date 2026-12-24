@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t6.md"
 type: "concept"
-community: "SAP"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_France_2026-12-10
 ---
 
 # France Tourisme Tech
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Virage AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10

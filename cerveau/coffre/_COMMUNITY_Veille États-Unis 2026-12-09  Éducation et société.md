@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille États-Unis 2026-12-09 : Éducation et société
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Datasette Lite]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[InfoHawk]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Martin Casado]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Satya Nadella]] - concept - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[Veille Outils & code 2026-12-21 (T8)]] - document - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - document - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Yubikey-Agent]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[DPC Ireland]] - concept - dossiers/2026-12-08-3.md
+- [[Emi]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[TikTok]] - code - dossiers/2026-12-08-3.md
+- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Veille France 2026-11-20]] - document - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Zevra]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
 
 ## Top bridge nodes
-- [[Satya Nadella]] - degree 5, connects to 3 communities
-- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-12-21 (T8)]] - degree 4, connects to 1 community
+- [[Veille France 2026-11-20]] - degree 9, connects to 6 communities
+- [[DPC Ireland]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community

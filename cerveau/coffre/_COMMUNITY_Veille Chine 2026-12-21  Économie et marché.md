@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Veille Chine 2026-12-21 : Économie et marché
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Market and Valuation]] - concept - veilles/veille-ia-cn-2026-12-21-t4.md
-- [[Hailiang Kefu]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
-- [[Sanqi Huyu (002555.SZ)]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
-- [[Veille Chine 2026-12-21  Économie et marché]] - document - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[ASM]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Besi]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Earendil]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[IndiGo Ventures]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Kaiser Permanente]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[NuPlay AI]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Pickle Inc]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Third Intelligence]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Veille États-Unis 2026-12-22]] - document - veilles/veille-ia-us-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Ascend_2]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-21  Économie et marché]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-22]] - degree 12, connects to 5 communities

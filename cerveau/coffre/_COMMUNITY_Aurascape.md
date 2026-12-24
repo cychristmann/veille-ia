@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-14  Bibliothèques, outils et releases open‑source]] - document - veilles/veille-ia-dev-2026-11-14-t4.md
-- [[XYBench]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
-- [[agent-desktop]] - concept - veilles/veille-ia-dev-2026-11-14-t4.md
+- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 

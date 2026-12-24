@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Kindo]] - concept - veilles/veille-ia-dev-2026-11-16-t4.md
-- [[Veille Outils & code 2026-11-16  Plateformes, marchés et produits IA]] - document - veilles/veille-ia-dev-2026-11-16-t4.md
+- [[Intimissimi]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Lectra]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

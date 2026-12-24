@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t4.md"
 type: "concept"
-community: "Epic Games"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Robin_Li
 ---
 
 # AI-generated content
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Epic_Games
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

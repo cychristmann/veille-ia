@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t4.md"
 type: "concept"
-community: "Aurascape"
+community: "UT Health San Antonio"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aurascape
+  - community/UT_Health_San_Antonio
 ---
 
 # XYBench
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-14  Bibliothèques, outils et releases open‑source]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aurascape
+#graphify/concept #graphify/EXTRACTED #community/UT_Health_San_Antonio

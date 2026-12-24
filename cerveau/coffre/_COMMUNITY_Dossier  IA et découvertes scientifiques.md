@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI agent loop detection threshold]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[servicesmobiles.fr]] - document - dossiers/2026-11-30-2.md
 
 ## Live Query (requires Dataview plugin)
 

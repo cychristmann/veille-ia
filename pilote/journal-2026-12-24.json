@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-24",
+ "mode": "ia",
+ "bilan": "Cette nuit, la veille a atteint les objectifs de quantité d'articles dans toutes les sections. Le taux de liens directs est correct pour la France (78 %) et les États‑Unis (68 %), mais reste très bas en Chine (24 %). Deux sources sont en panne, ce qui explique les quelques articles sans lien direct. Le quota d'API Groq est à 67 %, bien en dessous de la limite de 80 %. Globalement, la veille fonctionne, mais il faut améliorer la diversité des sources, surtout pour la Chine, et remplacer les médias défaillants.",
+ "a_surveiller": [
+  "Sources en panne : Business AM (France) et Hacker News (Outils & code) continuent de réduire le taux de liens directs.",
+  "Le pourcentage de liens directs en Chine reste très faible (24 %).",
+  "Le quota Groq est encore sous le seuil critique mais doit être surveillé de près."
+ ],
+ "lecon": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes.",
+ "actions": [
+  {
+   "date": "2026-12-24",
+   "action": "reprendre",
+   "section": "sec",
+   "source": "Schneier on Security",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 5 articles sur l'IA sur 10",
+   "raison": "Le média « Schneier on Security » a repris et fournit 5 articles sur 10, il mérite d'être réintégré dans la veille Sécurité IA.",
+   "resultat": "",
+   "libelle": "Reprise de Schneier on Security (Sécurité IA)"
+  },
+  {
+   "date": "2026-12-24",
+   "action": "pause",
+   "section": "dev",
+   "source": "InfoWorld",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits",
+   "raison": "« InfoWorld » est hors sujet et n'apporte aucun article pertinent depuis 7 nuits ; la pause doit être maintenue.",
+   "resultat": "",
+   "libelle": "Mise en pause de InfoWorld (Outils & code)"
+  }
+ ],
+ "refusees": [],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-24 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-18"
+  },
+  {
+   "section": "dev",
+   "source": "InfoWorld",
+   "depuis": "2026-12-24",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-24 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2026-12-24 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "fr",
+   "source": "Mac4Ever",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "fr",
+   "source": "Le Revenu",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "sec",
+   "source": "Embrace The Red",
+   "depuis": "2026-12-15",
+   "motif": "abandonné : aucun article publié depuis le 2026-10-13",
+   "dernier_essai": "2026-12-24 : répond, mais rien publié depuis le 2026-10-13"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "dev",
+   "source": "explainx.ai",
+   "depuis": "2026-12-18",
+   "raison": "60% d'articles IA, très actif, source spécialisée dans les outils IA."
+  },
+  {
+   "section": "fr",
+   "source": "lefilia.fr",
+   "depuis": "2026-12-18",
+   "raison": "Flux très actif avec 78% d'articles IA, titres pertinents et source reconnue en presse francophone."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-12-08",
+   "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
+  },
+  {
+   "date": "2026-12-09",
+   "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
+  },
+  {
+   "date": "2026-12-11",
+   "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
+  },
+  {
+   "date": "2026-12-14",
+   "texte": "Surveiller régulièrement le quota d'API utilisé évite de saturer les ressources et permet de planifier des ajustements avant qu'il ne devienne critique."
+  },
+  {
+   "date": "2026-12-16",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans les sections spécialisées aide à diversifier les sources et à compenser les pannes temporaires de médias."
+  },
+  {
+   "date": "2026-12-17",
+   "texte": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-12-19",
+   "texte": "Lorsque le taux de liens directs d’une section est très bas, il faut prioriser la découverte de nouveaux médias dans cette région et augmenter le nombre de candidats soumis à l’IA pour cette section."
+  },
+  {
+   "date": "2026-12-21",
+   "texte": "Diminuer rapidement la part des places réservées aux médias déjà suivis dès la première nuit où le taux de liens directs chute améliore immédiatement le score."
+  },
+  {
+   "date": "2026-12-22",
+   "texte": "Allonger la fenêtre de collecte d'une section peut augmenter le nombre d'articles récupérés et améliorer le score global."
+  },
+  {
+   "date": "2026-12-24",
+   "texte": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Agents IA : au plus 8 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-27",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "AI Agents : le nombre d'articles aux États‑Unis a récemment explosé avec plusieurs annonces de partenariats IA, mais on anticipe déjà un léger repli après le pic, ce qui rend le pari \"au plus 8\" plausible."
+   },
+   {
+    "enonce": "GPT : au moins 5 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.68,
+    "echeance": "2026-12-27",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "GPT : la sortie prévue de la mise à jour du modèle GPT‑5 crée un engouement qui devrait pousser le nombre d'articles au minimum de 5 dans toutes les sections pendant les trois prochains jours."
+   },
+   {
+    "enonce": "Copilot : au plus 13 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.63,
+    "echeance": "2026-12-27",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Copilot : les dernières semaines ont vu un pic d'intérêt autour des nouvelles fonctionnalités de Copilot, mais la couverture médiatique devrait se stabiliser, rendant le pari \"au plus 13\" articles en Outils & code raisonnable."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "GitHub : au plus 18 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.66,
+    "echeance": "2026-12-24",
+    "statut": "gagne",
+    "observe": 14,
+    "raisonnement": "GitHub : au plus 18 articles (toutes sections) – la hausse récente des dépôts IA a culminé, les prochains jours devraient voir un repli sous le plafond."
+   },
+   {
+    "enonce": "NVIDIA : au moins 6 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.59,
+    "echeance": "2026-12-24",
+    "statut": "perdu",
+    "observe": 1,
+    "raisonnement": "NVIDIA : au moins 6 articles (Outils & code) – le lancement du nouveau GPU pour IA prévu la semaine prochaine crée un pic d'intérêt qui devrait dépasser le seuil minimal."
+   },
+   {
+    "enonce": "Trump : au moins 2 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.58,
+    "echeance": "2026-12-24",
+    "statut": "gagne",
+    "observe": 9,
+    "raisonnement": "Trump : au moins 2 articles (toutes sections) – le prochain débat politique prévu ce week‑end relancera les mentions, mais le volume reste limité, rendant le seuil atteignable."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 108,
+   "gagnes": 62,
+   "reussite": 57,
+   "correction": 0.55,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.24,
+    "historique": 0.227,
+    "melange": 0.223
+   },
+   "reussite_au_moins": "36/69",
+   "reussite_au_plus": "26/39",
+   "confiance_moyenne": 68,
+   "brier": 0.249,
+   "paliers": {
+    "50-64 %": {
+     "paris": 25,
+     "reussite": 36
+    },
+    "65-79 %": {
+     "paris": 83,
+     "reussite": 64
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "dev",
+   "libelle": "places réservées aux médias suivis 0.4 → 0.2",
+   "depuis": "2026-12-20",
+   "base": 78.4,
+   "hypothese": "Diminuer les places réservées aux médias déjà suivis à 0,2 favorise la découverte de nouveaux médias et devrait augmenter le taux de liens directs."
+  },
+  {
+   "section": "cn",
+   "libelle": "places réservées aux médias suivis 0.4 → 0.2",
+   "depuis": "2026-12-21",
+   "base": 71.6,
+   "hypothese": "Réduire les places réservées aux médias déjà suivis (0.4→0.2) devrait augmenter la diversité et le taux de liens directs, ce qui est crucial pour la Chine."
+  },
+  {
+   "section": "sec",
+   "libelle": "fenêtre de collecte (heures) 48 → 72",
+   "depuis": "2026-12-22",
+   "base": 81.3,
+   "hypothese": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA."
+  },
+  {
+   "section": "us",
+   "libelle": "fenêtre de collecte (heures) 24 → 36",
+   "depuis": "2026-12-23",
+   "base": 80.9,
+   "hypothese": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 78,
+    "pannes": [
+     "Business AM"
+    ]
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 68,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 24,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 72,
+    "pannes": [
+     "Hacker News"
+    ]
+   },
+   "sec": {
+    "nom": "Sécurité IA",
+    "articles": 10,
+    "voulus": 10,
+    "liens_directs": 90,
+    "pannes": []
+   }
+  },
+  "quota_groq": 67,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille France : 50 articles, 11 sans lien direct · 1 source(s) en panne : Business AM",
+    "Veille Outils & code : 50 articles, 14 sans lien direct · 1 source(s) en panne : Hacker News"
+   ]
+  }
+ }
+}

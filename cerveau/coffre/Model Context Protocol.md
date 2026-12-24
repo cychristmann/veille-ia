@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
 type: "code"
-community: "Veille Outils & code 2026-11-12 : Déploiement et infrastructure IA"
+community: "Model Context Protocol"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12__Déploiement_et_infrastructure_IA
+  - community/Model_Context_Protocol
 ---
 
 # Model Context Protocol
@@ -39,6 +39,7 @@ tags:
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
+- [[Vercel]] - `references` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12__Déploiement_et_infrastructure_IA
+#graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol

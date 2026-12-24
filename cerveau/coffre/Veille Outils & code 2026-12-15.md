@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "document"
-community: "Jensen Huang"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Claude_Code
 ---
 
 # Veille Outils & code 2026-12-15
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GitHub]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

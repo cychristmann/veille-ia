@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t1.md"
 type: "document"
-community: "Veille France 2026-12-11"
+community: "Gavin Newsom"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Gavin_Newsom
 ---
 
 # Veille États-Unis 2026-12-11 : Régulation et gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Gavin Newsom]] - `references` [EXTRACTED]
 - [[SAFE AI Act]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/Gavin_Newsom

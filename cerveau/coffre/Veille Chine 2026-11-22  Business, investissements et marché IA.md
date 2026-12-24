@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t2.md"
 type: "document"
-community: "Baidu"
+community: "Decart"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Decart
 ---
 
 # Veille Chine 2026-11-22 : Business, investissements et marché IA
@@ -15,4 +15,4 @@ tags:
 - [[Decart]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Baidu
+#graphify/document #graphify/EXTRACTED #community/Decart

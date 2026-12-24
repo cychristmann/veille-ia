@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t1.md"
 type: "concept"
-community: "Alibaba"
+community: "Veille Outils & code 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # Perplexity for Engineering
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

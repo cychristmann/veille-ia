@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # FBI
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
-- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[F5 BIG-IP]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[GitHub Bug Bounty Program]] - concept - veilles/veille-ia-sec-2026-12-13-t4.md
+- [[Tracebit AI Defense Research]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[Veille Sécurité IA 2026-12-12]] - document - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[Veille Sécurité IA 2026-12-13 (T4)]] - document - veilles/veille-ia-sec-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
 
 ## Top bridge nodes
-- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community
+- [[Veille Sécurité IA 2026-12-12]] - degree 5, connects to 2 communities

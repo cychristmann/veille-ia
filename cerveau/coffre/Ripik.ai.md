@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
+community: "Veille Outils & code 2026-12-14 : Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
+  - community/Veille_Outils__code_2026-12-14__Infrastructure
 ---
 
 # Ripik.ai
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Infrastructure

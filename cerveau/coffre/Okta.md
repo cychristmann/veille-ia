@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-14-1.md"
-type: "concept"
-community: "Dossier: Escalade des cyber-attaques assistées par IA"
+source_file: "feuilletons/f-0076.md"
+type: "code"
+community: "AI Act"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
+  - community/AI_Act
 ---
 
 # Okta
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier Escalade des cyber-attaques assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
+#graphify/code #graphify/EXTRACTED #community/AI_Act

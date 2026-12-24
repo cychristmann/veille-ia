@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI Impact on E-commerce]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Black Friday AI Usage]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[GTA VI AI Porting Challenges]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Google AI TV Patent]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Meta Instagram Muse]] - concept - veilles/veille-ia-fr-2026-11-25-t1.md
+- [[Veille France 2026-11-25  Médias, divertissement et communication]] - document - veilles/veille-ia-fr-2026-11-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

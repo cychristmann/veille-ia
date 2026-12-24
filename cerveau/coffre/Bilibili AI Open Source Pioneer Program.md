@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "concept"
-community: "Robin Li"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Alibaba
 ---
 
 # Bilibili AI Open Source Pioneer Program
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Robin_Li
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Risques et dysfonctionnements liés à l'IA
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Bionic]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
-- [[LM Link]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
-- [[LM Studio]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
+- [[AlphaProof Code]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
+- [[libsignal]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

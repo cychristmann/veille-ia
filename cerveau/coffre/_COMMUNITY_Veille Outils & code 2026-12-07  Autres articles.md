@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[MiniMax Cryptographic Attacks Research]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[Veille Chine 2026-11-23  Matériel & puissance de calcul IA]] - document - veilles/veille-ia-cn-2026-11-23-t1.md
+- [[安谋科技 星辰100e (Arm China Xingchen 100e)]] - concept - veilles/veille-ia-cn-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-2.md"
 type: "concept"
-community: "Veille France 2026-12-06"
+community: "Gemma 4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/Gemma_4
 ---
 
 # EUV Lithography
@@ -14,4 +14,4 @@ tags:
 - [[AI Chips]] - `references` [EXTRACTED]
 - [[ASML]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Gemma_4

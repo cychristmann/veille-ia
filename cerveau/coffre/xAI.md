@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "concept"
-community: "Elon Musk"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/SpaceX
 ---
 
 # xAI
@@ -19,4 +19,4 @@ tags:
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Francis Ouellette]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Oaktree]] - concept - feuilletons/f-0058.md
 
 ## Live Query (requires Dataview plugin)
 

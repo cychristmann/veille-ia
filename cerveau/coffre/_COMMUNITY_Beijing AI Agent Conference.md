@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Beijing AI Agent Conference
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Agent Identity Authority]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
-- [[Saviynt]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
-- [[Veille Sécurité IA 2026-12-14  Produits et stratégies de sécurisation des agents IA]] - document - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Beijing AI Agent Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t6.md
+- [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - document - veilles/veille-ia-cn-2026-12-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

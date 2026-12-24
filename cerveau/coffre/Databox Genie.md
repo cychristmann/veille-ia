@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t1.md"
 type: "concept"
-community: "Google"
+community: "Bedrock AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Bedrock_AgentCore
 ---
 
 # Databox Genie
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Bedrock_AgentCore

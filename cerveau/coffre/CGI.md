@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "SAP"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_France_2026-12-10
 ---
 
 # CGI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10

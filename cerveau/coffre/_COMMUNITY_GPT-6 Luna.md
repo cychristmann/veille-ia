@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # GPT-6 Luna
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LG]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
-- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[Clark Gable]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

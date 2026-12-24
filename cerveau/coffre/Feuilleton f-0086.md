@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "document"
-community: "Feuilleton f-0086"
+community: "Superpowers Plugin"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_f-0086
+  - community/Superpowers_Plugin
 ---
 
 # Feuilleton f-0086
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_f-0086
+#graphify/document #graphify/EXTRACTED #community/Superpowers_Plugin

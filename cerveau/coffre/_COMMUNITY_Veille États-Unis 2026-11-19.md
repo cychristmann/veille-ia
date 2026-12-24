@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
+- 1 edge to [[_COMMUNITY_NVIDIA MPS]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community

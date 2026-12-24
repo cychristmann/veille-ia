@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t4.md"
 type: "document"
-community: "Hugging Face"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Ollama
 ---
 
 # Veille Outils & code 2026-12-10 (T4)
@@ -15,4 +15,4 @@ tags:
 - [[Neural Hive]] - `references` [EXTRACTED]
 - [[Ollama]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face
+#graphify/document #graphify/EXTRACTED #community/Ollama

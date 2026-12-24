@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t3.md"
 type: "document"
-community: "Elon Musk"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/SpaceX
 ---
 
 # Veille France 2026-12-14 : Régulation, gouvernance et enjeux sociétaux
@@ -15,4 +15,4 @@ tags:
 - [[Milwood Hobbs Jr. (Oaktree)]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/SpaceX

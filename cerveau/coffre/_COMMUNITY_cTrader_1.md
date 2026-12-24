@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GitHub MCP Registry]] - concept - veilles/veille-ia-dev-2026-12-22-t5.md
-- [[cTrader]] - code - veilles/veille-ia-dev-2026-12-22-t5.md
+- [[Nemotron 3.5 Super VL]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[NextLM]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 

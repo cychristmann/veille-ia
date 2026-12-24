@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "document"
-community: "Edge0-145B"
+community: "Barracuda"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Edge0-145B
+  - community/Barracuda
 ---
 
 # Feuilleton : L’IA agentique intensifie les cyber‑attaques massives
 
-#graphify/document #graphify/EXTRACTED #community/Edge0-145B
+#graphify/document #graphify/EXTRACTED #community/Barracuda

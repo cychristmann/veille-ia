@@ -101,6 +101,8 @@ tags:
 - [[Veille France 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-23]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-23  Régulation & gouvernance]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16  Intégrations et plateformes cloud IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]

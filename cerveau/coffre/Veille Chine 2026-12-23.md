@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t3.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "Fable 5.2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Fable_52
 ---
 
 # Veille Chine 2026-12-23
@@ -16,4 +16,4 @@ tags:
 - [[Zhipu]] - `references` [EXTRACTED]
 - [[古茗 (Guming)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/Fable_52

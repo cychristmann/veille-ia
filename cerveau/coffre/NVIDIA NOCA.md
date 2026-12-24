@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "code"
-community: "NVIDIA NOCA"
+community: "Verda"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NVIDIA_NOCA
+  - community/Verda
 ---
 
 # NVIDIA NOCA
 
-#graphify/code #graphify/EXTRACTED #community/NVIDIA_NOCA
+#graphify/code #graphify/EXTRACTED #community/Verda

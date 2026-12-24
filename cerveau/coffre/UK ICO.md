@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t6.md"
 type: "concept"
-community: "WSJ"
+community: "Veille IA US 2026-12-03 T2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/Veille_IA_US_2026-12-03_T2
 ---
 
 # UK ICO
 
-#graphify/concept #graphify/EXTRACTED #community/WSJ
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-20"
+community: "Wikimedia Foundation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-20
+  - community/Wikimedia_Foundation
 ---
 
 # YouTube AI Shorts Effects
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20
+#graphify/concept #graphify/EXTRACTED #community/Wikimedia_Foundation

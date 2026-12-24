@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-23-t3.md"
+source_file: "veilles/veille-ia-dev-2026-12-24-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Gouvernement_chinois
 ---
 
 # Safety Cases
 
 ## Connections
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-24  Sécurité, Guardrails et Gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

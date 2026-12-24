@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Blacklight Science]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[Generali]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[Général Philippe Suhr]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
-- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
-- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
-- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Projet HypAIRion]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
-- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Toobit]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Veille France 2026-12-17  Industrie et financement]] - document - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Global Funds Bet on ‘New India’ in Search of Growth Beyond AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Global education leaders gather at UH Mānoa to explore AI‘s impact]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[KU pursues its first AI bachelor’s degree]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Kaiser nurses plan holiday strike at California hospitals over AI use]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Retail AI Done Right Balancing Smart Automation with Human Connection]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Saint Mary’s joins Indiana colleges in $30.2 million AI initiative]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Should AI chatbots be integrated into children's toys]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[The AI Elite Are Preparing for Eternal Life, While Writing Off Yours]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[USI Alumnus Combines Computer Science, AI and Entrepreneurship to Build Financial Literacy App for Kids]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - document - veilles/veille-ia-us-2026-12-19-t4.md
+- [[What Will It Take to Trust AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,20 +29,3 @@ members: 14
 TABLE source_file, type FROM #community/Ascend
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-17  Industrie et financement]] - degree 10, connects to 6 communities
-- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
-- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community

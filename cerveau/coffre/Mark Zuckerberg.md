@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t7.md"
 type: "concept"
-community: "Elon Musk"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/SpaceX
 ---
 
 # Mark Zuckerberg
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[John Mulaney]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

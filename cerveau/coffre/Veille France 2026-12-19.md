@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t4.md"
 type: "document"
-community: "US Legislation on AI"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Federal_Reserve
 ---
 
 # Veille France 2026-12-19
@@ -17,4 +17,4 @@ tags:
 - [[Inde]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

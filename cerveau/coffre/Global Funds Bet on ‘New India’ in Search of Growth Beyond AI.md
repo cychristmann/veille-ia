@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t4.md"
 type: "concept"
-community: "Robin Li"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Ascend
 ---
 
 # Global Funds Bet on ‘New India’ in Search of Growth Beyond AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Robin_Li
+#graphify/concept #graphify/EXTRACTED #community/Ascend

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-15-t5.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-15 : Autres articles"
+community: "Charta Health"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-15__Autres_articles
+  - community/Charta_Health
 ---
 
 # Veille Sécurité IA 2026-12-15 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-15__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Charta_Health

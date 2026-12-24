@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-1.md"
 type: "concept"
-community: "Veille France 2026-11-25"
+community: "Anthropic IPO"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Anthropic_IPO
 ---
 
 # Anthropic IPO
@@ -24,4 +24,4 @@ tags:
 - [[Veille Chine 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 - [[Wired]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/concept #graphify/EXTRACTED #community/Anthropic_IPO

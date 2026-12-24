@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t3.md"
 type: "document"
-community: "Dossier : Désactivation à distance des puces IA"
+community: "Veille Outils & code 2026-12-15 T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Désactivation_à_distance_des_puces_IA
+  - community/Veille_Outils__code_2026-12-15_T6
 ---
 
 # Veille États-Unis 2026-12-10 : Régulation, Droit et Éthique
@@ -16,4 +16,4 @@ tags:
 - [[Gov. Abigail Spanberger]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T6

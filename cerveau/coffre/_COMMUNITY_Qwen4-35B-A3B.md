@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier Preuve IA de la conjecture du rang BSD]] - document - dossiers/2026-12-20-3.md
+- [[Alexander Stubb]] - concept - dossiers/2026-12-16-1.md
 
 ## Live Query (requires Dataview plugin)
 

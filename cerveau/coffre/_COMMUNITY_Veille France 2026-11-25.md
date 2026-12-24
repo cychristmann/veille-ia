@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Ant Group Lingbo Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Anthropic IPO]] - concept - dossiers/2026-11-19-1.md
-- [[Cryptoast]] - concept - dossiers/2026-11-20-3.md
-- [[DeepSeek API]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
-- [[Dr. Hendrik Leber]] - concept - dossiers/2026-11-19-1.md
-- [[France 24]] - concept - dossiers/2026-11-20-3.md
-- [[Lenovo AI Servers]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Moneyvox]] - concept - dossiers/2026-11-20-3.md
-- [[Moomoo AI]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
-- [[Nasdaq]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Qwen AI Hardware]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[RFI]] - concept - dossiers/2026-11-20-3.md
-- [[SEC]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[SenseTime Raccoon (商汤小浣熊)]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
-- [[Tencent Hy4 Flash Model]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
-- [[Veille Chine 2026-11-14  Outils, plateformes et applications IA]] - document - veilles/veille-ia-cn-2026-11-14-t6.md
-- [[Veille Chine 2026-11-19  Autres articles]] - document - veilles/veille-ia-cn-2026-11-19-t6.md
-- [[Veille Chine 2026-11-19  Infrastructure et Technologie IA]] - document - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Freedom Holding Corp.]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Friend (startup)]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Marvel Studios]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - document - veilles/veille-ia-fr-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_ARTEX_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_NVIDIA MPS]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes
-- [[Anthropic IPO]] - degree 12, connects to 3 communities
-- [[Nasdaq]] - degree 4, connects to 3 communities
-- [[SEC]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-26]] - degree 13, connects to 7 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community
+- [[Freedom Holding Corp.]] - degree 2, connects to 1 community

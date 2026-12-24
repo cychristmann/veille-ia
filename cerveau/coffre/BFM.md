@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-07 : Applications industrielles & sectorielles"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles
+  - community/US_Congress
 ---
 
 # BFM
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-25  Santé, médecine et recherche]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles
+#graphify/concept #graphify/EXTRACTED #community/US_Congress

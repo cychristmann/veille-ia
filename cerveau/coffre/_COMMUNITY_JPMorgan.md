@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # JPMorgan
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Air Traffic Control System]] - concept - feuilletons/f-0098.md
-- [[Bryan Bedford]] - concept - dossiers/2026-12-19-1.md
-- [[Chicago O'Hare Airport]] - concept - dossiers/2026-12-19-1.md
-- [[FAA]] - concept - feuilletons/f-0098.md
-- [[Feuilleton 0098 FAA AI Integration]] - document - feuilletons/f-0098.md
-- [[Flow Management Data and Services (FMDS)]] - concept - dossiers/2026-12-20-1.md
-- [[Jennifer Homendy]] - concept - dossiers/2026-12-20-1.md
-- [[Michael Rejent]] - concept - dossiers/2026-12-19-1.md
-- [[NTSB (National Transportation Safety Board)]] - concept - dossiers/2026-12-20-1.md
-- [[Office of Special Counsel]] - concept - dossiers/2026-12-19-1.md
-- [[SMART AI System]] - concept - dossiers/2026-12-19-1.md
-- [[SMART Program]] - concept - dossiers/2026-12-20-1.md
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - document - veilles/veille-ia-us-2026-11-14-t1.md
+- [[AI Transparency Initiative]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Agent Pay]] - concept - dossiers/2026-11-17-2.md
+- [[Charte municipale sur l'utilisation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[ChatGPT Pro]] - concept - dossiers/2026-11-17-2.md
+- [[ChatGPT Wallet]] - code - feuilletons/f-0019.md
+- [[Dinan (Municipality)]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Mastercard]] - code - feuilletons/f-0019.md
+- [[Veille France 2026-11-21  Politique & gouvernance]] - document - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Verifiable Intent]] - concept - dossiers/2026-11-17-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_US Congress]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
 
 ## Top bridge nodes
-- [[FAA]] - degree 9, connects to 2 communities
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - degree 3, connects to 1 community
+- [[ChatGPT Wallet]] - degree 8, connects to 4 communities
+- [[Mastercard]] - degree 4, connects to 1 community
+- [[AI Transparency Initiative]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-21  Politique & gouvernance]] - degree 3, connects to 1 community

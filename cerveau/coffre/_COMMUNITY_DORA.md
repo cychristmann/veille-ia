@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cheops Technology]] - code - feuilletons/f-0076.md
+- [[AI Literacy]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Feuilleton: Jensen Huang et Nvidia"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Jensen_Huang_et_Nvidia
+  - community/DORA
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Jensen_Huang_et_Nvidia
+#graphify/concept #graphify/EXTRACTED #community/DORA

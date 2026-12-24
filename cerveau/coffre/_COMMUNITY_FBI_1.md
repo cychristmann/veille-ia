@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # FBI
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI is helping power large-scale cyberattacks. What can be done about them]] - document - dossiers/2026-12-16-3.md
-- [[AI-Powered Tools Fuel Healthcare Cyber Attacks in Connecticut]] - document - dossiers/2026-12-16-3.md
-- [[Artex (IA Tool)]] - concept - dossiers/2026-12-05-2.md
-- [[Artex (outil de piratage)]] - concept - dossiers/2026-12-16-3.md
-- [[CIA]] - concept - dossiers/2026-12-05-2.md
-- [[Cierant Corporation]] - concept - dossiers/2026-12-16-3.md
-- [[Cryptographic Vulnerabilities]] - concept - veilles/veille-ia-us-2026-12-06-t1.md
-- [[Dossier Intensification des cyberattaques assistées par IA]] - document - dossiers/2026-12-05-2.md
-- [[FBI]] - concept - dossiers/2026-12-05-2.md
-- [[Hôpital Brockton]] - concept - dossiers/2026-12-16-3.md
-- [[In AI-powered cyberattacks, it’s all about speed]] - document - dossiers/2026-12-16-3.md
-- [[National Crime Information Center]] - concept - dossiers/2026-12-05-2.md
-- [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - document - veilles/veille-ia-cn-2026-11-26-t6.md
-- [[Veille États-Unis 2026-12-06  Sécurité et cryptographie]] - document - veilles/veille-ia-us-2026-12-06-t1.md
+- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,23 +26,3 @@ members: 14
 TABLE source_file, type FROM #community/FBI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_ARTEX]]
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_何小鹏]]
-- 1 edge to [[_COMMUNITY_Allstate]]
-
-## Top bridge nodes
-- [[FBI]] - degree 13, connects to 7 communities
-- [[Cryptographic Vulnerabilities]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-12-06  Sécurité et cryptographie]] - degree 3, connects to 2 communities
-- [[Dossier Intensification des cyberattaques assistées par IA]] - degree 8, connects to 1 community
-- [[Artex (IA Tool)]] - degree 5, connects to 1 community

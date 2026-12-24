@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t1.md"
 type: "concept"
-community: "AI in Health and Medicine"
+community: "Veille Chine 2026-12-20 : Développements industriels et économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_in_Health_and_Medicine
+  - community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques
 ---
 
 # Arnaques à l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques

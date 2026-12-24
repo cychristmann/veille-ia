@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "concept"
-community: "Bay Security"
+community: "WSJ"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/WSJ
 ---
 
 # User Access Reviews
 
-#graphify/concept #graphify/EXTRACTED #community/Bay_Security
+#graphify/concept #graphify/EXTRACTED #community/WSJ

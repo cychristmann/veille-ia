@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-18 (T1)"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18_T1
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # SID-2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SID AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18_T1
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

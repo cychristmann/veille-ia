@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI-powered Hacking]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
-- [[Rogue AI Agents]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
-- [[Veille États-Unis 2026-12-20  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-20-t2.md
+- [[AWS Outside Guardrails]] - concept - veilles/veille-ia-dev-2026-12-24-t3.md
+- [[Safety Cases]] - concept - veilles/veille-ia-dev-2026-12-24-t3.md
+- [[Veille Outils & code 2026-12-24  Sécurité, Guardrails et Gouvernance]] - document - veilles/veille-ia-dev-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +18,9 @@ members: 3
 TABLE source_file, type FROM #community/Gouvernement_chinois
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Safety Cases]] - degree 2, connects to 1 community

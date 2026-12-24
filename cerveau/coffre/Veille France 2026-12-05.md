@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "document"
-community: "Jensen Huang"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_France_2026-12-05
 ---
 
 # Veille France 2026-12-05
@@ -31,4 +31,4 @@ tags:
 - [[YouTube]] - `references` [EXTRACTED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05

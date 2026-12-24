@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Microduck Obstacle Avoidance"
+community: "Veille Sécurité IA 2026-12-16 : Financement et acquisitions pour la sécurité IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microduck_Obstacle_Avoidance
+  - community/Veille_Sécurité_IA_2026-12-16__Financement_et_acquisitions_pour_la_sécurité_IA
 ---
 
 # Newton
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microduck Obstacle Avoidance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-16__Financement_et_acquisitions_pour_la_sécurité_IA

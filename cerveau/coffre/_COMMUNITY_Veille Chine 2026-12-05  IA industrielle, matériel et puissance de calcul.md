@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Software Analyst Cyber Research (SACR)]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
+- [[AI Bill of Rights]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

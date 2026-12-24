@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t6.md"
 type: "code"
-community: "Intimissimi"
+community: "米哈游"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Intimissimi
+  - community/米哈游
 ---
 
 # CVS Health
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Intimissimi
+#graphify/code #graphify/EXTRACTED #community/米哈游

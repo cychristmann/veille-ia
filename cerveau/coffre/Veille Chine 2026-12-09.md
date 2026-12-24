@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
+community: "Veille France 2026-12-06 : Éducation, emploi et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+  - community/Veille_France_2026-12-06__Éducation_emploi_et_société
 ---
 
 # Veille Chine 2026-12-09
@@ -16,4 +16,4 @@ tags:
 - [[第三届“京沪论坛”]] - `references` [EXTRACTED]
 - [[较真局 AI学习机批改出错算不算产品缺陷？]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06__Éducation_emploi_et_société

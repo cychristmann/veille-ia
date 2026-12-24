@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-02"
+community: "CVE-2026-140097"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-02
+  - community/CVE-2026-140097
 ---
 
 # Project Vellum
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-17  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097

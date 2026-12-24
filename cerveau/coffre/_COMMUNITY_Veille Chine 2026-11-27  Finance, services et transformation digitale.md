@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[AIVA]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
+- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
+- [[Howl.Link]] - document - feuilletons/f-0032.md
+- [[Les Numériques]] - document - feuilletons/f-0030.md
+- [[OX Security]] - document - feuilletons/f-0032.md
+- [[Suisse]] - code - feuilletons/f-0030.md
+- [[The Hacker News]] - document - feuilletons/f-0032.md
+- [[The New Stack]] - document - feuilletons/f-0032.md
+- [[wiz.io]] - document - feuilletons/f-0032.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
-- [[Volcano Engine]] - degree 2, connects to 1 community
+- [[Feuilleton Compromission du Microsoft Agent Framework]] - degree 7, connects to 1 community
+- [[Suisse]] - degree 3, connects to 1 community

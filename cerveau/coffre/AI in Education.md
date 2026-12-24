@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t5.md"
 type: "concept"
-community: "Epic Games"
+community: "Robin Li"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Robin_Li
 ---
 
 # AI in Education
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-04  Société, éducation et talents]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Epic_Games
+#graphify/concept #graphify/EXTRACTED #community/Robin_Li

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[FAA Whistleblower AI Air Traffic Control System Increases Risk]] - document - dossiers/2026-12-19-1.md
+- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
 
 ## Live Query (requires Dataview plugin)
 

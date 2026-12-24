@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # T-Head
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ABB]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
-- [[HiPerGuard 34,5 kV]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[Intelleqt]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
-- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - document - veilles/veille-ia-us-2026-11-24-t4.md
+- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +25,3 @@ members: 4
 TABLE source_file, type FROM #community/T-Head
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Meta]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - degree 2, connects to 1 community

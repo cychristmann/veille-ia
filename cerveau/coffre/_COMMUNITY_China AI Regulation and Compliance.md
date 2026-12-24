@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[China AI Regulation and Compliance]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[AirPlus]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 

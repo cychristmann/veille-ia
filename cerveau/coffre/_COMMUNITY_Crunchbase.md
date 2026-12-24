@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Crunchbase
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Conférence sur l'IA et la parentalité à Lanta]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Journée dédiée à l'intelligence artificielle à Désertines]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
-- [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - document - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[ARC Mesh]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[ArcForge]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

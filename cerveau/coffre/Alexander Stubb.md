@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-16-1.md"
 type: "concept"
-community: "Feuilleton f-0084"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_f-0084
+  - community/Qwen4-35B-A3B
 ---
 
 # Alexander Stubb
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_f-0084
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B

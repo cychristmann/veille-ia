@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Wikimedia Foundation
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[AI algorithm for lung nodule surgery]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
+- [[AutoKernel DeepSeek-V4.1-Flash Inference Solution]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
+- [[Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[GAIR 2026 Conference]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
+- [[Huawei Ascend 950DT]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
+- [[Su Hao]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
+- [[Veille Chine 2026-12-24  Innovations technologiques]] - document - veilles/veille-ia-cn-2026-12-24-t5.md
+- [[刘缘 (Liu Yuan)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
+- [[香港科技大学智能图形实验室 (HKUST Intelligent Graphics Lab)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Robin Li]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
 
 ## Top bridge nodes
-- [[Gemini Decision 2]] - degree 3, connects to 1 community
+- [[GAIR 2026 Conference]] - degree 3, connects to 1 community
+- [[Embodied AI]] - degree 2, connects to 1 community

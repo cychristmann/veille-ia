@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[BADFRIEND (Zero-click exploit)]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Citizen Lab]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Fresno County Sheriff's Office]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Veille États-Unis 2026-12-19  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

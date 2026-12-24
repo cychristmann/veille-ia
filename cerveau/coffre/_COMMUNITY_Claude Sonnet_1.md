@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[ASUS AI POD]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[NVIDIA Vera Rubin NVL72]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[Safari 27.3]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[The BEACON Project]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[Veille Outils & code 2026-12-18 (t7)]] - document - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-16-t4.md"
 type: "document"
-community: "Wikimedia Foundation"
+community: "Veille Chine 2026-12-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wikimedia_Foundation
+  - community/Veille_Chine_2026-12-13
 ---
 
 # Veille Outils & code 2026-12-16 : Évaluations, performances et benchmarks d’agents IA
@@ -15,4 +15,4 @@ tags:
 - [[Groundcover Investigations]] - `references` [EXTRACTED]
 - [[OpenJob]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Wikimedia_Foundation
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-13

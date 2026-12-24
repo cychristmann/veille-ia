@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t5.md"
 type: "concept"
-community: "Sun Junhan"
+community: "battle.training"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sun_Junhan
+  - community/battletraining
 ---
 
 # PRISM Benchmark
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan
+#graphify/concept #graphify/EXTRACTED #community/battletraining

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0097.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Federal_Reserve
 ---
 
 # Gemini Hydrogen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini Helium]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

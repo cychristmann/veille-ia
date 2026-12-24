@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-25 : Autres articles"
+community: "Veille États-Unis 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Autres_articles
+  - community/Veille_États-Unis_2026-12-02
 ---
 
 # Education Week AI Coverage
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02

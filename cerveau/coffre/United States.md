@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-04"
+community: "China"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/China
 ---
 
 # United States
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[China]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/China

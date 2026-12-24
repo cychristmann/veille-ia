@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t4.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "Veille France 2026-12-21 : IA dans la société, la culture et l’éducation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/Veille_France_2026-12-21__IA_dans_la_société_la_culture_et_léducation
 ---
 
 # Marie Demers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21__IA_dans_la_société_la_culture_et_léducation

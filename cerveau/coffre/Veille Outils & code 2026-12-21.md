@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t5.md"
 type: "document"
-community: "US Legislation on AI"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Federal_Reserve
 ---
 
 # Veille Outils & code 2026-12-21
@@ -23,4 +23,4 @@ tags:
 - [[OpenPhysics-Bench]] - `references` [EXTRACTED]
 - [[Ory]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

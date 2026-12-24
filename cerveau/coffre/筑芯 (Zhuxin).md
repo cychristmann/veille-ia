@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t1.md"
 type: "concept"
-community: "DeepMind"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemini
 ---
 
 # 筑芯 (Zhuxin)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Gemini

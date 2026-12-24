@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t1.md"
 type: "document"
-community: "NVIDIA MPS"
+community: "Veille Chine 2026-11-23 : Finance, marchés et investissements IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
 ---
 
 # Veille États-Unis 2026-12-05
@@ -32,4 +32,4 @@ tags:
 - [[UH Mānoa researchers use AI to measure the surface tension of droplets]] - `references` [EXTRACTED]
 - [[Washington State University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA

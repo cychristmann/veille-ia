@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "document"
-community: "Bristol Myers Squibb (BMS)"
+community: "Veille Chine 2026-11-25 : Recherche et Développement en IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bristol_Myers_Squibb_BMS
+  - community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
 ---
 
 # Dossier: Failles de chiffrement révélées par les IA
@@ -14,4 +14,4 @@ tags:
 - [[astuce-aide-informatique.info]] - `cites` [EXTRACTED]
 - [[kingofgeek.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA

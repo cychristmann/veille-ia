@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-12-01 : Marché et performance des actions IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Data Center Financing]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Société Générale]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - document - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
+- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
+- [[Russie]] - concept - dossiers/2026-11-25-1.md
+- [[États-Unis]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - degree 3, connects to 1 community
+- [[États-Unis]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # OpenAI
@@ -19,6 +19,7 @@ tags:
 - [[AI Kill-Switch]] - `references` [EXTRACTED]
 - [[AI Regulation]] - `references` [EXTRACTED]
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
+- [[Agence fédérale de régulation de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Agentic Commerce Protocol]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Amplitude Wave]] - `references` [EXTRACTED]
@@ -70,12 +71,14 @@ tags:
 - [[Donut Speaker]] - `references` [EXTRACTED]
 - [[Dossier  Débat international sur le ralentissement de l’IA]] - `references` [EXTRACTED]
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
+- [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - `references` [EXTRACTED]
 - [[Dossier Déviation des agents IA autonomes]] - `references` [EXTRACTED]
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Dots]] - `references` [EXTRACTED]
 - [[Dynamic Weird Machine Programming]] - `references` [EXTRACTED]
+- [[EIM-1 Model]] - `references` [EXTRACTED]
 - [[EIM1]] - `conceptually_related_to` [EXTRACTED]
 - [[EIM1]] - `references` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
@@ -83,20 +86,18 @@ tags:
 - [[Extended Riemann Hypothesis]] - `conceptually_related_to` [EXTRACTED]
 - [[FTC]] - `references` [EXTRACTED]
 - [[Failles cryptographiques]] - `conceptually_related_to` [EXTRACTED]
-- [[Federal AI Agency]] - `conceptually_related_to` [EXTRACTED]
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 - [[Federal AI Regulatory Agency]] - `references` [EXTRACTED]
 - [[Feuilleton 0099 OpenAI Dots Launch]] - `references` [EXTRACTED]
 - [[Feuilleton  Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse]] - `references` [EXTRACTED]
+- [[Feuilleton  OpenAI reprend l'utilisation d'une IA expérimentale]] - `references` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
-- [[Feuilleton F-0102]] - `references` [EXTRACTED]
 - [[Feuilleton Création de la première filiale OpenAI en Chine]] - `references` [EXTRACTED]
 - [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI BSD Conjecture]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI Skydive sur Windows]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI et Anthropic découvrent des failles cryptographiques critiques]] - `references` [EXTRACTED]
-- [[Feuilleton OpenAI pousse pour la création d'une agence fédérale américaine de régulation de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
 - [[Feuilleton Poursuites judiciaires d'États américains contre les géants de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute après la chute des sociétés liées à l'IA]] - `references` [EXTRACTED]
@@ -163,7 +164,9 @@ tags:
 - [[Shirudo]] - `conceptually_related_to` [EXTRACTED]
 - [[Skala Technologies]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
+- [[Stony Brook University]] - `references` [EXTRACTED]
 - [[Superpower Daily]] - `references` [EXTRACTED]
+- [[The Tiny Corp]] - `references` [EXTRACTED]
 - [[Tribunal fédéral de San Jose]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
@@ -232,6 +235,8 @@ tags:
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-23]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-23  Régulation & gouvernance]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -267,6 +272,8 @@ tags:
 - [[Veille États-Unis 2026-12-21  Incidents d'agents OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22  Régulation et législation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-23  Avancées techniques et outils IA]] - `cites` [EXTRACTED]
+- [[Veille États-Unis 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-24  Régulation et politique]] - `references` [EXTRACTED]
 - [[Web3]] - `conceptually_related_to` [INFERRED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
@@ -274,4 +281,4 @@ tags:
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/ICAID

@@ -32,15 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Meta_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_HM Treasury_1]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_HM Treasury]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes

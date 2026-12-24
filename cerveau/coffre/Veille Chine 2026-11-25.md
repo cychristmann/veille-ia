@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "document"
-community: "SageMaker AI Optimizer"
+community: "Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SageMaker_AI_Optimizer
+  - community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
 ---
 
 # Veille Chine 2026-11-25
 
-#graphify/document #graphify/EXTRACTED #community/SageMaker_AI_Optimizer
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Anthropic
@@ -18,6 +18,7 @@ tags:
 - [[AI Infrastructure]] - `references` [EXTRACTED]
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
 - [[AI Market Volatility]] - `conceptually_related_to` [INFERRED]
+- [[Agence fédérale de régulation de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon]] - `references` [EXTRACTED]
 - [[Anthropic Biology Research]] - `references` [EXTRACTED]
 - [[Anthropic Claude Controversy]] - `references` [EXTRACTED]
@@ -34,6 +35,7 @@ tags:
 - [[Broadcom]] - `references` [EXTRACTED]
 - [[Broadcom]] - `shares_data_with` [EXTRACTED]
 - [[Bun 1.5]] - `references` [EXTRACTED]
+- [[CASRAI]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [INFERRED]
 - [[Claude]] - `references` [EXTRACTED]
@@ -44,6 +46,7 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [INFERRED]
 - [[Claude Conjectures]] - `references` [EXTRACTED]
+- [[Claude Constitution]] - `references` [EXTRACTED]
 - [[Claude Dispatch]] - `references` [EXTRACTED]
 - [[Claude Duet]] - `references` [EXTRACTED]
 - [[Claude Meetings]] - `references` [INFERRED]
@@ -59,12 +62,14 @@ tags:
 - [[Cryptography Security]] - `references` [EXTRACTED]
 - [[Dario Amodei]] - `conceptually_related_to` [EXTRACTED]
 - [[Decart]] - `references` [EXTRACTED]
+- [[DoNotSabotage]] - `references` [EXTRACTED]
 - [[Donald Trump]] - `references` [EXTRACTED]
 - [[Dossier  Débat international sur le ralentissement de l’IA]] - `references` [EXTRACTED]
 - [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - `references` [EXTRACTED]
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
 - [[Dossier Risques d’autonomie et de tricherie chez Anthropic]] - `references` [EXTRACTED]
+- [[Dossier Risques d’autonomie incontrôlée chez Anthropic]] - `references` [EXTRACTED]
 - [[ETH Zurich]] - `conceptually_related_to` [EXTRACTED]
 - [[Enquête de l’UE sur les fuites d’agents IA]] - `references` [EXTRACTED]
 - [[European Union]] - `calls` [EXTRACTED]
@@ -95,6 +100,7 @@ tags:
 - [[Luke Hallard]] - `references` [EXTRACTED]
 - [[METR]] - `conceptually_related_to` [EXTRACTED]
 - [[METR]] - `references` [EXTRACTED]
+- [[METR Report]] - `conceptually_related_to` [EXTRACTED]
 - [[ML-DSA]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
@@ -120,12 +126,14 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[P-256]] - `references` [EXTRACTED]
 - [[Pause opérationnelle (Claude)]] - `references` [EXTRACTED]
+- [[PayPal]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Punctua]] - `references` [EXTRACTED]
 - [[Rattle]] - `references` [EXTRACTED]
 - [[Recursive Self-Improvement (RSI)]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
+- [[SEC]] - `references` [EXTRACTED]
 - [[SEC]] - `references` [EXTRACTED]
 - [[Samsung]] - `conceptually_related_to` [INFERRED]
 - [[Satya Nadella]] - `references` [EXTRACTED]
@@ -212,12 +220,16 @@ tags:
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-23]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-23  Régulation & gouvernance]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-24  Défenses basées sur l’IA]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-24  Injection de prompts et vulnérabilités d’agents IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Déploiements et stratégies d’entreprise]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Régulation, Gouvernance et Éthique]] - `references` [EXTRACTED]
@@ -246,6 +258,7 @@ tags:
 - [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22  Sécurité et garde-fous de l’IA]] - `references` [EXTRACTED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
+- [[Zscaler]] - `references` [EXTRACTED]
 - [[digitaltrends.com]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t2.md"
 type: "document"
-community: "Google"
+community: "Bedrock AgentCore"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google
+  - community/Bedrock_AgentCore
 ---
 
 # Veille Outils & code 2026-12-11 : Agents autonomes et assistants
@@ -14,4 +14,4 @@ tags:
 - [[Amazon IVS]] - `references` [EXTRACTED]
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google
+#graphify/document #graphify/EXTRACTED #community/Bedrock_AgentCore

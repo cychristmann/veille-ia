@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t3.md"
 type: "document"
-community: "US Legislation on AI"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Federal_Reserve
 ---
 
 # Veille États-Unis 2026-12-20 : Investissements et marché
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Muse Glimmer 1.5]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-16-3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-18"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18
+  - community/Federal_Reserve
 ---
 
 # fr.businessam.be
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Risques systémiques de l’IA pour la stabilité financière]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

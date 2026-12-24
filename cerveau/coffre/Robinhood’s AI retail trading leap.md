@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06 : Impact sociétal et emploi"
+community: "Veille Chine 2026-12-23 : Agents et systèmes autonomes"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+  - community/Veille_Chine_2026-12-23__Agents_et_systèmes_autonomes
 ---
 
 # Robinhood’s AI retail trading leap
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-23  Agents et systèmes autonomes]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06__Impact_sociétal_et_emploi
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-23__Agents_et_systèmes_autonomes

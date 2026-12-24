@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  L’IA agentique intensifie les cyber‑attaques massives]] - document - feuilletons/f-0076.md
+- [[Kevin Feige]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t5.md"
 type: "document"
-community: "Claude"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Veille Outils & code 2026-12-18 (t5)
@@ -16,4 +16,4 @@ tags:
 - [[Gemini Live]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

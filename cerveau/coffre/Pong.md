@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "Huawei"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/AI_Agents
 ---
 
 # Pong
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Agents]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

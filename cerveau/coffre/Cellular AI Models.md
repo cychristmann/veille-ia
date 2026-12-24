@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-14 : IA industrielle et infrastructure"
+community: "Claude Sonnet"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-14__IA_industrielle_et_infrastructure
+  - community/Claude_Sonnet
 ---
 
 # Cellular AI Models
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CASRAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-14__IA_industrielle_et_infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Claude_Sonnet

@@ -26,11 +26,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-22  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6]]
+- 1 edge to [[_COMMUNITY_ARTEX_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-22  Applications sectorielles_1]]
 - 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
 
 ## Top bridge nodes
 - [[ANSSI]] - degree 7, connects to 3 communities

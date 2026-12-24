@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Berkeley Researchers]] - concept - dossiers/2026-12-09-1.md
-- [[Cato Networks]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
-- [[Neuralese]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
-- [[Veille France 2026-12-11  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-11-t4.md
+- [[AI in Healthcare]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Impact of AI on Labor Market]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Robert Kiyosaki]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - document - veilles/veille-ia-us-2026-12-06-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Neuralese]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community

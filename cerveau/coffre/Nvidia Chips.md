@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t5.md"
 type: "concept"
-community: "Sam Altman"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/NSA
 ---
 
 # Nvidia Chips
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/NSA

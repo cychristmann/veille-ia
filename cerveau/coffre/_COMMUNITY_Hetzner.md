@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  Microsoft alerte sur risque d'accident IA imminent]] - document - feuilletons/f-0096.md
-- [[Surveillance des risques IA]] - concept - feuilletons/f-0096.md
+- [[Sécurité et risques de l'IA]] - concept - veilles/veille-ia-fr-2026-11-14-t4.md
+- [[Veille France 2026-11-14  Sécurité, risques et fraudes]] - document - veilles/veille-ia-fr-2026-11-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

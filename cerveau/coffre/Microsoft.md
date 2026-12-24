@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-17"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # Microsoft
@@ -86,6 +86,7 @@ tags:
 - [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
@@ -112,4 +113,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Florida Legislature]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korea Financial Supervisory Service (FSS)]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korean Ministry of Education]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - document - veilles/veille-ia-us-2026-11-22-t2.md
+- [[Retail IA Agents]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[Risks of IA Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[SpaceX Satellite IA Project]] - concept - veilles/veille-ia-fr-2026-11-26-t6.md
+- [[Veille France 2026-11-26  Autres articles]] - document - veilles/veille-ia-fr-2026-11-26-t6.md
 
 ## Live Query (requires Dataview plugin)
 

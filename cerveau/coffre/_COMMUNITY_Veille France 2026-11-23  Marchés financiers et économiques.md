@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-11  Éducation et formation à l'IA]] - document - veilles/veille-ia-us-2026-11-11-t5.md
+- [[Veille Sécurité IA 2026-12-24  Attaques IA ciblant des secteurs stratégiques]] - document - veilles/veille-ia-sec-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 

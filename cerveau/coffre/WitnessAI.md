@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-18-t1.md"
 type: "code"
-community: "248 Ventures"
+community: "Ripik.ai"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/248_Ventures
+  - community/Ripikai
 ---
 
 # WitnessAI
 
-#graphify/code #graphify/EXTRACTED #community/248_Ventures
+#graphify/code #graphify/EXTRACTED #community/Ripikai

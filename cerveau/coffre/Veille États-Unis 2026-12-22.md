@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-11 : Marchés et investissements"
+community: "Veille Chine 2026-12-21 : Économie et marché"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-11__Marchés_et_investissements
+  - community/Veille_Chine_2026-12-21__Économie_et_marché
 ---
 
 # Veille États-Unis 2026-12-22
@@ -24,4 +24,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[Third Intelligence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-11__Marchés_et_investissements
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Économie_et_marché

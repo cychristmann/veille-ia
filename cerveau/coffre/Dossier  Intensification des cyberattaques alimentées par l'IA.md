@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "document"
-community: "Veille Outils & code 2026-11-29"
+community: "Veille Sécurité IA 2026-12-23 (T1)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/Veille_Sécurité_IA_2026-12-23_T1
 ---
 
 # Dossier : Intensification des cyberattaques alimentées par l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Office fédéral de la cybersécurité (OFCS)]] - `references` [EXTRACTED]
 - [[RevueTech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-23_T1

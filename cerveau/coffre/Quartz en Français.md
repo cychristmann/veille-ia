@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Veille France 2026-12-12 : Régulation & Politiques"
+community: "Quartz en Français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12__Régulation__Politiques
+  - community/Quartz_en_Français
 ---
 
 # Quartz en Français
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-12__Régulation__Politiques
+#graphify/concept #graphify/EXTRACTED #community/Quartz_en_Français

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-11-t4.md"
 type: "document"
-community: "Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques"
+community: "Traficom (Finland)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
+  - community/Traficom_Finland
 ---
 
 # Veille Sécurité IA 2026-12-11 T4
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Pentera Apps]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
+#graphify/document #graphify/EXTRACTED #community/Traficom_Finland

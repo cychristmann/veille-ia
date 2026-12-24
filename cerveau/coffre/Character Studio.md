@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Federal_Reserve
 ---
 
 # Character Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CRITTERZ]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

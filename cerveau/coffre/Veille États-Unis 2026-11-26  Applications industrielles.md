@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "document"
-community: "Wuhan University of Science and Technology"
+community: "Veille États-Unis 2026-12-05 : Sécurité et menaces liées à l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA

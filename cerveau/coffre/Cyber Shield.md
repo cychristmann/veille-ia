@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Education Week AI Coverage"
+community: "ConnectWise"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Education_Week_AI_Coverage
+  - community/ConnectWise
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/Education_Week_AI_Coverage
+#graphify/concept #graphify/EXTRACTED #community/ConnectWise

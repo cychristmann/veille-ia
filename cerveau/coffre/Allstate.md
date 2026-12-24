@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t4.md"
 type: "concept"
-community: "Allstate"
+community: "Feuilleton : Turbulences financières d'OpenAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allstate
+  - community/Feuilleton__Turbulences_financières_dOpenAI
 ---
 
 # Allstate
@@ -17,4 +17,4 @@ tags:
 - [[The Defiant]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Cyber‑sécurité et attaques IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allstate
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI

@@ -2644,7 +2644,7 @@
    "id": "2026-12-21-1",
    "date": "2026-12-21",
    "echeance": "2026-12-24",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "GitHub",
    "sections": [
     "fr",
@@ -2664,13 +2664,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 14,
+   "resolu_le": "2026-12-24"
   },
   {
    "id": "2026-12-21-2",
    "date": "2026-12-21",
    "echeance": "2026-12-24",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "NVIDIA",
    "sections": [
     "dev"
@@ -2686,13 +2688,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 1,
+   "resolu_le": "2026-12-24"
   },
   {
    "id": "2026-12-21-3",
    "date": "2026-12-21",
    "echeance": "2026-12-24",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Trump",
    "sections": [
     "fr",
@@ -2712,7 +2716,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 9,
+   "resolu_le": "2026-12-24"
   },
   {
    "id": "2026-12-22-1",
@@ -2856,6 +2862,76 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.59,
    "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-24-1",
+   "date": "2026-12-24",
+   "echeance": "2026-12-27",
+   "statut": "en_cours",
+   "entite": "Agents IA",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Agents IA : au plus 8 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "AI Agents : le nombre d'articles aux États‑Unis a récemment explosé avec plusieurs annonces de partenariats IA, mais on anticipe déjà un léger repli après le pic, ce qui rend le pari \"au plus 8\" plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-24-2",
+   "date": "2026-12-24",
+   "echeance": "2026-12-27",
+   "statut": "en_cours",
+   "entite": "GPT",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 5,
+   "horizon": 3,
+   "probabilite": 0.68,
+   "enonce": "GPT : au moins 5 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "GPT : la sortie prévue de la mise à jour du modèle GPT‑5 crée un engouement qui devrait pousser le nombre d'articles au minimum de 5 dans toutes les sections pendant les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.74,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-24-3",
+   "date": "2026-12-24",
+   "echeance": "2026-12-27",
+   "statut": "en_cours",
+   "entite": "Copilot",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 13,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Copilot : au plus 13 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Copilot : les dernières semaines ont vu un pic d'intérêt autour des nouvelles fonctionnalités de Copilot, mais la couverture médiatique devrait se stabiliser, rendant le pari \"au plus 13\" articles en Outils & code raisonnable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
    "methode": "melange"
   }
  ]

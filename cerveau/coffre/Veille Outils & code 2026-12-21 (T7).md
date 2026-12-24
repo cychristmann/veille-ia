@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t7.md"
 type: "document"
-community: "Claude Sonnet"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Sonnet
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # Veille Outils & code 2026-12-21 (T7)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Rattle]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Sonnet
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

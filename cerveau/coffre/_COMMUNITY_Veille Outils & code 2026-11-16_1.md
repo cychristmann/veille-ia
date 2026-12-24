@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
-- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Muyuan]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Veille Chine 2026-12-22]] - document - veilles/veille-ia-cn-2026-12-22-t1.md
+- [[万策企业AI操作系统 (Wance Enterprise AI OS)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
+- [[李开复 (Kai-Fu Lee)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +24,19 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-16
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_Wikimedia Foundation]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-22]] - degree 8, connects to 5 communities
+- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
+- [[China Mobile]] - degree 3, connects to 1 community
+- [[Uber]] - degree 2, connects to 1 community

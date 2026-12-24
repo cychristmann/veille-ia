@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-11-29 : IA industrielle et robotique
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Cyberattaques menées par l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
-- [[Tetris]] - concept - feuilletons/f-0086.md
-- [[Veille France 2026-12-13  Société et culture]] - document - veilles/veille-ia-fr-2026-12-13-t2.md
-- [[Veille France 2026-12-13  Sécurité et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-13-t3.md
+- [[Data Center Financing]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Société Générale]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - document - veilles/veille-ia-us-2026-12-01-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Tetris]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - degree 3, connects to 1 community

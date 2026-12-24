@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t5.md"
 type: "document"
-community: "Hypothèse de Riemann"
+community: "HM Treasury"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/HM_Treasury
 ---
 
 # Veille États-Unis 2026-11-15 : Régulation, sécurité et éthique de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI Foundation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/document #graphify/EXTRACTED #community/HM_Treasury

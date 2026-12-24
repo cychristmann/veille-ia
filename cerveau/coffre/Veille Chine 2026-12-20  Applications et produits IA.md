@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-29"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Veille Chine 2026-12-20 : Applications et produits IA
@@ -17,4 +17,4 @@ tags:
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
 - [[Siri]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

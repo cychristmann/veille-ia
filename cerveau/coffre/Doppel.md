@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t3.md"
 type: "concept"
-community: "Glifa"
+community: "Kairos Materials"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Glifa
+  - community/Kairos_Materials
 ---
 
 # Doppel
 
-#graphify/concept #graphify/EXTRACTED #community/Glifa
+#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials

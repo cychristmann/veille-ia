@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # SAP
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AI-assisted Cybersecurity Threats]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
-- [[Bill Gates]] - concept - dossiers/2026-12-22-3.md
-- [[CGI]] - concept - dossiers/2026-12-10-2.md
-- [[Dossier Cyberattaques massives assistées par IA]] - document - dossiers/2026-12-10-2.md
-- [[Epita]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[France Tourisme Tech]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Institut national pour l’évaluation et la sécurité de l’intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[MI6]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
-- [[Meta AI Data Center (Louisiana)]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Relevé AWS du 3 décembre 2026]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
-- [[US Department of Labor]] - concept - dossiers/2026-12-10-2.md
-- [[US Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
-- [[Veille France 2026-12-06  Sécurité et chiffrement]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
-- [[Veille France 2026-12-10]] - document - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-06-t2.md
-- [[Veille États-Unis 2026-12-10]] - document - veilles/veille-ia-us-2026-12-10-t1.md
-- [[Virage AI]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
+- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
+- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
+- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
+- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,17 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_FBI_1]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Dell]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-10]] - degree 9, connects to 4 communities
-- [[Bill Gates]] - degree 7, connects to 3 communities
-- [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
-- [[Dossier Cyberattaques massives assistées par IA]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
+- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community

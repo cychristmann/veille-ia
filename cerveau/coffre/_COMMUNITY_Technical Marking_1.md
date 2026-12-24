@@ -22,11 +22,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 2 edges to [[_COMMUNITY_AI Act_1]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
 
 ## Top bridge nodes
 - [[Technical Marking]] - degree 6, connects to 4 communities

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Barracuda"
+community: "Archon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Barracuda
+  - community/Archon
 ---
 
 # Archon
 
-#graphify/concept #graphify/EXTRACTED #community/Barracuda
+#graphify/concept #graphify/EXTRACTED #community/Archon

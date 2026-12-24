@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Feuilleton : l'IA agentique accélère les cyberattaques
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[同德 (Palit)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[影驰 (GALAX)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

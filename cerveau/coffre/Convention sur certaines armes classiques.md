@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-1.md"
 type: "concept"
-community: "Intelligence Artificielle"
+community: "Veille États-Unis 2026-12-01 : Marché et performance des actions IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intelligence_Artificielle
+  - community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
 ---
 
 # Convention sur certaines armes classiques
@@ -14,4 +14,4 @@ tags:
 - [[Russie]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intelligence_Artificielle
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA

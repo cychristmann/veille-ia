@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Tencent
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Cyberattaques dopées à l’IA]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA au Stade Brestois]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA autonome et cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA dans les élections espagnoles]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA et travail]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA norvégienne]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[International Energy Agency]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[ShellBench]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Tidal IA ban]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Veille France 2026-11-25]] - document - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
 
 ## Top bridge nodes
-- [[SeedRealtime 1.0]] - degree 4, connects to 1 community
-- [[RISC-V]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-25]] - degree 14, connects to 5 communities

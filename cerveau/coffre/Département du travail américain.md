@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "Veille France 2026-12-12 : Régulation & Politiques"
+community: "Quartz en Français"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12__Régulation__Politiques
+  - community/Quartz_en_Français
 ---
 
 # Département du travail américain
@@ -16,4 +16,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[Stateline]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-12__Régulation__Politiques
+#graphify/code #graphify/EXTRACTED #community/Quartz_en_Français

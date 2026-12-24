@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Outils & code 2026-12-10 (T6)
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Coding Agent Security for AppSec Leaders]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Does AI Coding Make Secrets Sprawl Worse in CICD Pipelines]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Hackers Target AI Coding Tools to Steal Credentials]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Kiji Inspector]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Stolen Claude API keys can turn Claude Code into a remote-controlled implant]] - concept - veilles/veille-ia-dev-2026-11-12-t4.md
-- [[Veille Outils & code 2026-11-12  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-11-12-t4.md
+- [[Franklin Templeton]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[JPMorgan Chase]] - concept - veilles/veille-ia-us-2026-11-24-t3.md
+- [[United Airlines]] - concept - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-13  Applications sectorielles de l’IA]] - document - veilles/veille-ia-us-2026-11-13-t3.md
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - document - veilles/veille-ia-us-2026-11-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,12 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-10_T6
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  Modèles et plateformes IA]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - degree 5, connects to 2 communities
+- [[United Airlines]] - degree 3, connects to 1 community

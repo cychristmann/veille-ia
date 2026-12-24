@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-11-16"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # Veille Chine 2026-11-30 : Applications sectorielles de l'IA
@@ -19,4 +19,4 @@ tags:
 - [[至顶网]] - `cites` [EXTRACTED]
 - [[西藏自治区科学技术厅]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

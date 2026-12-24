@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0038.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-12 T3"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-12_T3
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # AI Photonic Chips
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton 0038]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12_T3
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

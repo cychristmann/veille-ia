@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-12-02"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-02
+  - community/Cursor
 ---
 
 # Veille Outils & code 2026-12-02
@@ -27,4 +27,4 @@ tags:
 - [[MolmoWeb 2]] - `references` [EXTRACTED]
 - [[Varlock]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Cursor

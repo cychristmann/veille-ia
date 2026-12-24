@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t4.md"
 type: "concept"
-community: "Chine"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Chine
+  - community/NVIDIA
 ---
 
 # Bruno Retailleau
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Chine
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

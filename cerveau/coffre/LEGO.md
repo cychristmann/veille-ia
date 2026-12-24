@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "concept"
-community: "AI Agents"
+community: "GPT-6 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/GPT-6_Astra
 ---
 
 # LEGO
@@ -14,4 +14,4 @@ tags:
 - [[Daft Punk]] - `references` [EXTRACTED]
 - [[Ogilvy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agents
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

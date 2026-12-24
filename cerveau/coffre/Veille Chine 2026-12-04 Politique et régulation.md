@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "document"
-community: "People's Bank of China (PBOC)"
+community: "Saviynt"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Peoples_Bank_of_China_PBOC
+  - community/Saviynt
 ---
 
 # Veille Chine 2026-12-04: Politique et régulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[People's Bank of China (PBOC)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Peoples_Bank_of_China_PBOC
+#graphify/document #graphify/EXTRACTED #community/Saviynt

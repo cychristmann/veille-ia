@@ -32,21 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Trump Administration]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 2 edges to [[_COMMUNITY_NSA]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_FBI_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-21_1]]
-- 1 edge to [[_COMMUNITY_NSA]]
 - 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Baidu_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-02  Autres articles]] - degree 6, connects to 5 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "concept"
-community: "Andrej Karpathy"
+community: "This Is Unreal (Spectacle)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/This_Is_Unreal_Spectacle
 ---
 
 # Nikolai Gogol
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dead Souls]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/concept #graphify/EXTRACTED #community/This_Is_Unreal_Spectacle

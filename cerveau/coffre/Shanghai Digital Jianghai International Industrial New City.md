@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-29 : IA dans les secteurs financiers et économiques"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29__IA_dans_les_secteurs_financiers_et_économiques
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # Shanghai Digital Jianghai International Industrial New City
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_dans_les_secteurs_financiers_et_économiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

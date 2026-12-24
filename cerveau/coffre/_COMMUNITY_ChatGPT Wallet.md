@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # ChatGPT Wallet
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Transparency Initiative]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Agent Pay]] - concept - dossiers/2026-11-17-2.md
-- [[Charte municipale sur l'utilisation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[ChatGPT Pro]] - concept - dossiers/2026-11-17-2.md
-- [[ChatGPT Wallet]] - code - feuilletons/f-0019.md
-- [[Dinan (Municipality)]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Mastercard]] - code - feuilletons/f-0019.md
-- [[Veille France 2026-11-21  Politique & gouvernance]] - document - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Verifiable Intent]] - concept - dossiers/2026-11-17-2.md
+- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
+- [[Discovery Loop]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_ARTEX_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
 
 ## Top bridge nodes
-- [[ChatGPT Wallet]] - degree 8, connects to 4 communities
-- [[Mastercard]] - degree 4, connects to 1 community
-- [[AI Transparency Initiative]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-21  Politique & gouvernance]] - degree 3, connects to 1 community
+- [[Discovery Loop]] - degree 7, connects to 3 communities
+- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community

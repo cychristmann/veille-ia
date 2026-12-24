@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t2.md"
 type: "document"
-community: "Applications biomédicales de l'IA"
+community: "Google FTC Settlement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Applications_biomédicales_de_lIA
+  - community/Google_FTC_Settlement
 ---
 
 # Veille États-Unis 2026-12-18 (Éducation)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Springfield AI Moratorium]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Applications_biomédicales_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Google_FTC_Settlement

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t1.md"
 type: "document"
-community: "Sam Altman"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/NSA
 ---
 
 # Veille États-Unis 2026-12-01 : Régulation et politique
@@ -17,4 +17,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/NSA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t3.md"
 type: "concept"
-community: "Dossier : Désactivation à distance des puces IA"
+community: "Veille Outils & code 2026-12-15 T6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Désactivation_à_distance_des_puces_IA
+  - community/Veille_Outils__code_2026-12-15_T6
 ---
 
 # Stability AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Getty Images]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T6

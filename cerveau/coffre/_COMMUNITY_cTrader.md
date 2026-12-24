@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[星之低语]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[米哈游]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

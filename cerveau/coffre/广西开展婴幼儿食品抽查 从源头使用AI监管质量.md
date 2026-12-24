@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-17 : IA dans l’éducation, la recherche et le secteur public"
+community: "Dossier: Escalade des cyber-attaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public
+  - community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
 ---
 
 # 广西开展婴幼儿食品抽查 从源头使用AI监管质量
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA

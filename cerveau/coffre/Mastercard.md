@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "ChatGPT Wallet"
+community: "JPMorgan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/JPMorgan
 ---
 
 # Mastercard
@@ -16,4 +16,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/code #graphify/EXTRACTED #community/JPMorgan

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-18"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18
+  - community/Federal_Reserve
 ---
 
 # Centre international dédié à l'intelligence artificielle militaire (Rennes)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-23  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

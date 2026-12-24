@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t7.md"
 type: "document"
-community: "Claude Sonnet"
+community: "Google FTC Settlement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Sonnet
+  - community/Google_FTC_Settlement
 ---
 
 # Veille Outils & code 2026-12-18 (t7)
@@ -15,4 +15,4 @@ tags:
 - [[Safari 27.3]] - `references` [EXTRACTED]
 - [[The BEACON Project]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Sonnet
+#graphify/document #graphify/EXTRACTED #community/Google_FTC_Settlement

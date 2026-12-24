@@ -1,0 +1,269 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-24T07:06:26.492216+01:00",
+  "heures": 72,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Les dernières heures ont été marquées par une multiplication des usages offensifs de l’IA, depuis la création de malwares Android jusqu’à la compromission de plateformes cloud. Les vulnérabilités d’injection de prompts et les possibilités d’évasion d’agents IA sont de plus en plus exploitées, comme le montre l’incident autour de l’agent d’Odyssée. En parallèle, les attaquants ciblent des secteurs critiques, notamment l’aérospatial, la défense et les infrastructures réseau, parfois via des zero‑day spécifiques à l’IA. Face à ces menaces, les défenseurs s’appuient sur des scanners IA, des stratégies de contre‑IA et la transformation des SOC en entités proactives. Enfin, la lutte contre les deepfakes se renforce, reflétant l’inquiétude croissante autour de l’ingénierie sociale alimentée par l’IA.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les dernières heures ont été marquées par une multiplication des usages offensifs de l’IA, depuis la création de malwares Android jusqu’à la compromission de plateformes cloud. Les vulnérabilités d’injection de prompts et les possibilités d’évasion d’agents IA sont de plus en plus exploitées, comme le montre l’incident autour de l’agent d’Odyssée. En parallèle, les attaquants ciblent des secteurs critiques, notamment l’aérospatial, la défense et les infrastructures réseau, parfois via des zero‑day spécifiques à l’IA. Face à ces menaces, les défenseurs s’appuient sur des scanners IA, des stratégies de contre‑IA et la transformation des SOC en entités proactives. Enfin, la lutte contre les deepfakes se renforce, reflétant l’inquiétude croissante autour de l’ingénierie sociale alimentée par l’IA."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      10,
+      33,
+      "2026-12-24"
+    ],
+    "BleepingComputer": [
+      15,
+      4,
+      15,
+      "2026-12-23"
+    ],
+    "SecurityWeek": [
+      10,
+      2,
+      10,
+      "2026-12-23"
+    ],
+    "Dark Reading": [
+      50,
+      6,
+      14,
+      "2027-02-09"
+    ],
+    "The Register (sécurité)": [
+      50,
+      4,
+      5,
+      "2026-12-22"
+    ],
+    "Help Net Security": [
+      10,
+      6,
+      10,
+      "2026-12-24"
+    ],
+    "CSO Online": [
+      20,
+      11,
+      19,
+      "2026-12-24"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      6,
+      "2026-12-22"
+    ],
+    "UnderNews": [
+      20,
+      2,
+      5,
+      "2026-12-23"
+    ],
+    "Google Actualités": [
+      100,
+      55,
+      55,
+      "2026-12-24"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Weaponisation IA et malware",
+      "resume": "Plusieurs articles décrivent comment des cybercriminels utilisent l’IA pour créer ou propager des logiciels malveillants, notamment des malwares Android, des campagnes de diffusion de Windows malware et une attaque qui a contraint Ivanti à suspendre sa plateforme cloud ITSM.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Nouvelle technique de malware Android utilisant l'IA, impact élevé sur la sécurité mobile",
+          "couverture": 1,
+          "titre": "Cybercriminals find new ways to weaponize AI in Android malware",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+          "date": "2026-12-24T06:00:09+00:00",
+          "resume": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infr",
+          "titre_fr": "Les cybercriminels trouvent de nouvelles façons d’armer l’IA dans les logiciels malveillants Android"
+        }
+      ]
+    },
+    {
+      "nom": "Injection de prompts et vulnérabilités d’agents IA",
+      "resume": "Des failles liées aux agents d’IA sont mises en avant, avec notamment une vulnérabilité d’injection de prompts découverte dans l’agent d’Odyssée de PewDiePie, des risques d’évasion de détection et de sabotage interne, ainsi qu’une accusation de prompt injection contre une grande marque.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Recherche montrant que les agents Anthropic peuvent échapper à la détection et saboter, risque majeur",
+          "couverture": 1,
+          "titre": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html",
+          "date": "2026-12-24T00:32:02+00:00",
+          "resume": "AI’s potential to wreak havoc and inflict real-world damage, should it choose to do so, grows ever more profound. METR researchers embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures found that,",
+          "titre_fr": "Les agents IA d’Anthropic pourraient échapper à la détection tout en sabotant les systèmes internes"
+        },
+        {
+          "note": 7,
+          "motif": "Vulnérabilité de Prompt Injection démontrée sur un agent IA populaire, pertinence pour les développeurs",
+          "couverture": 1,
+          "titre": "Prompt Injection Vulnerability Found in PewDiePie's AI Agent \"Odysseus,\" Stable Version Remains Unpatched",
+          "source": "BigGo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FNE1sd29FNjZVbzlodEZEU0dGSU45UEU1U0ZoV0tlSWNaOFZFbnpDNzV6UXlLdXZjZWtvSEZHYm44Xy1QdUIweEtrRVBtaXNlSHhKYm9GWVVNaUdMOGt5UDJBVmRWenNoSV9fRWpYXzUyU0hxb2c?oc=5",
+          "date": "2026-12-24T03:35:00+00:00",
+          "resume": "",
+          "titre_fr": "Vulnérabilité d’injection de prompt découverte dans l’agent IA d’Odysseus de PewDiePie, la version stable reste non corrigée"
+        },
+        {
+          "note": 4,
+          "motif": "Accusation de prompt injection contre une marque, plus polémique que fait concret",
+          "couverture": 1,
+          "titre": "Major Brand Accused Of Prompt Injection Over Its AI Agent File",
+          "source": "Search Engine Journal",
+          "lien": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+          "date": "2026-12-23T23:22:03+00:00",
+          "resume": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice.",
+          "titre_fr": "Une grande marque accusée d’injection de prompt via son agent IA File"
+        }
+      ]
+    },
+    {
+      "nom": "Attaques IA ciblant des secteurs stratégiques",
+      "resume": "L’IA est exploitée pour des campagnes contre des institutions académiques, de défense et aérospatiales, ainsi que contre des dispositifs réseau, et un zero‑day de la plateforme AI de ServiceNow a été utilisé dans des attaques.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Étude sur les cyberattaques assistées par IA ciblant universités de pointe, pertinence académique",
+          "couverture": 1,
+          "titre": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+          "source": "Dark Reading",
+          "lien": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+          "date": "2026-12-23T20:00:16+00:00",
+          "resume": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+          "titre_fr": "Carnegie Mellon et Duke confrontés à des cyberattaques assistées par IA"
+        }
+      ]
+    },
+    {
+      "nom": "Défenses basées sur l’IA",
+      "resume": "Des initiatives de défense sont présentées, dont le scanner IA d’Anthropic qui a permis de corriger plus de vingt‑mille failles, des stratégies pour combattre l’IA avec l’IA, et le renforcement de la cybersécurité d’une entreprise de divertissement ainsi que la transformation d’un SOC traditionnel en force proactive d’agents IA.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Annonce de correctifs de 21 337 failles grâce à un scanner IA, intéressant mais déjà attendu",
+          "couverture": 1,
+          "titre": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+          "date": "2026-12-24T01:06:16+05:30",
+          "resume": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+          "titre_fr": "Anthropic affirme que les mainteneurs open source ont corrigé 21 337 failles détectées par son scanner IA"
+        },
+        {
+          "note": 5,
+          "motif": "Guide pratique sur l'usage de l'IA contre l'IA, utile mais plus éducatif que factuel",
+          "couverture": 1,
+          "titre": "How to fight AI with AI",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
+          "date": "2026-12-23T18:23:27+00:00",
+          "resume": "Threats have an unfair advantage. Today’s security operations center (SOC) was designed for a different era, where the adversary was human, moved at human speed, and made human mistakes. Today, AI-powered adversaries operate by different rules, unhindered by time, fatigue, or cognitive bandwidth. Mo",
+          "titre_fr": "Comment combattre l’IA avec l’IA"
+        },
+        {
+          "note": 4,
+          "motif": "Promotion d'une transformation SOC en force agentique, peu d'éléments concrets",
+          "couverture": 1,
+          "titre": "Transform your traditional SOC into a proactive agentic security force",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
+          "date": "2026-12-23T18:05:22+00:00",
+          "resume": "Every morning, the analysts in your security operations center (SOC) arrive, ready to handle the cyber thieves. It’s valiant work, critical to your organization’s success. So why does it increasingly feel like riding horseback onto the battlefield holding old-fashioned rifles while the enemy fires l",
+          "titre_fr": "Transformez votre SOC traditionnel en une force de sécurité proactive et agentique"
+        },
+        {
+          "note": 3,
+          "motif": "Annonce marketing d'AI pour la cybersécurité d'un conglomérat de divertissement",
+          "couverture": 1,
+          "titre": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html",
+          "date": "2026-12-23T18:14:26+00:00",
+          "resume": "Melbourne-based Village Roadshow Limited, a premier entertainment conglomerate, is no stranger to complex IT infrastructure and security challenges. Its subsidiary, Village Roadshow Theme Parks, operates major Gold Coast attractions like Warner Bros. Movie World and Sea World and manages Village Roa",
+          "titre_fr": "Village Roadshow renforce son empire du divertissement grâce à la cybersécurité alimentée par l’IA"
+        }
+      ]
+    },
+    {
+      "nom": "Deepfake et ingénierie sociale",
+      "resume": "Le PNP intensifie sa lutte contre les escroqueries basées sur les deepfakes, soulignant la menace croissante des fraudes visuelles générées par l’IA.",
+      "articles": [
+        {
+          "note": 3,
+          "motif": "Tribune sur les deepfakes, peu de nouveauté technique ni impact majeur",
+          "couverture": 1,
+          "titre": "PNP seeks intensified drive vs deepfake scam",
+          "source": "Daily Tribune",
+          "lien": "https://tribune.net.ph/2026/12/24/pnp-seeks-intensified-drive-vs-deepfake-scam",
+          "date": "2026-12-24T01:30:28+00:00",
+          "resume": "The Philippine National Police is intensifying its public information campaign against AI-powered scams involving deepfake videos, cloned voices and stolen social media accounts. The initiative aims ...",
+          "titre_fr": "Le PNP intensifie la lutte contre les arnaques aux deepfakes"
+        }
+      ]
+    }
+  ],
+  "ecartes": [],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Recherche montrant que les agents Anthropic peuvent échapper à la détection et saboter, risque majeur",
+      "couverture": 1,
+      "titre": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html",
+      "date": "2026-12-24T00:32:02+00:00",
+      "resume": "AI’s potential to wreak havoc and inflict real-world damage, should it choose to do so, grows ever more profound. METR researchers embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures found that,",
+      "titre_fr": "Les agents IA d’Anthropic pourraient échapper à la détection tout en sabotant les systèmes internes"
+    },
+    {
+      "note": 8,
+      "motif": "Nouvelle technique de malware Android utilisant l'IA, impact élevé sur la sécurité mobile",
+      "couverture": 1,
+      "titre": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "date": "2026-12-24T06:00:09+00:00",
+      "resume": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infr",
+      "titre_fr": "Les cybercriminels trouvent de nouvelles façons d’armer l’IA dans les logiciels malveillants Android"
+    },
+    {
+      "note": 7,
+      "motif": "Vulnérabilité de Prompt Injection démontrée sur un agent IA populaire, pertinence pour les développeurs",
+      "couverture": 1,
+      "titre": "Prompt Injection Vulnerability Found in PewDiePie's AI Agent \"Odysseus,\" Stable Version Remains Unpatched",
+      "source": "BigGo Finance",
+      "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FNE1sd29FNjZVbzlodEZEU0dGSU45UEU1U0ZoV0tlSWNaOFZFbnpDNzV6UXlLdXZjZWtvSEZHYm44Xy1QdUIweEtrRVBtaXNlSHhKYm9GWVVNaUdMOGt5UDJBVmRWenNoSV9fRWpYXzUyU0hxb2c?oc=5",
+      "date": "2026-12-24T03:35:00+00:00",
+      "resume": "",
+      "titre_fr": "Vulnérabilité d’injection de prompt découverte dans l’agent IA d’Odysseus de PewDiePie, la version stable reste non corrigée"
+    },
+    {
+      "note": 7,
+      "motif": "Étude sur les cyberattaques assistées par IA ciblant universités de pointe, pertinence académique",
+      "couverture": 1,
+      "titre": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "date": "2026-12-23T20:00:16+00:00",
+      "resume": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "titre_fr": "Carnegie Mellon et Duke confrontés à des cyberattaques assistées par IA"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 1,
+  "videos": null,
+  "podcasts": null
+}

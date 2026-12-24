@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t3.md"
 type: "document"
-community: "US Legislation on AI"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Federal_Reserve
 ---
 
 # Veille Outils & code 2026-12-22 (T3)
@@ -19,4 +19,4 @@ tags:
 - [[Nanbeige4.3-3B]] - `references` [EXTRACTED]
 - [[edama-petit-0.1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

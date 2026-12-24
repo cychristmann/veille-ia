@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "concept"
-community: "Veille France 2026-12-06"
+community: "Gemma 4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06
+  - community/Gemma_4
 ---
 
 # Gemma 4
@@ -18,4 +18,4 @@ tags:
 - [[Nimble]] - `shares_data_with` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Gemma_4

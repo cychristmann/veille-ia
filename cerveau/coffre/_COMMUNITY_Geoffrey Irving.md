@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Geoffrey Irving
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Arc]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
-- [[Dia]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
+- [[Geoffrey Irving]] - concept - dossiers/2026-11-29-1.md
 
 ## Live Query (requires Dataview plugin)
 

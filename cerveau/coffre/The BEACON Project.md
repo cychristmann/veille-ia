@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t7.md"
 type: "concept"
-community: "Claude Sonnet"
+community: "Google FTC Settlement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Sonnet
+  - community/Google_FTC_Settlement
 ---
 
 # The BEACON Project
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-18 (t7)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Sonnet
+#graphify/concept #graphify/EXTRACTED #community/Google_FTC_Settlement

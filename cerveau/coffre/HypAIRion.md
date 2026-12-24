@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-3.md"
 type: "concept"
-community: "Ascend"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Ascend
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # HypAIRion
@@ -14,4 +14,4 @@ tags:
 - [[Ministère des Forces armées]] - `references` [INFERRED]
 - [[Mirage 2000D]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Ascend
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

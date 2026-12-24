@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-16"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # ThePaper.cn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

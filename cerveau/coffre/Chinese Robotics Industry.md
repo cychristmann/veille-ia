@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-13-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-02"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-02
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # Chinese Robotics Industry
@@ -14,4 +14,4 @@ tags:
 - [[Barclays Research]] - `cites` [EXTRACTED]
 - [[Morgan Stanley]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

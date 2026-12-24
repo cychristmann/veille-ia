@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-24 : Recherche académique et collaborations"
+community: "Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-24__Recherche_académique_et_collaborations
+  - community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
 ---
 
 # Veille Chine 2026-11-16
@@ -15,4 +15,4 @@ tags:
 - [[AI Market Dynamics]] - `references` [EXTRACTED]
 - [[AI Regulation and Ethics]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Recherche_académique_et_collaborations
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA

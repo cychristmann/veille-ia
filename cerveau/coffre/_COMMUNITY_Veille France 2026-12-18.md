@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[How to Test LLM State Tracking With a StateBench-Style Deployment Log]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille France 2026-12-18]] - document - veilles/veille-ia-fr-2026-12-18-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0069.md"
 type: "document"
-community: "Alpamayo 2 Edge"
+community: "Feuilleton: Cognition valorisée à 78 milliards $"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/Feuilleton_Cognition_valorisée_à_78_milliards_
 ---
 
 # Feuilleton: Cognition valorisée à 78 milliards $
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cognition (Start-up)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Cognition_valorisée_à_78_milliards_

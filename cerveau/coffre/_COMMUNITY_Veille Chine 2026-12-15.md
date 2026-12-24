@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Axa]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
-- [[Denis Villeneuve]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
-- [[Dune 3]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
-- [[Veille États-Unis 2026-12-20]] - document - veilles/veille-ia-us-2026-12-20-t6.md
-- [[World AI Cooperation Organization]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,14 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-15
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-20]] - degree 7, connects to 4 communities
-- [[World AI Cooperation Organization]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Hetzner"
+community: "Nemotron 3.5 Super VL"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hetzner
+  - community/Nemotron_35_Super_VL
 ---
 
 # Hetzner Inference API
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hetzner]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hetzner
+#graphify/concept #graphify/EXTRACTED #community/Nemotron_35_Super_VL

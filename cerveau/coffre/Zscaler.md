@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-09-t3.md"
-type: "concept"
+source_file: "veilles/veille-ia-us-2026-12-24-t6.md"
+type: "code"
 community: "Veille Outils & code 2026-12-04"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Veille_Outils__code_2026-12-04
 ---
@@ -12,9 +12,10 @@ tags:
 
 ## Connections
 - [[AI Guard]] - `references` [EXTRACTED]
+- [[Anthropic]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Shadow AI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Sécurité et menaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

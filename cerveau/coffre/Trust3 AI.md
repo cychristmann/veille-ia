@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "Trust3 AI"
+community: "Verda"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Trust3_AI
+  - community/Verda
 ---
 
 # Trust3 AI
 
-#graphify/code #graphify/EXTRACTED #community/Trust3_AI
+#graphify/code #graphify/EXTRACTED #community/Verda

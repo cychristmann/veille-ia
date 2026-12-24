@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque"
+community: "Code-driven AI illustrations are more useful than images from dedicated image models"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
+  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
 ---
 
 # CSIRT européens
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
+#graphify/concept #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models

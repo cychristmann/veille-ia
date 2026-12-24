@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t3.md"
 type: "document"
-community: "Model Context Protocol"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/SpaceX
 ---
 
 # Veille France 2026-11-20 : Régulation, souveraineté et enjeux géopolitiques
@@ -15,4 +15,4 @@ tags:
 - [[Schneider Electric]] - `references` [EXTRACTED]
 - [[TSMC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/document #graphify/EXTRACTED #community/SpaceX

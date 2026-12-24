@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t1.md"
 type: "concept"
-community: "Veille France 2026-11-10 : Financement, marchés et IPO"
+community: "SCMP Tech"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+  - community/SCMP_Tech
 ---
 
 # Sanxingdui: Future Past
@@ -14,4 +14,4 @@ tags:
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t3.md"
 type: "concept"
-community: "DOJ"
+community: "ChatGPT Wallet"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DOJ
+  - community/ChatGPT_Wallet
 ---
 
 # C3 AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-02  Financement et investissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DOJ
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT_Wallet

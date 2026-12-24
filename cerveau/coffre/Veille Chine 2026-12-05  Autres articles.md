@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t6.md"
 type: "document"
-community: "Robin Li"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Alibaba
 ---
 
 # Veille Chine 2026-12-05 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Mengyuan AI]] - `references` [EXTRACTED]
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Robin_Li
+#graphify/document #graphify/EXTRACTED #community/Alibaba

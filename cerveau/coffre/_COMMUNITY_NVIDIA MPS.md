@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # NVIDIA MPS
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[AI, quantum tech threaten Bitcoin’s cryptographic security]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Artex AI Framework]] - concept - veilles/veille-ia-us-2026-12-05-t1.md
-- [[CIA and FBI Network Breaches]] - concept - veilles/veille-ia-us-2026-12-05-t1.md
-- [[CME Group]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
-- [[Federal Reserve Bank of San Francisco]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
-- [[Google DeepMind paper argues AI safety should focus on system design]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[How to Train AI Models on Google Colab Without Losing Your Progress]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Hyatt]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
-- [[NVIDIA says runtime tuning lifts AI output per GPU by up to 2×]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[OpenAI dot pushes a coding theory record]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Researchers link blacklisted Zhipu’s AI training to a cloud firm reliant on Nvidia chips]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[UH Mānoa researchers use AI to measure the surface tension of droplets]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Veille États-Unis 2026-12-05]] - document - veilles/veille-ia-us-2026-12-05-t1.md
-- [[Washington State University]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Australie]] - code - feuilletons/f-0030.md
+- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
+- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
+- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Reuters]] - document - dossiers/2026-12-15-1.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Dossier L’impact de l’automatisation par l’IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_US Congress]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-22  Applications sectorielles_1]]
+- 1 edge to [[_COMMUNITY_Claude Sonnet]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-05]] - degree 20, connects to 6 communities
-- [[Artex AI Framework]] - degree 3, connects to 1 community
+- [[Reuters]] - degree 7, connects to 4 communities
+- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
+- [[The Korea Herald]] - degree 2, connects to 1 community

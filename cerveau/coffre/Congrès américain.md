@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "concept"
-community: "MoE Lightup"
+community: "Projet de loi KYC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/Projet_de_loi_KYC
 ---
 
 # Congrès américain
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Projet de loi KYC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_KYC

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-18-t1.md"
-type: "code"
-community: "Fable 5.2"
+source_file: "veilles/veille-ia-us-2026-12-04-t2.md"
+type: "concept"
+community: "Veille États-Unis 2026-12-04"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Microsoft 365 Copilot
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

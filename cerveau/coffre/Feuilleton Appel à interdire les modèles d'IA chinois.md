@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0037.md"
 type: "document"
-community: "Qwen"
+community: "Veille Outils & code 2026-12-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_Outils__code_2026-12-20
 ---
 
 # Feuilleton: Appel à interdire les modèles d'IA chinois
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anadolu Ajansı]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20

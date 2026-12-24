@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t4.md"
 type: "concept"
-community: "Chine"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Chine
+  - community/US_Congress
 ---
 
 # USA
@@ -19,4 +19,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[Superpower Daily]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Chine
+#graphify/concept #graphify/INFERRED #community/US_Congress

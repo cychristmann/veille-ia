@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-08"
+community: "Feuilleton : Turbulences financières d'OpenAI"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-12-08
+  - community/Feuilleton__Turbulences_financières_dOpenAI
 ---
 
 # Ubuntu Desktop
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Canonical]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-12-08
+#graphify/concept #graphify/INFERRED #community/Feuilleton__Turbulences_financières_dOpenAI

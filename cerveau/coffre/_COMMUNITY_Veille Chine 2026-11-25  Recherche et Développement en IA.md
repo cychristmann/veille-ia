@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Character.AI Chat Auction Opens Tuesday]] - document - veilles/veille-ia-us-2026-11-30-t4.md
-- [[SpaceX and Anthropic listings flip the US stock supply story]] - document - veilles/veille-ia-us-2026-11-30-t4.md
-- [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - document - veilles/veille-ia-us-2026-11-30-t4.md
+- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
+- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
+- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +18,3 @@ members: 3
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[SpaceX and Anthropic listings flip the US stock supply story]] - degree 2, connects to 1 community

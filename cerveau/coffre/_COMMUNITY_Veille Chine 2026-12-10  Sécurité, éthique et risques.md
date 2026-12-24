@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille Chine 2026-12-10 : Sécurité, éthique et risques
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Governance and Policy]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[AI Infrastructure and Industrial Development]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[AI Market Sustainability and Risks]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[NeurIPS 2026 AI Alignment and Fairness]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[Veille Chine 2026-12-17  Régulation, éthique et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-12-17-t4.md
+- [[Berkeley Researchers]] - concept - dossiers/2026-12-09-1.md
+- [[Cato Networks]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
+- [[Neuralese]] - concept - veilles/veille-ia-fr-2026-12-11-t4.md
+- [[Veille France 2026-12-11  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+
+## Top bridge nodes
+- [[Neuralese]] - degree 3, connects to 1 community

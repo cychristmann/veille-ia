@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0022.md"
 type: "concept"
-community: "Sam Altman"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Arthur Mensch
@@ -15,4 +15,4 @@ tags:
 - [[Appel de Paris]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # CoreWeave
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
@@ -19,8 +19,9 @@ members: 21
 - [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
 - [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
 - [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Micron]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Micron]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
 - [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[QCon AI NY 2026]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
 - [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
 - [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
 - [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
@@ -39,24 +40,24 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Elon Musk]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_SpaceX_1]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Mistral]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Intel_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Coinbase]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
 
 ## Top bridge nodes
 - [[CoreWeave]] - degree 12, connects to 6 communities

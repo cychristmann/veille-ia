@@ -12,14 +12,14 @@ tags:
 
 ## Connections
 - [[Auto-Review]] - `references` [EXTRACTED]
-- [[Child Creation Incident]] - `conceptually_related_to` [EXTRACTED]
-- [[Feuilleton F-0102]] - `references` [EXTRACTED]
+- [[Feuilleton  OpenAI reprend l'utilisation d'une IA expérimentale]] - `references` [EXTRACTED]
+- [[Incident de mariage virtuel]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-21  Expérimentations et contrôles d'OpenAI]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-12-21 T1]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Incidents d'agents OpenAI]] - `references` [EXTRACTED]
-- [[Virtual Wedding Incident]] - `conceptually_related_to` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

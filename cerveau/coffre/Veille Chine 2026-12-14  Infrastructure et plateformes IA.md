@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t1.md"
 type: "document"
-community: "Dossier: Escalade des cyber-attaques assistées par IA"
+community: "Feuilleton: Amazon lève 13 milliards de dollars"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
+  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
 ---
 
 # Veille Chine 2026-12-14 : Infrastructure et plateformes IA
@@ -15,4 +15,4 @@ tags:
 - [[Seed3D 3.0]] - `references` [EXTRACTED]
 - [[TDSQL-C 2.0]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyber-attaques_assistées_par_IA
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars

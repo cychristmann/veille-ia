@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[AI Business Adoption]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Overland AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Positron AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - document - veilles/veille-ia-us-2026-12-08-t5.md
+- [[Applications biomédicales de l'IA]] - concept - feuilletons/f-0095.md
+- [[Feuilleton  Anthropic finance des recherches en biologie moléculaire]] - document - feuilletons/f-0095.md
+- [[Industrie de la bio-fabrication]] - concept - veilles/veille-ia-cn-2026-12-18-t1.md
+- [[Veille Chine 2026-12-18  Modèles fondamentaux et infrastructures]] - document - veilles/veille-ia-cn-2026-12-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

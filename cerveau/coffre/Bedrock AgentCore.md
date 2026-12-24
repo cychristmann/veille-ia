@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Google"
+community: "Bedrock AgentCore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Google
+  - community/Bedrock_AgentCore
 ---
 
 # Bedrock AgentCore
@@ -27,5 +27,6 @@ tags:
 - [[Veille Outils & code 2026-11-18]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Google
+#graphify/code #graphify/EXTRACTED #community/Bedrock_AgentCore

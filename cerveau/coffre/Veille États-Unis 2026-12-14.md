@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "document"
-community: "FBI"
+community: "Veille États-Unis 2026-12-07 : Applications industrielles & sectorielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles
 ---
 
 # Veille États-Unis 2026-12-14
@@ -22,4 +22,4 @@ tags:
 - [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - `cites` [EXTRACTED]
 - [[Victorian election AI audit finds chatbots could influence how people vote]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Applications_industrielles__sectorielles

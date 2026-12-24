@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t3.md"
 type: "document"
-community: "NSA"
+community: "ARTEX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/ARTEX
 ---
 
 # Veille France 2026-12-05 : IA et sécurité / cryptographie
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA et Cybersécurité]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/ARTEX

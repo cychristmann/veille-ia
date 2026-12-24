@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Veille Chine 2026-12-17 : Modèles et plateformes IA
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Gemini Decisions]] - concept - feuilletons/f-0010.md
+- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +28,14 @@ members: 15
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-17__Modèles_et_plateformes_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Snowflake]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T6)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-12]] - degree 14, connects to 4 communities
+- [[Gemini Decisions]] - degree 3, connects to 1 community

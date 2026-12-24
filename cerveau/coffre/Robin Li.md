@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Baidu]] - `references` [EXTRACTED]
 - [[Baidu World 2026]] - `references` [EXTRACTED]
-- [[Embodied AI (具身智能)]] - `references` [EXTRACTED]
+- [[Embodied AI]] - `references` [EXTRACTED]
 - [[Intelligent Organization (智能组织)]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-12  Organisations intelligentes]] - `references` [EXTRACTED]

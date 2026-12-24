@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "concept"
-community: "Intel"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/AI_Act
 ---
 
 # AI Development Lab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[freee]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

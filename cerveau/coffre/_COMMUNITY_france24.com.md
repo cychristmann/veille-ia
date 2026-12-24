@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[france24.com]] - document - dossiers/2026-12-20-1.md
+- [[mashable.com]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

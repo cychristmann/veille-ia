@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t4.md"
 type: "document"
-community: "Crunchbase"
+community: "Finlande"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Crunchbase
+  - community/Finlande
 ---
 
 # Veille France 2026-12-14 : Investissements, marchés et compétitivité
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Crunchbase]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Crunchbase
+#graphify/document #graphify/EXTRACTED #community/Finlande

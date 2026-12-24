@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Amazon Bedrock Trusted Access API]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Attentive Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Snowflake Marketplace]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Strands Decider v2]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Veille Outils & code 2026-11-24 (T3)]] - document - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[ASUS AI POD]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[NVIDIA Vera Rubin NVL72]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[Safari 27.3]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[The BEACON Project]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[Veille Outils & code 2026-12-18 (t7)]] - document - veilles/veille-ia-dev-2026-12-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Google_FTC_Settlement
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
-
-## Top bridge nodes
-- [[Amazon Bedrock Trusted Access API]] - degree 2, connects to 1 community

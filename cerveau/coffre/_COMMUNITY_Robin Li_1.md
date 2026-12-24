@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Robin Li
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Embodied AI (具身智能)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
-- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
+- [[AI Deepfakes]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
+- [[AI in Education]] - concept - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[AI-generated content]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
+- [[Veille Chine 2026-12-04  Société, éducation et talents]] - document - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - document - veilles/veille-ia-us-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Robin Li]] - degree 6, connects to 1 community
+- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "concept"
-community: "Trump Administration"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trump_Administration
+  - community/NSA
 ---
 
 # NIST
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-18  Recherche, applications spécialisées et performances]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trump_Administration
+#graphify/concept #graphify/EXTRACTED #community/NSA

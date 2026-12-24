@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t5.md"
 type: "document"
-community: "Huawei"
+community: "Coinbase"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Coinbase
 ---
 
 # Veille États-Unis 2026-11-14 : Politique, Régulation et Sécurité
@@ -14,4 +14,4 @@ tags:
 - [[Coinbase]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei
+#graphify/document #graphify/EXTRACTED #community/Coinbase

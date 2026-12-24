@@ -1,0 +1,16 @@
+---
+source_file: "veilles/veille-ia-cn-2026-12-24-t4.md"
+type: "concept"
+community: "METR"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/METR
+---
+
+# PoliceAI (UK)
+
+## Connections
+- [[美国警方试用 AI 转录工具]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/METR

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t4.md"
 type: "concept"
-community: "CVE-2026-140097"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Fable_52
 ---
 
 # Palo Alto Networks
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Vero Security]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

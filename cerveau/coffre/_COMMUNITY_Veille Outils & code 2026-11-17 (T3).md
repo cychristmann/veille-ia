@@ -27,9 +27,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ChatGPT Wallet]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Alibaba_2]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities

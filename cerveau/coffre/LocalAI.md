@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Keeper Developer Centre"
+community: "AI Bill of Rights"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keeper_Developer_Centre
+  - community/AI_Bill_of_Rights
 ---
 
 # LocalAI
 
-#graphify/code #graphify/EXTRACTED #community/Keeper_Developer_Centre
+#graphify/code #graphify/EXTRACTED #community/AI_Bill_of_Rights

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Atom Inc.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
+- [[Renesas Electronics Corp.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 

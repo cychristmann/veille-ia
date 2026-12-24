@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-05 : IA dans les médias"
+community: "Quartz en Français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
+  - community/Quartz_en_Français
 ---
 
 # Southern Finance Forum
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-05  IA dans les médias]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias
+#graphify/concept #graphify/EXTRACTED #community/Quartz_en_Français

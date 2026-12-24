@@ -1,17 +1,19 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-04"
+community: "China"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/China
 ---
 
 # China
 
 ## Connections
 - [[AI Overwatch Act]] - `references` [EXTRACTED]
+- [[Export Controls Modernization Act]] - `references` [EXTRACTED]
+- [[Helium Export Ban]] - `references` [EXTRACTED]
 - [[Huawei]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `shares_data_with` [EXTRACTED]
@@ -23,4 +25,4 @@ tags:
 - [[United States]] - `conceptually_related_to` [EXTRACTED]
 - [[World AI Cooperation Organization]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/China

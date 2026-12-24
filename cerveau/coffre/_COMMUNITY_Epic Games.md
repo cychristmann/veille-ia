@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Epic]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Epic Games]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Fortnite]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[GTA 6]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
-- [[Tim Sweeney]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
+- [[IBM Bob]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
+- [[OpenHands]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
+- [[Recursive Self-Improvement]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
+- [[Veille Outils & code 2026-12-22 (T4)]] - document - veilles/veille-ia-dev-2026-12-22-t4.md
+- [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-08-t1.md
+- [[micro1]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,10 @@ members: 6
 TABLE source_file, type FROM #community/Epic_Games
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - degree 3, connects to 2 communities

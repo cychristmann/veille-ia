@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "DORA"
+community: "Meshy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DORA
+  - community/Meshy
 ---
 
 # Cheops Technology
 
-#graphify/code #graphify/EXTRACTED #community/DORA
+#graphify/code #graphify/EXTRACTED #community/Meshy

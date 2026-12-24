@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t5.md"
 type: "concept"
-community: "Neo4j"
+community: "Datasette Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Neo4j
+  - community/Datasette_Agent
 ---
 
 # HoloAgent-1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Neo4j
+#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent

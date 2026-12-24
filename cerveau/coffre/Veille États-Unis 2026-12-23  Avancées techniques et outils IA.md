@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-22"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/ICAID
 ---
 
 # Veille États-Unis 2026-12-23 : Avancées techniques et outils IA
@@ -14,4 +14,4 @@ tags:
 - [[Google LLC]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/document #graphify/EXTRACTED #community/ICAID

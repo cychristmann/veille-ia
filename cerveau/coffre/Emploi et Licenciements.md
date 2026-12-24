@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t3.md"
 type: "concept"
-community: "Jensen Huang"
+community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Jensen_Huang
+  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
 ---
 
 # Emploi et Licenciements
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA

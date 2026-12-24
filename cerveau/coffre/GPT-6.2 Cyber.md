@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t3.md"
 type: "concept"
-community: "Intel"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/AI_Act
 ---
 
 # GPT-6.2 Cyber
@@ -22,4 +22,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-23 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Veille Sécurité IA 2026-12-12 T3
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
-- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
-- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
-- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[ChannelNews]] - document - dossiers/2026-12-20-2.md
+- [[Chiffrement post‑quantique]] - concept - dossiers/2026-12-20-2.md
+- [[Cyber‑attaques]] - concept - dossiers/2026-12-20-2.md
+- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
+- [[Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]] - document - dossiers/2026-12-20-2.md
+- [[IA agentique]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[Rapport IBM & Ponemon 2026]] - document - dossiers/2026-12-20-2.md
+- [[SAS]] - concept - veilles/veille-ia-fr-2026-11-30-t3.md
+- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
+- [[rts.ch]] - document - dossiers/2026-11-28-3.md
+- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_T-Head]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02  Économie, marché et compétitivité IA]]
-- 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
-- 1 edge to [[_COMMUNITY_Intel_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T6]]
+- 1 edge to [[_COMMUNITY_ARTEX_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_FBI_3]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société_2]]
 
 ## Top bridge nodes
-- [[AMD]] - degree 14, connects to 8 communities
-- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities
-- [[Feuilleton 0038]] - degree 3, connects to 1 community
+- [[IA agentique]] - degree 5, connects to 2 communities
+- [[journaldunet.com]] - degree 4, connects to 2 communities
+- [[SAS]] - degree 2, connects to 1 community

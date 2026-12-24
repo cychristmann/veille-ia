@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Veille Sécurité IA 2026-12-20 : Gouvernance
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
+- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[Alpheva AI]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[Extended Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[LLM Training]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
+- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
+- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
+- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - document - veilles/veille-ia-us-2026-12-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 2 edges to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - degree 4, connects to 1 community
+- [[Extended Riemann Hypothesis]] - degree 2, connects to 1 community

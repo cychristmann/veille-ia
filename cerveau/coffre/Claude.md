@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-19-t1.md"
+source_file: "veilles/veille-ia-cn-2026-12-24-t4.md"
 type: "concept"
 community: "Claude"
 tags:
@@ -36,7 +36,6 @@ tags:
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[Fable 5.2]] - `conceptually_related_to` [EXTRACTED]
 - [[Feuilleton  L'IA bouleverse la recherche scientifique et mathématique]] - `references` [EXTRACTED]
-- [[Feuilleton Anthropic confronté à des risques accrus d'autonomie et de tricherie de ses agents IA]] - `references` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini]] - `conceptually_related_to` [EXTRACTED]
@@ -70,6 +69,7 @@ tags:
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-24  Sécurité et menaces]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-09  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - `references` [EXTRACTED]
@@ -92,6 +92,7 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-22]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-23 (T1)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - `references` [EXTRACTED]

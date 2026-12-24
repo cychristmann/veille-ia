@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
-- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
+- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Intimissimi]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Lectra]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Feuilleton  Microsoft alerte sur risque d'accident IA imminent]] - document - feuilletons/f-0096.md
+- [[Surveillance des risques IA]] - concept - feuilletons/f-0096.md
 
 ## Live Query (requires Dataview plugin)
 

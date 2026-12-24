@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+  - community/Ollama
 ---
 
 # Veille Outils & code 2026-12-11 : Nouveaux outils et applications
@@ -14,4 +14,4 @@ tags:
 - [[Claude Duet]] - `references` [EXTRACTED]
 - [[LLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+#graphify/document #graphify/EXTRACTED #community/Ollama

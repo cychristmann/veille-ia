@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-16-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels"
+community: "Apple"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+  - community/Apple
 ---
 
 # macOS
@@ -14,4 +14,4 @@ tags:
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+#graphify/concept #graphify/EXTRACTED #community/Apple

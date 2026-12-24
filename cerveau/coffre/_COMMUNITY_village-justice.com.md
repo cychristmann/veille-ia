@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # village-justice.com
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[BigGo Finance]] - concept - feuilletons/f-0025.md
+- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 

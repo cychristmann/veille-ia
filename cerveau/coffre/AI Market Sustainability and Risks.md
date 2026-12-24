@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-10 : Sécurité, éthique et risques"
+community: "Veille Chine 2026-12-17 : Régulation, éthique et gouvernance de l’IA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
+  - community/Veille_Chine_2026-12-17__Régulation_éthique_et_gouvernance_de_lIA
 ---
 
 # AI Market Sustainability and Risks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-17  Régulation, éthique et gouvernance de l’IA]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-12-17__Régulation_éthique_et_gouvernance_de_lIA

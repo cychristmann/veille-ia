@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
+source_file: "veilles/veille-ia-dev-2026-12-24-t1.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # Claude 3D Builds
 
 ## Connections
 - [[Anthropic]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-24]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Hassan KOHEN]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Legal 500]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Libération]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[TF1 Info]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Veille France 2026-12-04  Recherche, santé et société]] - document - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[ici.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[ina.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[l-express.ca]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
+- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Qwen_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-21]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 3 communities
-- [[Sud Ouest]] - degree 3, connects to 2 communities
+- [[AI Short Dramas]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-20"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-20
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Veille Chine 2026-12-20
@@ -19,4 +19,4 @@ tags:
 - [[Sina News]] - `cites` [EXTRACTED]
 - [[Wang Yi]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-20
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

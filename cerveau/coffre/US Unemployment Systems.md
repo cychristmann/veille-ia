@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t1.md"
 type: "concept"
-community: "SAP"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_France_2026-12-10
 ---
 
 # US Unemployment Systems
@@ -14,4 +14,4 @@ tags:
 - [[AI-assisted Cybersecurity Threats]] - `conceptually_related_to` [EXTRACTED]
 - [[US Department of Labor]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-10

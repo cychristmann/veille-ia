@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t3.md"
 type: "concept"
-community: "Claude Sonnet"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Sonnet
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # rust-blender-mcp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-20 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Sonnet
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

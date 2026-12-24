@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Veille Sécurité IA 2026-12-23 (T1)
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Hulud Worm]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Gemini Titanium]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Kaspersky]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[PyMilvus]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Sella Nevo]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Veille Sécurité IA 2026-12-15  Menaces IA et perspectives 2027]] - document - veilles/veille-ia-sec-2026-12-15-t4.md
-- [[Veille Sécurité IA 2026-12-20  Gouvernance]] - document - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Veille Sécurité IA 2026-12-23 (T1)]] - document - veilles/veille-ia-sec-2026-12-23-t1.md
+- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Threat Intelligence Group]] - concept - dossiers/2026-11-30-1.md
+- [[exploit_agent]] - concept - dossiers/2026-11-30-1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Sonnet]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 3 edges to [[_COMMUNITY_Google_1]]
+- 2 edges to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-23 (T1)]] - degree 5, connects to 2 communities
-- [[Gemini Titanium]] - degree 3, connects to 1 community
+- [[AI Cyberattack]] - degree 7, connects to 5 communities
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 3 communities
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - degree 5, connects to 1 community
+- [[Threat Intelligence Group]] - degree 2, connects to 1 community

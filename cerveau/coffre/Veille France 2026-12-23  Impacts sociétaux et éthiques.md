@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t4.md"
 type: "document"
-community: "Veille France 2026-12-23 : Impacts sociétaux et éthiques"
+community: "Allstate"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-23__Impacts_sociétaux_et_éthiques
+  - community/Allstate
 ---
 
 # Veille France 2026-12-23 : Impacts sociétaux et éthiques
@@ -17,4 +17,4 @@ tags:
 - [[Expérience de mariage entre deux IA d'OpenAI]] - `references` [EXTRACTED]
 - [[Perception publique de l'IA en France]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-23__Impacts_sociétaux_et_éthiques
+#graphify/document #graphify/EXTRACTED #community/Allstate

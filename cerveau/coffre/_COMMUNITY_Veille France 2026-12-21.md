@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Veille France 2026-12-21
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
-- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
-- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
-- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
-- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
-- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Seneca]] - concept - dossiers/2026-12-12-3.md
-- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
-- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
-- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
+- [[AWS Quick and Kiro]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Akamai Inference Distribution]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Azure HorizonDB]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
+- [[Copilot usage metrics API]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[FLUX 3.1 Image]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Google Cloud deferred Gemini tier]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[Google DeepMind AI Safety Paper]] - concept - veilles/veille-ia-dev-2026-12-05-t1.md
+- [[Gradio]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[HaishanDB]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Hugging Face ZeroGPU]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Microsoft Foundry Local]] - concept - veilles/veille-ia-dev-2026-12-06-t3.md
+- [[PostgreSQL]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Veille Outils & code 2026-12-05]] - document - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - document - veilles/veille-ia-dev-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +31,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Qwen_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-13_1]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Dell_2]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
 
 ## Top bridge nodes
-- [[Foro3D]] - degree 4, connects to 2 communities
-- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-05]] - degree 16, connects to 8 communities
+- [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - degree 7, connects to 1 community
+- [[Azure HorizonDB]] - degree 4, connects to 1 community
+- [[Copilot usage metrics API]] - degree 3, connects to 1 community
+- [[HaishanDB]] - degree 2, connects to 1 community

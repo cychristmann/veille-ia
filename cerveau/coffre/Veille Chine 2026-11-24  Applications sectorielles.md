@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t3.md"
 type: "document"
-community: "Robin Li"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Robin_Li
+  - community/Alibaba
 ---
 
 # Veille Chine 2026-11-24 : Applications sectorielles
@@ -17,4 +17,4 @@ tags:
 - [[蚂蚁阿福]] - `references` [EXTRACTED]
 - [[诺华 CEO 瓦斯·纳拉辛汉关于AI与癌症治疗的观点]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Robin_Li
+#graphify/document #graphify/EXTRACTED #community/Alibaba

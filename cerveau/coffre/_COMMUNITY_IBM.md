@@ -27,16 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Sécurité IA 2026-12-23 (T1)]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
 - 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
 - 1 edge to [[_COMMUNITY_ARTEX_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
 - [[IBM]] - degree 9, connects to 5 communities

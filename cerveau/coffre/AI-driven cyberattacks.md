@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t1.md"
 type: "concept"
-community: "Allstate"
+community: "Feuilleton : Turbulences financières d'OpenAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allstate
+  - community/Feuilleton__Turbulences_financières_dOpenAI
 ---
 
 # AI-driven cyberattacks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allstate]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allstate
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI

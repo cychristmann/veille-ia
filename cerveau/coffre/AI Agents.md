@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "Huawei"
+community: "AI Agents"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/AI_Agents
 ---
 
 # AI Agents
@@ -41,4 +41,4 @@ tags:
 - [[Zenity]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Huawei
+#graphify/code #graphify/EXTRACTED #community/AI_Agents

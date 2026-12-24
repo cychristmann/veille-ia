@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Agents IA
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Agents IA]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
-- [[Commonwealth Bank of Australia]] - concept - veilles/veille-ia-fr-2026-11-18-t2.md
-- [[Cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-18-t3.md
-- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - document - veilles/veille-ia-fr-2026-11-18-t2.md
+- [[Datasette Lite]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[InfoHawk]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Martin Casado]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Satya Nadella]] - concept - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille Outils & code 2026-12-21 (T8)]] - document - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - document - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Yubikey-Agent]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société_1]]
 
 ## Top bridge nodes
-- [[Agents IA]] - degree 4, connects to 2 communities
-- [[Veille France 2026-11-18  Régulation, enjeux juridiques et gouvernance]] - degree 3, connects to 2 communities
-- [[Cybersécurité]] - degree 2, connects to 1 community
+- [[Satya Nadella]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-12-21 (T8)]] - degree 4, connects to 1 community

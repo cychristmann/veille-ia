@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t1.md"
 type: "concept"
-community: "Claude Sonnet"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Sonnet
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # AIHubMix
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Claude Sonnet]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Sonnet
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

@@ -4,26 +4,30 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-23 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-24 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
     "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
     "reprise_refusee": "2026-12-18"
+   },
+   "InfoWorld": {
+    "depuis": "2026-12-24",
+    "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits"
    }
   },
   "cn": {
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-23 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-24 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-23 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-24 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -47,11 +51,7 @@
    "Embrace The Red": {
     "depuis": "2026-12-15",
     "motif": "abandonné : aucun article publié depuis le 2026-10-13",
-    "dernier_essai": "2026-12-23 : répond, mais rien publié depuis le 2026-10-13"
-   },
-   "Schneier on Security": {
-    "depuis": "2026-12-17",
-    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+    "dernier_essai": "2026-12-24 : répond, mais rien publié depuis le 2026-10-13"
    }
   }
  },
@@ -865,6 +865,24 @@
    "motif": "score actuel 80.9/100",
    "raison": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-24",
+   "action": "reprendre",
+   "section": "sec",
+   "source": "Schneier on Security",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 5 articles sur l'IA sur 10",
+   "raison": "Le média « Schneier on Security » a repris et fournit 5 articles sur 10, il mérite d'être réintégré dans la veille Sécurité IA.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-24",
+   "action": "pause",
+   "section": "dev",
+   "source": "InfoWorld",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits",
+   "raison": "« InfoWorld » est hors sujet et n'apporte aucun article pertinent depuis 7 nuits ; la pause doit être maintenue.",
+   "resultat": ""
   }
  ],
  "essais": {
@@ -884,10 +902,6 @@
   }
  },
  "lecons": [
-  {
-   "date": "2026-12-04",
-   "texte": "Augmenter rapidement le nombre de nouveaux médias découverts dans une section où les liens directs sont très faibles améliore le taux de références directes dès les premières nuits."
-  },
   {
    "date": "2026-12-08",
    "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
@@ -923,6 +937,10 @@
   {
    "date": "2026-12-22",
    "texte": "Allonger la fenêtre de collecte d'une section peut augmenter le nombre d'articles récupérés et améliorer le score global."
+  },
+  {
+   "date": "2026-12-24",
+   "texte": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes."
   }
  ],
  "derniere_decouverte": "2026-12-18",

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t6.md"
 type: "concept"
-community: "GPT-6 Luna"
+community: "Veille France 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Luna
+  - community/Veille_France_2026-12-24
 ---
 
 # Seoul National University
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LG]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Luna
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-24

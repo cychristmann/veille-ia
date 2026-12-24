@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
-- [[US Legislators]] - concept - feuilletons/f-0064.md
+- [[AI Military Integration]] - concept - feuilletons/f-0078.md
+- [[Mirage 2000]] - concept - feuilletons/f-0078.md
 
 ## Live Query (requires Dataview plugin)
 

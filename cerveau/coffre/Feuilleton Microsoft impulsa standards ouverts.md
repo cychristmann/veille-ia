@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "Veille France 2026-12-21"
+community: "Dossier: Drones IA Seneca AX-1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-21
+  - community/Dossier_Drones_IA_Seneca_AX-1
 ---
 
 # Feuilleton: Microsoft impulsa standards ouverts
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21
+#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t3.md"
 type: "concept"
-community: "London Stock Exchange Group"
+community: "Mira Murati"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/London_Stock_Exchange_Group
+  - community/Mira_Murati
 ---
 
 # Murati
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Thinking Machines]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/London_Stock_Exchange_Group
+#graphify/concept #graphify/EXTRACTED #community/Mira_Murati

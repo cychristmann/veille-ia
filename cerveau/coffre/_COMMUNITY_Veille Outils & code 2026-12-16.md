@@ -1,22 +1,31 @@
 ---
 type: community
-members: 9
+members: 18
 ---
 
 # Veille Outils & code 2026-12-16
 
-**Members:** 9 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Fitch Ratings (惠誉)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[University of British Columbia]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-19-t2.md
+- [[Alexander Belfiore]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
+- [[Bad Times AI]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[CaLLM Edge]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[Chroma]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[Coder Workspaces]] - concept - veilles/veille-ia-dev-2026-12-16-t5.md
+- [[Diffusers.js]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Factory Workstreams]] - concept - veilles/veille-ia-dev-2026-12-16-t5.md
+- [[Galileo]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[Google Flow Music]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
+- [[Joe Belfiore]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
+- [[Kling 4.5]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Lyria 4]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Manhattan]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Mochi 2]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[NVIDIA Kumo-Labs Tabular Model]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[Veille Outils & code 2026-12-15 T5]] - document - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Veille Outils & code 2026-12-16]] - document - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[WeftCut]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +35,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02_1]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Intégrations et SDK]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-14  Grands modèles et multimodalité]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Harbor]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 2 communities
+- [[Veille Outils & code 2026-12-16]] - degree 15, connects to 6 communities
+- [[Lyria 4]] - degree 4, connects to 2 communities
+- [[Google Flow Music]] - degree 3, connects to 1 community
+- [[WeftCut]] - degree 3, connects to 1 community
+- [[Joe Belfiore]] - degree 2, connects to 1 community

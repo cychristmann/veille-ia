@@ -1,17 +1,25 @@
 ---
 type: community
-members: 4
+members: 12
 ---
 
 # Wikimedia Foundation
 
-**Members:** 4 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[JouéClub]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Veille France 2026-12-20]] - document - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Wikimedia Foundation]] - concept - dossiers/2026-11-19-2.md
-- [[Wikipedia]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[AI Agent Retry Backoff Strategy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Agents Liability]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Hacking Tools Tracking]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Toys Safety Concerns]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Anthropic AI Agent Bureaucracy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[GitHub Copilot Cloud Sessions]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Neel Nanda DeepMind Resignation]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[SKKU Next-Generation AI Vision Sensor]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Veille États-Unis 2026-12-21]] - document - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Workplace AI Data Security]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[YouTube AI Shorts Effects]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[iOS 27.3 Siri AI]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,12 +27,3 @@ members: 4
 TABLE source_file, type FROM #community/Wikimedia_Foundation
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Ascend_2]]
-
-## Top bridge nodes
-- [[Wikimedia Foundation]] - degree 3, connects to 2 communities
-- [[Veille France 2026-12-20]] - degree 3, connects to 1 community

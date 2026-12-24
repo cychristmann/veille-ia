@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Ripik.ai
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AI ‘Handoverism’. Who Wants to Hand AI the Keys AI-RTZ 1276]] - concept - veilles/veille-ia-us-2026-11-20-t6.md
-- [[Veille États-Unis 2026-11-20  Autres articles]] - document - veilles/veille-ia-us-2026-11-20-t6.md
+- [[WitnessAI]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

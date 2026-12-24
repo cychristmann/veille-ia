@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "concept"
-community: "YouTube"
+community: "Snowflake"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Snowflake
 ---
 
 # Cortex
@@ -14,4 +14,4 @@ tags:
 - [[Snowflake]] - `calls` [EXTRACTED]
 - [[Veille France 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Snowflake

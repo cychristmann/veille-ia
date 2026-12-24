@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t2.md"
 type: "concept"
-community: "Ascend"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # UVB-76
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-14  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

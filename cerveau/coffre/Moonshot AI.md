@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t8.md"
 type: "concept"
-community: "Moonshot AI"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Moonshot_AI
+  - community/Meta
 ---
 
 # Moonshot AI
@@ -22,4 +22,4 @@ tags:
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Moonshot_AI
+#graphify/concept #graphify/EXTRACTED #community/Meta

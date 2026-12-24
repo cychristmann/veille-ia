@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Kairos Materials
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

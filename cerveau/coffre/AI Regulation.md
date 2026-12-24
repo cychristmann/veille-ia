@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "AI Regulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/AI_Regulation
 ---
 
 # AI Regulation
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-23  Régulation et gouvernance]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/AI_Regulation

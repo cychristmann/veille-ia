@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t3.md"
 type: "concept"
-community: "Macy's"
+community: "UT Health San Antonio"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Macys
+  - community/UT_Health_San_Antonio
 ---
 
 # Alilo Smart AI Bunny
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Macy's]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Macys
+#graphify/concept #graphify/EXTRACTED #community/UT_Health_San_Antonio

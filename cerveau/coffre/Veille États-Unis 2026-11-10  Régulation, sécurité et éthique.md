@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t5.md"
 type: "document"
-community: "AAAI 2027"
+community: "Zendesk"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AAAI_2027
+  - community/Zendesk
 ---
 
 # Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique
 
-#graphify/document #graphify/EXTRACTED #community/AAAI_2027
+#graphify/document #graphify/EXTRACTED #community/Zendesk

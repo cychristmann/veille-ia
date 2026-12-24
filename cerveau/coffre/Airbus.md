@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t3.md"
 type: "concept"
-community: "Veille France 2026-12-04"
+community: "Alliance européenne de l'IA industrielle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Alliance_européenne_de_lIA_industrielle
 ---
 
 # Airbus
@@ -19,4 +19,4 @@ tags:
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[WPP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle

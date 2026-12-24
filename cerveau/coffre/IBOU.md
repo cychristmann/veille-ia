@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Francis Ouellette"
+community: "IBOU"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Francis_Ouellette
+  - community/IBOU
 ---
 
 # IBOU
 
-#graphify/concept #graphify/EXTRACTED #community/Francis_Ouellette
+#graphify/concept #graphify/EXTRACTED #community/IBOU

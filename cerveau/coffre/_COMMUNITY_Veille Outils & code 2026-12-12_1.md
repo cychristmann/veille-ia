@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Veille Outils & code 2026-12-12
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[FreeDroid]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Gemini 4 Argon]] - concept - feuilletons/f-0010.md
-- [[HKUDSGame-Anything]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
-- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Qwen-SVG]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Veille Outils & code 2026-12-12]] - document - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[aiXcoder Open-Sources aiXdecision-4B]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
+- [[AI can help moms. It can’t replace the village]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Asia’s stock markets dive as doubts swirl over AI boom]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Bond investors see junk-grade risk in Anthropic]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Crypto talent will return ‘when AI implodes,’ Arthur Hayes says]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[How Will AI Shake Up Your Growth Strategy]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Is an ‘A.I. Agent’ Coming for Our Sourdough Starter]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Opinion  America Hits the Brakes on AI]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Rural Nebraska’s AI boom comes with side of skepticism]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Students Say They Don’t Use AI in ‘Harmful’ Ways]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[The Morning Risk Report China’s AI Firms Are Hooked on Nvidia Chips]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[The downside of AI for investment analysis]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Veille États-Unis 2026-11-25  Autres articles]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Will We Learn to Trust AI Agents]] - document - veilles/veille-ia-us-2026-11-25-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +28,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-12
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-12]] - degree 7, connects to 2 communities
-- [[Gemini 4 Argon]] - degree 4, connects to 2 communities
-- [[Molmo 3]] - degree 4, connects to 2 communities
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community

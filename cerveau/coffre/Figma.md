@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-09-t1.md"
-type: "code"
-community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
+source_file: "veilles/veille-ia-fr-2026-12-07-t5.md"
+type: "concept"
+community: "Mistral"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+  - community/Mistral
 ---
 
 # Figma
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+#graphify/concept #graphify/EXTRACTED #community/Mistral

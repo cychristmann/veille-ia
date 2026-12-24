@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CVE-2025-3248]] - concept - dossiers/2026-11-21-1.md
-- [[JadePuffer]] - concept - dossiers/2026-11-21-1.md
+- [[MoE Lightup]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[OLMoE-1B-7B-0125]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

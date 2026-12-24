@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique"
+community: "Veille États-Unis 2026-11-20 : Impact sociétal et culturel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+  - community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
 ---
 
 # Veille États-Unis 2026-11-20 : Impact sociétal et culturel
@@ -19,4 +19,4 @@ tags:
 - [[Why I’m Not Losing Sleep Over the AI Apocalypse]] - `references` [EXTRACTED]
 - [[You tell AI everything. But who else is listening]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel

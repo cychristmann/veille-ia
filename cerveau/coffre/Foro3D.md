@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "concept"
-community: "Veille France 2026-12-21"
+community: "Dossier: Drones IA Seneca AX-1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-21
+  - community/Dossier_Drones_IA_Seneca_AX-1
 ---
 
 # Foro3D
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1

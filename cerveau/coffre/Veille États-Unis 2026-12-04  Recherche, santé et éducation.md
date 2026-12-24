@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t4.md"
 type: "document"
-community: "Hypothèse de Riemann"
+community: "HM Treasury"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/HM_Treasury
 ---
 
 # Veille États-Unis 2026-12-04 : Recherche, santé et éducation
@@ -20,4 +20,4 @@ tags:
 - [[Phys.org]] - `references` [EXTRACTED]
 - [[Times Higher Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/document #graphify/EXTRACTED #community/HM_Treasury

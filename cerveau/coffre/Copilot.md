@@ -22,6 +22,7 @@ tags:
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
+- [[GPT-Ada]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini Helium]] - `conceptually_related_to` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t3.md"
 type: "concept"
-community: "Qwen"
+community: "Model Context Protocol"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Model_Context_Protocol
 ---
 
 # Qwen
@@ -34,4 +34,4 @@ tags:
 - [[llm.asm]] - `conceptually_related_to` [EXTRACTED]
 - [[古茗 (Guming)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol

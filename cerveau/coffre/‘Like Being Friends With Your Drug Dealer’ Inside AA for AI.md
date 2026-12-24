@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t3.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
+community: "Veille France 2026-11-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+  - community/Veille_France_2026-11-26__Autres_articles
 ---
 
 # ‘Like Being Friends With Your Drug Dealer’: Inside AA for AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Clark Gable]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-12-t5.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "Aolian (Shanghai) Supply Chain Management"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Aolian_Shanghai_Supply_Chain_Management
 ---
 
 # 快手 Vision 设计 Agent 的多智能体与人机协同实践
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-12]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management

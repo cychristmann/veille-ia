@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t4.md"
 type: "concept"
-community: "Alice Huang"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alice_Huang
+  - community/JPMorgan
 ---
 
 # Qian Xuesen Library
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alice_Huang
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

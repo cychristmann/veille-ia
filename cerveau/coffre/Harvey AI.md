@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t7.md"
 type: "concept"
-community: "FBI"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Harvey AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

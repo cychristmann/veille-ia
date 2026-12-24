@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t2.md"
 type: "document"
-community: "AI Governance"
+community: "Veille Chine 2026-12-10 : Politique & Régulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Veille_Chine_2026-12-10__Politique__Régulation
 ---
 
 # Veille Chine 2026-12-10 : Politique & Régulation
@@ -16,4 +16,4 @@ tags:
 - [[Central Economic Work Conference]] - `references` [EXTRACTED]
 - [[US Legislation on AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Politique__Régulation

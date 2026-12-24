@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Ming-Chi Kuo
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
-- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[Consommation d'eau de l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

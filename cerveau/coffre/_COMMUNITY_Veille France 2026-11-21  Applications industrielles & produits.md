@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Are the recent tech outages connected Ex-NSA hacker points to AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Meta's AI ambitions circle back to advertising]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Need To Improve Your AI Skillset Create An ‘AI Fingerprint.’]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Privacy And Security Considerations When Deploying Agentic AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[UW Nobel laureate apologizes after AI review flags papers]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Veille États-Unis 2026-12-19]] - document - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
+- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
+- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
+- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
+- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
+- [[Skydive]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,14 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-21__Applications_industrielles__produits
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-10  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+
+## Top bridge nodes
+- [[Skydive]] - degree 9, connects to 5 communities
+- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "concept"
-community: "Plaud"
+community: "blockchain.news"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Plaud
+  - community/blockchainnews
 ---
 
 # Plaud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Plaud Intelligence 3.0]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Plaud
+#graphify/concept #graphify/EXTRACTED #community/blockchainnews

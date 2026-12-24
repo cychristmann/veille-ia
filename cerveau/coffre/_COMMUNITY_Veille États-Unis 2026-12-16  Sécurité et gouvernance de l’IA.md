@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI-Driven Hiring Freeze]] - concept - veilles/veille-ia-us-2026-12-16-t5.md
-- [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-12-16-t5.md
+- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

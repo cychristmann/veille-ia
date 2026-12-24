@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Dell
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Copilot Fusion]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 5 communities
+- [[Amazon SageMaker HyperPod]] - degree 4, connects to 1 community
+- [[Emergent]] - degree 2, connects to 1 community

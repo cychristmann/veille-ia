@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t3.md"
 type: "concept"
-community: "Copilot"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_France_2026-12-21
 ---
 
 # AWS Quick and Kiro
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21

@@ -1,22 +1,28 @@
 ---
 type: community
-members: 9
+members: 15
 ---
 
 # Veille États-Unis 2026-12-11 T6
 
-**Members:** 9 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
-- [[Howl.Link]] - document - feuilletons/f-0032.md
-- [[Les Numériques]] - document - feuilletons/f-0030.md
-- [[OX Security]] - document - feuilletons/f-0032.md
-- [[Suisse]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
-- [[The Hacker News]] - document - feuilletons/f-0032.md
-- [[The New Stack]] - document - feuilletons/f-0032.md
-- [[wiz.io]] - document - feuilletons/f-0032.md
+- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
+- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
+- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
+- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
+- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
+- [[DGA]] - concept - dossiers/2026-11-15-3.md
+- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
+- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
+- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Rennes]] - concept - dossiers/2026-11-15-3.md
+- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
+- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +32,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 2 edges to [[_COMMUNITY_US Legislation on AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_ANSSI]]
 
 ## Top bridge nodes
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - degree 7, connects to 1 community
-- [[Suisse]] - degree 3, connects to 1 community
+- [[ICAID]] - degree 13, connects to 3 communities
+- [[OTAN]] - degree 2, connects to 1 community

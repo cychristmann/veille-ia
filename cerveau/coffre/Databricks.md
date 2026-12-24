@@ -11,6 +11,7 @@ tags:
 # Databricks
 
 ## Connections
+- [[QCon AI NY 2026]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - `references` [EXTRACTED]
 

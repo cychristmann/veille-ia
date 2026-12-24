@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t4.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
+community: "Alice Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+  - community/Alice_Huang
 ---
 
 # Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels
@@ -16,4 +16,4 @@ tags:
 - [[Pentagon AI Computing Power Request]] - `references` [EXTRACTED]
 - [[Stanford AI Lab Accountability Proposal]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+#graphify/document #graphify/EXTRACTED #community/Alice_Huang

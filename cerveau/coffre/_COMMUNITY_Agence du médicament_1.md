@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI Chatbot Toys]] - concept - feuilletons/f-0045.md
+- [[Agence du médicament]] - concept - veilles/veille-ia-fr-2026-11-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 

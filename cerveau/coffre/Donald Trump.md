@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
+source_file: "dossiers/2026-12-24-1.md"
 type: "concept"
 community: "US Congress"
 tags:
@@ -18,6 +18,7 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[US Export Restrictions]] - `references` [EXTRACTED]
+- [[US Financial Regulators]] - `references` [EXTRACTED]
 - [[USA]] - `references` [INFERRED]
 - [[Veille France 2026-12-15  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]

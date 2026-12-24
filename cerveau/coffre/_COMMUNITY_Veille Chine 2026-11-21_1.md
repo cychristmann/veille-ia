@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Apple at Work Event]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[三顿半 (Saturnbird Coffee)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[哈啰 (Hello Bike)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[汪氏皮影 (Wang's Shadow Puppetry)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +19,10 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-21
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Apple at Work Event]] - degree 5, connects to 2 communities

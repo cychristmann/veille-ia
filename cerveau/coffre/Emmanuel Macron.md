@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : Outils et plateformes IA"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Emmanuel Macron
@@ -29,4 +29,4 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[École de guerre]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Outils_et_plateformes_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

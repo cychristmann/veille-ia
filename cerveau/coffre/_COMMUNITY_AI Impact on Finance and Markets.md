@@ -1,16 +1,22 @@
 ---
 type: community
-members: 3
+members: 9
 ---
 
 # AI Impact on Finance and Markets
 
-**Members:** 3 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Impact on Finance and Markets]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
-- [[John Langford]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
-- [[Veille Chine 2026-11-14  Finance, investissement et IA]] - document - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[AIVA]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_SeedRealtime 1.0]]
 
 ## Top bridge nodes
-- [[John Langford]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
+- [[Volcano Engine]] - degree 2, connects to 1 community

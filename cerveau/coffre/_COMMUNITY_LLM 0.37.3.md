@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-12-16  Sécurité, risques et cyber‑menaces]] - document - veilles/veille-ia-cn-2026-12-16-t5.md
-- [[日经指数收跌0.83% AI投资警惕情绪引发卖盘]] - concept - veilles/veille-ia-cn-2026-12-16-t5.md
+- [[Feuilleton Discovery Loop lève 1,2 milliard]] - document - feuilletons/f-0072.md
+- [[L'Usine Digitale]] - document - feuilletons/f-0072.md
 
 ## Live Query (requires Dataview plugin)
 

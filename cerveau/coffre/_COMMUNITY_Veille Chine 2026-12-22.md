@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Veille Chine 2026-12-22
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[GAIR 2026 (Ninth Global AI and Robotics Conference)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
-- [[Muyuan]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Veille Chine 2026-12-22]] - document - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[万策企业AI操作系统 (Wance Enterprise AI OS)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
-- [[刘缘 (Liu Yuan)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
-- [[李开复 (Kai-Fu Lee)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
-- [[香港科技大学智能图形实验室 (HKUST Intelligent Graphics Lab)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
+- [[ByteVoice]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Duco]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Puffin]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[StateWeave]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Superpowers]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Swarm Skills]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Tokendoctor]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[VS Code]] - concept - veilles/veille-ia-dev-2026-11-17-t2.md
+- [[Veille Outils & code 2026-11-17]] - document - veilles/veille-ia-dev-2026-11-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +26,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Éducation & Médias]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-21]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Hugging Face]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-22]] - degree 8, connects to 4 communities
-- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
-- [[China Mobile]] - degree 3, connects to 1 community
-- [[Uber]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-17]] - degree 16, connects to 9 communities
+- [[VS Code]] - degree 3, connects to 2 communities
+- [[Duco]] - degree 2, connects to 1 community
+- [[Tokendoctor]] - degree 2, connects to 1 community

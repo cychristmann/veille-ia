@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t3.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "Fable 5.2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Fable_52
 ---
 
 # Veille États-Unis 2026-11-19 : Applications sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[Tempus AI]] - `references` [EXTRACTED]
 - [[Vero Security]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/Fable_52

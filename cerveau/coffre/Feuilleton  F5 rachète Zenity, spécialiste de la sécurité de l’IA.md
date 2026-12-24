@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0074.md"
 type: "document"
-community: "Fable 5.2"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Feuilleton : F5 rachète Zenity, spécialiste de la sécurité de l’IA
@@ -14,4 +14,4 @@ tags:
 - [[F5]] - `references` [EXTRACTED]
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fable_52
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

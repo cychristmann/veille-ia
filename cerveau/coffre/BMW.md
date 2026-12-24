@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
+source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Veille France 2026-12-04"
+community: "Alliance européenne de l'IA industrielle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Alliance_européenne_de_lIA_industrielle
 ---
 
 # BMW
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle

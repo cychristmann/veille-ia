@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t4.md"
 type: "concept"
-community: "Rongshu Investment"
+community: "Informotion"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Rongshu_Investment
+  - community/Informotion
 ---
 
 # ThinkingStreams
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Informotion]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment
+#graphify/concept #graphify/EXTRACTED #community/Informotion

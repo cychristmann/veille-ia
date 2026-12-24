@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Veille Chine 2026-11-17"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # Microsoft Ignite
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-17
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

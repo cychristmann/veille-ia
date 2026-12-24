@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "NSA"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Veille_France_2026-12-11
 ---
 
 # AI Gigafactory Northern
@@ -14,4 +14,4 @@ tags:
 - [[EuroHPC JU]] - `references` [EXTRACTED]
 - [[Qwant]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-2.md"
 type: "concept"
-community: "IA dans la production culturelle"
+community: "Veille Sécurité IA 2026-12-12 T3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_dans_la_production_culturelle
+  - community/Veille_Sécurité_IA_2026-12-12_T3
 ---
 
 # Cyber‑attaques
@@ -14,4 +14,4 @@ tags:
 - [[Chiffrement post‑quantique]] - `references` [EXTRACTED]
 - [[IA agentique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12_T3

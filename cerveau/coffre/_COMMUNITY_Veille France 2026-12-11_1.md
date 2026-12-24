@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Veille France 2026-12-11
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AIR Security]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[Amazon Mobile AI Devices]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[Apple HomeView Software 27.3]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[ChatGPT Health]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[Hangzhou Pipiivo Technology]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[Nscale Anthropic Datacenter Project]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[PettiChat]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
+- [[SAS AI Predictions 2027]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
+- [[Veille France 2026-12-11]] - document - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +24,19 @@ members: 10
 TABLE source_file, type FROM #community/Veille_France_2026-12-11
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 1 edge to [[_COMMUNITY_Gavin Newsom]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-11]] - degree 17, connects to 10 communities
+- [[ChatGPT Health]] - degree 2, connects to 1 community

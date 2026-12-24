@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Alibaba"
+community: "何小鹏"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Alibaba
+  - community/何小鹏
 ---
 
 # Saxo
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MN Holdings]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Alibaba
+#graphify/concept #graphify/INFERRED #community/何小鹏

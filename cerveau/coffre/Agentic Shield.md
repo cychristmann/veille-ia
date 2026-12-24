@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-18-t1.md"
 type: "code"
-community: "Fable 5.2"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Agentic Shield
@@ -15,4 +15,4 @@ tags:
 - [[Ironscales]] - `references` [EXTRACTED]
 - [[Microsoft 365 Copilot]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fable_52
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

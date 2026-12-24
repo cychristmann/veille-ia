@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t1.md"
 type: "document"
-community: "Allstate"
+community: "Feuilleton : Turbulences financières d'OpenAI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Allstate
+  - community/Feuilleton__Turbulences_financières_dOpenAI
 ---
 
 # Veille États-Unis 2026-12-16 : Cyber‑sécurité et attaques IA
@@ -14,4 +14,4 @@ tags:
 - [[Allstate]] - `references` [EXTRACTED]
 - [[Mercor]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Allstate
+#graphify/document #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI

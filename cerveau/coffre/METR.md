@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-16-t6.md"
+source_file: "feuilletons/f-0104.md"
 type: "concept"
 community: "METR"
 tags:
@@ -14,8 +14,10 @@ tags:
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
+- [[Claude Sonnet]] - `references` [EXTRACTED]
 - [[Dossier Risques d’autonomie et de tricherie chez Anthropic]] - `references` [EXTRACTED]
-- [[Feuilleton Anthropic confronté à des risques accrus d'autonomie et de tricherie de ses agents IA]] - `references` [EXTRACTED]
+- [[Dossier Risques d’autonomie incontrôlée chez Anthropic]] - `references` [EXTRACTED]
+- [[METR Report]] - `references` [EXTRACTED]
 - [[Model 4]] - `references` [EXTRACTED]
 - [[Neel Nanda]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]

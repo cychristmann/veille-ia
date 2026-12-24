@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Google"
+community: "Bedrock AgentCore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Google
+  - community/Bedrock_AgentCore
 ---
 
 # SailPoint
@@ -14,4 +14,4 @@ tags:
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Google
+#graphify/code #graphify/EXTRACTED #community/Bedrock_AgentCore

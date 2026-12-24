@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t1.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Autres articles"
+community: "Dossier: Failles de chiffrement révélées par les IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Autres_articles
+  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
 ---
 
 # Air Space Intelligence
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SMART]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA

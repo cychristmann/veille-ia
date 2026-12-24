@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t6.md"
 type: "concept"
-community: "Hugging Face"
+community: "Ollama"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Ollama
 ---
 
 # Ollama
@@ -17,4 +17,4 @@ tags:
 - [[Nimble]] - `shares_data_with` [EXTRACTED]
 - [[Veille Outils & code 2026-12-10 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hugging_Face
+#graphify/concept #graphify/EXTRACTED #community/Ollama

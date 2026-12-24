@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Siemens"
+community: "Alliance européenne de l'IA industrielle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Siemens
+  - community/Alliance_européenne_de_lIA_industrielle
 ---
 
 # Mescada
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Siemens]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Siemens
+#graphify/concept #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle

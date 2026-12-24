@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Apple AI Agent
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
-- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
+- [[Jotunn8]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[La Redoute]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Veille France 2026-12-17]] - document - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Vsora]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
-- [[Legora]] - degree 2, connects to 1 community
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - degree 2, connects to 1 community
+- [[Jotunn8]] - degree 4, connects to 3 communities
+- [[Veille France 2026-12-17]] - degree 5, connects to 2 communities
+- [[GitLab]] - degree 3, connects to 1 community

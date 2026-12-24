@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-16-2.md"
-type: "code"
-community: "Veille États-Unis 2026-12-16 : Adoption et cas d’usage industriels"
+source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
+type: "concept"
+community: "Veille France 2026-11-21 : Applications industrielles & produits"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+  - community/Veille_France_2026-11-21__Applications_industrielles__produits
 ---
 
 # Skydive
@@ -18,6 +18,7 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Adoption_et_cas_dusage_industriels
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits

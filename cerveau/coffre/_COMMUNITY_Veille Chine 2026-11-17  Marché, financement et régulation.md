@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Veille Chine 2026-11-17 : Marché, financement et régulation
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Market Trends]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[Apple HomeView]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
-- [[ChangXin Memory Technologies (长鑫科技)]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[MEOMURU]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
-- [[Suno]] - code - veilles/veille-ia-fr-2026-11-15-t6.md
-- [[Tsinghua University]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of California, Berkeley]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of Hong Kong]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
-- [[University of Science and Technology of China]] - concept - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[Veille Chine 2026-11-15  Autres articles]] - document - veilles/veille-ia-cn-2026-11-15-t7.md
-- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - document - veilles/veille-ia-cn-2026-11-17-t3.md
-- [[Xiaopeng G9]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
+- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Maddyness]] - concept - feuilletons/f-0022.md
+- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,18 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_SpaceX]]
-- 2 edges to [[_COMMUNITY_Baidu]]
-- 2 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Quartz en Français]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_US Congress_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Codex_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-17  Marché, financement et régulation]] - degree 7, connects to 4 communities
-- [[AI Market Trends]] - degree 6, connects to 4 communities
-- [[ATEC2026 (AI and Robotics Real-World Extreme Challenge)]] - degree 6, connects to 2 communities
-- [[Suno]] - degree 5, connects to 1 community
-- [[Veille Chine 2026-11-15  Autres articles]] - degree 4, connects to 1 community
+- [[Veille France 2026-11-27]] - degree 22, connects to 12 communities

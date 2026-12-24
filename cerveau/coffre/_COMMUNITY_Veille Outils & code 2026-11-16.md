@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AWS Quick]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[CentralSquare Technologies]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Claude Meetings]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
-- [[Geni-Code]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[GraphRAG]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Meta Ads]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Nota]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Veille Outils & code 2026-11-16]] - document - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[dspy-wsp]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
-- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Feuilleton Replit acquiert Cline]] - document - feuilletons/f-0094.md
+- [[GPT]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
+- [[HappyWan]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[Perplexity for Engineering]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
+- [[Replit]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
+- [[Veille Chine 2026-12-17]] - document - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[Veille Outils & code 2026-12-18]] - document - veilles/veille-ia-dev-2026-12-18-t1.md
+- [[中科创达 (ThunderSoft)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
+- [[慧为智能 (Huiwei Intelligent)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
+- [[炬芯科技 (Actions Semiconductor)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
+- [[虎鲸文娱]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[鲸锐 AI]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,22 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_2]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Codex]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-16]] - degree 10, connects to 5 communities
-- [[AWS Quick]] - degree 7, connects to 4 communities
-- [[Claude Meetings]] - degree 4, connects to 2 communities
-- [[Amplitude Wave]] - degree 2, connects to 1 community
-- [[dspy-wsp]] - degree 2, connects to 1 community
+- [[Perplexity for Engineering]] - degree 5, connects to 3 communities
+- [[Veille Chine 2026-12-17]] - degree 7, connects to 2 communities
+- [[Replit]] - degree 4, connects to 1 community
+- [[HappyWan]] - degree 3, connects to 1 community

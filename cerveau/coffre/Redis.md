@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Uber Legal Redlining Agent"
+community: "LangGraph"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Uber_Legal_Redlining_Agent
+  - community/LangGraph
 ---
 
 # Redis
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Uber Legal Redlining Agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Uber_Legal_Redlining_Agent
+#graphify/concept #graphify/EXTRACTED #community/LangGraph

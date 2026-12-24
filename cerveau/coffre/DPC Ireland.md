@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-19 : Financement et marché"
+community: "Veille États-Unis 2026-12-09 : Éducation et société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
+  - community/Veille_États-Unis_2026-12-09__Éducation_et_société
 ---
 
 # DPC Ireland
@@ -15,4 +15,4 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[TikTok]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09__Éducation_et_société

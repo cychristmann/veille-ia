@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
 type: "concept"
-community: "Veille France 2026-11-25"
+community: "Anthropic IPO"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Anthropic_IPO
 ---
 
 # Nasdaq
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/concept #graphify/EXTRACTED #community/Anthropic_IPO

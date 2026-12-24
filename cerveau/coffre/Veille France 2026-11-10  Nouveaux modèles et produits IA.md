@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-11-27 : Applications industrielles et technologiques"
+community: "Veille France 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
+  - community/Veille_France_2026-12-09
 ---
 
 # Veille France 2026-11-10 : Nouveaux modèles et produits IA
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Notion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Applications_industrielles_et_technologiques
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09

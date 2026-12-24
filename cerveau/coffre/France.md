@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19"
+community: "Dossier : Vers un cadre mondial de sécurité de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA
 ---
 
 # France
@@ -15,4 +15,4 @@ tags:
 - [[SALA (Systèmes d'armes létales autonomes)]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Vers_un_cadre_mondial_de_sécurité_de_lIA

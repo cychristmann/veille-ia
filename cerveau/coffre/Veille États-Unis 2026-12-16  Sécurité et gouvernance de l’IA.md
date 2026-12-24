@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-16 : Sécurité et gouvernance de l’IA"
+community: "Lumbra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-16__Sécurité_et_gouvernance_de_lIA
+  - community/Lumbra
 ---
 
 # Veille États-Unis 2026-12-16 : Sécurité et gouvernance de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI-Driven Hiring Freeze]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Sécurité_et_gouvernance_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Lumbra

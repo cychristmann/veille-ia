@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "MarkTechPost"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MarkTechPost
+  - community/DeepSeek_V41_Pro
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/MarkTechPost
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek_V41_Pro

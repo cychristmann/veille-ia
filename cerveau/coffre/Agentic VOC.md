@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "Arvica Cloud"
+community: "LeaderboardCoup"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arvica_Cloud
+  - community/LeaderboardCoup
 ---
 
 # Agentic VOC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[I-TRACING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arvica_Cloud
+#graphify/concept #graphify/EXTRACTED #community/LeaderboardCoup

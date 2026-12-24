@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Fable 5.2
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
-- [[Fable 5.2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[LeftToSolve]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[MIT]] - concept - dossiers/2026-12-09-3.md
-- [[Mathlib]] - concept - feuilletons/f-0036.md
-- [[Mayo Clinic]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
-- [[Nolan Koblischke]] - concept - dossiers/2026-12-09-3.md
-- [[OEIS]] - concept - dossiers/2026-12-09-3.md
-- [[Rubin Observatory]] - concept - dossiers/2026-12-09-3.md
-- [[StateBench]] - concept - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[Télescope TESS]] - concept - dossiers/2026-12-09-3.md
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - document - veilles/veille-ia-dev-2026-11-30-t2.md
-- [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - document - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Nanjing University of Information Science and Technology AI College]] - concept - veilles/veille-ia-cn-2026-12-23-t5.md
+- [[Palo Alto Networks]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
+- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Veille Chine 2026-12-23]] - document - veilles/veille-ia-cn-2026-12-23-t3.md
+- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[古茗 (Guming)]] - concept - veilles/veille-ia-cn-2026-12-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,20 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Hypothèse de Riemann_1]]
-- 2 edges to [[_COMMUNITY_GPT-6 Astra]]
-- 2 edges to [[_COMMUNITY_Claude]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-12  Autres articles]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Cisco]]
 
 ## Top bridge nodes
-- [[Fable 5.2]] - degree 12, connects to 6 communities
-- [[Lean 4]] - degree 8, connects to 3 communities
-- [[Veille Outils & code 2026-11-30 (Part 2)]] - degree 4, connects to 2 communities
-- [[LeftToSolve]] - degree 4, connects to 1 community
-- [[Mathlib]] - degree 2, connects to 1 community
+- [[Palo Alto Networks]] - degree 3, connects to 1 community
+- [[古茗 (Guming)]] - degree 2, connects to 1 community
+- [[Zhipu]] - degree 2, connects to 1 community

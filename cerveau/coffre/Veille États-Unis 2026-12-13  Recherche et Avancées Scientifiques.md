@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t5.md"
 type: "document"
-community: "Dossier : Désactivation à distance des puces IA"
+community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Désactivation_à_distance_des_puces_IA
+  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
 ---
 
 # Veille États-Unis 2026-12-13 : Recherche et Avancées Scientifiques
@@ -16,4 +16,4 @@ tags:
 - [[LLM Training]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance

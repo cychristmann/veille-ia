@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
+community: "Software Analyst Cyber Research (SACR)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+  - community/Software_Analyst_Cyber_Research_SACR
 ---
 
 # Software Analyst Cyber Research (SACR)
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
+#graphify/concept #graphify/EXTRACTED #community/Software_Analyst_Cyber_Research_SACR

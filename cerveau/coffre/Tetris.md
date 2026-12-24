@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "Veille Chine 2026-11-29 : IA industrielle et robotique"
+community: "豆包工作 (Doubao Work)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
+  - community/豆包工作_Doubao_Work
 ---
 
 # Tetris
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-13  Société et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
+#graphify/concept #graphify/EXTRACTED #community/豆包工作_Doubao_Work

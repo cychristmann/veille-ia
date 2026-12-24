@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Applications industrielles et commerciales de l'IA"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+  - community/Veille_Chine_2026-12-15
 ---
 
 # Veille Chine 2026-11-14 : IA industrielle et infrastructure
@@ -15,4 +15,4 @@ tags:
 - [[浙江算力规模超198EFLOPS]] - `references` [EXTRACTED]
 - [[百度智能云战略合作]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

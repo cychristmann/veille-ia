@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # CircleCI Smarter Testing
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Bochuan Data]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Veille Chine 2026-11-26  Autres articles]] - document - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Xinghaitu]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[CircleCI Smarter Testing]] - concept - veilles/veille-ia-dev-2026-12-06-t5.md
+- [[Veille Outils & code 2026-12-06  Autres articles]] - document - veilles/veille-ia-dev-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 

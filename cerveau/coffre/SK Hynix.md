@@ -17,5 +17,7 @@ tags:
 - [[SoftBank]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-08  Industrie & Infrastructure]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-24]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Huawei

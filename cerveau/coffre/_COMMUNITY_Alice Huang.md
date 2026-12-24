@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +24,9 @@ members: 9
 TABLE source_file, type FROM #community/Alice_Huang
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community

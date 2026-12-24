@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "EnBW"
+community: "Veille États-Unis 2026-12-16 : Sécurité et gouvernance de l’IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnBW
+  - community/Veille_États-Unis_2026-12-16__Sécurité_et_gouvernance_de_lIA
 ---
 
 # EnBW
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnBW
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-16__Sécurité_et_gouvernance_de_lIA

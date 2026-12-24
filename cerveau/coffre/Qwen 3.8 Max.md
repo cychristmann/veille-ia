@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-3.md"
 type: "concept"
-community: "Amazon"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Qwen 3.8 Max
@@ -14,4 +14,4 @@ tags:
 - [[NetHack]] - `references` [EXTRACTED]
 - [[Tracebit]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

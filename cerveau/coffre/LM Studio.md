@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-23-t6.md"
 type: "concept"
-community: "Risques et dysfonctionnements liés à l'IA"
+community: "Sécurité et risques de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Risques_et_dysfonctionnements_liés_à_lIA
+  - community/Sécurité_et_risques_de_lIA
 ---
 
 # LM Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bionic]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
