@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[Culture Numérique]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
+- [[Tongji University (同济大学)]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
+- [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - document - veilles/veille-ia-cn-2026-11-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

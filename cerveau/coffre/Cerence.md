@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t7.md"
 type: "concept"
-community: "Veille France 2026-12-02"
+community: "Lenovo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Lenovo
 ---
 
 # Cerence
@@ -14,4 +14,4 @@ tags:
 - [[Qualcomm]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Lenovo

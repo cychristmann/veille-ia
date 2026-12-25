@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-16-t3.md"
-type: "concept"
+source_file: "dossiers/2026-12-16-2.md"
+type: "code"
 community: "Veille France 2026-11-21 : Applications industrielles & produits"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Veille_France_2026-11-21__Applications_industrielles__produits
 ---
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits

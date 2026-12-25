@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t2.md"
 type: "document"
-community: "Veille France 2026-12-02"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Lenovo
 ---
 
 # Veille France 2026-12-16
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[The New York Times]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Lenovo

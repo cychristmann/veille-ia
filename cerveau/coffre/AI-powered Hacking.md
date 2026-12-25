@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-20 : Sécurité et risques"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-20__Sécurité_et_risques
+  - community/Intel
 ---
 
 # AI-powered Hacking
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-20  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20__Sécurité_et_risques
+#graphify/concept #graphify/EXTRACTED #community/Intel

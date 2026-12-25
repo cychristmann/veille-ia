@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Astra 6.2"
+community: "Veille France 2026-12-08 : Investissements & Marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Astra_62
+  - community/Veille_France_2026-12-08__Investissements__Marché
 ---
 
 # Astra 6.2
 
-#graphify/concept #graphify/EXTRACTED #community/Astra_62
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché

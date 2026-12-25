@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-22-t2.md"
 type: "document"
-community: "MoE Lightup"
+community: "CyberPlayground"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/CyberPlayground
 ---
 
 # Veille Sécurité IA 2026-12-22 : Détection de vulnérabilités par IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CyberPlayground]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/document #graphify/EXTRACTED #community/CyberPlayground

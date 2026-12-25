@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Apple AI Agent
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
-- [[Jotunn8]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[La Redoute]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[Veille France 2026-12-17]] - document - veilles/veille-ia-fr-2026-12-17-t3.md
-- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
-- [[Vsora]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,16 +26,3 @@ members: 7
 TABLE source_file, type FROM #community/Apple_AI_Agent
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
-
-## Top bridge nodes
-- [[Jotunn8]] - degree 4, connects to 3 communities
-- [[Veille France 2026-12-17]] - degree 5, connects to 2 communities
-- [[GitLab]] - degree 3, connects to 1 community

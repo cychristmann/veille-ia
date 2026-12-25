@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Department of Energy (DOE)"
+community: "CVE-2025-3248"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Department_of_Energy_DOE
+  - community/CVE-2025-3248
 ---
 
 # Context Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Starburst]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Department_of_Energy_DOE
+#graphify/concept #graphify/INFERRED #community/CVE-2025-3248

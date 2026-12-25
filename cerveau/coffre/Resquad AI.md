@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/GPT-63_Astra
 ---
 
 # Resquad AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-20 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

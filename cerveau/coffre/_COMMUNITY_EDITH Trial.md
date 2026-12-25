@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

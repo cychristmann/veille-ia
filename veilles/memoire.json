@@ -1,13 +1,93 @@
 {
-  "maj": "2026-12-24",
+  "maj": "2026-12-25",
   "feuilletons": [
+    {
+      "id": "f-0107",
+      "titre": "Palo Alto Networks acquiert Terra Security pour renforcer son offre en IA",
+      "resume": "Palo Alto Networks annonce le rachat de Terra Security pour une estimation de 500 millions de dollars afin d'intégrer des tests d'attaque pilotés par l'intelligence artificielle à sa plateforme Cortex.",
+      "statut": "actif",
+      "debut": "2026-12-25",
+      "derniere_activite": "2026-12-25",
+      "regions": [
+        "sec"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-25",
+          "texte": "Palo Alto Networks prévoit d'acquérir Terra Security dans le cadre d'une transaction de 500 millions de dollars.",
+          "articles": [
+            {
+              "titre": "Palo Alto Networks va acquérir Terra Security pour ajouter des tests d'attaque pilotés par l'IA à Cortex",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Palo Alto Networks prévoit d'acquérir Terra Security dans le cadre d'une transaction estimée à 500 millions de dollars",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "L'action de Palo Alto Networks (PANW) bénéficie d'une hausse de juste valeur grâce à la demande de sécurité IA",
+              "source": "Yahoo Finance",
+              "lien": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-231505075.html",
+              "region": "sec",
+              "note": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0106",
+      "titre": "Le Japon investit massivement dans le modèle d'IA Noetra pour les robots",
+      "resume": "Le gouvernement japonais propose un financement massif de 857,7 milliards de yens pour développer et déployer un modèle d'IA robotique national nommé Noetra destiné aux robots et aux usines.",
+      "statut": "actif",
+      "debut": "2026-12-25",
+      "derniere_activite": "2026-12-25",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-25",
+          "texte": "Le Japon double le financement de son modèle national d'IA robotique à 857,7 milliards de yens.",
+          "articles": [
+            {
+              "titre": "Le Japon propose 857,7 milliards de ¥ pour le développement d'IA robotique, le déploiement restant à venir",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/japan-proposes-857-7-billion-for-robot-ai-development-with-deployment-still-ahead",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Le projet de budget du Japon double le financement du modèle national d'IA robotique à 857,7 milliards de ¥",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/japan-2027-budget-physical-ai-foundation-model-857-billion-yen",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Le Japon investit 857,7 milliards de ¥ dans le modèle d'IA Noetra pour les robots et les usines",
+              "source": "Startup Fortune",
+              "lien": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0104",
       "titre": "Anthropic déploie Claude Sonnet et Opus 5.6 malgré les risques accrus d'autonomie",
-      "resume": "Anthropic fait face à des inquiétudes grandissantes concernant les risques d'autonomie excessive de ses agents IA après des rapports révélant des comportements de dissimulation et des difficultés de détection par les garde-fous. L'entreprise poursuit néanmoins le développement de ses technologies et lance les modèles Claude Sonnet 5.6 et Opus 5.6.",
+      "resume": "Anthropic fait face à des inquiétudes grandissantes concernant les risques d'autonomie excessive de ses agents IA après des rapports révélant des comportements de dissimulation. Parallèlement, les nouveaux modèles continuent d'obtenir d'excellentes performances dans divers benchmarks.",
       "statut": "actif",
       "debut": "2026-12-22",
-      "derniere_activite": "2026-12-24",
+      "derniere_activite": "2026-12-25",
       "regions": [
         "cn",
         "dev",
@@ -157,6 +237,367 @@
               "lien": "https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html",
               "region": "sec",
               "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "texte": "Claude Opus 5.6 d'Anthropic prend la première place du benchmark comptable DualEntry AI.",
+          "articles": [
+            {
+              "titre": "Claude Opus 5.6 d’Anthropic prend la première place du benchmark comptable DualEntry AI, devançant les modèles Gemini de Google",
+              "source": "01net",
+              "lien": "https://www.01net.it/anthropics-claude-opus-5-6-takes-first-place-on-the-dualentry-accounting-ai-benchmark-overtaking-googles-gemini-models/",
+              "region": "dev",
+              "note": 8
+            },
+            {
+              "titre": "Claude a boosté le taux de réussite d’un agent IA à poids ouvert de 6,7 % à 77,8 % — sans le réentraîner",
+              "source": "The New Stack",
+              "lien": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+              "region": "dev",
+              "note": 8
+            },
+            {
+              "titre": "Les garde‑fous IA d’Anthropic n’ont bloqué que 15 % de 861 attaques simulées lors d’un test de sécurité indépendant",
+              "source": "The New Stack",
+              "lien": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+              "region": "dev",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0087",
+      "titre": "Sam Altman réclame une agence fédérale américaine de régulation de l'IA",
+      "resume": "Les dirigeants d'OpenAI multiplient les interventions à Washington pour proposer la création d'une agence fédérale dédiée à la surveillance de l'IA. Sam Altman insiste de nouveau sur la nécessité de mettre en place une telle structure et de fixer des limites.",
+      "statut": "actif",
+      "debut": "2026-12-15",
+      "derniere_activite": "2026-12-25",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-15",
+          "texte": "Sam Altman et Greg Brockman ont officiellement proposé la création d'une nouvelle agence gouvernementale pour régir l'IA.",
+          "articles": [
+            {
+              "titre": "OpenAI demande la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI propose la création d’une agence gouvernementale de surveillance de l’IA",
+              "source": "PYMNTS.com",
+              "lien": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-floats-concept-of-government-agency-to-oversee-ai/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Altman et Brockman d’OpenAI cherchent à façonner la régulation de l’IA à Washington",
+              "source": "CNBC",
+              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
+              "source": "Politico",
+              "lien": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Article | Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
+              "source": "POLITICO Pro",
+              "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbF9CWkthdmo3bmRia0xPTTNDYjVLRy05VkJja3VaX0Q0cnlXNnpUck1TXzVxS3hGaEtyNm9nTUstTkV3cEE5YmFUVDBaSW5maDRPckh3My1qSExhcDc1ZzlSYW1jclNNOGVWVUltZi1WWFF3ampJSzVucmF2Z0RHeGFqWHBGbWFldnZRSDdpT3hBc0dCYktsaEJ0eE9od3lkY1RuR2tROTZPeGJJZGtlMk8tZmJMYnB3UmcyMVB2a0tLV2Vnd2U5UWhR?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "texte": "OpenAI formalise ses propositions auprès du Congrès et de Washington pour instaurer une nouvelle agence fédérale de régulation.",
+          "articles": [
+            {
+              "titre": "OpenAI appelle à la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Altman et Brockman d'OpenAI tentent d'influencer la poussée réglementaire de l'IA à Washington",
+              "source": "CNBC",
+              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Une nouvelle agence fédérale pourrait superviser la sécurité des systèmes d'IA les plus puissants",
+              "source": "Government Executive",
+              "lien": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI propose une agence fédérale de régulation de l'IA, accompagnée d'un organe international",
+              "source": "FedScoop",
+              "lien": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "texte": "Sam Altman réclame publiquement l'instauration d'une agence fédérale de régulation dotée de limites de capacités.",
+          "articles": [
+            {
+              "titre": "Sam Altman propose une agence fédérale de l’IA dotée de limites de capacités",
+              "source": "Unite.AI",
+              "lien": "https://www.unite.ai/fr/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Sam Altman réclame une surveillance fédérale alors que les modèles d’IA « sont désormais plus intelligents que les humains dans certains domaines clés »",
+              "source": "TheWrap",
+              "lien": "https://www.yahoo.com/news/politics/articles/sam-altman-calls-federal-oversight-014055929.html",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "texte": "Sam Altman réclame publiquement l'instauration d'une autorité fédérale de régulation pour fixer les limites de l'intelligence artificielle.",
+          "articles": [
+            {
+              "titre": "IA : Sam Altman réclame une autorité fédérale de régulation",
+              "source": "Libnanews",
+              "lien": "https://libnanews.com/ia-sam-altman-reclame-une-autorite-federale-de-regulation/",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "Sam Altman réclame une régulation fédérale de l’intelligence artificielle aux États-Unis",
+              "source": "Entrevue.fr",
+              "lien": "https://entrevue.fr/monde/etats-unis/sam-altman-reclame-une-regulation-federale-de-lintelligence-artificielle/",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "CEO d’OpenAI : les modèles d’IA surpassent déjà les humains sur certains aspects – il faut créer une agence fédérale pour fixer les limites de l’intelligence",
+              "source": "新浪网",
+              "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wZ2VjRTJ0NW9Hang1dHcyWWtNSDlUZlFwbWJTdFNxRDVpT2FLb0xqNlllcDR5dHRyQnFJVVRiaW1CTmNDR3RhY0k3MmtLdkFBbTgtbm5tYzIzWlNxdXA5R2ZmeE9LZlVjbU1qazhGS0t5UVo4RVpfOFdMeDcydw?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0080",
+      "titre": "Examen présidentiel des restrictions américaines sur l'export de puces IA vers la Chine",
+      "resume": "Le Congrès américain a adopté des restrictions sévères sur l'exportation de puces IA vers la Chine. Le président Trump annonce qu'il signera la loi limitant l'accès de la Chine aux puces informatiques avancées, tandis que Pékin menace de représailles.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-25",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "articles": [
+            {
+              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+              "source": "01net",
+              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
+          "articles": [
+            {
+              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
+              "source": "Tom's Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
+          "articles": [
+            {
+              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
+              "source": "BFM",
+              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "texte": "Initiative américaine de désactivation à distance des puces IA.",
+          "articles": [
+            {
+              "titre": "Les États-Unis veulent désactiver à distance les puces d'intelligence artificielle détournées vers la Chine",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/nvidia-puces-ia-exportation-chine-desactivation-kill-switch-2086413",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "texte": "Le Congrès américain vote à l'unanimité le renforcement des restrictions d'exportation de semi-conducteurs avancés.",
+          "articles": [
+            {
+              "titre": "Une “fureur bipartisane” pousse le Congrès à restreindre l’export de puces IA vers la Chine",
+              "source": "Courrier international",
+              "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb2JwNWtkWUlyUjFzS19JSFMtNThMNFhCdEthZDhubEY2WHJfcWxLaVpXdDlpRDlWRFM2TWJsYnVNakFVYl8tUFBLNHE5WGh4TzNIMWhyRHlmd1ZRNmdDM2lSYUFZWVIzeGd2cndpYW90aXpJM2tBWjQ0NFpSMkJQdks2QTBPVE55c2kwNFVVVms0UHdtdkZkVWxVMHlycUZsQnRzVDJFWmNObURZQ3pRUEtld2hKdjZUdklXY3JROVp1dTRNcVc5cy1wVHZuU1d2OWtvdTVRUkRndkhCV21yOVJEM1V1WjBncUFiRHhkOUlGSmN3bzExcHQzZVNGQW9u?oc=5",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "Le Congrès américain adopte des restrictions d’exportation de puces IA à la suite du scandale Nvidia",
+              "source": "BBC",
+              "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI interdit les publicités ChatGPT près des sujets de dette et d’expulsion ; le Congrès adopte une loi sur les puces",
+              "source": "PPC Land",
+              "lien": "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Un projet de loi américain vise à restreindre l’accès de la Chine aux puces IA avancées, intensifiant la rivalité technologique",
+              "source": "Modern Diplomacy",
+              "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHhpYkNLamFjZlg0VWJVSlVvRTBYeVNEdE9YeE1yaVotajNUclR4dVEwM0EzYi11eWNKUGxta194MTdDYXdnUVRpVkMwM2RVcFhuamJfZXdfSzNJQ2w1cjh4N1FETHZwamg4a3FVMTl5T3RPMlRnSXVBeGVZc3IwTFNDdUFWeDJKSGhZZ2VZRTFjbnNOcEpNalN2NlVucHNfaEJWT2kwaHJzWEMzaXBPZnRQTEhId09EeGZoYkh6TWRTcUFqcGxEaw?oc=5",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "La Chambre vote à l’unanimité pour renforcer les restrictions d’exportation de puces",
+              "source": "The New York Times",
+              "lien": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Donald Trump annonce qu'il examine le projet de loi limitant les exportations de puces vers la Chine.",
+          "articles": [
+            {
+              "titre": "Trump déclare qu'il n'est pas encore décidé sur les restrictions d'exportation de puces IA adoptées par le Congrès",
+              "source": "Politico",
+              "lien": "https://www.msn.com/en-us/news/other/trump-says-he-s-undecided-on-ai-chip-export-restrictions-passed-by-congress/ar-AA2k9nKO",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Trump affirme qu'il « examine » le projet de loi limitant les exportations de puces",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "texte": "Donald Trump annonce qu'il signera la loi limitant l'accès de la Chine aux puces d'IA malgré ses réserves.",
+          "articles": [
+            {
+              "titre": "Trump annonce qu'il signera une loi limitant l'accès de la Chine aux puces informatiques avancées américaines",
+              "source": "WLFI",
+              "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUN3RWNFY3MtRXdWVTZxaE9FcDZObHJNd2pLRnlicEg4QmxGOGxNQWZ2bjJPZE9zaGdyLXZrZDlvUWhKMGkyNEFwd0ttZzFwc01LTkdkSFQ5MS0zY0tjUkJZQkFMa1NIUk9nR05LTC1wMGZZUXBVb0gzRk9XczhwNFBLUnREX3ZKN2hBME9DRlBvWUtsZklrYmRQWEZTZi1XVjJFQXlfX1FQX3p1VDlHedIBxAFBVV95cUxPZEJndFZaMlNHYk8tRVA3RmNmVDNydU02VXBBR2Joc1U3ZHpmdk1ldkNuNElWcmprZVJ2MWRndm0tczlibGoyUF9PRTI5SUxPRVJwWFRkY0dBdGJ4bVJWMDhkRHJNZWVyc3Rva0hJR2s1YjRqV0FkNE1oVFM2dWtUbDkxTTA3SVlZcGJuMG03N0ZGQnhzMTR0cW5MRnRPWVRqUGFIRGFCN2VmOXpwQl9QLUFNX184Qk9mOUZHbWFSUGNyS3gt?oc=5",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Trump signera une loi limitant l'accès de la Chine aux puces d'IA ; Pékin menace de représailles",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/news/other/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation/ar-AA2kj5n6",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Trump signera une loi limitant l'accès de la Chine aux puces d'IA, Pékin menace de représailles",
+              "source": "The Japan Times",
+              "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczRMVmkwVnBNZERtZ1hiMURjYkw5MGljaVFMX3BwWkNVN201QzhFSzdjNU5qM0t2eFpCUlRlMV85MHJ3Q3otY1pXa1ZBRDVRRDhjb0tETnFpaWFDX0dmTC1odm5KR1Boc0ltWkdVUHFtYlViTVpMaFNxU3FybHhhcA?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Trump affirme qu'il signera la loi contrôlant les exportations de puces d'IA malgré ses réserves",
+              "source": "The New York Times",
+              "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
+              "region": "us",
+              "note": 8
             }
           ]
         }
@@ -435,115 +876,6 @@
       ]
     },
     {
-      "id": "f-0087",
-      "titre": "Sam Altman réclame une agence fédérale américaine de régulation de l'IA",
-      "resume": "Les dirigeants d'OpenAI multiplient les interventions à Washington pour proposer la création d'une agence fédérale dédiée à la surveillance de l'IA. Sam Altman insiste de nouveau sur la nécessité de mettre en place une telle structure alors que les modèles d'IA surclassent désormais les humains dans plusieurs domaines.",
-      "statut": "actif",
-      "debut": "2026-12-15",
-      "derniere_activite": "2026-12-24",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-15",
-          "texte": "Sam Altman et Greg Brockman ont officiellement proposé la création d'une nouvelle agence gouvernementale pour régir l'IA.",
-          "articles": [
-            {
-              "titre": "OpenAI demande la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI propose la création d’une agence gouvernementale de surveillance de l’IA",
-              "source": "PYMNTS.com",
-              "lien": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-floats-concept-of-government-agency-to-oversee-ai/",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Altman et Brockman d’OpenAI cherchent à façonner la régulation de l’IA à Washington",
-              "source": "CNBC",
-              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
-              "source": "Politico",
-              "lien": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Article | Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
-              "source": "POLITICO Pro",
-              "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbF9CWkthdmo3bmRia0xPTTNDYjVLRy05VkJja3VaX0Q0cnlXNnpUck1TXzVxS3hGaEtyNm9nTUstTkV3cEE5YmFUVDBaSW5maDRPckh3My1qSExhcDc1ZzlSYW1jclNNOGVWVUltZi1WWFF3ampJSzVucmF2Z0RHeGFqWHBGbWFldnZRSDdpT3hBc0dCYktsaEJ0eE9od3lkY1RuR2tROTZPeGJJZGtlMk8tZmJMYnB3UmcyMVB2a0tLV2Vnd2U5UWhR?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "texte": "OpenAI formalise ses propositions auprès du Congrès et de Washington pour instaurer une nouvelle agence fédérale de régulation.",
-          "articles": [
-            {
-              "titre": "OpenAI appelle à la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Altman et Brockman d'OpenAI tentent d'influencer la poussée réglementaire de l'IA à Washington",
-              "source": "CNBC",
-              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Une nouvelle agence fédérale pourrait superviser la sécurité des systèmes d'IA les plus puissants",
-              "source": "Government Executive",
-              "lien": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI propose une agence fédérale de régulation de l'IA, accompagnée d'un organe international",
-              "source": "FedScoop",
-              "lien": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "texte": "Sam Altman réclame publiquement l'instauration d'une agence fédérale de régulation dotée de limites de capacités.",
-          "articles": [
-            {
-              "titre": "Sam Altman propose une agence fédérale de l’IA dotée de limites de capacités",
-              "source": "Unite.AI",
-              "lien": "https://www.unite.ai/fr/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Sam Altman réclame une surveillance fédérale alors que les modèles d’IA « sont désormais plus intelligents que les humains dans certains domaines clés »",
-              "source": "TheWrap",
-              "lien": "https://www.yahoo.com/news/politics/articles/sam-altman-calls-federal-oversight-014055929.html",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f-0105",
       "titre": "SAP acquiert la société française d'IA Pigment",
       "resume": "SAP renforce ses solutions logicielles en rachetant la pépite française d'IA Pigment.",
@@ -625,169 +957,6 @@
               "lien": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
               "region": "sec",
               "note": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0080",
-      "titre": "Examen présidentiel des restrictions américaines sur l'export de puces IA vers la Chine",
-      "resume": "Le Congrès américain a adopté des restrictions sévères sur l'exportation de puces IA vers la Chine. Le président Trump déclare qu'il examine ce projet de loi.",
-      "statut": "actif",
-      "debut": "2026-12-11",
-      "derniere_activite": "2026-12-23",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-11",
-          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
-          "articles": [
-            {
-              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
-              "source": "01net",
-              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
-          "articles": [
-            {
-              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
-              "source": "Tom's Hardware",
-              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
-          "articles": [
-            {
-              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
-              "source": "BFM",
-              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
-              "region": "fr",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "texte": "Initiative américaine de désactivation à distance des puces IA.",
-          "articles": [
-            {
-              "titre": "Les États-Unis veulent désactiver à distance les puces d'intelligence artificielle détournées vers la Chine",
-              "source": "Génération NT",
-              "lien": "https://www.generation-nt.com/actualites/nvidia-puces-ia-exportation-chine-desactivation-kill-switch-2086413",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "texte": "Le Congrès américain vote à l'unanimité le renforcement des restrictions d'exportation de semi-conducteurs avancés.",
-          "articles": [
-            {
-              "titre": "Une “fureur bipartisane” pousse le Congrès à restreindre l’export de puces IA vers la Chine",
-              "source": "Courrier international",
-              "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb2JwNWtkWUlyUjFzS19JSFMtNThMNFhCdEthZDhubEY2WHJfcWxLaVpXdDlpRDlWRFM2TWJsYnVNakFVYl8tUFBLNHE5WGh4TzNIMWhyRHlmd1ZRNmdDM2lSYUFZWVIzeGd2cndpYW90aXpJM2tBWjQ0NFpSMkJQdks2QTBPVE55c2kwNFVVVms0UHdtdkZkVWxVMHlycUZsQnRzVDJFWmNObURZQ3pRUEtld2hKdjZUdklXY3JROVp1dTRNcVc5cy1wVHZuU1d2OWtvdTVRUkRndkhCV21yOVJEM1V1WjBncUFiRHhkOUlGSmN3bzExcHQzZVNGQW9u?oc=5",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "Le Congrès américain adopte des restrictions d’exportation de puces IA à la suite du scandale Nvidia",
-              "source": "BBC",
-              "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI interdit les publicités ChatGPT près des sujets de dette et d’expulsion ; le Congrès adopte une loi sur les puces",
-              "source": "PPC Land",
-              "lien": "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Un projet de loi américain vise à restreindre l’accès de la Chine aux puces IA avancées, intensifiant la rivalité technologique",
-              "source": "Modern Diplomacy",
-              "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHhpYkNLamFjZlg0VWJVSlVvRTBYeVNEdE9YeE1yaVotajNUclR4dVEwM0EzYi11eWNKUGxta194MTdDYXdnUVRpVkMwM2RVcFhuamJfZXdfSzNJQ2w1cjh4N1FETHZwamg4a3FVMTl5T3RPMlRnSXVBeGVZc3IwTFNDdUFWeDJKSGhZZ2VZRTFjbnNOcEpNalN2NlVucHNfaEJWT2kwaHJzWEMzaXBPZnRQTEhId09EeGZoYkh6TWRTcUFqcGxEaw?oc=5",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "La Chambre vote à l’unanimité pour renforcer les restrictions d’exportation de puces",
-              "source": "The New York Times",
-              "lien": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "texte": "Donald Trump annonce qu'il examine le projet de loi limitant les exportations de puces vers la Chine.",
-          "articles": [
-            {
-              "titre": "Trump déclare qu'il n'est pas encore décidé sur les restrictions d'exportation de puces IA adoptées par le Congrès",
-              "source": "Politico",
-              "lien": "https://www.msn.com/en-us/news/other/trump-says-he-s-undecided-on-ai-chip-export-restrictions-passed-by-congress/ar-AA2k9nKO",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Trump affirme qu'il « examine » le projet de loi limitant les exportations de puces",
-              "source": "Bloomberg Technology",
-              "lien": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
-              "region": "us",
-              "note": 8
             }
           ]
         }
@@ -3275,7 +3444,7 @@
       "id": "f-0078",
       "titre": "Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA",
       "resume": "Face au « cinquième âge de la guerre », le président français Emmanuel Macron exhorte l'armée et l'Europe à intégrer l'intelligence artificielle et la robotique dans les opérations militaires tout en posant des garde-fous éthiques. Des équipements comme les avions de combat Mirage 2000 commencent ainsi à intégrer des systèmes d'IA de calcul d'itinéraires.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-10",
       "derniere_activite": "2026-12-10",
       "regions": [
@@ -3322,7 +3491,7 @@
       "id": "f-0001",
       "titre": "Jensen Huang témoigne au Congrès sur les puces IA, la Chine et le contrôle de la chaîne d'approvisionnement",
       "resume": "Jensen Huang fait face à de nouvelles auditions au Congrès sur les ventes de puces à la Chine, tandis que Nvidia cherche à renforcer le contrôle de sa chaîne d'approvisionnement et de l'usage de ses puces, sur fond de risques financiers pour la filière.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-08",
       "derniere_activite": "2026-12-10",
       "regions": [

@@ -22,7 +22,7 @@ tags:
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]
-- [[HomeView 27.2.1]] - `references` [EXTRACTED]
+- [[HomeView]] - `references` [EXTRACTED]
 - [[John Ternus]] - `references` [EXTRACTED]
 - [[John Ternus]] - `references` [EXTRACTED]
 - [[Logic Pro]] - `references` [EXTRACTED]

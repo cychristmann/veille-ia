@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-15 : Applications sectorielles"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-15__Applications_sectorielles
+  - community/Veille_Chine_2026-12-15
 ---
 
 # 安凯微 (Ankai Micro)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-15]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

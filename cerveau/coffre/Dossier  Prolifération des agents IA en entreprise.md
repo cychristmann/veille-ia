@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-1.md"
 type: "document"
-community: "AI Act"
+community: "Agentic AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Agentic_AI
 ---
 
 # Dossier : Prolifération des agents IA en entreprise
@@ -17,4 +17,4 @@ tags:
 - [[Mistral]] - `references` [EXTRACTED]
 - [[Okta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/Agentic_AI

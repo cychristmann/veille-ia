@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Hugging Face"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hugging_Face
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Brief IA
@@ -17,4 +17,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hugging_Face
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

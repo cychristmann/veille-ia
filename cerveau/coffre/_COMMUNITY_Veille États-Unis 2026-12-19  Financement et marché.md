@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
-- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
-- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
-- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
-- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
-- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
-- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
-- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
-- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
-- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
-- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
-- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
+- [[Biwin]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
+- [[Biwin M350A]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
+- [[Corbenic AI]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
+- [[Galahad]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
+- [[LG]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
+- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
+- [[Veille France 2026-12-24]] - document - veilles/veille-ia-fr-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-14  Grands modèles et multimodalité]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Politique & Régulation]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
 
 ## Top bridge nodes
-- [[US Legislation on AI]] - degree 11, connects to 4 communities
+- [[Veille France 2026-12-24]] - degree 11, connects to 8 communities

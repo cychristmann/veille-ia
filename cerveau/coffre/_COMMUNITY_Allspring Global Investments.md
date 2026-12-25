@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Alexis Duquenoy]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Odile AI]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[2026 APAC Tech and Engineering Intelligence Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t7.md
+- [[Veille Chine 2026-12-14  Autres articles]] - document - veilles/veille-ia-cn-2026-12-14-t7.md
 
 ## Live Query (requires Dataview plugin)
 

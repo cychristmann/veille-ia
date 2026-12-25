@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t3.md"
 type: "document"
-community: "Veille France 2026-12-12"
+community: "Microsoft Outlook Outage"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12
+  - community/Microsoft_Outlook_Outage
 ---
 
 # Veille France 2026-12-12
@@ -15,4 +15,4 @@ tags:
 - [[Sans AI (Font)]] - `references` [EXTRACTED]
 - [[Zoma (Film)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-12
+#graphify/document #graphify/EXTRACTED #community/Microsoft_Outlook_Outage

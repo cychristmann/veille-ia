@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t6.md"
 type: "document"
-community: "Veille France 2026-12-21"
+community: "Veille Outils & code 2026-12-15 T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-21
+  - community/Veille_Outils__code_2026-12-15_T6
 ---
 
 # Veille Outils & code 2026-12-15 T6
@@ -18,4 +18,4 @@ tags:
 - [[Tabular Foundation Models]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T6

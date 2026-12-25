@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t2.md"
 type: "document"
-community: "Hypothèse de Riemann"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Veille_France_2026-12-21
 ---
 
 # Veille France 2026-12-10 : Régulation, gouvernance et souveraineté
@@ -14,4 +14,4 @@ tags:
 - [[Elizabeth Warren]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21

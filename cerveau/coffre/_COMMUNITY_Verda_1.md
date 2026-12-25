@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-09  Recherche, données et outils scientifiques]] - document - veilles/veille-ia-dev-2026-12-09-t5.md
+- [[AI Bill of Rights]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

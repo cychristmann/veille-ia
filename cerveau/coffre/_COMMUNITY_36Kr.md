@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # 36Kr
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[36Kr]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

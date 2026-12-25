@@ -8,7 +8,7 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
+- [[InfoQ.cn]] - concept - veilles/veille-ia-cn-2026-12-25-t1.md
 - [[Kansas]] - code - feuilletons/f-0030.md
 - [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t1.md
 - [[Veille Chine 2026-12-17  Autres articles]] - document - veilles/veille-ia-cn-2026-12-17-t6.md
@@ -27,8 +27,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille Chine 2026-12-14  Grands modèles et multimodalité]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
 
 ## Top bridge nodes
-- [[InfoQ.cn]] - degree 4, connects to 2 communities
+- [[InfoQ.cn]] - degree 5, connects to 3 communities
 - [[Veille Chine 2026-12-01  Adoption et marché de l'IA]] - degree 6, connects to 1 community

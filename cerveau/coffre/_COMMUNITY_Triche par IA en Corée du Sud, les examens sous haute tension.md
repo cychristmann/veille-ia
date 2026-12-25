@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ming-Chi Kuo]] - concept - dossiers/2026-11-13-1.md
+- [[Claude BugHunter]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

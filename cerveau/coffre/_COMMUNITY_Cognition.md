@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Cognition
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Cognition]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[SWE-2.1]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Show HN Interactive model benchmarks from routing real development work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Foro3D]] - document - feuilletons/f-0039.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
-- [[Cognition]] - degree 4, connects to 3 communities
-- [[Code-driven AI illustrations beat image models for editable design work]] - degree 3, connects to 1 community
-- [[Show HN Interactive model benchmarks from routing real development work]] - degree 3, connects to 1 community
+- [[Foro3D]] - degree 4, connects to 2 communities
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

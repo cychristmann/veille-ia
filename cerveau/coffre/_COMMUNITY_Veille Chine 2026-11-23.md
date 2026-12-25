@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Chine 2026-11-23
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Ant Afu Client]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[ChuanYun AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Honor 700  Pro Smartphone]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Community Impact]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
+- [[Daily Herald]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
+- [[Federal News Network]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
+- [[Inside Global Tech]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
+- [[News 5 Cleveland WEWS]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
+- [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-09-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +21,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-23
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26 (T4)]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-11-23]] - degree 9, connects to 3 communities

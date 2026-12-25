@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-12-23  Applications et usages sectoriels]] - document - veilles/veille-ia-us-2026-12-23-t5.md
+- [[Amazon Web Services]] - code - veilles/veille-ia-us-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 

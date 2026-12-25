@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t5.md"
 type: "document"
-community: "Quartz en Français"
+community: "Veille Outils & code 2026-12-18 (t7)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quartz_en_Français
+  - community/Veille_Outils__code_2026-12-18_t7
 ---
 
 # Veille Chine 2026-12-05 : IA dans les médias
@@ -17,4 +17,4 @@ tags:
 - [[No. 1 Department Store]] - `references` [EXTRACTED]
 - [[Southern Finance Forum]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quartz_en_Français
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t7

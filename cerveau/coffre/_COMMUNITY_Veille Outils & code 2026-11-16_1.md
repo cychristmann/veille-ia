@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Muyuan]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
-- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Veille Chine 2026-12-22]] - document - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[万策企业AI操作系统 (Wance Enterprise AI OS)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
-- [[李开复 (Kai-Fu Lee)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
+- [[Bitcoin at $50,000 Is AI a Real Threat to Its Encryption]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[How AI could affect your holiday return refunds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Milan Becomes Europe’s First Agentic-AI City Testbed]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[So I Hired an AI Wife]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Veille États-Unis 2026-12-12  Perception publique et culture]] - document - veilles/veille-ia-us-2026-12-12-t6.md
+- [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,19 +22,3 @@ members: 9
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-16
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_Wikimedia Foundation]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-22]] - degree 8, connects to 5 communities
-- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
-- [[China Mobile]] - degree 3, connects to 1 community
-- [[Uber]] - degree 2, connects to 1 community

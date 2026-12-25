@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/JPMorgan
 ---
 
 # JPMorgan
@@ -24,4 +24,4 @@ tags:
 - [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

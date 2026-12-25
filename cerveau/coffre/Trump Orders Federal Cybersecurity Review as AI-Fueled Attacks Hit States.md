@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-09"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-09
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Escalade des cyberattaques assistées par IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

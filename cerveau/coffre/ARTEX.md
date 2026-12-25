@@ -33,6 +33,7 @@ tags:
 - [[NemesIIS]] - `conceptually_related_to` [INFERRED]
 - [[ODNI]] - `references` [AMBIGUOUS]
 - [[Onyx Sleet]] - `references` [EXTRACTED]
+- [[Orlando Health]] - `conceptually_related_to` [EXTRACTED]
 - [[Pearl Sleet]] - `references` [EXTRACTED]
 - [[Salt Typhoon]] - `references` [EXTRACTED]
 - [[Storm-0940]] - `references` [EXTRACTED]
@@ -51,5 +52,6 @@ tags:
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-21  Usage malveillant d'outils IA]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-25 T2]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/ARTEX

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA"
+community: "Apple AI Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+  - community/Apple_AI_Agent
 ---
 
 # 汽车之家 (Autohome)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Régulation_marché_et_finance_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Apple_AI_Agent

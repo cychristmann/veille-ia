@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t5.md"
 type: "document"
-community: "Veille France 2026-12-06 : Éducation, emploi et société"
+community: "Veille Outils & code 2026-11-26 (T4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06__Éducation_emploi_et_société
+  - community/Veille_Outils__code_2026-11-26_T4
 ---
 
 # Veille Chine 2026-12-09
@@ -16,4 +16,4 @@ tags:
 - [[第三届“京沪论坛”]] - `references` [EXTRACTED]
 - [[较真局 AI学习机批改出错算不算产品缺陷？]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-06__Éducation_emploi_et_société
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26_T4

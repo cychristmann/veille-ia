@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
 - [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-14-t5.md
-- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
 - [[Veille Chine 2026-12-14  Financement et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-14-t5.md
 
@@ -23,7 +23,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-19  Financement et marché]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles]]
 
 ## Top bridge nodes

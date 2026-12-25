@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "concept"
-community: "Dell"
+community: "Veille Outils & code 2026-12-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dell
+  - community/Veille_Outils__code_2026-12-20
 ---
 
 # MedGemma 2
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dell
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20

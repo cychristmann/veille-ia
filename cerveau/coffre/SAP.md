@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0105.md"
 type: "concept"
-community: "Codex"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Codex
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # SAP
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - `cites` [EXTRACTED]
 - [[ZDNet]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Codex
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

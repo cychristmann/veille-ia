@@ -1,39 +1,23 @@
 ---
 type: community
-members: 26
+members: 10
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 26 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Governance and Regulation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[AI Misinformation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[Academic Integrity and AI Detection]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Alipay]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Hangzhou AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Huawei Xingmang]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[OPPO]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Southern Power Grid]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Wuxi AI Industry]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[Goke Microelectronics (国科微)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[ModelScope (魔搭社区)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[Veille Chine 2026-12-12]] - document - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[Yuanguang Software]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[作家马伯庸：不担心AI侵占写作领域]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[快手 Vision 设计 Agent 的多智能体与人机协同实践]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[篆刻笔墨遇上 AI 动画，虹口校园美育成果登陆中华艺术宫]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[马斯克抛出1000倍预言：AI智能体疯狂吞Token 人类只算零头]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,19 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Alibaba_1]]
-- 2 edges to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)]]
+- 1 edge to [[_COMMUNITY_Ant]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-21]] - degree 10, connects to 3 communities
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - degree 7, connects to 2 communities
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
-- [[Xing4.1-Preview]] - degree 3, connects to 2 communities
-- [[OPPO]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-12-12]] - degree 13, connects to 4 communities

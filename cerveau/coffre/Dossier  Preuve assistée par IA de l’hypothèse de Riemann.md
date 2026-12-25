@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-1.md"
 type: "document"
-community: "Hugging Face Transformers"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Dossier : Preuve assistée par IA de l’hypothèse de Riemann
 
-#graphify/document #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/document #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

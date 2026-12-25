@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-19-1.md"
+source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
 type: "concept"
-community: "Anthropic IPO"
+community: "Veille États-Unis 2026-12-12 : Sécurité, risques et éthique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Anthropic_IPO
+  - community/Veille_États-Unis_2026-12-12__Sécurité_risques_et_éthique
 ---
 
 # Wired
@@ -15,4 +15,4 @@ tags:
 - [[CISA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Anthropic_IPO
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Sécurité_risques_et_éthique

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "Propriété intellectuelle et IA"
+community: "E310 Starcore Pro AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/E310_Starcore_Pro_AI
 ---
 
 # E310 Starcore Pro AI
@@ -14,4 +14,4 @@ tags:
 - [[Haiguang 1000 CPU]] - `references` [EXTRACTED]
 - [[Tiansi Wisdom (SKYSI)]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/concept #graphify/EXTRACTED #community/E310_Starcore_Pro_AI

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
-- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 

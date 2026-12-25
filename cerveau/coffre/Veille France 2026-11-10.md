@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
+community: "Veille France 2026-11-30 : Infrastructure et performances techniques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+  - community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
 ---
 
 # Veille France 2026-11-10
@@ -20,4 +20,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Orange]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques

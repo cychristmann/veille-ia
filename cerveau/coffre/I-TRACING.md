@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "LeaderboardCoup"
+community: "Oku Dating Platform"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LeaderboardCoup
+  - community/Oku_Dating_Platform
 ---
 
 # I-TRACING
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic VOC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LeaderboardCoup
+#graphify/concept #graphify/EXTRACTED #community/Oku_Dating_Platform

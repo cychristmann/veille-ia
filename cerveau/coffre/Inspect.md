@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Veille France 2026-12-08 : Investissements & Marché"
+community: "AI Bill of Rights"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-08__Investissements__Marché
+  - community/AI_Bill_of_Rights
 ---
 
 # Inspect
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché
+#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights

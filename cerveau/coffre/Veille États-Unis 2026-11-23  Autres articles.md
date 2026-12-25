@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t5.md"
 type: "document"
-community: "Agentic AI"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agentic_AI
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Veille États-Unis 2026-11-23 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic AI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agentic_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

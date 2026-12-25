@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "document"
-community: "Agence du médicament"
+community: "Salesforce AI Research"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Salesforce_AI_Research
 ---
 
 # Feuilleton : DeepMind présente Gemini Robotics 2.5
 
-#graphify/document #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/document #graphify/EXTRACTED #community/Salesforce_AI_Research

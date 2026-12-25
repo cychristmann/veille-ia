@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-12-t4.md"
-type: "concept"
-community: "Riemann Hypothesis"
+source_file: "dossiers/2026-11-21-3.md"
+type: "code"
+community: "Veille Chine 2026-11-13"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Riemann_Hypothesis
+  - community/Veille_Chine_2026-11-13
 ---
 
 # Lean 4
@@ -20,4 +20,4 @@ tags:
 - [[Mathlib]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Riemann_Hypothesis
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-13

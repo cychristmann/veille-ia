@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "document"
-community: "US Congress"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/ICAID
 ---
 
 # Feuilleton : Renforcement de la régulation de l'IA par les États américains
@@ -14,4 +14,4 @@ tags:
 - [[Union Européenne]] - `references` [EXTRACTED]
 - [[État de New York]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/ICAID

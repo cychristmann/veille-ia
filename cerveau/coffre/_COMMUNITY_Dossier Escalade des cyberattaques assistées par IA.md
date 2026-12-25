@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
-- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
-- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[AI-Assisted Cyberattacks]] - concept - dossiers/2026-12-12-1.md
+- [[Cyberattaque  les sites de l'Assurance chômage piratés dans 17 États américains]] - document - dossiers/2026-12-12-1.md
+- [[Dossier Escalade des cyberattaques assistées par IA]] - document - dossiers/2026-12-12-1.md
+- [[Face aux pirates dopés à l'IA, les Etats cherchent la parade et misent sur une riposte technologique]] - document - dossiers/2026-12-12-1.md
+- [[L'armée américaine affirme que ses systèmes informatiques sont sécurisés, après une possible cyberattaque]] - document - dossiers/2026-12-12-1.md
+- [[Pentagon]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Federal Cybersecurity Memorandum]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - document - dossiers/2026-12-12-1.md
 
 ## Live Query (requires Dataview plugin)
 

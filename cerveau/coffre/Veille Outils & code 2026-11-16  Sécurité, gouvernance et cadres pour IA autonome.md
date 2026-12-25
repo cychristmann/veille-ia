@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t3.md"
 type: "document"
-community: "Model Context Protocol"
+community: "Veille Chine 2026-11-13 : Applications et services IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Veille_Chine_2026-11-13__Applications_et_services_IA
 ---
 
 # Veille Outils & code 2026-11-16 : Sécurité, gouvernance et cadres pour IA autonome
@@ -17,4 +17,4 @@ tags:
 - [[Qwen]] - `cites` [EXTRACTED]
 - [[Uber's Secure AI Framework]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Applications_et_services_IA

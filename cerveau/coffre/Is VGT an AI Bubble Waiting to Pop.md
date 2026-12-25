@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-19 : Financement et marché"
+community: "Allstate"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
+  - community/Allstate
 ---
 
 # Is VGT an AI Bubble Waiting to Pop?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-19  Financement et marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché
+#graphify/concept #graphify/EXTRACTED #community/Allstate

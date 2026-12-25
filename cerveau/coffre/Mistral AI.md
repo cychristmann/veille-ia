@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-26"
+community: "Veille États-Unis 2026-11-22 : Applications et outils IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Veille_États-Unis_2026-11-22__Applications_et_outils_IA
 ---
 
 # Mistral AI
@@ -34,4 +34,4 @@ tags:
 - [[Veille France 2026-12-15  Financement, investissements et marché]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-18  Industrie & Applications Business]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Applications_et_outils_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t2.md"
 type: "concept"
-community: "Sun Junhan"
+community: "NIO"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Sun_Junhan
+  - community/NIO
 ---
 
 # NIO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[手机新浪网]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Sun_Junhan
+#graphify/concept #graphify/INFERRED #community/NIO

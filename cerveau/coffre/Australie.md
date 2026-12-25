@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "NVIDIA MPS"
+community: "Reuters"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/Reuters
 ---
 
 # Australie
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Reuters]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/code #graphify/EXTRACTED #community/Reuters

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Amazon"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Manifold AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-30  Outils et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

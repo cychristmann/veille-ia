@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-17  Intégration d'IA]] - document - veilles/veille-ia-dev-2026-12-17-t2.md
+- [[Suncly]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 

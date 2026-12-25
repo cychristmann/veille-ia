@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-07 : Régulation, sécurité et éthique IA"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-07__Régulation_sécurité_et_éthique_IA
+  - community/DORA
 ---
 
 # Anthropic CEO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Régulation_sécurité_et_éthique_IA
+#graphify/concept #graphify/EXTRACTED #community/DORA

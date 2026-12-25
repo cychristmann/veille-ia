@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t3.md"
 type: "document"
-community: "US Congress"
+community: "Claude"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Claude
 ---
 
 # Veille Sécurité IA 2026-12-14
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trump]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/Claude

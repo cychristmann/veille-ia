@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t4.md"
 type: "document"
-community: "Allstate"
+community: "Veille Chine 2026-11-21 : Applications sectorielles de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Allstate
+  - community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA
 ---
 
 # Veille France 2026-12-23 : Impacts sociétaux et éthiques
@@ -17,4 +17,4 @@ tags:
 - [[Expérience de mariage entre deux IA d'OpenAI]] - `references` [EXTRACTED]
 - [[Perception publique de l'IA en France]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Allstate
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA

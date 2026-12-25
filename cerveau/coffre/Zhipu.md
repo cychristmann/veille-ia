@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t3.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Veille Chine 2026-12-23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_Chine_2026-12-23
 ---
 
 # Zhipu
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-23]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-25  Marché, investissement et perspectives économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-23

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t5.md"
 type: "document"
-community: "Veille France 2026-12-12 : Régulation & Politiques"
+community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12__Régulation__Politiques
+  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
 ---
 
 # Veille Outils & code 2026-12-10 (T5)
@@ -16,4 +16,4 @@ tags:
 - [[Embed security into AI applications from the first commit]] - `cites` [EXTRACTED]
 - [[Where Rules, TFIDF, and Small Models Still Beat LLMs]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-12__Régulation__Politiques
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance

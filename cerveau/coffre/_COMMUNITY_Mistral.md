@@ -30,23 +30,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 2 edges to [[_COMMUNITY_ARTEX_1]]
 - 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_YouTube]]
 - 1 edge to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02  Économie, marché et compétitivité IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
+- 1 edge to [[_COMMUNITY_Agentic AI]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_ASML]]
 - 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_ARTEX_1]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
 - [[Mistral]] - degree 13, connects to 7 communities

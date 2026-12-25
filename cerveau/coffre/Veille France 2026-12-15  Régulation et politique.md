@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t1.md"
 type: "document"
-community: "US Congress"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/ICAID
 ---
 
 # Veille France 2026-12-15 : Régulation et politique
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/ICAID

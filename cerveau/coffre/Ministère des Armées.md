@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T6"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T6
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # Ministère des Armées
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ICAID]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

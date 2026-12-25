@@ -1,28 +1,24 @@
 ---
 type: community
-members: 15
+members: 11
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
 
-**Members:** 15 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[AI, quantum tech threaten Bitcoin’s cryptographic security]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Artex AI Framework]] - concept - veilles/veille-ia-us-2026-12-05-t1.md
-- [[CIA and FBI Network Breaches]] - concept - veilles/veille-ia-us-2026-12-05-t1.md
-- [[CME Group]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
-- [[Federal Reserve Bank of San Francisco]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
-- [[Google DeepMind paper argues AI safety should focus on system design]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[How to Train AI Models on Google Colab Without Losing Your Progress]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Hyatt]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
-- [[NVIDIA says runtime tuning lifts AI output per GPU by up to 2×]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[OpenAI dot pushes a coding theory record]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Researchers link blacklisted Zhipu’s AI training to a cloud firm reliant on Nvidia chips]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[UH Mānoa researchers use AI to measure the surface tension of droplets]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
-- [[Veille États-Unis 2026-12-05]] - document - veilles/veille-ia-us-2026-12-05-t1.md
-- [[Washington State University]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[Helsing]] - code - veilles/veille-ia-us-2026-11-12-t3.md
+- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Rafael]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t3.md
+- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Anthropic IPO]]
-- 1 edge to [[_COMMUNITY_FBI_2]]
-- 1 edge to [[_COMMUNITY_FBI_3]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Shield AI]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-05]] - degree 20, connects to 6 communities
-- [[Artex AI Framework]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
+- [[Palantir]] - degree 3, connects to 1 community
+- [[Helsing]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - degree 3, connects to 1 community

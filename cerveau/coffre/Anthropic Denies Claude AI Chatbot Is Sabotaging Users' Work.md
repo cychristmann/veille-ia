@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t3.md"
 type: "document"
-community: "Veille France 2026-11-26 : Autres articles"
+community: "Veille États-Unis 2026-11-30 : Éthique, société et régulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Autres_articles
+  - community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation
 ---
 
 # Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation

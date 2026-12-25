@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI转型与碳硅能力——“非凡2026”调研报告]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[DoorDash AI Agent]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[JioHotstar AI Coding Agent Study]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[Veille Chine 2026-11-27  Agents et applications métier]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[猎聘招聘智能体Lily]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
-- [[生成式人工智能零售业全景深化白皮书（2026）]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[AI赋能风险画像 厦门国际银行织牢普惠反洗钱风控网]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Jync v2.4.6 · AI 运维助手]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Netflix 基于运维数据打造知识图谱，实现 AI 可观测性]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]] - document - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[从模型创新到临床获益：全球医学AI专家齐聚上海]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[抖音生活服务推出“豆糕”AI经营一体机]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 

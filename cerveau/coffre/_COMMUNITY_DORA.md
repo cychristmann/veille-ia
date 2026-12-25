@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # DORA
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI Literacy]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
 
 ## Live Query (requires Dataview plugin)
 

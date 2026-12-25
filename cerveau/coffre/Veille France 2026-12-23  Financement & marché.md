@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/JPMorgan
 ---
 
 # Veille France 2026-12-23 : Financement & marché
@@ -14,4 +14,4 @@ tags:
 - [[JPMorgan]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t3.md"
 type: "concept"
-community: "Storm-3358"
+community: "Data Centers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Storm-3358
+  - community/Data_Centers
 ---
 
 # Data Centers
@@ -18,4 +18,4 @@ tags:
 - [[Samsung]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Storm-3358
+#graphify/concept #graphify/EXTRACTED #community/Data_Centers

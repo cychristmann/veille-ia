@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
+- [[Kairos Materials]] - concept - veilles/veille-ia-fr-2026-12-07-t2.md
 
 ## Live Query (requires Dataview plugin)
 

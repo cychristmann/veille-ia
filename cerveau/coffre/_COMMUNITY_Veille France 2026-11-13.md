@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Veille France 2026-11-13
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Un diplômé de Princeton se heurte au mur de l’IA]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +23,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-13
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-24  Régulation, gouvernance et sécurité IA_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-22  Régulation, éthique et société]] - degree 3, connects to 1 community

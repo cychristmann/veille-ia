@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t2.md"
 type: "document"
-community: "Intimissimi"
+community: "LeaderboardCoup"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Intimissimi
+  - community/LeaderboardCoup
 ---
 
 # Veille France 2026-12-21 : Santé et recherche médicale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hôpitaux de Chartres]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Intimissimi
+#graphify/document #graphify/EXTRACTED #community/LeaderboardCoup

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
-- [[Datasette Enrichments]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Google Cloud]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[HoloAgent-1]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Pydantic Logfire]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Simon Willison]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
-- [[Veille Outils & code 2026-12-17]] - document - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
+- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
+- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
+- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
+- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
+- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
-- 1 edge to [[_COMMUNITY_Feuilleton Amazon lève 13 milliards de dollars]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Datasette Agent]] - degree 4, connects to 3 communities
-- [[Google Cloud]] - degree 2, connects to 1 community
+- [[Han Won-seok]] - degree 3, connects to 1 community

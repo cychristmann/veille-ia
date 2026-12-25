@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
 type: "document"
-community: "Débats à Saint-Tropez"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Débats_à_Saint-Tropez
+  - community/DeepSeek
 ---
 
 # Veille France 2026-11-24 : Applications et produits IA
@@ -23,4 +23,4 @@ tags:
 - [[PulseLife assistant IA urgences Lyon]] - `references` [EXTRACTED]
 - [[Snowflake agents IA autonomes]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Débats_à_Saint-Tropez
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

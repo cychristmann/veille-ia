@@ -28,5 +28,6 @@ tags:
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-25 (T3)]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Bedrock_AgentCore

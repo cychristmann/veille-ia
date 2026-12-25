@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "JPMorgan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/JPMorgan
 ---
 
 # Veille Chine 2026-11-26 : Marché, investissement et stratégie d’entreprise
@@ -15,4 +15,4 @@ tags:
 - [[Dell]] - `references` [EXTRACTED]
 - [[JPMorgan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/document #graphify/EXTRACTED #community/JPMorgan

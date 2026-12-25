@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Xavier Schällebaum]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Veille Chine 2026-12-24]] - document - veilles/veille-ia-cn-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

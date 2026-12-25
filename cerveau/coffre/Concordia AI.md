@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "DeepSeek"
+community: "Tracebit"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Tracebit
 ---
 
 # Concordia AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DeepSeek V4 Pro]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Tracebit

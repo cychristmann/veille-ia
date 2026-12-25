@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-11-12  Contenus et médias IA]] - document - veilles/veille-ia-cn-2026-11-12-t5.md
-- [[Zhao Liying]] - concept - veilles/veille-ia-cn-2026-11-12-t5.md
+- [[Employé OpenAI]] - concept - feuilletons/f-0102.md
+- [[Surveillance de la sécurité IA]] - concept - feuilletons/f-0102.md
 
 ## Live Query (requires Dataview plugin)
 

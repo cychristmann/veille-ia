@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "document"
-community: "Débats à Saint-Tropez"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Débats_à_Saint-Tropez
+  - community/DeepSeek
 ---
 
 # Veille Outils & code 2026-11-23
@@ -16,4 +16,4 @@ tags:
 - [[Perplexity Monitor API]] - `references` [EXTRACTED]
 - [[Unreal Engine 6]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Débats_à_Saint-Tropez
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

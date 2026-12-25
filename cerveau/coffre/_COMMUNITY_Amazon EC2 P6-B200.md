@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Aurascape]] - concept - veilles/veille-ia-sec-2026-12-15-t1.md
-- [[Veille Sécurité IA 2026-12-15  Financement IA sécurité]] - document - veilles/veille-ia-sec-2026-12-15-t1.md
-- [[Zero Bypass AI Security Platform]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Conférence sur l'IA et la parentalité à Lanta]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[Journée dédiée à l'intelligence artificielle à Désertines]] - concept - veilles/veille-ia-fr-2026-11-29-t6.md
+- [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - document - veilles/veille-ia-fr-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 

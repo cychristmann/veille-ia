@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-16"
+community: "Agentic AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-16
+  - community/Agentic_AI
 ---
 
 # Dossier: Escalade des cyber-attaques assistées par IA
@@ -18,4 +18,4 @@ tags:
 - [[Portail canadien des licences d'exportation militaire]] - `references` [EXTRACTED]
 - [[Unité cyber iranienne]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16
+#graphify/document #graphify/EXTRACTED #community/Agentic_AI

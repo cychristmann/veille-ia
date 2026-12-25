@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_AI Security]]
 
 ## Top bridge nodes
 - [[AI Regulation]] - degree 8, connects to 2 communities

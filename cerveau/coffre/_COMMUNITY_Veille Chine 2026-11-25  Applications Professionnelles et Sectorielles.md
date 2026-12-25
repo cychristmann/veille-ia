@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI赋能风险画像 厦门国际银行织牢普惠反洗钱风控网]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[Jync v2.4.6 · AI 运维助手]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[Netflix 基于运维数据打造知识图谱，实现 AI 可观测性]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[Veille Chine 2026-11-25  Applications Professionnelles et Sectorielles]] - document - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[从模型创新到临床获益：全球医学AI专家齐聚上海]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
-- [[抖音生活服务推出“豆糕”AI经营一体机]] - concept - veilles/veille-ia-cn-2026-11-25-t4.md
+- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[The New York Times]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
+- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,12 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+
+## Top bridge nodes
+- [[The New York Times]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community

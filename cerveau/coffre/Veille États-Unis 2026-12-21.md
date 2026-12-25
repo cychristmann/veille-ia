@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t6.md"
 type: "document"
-community: "Wikimedia Foundation"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wikimedia_Foundation
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Veille États-Unis 2026-12-21
@@ -23,4 +23,4 @@ tags:
 - [[YouTube AI Shorts Effects]] - `references` [EXTRACTED]
 - [[iOS 27.3 Siri AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Wikimedia_Foundation
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

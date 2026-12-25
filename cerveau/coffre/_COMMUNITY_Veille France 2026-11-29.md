@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[23 predictions for AI in 2027 and what they mean for you]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Can Google win the AI race without killing its cash cow]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Veille États-Unis 2026-12-22  Autres articles]] - document - veilles/veille-ia-us-2026-12-22-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-29
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

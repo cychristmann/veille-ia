@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[CASRAI]] - `references` [EXTRACTED]
+- [[Noetra]] - `references` [EXTRACTED]
 - [[SK Hynix]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-2.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Hypothèse_de_Riemann
+  - community/Veille_France_2026-12-21
 ---
 
 # Sana Bouyahia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AdvanceGxP]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-21

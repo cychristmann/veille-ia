@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail"
+community: "Veille États-Unis 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+  - community/Veille_États-Unis_2026-12-02
 ---
 
 # Blue J
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Impact_Social_Éthique_et_Travail
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02

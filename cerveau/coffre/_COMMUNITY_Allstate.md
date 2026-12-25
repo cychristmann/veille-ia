@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Analyse d'Anne Donou sur l'impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Analyse de Pimco sur le refroidissement du marché de l'IA]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Critique de l'IA comme drogue dure par Fanny Lederlin]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Expérience de mariage entre deux IA d'OpenAI]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Perception publique de l'IA en France]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Veille France 2026-12-23  Impacts sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Indian AI Funding $399M in 9 Rounds, 87% to Sarvam]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Is VGT an AI Bubble Waiting to Pop]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Veille États-Unis 2026-12-19  Financement et marché]] - document - veilles/veille-ia-us-2026-12-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 

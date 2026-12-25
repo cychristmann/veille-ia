@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t1.md"
 type: "code"
-community: "Stop Dirty Data Centers"
+community: "Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stop_Dirty_Data_Centers
+  - community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique
 ---
 
 # Replit Agent
 
-#graphify/code #graphify/EXTRACTED #community/Stop_Dirty_Data_Centers
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-10__Régulation_sécurité_et_éthique

@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # This Is Unreal (Spectacle)
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[AI信贷链条先绷紧：债市信号如何传导到科技股估值]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[“AI股神”167页内部信曝光：A社之外，皆为输家]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[中青视线｜每分钟报价最低100元，警惕AI仿冒名人带货视频批量定制]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[杨光：AI元年，中国隐形冠军的必答题已经到来]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[海外AI资本开支预期下修，会不会打断大基金概念的国内传导链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓三个月后，25岁“AI股神“交出167页投资人信]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[美股AI风向变了：软件硬件？]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +26,3 @@ members: 10
 TABLE source_file, type FROM #community/This_Is_Unreal_Spectacle
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
-- [[Andrej Karpathy]] - degree 5, connects to 1 community

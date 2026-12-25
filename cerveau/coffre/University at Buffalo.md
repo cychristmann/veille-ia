@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "concept"
-community: "EnBW"
+community: "MoE Lightup"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EnBW
+  - community/MoE_Lightup
 ---
 
 # University at Buffalo
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Department of Energy (DOE)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/EnBW
+#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup

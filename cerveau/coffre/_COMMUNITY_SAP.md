@@ -1,34 +1,29 @@
 ---
 type: community
-members: 21
+members: 16
 ---
 
 # SAP
 
-**Members:** 21 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
-- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[18 Jobs ‘A Recession Can’t Kill & Artificial Intelligence Can’t Take’]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[A Layman Thinks About AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[AI roadmap for ecology foundation models, Nov 2026]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Barzilay and Collins Win the 2026 Pritzker Prize for AI in Science Research Excellence]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[CEO Talks Rémy Baume on Using Customer Insights and AI to Drive Growth at Printemps]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Future of AI brain models sparks debate]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[How AI Security Models Are Redefining Banking Resilience]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Japan's Atlas raises $626K for relationship-building AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[LightSite AI Reports Gaps in Website Answers to AI Agent Requests]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Meta Expands Instagram AI Age Checks Worldwide]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Meta's AI Bot Won’t Revolutionize Your Finances]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Microsoft's $5,899 AI Laptop Is Here, and You Should Absolutely Not Buy It]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[PODCAST Anthropic heads for the ultimate AI benchmark]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[US and China are failing the same AI race, only differently]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Veille États-Unis 2026-11-12]] - document - veilles/veille-ia-us-2026-11-12-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,15 +31,3 @@ members: 21
 TABLE source_file, type FROM #community/SAP
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Dell]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
-- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community

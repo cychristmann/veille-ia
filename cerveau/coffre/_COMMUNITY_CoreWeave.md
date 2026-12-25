@@ -1,15 +1,14 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # CoreWeave
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
-- [[Arduino]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
 - [[Arista Networks]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
 - [[Brian Armstrong]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
 - [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
@@ -28,7 +27,6 @@ members: 22
 - [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
 - [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t2.md
 - [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
-- [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - document - veilles/veille-ia-us-2026-11-14-t3.md
 - [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - document - veilles/veille-ia-us-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -41,23 +39,22 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_NVIDIA]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_SpaceX_1]]
-- 2 edges to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
+- 2 edges to [[_COMMUNITY_Elon Musk]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_FBI]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 - 1 edge to [[_COMMUNITY_Mistral]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_AMD]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 - 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Coinbase]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
 
 ## Top bridge nodes
 - [[CoreWeave]] - degree 12, connects to 6 communities

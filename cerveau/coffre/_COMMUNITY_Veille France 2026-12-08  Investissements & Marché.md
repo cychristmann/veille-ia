@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Inspect]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
+- [[Veille France 2026-11-18]] - document - veilles/veille-ia-fr-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 

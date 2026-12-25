@@ -1,18 +1,27 @@
 ---
 type: community
-members: 5
+members: 14
 ---
 
 # DeepSeek
 
-**Members:** 5 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Bloomberg]] - document - dossiers/2026-12-19-2.md
-- [[Dossier  Désactivation à distance des puces IA]] - document - dossiers/2026-12-19-2.md
-- [[Kill-switch technology]] - concept - dossiers/2026-12-19-2.md
-- [[The Next Web]] - document - dossiers/2026-12-19-2.md
-- [[cryptobriefing.com]] - document - dossiers/2026-12-19-2.md
+- [[Cegedim EB6 Datacenter]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Dürr Dental VistaSoft 4.0]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Essai de dépistage du cancer du sein assisté par l'IA (NHS)]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Free Traduction Live]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Gemini voix d'assistant sur mesure]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Genspark SecondBrain VoicePad]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Google Search assistant personnel]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[OptimPharma]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Perplexity Monitor API]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[PulseLife assistant IA urgences Lyon]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Snowflake agents IA autonomes]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Unreal Engine 6]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
+- [[Veille France 2026-11-24  Applications et produits IA]] - document - veilles/veille-ia-fr-2026-11-24-t3.md
+- [[Veille Outils & code 2026-11-23]] - document - veilles/veille-ia-dev-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Dossier  Désactivation à distance des puces IA]] - degree 7, connects to 3 communities
+- [[Veille France 2026-11-24  Applications et produits IA]] - degree 11, connects to 1 community
+- [[Veille Outils & code 2026-11-23]] - degree 4, connects to 1 community

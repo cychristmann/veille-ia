@@ -52,6 +52,7 @@ tags:
 - [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-25  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Nouveaux modèles et avancées technologiques]] - `references` [EXTRACTED]

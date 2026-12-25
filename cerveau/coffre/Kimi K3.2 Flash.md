@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t3.md"
 type: "concept"
-community: "AI Act"
+community: "GPT-6.2 Cyber"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/GPT-62_Cyber
 ---
 
 # Kimi K3.2 Flash
@@ -15,4 +15,4 @@ tags:
 - [[Moonshot AI]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/GPT-62_Cyber

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "concept"
-community: "Baidu"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Copilot
 ---
 
 # Canva
@@ -14,4 +14,4 @@ tags:
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Baidu
+#graphify/concept #graphify/EXTRACTED #community/Copilot

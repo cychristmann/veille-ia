@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-25",
+ "analyses": [
+  {
+   "signal": "montée",
+   "titre": "Sam Altman réclame la création d’une agence fédérale américaine pour l’IA",
+   "constat": "Du 24 au 25 décembre 2026, Sam Altman a publié plusieurs prises de parole appelant à la création d’une agence fédérale américaine chargée de réguler les modèles d’intelligence artificielle les plus puissants (KDNL, Libnanews, Entrevue.fr, Unite.AI, Brief IA, Le Big Data, iPhoneSoft). Il a même proposé des principes limitant les capacités des IA avancées et a présenté de nouveaux modèles (GPT‑6.3 Astra le 11 décembre, GPT‑Ada le 21 décembre).",
+   "pourquoi": "Cette prise de position marque un virage notable du dirigeant d’OpenAI vers la régulation étatique, ce qui pourrait influencer les politiques publiques américaines et le cadre concurrentiel du secteur. Une régulation fédérale pourrait également impacter les stratégies de développement et de mise sur le marché des grands labs d’IA.",
+   "a_surveiller": "Les réactions du Congrès et des agences américaines aux propositions d’Altman, ainsi que les éventuelles initiatives législatives ou réglementaires annoncées dans les prochains jours.",
+   "entites": [
+    "Sam Altman"
+   ],
+   "sources": [
+    {
+     "titre": "Sam Altman calls for creation of new federal agency for artificial intelligence",
+     "lien": "https://abc6onyourside.com/news/nation-world/sam-altman-calls-for-creation-of-new-federal-agency-for-artificial-intelligence-openai-agents-direction-rrt",
+     "source": "KDNL"
+    },
+    {
+     "titre": "IA : Sam Altman réclame une autorité fédérale de régulation",
+     "lien": "https://libnanews.com/ia-sam-altman-reclame-une-autorite-federale-de-regulation/",
+     "source": "Libnanews"
+    },
+    {
+     "titre": "Sam Altman réclame une régulation fédérale de l’intelligence artificielle aux États-Unis",
+     "lien": "https://entrevue.fr/monde/etats-unis/sam-altman-reclame-une-regulation-federale-de-lintelligence-artificielle/",
+     "source": "Entrevue.fr"
+    },
+    {
+     "titre": "Sam Altman propose une agence fédérale de l’IA dotée de limites de capacités",
+     "lien": "https://www.unite.ai/fr/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
+     "source": "Unite.AI"
+    },
+    {
+     "titre": "Sam Altman réclame un contrôle fédéral des IA avancées",
+     "lien": "https://www.briefia.fr/article/sam-altman-reclame-un-controle-federal-des-ia-avancees",
+     "source": "Brief IA"
+    }
+   ]
+  },
+  {
+   "signal": "montée",
+   "titre": "SK Hynix annonce un fonds de 10 milliards de dollars pour l’IA et les semi‑conducteurs en 2027",
+   "constat": "Entre le 24 et le 25 décembre 2026, cinq articles provenant des États‑Unis et de France ont signalé que SK Hynix investira 10 milliards de dollars dans un fonds dédié à l’intelligence artificielle et aux semi‑conducteurs dès 2027 (Startup Fortune, The Wall Street Journal, Reuters, Superpower Daily, NeoTeo, Agence de presse Yonhap). La société prévoit des versements trimestriels, mais le gestionnaire externe n’est pas encore contractuel et les destinations précises des investissements restent inconnues.",
+   "pourquoi": "Cette mise en place d’un fonds de taille importante montre la confiance de SK Hynix dans le secteur de l’IA, un facteur clé de la demande future en mémoire et en puces. Elle indique également une stratégie de diversification du capital et de soutien à l’écosystème technologique, ce qui pourrait influencer les dynamiques concurrentielles du marché des semi‑conducteurs.",
+   "a_surveiller": "Suivre les prochains communiqués de SK Hynix sur la sélection du gestionnaire externe et les premiers investissements du fonds au cours du premier semestre 2027.",
+   "entites": [
+    "SK Hynix"
+   ],
+   "sources": [
+    {
+     "titre": "SK Hynix will hand $10 billion to an outside manager for AI and chip bets",
+     "lien": "https://startupfortune.com/sk-hynix-will-hand-10-billion-to-an-outside-manager-for-ai-and-chip-bets/",
+     "source": "Startup Fortune"
+    },
+    {
+     "titre": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+     "lien": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology",
+     "source": "The Wall Street Journal (Tech)"
+    },
+    {
+     "titre": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+     "lien": "https://www.msn.com/en-us/technology/artificial-intelligence/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/ar-AA2keQpI",
+     "source": "Reuters"
+    },
+    {
+     "titre": "SK Hynix approves $10 billion AI fund plan without naming investment destinations",
+     "lien": "https://superpowerdaily.com/posts/sk-hynix-approves-10-billion-ai-fund-plan-without-naming-investment-destinations",
+     "source": "Superpower Daily"
+    },
+    {
+     "titre": "SK hynix planea invertir 10.000 millones de dólares en IA y semiconductores en 2027",
+     "lien": "https://www.neoteo.com/es/sk-hynix-planea-invertir-10000-millones-de-dolares-en-ia-y-semiconductores-en-2027",
+     "source": "NeoTeo"
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Première mention conjointe de Sber et Claude incertaine",
+   "constat": "Les extraits fournis ne contiennent aucune référence à Claude ; ils ne décrivent que le lancement de paiements avec des agents d'IA par Sber via SberPay (Foro3D, 2026-12-25). Aucun article ne mentionne une collaboration ou un lien entre Sber et Claude.",
+   "pourquoi": "Une éventuelle association entre Sber et le modèle Claude serait stratégique, combinant la plateforme de paiement de Sber avec les capacités de génération de texte de Claude, ce qui pourrait impacter le marché publicitaire et les services d'IA. Sans source confirmant ce lien, l'information reste non vérifiée.",
+   "a_surveiller": "Surveiller les prochains jours les mentions de Claude aux côtés de Sber dans la presse française et internationale.",
+   "entites": [
+    "Sber",
+    "Claude"
+   ],
+   "sources": [
+    {
+     "titre": "Sber lanza pagos con agentes de IA sin clics y apunta al mercado publicitario",
+     "lien": "https://foro3d.com/2026/diciembre/sber-lanza-pagos-con-agentes-de-ia-sin-clics-y-apunta-al-mercado-publi.html",
+     "source": "Foro3D"
+    }
+   ]
+  },
+  {
+   "signal": "déclin",
+   "titre": "Absence de preuve de déclin de l'intérêt pour Codex ces deux derniers jours",
+   "constat": "Les extraits montrent plusieurs publications entre le 19 et le 21 décembre 2026 portant sur Codex (NeoTeo, Brief IA, Digital News Asia, VOI.ID, 9to5Mac, news.lavx.hu, Unite.AI, XDA). Aucun extrait ne confirme l'absence de notes sur les deux derniers jours, au contraire il y a des mentions le 21 décembre.",
+   "pourquoi": "Sans preuve documentaire d'une chute de la couverture médiatique, il n'est pas possible d'affirmer un déclin du signal. Une analyse fiable nécessite des sources confirmant l'absence de mentions récentes.",
+   "a_surveiller": "Vérifier si les prochains jours voient réellement une baisse de mentions de Codex dans les médias suivis.",
+   "entites": [
+    "Codex"
+   ],
+   "sources": [
+    {
+     "titre": "OpenAI: 51 % de aciertos en preguntas sobre decisiones clave de Codex",
+     "lien": "https://www.neoteo.com/es/openai-51-de-aciertos-en-preguntas-sobre-decisiones-clave-de-codex",
+     "source": "NeoTeo"
+    },
+    {
+     "titre": "OpenAI mesure la compréhension des décisions de Codex",
+     "lien": "https://www.briefia.fr/article/openai-mesure-la-comprehension-des-decisions-de-codex",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "OpenAI: Codex's Choices Often Elude Researchers",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTJHeWt6aGVmYVZCaGRkdFY0dk1nakRINHUxSnJiMUtQaDBKQ0hJcHhRb2J3SldCSHZvM0tLNVo4VC1mOUlHbmlVMjlhS2FzWlU0UHREQ0JWWVBqaDFfSzhhQnpQSlhPR1ZneFBHT3lfVWllQkNtdXhXZmk1VmxxdHlCZzVPakk?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Bringing practical AI solutions to life at Malaysia’s Sea x OpenAI Codex Hackathon",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXJKYmtJRkNoNmdhYTloZTMxNzVmMW5mc2NfX1R6MmQyVWRielVPVWg2cVoxVFJ0eDhGTlBZYV9GY3Q1R21hR3FpVjFVbHNtWlM5MkJta2RhZ1VvMnF2ZFp6T3FPaEhhOTdFVUFna3YzYnNoQUo2TlZvVGNRMGxSelVJdUZ1LTV2VV9lT0h5M2hmVGkxYWRWNVlPdzQwMnlQdFhVeHZZLVl6N1d4QXVnZ2FvNTBveDA?oc=5",
+     "source": "Digital News Asia"
+    },
+    {
+     "titre": "Perplexity Adds AI Coding Project Import Features from Codex and Claude Code",
+     "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWXNxOHBIQjAyRlJFRlpsRWNXVjd4YWg5YlRJM3ZFY2VTQktLWWlLYTBfdW91RDJCVHhiVkxpN0dQOHE5N2JLV2JtTQ?oc=5",
+     "source": "VOI.ID"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

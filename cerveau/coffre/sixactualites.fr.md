@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-23-2.md"
 type: "concept"
-community: "China"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Veille_France_2026-12-11
 ---
 
 # sixactualites.fr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Guerre technologique et restrictions puces IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

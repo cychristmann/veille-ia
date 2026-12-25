@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Politique & Régulation]]
 
 ## Top bridge nodes

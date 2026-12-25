@@ -8,7 +8,7 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Gemini Transcribe]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
+- [[Gemini Transcribe]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
 - [[Gemini Transcribe Live 1]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
 - [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
 - [[Jabra Evolve3]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
@@ -27,10 +27,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
 - 1 edge to [[_COMMUNITY_Ollama]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - degree 7, connects to 2 communities

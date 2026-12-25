@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Veille Chine 2026-12-02 : Économie, marché et compétitivité IA
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Emploi et Licenciements]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[IA et RH]] - concept - veilles/veille-ia-fr-2026-11-10-t3.md
-- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Veille France 2026-11-10]] - document - veilles/veille-ia-fr-2026-11-10-t6.md
+- [[Académie chinoise des technologies de l'information et des communications (CAICT)]] - concept - veilles/veille-ia-cn-2026-12-09-t2.md
+- [[Google Antigravity  Teamwork]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Milletcode]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[MiniMax]] - concept - veilles/veille-ia-us-2026-12-25-t3.md
+- [[MiniMax H3 Model]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Veille Chine 2026-12-07  Programmation et outils IA]] - document - veilles/veille-ia-cn-2026-12-07-t1.md
+- [[Yan Junjie]] - concept - veilles/veille-ia-cn-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,18 +24,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-13_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15]]
+- 1 edge to [[_COMMUNITY_Feuilleton Restrictions américaines sur les puces IA]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-23]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_AWS]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-10]] - degree 8, connects to 5 communities
-- [[Orange]] - degree 4, connects to 1 community
-- [[Nokia]] - degree 4, connects to 1 community
-- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
-- [[Neysa Networks]] - degree 2, connects to 1 community
+- [[MiniMax]] - degree 16, connects to 13 communities

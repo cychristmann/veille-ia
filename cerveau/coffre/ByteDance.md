@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-13"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13
+  - community/Alibaba
 ---
 
 # ByteDance
@@ -18,4 +18,4 @@ tags:
 - [[Veille France 2026-12-14]] - `references` [EXTRACTED]
 - [[梁汝波]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-13
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

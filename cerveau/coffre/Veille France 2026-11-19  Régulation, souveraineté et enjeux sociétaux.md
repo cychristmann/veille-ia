@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t3.md"
 type: "document"
-community: "Veille France 2026-12-11"
+community: "ARTEX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/ARTEX
 ---
 
 # Veille France 2026-11-19 : Régulation, souveraineté et enjeux sociétaux
@@ -16,4 +16,4 @@ tags:
 - [[Qwant]] - `references` [EXTRACTED]
 - [[Shadow]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/ARTEX

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0103.md"
 type: "document"
-community: "AI Act"
+community: "GPT-6.2 Cyber"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/GPT-62_Cyber
 ---
 
 # Feuilleton: Déploiement et capacités du modèle GPT-6.2 Cyber d'OpenAI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GPT-6.2 Cyber]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Act
+#graphify/document #graphify/EXTRACTED #community/GPT-62_Cyber

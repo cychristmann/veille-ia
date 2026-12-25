@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-15-1.md"
-type: "document"
-community: "NVIDIA MPS"
+source_file: "feuilletons/f-0065.md"
+type: "concept"
+community: "Reuters"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/Reuters
 ---
 
 # Reuters
@@ -19,4 +19,4 @@ tags:
 - [[Veille France 2026-12-22  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/concept #graphify/EXTRACTED #community/Reuters

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "concept"
-community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
+community: "Veille France 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+  - community/Veille_France_2026-12-02
 ---
 
 # Meta-Crux AI TPU Deal
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02

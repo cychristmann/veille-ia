@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[2026 APAC Tech and Engineering Intelligence Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t7.md
-- [[Veille Chine 2026-12-14  Autres articles]] - document - veilles/veille-ia-cn-2026-12-14-t7.md
+- [[AI-powered attacks]] - concept - veilles/veille-ia-us-2026-12-24-t2.md
+- [[Veille États-Unis 2026-12-24  Sécurité et cyberattaques]] - document - veilles/veille-ia-us-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 

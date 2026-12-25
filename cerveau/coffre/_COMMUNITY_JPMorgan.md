@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # JPMorgan
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Transparency Initiative]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Agent Pay]] - concept - dossiers/2026-11-17-2.md
-- [[Charte municipale sur l'utilisation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[ChatGPT Pro]] - concept - dossiers/2026-11-17-2.md
-- [[ChatGPT Wallet]] - code - feuilletons/f-0019.md
-- [[Dinan (Municipality)]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Mastercard]] - code - feuilletons/f-0019.md
-- [[Veille France 2026-11-21  Politique & gouvernance]] - document - veilles/veille-ia-fr-2026-11-21-t1.md
-- [[Verifiable Intent]] - concept - dossiers/2026-11-17-2.md
+- [[ASML Holding]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[Canto-2]] - concept - veilles/veille-ia-cn-2026-11-26-t5.md
+- [[Feuilleton ASML augmente sa capacité de production pour répondre à la demande IA]] - document - feuilletons/f-0044.md
+- [[Hyundai Card]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
+- [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
+- [[SID-2]] - concept - feuilletons/f-0031.md
+- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - document - veilles/veille-ia-cn-2026-11-26-t5.md
+- [[Veille France 2026-12-23  Financement & marché]] - document - veilles/veille-ia-fr-2026-12-23-t2.md
+- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +28,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Cisco]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Federal AI Agency]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22  Régulation, fiscalité et gouvernance publique]]
 
 ## Top bridge nodes
-- [[ChatGPT Wallet]] - degree 8, connects to 4 communities
-- [[Mastercard]] - degree 4, connects to 1 community
-- [[AI Transparency Initiative]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-21  Politique & gouvernance]] - degree 3, connects to 1 community
+- [[JPMorgan]] - degree 12, connects to 7 communities
+- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 2 communities
+- [[ASML Holding]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - degree 3, connects to 1 community
+- [[SID-2 Agentic Search Model]] - degree 2, connects to 1 community

@@ -41,13 +41,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Model Context Protocol]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 - 1 edge to [[_COMMUNITY_AI Gateway]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Ogletree Deakins Doubles Down on AI Training for First-Years]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_2]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-29]] - degree 23, connects to 6 communities

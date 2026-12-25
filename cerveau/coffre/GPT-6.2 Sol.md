@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/AI_Act
 ---
 
 # GPT-6.2 Sol
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

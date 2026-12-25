@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-17 : Intégration d'IA"
+community: "Studocu Ace"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Intégration_dIA
+  - community/Studocu_Ace
 ---
 
 # PentAGI
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Intégration_dIA
+#graphify/concept #graphify/EXTRACTED #community/Studocu_Ace

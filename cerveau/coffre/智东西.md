@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-14-t2.md"
+source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
 type: "concept"
 community: "Veille Chine 2026-12-14 : Grands modèles et multimodalité"
 tags:

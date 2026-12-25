@@ -2724,7 +2724,7 @@
    "id": "2026-12-22-1",
    "date": "2026-12-22",
    "echeance": "2026-12-25",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Anthropic",
    "sections": [
     "dev"
@@ -2740,13 +2740,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 18,
+   "resolu_le": "2026-12-25"
   },
   {
    "id": "2026-12-22-2",
    "date": "2026-12-22",
    "echeance": "2026-12-25",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Gemini",
    "sections": [
     "fr",
@@ -2766,13 +2768,15 @@
    "probabilite_ia": 0.74,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 16,
+   "resolu_le": "2026-12-25"
   },
   {
    "id": "2026-12-22-3",
    "date": "2026-12-22",
    "echeance": "2026-12-25",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Microsoft",
    "sections": [
     "fr"
@@ -2788,7 +2792,9 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 3,
+   "resolu_le": "2026-12-25"
   },
   {
    "id": "2026-12-23-1",
@@ -2930,6 +2936,76 @@
    "phrase_ia": "",
    "rejoue": false,
    "probabilite_ia": 0.66,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-25-1",
+   "date": "2026-12-25",
+   "echeance": "2026-12-28",
+   "statut": "en_cours",
+   "entite": "Anthropic",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 9,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Anthropic : au moins 9 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Anthropic montre une forte dynamique dans les outils & code (14/20 succès) et les dernières semaines ont vu plusieurs annonces de modèles Anthropic, mais le pic de mentions semble déjà atteint, ce qui rend le plafond de 13 articles plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-25-2",
+   "date": "2026-12-25",
+   "echeance": "2026-12-28",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 19,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Gemini : au plus 19 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Gemini a récemment reçu une mise à jour majeure annoncée pour fin de mois, ce qui devrait stimuler les mentions dans toutes les sections, dépassant le seuil minimal de 16 articles.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.72,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-25-3",
+   "date": "2026-12-25",
+   "echeance": "2026-12-28",
+   "statut": "en_cours",
+   "entite": "NVIDIA",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 5,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "NVIDIA : au plus 5 articles (France) sur les 3 prochains jours",
+   "raisonnement": "NVIDIA en France est en baisse après la sortie d'une nouvelle carte graphique qui a reçu peu de couverture locale ; le plafond de 5 articles (au plus) semble réaliste compte tenu du faible engouement récent.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.59,
    "probabilite_stat": 0.68,
    "historique": "14/20",
    "methode": "melange"

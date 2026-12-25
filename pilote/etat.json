@@ -4,30 +4,34 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-24 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-25 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
     "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-18"
+    "reprise_refusee": "2026-12-25"
    },
    "InfoWorld": {
     "depuis": "2026-12-24",
     "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits"
+   },
+   "Korben": {
+    "depuis": "2026-12-25",
+    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
    }
   },
   "cn": {
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-24 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-25 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-24 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-25 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -51,7 +55,7 @@
    "Embrace The Red": {
     "depuis": "2026-12-15",
     "motif": "abandonné : aucun article publié depuis le 2026-10-13",
-    "dernier_essai": "2026-12-24 : répond, mais rien publié depuis le 2026-10-13"
+    "dernier_essai": "2026-12-25 : répond, mais rien publié depuis le 2026-10-13"
    }
   }
  },
@@ -883,24 +887,54 @@
    "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits",
    "raison": "« InfoWorld » est hors sujet et n'apporte aucun article pertinent depuis 7 nuits ; la pause doit être maintenue.",
    "resultat": ""
+  },
+  {
+   "date": "2026-12-25",
+   "action": "adopter",
+   "section": "dev",
+   "source": "explainx.ai",
+   "motif": "14 article(s) retenu(s) en 7 nuits d'essai, 9 écarté(s), 0 panne(s)",
+   "raison": "Explainx.ai a déjà prouvé sa fiabilité avec 14 articles retenus en 7 nuits, il faut donc l’adopter pour enrichir la section Outils & code.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-25",
+   "action": "adopter",
+   "section": "fr",
+   "source": "lefilia.fr",
+   "motif": "2 article(s) retenu(s) en 7 nuits d'essai, 1 écarté(s), 0 panne(s)",
+   "raison": "Lefilia.fr a fourni des articles pertinents sans panne ; l’ajouter renforce la diversité des sources françaises.",
+   "resultat": "gardé dans la veille"
+  },
+  {
+   "date": "2026-12-25",
+   "action": "annuler_reglage",
+   "section": "dev",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score 79.4/100 sur 5 nuits, contre 78.4 avant (+1.0 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-25",
+   "action": "pause",
+   "section": "dev",
+   "source": "Korben",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Korben produit surtout du hors‑sujet ; la pause améliore la pertinence de la section Outils & code.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-25",
+   "action": "decouvrir",
+   "section": "cn",
+   "source": "médias Chine",
+   "motif": "liens directs sous 30 % depuis 3 nuits (24 %, 24 %, 22 %) : recherche ciblée",
+   "raison": "Les liens directs en Chine sont sous 30 % depuis trois nuits, il faut donc découvrir de nouveaux médias chinois pour améliorer ce taux.",
+   "resultat": "aucun nouveau média intéressant trouvé"
   }
  ],
- "essais": {
-  "dev": {
-   "explainx.ai": {
-    "depuis": "2026-12-18",
-    "domaine": "explainx.ai",
-    "raison": "60% d'articles IA, très actif, source spécialisée dans les outils IA."
-   }
-  },
-  "fr": {
-   "lefilia.fr": {
-    "depuis": "2026-12-18",
-    "domaine": "lefilia.fr",
-    "raison": "Flux très actif avec 78% d'articles IA, titres pertinents et source reconnue en presse francophone."
-   }
-  }
- },
+ "essais": {},
  "lecons": [
   {
    "date": "2026-12-08",
@@ -953,7 +987,7 @@
   "dev": {
    "part_google": 0.35,
    "marge": 1.8,
-   "garantie": 0.2
+   "garantie": 0.4
   },
   "us": {
    "part_google": 1.0,
@@ -972,15 +1006,6 @@
   }
  },
  "experiences": {
-  "dev": {
-   "param": "garantie",
-   "avant": 0.4,
-   "apres": 0.2,
-   "base": 78.4,
-   "seuil": 2.0,
-   "depuis": "2026-12-20",
-   "hypothese": "Diminuer les places réservées aux médias déjà suivis à 0,2 favorise la découverte de nouveaux médias et devrait augmenter le taux de liens directs."
-  },
   "cn": {
    "param": "garantie",
    "avant": 0.4,
@@ -1251,6 +1276,19 @@
    "fin": "2026-12-23",
    "score_apres": 78.8,
    "verdict": "annule"
+  },
+  {
+   "param": "garantie",
+   "avant": 0.4,
+   "apres": 0.2,
+   "base": 78.4,
+   "seuil": 2.0,
+   "depuis": "2026-12-20",
+   "hypothese": "Diminuer les places réservées aux médias déjà suivis à 0,2 favorise la découverte de nouveaux médias et devrait augmenter le taux de liens directs.",
+   "section": "dev",
+   "fin": "2026-12-25",
+   "score_apres": 79.4,
+   "verdict": "annule"
   }
  ],
  "sections_passees": [
@@ -1294,6 +1332,6 @@
   }
  ],
  "decouvertes_ciblees": {
-  "cn": "2026-12-16"
+  "cn": "2026-12-25"
  }
 }

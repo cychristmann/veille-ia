@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-23 (T1)"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-23_T1
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # AI Cyberattack
@@ -19,4 +19,4 @@ tags:
 - [[NCSC]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-23_T1
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

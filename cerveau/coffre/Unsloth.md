@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-02"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-12-02
+  - community/AMD
 ---
 
 # Unsloth
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AMD]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-12-02
+#graphify/concept #graphify/INFERRED #community/AMD

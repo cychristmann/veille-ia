@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-28-t2.md"
+source_file: "veilles/veille-ia-cn-2026-11-26-t3.md"
 type: "concept"
 community: "Apple"
 tags:

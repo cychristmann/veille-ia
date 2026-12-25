@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-15 T6"
+community: "Zscaler"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-12-15_T6
+  - community/Zscaler
 ---
 
 # Ethereum
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 - [[Vitalik Buterin]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-12-15_T6
+#graphify/concept #graphify/INFERRED #community/Zscaler

@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0104.md"
+source_file: "veilles/veille-ia-cn-2026-12-16-t6.md"
 type: "concept"
 community: "METR"
 tags:
@@ -17,7 +17,6 @@ tags:
 - [[Claude Sonnet]] - `references` [EXTRACTED]
 - [[Dossier Risques d’autonomie et de tricherie chez Anthropic]] - `references` [EXTRACTED]
 - [[Dossier Risques d’autonomie incontrôlée chez Anthropic]] - `references` [EXTRACTED]
-- [[METR Report]] - `references` [EXTRACTED]
 - [[Model 4]] - `references` [EXTRACTED]
 - [[Neel Nanda]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]

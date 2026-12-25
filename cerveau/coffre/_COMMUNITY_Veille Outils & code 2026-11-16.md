@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Feuilleton Replit acquiert Cline]] - document - feuilletons/f-0094.md
-- [[GPT]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
-- [[HappyWan]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[Perplexity for Engineering]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
-- [[Replit]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
-- [[Veille Chine 2026-12-17]] - document - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[Veille Outils & code 2026-12-18]] - document - veilles/veille-ia-dev-2026-12-18-t1.md
-- [[中科创达 (ThunderSoft)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
-- [[慧为智能 (Huiwei Intelligent)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
-- [[炬芯科技 (Actions Semiconductor)]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
-- [[虎鲸文娱]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[鲸锐 AI]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Maddyness]] - concept - feuilletons/f-0022.md
+- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
 - 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_2]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Feuilleton  Sam Altman réclame une agence fédérale américaine de régulation de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_2]]
+- 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
 
 ## Top bridge nodes
-- [[Perplexity for Engineering]] - degree 5, connects to 3 communities
-- [[Veille Chine 2026-12-17]] - degree 7, connects to 2 communities
-- [[Replit]] - degree 4, connects to 1 community
-- [[HappyWan]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-27]] - degree 22, connects to 11 communities

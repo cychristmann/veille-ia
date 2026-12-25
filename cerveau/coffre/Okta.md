@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "AI Act"
+community: "Agentic AI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Agentic_AI
 ---
 
 # Okta
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier Escalade des cyber-attaques assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Act
+#graphify/code #graphify/EXTRACTED #community/Agentic_AI

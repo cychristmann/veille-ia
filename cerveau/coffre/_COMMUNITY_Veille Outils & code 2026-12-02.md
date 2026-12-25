@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Veille Outils & code 2026-12-02
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
-- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
-- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
-- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_T-Head]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02  Économie, marché et compétitivité IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_Apple AI Agent]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 2 edges to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Tracebit]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 
 ## Top bridge nodes
-- [[AMD]] - degree 14, connects to 8 communities
-- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities
-- [[Feuilleton 0038]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-30]] - degree 12, connects to 5 communities
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
+- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

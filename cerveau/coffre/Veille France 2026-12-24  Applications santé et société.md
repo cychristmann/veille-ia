@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-24-t3.md"
 type: "document"
-community: "DOJ"
+community: "Technical Marking"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DOJ
+  - community/Technical_Marking
 ---
 
 # Veille France 2026-12-24 : Applications santé et société
@@ -17,4 +17,4 @@ tags:
 - [[IA et bien-être animal]] - `references` [EXTRACTED]
 - [[Impact de l'IA sur l'emploi]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DOJ
+#graphify/document #graphify/EXTRACTED #community/Technical_Marking

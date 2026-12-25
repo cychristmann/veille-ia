@@ -28,14 +28,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
 - 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_YouTube]]
 - 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-05]] - degree 19, connects to 8 communities

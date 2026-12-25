@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
-- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
-- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
-- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
-- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
-- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Seneca]] - concept - dossiers/2026-12-12-3.md
-- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
-- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
-- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
+- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +25,3 @@ members: 10
 TABLE source_file, type FROM #community/Dossier_Drones_IA_Seneca_AX-1
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société_1]]
-
-## Top bridge nodes
-- [[Foro3D]] - degree 4, connects to 2 communities
-- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

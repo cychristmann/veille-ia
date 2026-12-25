@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05 (t3)"
+community: "无界进化 (INFevo)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05_t3
+  - community/无界进化_INFevo
 ---
 
 # Veille Outils & code 2026-12-05 (t3)
@@ -17,4 +17,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Rex]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t3
+#graphify/document #graphify/EXTRACTED #community/无界进化_INFevo

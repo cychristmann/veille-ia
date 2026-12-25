@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-14-t1.md"
+source_file: "dossiers/2026-12-13-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+community: "Veille Outils & code 2026-12-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/Veille_Outils__code_2026-12-20
 ---
 
 # DeepSeek Flash
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-15  Modèles et performances]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20

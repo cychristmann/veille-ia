@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-24 : Benchmarks, Tests & Évaluations"
+community: "AI Gateway"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
+  - community/AI_Gateway
 ---
 
 # Veille Outils & code 2026-12-24 : Benchmarks, Tests & Évaluations
@@ -15,4 +15,4 @@ tags:
 - [[Ethereum Foundation AI Coding Benchmark]] - `references` [EXTRACTED]
 - [[Rambler Bench]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
+#graphify/document #graphify/EXTRACTED #community/AI_Gateway

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Risques et dysfonctionnements liés à l'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t6.md
-- [[Veille France 2026-11-20  Autres articles]] - document - veilles/veille-ia-fr-2026-11-20-t6.md
+- [[AI-powered Malware]] - concept - veilles/veille-ia-sec-2026-12-24-t1.md
+- [[Veille Sécurité IA 2026-12-24  Weaponisation IA et malware]] - document - veilles/veille-ia-sec-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

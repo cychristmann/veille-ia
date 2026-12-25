@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t5.md"
 type: "concept"
-community: "Veille France 2026-12-12 : Régulation & Politiques"
+community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-12__Régulation__Politiques
+  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
 ---
 
 # Build generative AI apps with guardrails users can trust
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-10 (T5)]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-12__Régulation__Politiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance

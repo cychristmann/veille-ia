@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille États-Unis 2026-11-28 : Éducation et institutions
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[23 predictions for AI in 2027 and what they mean for you]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Can Google win the AI race without killing its cash cow]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Veille États-Unis 2026-12-22  Autres articles]] - document - veilles/veille-ia-us-2026-12-22-t6.md
+- [[ABB]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[HiPerGuard 34,5 kV]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Intelleqt]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - document - veilles/veille-ia-us-2026-11-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,9 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Meta]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - degree 2, connects to 1 community

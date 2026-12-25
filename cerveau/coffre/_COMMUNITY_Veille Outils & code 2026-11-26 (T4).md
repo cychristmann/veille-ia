@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Outils & code 2026-11-26 (T4)
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
-- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Veille Chine 2026-12-09]] - document - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[北京市促进人工智能+视听”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[新老侨商广西南宁共话AI时代跨境合作]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[第三届“京沪论坛”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[较真局 AI学习机批改出错算不算产品缺陷？]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +20,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-26_T4
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-
-## Top bridge nodes
-- [[Hub]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community

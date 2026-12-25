@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-24-t5.md"
 type: "document"
-community: "Sécurité et risques de l'IA"
+community: "Intimissimi"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/Intimissimi
 ---
 
 # Veille Sécurité IA 2026-12-24 : Deepfake et ingénierie sociale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Deepfake Scams]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Intimissimi

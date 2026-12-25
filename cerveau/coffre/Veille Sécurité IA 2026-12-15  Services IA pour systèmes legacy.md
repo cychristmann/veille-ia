@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-15-t2.md"
 type: "document"
-community: "248 Ventures"
+community: "Veille États-Unis 2026-11-20 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/248_Ventures
+  - community/Veille_États-Unis_2026-11-20__Autres_articles
 ---
 
 # Veille Sécurité IA 2026-12-15 : Services IA pour systèmes legacy
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Kyndryl]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/248_Ventures
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Autres_articles

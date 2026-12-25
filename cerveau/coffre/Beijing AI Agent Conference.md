@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t6.md"
 type: "concept"
-community: "Beijing AI Agent Conference"
+community: "Canadian Medical Association"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_AI_Agent_Conference
+  - community/Canadian_Medical_Association
 ---
 
 # Beijing AI Agent Conference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference
+#graphify/concept #graphify/EXTRACTED #community/Canadian_Medical_Association

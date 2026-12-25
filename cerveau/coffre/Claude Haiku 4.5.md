@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Claude Haiku 4.5"
+community: "Corée du Sud : démission du ministre de l'Education après un scandale de triche à l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Haiku_45
+  - community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA
 ---
 
 # Claude Haiku 4.5
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Haiku_45
+#graphify/concept #graphify/EXTRACTED #community/Corée_du_Sud__démission_du_ministre_de_lEducation_après_un_scandale_de_triche_à_lIA

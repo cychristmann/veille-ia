@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-19"
+community: "Tracebit"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/Tracebit
 ---
 
 # Veille France 2026-12-14 : Sécurité et cybermenaces liées à l’IA
@@ -14,4 +14,4 @@ tags:
 - [[La sécurisation des données pour l'IA reste un coût indésirable]] - `cites` [EXTRACTED]
 - [[Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/document #graphify/EXTRACTED #community/Tracebit

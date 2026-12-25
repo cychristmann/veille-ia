@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI Automation]] - concept - dossiers/2026-11-17-3.md
-- [[Job Market]] - concept - dossiers/2026-11-17-3.md
-- [[Policy Responses]] - concept - dossiers/2026-11-17-3.md
+- [[AWS Fargate]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Amazon S3]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Deep Insight]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

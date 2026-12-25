@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t5.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
+community: "Muse"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+  - community/Muse
 ---
 
 # Veille États-Unis 2026-12-13 : Recherche et Avancées Scientifiques
@@ -16,4 +16,4 @@ tags:
 - [[LLM Training]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+#graphify/document #graphify/EXTRACTED #community/Muse

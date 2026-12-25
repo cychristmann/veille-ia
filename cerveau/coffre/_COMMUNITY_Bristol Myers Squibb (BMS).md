@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Bristol Myers Squibb (BMS)
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[Bailey]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Bank of England]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
 
 ## Live Query (requires Dataview plugin)
 

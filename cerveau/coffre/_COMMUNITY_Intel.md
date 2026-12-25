@@ -9,7 +9,7 @@ members: 10
 
 ## Members
 - [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Foxconn]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
 - [[Intel]] - concept - dossiers/2026-12-19-2.md
 - [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
 - [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
@@ -27,11 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Dossier  Désactivation à distance des puces IA]]
 - 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
+- 1 edge to [[_COMMUNITY_AMD]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
 
 ## Top bridge nodes
 - [[Intel]] - degree 10, connects to 4 communities

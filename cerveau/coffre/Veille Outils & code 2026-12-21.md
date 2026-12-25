@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t5.md"
 type: "document"
-community: "Federal Reserve"
+community: "Veille Outils & code 2026-12-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_Outils__code_2026-12-21
 ---
 
 # Veille Outils & code 2026-12-21
@@ -23,4 +23,4 @@ tags:
 - [[OpenPhysics-Bench]] - `references` [EXTRACTED]
 - [[Ory]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-21

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t1.md"
 type: "document"
-community: "Comité d'experts français"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Lenovo
 ---
 
 # Veille États-Unis 2026-11-19 : Financement et mouvements de marché
@@ -18,4 +18,4 @@ tags:
 - [[Lenovo]] - `references` [EXTRACTED]
 - [[Noetik]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/Lenovo

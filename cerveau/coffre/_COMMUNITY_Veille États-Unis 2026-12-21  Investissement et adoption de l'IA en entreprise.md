@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Bank of America]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
-- [[Brian Moynihan]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
-- [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - document - veilles/veille-ia-us-2026-12-21-t4.md
+- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

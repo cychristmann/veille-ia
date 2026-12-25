@@ -1,15 +1,16 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # GPT-6 Astra
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[Auto-Review]] - code - dossiers/2026-12-21-1.md
 - [[Business Hub]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
+- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
 - [[EIM1]] - concept - veilles/veille-ia-fr-2026-12-21-t1.md
 - [[Feuilleton  OpenAI reprend l'utilisation d'une IA expérimentale]] - document - feuilletons/f-0102.md
 - [[GPT-6 Astra]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
@@ -27,6 +28,7 @@ members: 21
 - [[Veille Outils & code 2026-11-12  Coût, tokenomics et optimisation]] - document - veilles/veille-ia-dev-2026-11-12-t3.md
 - [[Veille Outils & code 2026-11-22 (t4)]] - document - veilles/veille-ia-dev-2026-11-22-t4.md
 - [[Veille Outils & code 2026-11-27 (T4)]] - document - veilles/veille-ia-dev-2026-11-27-t4.md
+- [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - document - veilles/veille-ia-dev-2026-12-06-t4.md
 - [[Veille États-Unis 2026-12-20  Applications et innovations]] - document - veilles/veille-ia-us-2026-12-20-t4.md
 - [[Veille États-Unis 2026-12-21  Incidents d'agents OpenAI]] - document - veilles/veille-ia-us-2026-12-21-t1.md
 
@@ -39,29 +41,30 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
 - 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Muse]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-09]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_GPT-6.2 Cyber]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13_1]]
+- 1 edge to [[_COMMUNITY_Tracebit]]
+- 1 edge to [[_COMMUNITY_AI Act_1]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Shield AI]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
 
 ## Top bridge nodes
-- [[GPT-6 Astra]] - degree 20, connects to 12 communities
+- [[GPT-6 Astra]] - degree 20, connects to 11 communities
 - [[EIM1]] - degree 10, connects to 3 communities
 - [[Veille France 2026-11-19]] - degree 6, connects to 3 communities
 - [[Veille Outils & code 2026-11-27 (T4)]] - degree 4, connects to 3 communities
-- [[Business Hub]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - degree 4, connects to 2 communities

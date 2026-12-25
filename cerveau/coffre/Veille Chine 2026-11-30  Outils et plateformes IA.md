@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "document"
-community: "Amazon"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
@@ -21,4 +21,4 @@ tags:
 - [[iFlytek (科大讯飞)]] - `references` [EXTRACTED]
 - [[openKylin]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

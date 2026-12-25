@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "document"
-community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
+community: "Veille France 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+  - community/Veille_France_2026-12-02
 ---
 
 # Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI-SpaceX Cursor Agreement]] - `references` [EXTRACTED]
 - [[Step 5]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02

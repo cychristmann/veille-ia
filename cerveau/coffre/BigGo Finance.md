@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Claude Haiku 4.5"
+community: "Ming-Chi Kuo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Haiku_45
+  - community/Ming-Chi_Kuo
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Haiku_45
+#graphify/concept #graphify/EXTRACTED #community/Ming-Chi_Kuo

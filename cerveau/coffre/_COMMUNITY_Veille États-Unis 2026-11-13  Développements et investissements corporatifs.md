@@ -1,17 +1,23 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Veille États-Unis 2026-11-13 : Développements et investissements corporatifs
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
 - [[4RISE]] - code - veilles/veille-ia-us-2026-11-13-t1.md
 - [[AI Memory Tools]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[CrewAI]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[DataRobot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Flue]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Google ADK 2.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 - [[Harika Gajjela]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Haystack 3.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 - [[Missionforce Foundry]] - code - veilles/veille-ia-us-2026-12-01-t5.md
+- [[Neo4j]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 - [[Penguin Solutions]] - code - veilles/veille-ia-us-2026-11-13-t1.md
 - [[Salesforce]] - code - veilles/veille-ia-us-2026-11-13-t1.md
 - [[Sino Biological]] - code - veilles/veille-ia-us-2026-11-13-t1.md
@@ -26,17 +32,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Cisco_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_Meta]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Cisco]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_Feuilleton Amazon lève 13 milliards de dollars]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - degree 9, connects to 6 communities
-- [[Salesforce]] - degree 8, connects to 5 communities
+- [[Salesforce]] - degree 8, connects to 4 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
-community: "US Congress"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Claude
 ---
 
 # Xi Jinping
@@ -16,4 +16,4 @@ tags:
 - [[Trump]] - `references` [EXTRACTED]
 - [[WAIC 2026]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Congress
+#graphify/concept #graphify/EXTRACTED #community/Claude

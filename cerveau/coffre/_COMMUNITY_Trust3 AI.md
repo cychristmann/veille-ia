@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Sécurité IA 2026-12-23 (T4)]] - document - veilles/veille-ia-sec-2026-12-23-t4.md
+- [[LlamaFactory]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

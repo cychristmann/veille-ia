@@ -1,29 +1,37 @@
 ---
 type: community
-members: 16
+members: 24
 ---
 
 # AI Act
 
-**Members:** 16 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AI Development Lab]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
-- [[Airia Control Plane]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
-- [[Claude Constitution]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
-- [[Daybreak Program]] - concept - dossiers/2026-12-23-3.md
-- [[Daybreak Red]] - concept - dossiers/2026-12-22-2.md
-- [[ExploitBench Plus]] - concept - dossiers/2026-12-23-3.md
-- [[Feuilleton Déploiement et capacités du modèle GPT-6.2 Cyber d'OpenAI]] - document - feuilletons/f-0103.md
-- [[GPT-6.2 Cyber]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
-- [[Kimi K3.2 Flash]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
-- [[LangChain]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
-- [[Le Big Data]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
-- [[Veille France 2026-12-22]] - document - veilles/veille-ia-fr-2026-12-22-t4.md
-- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - document - veilles/veille-ia-sec-2026-12-22-t4.md
-- [[Veille Sécurité IA 2026-12-23 (T3)]] - document - veilles/veille-ia-sec-2026-12-23-t3.md
-- [[Voxtral 3.1]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
-- [[freee]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[AI Act]] - concept - dossiers/2026-11-16-3.md
+- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - document - dossiers/2026-12-01-1.md
+- [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
+- [[Article 27]] - concept - dossiers/2026-11-17-1.md
+- [[Article 50]] - concept - dossiers/2026-11-17-1.md
+- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Code of Practice on Transparency of AI-Generated Content]] - document - dossiers/2026-12-01-1.md
+- [[Consultation publique]] - concept - dossiers/2026-11-17-1.md
+- [[Digital Omnibus on AI]] - document - dossiers/2026-12-01-1.md
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
+- [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - document - feuilletons/f-0022.md
+- [[Formal]] - concept - dossiers/2026-12-18-3.md
+- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
+- [[JDN]] - concept - feuilletons/f-0022.md
+- [[Journal du Net]] - concept - dossiers/2026-12-09-2.md
+- [[Journaldunet]] - concept - dossiers/2026-11-17-1.md
+- [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - document - dossiers/2026-12-01-1.md
+- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[Veille France 2026-12-17  Régulation et éthique]] - document - veilles/veille-ia-fr-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,19 +41,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Agentic AI]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_ARTEX_1]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-22]] - degree 9, connects to 4 communities
-- [[GPT-6.2 Cyber]] - degree 10, connects to 2 communities
-- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - degree 3, connects to 2 communities
-- [[Kimi K3.2 Flash]] - degree 3, connects to 1 community
-- [[Claude Constitution]] - degree 2, connects to 1 community
+- [[AI Act]] - degree 24, connects to 9 communities
+- [[Boursorama]] - degree 4, connects to 3 communities
+- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 1 community
+- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 1 community
+- [[Formal]] - degree 5, connects to 1 community

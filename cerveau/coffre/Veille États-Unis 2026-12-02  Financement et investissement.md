@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t3.md"
 type: "document"
-community: "ChatGPT Wallet"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT_Wallet
+  - community/FBI
 ---
 
 # Veille États-Unis 2026-12-02 : Financement et investissement
@@ -15,4 +15,4 @@ tags:
 - [[Discovery Loop]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT_Wallet
+#graphify/document #graphify/EXTRACTED #community/FBI

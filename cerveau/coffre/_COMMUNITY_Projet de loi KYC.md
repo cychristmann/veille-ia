@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Congrès américain]] - concept - feuilletons/f-0079.md
-- [[Projet de loi KYC]] - concept - feuilletons/f-0079.md
+- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
+- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
 
 ## Live Query (requires Dataview plugin)
 

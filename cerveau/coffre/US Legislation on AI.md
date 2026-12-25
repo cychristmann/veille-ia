@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-10-1.md"
+source_file: "veilles/veille-ia-cn-2026-12-10-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-19 : Financement et marché"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19__Financement_et_marché
+  - community/Veille_Chine_2026-12-01
 ---
 
 # US Legislation on AI
@@ -23,4 +23,4 @@ tags:
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - `references` [EXTRACTED]
 - [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19__Financement_et_marché
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Google"
+community: "Adobe MAX 2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Adobe_MAX_2026
 ---
 
 # AI Co-pilot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Turing Architecture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Adobe_MAX_2026

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0042.md"
 type: "document"
-community: "Snowflake"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Snowflake
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Feuilleton 0042
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Snowflake
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

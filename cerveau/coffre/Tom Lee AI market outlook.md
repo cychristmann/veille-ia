@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-15"
+community: "Veille États-Unis 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/Veille_États-Unis_2026-12-04
 ---
 
 # Tom Lee AI market outlook
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-22  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04

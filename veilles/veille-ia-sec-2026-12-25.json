@@ -1,0 +1,319 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-25T06:57:50.901642+01:00",
+  "heures": 72,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Cette veille montre une dynamique forte autour de l’IA en cybersécurité : les fournisseurs renforcent leurs offres et réalisent des acquisitions stratégiques, tandis que les attaquants exploitent l’IA pour des campagnes plus rapides et visibles. Le marché s’inquiète du risque de brèches liées à l’IA, poussant assureurs et analystes à débattre de la couverture. Parallèlement, la communauté open‑source utilise l’IA pour détecter et corriger massivement des vulnérabilités, témoignant d’une prise de conscience croissante de la nécessité de sécuriser les modèles et les outils IA.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Cette veille montre une dynamique forte autour de l’IA en cybersécurité : les fournisseurs renforcent leurs offres et réalisent des acquisitions stratégiques, tandis que les attaquants exploitent l’IA pour des campagnes plus rapides et visibles. Le marché s’inquiète du risque de brèches liées à l’IA, poussant assureurs et analystes à débattre de la couverture. Parallèlement, la communauté open‑source utilise l’IA pour détecter et corriger massivement des vulnérabilités, témoignant d’une prise de conscience croissante de la nécessité de sécuriser les modèles et les outils IA."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      8,
+      27,
+      "2026-12-24"
+    ],
+    "BleepingComputer": [
+      15,
+      4,
+      15,
+      "2026-12-24"
+    ],
+    "SecurityWeek": [
+      10,
+      3,
+      10,
+      "2026-12-24"
+    ],
+    "Dark Reading": [
+      50,
+      5,
+      10,
+      "2027-02-09"
+    ],
+    "The Register (sécurité)": [
+      50,
+      4,
+      6,
+      "2026-12-24"
+    ],
+    "Help Net Security": [
+      10,
+      6,
+      10,
+      "2026-12-24"
+    ],
+    "CSO Online": [
+      20,
+      10,
+      15,
+      "2026-12-24"
+    ],
+    "Schneier on Security": [
+      10,
+      2,
+      2,
+      "2026-12-24"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      3,
+      "2026-12-24"
+    ],
+    "UnderNews": [
+      20,
+      1,
+      4,
+      "2026-12-23"
+    ],
+    "Google Actualités": [
+      100,
+      51,
+      51,
+      "2026-12-25"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Offres et acquisitions IA en cybersécurité",
+      "resume": "Les grands acteurs de la cybersécurité renforcent leurs portefeuilles IA : nomination de responsables IA, hausse de la valorisation des actions, partenariat pour des services d’évaluation IA et acquisitions de sociétés spécialisées.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Acquisition strategique majeure integrant des tests d attaque propulses par l IA.",
+          "couverture": 1,
+          "titre": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+          "date": "2026-12-24T10:45:53+00:00",
+          "resume": "Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform. The acquisition is intended “to unite ",
+          "titre_fr": "Palo Alto Networks va acquérir Terra Security pour ajouter des tests d'attaque pilotés par l'IA à Cortex"
+        },
+        {
+          "note": 8,
+          "motif": "Rachat important d une entreprise de securite IA par un acteur majeur du domaine.",
+          "couverture": 1,
+          "titre": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+          "date": "2026-12-24T08:59:53+00:00",
+          "resume": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+          "titre_fr": "Palo Alto Networks prévoit d'acquérir Terra Security dans le cadre d'une transaction estimée à 500 millions de dollars"
+        },
+        {
+          "note": 5,
+          "motif": "Partenariat commercial pour la revente de services de securite de l IA.",
+          "couverture": 1,
+          "titre": "SB OAI Japan and SB C&S Partner to Resell AI Security Assessment Services, Starting With Intrusion Feasibility Assessment",
+          "source": "BigGo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03cG55dzdmYnYyaVZBdllnUmFMY0g2b2FsVnBwN0FMeGh2S3h1WmpYZjQ0SFpsd0RPZVlyMFFGaXJKSW02MjI0SUdWa291ZTNSWWtIR2wwd0piUVNMN2VQMERNSU9XRi1BQ2tiWWJuZHNZWThRQ0E?oc=5",
+          "date": "2026-12-24T22:55:00+00:00",
+          "resume": "",
+          "titre_fr": "SB OAI Japan et SB C&S s'associent pour revendre des services d'évaluation de la sécurité IA, à commencer par l'évaluation de la faisabilité d'intrusion"
+        },
+        {
+          "note": 4,
+          "motif": "Analyse financiere basee sur la demande globale, sans detail technique concret.",
+          "couverture": 1,
+          "titre": "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
+          "source": "Yahoo Finance",
+          "lien": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-231505075.html",
+          "date": "2026-12-24T23:15:05+00:00",
+          "resume": "The updated analyst narrative on Palo Alto Networks centers on a modest fair value move from US$418.88 to US$436.18, signaling a slightly higher price target in the latest model. This shift comes as ...",
+          "titre_fr": "L'action de Palo Alto Networks (PANW) bénéficie d'une hausse de juste valeur grâce à la demande de sécurité IA"
+        },
+        {
+          "note": 3,
+          "motif": "Mesure interne locale sans impact technique majeur sur la securite globale de l IA.",
+          "couverture": 1,
+          "titre": "Four Major Financial Holding Companies Appoint Inclusive Finance Officers and Strengthen AI Security",
+          "source": "조선일보",
+          "lien": "https://www.msn.com/en-xl/money/personalfinance/four-major-financial-holding-companies-appoint-inclusive-finance-officers-and-strengthen-ai-security/ar-AA2kiw2T",
+          "date": "2026-12-25T03:03:51+00:00",
+          "resume": "KB, Shinhan, Hana and Woori — have placed emphasis on inclusive finance supporting financially vulnerable groups and strengthening information security in preparation for the artificial intelligence ...",
+          "titre_fr": "Quatre grandes sociétés de portefeuille financier nomment des responsables de la finance inclusive et renforcent la sécurité de l'IA"
+        }
+      ]
+    },
+    {
+      "nom": "Attaques IA sur infrastructures et serveurs",
+      "resume": "Des groupes malveillants exploitent l’IA pour mener des attaques rapides et bruyantes, ciblant notamment des serveurs PaperCut via des zero‑day assistés par l’IA et testant des modèles sur des dépôts Hugging Face.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Attaque zero-day concrete ciblee et assistee par l IA sur des serveurs.",
+          "couverture": 1,
+          "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+          "date": "2026-12-24T08:02:50-05:00",
+          "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+          "titre_fr": "PaperCut NG et serveurs MF visés dans des attaques zero‑day assistées par l'IA"
+        },
+        {
+          "note": 8,
+          "motif": "Decouverte de recherche concrete sur des depots malveillants ciblant l infrastructure IA.",
+          "couverture": 1,
+          "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+          "date": "2026-12-24T14:54:19+05:30",
+          "resume": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+          "titre_fr": "Des chercheurs identifient plus de 40 dépôts Hugging Face utilisés pour tester des attaques contre l'infrastructure IA"
+        },
+        {
+          "note": 7,
+          "motif": "Observation technique interessante sur l evolution des attaques assistees par IA.",
+          "couverture": 1,
+          "titre": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+          "date": "2026-12-24T15:23:47+00:00",
+          "resume": "ARTEX, the AI-powered framework linked to attacks on organizations globally, may be less dangerous than its fearsome reputation suggests, according to recent research. ARTEX is an open-source pentesting framework that works with whichever LLM the operator selects. Its developer pulled its public rep",
+          "titre_fr": "Les attaquants « sacrifient la discrétion au profit de la rapidité » en utilisant le bruité ARTEX dans des attaques alimentées par l'IA"
+        }
+      ]
+    },
+    {
+      "nom": "Menaces IA diverses et analyses",
+      "resume": "Le panorama des menaces inclut des dépôts de modèles IA malveillants, un botnet mondial et des réflexions sur le risque de brèches liées à l’IA, soulignant l’inquiétude des assureurs face à ces nouvelles vulnérabilités.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Reflexion pertinente du secteur de l assurance face aux failles de securite liees a l IA.",
+          "couverture": 1,
+          "titre": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+          "source": "Dark Reading",
+          "lien": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+          "date": "2026-12-24T14:00:33+00:00",
+          "resume": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+          "titre_fr": "Alors que l'IA révèle davantage de failles, les assureurs débattent du risque de violation"
+        },
+        {
+          "note": 5,
+          "motif": "Tour d horizon generaliste mentionnant brièvement un depot de modele IA malveillant.",
+          "couverture": 1,
+          "titre": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+          "date": "2026-12-24T19:36:20+05:30",
+          "resume": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
+          "titre_fr": "ThreatsDay : détournement de la ligne d'info-signal, dépôt de modèle IA malveillant, botnet présent dans 83 pays et 17 autres histoires"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Singapore healthcare data breach impacts 1.1 million people",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-24T15:35:45-05:00",
+      "resume": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "date": "2026-12-24T20:24:22+01:00",
+      "resume": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24T21:32:30+05:30",
+      "resume": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic’s 222 Cryptography Research Results",
+      "source": "Schneier on Security",
+      "lien": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "date": "2026-12-24T12:07:46+00:00",
+      "resume": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in thi",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Attaque zero-day concrete ciblee et assistee par l IA sur des serveurs.",
+      "couverture": 1,
+      "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "2026-12-24T08:02:50-05:00",
+      "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "titre_fr": "PaperCut NG et serveurs MF visés dans des attaques zero‑day assistées par l'IA"
+    },
+    {
+      "note": 8,
+      "motif": "Acquisition strategique majeure integrant des tests d attaque propulses par l IA.",
+      "couverture": 1,
+      "titre": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+      "date": "2026-12-24T10:45:53+00:00",
+      "resume": "Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform. The acquisition is intended “to unite ",
+      "titre_fr": "Palo Alto Networks va acquérir Terra Security pour ajouter des tests d'attaque pilotés par l'IA à Cortex"
+    },
+    {
+      "note": 8,
+      "motif": "Decouverte de recherche concrete sur des depots malveillants ciblant l infrastructure IA.",
+      "couverture": 1,
+      "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-24T14:54:19+05:30",
+      "resume": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+      "titre_fr": "Des chercheurs identifient plus de 40 dépôts Hugging Face utilisés pour tester des attaques contre l'infrastructure IA"
+    },
+    {
+      "note": 8,
+      "motif": "Rachat important d une entreprise de securite IA par un acteur majeur du domaine.",
+      "couverture": 1,
+      "titre": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "date": "2026-12-24T08:59:53+00:00",
+      "resume": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+      "titre_fr": "Palo Alto Networks prévoit d'acquérir Terra Security dans le cadre d'une transaction estimée à 500 millions de dollars"
+    },
+    {
+      "note": 7,
+      "motif": "Observation technique interessante sur l evolution des attaques assistees par IA.",
+      "couverture": 1,
+      "titre": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+      "date": "2026-12-24T15:23:47+00:00",
+      "resume": "ARTEX, the AI-powered framework linked to attacks on organizations globally, may be less dangerous than its fearsome reputation suggests, according to recent research. ARTEX is an open-source pentesting framework that works with whichever LLM the operator selects. Its developer pulled its public rep",
+      "titre_fr": "Les attaquants « sacrifient la discrétion au profit de la rapidité » en utilisant le bruité ARTEX dans des attaques alimentées par l'IA"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 1,
+  "videos": null,
+  "podcasts": null
+}

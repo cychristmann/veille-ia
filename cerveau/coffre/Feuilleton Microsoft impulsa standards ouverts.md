@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "Dossier: Drones IA Seneca AX-1"
+community: "Cognition"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Drones_IA_Seneca_AX-1
+  - community/Cognition
 ---
 
 # Feuilleton: Microsoft impulsa standards ouverts
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1
+#graphify/document #graphify/EXTRACTED #community/Cognition

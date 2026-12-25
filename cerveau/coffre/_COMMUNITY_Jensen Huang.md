@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # Jensen Huang
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[AI 新业态纳税]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
@@ -14,6 +14,7 @@ members: 33
 - [[Congress Wants China Chip Limits in the Defense Bill After Nvidia’s Spy Scandal]] - document - dossiers/2026-11-15-1.md
 - [[Dossier Scandale Nvidia]] - document - dossiers/2026-11-15-1.md
 - [[Enquête Malaisie sur filiale MegaspeedNvidia]] - concept - veilles/veille-ia-fr-2026-11-13-t3.md
+- [[Feuilleton Jensen Huang et Nvidia]] - document - feuilletons/f-0001.md
 - [[Garanties financières de NVIDIA  l’entreprise aurait aidé des clients IA à payer ses GPU, Jensen Huang redoutait une « avalanche »]] - document - dossiers/2026-11-15-1.md
 - [[Gaspard de Monclin]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
 - [[Giuliano da Empoli]] - concept - veilles/veille-ia-fr-2026-11-13-t4.md
@@ -53,22 +54,22 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_NVIDIA]]
 - 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Baidu_1]]
-- 2 edges to [[_COMMUNITY_US Congress]]
-- 1 edge to [[_COMMUNITY_Datasette]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-24  Marchés financiers & Investissements]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_US Congress]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02  Économie, marché et compétitivité IA]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Infrastructure et performances techniques]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
 - 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T6)]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Federal AI Agency]]
 - 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Codex_1]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
 
 ## Top bridge nodes

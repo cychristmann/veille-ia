@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AWS Fargate]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Amazon S3]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Deep Insight]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Pan Gongsheng]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[People's Bank of China (PBOC)]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[Veille Chine 2026-12-04 Politique et régulation]] - document - veilles/veille-ia-cn-2026-12-04-t1.md
 
 ## Live Query (requires Dataview plugin)
 

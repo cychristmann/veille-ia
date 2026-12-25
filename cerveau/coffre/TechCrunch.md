@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Feuilleton : Turbulences financières d'OpenAI"
+community: "Veille États-Unis 2026-11-23 : Marchés et investissements IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__Turbulences_financières_dOpenAI
+  - community/Veille_États-Unis_2026-11-23__Marchés_et_investissements_IA
 ---
 
 # TechCrunch
@@ -14,4 +14,4 @@ tags:
 - [[Allstate]] - `cites` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-23__Marchés_et_investissements_IA

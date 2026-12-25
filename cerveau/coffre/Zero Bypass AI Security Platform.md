@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t2.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "Aurascape"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/Aurascape
 ---
 
 # Zero Bypass AI Security Platform
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aurascape]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/Aurascape

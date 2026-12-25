@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T6"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T6
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # ICAID
@@ -25,4 +25,4 @@ tags:
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 - [[boursorama.com]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

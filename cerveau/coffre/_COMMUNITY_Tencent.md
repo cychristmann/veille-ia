@@ -1,23 +1,19 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Tencent
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Cyberattaques dopées à l’IA]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA au Stade Brestois]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA autonome et cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA dans les élections espagnoles]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA et travail]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[IA norvégienne]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[International Energy Agency]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[ShellBench]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[Tidal IA ban]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
-- [[Veille France 2026-11-25]] - document - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Kaszek]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[MetaReal]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[New Era Energy]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Pampa Energía]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Texas Critical Data Centers]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Veille États-Unis 2026-12-24]] - document - veilles/veille-ia-us-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-25]] - degree 14, connects to 5 communities
+- [[Veille États-Unis 2026-12-24]] - degree 6, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Department of Energy (DOE)"
+community: "Agentic Commerce Measurement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Department_of_Energy_DOE
+  - community/Agentic_Commerce_Measurement
 ---
 
 # Agentic Commerce Measurement
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NIQ and Similarweb]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Department_of_Energy_DOE
+#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement

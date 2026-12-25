@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-23 : Agents et systèmes autonomes"
+community: "Veille Outils & code 2026-12-24 : Benchmarks, Tests & Évaluations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-23__Agents_et_systèmes_autonomes
+  - community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
 ---
 
 # FINOS CALM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-23  Agents et systèmes autonomes]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-23__Agents_et_systèmes_autonomes
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations

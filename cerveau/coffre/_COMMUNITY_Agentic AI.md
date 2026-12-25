@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Agentic AI
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
-- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
-- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
+- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
+- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Dossier  Prolifération des agents IA en entreprise]] - document - dossiers/2026-12-08-1.md
+- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
+- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
+- [[Okta]] - code - feuilletons/f-0076.md
+- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
+- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
+- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
+- 3 edges to [[_COMMUNITY_AI Act]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
 
 ## Top bridge nodes
-- [[Scott Aaronson]] - degree 2, connects to 1 community
+- [[Commission européenne]] - degree 8, connects to 5 communities
+- [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 4 communities
+- [[Okta]] - degree 3, connects to 1 community

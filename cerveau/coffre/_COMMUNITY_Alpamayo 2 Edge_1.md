@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Alpamayo 2 Edge]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
-- [[DRIVE Thor]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Sun Junhan]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
+- [[Yann LeCun]] - concept - veilles/veille-ia-cn-2026-12-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 

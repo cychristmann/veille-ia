@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Hôpitaux de Chartres]] - concept - veilles/veille-ia-fr-2026-12-21-t2.md
-- [[Veille France 2026-12-21  Santé et recherche médicale]] - document - veilles/veille-ia-fr-2026-12-21-t2.md
+- [[Deepfake Scams]] - concept - veilles/veille-ia-sec-2026-12-24-t5.md
+- [[Veille Sécurité IA 2026-12-24  Deepfake et ingénierie sociale]] - document - veilles/veille-ia-sec-2026-12-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

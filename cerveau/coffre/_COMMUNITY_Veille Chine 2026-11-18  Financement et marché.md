@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes

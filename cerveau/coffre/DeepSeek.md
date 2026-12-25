@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0084.md"
+source_file: "dossiers/2026-12-13-2.md"
 type: "concept"
 community: "DeepSeek"
 tags:

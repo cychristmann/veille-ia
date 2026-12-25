@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t9.md"
 type: "document"
-community: "Feuilleton : Turbulences financières d'OpenAI"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Turbulences_financières_dOpenAI
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Veille Chine 2026-11-27
@@ -19,4 +19,4 @@ tags:
 - [[Rockchip (瑞芯微)]] - `references` [EXTRACTED]
 - [[iFlytek (科大讯飞)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

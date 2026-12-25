@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t2.md"
 type: "concept"
-community: "Sun Junhan"
+community: "Rhea1 CPU"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sun_Junhan
+  - community/Rhea1_CPU
 ---
 
 # Rhea1 CPU
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SiPearl]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan
+#graphify/concept #graphify/EXTRACTED #community/Rhea1_CPU

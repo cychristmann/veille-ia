@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Cisco
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Cisco]] - code - veilles/veille-ia-us-2026-11-08-t1.md
-- [[Crimson Ray]] - code - veilles/veille-ia-sec-2026-12-16-t3.md
-- [[Digital Networks Act]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[Hammerspace]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Patriot SI Factory]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Semgrep]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Splunk]] - code - veilles/veille-ia-sec-2026-12-16-t3.md
-- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - document - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Vertiv]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Codex]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-16  Financement et acquisitions pour la sécurité IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Cisco]] - degree 9, connects to 3 communities
-- [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - degree 5, connects to 3 communities
-- [[Patriot SI Factory]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
+- [[Nasdaq 100]] - degree 6, connects to 1 community

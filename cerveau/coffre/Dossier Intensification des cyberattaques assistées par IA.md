@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "document"
-community: "FBI"
+community: "Veille États-Unis 2026-11-23 : Marchés et investissements IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_États-Unis_2026-11-23__Marchés_et_investissements_IA
 ---
 
 # Dossier: Intensification des cyberattaques assistées par IA
@@ -20,4 +20,4 @@ tags:
 - [[Hôpital Brockton]] - `references` [EXTRACTED]
 - [[In AI-powered cyberattacks, it’s all about speed]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-23__Marchés_et_investissements_IA

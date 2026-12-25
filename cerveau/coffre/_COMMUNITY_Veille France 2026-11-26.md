@@ -1,23 +1,30 @@
 ---
 type: community
-members: 10
+members: 17
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 10 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[985高校：严禁这些信息，上传AI]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI时代，没有灵魂的“爱”，能否温暖人心？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI漫剧“抽卡师”：在“盲盒”里找镜头的人]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI短剧角色换脸“撞脸”知名演员]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - document - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[一张AI账单，折射人工智能消费新趋势]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[当学校发展速度跟不上AI时，谁会被甩出去？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[把 AI 塞进原有的研发流程，就能提效吗？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[清华教授刘嘉称AI时代考清北已没意义]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[莫言谈AI写作：“它没有人味儿”]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[Ash a leading Physical AI model]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[Datasette Enrichments]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[GLM-5.4]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[Google Cloud]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[Greenlight]] - concept - veilles/veille-ia-cn-2026-12-14-t1.md
+- [[HoloAgent-1]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[Infrastructure IA Chine]] - concept - veilles/veille-ia-cn-2026-12-14-t1.md
+- [[Pydantic Logfire]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[Seed3D 3.0]] - concept - veilles/veille-ia-cn-2026-12-14-t1.md
+- [[Simon Willison]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
+- [[TDSQL-C 2.0]] - concept - veilles/veille-ia-cn-2026-12-14-t1.md
+- [[Veille Chine 2026-12-14  Infrastructure et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-14-t1.md
+- [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - document - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[Veille Outils & code 2026-12-17]] - document - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[termix_ai]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +32,19 @@ members: 10
 TABLE source_file, type FROM #community/Veille_France_2026-11-26
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Agentic AI]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+
+## Top bridge nodes
+- [[Greenlight]] - degree 6, connects to 4 communities
+- [[GLM-5.4]] - degree 3, connects to 2 communities
+- [[Datasette Agent]] - degree 4, connects to 1 community
+- [[Google Cloud]] - degree 2, connects to 1 community

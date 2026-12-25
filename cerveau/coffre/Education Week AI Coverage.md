@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-02"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-02
+  - community/DeepSeek_V41_Pro
 ---
 
 # Education Week AI Coverage
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek_V41_Pro

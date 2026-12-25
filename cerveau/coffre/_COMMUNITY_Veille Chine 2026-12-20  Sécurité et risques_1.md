@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Anti-AI Movement]] - concept - veilles/veille-ia-cn-2026-12-20-t5.md
-- [[Veille Chine 2026-12-20  Sécurité et risques]] - document - veilles/veille-ia-cn-2026-12-20-t5.md
+- [[Axelera AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Europa AIPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t2.md"
 type: "concept"
-community: "SpaceX"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Elon_Musk
 ---
 
 # AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

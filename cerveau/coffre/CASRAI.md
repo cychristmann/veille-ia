@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "concept"
-community: "Claude Sonnet"
+community: "CASRAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Sonnet
+  - community/CASRAI
 ---
 
 # CASRAI
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Sonnet
+#graphify/concept #graphify/EXTRACTED #community/CASRAI

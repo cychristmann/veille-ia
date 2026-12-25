@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CyberPlayground]] - concept - veilles/veille-ia-sec-2026-12-22-t2.md
-- [[Veille Sécurité IA 2026-12-22  Détection de vulnérabilités par IA]] - document - veilles/veille-ia-sec-2026-12-22-t2.md
+- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

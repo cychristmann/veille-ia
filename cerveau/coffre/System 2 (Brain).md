@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "concept"
-community: "Google"
+community: "Adobe MAX 2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Adobe_MAX_2026
 ---
 
 # System 2 (Brain)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[VLA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Adobe_MAX_2026

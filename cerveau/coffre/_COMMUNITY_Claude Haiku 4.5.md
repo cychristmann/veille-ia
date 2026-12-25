@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Claude Haiku 4.5
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[BigGo Finance]] - concept - feuilletons/f-0025.md
+- [[同德 (Palit)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[影驰 (GALAX)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

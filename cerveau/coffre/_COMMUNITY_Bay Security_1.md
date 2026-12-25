@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[PixVerse]] - code - veilles/veille-ia-fr-2026-12-20-t1.md
+- [[Suez]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

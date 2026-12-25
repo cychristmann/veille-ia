@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0105.md"
 type: "document"
-community: "Codex"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Codex
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # Feuilleton: SAP acquiert la société française d'IA Pigment
@@ -14,4 +14,4 @@ tags:
 - [[Pigment]] - `references` [EXTRACTED]
 - [[SAP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Codex
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

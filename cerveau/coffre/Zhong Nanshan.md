@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t3.md"
 type: "concept"
-community: "Alibaba"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Cursor
 ---
 
 # Zhong Nanshan
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-05  Applications de l'IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Cursor

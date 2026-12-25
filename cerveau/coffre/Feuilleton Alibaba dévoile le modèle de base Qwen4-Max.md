@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0026.md"
 type: "document"
-community: "Model Context Protocol"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Qwen
 ---
 
 # Feuilleton: Alibaba dévoile le modèle de base Qwen4-Max
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Qwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/document #graphify/EXTRACTED #community/Qwen

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-2.md"
 type: "concept"
-community: "Storm-3358"
+community: "Data Centers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Storm-3358
+  - community/Data_Centers
 ---
 
 # Empreinte environnementale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Data Centers]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Storm-3358
+#graphify/concept #graphify/EXTRACTED #community/Data_Centers

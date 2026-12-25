@@ -29,8 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Codex_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15_2]]
 
 ## Top bridge nodes
 - [[ZDNet]] - degree 3, connects to 1 community

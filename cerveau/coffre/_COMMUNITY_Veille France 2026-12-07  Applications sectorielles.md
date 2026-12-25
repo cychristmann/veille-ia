@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille France 2026-12-07 : Applications sectorielles
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[F5 BIG-IP]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[GitHub Bug Bounty Program]] - concept - veilles/veille-ia-sec-2026-12-13-t4.md
+- [[Tracebit AI Defense Research]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[Veille Sécurité IA 2026-12-12]] - document - veilles/veille-ia-sec-2026-12-12-t1.md
+- [[Veille Sécurité IA 2026-12-13 (T4)]] - document - veilles/veille-ia-sec-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Ollama_1]]
 
 ## Top bridge nodes
-- [[Centres antipoison]] - degree 2, connects to 1 community
+- [[Veille Sécurité IA 2026-12-12]] - degree 5, connects to 2 communities

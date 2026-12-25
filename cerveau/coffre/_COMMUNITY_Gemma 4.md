@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Gemma 4
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
 - [[AI Chips]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
@@ -16,6 +16,7 @@ members: 9
 - [[GitLab Duo Agent Platform]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
 - [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
 - [[LiteRT]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
+- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
 - [[Veille Outils & code 2026-12-19 T3]] - document - veilles/veille-ia-dev-2026-12-19-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -27,9 +28,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Ollama]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Dell_2]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
 
 ## Top bridge nodes
-- [[Gemma 4]] - degree 6, connects to 2 communities
+- [[Gemma 4]] - degree 6, connects to 1 community
+- [[Nimble]] - degree 2, connects to 1 community
 - [[EUV Lithography]] - degree 2, connects to 1 community

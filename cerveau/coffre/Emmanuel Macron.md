@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/Federal_Reserve
 ---
 
 # Emmanuel Macron
@@ -14,8 +14,8 @@ tags:
 - [[AI Act]] - `references` [INFERRED]
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Appel de Paris]] - `references` [EXTRACTED]
-- [[Europe]] - `references` [EXTRACTED]
-- [[French Army]] - `references` [EXTRACTED]
+- [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - `references` [EXTRACTED]
+- [[Intelligence Artificielle Militaire]] - `conceptually_related_to` [INFERRED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[Protection de l'enfance]] - `references` [INFERRED]
@@ -29,4 +29,4 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[École de guerre]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

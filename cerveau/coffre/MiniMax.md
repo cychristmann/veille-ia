@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-13-t2.md"
+source_file: "veilles/veille-ia-us-2026-12-25-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-07"
+community: "Veille Chine 2026-12-02 : Économie, marché et compétitivité IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07
+  - community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA
 ---
 
 # MiniMax
@@ -20,6 +20,7 @@ tags:
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-07  Programmation et outils IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-15]] - `cites` [EXTRACTED]
+- [[Veille Chine 2026-12-25  Marché, investissement et perspectives économiques]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
@@ -27,4 +28,4 @@ tags:
 - [[Yan Junjie]] - `conceptually_related_to` [EXTRACTED]
 - [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02__Économie_marché_et_compétitivité_IA

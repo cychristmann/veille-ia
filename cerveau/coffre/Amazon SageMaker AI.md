@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t5.md"
 type: "concept"
-community: "Ollama"
+community: "Amazon SageMaker AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Amazon_SageMaker_AI
 ---
 
 # Amazon SageMaker AI
@@ -15,4 +15,4 @@ tags:
 - [[Veille Outils & code 2026-12-10 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-20 (T5)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ollama
+#graphify/concept #graphify/EXTRACTED #community/Amazon_SageMaker_AI

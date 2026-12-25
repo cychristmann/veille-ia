@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
 type: "document"
-community: "Xero"
+community: "UK ICO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Xero
+  - community/UK_ICO
 ---
 
 # Veille Outils & code 2026-12-17 : Sécurité et gouvernance
 
-#graphify/document #graphify/EXTRACTED #community/Xero
+#graphify/document #graphify/EXTRACTED #community/UK_ICO

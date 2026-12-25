@@ -1,28 +1,21 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 ## Members
 - [[Adyen]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Ark Invest]] - concept - veilles/veille-ia-us-2026-11-21-t1.md
 - [[Bitdefender]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Boltz]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
 - [[Dragos]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
 - [[Klarna]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
 - [[NordLayer]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[OpenRouter]] - concept - dossiers/2026-11-28-3.md
 - [[RunPod]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Signal]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
 - [[Together AI]] - concept - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Veille France 2026-11-22]] - document - veilles/veille-ia-fr-2026-11-22-t7.md
-- [[Veille France 2026-11-23  Risques et cybersécurité]] - document - veilles/veille-ia-fr-2026-11-23-t3.md
 - [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - document - veilles/veille-ia-dev-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - document - veilles/veille-ia-us-2026-11-21-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,23 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Hugging Face]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Muse]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10 (T6)]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_OpenRouter]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_METR_1]]
-- 1 edge to [[_COMMUNITY_Riemann Hypothesis]]
 
 ## Top bridge nodes
-- [[OpenRouter]] - degree 7, connects to 5 communities
-- [[Signal]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-21  Anthropic & Riemann]] - degree 5, connects to 3 communities
-- [[Veille France 2026-11-22]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - degree 9, connects to 1 community
+- [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - degree 9, connects to 2 communities

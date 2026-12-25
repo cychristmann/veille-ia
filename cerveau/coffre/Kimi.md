@@ -12,9 +12,11 @@ tags:
 
 ## Connections
 - [[Ascend]] - `references` [EXTRACTED]
+- [[Claude]] - `shares_data_with` [EXTRACTED]
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Epoch AI]] - `conceptually_related_to` [EXTRACTED]
+- [[Gemini]] - `shares_data_with` [EXTRACTED]
 - [[Meta FAIR]] - `references` [EXTRACTED]
 - [[Moonshot AI]] - `references` [EXTRACTED]
 - [[Tracebit]] - `references` [EXTRACTED]

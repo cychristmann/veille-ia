@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

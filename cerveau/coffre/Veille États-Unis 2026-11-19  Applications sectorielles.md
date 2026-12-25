@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t3.md"
 type: "document"
-community: "Fable 5.2"
+community: "Veille États-Unis 2026-11-19 : Applications sectorielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_États-Unis_2026-11-19__Applications_sectorielles
 ---
 
 # Veille États-Unis 2026-11-19 : Applications sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[Tempus AI]] - `references` [EXTRACTED]
 - [[Vero Security]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fable_52
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Applications_sectorielles

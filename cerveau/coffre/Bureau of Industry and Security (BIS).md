@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "concept"
-community: "NVIDIA MPS"
+community: "Feuilleton: Restrictions américaines sur les puces IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/Feuilleton_Restrictions_américaines_sur_les_puces_IA
 ---
 
 # Bureau of Industry and Security (BIS)
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Restrictions américaines sur les puces IA]] - `references` [EXTRACTED]
 - [[Jeffrey Kessler]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Restrictions_américaines_sur_les_puces_IA

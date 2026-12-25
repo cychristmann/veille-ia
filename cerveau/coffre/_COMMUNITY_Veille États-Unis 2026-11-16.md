@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-- 1 edge to [[_COMMUNITY_Claude Sonnet]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société_3]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-16]] - degree 6, connects to 2 communities

@@ -22,7 +22,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-11  Régulation et gouvernance]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-23-t5.md"
 type: "concept"
-community: "Perfect Corp"
+community: "Arvica Cloud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Perfect_Corp
+  - community/Arvica_Cloud
 ---
 
 # Perfect Corp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YouCam Apps]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Perfect_Corp
+#graphify/concept #graphify/EXTRACTED #community/Arvica_Cloud

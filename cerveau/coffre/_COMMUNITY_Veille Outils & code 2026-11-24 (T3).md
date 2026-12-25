@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[ASML Holding]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
-- [[Baidu AI Cloud]] - concept - veilles/veille-ia-cn-2026-12-16-t2.md
-- [[Canto-2]] - concept - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Feuilleton ASML augmente sa capacité de production pour répondre à la demande IA]] - document - feuilletons/f-0044.md
-- [[Hyundai Card]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
-- [[SID-2]] - concept - feuilletons/f-0031.md
-- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - document - veilles/veille-ia-cn-2026-11-26-t5.md
-- [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - document - veilles/veille-ia-cn-2026-12-16-t2.md
-- [[Veille France 2026-12-23  Financement & marché]] - document - veilles/veille-ia-fr-2026-12-23-t2.md
-- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
+- [[AI can help moms. It can’t replace the village]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Asia’s stock markets dive as doubts swirl over AI boom]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Bond investors see junk-grade risk in Anthropic]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Crypto talent will return ‘when AI implodes,’ Arthur Hayes says]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[How Will AI Shake Up Your Growth Strategy]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Is an ‘A.I. Agent’ Coming for Our Sourdough Starter]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Opinion  America Hits the Brakes on AI]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Rural Nebraska’s AI boom comes with side of skepticism]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Students Say They Don’t Use AI in ‘Harmful’ Ways]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[The Morning Risk Report China’s AI Firms Are Hooked on Nvidia Chips]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[The downside of AI for investment analysis]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Veille États-Unis 2026-11-25  Autres articles]] - document - veilles/veille-ia-us-2026-11-25-t6.md
+- [[Will We Learn to Trust AI Agents]] - document - veilles/veille-ia-us-2026-11-25-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,26 +28,3 @@ members: 13
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-24_T3
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-
-## Top bridge nodes
-- [[JPMorgan]] - degree 12, connects to 6 communities
-- [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - degree 5, connects to 3 communities
-- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 2 communities
-- [[ASML Holding]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - degree 3, connects to 1 community

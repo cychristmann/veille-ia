@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "document"
-community: "Google"
+community: "Adobe MAX 2026"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google
+  - community/Adobe_MAX_2026
 ---
 
 # Feuilleton 0049
@@ -14,4 +14,4 @@ tags:
 - [[Turing Architecture]] - `references` [EXTRACTED]
 - [[Xpeng]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google
+#graphify/document #graphify/EXTRACTED #community/Adobe_MAX_2026

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "document"
-community: "Dell"
+community: "Copilot Fusion"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dell
+  - community/Copilot_Fusion
 ---
 
 # Veille Outils & code 2026-12-08
@@ -21,4 +21,4 @@ tags:
 - [[Emergent]] - `references` [EXTRACTED]
 - [[Prelude 9B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dell
+#graphify/document #graphify/EXTRACTED #community/Copilot_Fusion

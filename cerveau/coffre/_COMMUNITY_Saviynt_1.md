@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Agent Identity Authority]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
-- [[Saviynt]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
-- [[Veille Sécurité IA 2026-12-14  Produits et stratégies de sécurisation des agents IA]] - document - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Enhance Lab]] - concept - veilles/veille-ia-fr-2026-12-25-t5.md
+- [[Jean Ponce]] - concept - veilles/veille-ia-fr-2026-12-25-t5.md
+- [[Veille France 2026-12-25 (T5)]] - document - veilles/veille-ia-fr-2026-12-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +18,9 @@ members: 3
 TABLE source_file, type FROM #community/Saviynt
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-25 (T5)]] - degree 2, connects to 1 community

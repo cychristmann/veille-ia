@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-1.md"
 type: "concept"
-community: "NSA"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Sam_Altman
 ---
 
 # Sénat australien
@@ -14,4 +14,4 @@ tags:
 - [[Dario Amodei]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

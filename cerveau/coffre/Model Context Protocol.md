@@ -25,6 +25,8 @@ tags:
 - [[DeepSeek]] - `references` [EXTRACTED]
 - [[FXCubic MCP Server]] - `implements` [EXTRACTED]
 - [[GameRefinery Model Context Protocol Server]] - `implements` [EXTRACTED]
+- [[GitHub Copilot for JetBrains]] - `references` [EXTRACTED]
+- [[HProxy]] - `references` [EXTRACTED]
 - [[MoEngage Merlin AI]] - `references` [EXTRACTED]
 - [[PostHog]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [EXTRACTED]

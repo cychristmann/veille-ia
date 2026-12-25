@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0097.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Veille Outils & code 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_Outils__code_2026-12-21
 ---
 
 # Gemini Hydrogen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini Helium]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-21

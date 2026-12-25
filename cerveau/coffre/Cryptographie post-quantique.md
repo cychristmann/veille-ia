@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0067.md"
 type: "concept"
-community: "ARTEX"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/ARTEX
+  - community/NSA
 ---
 
 # Cryptographie post-quantique
@@ -21,4 +21,4 @@ tags:
 - [[RSA 2048 bits]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/ARTEX
+#graphify/concept #graphify/INFERRED #community/NSA

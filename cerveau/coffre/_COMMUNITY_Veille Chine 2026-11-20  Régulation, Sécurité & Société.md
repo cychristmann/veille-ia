@@ -1,27 +1,19 @@
 ---
 type: community
-members: 14
+members: 6
 ---
 
 # Veille Chine 2026-11-20 : Régulation, Sécurité & Société
 
-**Members:** 14 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Blacklight Science]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[Generali]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[Général Philippe Suhr]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
-- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
-- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
-- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Projet HypAIRion]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
-- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Toobit]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
-- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
-- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Veille France 2026-12-17  Industrie et financement]] - document - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[AI Pollution]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Google AI Overviews]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Nvidia Chips]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Stellar Blade AI Controversy]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - document - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[WeChat Short Drama Rules]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,18 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_ARTEX_1]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-17  Industrie et financement]] - degree 10, connects to 6 communities
-- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
-- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - degree 6, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t3.md"
 type: "document"
-community: "SSHush"
+community: "Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SSHush
+  - community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
 ---
 
 # Veille Outils & code 2026-12-14 : Vulnérabilités
 
-#graphify/document #graphify/EXTRACTED #community/SSHush
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques

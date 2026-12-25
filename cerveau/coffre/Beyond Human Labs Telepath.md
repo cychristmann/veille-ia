@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-11 : Accélération et productivité IA"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
+  - community/Veille_Chine_2026-11-20
 ---
 
 # Beyond Human Labs Telepath
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-11  Accélération et productivité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

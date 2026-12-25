@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-22-3.md"
 type: "concept"
-community: "DeepMind"
+community: "Recursive Self-Improvement (RSI)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Recursive_Self-Improvement_RSI
 ---
 
 # Stanford HAI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Recursive Self-Improvement (RSI)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Recursive_Self-Improvement_RSI

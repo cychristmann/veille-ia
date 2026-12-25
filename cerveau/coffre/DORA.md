@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Insee"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Insee
+  - community/DORA
 ---
 
 # DORA
 
-#graphify/concept #graphify/EXTRACTED #community/Insee
+#graphify/concept #graphify/EXTRACTED #community/DORA

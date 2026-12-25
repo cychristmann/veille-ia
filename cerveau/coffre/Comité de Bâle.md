@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-21-3.md"
 type: "concept"
-community: "Comité de Bâle"
+community: "itsocial.fr"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_de_Bâle
+  - community/itsocialfr
 ---
 
 # Comité de Bâle
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_de_Bâle
+#graphify/concept #graphify/EXTRACTED #community/itsocialfr

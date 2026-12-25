@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[AI Security Regulation]] - concept - veilles/veille-ia-sec-2026-12-13-t5.md
+- [[Veille Sécurité IA 2026-12-13 (T5)]] - document - veilles/veille-ia-sec-2026-12-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

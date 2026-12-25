@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Google FTC Settlement
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[ASUS AI POD]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[NVIDIA Vera Rubin NVL72]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[Safari 27.3]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[The BEACON Project]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
-- [[Veille Outils & code 2026-12-18 (t7)]] - document - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[AI Hulud Worm]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
+- [[Gemini Titanium]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
+- [[Kaspersky]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
+- [[PyMilvus]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
+- [[Sella Nevo]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
+- [[Veille Sécurité IA 2026-12-15  Menaces IA et perspectives 2027]] - document - veilles/veille-ia-sec-2026-12-15-t4.md
+- [[Veille Sécurité IA 2026-12-20  Gouvernance]] - document - veilles/veille-ia-sec-2026-12-20-t4.md
+- [[Veille Sécurité IA 2026-12-23 (T1)]] - document - veilles/veille-ia-sec-2026-12-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +23,12 @@ members: 5
 TABLE source_file, type FROM #community/Google_FTC_Settlement
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+
+## Top bridge nodes
+- [[Veille Sécurité IA 2026-12-23 (T1)]] - degree 5, connects to 2 communities
+- [[Gemini Titanium]] - degree 3, connects to 1 community

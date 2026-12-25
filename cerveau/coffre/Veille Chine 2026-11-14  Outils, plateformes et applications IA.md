@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t6.md"
 type: "document"
-community: "Anthropic IPO"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Anthropic_IPO
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Veille Chine 2026-11-14 : Outils, plateformes et applications IA
@@ -14,4 +14,4 @@ tags:
 - [[DeepSeek API]] - `references` [EXTRACTED]
 - [[Moomoo AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Anthropic_IPO
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

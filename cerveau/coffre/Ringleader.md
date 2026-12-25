@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t4.md"
 type: "code"
-community: "Zendesk"
+community: "Corvic AI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Zendesk
+  - community/Corvic_AI
 ---
 
 # Ringleader
 
-#graphify/code #graphify/EXTRACTED #community/Zendesk
+#graphify/code #graphify/EXTRACTED #community/Corvic_AI

@@ -23,10 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T6]]
-- 1 edge to [[_COMMUNITY_ARTEX_1]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Zscaler]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 
 ## Top bridge nodes
 - [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - degree 9, connects to 4 communities

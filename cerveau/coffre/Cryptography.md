@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
 type: "concept"
-community: "ARTEX"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ARTEX
+  - community/NSA
 ---
 
 # Cryptography
@@ -18,4 +18,4 @@ tags:
 - [[NSA]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/ARTEX
+#graphify/concept #graphify/EXTRACTED #community/NSA

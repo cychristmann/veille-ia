@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t2.md"
 type: "document"
-community: "Veille France 2026-12-21"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-21
+  - community/Copilot
 ---
 
 # Veille Outils & code 2026-12-05
@@ -28,4 +28,4 @@ tags:
 - [[Tinsel Alpha]] - `references` [EXTRACTED]
 - [[VS Code]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21
+#graphify/document #graphify/EXTRACTED #community/Copilot

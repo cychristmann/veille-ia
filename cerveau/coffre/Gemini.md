@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0010.md"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
 type: "concept"
 community: "Gemini"
 tags:
@@ -25,9 +25,11 @@ tags:
 - [[GPT-6.3 Astra]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini Notebook]] - `references` [EXTRACTED]
 - [[Google]] - `conceptually_related_to` [EXTRACTED]
+- [[Google]] - `conceptually_related_to` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Google]] - `references` [INFERRED]
 - [[Google Traduction]] - `references` [EXTRACTED]
+- [[Kimi]] - `shares_data_with` [EXTRACTED]
 - [[Nano Banana]] - `conceptually_related_to` [EXTRACTED]
 - [[Perplexity for Engineering]] - `references` [EXTRACTED]
 - [[QUELLE IA]] - `references` [EXTRACTED]

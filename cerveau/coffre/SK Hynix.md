@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-23-t2.md"
+source_file: "veilles/veille-ia-us-2026-12-25-t4.md"
 type: "concept"
 community: "Huawei"
 tags:
@@ -19,5 +19,6 @@ tags:
 - [[Veille France 2026-12-08  Industrie & Infrastructure]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-25  Adoption industrielle et économique]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Huawei

@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0030.md"
-type: "code"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+source_file: "veilles/veille-ia-fr-2026-12-22-t1.md"
+type: "concept"
+community: "FBI"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/FBI
 ---
 
 # Suisse
@@ -15,4 +15,4 @@ tags:
 - [[The Hacker News]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/concept #graphify/EXTRACTED #community/FBI

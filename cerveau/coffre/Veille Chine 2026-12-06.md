@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t1.md"
 type: "document"
-community: "Gemini 4 Hydrogen"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/DeepMind
 ---
 
 # Veille Chine 2026-12-06
@@ -18,4 +18,4 @@ tags:
 - [[MiniMax]] - `references` [EXTRACTED]
 - [[Xing4.1-Preview]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/document #graphify/EXTRACTED #community/DeepMind

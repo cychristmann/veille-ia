@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Veille États-Unis 2026-11-23 : Marchés et investissements IA
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
+- [[AI is helping power large-scale cyberattacks. What can be done about them]] - document - dossiers/2026-12-16-3.md
+- [[AI-Powered Tools Fuel Healthcare Cyber Attacks in Connecticut]] - document - dossiers/2026-12-16-3.md
+- [[AI-driven cyberattacks]] - concept - veilles/veille-ia-us-2026-12-16-t1.md
+- [[Allstate]] - concept - veilles/veille-ia-sec-2026-12-17-t4.md
+- [[Artex (outil de piratage)]] - concept - dossiers/2026-12-16-3.md
+- [[Cierant Corporation]] - concept - dossiers/2026-12-16-3.md
+- [[Dossier Intensification des cyberattaques assistées par IA]] - document - dossiers/2026-12-05-2.md
+- [[Hôpital Brockton]] - concept - dossiers/2026-12-16-3.md
+- [[In AI-powered cyberattacks, it’s all about speed]] - document - dossiers/2026-12-16-3.md
+- [[TechCrunch]] - concept - feuilletons/f-0058.md
+- [[The Defiant]] - document - feuilletons/f-0030.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
-- [[Nasdaq 100]] - degree 6, connects to 1 community
+- [[Dossier Intensification des cyberattaques assistées par IA]] - degree 8, connects to 1 community
+- [[Allstate]] - degree 5, connects to 1 community
+- [[Artex (outil de piratage)]] - degree 3, connects to 1 community
+- [[TechCrunch]] - degree 2, connects to 1 community

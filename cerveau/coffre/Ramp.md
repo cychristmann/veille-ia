@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "Veille Outils & code 2026-12-14 : Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/Veille_Outils__code_2026-12-14__Infrastructure
 ---
 
 # Ramp
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Infrastructure

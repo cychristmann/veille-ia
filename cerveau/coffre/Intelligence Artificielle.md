@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-12 : Sécurité et conformité des IA"
+community: "Veille France 2026-12-01 : Impact sociétal et culturel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
+  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
 ---
 
 # Intelligence Artificielle
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - `references` [EXTRACTED]
 - [[LibreOffice]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel

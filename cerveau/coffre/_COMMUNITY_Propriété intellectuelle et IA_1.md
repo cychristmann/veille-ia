@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Agent Risk and Misbehavior]] - concept - veilles/veille-ia-us-2026-12-23-t2.md
-- [[Veille États-Unis 2026-12-23  Risques et comportements des agents IA]] - document - veilles/veille-ia-us-2026-12-23-t2.md
+- [[Canadian Medical Association]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Women’s College Hospital]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

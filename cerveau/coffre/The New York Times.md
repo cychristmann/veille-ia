@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-08-t6.md"
+source_file: "veilles/veille-ia-fr-2026-12-16-t7.md"
 type: "concept"
-community: "Veille France 2026-12-02"
+community: "Veille Chine 2026-11-25 : Applications Professionnelles et Sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles
 ---
 
 # The New York Times
@@ -15,4 +15,4 @@ tags:
 - [[SpaceX Super Intelligence]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Applications_Professionnelles_et_Sectorielles

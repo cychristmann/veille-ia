@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t2.md"
 type: "concept"
-community: "LangGraph"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LangGraph
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # SqliteSaver
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LangGraph]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LangGraph
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t5.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
+community: "Muse"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+  - community/Muse
 ---
 
 # LLM Inference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NVIDIA MPS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Muse

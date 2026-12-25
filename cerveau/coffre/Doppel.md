@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t3.md"
 type: "concept"
-community: "Kairos Materials"
+community: "Affaire de triche IA au baccalauréat sud‑coréen : le ministre de l’Éducation démissionne"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kairos_Materials
+  - community/Affaire_de_triche_IA_au_baccalauréat_sudcoréen__le_ministre_de_lÉducation_démissionne
 ---
 
 # Doppel
 
-#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials
+#graphify/concept #graphify/EXTRACTED #community/Affaire_de_triche_IA_au_baccalauréat_sudcoréen__le_ministre_de_lÉducation_démissionne

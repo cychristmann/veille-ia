@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04"
+community: "Vercel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Vercel
 ---
 
 # Veille Outils & code 2026-12-18 (t5)
@@ -16,4 +16,4 @@ tags:
 - [[Gemini Live]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/Vercel

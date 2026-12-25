@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
+source_file: "feuilletons/f-0014.md"
 type: "concept"
 community: "Alibaba"
 tags:

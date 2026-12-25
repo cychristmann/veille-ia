@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
+community: "Veille France 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+  - community/Veille_France_2026-11-29
 ---
 
 # 23 predictions for AI in 2027 and what they mean for you
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-22  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-29

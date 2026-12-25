@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Dossier: Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - document - dossiers/2026-12-24-2.md
-- [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - document - feuilletons/f-0093.md
-- [[Maison Blanche]] - concept - feuilletons/f-0093.md
-- [[Sommet du G20 à Doral]] - concept - dossiers/2026-12-24-2.md
+- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,12 +20,3 @@ members: 4
 TABLE source_file, type FROM #community/Dossier_Appel_de_Sam_Altman_à_la_création_dune_agence_fédérale_de_régulation_de_lIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-
-## Top bridge nodes
-- [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - degree 3, connects to 2 communities
-- [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - degree 3, connects to 1 community

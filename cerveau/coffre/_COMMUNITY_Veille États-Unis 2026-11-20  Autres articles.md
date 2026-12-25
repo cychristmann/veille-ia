@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI ‘Handoverism’. Who Wants to Hand AI the Keys AI-RTZ 1276]] - concept - veilles/veille-ia-us-2026-11-20-t6.md
-- [[Veille États-Unis 2026-11-20  Autres articles]] - document - veilles/veille-ia-us-2026-11-20-t6.md
+- [[Kyndryl]] - concept - veilles/veille-ia-sec-2026-12-15-t2.md
+- [[Veille Sécurité IA 2026-12-15  Services IA pour systèmes legacy]] - document - veilles/veille-ia-sec-2026-12-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 

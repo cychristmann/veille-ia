@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t2.md"
 type: "document"
-community: "Codex"
+community: "ChatGPT"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Codex
+  - community/ChatGPT
 ---
 
 # Veille Outils & code 2026-11-24 : Sécurité des agents de codage IA
@@ -15,4 +15,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Codex
+#graphify/document #graphify/EXTRACTED #community/ChatGPT

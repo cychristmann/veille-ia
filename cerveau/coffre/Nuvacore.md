@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t2.md"
 type: "concept"
-community: "Veille France 2026-12-13"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-13
+  - community/DeepSeek
 ---
 
 # Nuvacore
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-13
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

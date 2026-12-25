@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t4.md"
 type: "concept"
-community: "Veille France 2026-12-21 : IA dans la société, la culture et l’éducation"
+community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-21__IA_dans_la_société_la_culture_et_léducation
+  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
 ---
 
 # Marie Demers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21__IA_dans_la_société_la_culture_et_léducation
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles

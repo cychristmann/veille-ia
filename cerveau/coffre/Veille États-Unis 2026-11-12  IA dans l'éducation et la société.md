@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t4.md"
 type: "document"
-community: "WSJ"
+community: "altspark Inc."
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/altspark_Inc
 ---
 
 # Veille États-Unis 2026-11-12 : IA dans l'éducation et la société
 
-#graphify/document #graphify/EXTRACTED #community/WSJ
+#graphify/document #graphify/EXTRACTED #community/altspark_Inc

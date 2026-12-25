@@ -15,7 +15,7 @@ members: 9
 - [[Feuilleton  Suno AI poursuivi de nouveau pour violation de droits d’auteur]] - document - feuilletons/f-0002.md
 - [[Jalopnik]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
 - [[Oncodaily]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Suno AI]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Suno AI]] - concept - feuilletons/f-0002.md
 - [[Veille États-Unis 2026-11-08  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-08-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_1]]
-- 1 edge to [[_COMMUNITY_Formal Verification]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
 
 ## Top bridge nodes
 - [[Engadget]] - degree 3, connects to 1 community

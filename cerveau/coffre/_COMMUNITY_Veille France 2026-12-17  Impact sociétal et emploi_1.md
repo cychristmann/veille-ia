@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[HPE AI Governance Tools]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
-- [[ScyllaDB]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
-- [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - document - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[Goldman Sachs AI Employment Report]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
+- [[Veille France 2026-12-17  Impact sociétal et emploi]] - document - veilles/veille-ia-fr-2026-12-17-t5.md
+- [[YOLO Algorithms]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 

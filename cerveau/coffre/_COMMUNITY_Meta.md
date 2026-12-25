@@ -1,21 +1,32 @@
 ---
 type: community
-members: 8
+members: 19
 ---
 
 # Meta
 
-**Members:** 8 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Courrier international]] - concept - feuilletons/f-0058.md
-- [[Kimi Flash]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Kimi for Science Research Program]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Moonshot AI]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Politique Matin]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
-- [[Veille Chine 2026-11-27  Culture, médias et divertissement]] - document - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Veille France 2026-12-22  Régulation et fiscalité]] - document - veilles/veille-ia-fr-2026-12-22-t1.md
-- [[gbv-dillenburg.de]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
+- [[Alexandr Wang]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
+- [[Conductor]] - concept - veilles/veille-ia-fr-2026-11-22-t7.md
+- [[Horizon Robotics (地平线)]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[Indiana University]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Instinct]] - concept - veilles/veille-ia-fr-2026-12-11-t3.md
+- [[Meta]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Muse AI Agent]] - concept - veilles/veille-ia-us-2026-11-09-t3.md
+- [[Muse AI assistant]] - concept - veilles/veille-ia-us-2026-11-08-t4.md
+- [[Muse Agent]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
+- [[Muse Agents]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Muse Charm]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Muse Ember]] - code - veilles/veille-ia-us-2026-11-13-t1.md
+- [[Muse Image 2]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Muse Video 2]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Veille Chine 2026-11-30  Autres articles]] - document - veilles/veille-ia-cn-2026-11-30-t7.md
+- [[Veille Chine 2026-12-19]] - document - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[Veille États-Unis 2026-11-09  Nouveaux modèles et avancées technologiques]] - document - veilles/veille-ia-us-2026-11-09-t3.md
+- [[WPS Comate]] - concept - veilles/veille-ia-cn-2026-11-30-t7.md
+- [[WhatsApp]] - concept - veilles/veille-ia-fr-2026-12-11-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +36,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_2]]
-- 1 edge to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  Finance, services et transformation digitale]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 4 edges to [[_COMMUNITY_Muse]]
+- 3 edges to [[_COMMUNITY_Copilot_1]]
+- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-13]]
+- 2 edges to [[_COMMUNITY_Apple]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-20]]
+- 2 edges to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-20  Impact sociétal et culturel]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28  Éducation et institutions]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
+- 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes
-- [[Moonshot AI]] - degree 10, connects to 6 communities
-- [[Veille France 2026-12-22  Régulation et fiscalité]] - degree 5, connects to 1 community
-- [[Courrier international]] - degree 2, connects to 1 community
+- [[Meta]] - degree 54, connects to 28 communities
+- [[Veille Chine 2026-12-19]] - degree 5, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t2.md"
 type: "document"
-community: "Dell"
+community: "Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dell
+  - community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
 ---
 
 # Veille Chine 2026-11-25 : Économie et Marchés Financiers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dell]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dell
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique

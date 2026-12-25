@@ -1,9 +1,9 @@
 ---
 source_file: "feuilletons/f-0001.md"
-type: "code"
+type: "concept"
 community: "SpaceX"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -14,9 +14,9 @@ tags:
 - [[ASML]] - `references` [EXTRACTED]
 - [[Ayar Labs]] - `references` [EXTRACTED]
 - [[MediaTek]] - `references` [EXTRACTED]
-- [[NVIDIA]] - `references` [EXTRACTED]
+- [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[Rivian]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

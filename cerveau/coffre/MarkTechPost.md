@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "DeepSeek V4.1 Pro"
+community: "Veille Chine 2026-11-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek_V41_Pro
+  - community/Veille_Chine_2026-11-12
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek_V41_Pro
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12

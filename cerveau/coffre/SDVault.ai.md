@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Nubia"
+community: "battle.training"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nubia
+  - community/battletraining
 ---
 
 # SDVault.ai
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[L&T Technology Services]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nubia
+#graphify/concept #graphify/EXTRACTED #community/battletraining

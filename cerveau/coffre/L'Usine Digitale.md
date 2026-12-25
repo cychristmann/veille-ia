@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "document"
-community: "LLM 0.37.3"
+community: "Veille Outils & code 2026-12-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Veille_Outils__code_2026-12-10
 ---
 
 # L'Usine Digitale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Discovery Loop lève 1,2 milliard]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LLM_0373
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10

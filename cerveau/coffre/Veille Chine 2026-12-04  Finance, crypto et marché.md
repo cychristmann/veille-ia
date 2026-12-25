@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t2.md"
 type: "document"
-community: "DeepSeek V4.1 Pro"
+community: "Veille États-Unis 2026-11-13 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek_V41_Pro
+  - community/Veille_États-Unis_2026-11-13__Autres_articles
 ---
 
 # Veille Chine 2026-12-04 : Finance, crypto et marché
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles

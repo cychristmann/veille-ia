@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Insee]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[CloudOffix]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
 
 ## Live Query (requires Dataview plugin)
 

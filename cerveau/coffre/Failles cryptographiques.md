@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0067.md"
 type: "concept"
-community: "ARTEX"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ARTEX
+  - community/NSA
 ---
 
 # Failles cryptographiques
@@ -15,4 +15,4 @@ tags:
 - [[Cryptographie post-quantique]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ARTEX
+#graphify/concept #graphify/EXTRACTED #community/NSA

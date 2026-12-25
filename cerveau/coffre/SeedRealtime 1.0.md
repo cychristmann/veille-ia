@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
 type: "concept"
-community: "SeedRealtime 1.0"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/Baidu
 ---
 
 # SeedRealtime 1.0
@@ -16,4 +16,4 @@ tags:
 - [[Volcano Engine]] - `references` [EXTRACTED]
 - [[ZTE]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/concept #graphify/EXTRACTED #community/Baidu

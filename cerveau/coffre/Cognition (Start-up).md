@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0069.md"
 type: "concept"
-community: "Feuilleton: Cognition valorisée à 78 milliards $"
+community: "LLM 0.37.3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Cognition_valorisée_à_78_milliards_
+  - community/LLM_0373
 ---
 
 # Cognition (Start-up)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Cognition valorisée à 78 milliards $]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Cognition_valorisée_à_78_milliards_
+#graphify/concept #graphify/EXTRACTED #community/LLM_0373

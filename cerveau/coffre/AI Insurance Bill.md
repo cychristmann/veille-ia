@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "复旦发展研究院"
+community: "Global observatory for AI-enabled biological threats"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/复旦发展研究院
+  - community/Global_observatory_for_AI-enabled_biological_threats
 ---
 
 # AI Insurance Bill
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislators]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/复旦发展研究院
+#graphify/concept #graphify/EXTRACTED #community/Global_observatory_for_AI-enabled_biological_threats

@@ -1,21 +1,29 @@
 ---
 type: community
-members: 8
+members: 16
 ---
 
 # Qwen
 
-**Members:** 8 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[2026人工智能与产业数字化创新论坛在博鳌举行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[META接近与Crux AI达成数十亿美元芯片租赁协议]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Nvidia servers hit US$3m in China’s grey market as US closes loopholes]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - document - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[人工智能赋能中小企业全国行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
-- [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[AWS Lambda]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Bharat Semi]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[ETA0-27B]] - concept - veilles/veille-ia-dev-2026-12-13-t2.md
+- [[Feuilleton Alibaba dévoile le modèle de base Qwen4-Max]] - document - feuilletons/f-0026.md
+- [[IA dans la santé]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Laminar]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Qwen]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Thinking Machines Lab]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Unsloth Desktop]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - document - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Veille France 2026-11-28  Santé et médecine]] - document - veilles/veille-ia-fr-2026-11-28-t4.md
+- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Veille Outils & code 2026-11-25]] - document - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Veille Outils & code 2026-11-30  Autres articles]] - document - veilles/veille-ia-dev-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +31,33 @@ members: 8
 TABLE source_file, type FROM #community/Qwen
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-23]]
+- 1 edge to [[_COMMUNITY_Qwen4-35B-A3B]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13  Applications et services IA]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Vercel]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+
+## Top bridge nodes
+- [[Qwen]] - degree 22, connects to 13 communities
+- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
+- [[Veille Outils & code 2026-11-25]] - degree 4, connects to 2 communities
+- [[Laminar]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-28  Santé et médecine]] - degree 2, connects to 1 community

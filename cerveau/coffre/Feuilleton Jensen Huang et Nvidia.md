@@ -1,13 +1,16 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "document"
-community: "Feuilleton: Jensen Huang et Nvidia"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Jensen_Huang_et_Nvidia
+  - community/Jensen_Huang
 ---
 
 # Feuilleton: Jensen Huang et Nvidia
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Jensen_Huang_et_Nvidia
+## Connections
+- [[Jensen Huang]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

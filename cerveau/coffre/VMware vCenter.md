@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t3.md"
 type: "concept"
-community: "mashable.com"
+community: "EDITH Trial"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/mashablecom
+  - community/EDITH_Trial
 ---
 
 # VMware vCenter
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Swarms]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/mashablecom
+#graphify/concept #graphify/EXTRACTED #community/EDITH_Trial

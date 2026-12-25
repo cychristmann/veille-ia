@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Software Analyst Cyber Research (SACR)]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
+- [[Mon assistant numérique]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 

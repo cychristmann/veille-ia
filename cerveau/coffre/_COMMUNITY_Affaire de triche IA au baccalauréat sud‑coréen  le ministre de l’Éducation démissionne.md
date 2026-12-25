@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Affaire de triche IA au baccalauréat sud‑coréen  le ministre de l’Éducation démissionne]] - document - dossiers/2026-11-22-2.md
+- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

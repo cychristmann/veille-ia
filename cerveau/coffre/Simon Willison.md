@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t2.md"
 type: "code"
-community: "Datasette Agent"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Veille_France_2026-11-26
 ---
 
 # Simon Willison
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Datasette Enrichments]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-26

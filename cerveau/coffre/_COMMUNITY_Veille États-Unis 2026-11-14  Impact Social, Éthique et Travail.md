@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Blue J]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[Veille France 2026-12-19  Usages sectoriels et créativité]] - document - veilles/veille-ia-fr-2026-12-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 

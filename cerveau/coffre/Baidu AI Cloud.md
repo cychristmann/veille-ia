@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-16-t2.md"
+source_file: "veilles/veille-ia-cn-2026-12-25-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/ICAID
 ---
 
 # Baidu AI Cloud
 
 ## Connections
 - [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-25  Innovation technologique et modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/concept #graphify/EXTRACTED #community/ICAID

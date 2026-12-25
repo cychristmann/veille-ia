@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
 type: "concept"
-community: "Caixin"
+community: "Veille Sécurité IA 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Caixin
+  - community/Veille_Sécurité_IA_2026-12-21
 ---
 
 # Bryanna Marihugh
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Linux 7.5]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Caixin
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-21

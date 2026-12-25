@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Archon"
+community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Archon
+  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
 ---
 
 # Archon
 
-#graphify/concept #graphify/EXTRACTED #community/Archon
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités

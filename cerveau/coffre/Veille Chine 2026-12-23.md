@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-23-t3.md"
+source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "document"
-community: "Fable 5.2"
+community: "Veille Chine 2026-12-23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_Chine_2026-12-23
 ---
 
 # Veille Chine 2026-12-23
@@ -16,4 +16,4 @@ tags:
 - [[Zhipu]] - `references` [EXTRACTED]
 - [[古茗 (Guming)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fable_52
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-23

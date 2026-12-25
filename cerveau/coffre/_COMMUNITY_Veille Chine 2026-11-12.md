@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton f-0084]] - document - feuilletons/f-0084.md
+- [[MarkTechPost]] - concept - feuilletons/f-0031.md
 
 ## Live Query (requires Dataview plugin)
 

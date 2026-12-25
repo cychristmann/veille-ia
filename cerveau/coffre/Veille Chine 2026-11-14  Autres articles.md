@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-12-11"
+community: "Veille Outils & code 2026-12-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11
+  - community/Veille_Outils__code_2026-12-16
 ---
 
 # Veille Chine 2026-11-14 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Microsoft Outlook Outage]] - `references` [EXTRACTED]
 - [[Shield AI X-BAT]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16

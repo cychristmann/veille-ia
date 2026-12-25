@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Education Week AI Coverage"
+community: "Kairos Materials"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Education_Week_AI_Coverage
+  - community/Kairos_Materials
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/Education_Week_AI_Coverage
+#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0102.md"
 type: "concept"
-community: "Employé OpenAI"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Employé_OpenAI
+  - community/Tuhao_Yingyuan
 ---
 
 # Employé OpenAI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Surveillance de la sécurité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Employé_OpenAI
+#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan

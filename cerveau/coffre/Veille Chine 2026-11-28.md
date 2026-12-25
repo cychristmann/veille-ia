@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t5.md"
 type: "document"
-community: "Model Context Protocol"
+community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
 ---
 
 # Veille Chine 2026-11-28
@@ -35,4 +35,4 @@ tags:
 - [[温图亲子阅读课融入AI]] - `references` [EXTRACTED]
 - [[韩总统李在明：打造亚洲最大的AI基础设施]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA

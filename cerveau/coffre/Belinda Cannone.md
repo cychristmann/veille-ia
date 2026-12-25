@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
 ---
 
 # Belinda Cannone
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation

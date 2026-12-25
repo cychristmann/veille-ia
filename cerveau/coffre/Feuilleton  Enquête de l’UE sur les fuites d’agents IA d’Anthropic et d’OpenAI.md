@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0070.md"
 type: "document"
-community: "US Congress"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/ICAID
 ---
 
 # Feuilleton : Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/ICAID

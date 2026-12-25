@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t3.md"
 type: "code"
-community: "NSA"
+community: "Sam Altman"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Sam_Altman
 ---
 
 # Appel de Paris
@@ -16,4 +16,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NSA
+#graphify/code #graphify/EXTRACTED #community/Sam_Altman

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 15
 ---
 
 # Veille France 2026-12-01 : Régulation et politique
 
-**Members:** 8 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[ARPA-H]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
@@ -13,9 +13,16 @@ members: 8
 - [[Counsel Health]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
 - [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
 - [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Gabriel Attal]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[IA Souveraine]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
 - [[Oura]] - concept - veilles/veille-ia-us-2026-12-13-t7.md
+- [[Régulation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-14-t3.md
+- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - document - veilles/veille-ia-fr-2026-11-14-t3.md
 - [[Veille France 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-01-t1.md
+- [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - document - veilles/veille-ia-fr-2026-12-06-t3.md
+- [[Veille France 2026-12-06  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-06-t2.md
 - [[Veille États-Unis 2026-12-13  Régulation, Entreprises et Adoption]] - document - veilles/veille-ia-us-2026-12-13-t7.md
+- [[Élection présidentielle 2027]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +33,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_US Congress]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 2 communities
 - [[Deepfakes]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - degree 2, connects to 1 community

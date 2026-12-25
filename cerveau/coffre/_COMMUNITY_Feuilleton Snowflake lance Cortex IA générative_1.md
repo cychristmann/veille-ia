@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier  Normes IA mondiales]] - document - dossiers/2026-11-25-3.md
+- [[itsocial.fr]] - concept - dossiers/2026-12-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

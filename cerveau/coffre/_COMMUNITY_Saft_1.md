@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Black Falcon]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Wan 4.0]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[AWS AgentCore]] - concept - veilles/veille-ia-dev-2026-12-03-t4.md
+- [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - document - veilles/veille-ia-dev-2026-12-03-t4.md
 
 ## Live Query (requires Dataview plugin)
 

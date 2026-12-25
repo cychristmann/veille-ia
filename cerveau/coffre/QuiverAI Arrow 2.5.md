@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "SageMaker AI Optimizer"
+community: "Veille France 2026-11-22 : Industrie et infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SageMaker_AI_Optimizer
+  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
 ---
 
 # QuiverAI Arrow 2.5
 
-#graphify/concept #graphify/EXTRACTED #community/SageMaker_AI_Optimizer
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure

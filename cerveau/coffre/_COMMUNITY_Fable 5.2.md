@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Nanjing University of Information Science and Technology AI College]] - concept - veilles/veille-ia-cn-2026-12-23-t5.md
-- [[Palo Alto Networks]] - concept - veilles/veille-ia-us-2026-11-19-t4.md
-- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Veille Chine 2026-12-23]] - document - veilles/veille-ia-cn-2026-12-23-t3.md
-- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Zhipu]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[古茗 (Guming)]] - concept - veilles/veille-ia-cn-2026-12-23-t3.md
+- [[ASM]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Besi]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Earendil]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[IndiGo Ventures]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Kaiser Permanente]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[NuPlay AI]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Pickle Inc]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Third Intelligence]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Veille États-Unis 2026-12-22]] - document - veilles/veille-ia-us-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Cisco]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_ASML]]
 
 ## Top bridge nodes
-- [[Palo Alto Networks]] - degree 3, connects to 1 community
-- [[古茗 (Guming)]] - degree 2, connects to 1 community
-- [[Zhipu]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-22]] - degree 12, connects to 5 communities

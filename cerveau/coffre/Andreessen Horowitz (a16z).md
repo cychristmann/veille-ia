@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-04"
+community: "Veille Chine 2026-12-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Veille_Chine_2026-12-20
 ---
 
 # Andreessen Horowitz (a16z)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Charts of the Break Fresh Data On Paid Consumer AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20

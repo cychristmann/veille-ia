@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-15 : Intégrations et SDK"
+community: "Veille Outils & code 2026-12-15 T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Intégrations_et_SDK
+  - community/Veille_Outils__code_2026-12-15_T5
 ---
 
 # Veille Outils & code 2026-12-15 : Intégrations et SDK
@@ -17,4 +17,4 @@ tags:
 - [[Google Computer Use]] - `references` [EXTRACTED]
 - [[Google Flow Music]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Intégrations_et_SDK
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T5

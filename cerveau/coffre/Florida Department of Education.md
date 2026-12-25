@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-05 : IA dans les médias"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
+  - community/Veille_France_2026-12-21
 ---
 
 # Florida Department of Education
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21

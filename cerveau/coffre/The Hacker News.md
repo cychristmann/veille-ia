@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Veille Chine 2026-11-27 : Finance, services et transformation digitale"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+  - community/FBI
 ---
 
 # The Hacker News
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Compromission du Microsoft Agent Framework]] - `cites` [EXTRACTED]
 - [[Suisse]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Finance_services_et_transformation_digitale
+#graphify/document #graphify/EXTRACTED #community/FBI

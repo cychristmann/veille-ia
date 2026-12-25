@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-2.md"
 type: "concept"
-community: "Alibaba"
+community: "Veille Chine 2026-12-13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Chine_2026-12-13
 ---
 
 # Wikimedia Foundation
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Wikipedia]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-13

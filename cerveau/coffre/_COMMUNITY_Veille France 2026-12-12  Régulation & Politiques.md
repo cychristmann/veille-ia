@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Bizmatics Launches PrognoAI Suite]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Build generative AI apps with guardrails users can trust]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Embed security into AI applications from the first commit]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Veille Outils & code 2026-12-10 (T5)]] - document - veilles/veille-ia-dev-2026-12-10-t5.md
-- [[Where Rules, TFIDF, and Small Models Still Beat LLMs]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[INSEE AI usage statistics 2026]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Jen Easterly cyber mobilization]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Microsoft AI regulation proposals]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Trump 90-day federal cyber vulnerability assessment]] - concept - veilles/veille-ia-fr-2026-12-12-t1.md
+- [[Veille France 2026-12-12  Régulation & Politiques]] - document - veilles/veille-ia-fr-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 

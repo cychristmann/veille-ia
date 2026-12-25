@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t6.md"
 type: "document"
-community: "Model Context Protocol"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Qwen
 ---
 
 # Veille Outils & code 2026-11-30 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/document #graphify/EXTRACTED #community/Qwen

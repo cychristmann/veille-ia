@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t2.md"
 type: "concept"
-community: "Propriété intellectuelle et IA"
+community: "AI Agent Risk and Misbehavior"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/AI_Agent_Risk_and_Misbehavior
 ---
 
 # AI Agent Risk and Misbehavior
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-23  Risques et comportements des agents IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/concept #graphify/EXTRACTED #community/AI_Agent_Risk_and_Misbehavior

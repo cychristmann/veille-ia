@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Kalray"
+community: "Bifrost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kalray
+  - community/Bifrost
 ---
 
 # GMKtec Evo-X2
 
-#graphify/concept #graphify/EXTRACTED #community/Kalray
+#graphify/concept #graphify/EXTRACTED #community/Bifrost

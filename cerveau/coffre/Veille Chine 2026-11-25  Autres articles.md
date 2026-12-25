@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t8.md"
 type: "document"
-community: "Cohere Transcribe 2"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cohere_Transcribe_2
+  - community/DeepSeek_V41_Pro
 ---
 
 # Veille Chine 2026-11-25 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Cohere_Transcribe_2
+#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro

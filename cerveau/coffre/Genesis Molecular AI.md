@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "LLM 0.37.3"
+community: "Veille Chine 2026-11-12 : Régulation, géopolitique et politique"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
 ---
 
 # Genesis Molecular AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gilead Sciences]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LLM_0373
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique

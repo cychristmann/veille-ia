@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t5.md"
 type: "document"
-community: "Feuilleton: Amazon lève 13 milliards de dollars"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille Outils & code 2026-12-05 : Sécurité, fiabilité et conformité IA
@@ -15,4 +15,4 @@ tags:
 - [[Datasette Agent]] - `references` [EXTRACTED]
 - [[Greenlight]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

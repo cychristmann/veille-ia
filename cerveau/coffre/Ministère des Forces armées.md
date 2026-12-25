@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Harbor"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Harbor
 ---
 
 # Ministère des Forces armées
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[HypAIRion]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/concept #graphify/INFERRED #community/Harbor

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Amazon Web Services]] - code - veilles/veille-ia-us-2026-12-24-t4.md
+- [[Amazon Australia]] - code - veilles/veille-ia-us-2026-12-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

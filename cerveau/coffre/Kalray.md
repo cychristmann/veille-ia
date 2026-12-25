@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "MyClaw 3.0"
+community: "Veille Chine 2026-11-30 : IA industrielle & infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MyClaw_30
+  - community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
 ---
 
 # Kalray
 
-#graphify/concept #graphify/EXTRACTED #community/MyClaw_30
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-12"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12
+  - community/DeepMind
 ---
 
 # Veille Outils & code 2026-12-12
@@ -19,4 +19,4 @@ tags:
 - [[Qwen-SVG]] - `references` [EXTRACTED]
 - [[aiXcoder Open-Sources aiXdecision-4B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12
+#graphify/document #graphify/EXTRACTED #community/DeepMind

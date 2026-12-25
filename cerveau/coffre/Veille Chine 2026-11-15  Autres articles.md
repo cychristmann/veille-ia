@@ -1,19 +1,19 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t7.md"
 type: "document"
-community: "Baidu"
+community: "Siri"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Siri
 ---
 
 # Veille Chine 2026-11-15 : Autres articles
 
 ## Connections
-- [[Apple HomeView]] - `references` [EXTRACTED]
+- [[HomeView]] - `references` [EXTRACTED]
 - [[Huawei]] - `references` [EXTRACTED]
 - [[Suno]] - `references` [EXTRACTED]
 - [[Xiaopeng G9]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Baidu
+#graphify/document #graphify/EXTRACTED #community/Siri

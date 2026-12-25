@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "concept"
-community: "Dossier: Drones IA Seneca AX-1"
+community: "Cognition"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Dossier_Drones_IA_Seneca_AX-1
+  - community/Cognition
 ---
 
 # Seneca
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Seneca AX-1]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Dossier_Drones_IA_Seneca_AX-1
+#graphify/concept #graphify/INFERRED #community/Cognition

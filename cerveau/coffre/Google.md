@@ -40,6 +40,7 @@ tags:
 - [[Feuilleton Poursuites judiciaires d'États américains contre les géants de l'IA]] - `references` [EXTRACTED]
 - [[Flint]] - `references` [INFERRED]
 - [[Gemini]] - `conceptually_related_to` [EXTRACTED]
+- [[Gemini]] - `conceptually_related_to` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [INFERRED]
 - [[Gemini 4 Carbon]] - `references` [EXTRACTED]
@@ -103,6 +104,8 @@ tags:
 - [[Veille France 2026-12-23  Régulation & gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24  Culture, médias et divertissement]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-25 (T6)]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-25  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16  Intégrations et plateformes cloud IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
@@ -126,5 +129,6 @@ tags:
 - [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-15  Innovations techniques et outils IA]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-25  Adoption industrielle et économique]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Google

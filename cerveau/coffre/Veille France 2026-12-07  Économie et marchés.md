@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "document"
-community: "Morningstar"
+community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Morningstar
+  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
 ---
 
 # Veille France 2026-12-07 : Économie et marchés
 
-#graphify/document #graphify/EXTRACTED #community/Morningstar
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul

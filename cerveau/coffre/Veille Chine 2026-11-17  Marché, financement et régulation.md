@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t3.md"
 type: "document"
-community: "Baidu"
+community: "Veille Chine 2026-11-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Veille_Chine_2026-11-13
 ---
 
 # Veille Chine 2026-11-17 : Marché, financement et régulation
@@ -19,4 +19,4 @@ tags:
 - [[Suno]] - `references` [EXTRACTED]
 - [[University of Science and Technology of China]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Baidu
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-13

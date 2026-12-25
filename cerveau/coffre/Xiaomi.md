@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-20-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-22-t2.md"
 type: "concept"
 community: "Ant"
 tags:

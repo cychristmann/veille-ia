@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "document"
-community: "Veille Outils & code 2026-12-14 : SaaS"
+community: "Feuilleton: OpenAI poursuit Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-14__SaaS
+  - community/Feuilleton_OpenAI_poursuit_Apple
 ---
 
 # Feuilleton: OpenAI poursuit Apple
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__SaaS
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_OpenAI_poursuit_Apple

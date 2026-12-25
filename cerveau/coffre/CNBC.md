@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-16-t5.md"
+source_file: "feuilletons/f-0087.md"
 type: "concept"
 community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
 tags:
@@ -11,6 +11,7 @@ tags:
 # CNBC
 
 ## Connections
+- [[Feuilleton  Sam Altman réclame une agence fédérale américaine de régulation de l'IA]] - `cites` [EXTRACTED]
 - [[IMF]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - `cites` [EXTRACTED]

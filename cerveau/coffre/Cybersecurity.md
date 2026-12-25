@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "ISO/IEC 42001:2026"
+community: "Veille France 2026-12-01 : Régulation et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ISO/IEC_420012026
+  - community/Veille_France_2026-12-01__Régulation_et_politique
 ---
 
 # Cybersecurity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anglo-Eastern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique

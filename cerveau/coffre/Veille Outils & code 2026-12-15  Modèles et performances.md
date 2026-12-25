@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+community: "Veille Outils & code 2026-12-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/Veille_Outils__code_2026-12-20
 ---
 
 # Veille Outils & code 2026-12-15 : Modèles et performances
@@ -19,4 +19,4 @@ tags:
 - [[Nemotron 3.5 Decision]] - `references` [EXTRACTED]
 - [[Signal House SMS Plugin]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20

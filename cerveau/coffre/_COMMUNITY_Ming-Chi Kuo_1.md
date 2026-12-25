@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Ming-Chi Kuo
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Motorola]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Motorola AI Badge]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
+- [[Ming-Chi Kuo]] - concept - dossiers/2026-11-13-1.md
 
 ## Live Query (requires Dataview plugin)
 

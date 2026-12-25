@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # village-justice.com
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[village-justice.com]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

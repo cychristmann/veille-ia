@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t5.md"
 type: "document"
-community: "Lightroom Classic"
+community: "Veille France 2026-12-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lightroom_Classic
+  - community/Veille_France_2026-12-12
 ---
 
 # Veille États-Unis 2026-11-29 : Applications sectorielles de l’IA
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `cites` [EXTRACTED]
 - [[Sharif University of Technology]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lightroom_Classic
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-12

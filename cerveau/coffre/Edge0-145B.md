@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-17 : Sécurité et gouvernance"
+community: "AI Bill of Rights"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
+  - community/AI_Bill_of_Rights
 ---
 
 # Edge0-145B
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights

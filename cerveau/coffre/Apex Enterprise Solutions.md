@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17 (T3)"
+community: "NVIDIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/NVIDIA
 ---
 
 # Apex Enterprise Solutions
@@ -14,4 +14,4 @@ tags:
 - [[Alibaba]] - `references` [EXTRACTED]
 - [[US Department of Commerce]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA

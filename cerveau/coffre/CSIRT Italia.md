@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-30-1.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-23 (T1)"
+community: "CVE-2026-140097"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-23_T1
+  - community/CVE-2026-140097
 ---
 
 # CSIRT Italia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-23_T1
+#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097

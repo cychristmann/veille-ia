@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "concept"
-community: "Huawei"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/ASML
 ---
 
 # ASML
@@ -14,6 +14,7 @@ tags:
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Christophe Fouquet]] - `references` [EXTRACTED]
+- [[Dossier Exportations de puces IA vers la Chine]] - `references` [EXTRACTED]
 - [[EUV Lithography]] - `references` [EXTRACTED]
 - [[Intel]] - `references` [EXTRACTED]
 - [[JPMorgan]] - `references` [EXTRACTED]
@@ -29,4 +30,4 @@ tags:
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 - [[Zeiss]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/ASML

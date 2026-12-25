@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t6.md"
 type: "document"
-community: "Bedrock AgentCore"
+community: "Veille Outils & code 2026-12-24 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bedrock_AgentCore
+  - community/Veille_Outils__code_2026-12-24__Autres_articles
 ---
 
 # Veille Outils & code 2026-12-24 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[LangGraph Portfolio Advisor]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bedrock_AgentCore
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Autres_articles

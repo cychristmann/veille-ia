@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t6.md"
 type: "concept"
-community: "Marvell"
+community: "Veille Chine 2026-12-15 : Applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Marvell
+  - community/Veille_Chine_2026-12-15__Applications_sectorielles
 ---
 
 # Algos
@@ -14,4 +14,4 @@ tags:
 - [[Collège de France]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Marvell
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Applications_sectorielles

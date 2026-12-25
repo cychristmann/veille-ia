@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Dell
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
-- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
-- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Copilot Fusion]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 5 communities
-- [[Amazon SageMaker HyperPod]] - degree 4, connects to 1 community
-- [[Emergent]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-06]] - degree 8, connects to 1 community

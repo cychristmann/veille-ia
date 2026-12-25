@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19"
+community: "Tracebit"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/Tracebit
 ---
 
 # Tracebit
@@ -22,4 +22,4 @@ tags:
 - [[Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque]] - `references` [EXTRACTED]
 - [[Qwen 3.8 Max]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/Tracebit

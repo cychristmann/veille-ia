@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Blaze AutoPose 2.0"
+community: "CircleCI Smarter Testing"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Blaze_AutoPose_20
+  - community/CircleCI_Smarter_Testing
 ---
 
 # Blaze AutoPose 2.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Blender]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Blaze_AutoPose_20
+#graphify/concept #graphify/EXTRACTED #community/CircleCI_Smarter_Testing

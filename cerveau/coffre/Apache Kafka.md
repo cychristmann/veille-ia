@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Context Studio"
+community: "日经指数收跌0.83% AI投资警惕情绪引发卖盘"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Context_Studio
+  - community/日经指数收跌083_AI投资警惕情绪引发卖盘
 ---
 
 # Apache Kafka
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KubeMQ]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Context_Studio
+#graphify/code #graphify/EXTRACTED #community/日经指数收跌083_AI投资警惕情绪引发卖盘

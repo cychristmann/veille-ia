@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[ChatGPT Agent]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
-- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[LinkedIn]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
-- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Veille France 2026-12-19  Agents IA et intégration]] - document - veilles/veille-ia-fr-2026-12-19-t2.md
-- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[CNBC]] - concept - feuilletons/f-0087.md
+- [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[San Francisco Unified School District]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[USA Today]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - document - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Westborough Public Schools]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Feuilleton  Sam Altman réclame une agence fédérale américaine de régulation de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities
-- [[Veille France 2026-12-19  Agents IA et intégration]] - degree 4, connects to 2 communities
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - degree 6, connects to 2 communities
+- [[CNBC]] - degree 4, connects to 2 communities

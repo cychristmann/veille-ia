@@ -18,7 +18,7 @@ members: 13
 - [[Veille États-Unis 2026-11-23]] - document - veilles/veille-ia-us-2026-11-23-t2.md
 - [[Visa Crypto Labs]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
 - [[Xalgorix]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
+- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
 - [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 - [[蚂蚁灵影 (Ant Lingying)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
@@ -30,12 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 1 edge to [[_COMMUNITY_Coinbase]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
 - 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
-- 1 edge to [[_COMMUNITY_Aolian (Shanghai) Supply Chain Management]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Infrastructure et Technologie IA]]
 - 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes

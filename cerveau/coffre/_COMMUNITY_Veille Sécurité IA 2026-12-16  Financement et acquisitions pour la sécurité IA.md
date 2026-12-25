@@ -23,7 +23,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Cisco]]
+- 1 edge to [[_COMMUNITY_Cisco_1]]
 
 ## Top bridge nodes
 - [[Veille Sécurité IA 2026-12-16  Financement et acquisitions pour la sécurité IA]] - degree 3, connects to 1 community
