@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-1.md"
 type: "concept"
-community: "NSA (National Security Agency)"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA_National_Security_Agency
+  - community/Hypothèse_de_Riemann
 ---
 
 # NSA (National Security Agency)
@@ -18,4 +18,4 @@ tags:
 - [[RSA]] - `references` [EXTRACTED]
 - [[X25519]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

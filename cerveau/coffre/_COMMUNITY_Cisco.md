@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
-- [[Nasdaq 100]] - degree 6, connects to 1 community
+- [[Foro3D]] - degree 5, connects to 3 communities
+- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

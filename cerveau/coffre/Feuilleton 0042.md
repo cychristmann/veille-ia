@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0042.md"
 type: "document"
-community: "Veille Chine 2026-11-21"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Shirudo
 ---
 
 # Feuilleton 0042
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Shirudo

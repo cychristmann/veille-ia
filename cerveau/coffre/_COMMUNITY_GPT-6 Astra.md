@@ -1,16 +1,17 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # GPT-6 Astra
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[Auto-Review]] - code - dossiers/2026-12-21-1.md
 - [[Business Hub]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
 - [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
+- [[Dots Agents]] - concept - dossiers/2026-12-01-2.md
 - [[EIM1]] - concept - veilles/veille-ia-fr-2026-12-21-t1.md
 - [[Feuilleton  OpenAI reprend l'utilisation d'une IA expérimentale]] - document - feuilletons/f-0102.md
 - [[GPT-6 Astra]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
@@ -40,30 +41,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_ICAID]]
+- 10 edges to [[_COMMUNITY_ICAID]]
 - 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Greenlight]]
 - 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Muse]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_GPT-6.2 Cyber]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13_1]]
-- 1 edge to [[_COMMUNITY_Tracebit]]
-- 1 edge to [[_COMMUNITY_AI Act_1]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
 - 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-03 T7]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_Codex]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12_1]]
 
 ## Top bridge nodes
-- [[GPT-6 Astra]] - degree 20, connects to 11 communities
+- [[GPT-6 Astra]] - degree 21, connects to 11 communities
 - [[EIM1]] - degree 10, connects to 3 communities
 - [[Veille France 2026-11-19]] - degree 6, connects to 3 communities
 - [[Veille Outils & code 2026-11-27 (T4)]] - degree 4, connects to 3 communities

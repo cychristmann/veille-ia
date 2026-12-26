@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Superpowers Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[Veille Outils & code 2026-12-14  SaaS]] - document - veilles/veille-ia-dev-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 

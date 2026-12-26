@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0010.md"
+source_file: "veilles/veille-ia-us-2026-12-26-t3.md"
 type: "concept"
 community: "DeepMind"
 tags:
@@ -35,5 +35,6 @@ tags:
 - [[Veille États-Unis 2026-11-25 (T3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-26]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/DeepMind

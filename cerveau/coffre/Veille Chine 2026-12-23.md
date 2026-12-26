@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "document"
-community: "Veille Chine 2026-12-23"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-23
+  - community/Shirudo
 ---
 
 # Veille Chine 2026-12-23
@@ -16,4 +16,4 @@ tags:
 - [[Zhipu]] - `references` [EXTRACTED]
 - [[古茗 (Guming)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-23
+#graphify/document #graphify/EXTRACTED #community/Shirudo

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t5.md"
 type: "concept"
-community: "Orange"
+community: "Veille Chine 2026-12-07 : Éducation et formation IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Orange
+  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
 ---
 
 # Nvidia servers hit US$3m in China’s grey market as US closes loopholes
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - `references` [EXTRACTED]
 - [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Orange
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA

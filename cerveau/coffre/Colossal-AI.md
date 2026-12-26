@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t1.md"
 type: "concept"
-community: "DeepSeek"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Colossal-AI
 
 ## Connections
 - [[Ascend]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-26 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

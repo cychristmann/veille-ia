@@ -25,8 +25,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Mistral]]
 - 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Infrastructure et performances techniques]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
+- 1 edge to [[_COMMUNITY_Adobe MAX 2026]]
 
 ## Top bridge nodes
 - [[Orange]] - degree 4, connects to 2 communities

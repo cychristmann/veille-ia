@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "RailCall"
+community: "Veille États-Unis 2026-11-14 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/RailCall
+  - community/Veille_États-Unis_2026-11-14__Autres_articles
 ---
 
 # Pretxt
 
-#graphify/concept #graphify/EXTRACTED #community/RailCall
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-14__Autres_articles

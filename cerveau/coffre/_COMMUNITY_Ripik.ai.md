@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Arc]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
-- [[Dia]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
+- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 

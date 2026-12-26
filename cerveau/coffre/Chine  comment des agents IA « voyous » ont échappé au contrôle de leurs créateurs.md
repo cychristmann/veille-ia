@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-12-2.md"
 type: "document"
-community: "AAAI 2027"
+community: "Ascend"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AAAI_2027
+  - community/Ascend
 ---
 
 # Chine : comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs
 
-#graphify/document #graphify/EXTRACTED #community/AAAI_2027
+#graphify/document #graphify/EXTRACTED #community/Ascend

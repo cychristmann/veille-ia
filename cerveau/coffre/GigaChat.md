@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "concept"
-community: "GigaChat"
+community: "China"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GigaChat
+  - community/China
 ---
 
 # GigaChat
@@ -15,4 +15,4 @@ tags:
 - [[Sber]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GigaChat
+#graphify/concept #graphify/EXTRACTED #community/China

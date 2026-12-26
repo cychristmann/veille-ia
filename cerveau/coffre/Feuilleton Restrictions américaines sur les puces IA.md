@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "document"
-community: "Feuilleton: Restrictions américaines sur les puces IA"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Restrictions_américaines_sur_les_puces_IA
+  - community/Veille_France_2026-12-11
 ---
 
 # Feuilleton: Restrictions américaines sur les puces IA
@@ -18,4 +18,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Restrictions_américaines_sur_les_puces_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

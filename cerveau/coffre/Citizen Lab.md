@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t2.md"
 type: "concept"
-community: "IBM"
+community: "Citizen Lab"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Citizen_Lab
 ---
 
 # Citizen Lab
@@ -14,4 +14,4 @@ tags:
 - [[BADFRIEND (Zero-click exploit)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-19  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IBM
+#graphify/concept #graphify/EXTRACTED #community/Citizen_Lab

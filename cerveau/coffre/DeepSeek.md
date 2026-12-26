@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-12-13-2.md"
+source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
 type: "concept"
 community: "DeepSeek"
 tags:

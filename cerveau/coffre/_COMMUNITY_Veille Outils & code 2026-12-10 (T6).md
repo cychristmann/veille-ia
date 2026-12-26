@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[ASUS AI POD]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[NVIDIA Vera Rubin NVL72]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[Safari 27.3]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[The BEACON Project]] - concept - veilles/veille-ia-dev-2026-12-18-t7.md
+- [[Veille Outils & code 2026-12-18 (t7)]] - document - veilles/veille-ia-dev-2026-12-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 

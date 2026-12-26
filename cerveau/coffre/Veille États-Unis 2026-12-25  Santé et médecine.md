@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t5.md"
 type: "document"
-community: "DATAW.AI"
+community: "UpToDate Expert AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DATAWAI
+  - community/UpToDate_Expert_AI
 ---
 
 # Veille États-Unis 2026-12-25 : Santé et médecine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[UpToDate Expert AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DATAWAI
+#graphify/document #graphify/EXTRACTED #community/UpToDate_Expert_AI

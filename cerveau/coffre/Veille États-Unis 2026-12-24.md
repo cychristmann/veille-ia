@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t3.md"
 type: "document"
-community: "Tencent"
+community: "Veille États-Unis 2026-12-24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Veille_États-Unis_2026-12-24
 ---
 
 # Veille États-Unis 2026-12-24
@@ -18,4 +18,4 @@ tags:
 - [[Pampa Energía]] - `references` [EXTRACTED]
 - [[SK Hynix]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-24

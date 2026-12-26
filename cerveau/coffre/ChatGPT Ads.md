@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "concept"
-community: "US Congress"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Shirudo
 ---
 
 # ChatGPT Ads
@@ -14,4 +14,4 @@ tags:
 - [[Codex]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24 (t6)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Congress
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

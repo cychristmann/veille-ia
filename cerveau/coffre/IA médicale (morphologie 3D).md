@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0057.md"
 type: "concept"
-community: "Feuilleton : IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D"
+community: "Dictator (Telegram Assistant)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D
+  - community/Dictator_Telegram_Assistant
 ---
 
 # IA médicale (morphologie 3D)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D
+#graphify/concept #graphify/EXTRACTED #community/Dictator_Telegram_Assistant

@@ -31,10 +31,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Ollama_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_3]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Sécurité, risques et éthique]]
+- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
 
 ## Top bridge nodes
 - [[Anthropic IPO]] - degree 12, connects to 4 communities

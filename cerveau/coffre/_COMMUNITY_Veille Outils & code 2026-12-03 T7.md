@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Veille Outils & code 2026-12-03 T7
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ABN AMRO]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[HyperFoundry]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Leave a Nest]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[PlusAI]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[SuperDrive]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[T2]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Taktile]] - concept - veilles/veille-ia-dev-2026-12-03-t7.md
-- [[Veille Outils & code 2026-12-03 T7]] - document - veilles/veille-ia-dev-2026-12-03-t7.md
+- [[AIHubMix]] - concept - veilles/veille-ia-dev-2026-12-22-t1.md
+- [[Boxbox]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[Claude 3D Builds]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[Claude Sonnet]] - concept - dossiers/2026-12-24-1.md
+- [[Falcon Guardian]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[Gauge]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[Nested-MoE]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[TestMu AI]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[Veille Outils & code 2026-12-24]] - document - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[claude-config]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_METR]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-22]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-23 (T1)]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-03 T7]] - degree 4, connects to 1 community
+- [[Claude Sonnet]] - degree 10, connects to 8 communities
+- [[Veille Outils & code 2026-12-24]] - degree 11, connects to 3 communities
+- [[Claude 3D Builds]] - degree 2, connects to 1 community
+- [[claude-config]] - degree 2, connects to 1 community

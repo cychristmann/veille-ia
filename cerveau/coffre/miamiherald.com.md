@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-23-2.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/AMD
 ---
 
 # miamiherald.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Guerre technologique et restrictions puces IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/AMD

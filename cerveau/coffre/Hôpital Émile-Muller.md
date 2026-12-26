@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t2.md"
 type: "concept"
-community: "Veille France 2026-12-18"
+community: "Veille États-Unis 2026-11-12 : IA en santé et sciences de la vie"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-18
+  - community/Veille_États-Unis_2026-11-12__IA_en_santé_et_sciences_de_la_vie
 ---
 
 # Hôpital Émile-Muller
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-18
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-12__IA_en_santé_et_sciences_de_la_vie

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-12-21
 ---
 
 # Character Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CRITTERZ]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-21

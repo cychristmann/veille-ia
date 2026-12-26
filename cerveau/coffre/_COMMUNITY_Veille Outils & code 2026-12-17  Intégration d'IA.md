@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Keyrus]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Veille Outils & code 2026-12-17  Intégration d'IA]] - document - veilles/veille-ia-dev-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

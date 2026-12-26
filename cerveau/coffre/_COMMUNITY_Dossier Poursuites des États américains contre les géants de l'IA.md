@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Dossier: Poursuites des États américains contre les géants de l'IA
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-11-29  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[优必选 Walker S3 工业人形机器人]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[芯海科技 K7 系列车规 ASIL-D MCU]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
-- [[银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)]] - concept - veilles/veille-ia-cn-2026-11-29-t2.md
+- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 

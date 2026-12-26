@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "document"
-community: "Veille France 2026-12-15"
+community: "Veille Chine 2026-12-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-15
+  - community/Veille_Chine_2026-12-22
 ---
 
 # Dossier: L’essor de l’IA agentique dans les cyber‑attaques
@@ -21,4 +21,4 @@ tags:
 - [[hackernoon.com]] - `cites` [EXTRACTED]
 - [[journaldunet.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22

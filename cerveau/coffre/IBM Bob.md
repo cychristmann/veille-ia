@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t4.md"
 type: "concept"
-community: "Epic Games"
+community: "Veille Outils & code 2026-12-22 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Veille_Outils__code_2026-12-22_T4
 ---
 
 # IBM Bob
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-22 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Epic_Games
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-22_T4

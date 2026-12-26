@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t1.md"
 type: "concept"
-community: "Harbor"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Harbor
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # Mirage 2000D
@@ -15,4 +15,4 @@ tags:
 - [[Projet HypAIRion]] - `references` [EXTRACTED]
 - [[Thales]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Harbor
+#graphify/concept #graphify/INFERRED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
-- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
-- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
-- [[P-256]] - concept - dossiers/2026-12-12-2.md
-- [[RSA]] - concept - dossiers/2026-11-28-2.md
-- [[X25519]] - concept - dossiers/2026-12-04-1.md
+- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
+- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
 
 ## Top bridge nodes
-- [[P-256]] - degree 3, connects to 2 communities
-- [[NSA (National Security Agency)]] - degree 6, connects to 1 community
-- [[ML-DSA-87]] - degree 2, connects to 1 community
-- [[ML-KEM-1024]] - degree 2, connects to 1 community
-- [[RSA]] - degree 2, connects to 1 community
+- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
+- [[Legora]] - degree 2, connects to 1 community
+- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - degree 2, connects to 1 community

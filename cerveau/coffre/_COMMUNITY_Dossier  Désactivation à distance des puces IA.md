@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Dossier : Désactivation à distance des puces IA
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Bloomberg]] - document - dossiers/2026-12-19-2.md
-- [[Dossier  Désactivation à distance des puces IA]] - document - dossiers/2026-12-19-2.md
-- [[Kill-switch technology]] - concept - dossiers/2026-12-19-2.md
-- [[The Next Web]] - document - dossiers/2026-12-19-2.md
-- [[cryptobriefing.com]] - document - dossiers/2026-12-19-2.md
+- [[AI-Assisted Cyberattacks]] - concept - dossiers/2026-12-12-1.md
+- [[Cyberattaque  les sites de l'Assurance chômage piratés dans 17 États américains]] - document - dossiers/2026-12-12-1.md
+- [[Dossier Escalade des cyberattaques assistées par IA]] - document - dossiers/2026-12-12-1.md
+- [[Face aux pirates dopés à l'IA, les Etats cherchent la parade et misent sur une riposte technologique]] - document - dossiers/2026-12-12-1.md
+- [[L'armée américaine affirme que ses systèmes informatiques sont sécurisés, après une possible cyberattaque]] - document - dossiers/2026-12-12-1.md
+- [[Pentagon]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Federal Cybersecurity Memorandum]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - document - dossiers/2026-12-12-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +23,3 @@ members: 5
 TABLE source_file, type FROM #community/Dossier__Désactivation_à_distance_des_puces_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Dossier  Désactivation à distance des puces IA]] - degree 7, connects to 3 communities

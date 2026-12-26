@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t5.md"
 type: "concept"
-community: "Chine"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Chine
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # The AI Agent Is Becoming a Private Employee
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-22  Éthique, société et perception de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Chine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

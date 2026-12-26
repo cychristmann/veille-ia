@@ -1,23 +1,29 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # Veille Outils & code 2026-12-11
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Anthropic Risk Report (August)]] - document - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Flung 8B]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Grafana 27B o11y model]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Model 7]] - concept - veilles/veille-ia-us-2026-12-11-t4.md
-- [[NVIDIA AI Systems Ownership Strategy]] - concept - veilles/veille-ia-dev-2026-12-11-t8.md
-- [[OpenFace]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
-- [[Polars AsyncAwait Scheduling]] - concept - veilles/veille-ia-dev-2026-12-11-t8.md
-- [[Runlayer]] - concept - veilles/veille-ia-us-2026-12-11-t4.md
-- [[Veille Outils & code 2026-12-11]] - document - veilles/veille-ia-dev-2026-12-11-t8.md
-- [[Veille États-Unis 2026-12-11  Sécurité, risques et usages malveillants]] - document - veilles/veille-ia-us-2026-12-11-t4.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Gemini Transcribe]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
+- [[Gemini Transcribe Live 1]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
+- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
+- [[Jabra Evolve3]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Policy Compass]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[TestMu AI Venus]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
+- [[Veille Outils & code 2026-12-11  Outils vocaux et multimodaux]] - document - veilles/veille-ia-dev-2026-12-11-t5.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - document - veilles/veille-ia-us-2026-12-11-t3.md
+- [[ZAYA1.5-8B-Diffusion]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-11]] - degree 9, connects to 3 communities
-- [[NVIDIA AI Systems Ownership Strategy]] - degree 2, connects to 1 community
+- [[Grok Bot]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - degree 7, connects to 1 community
+- [[KAIST]] - degree 2, connects to 1 community
+- [[ZAYA1.5-8B-Diffusion]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

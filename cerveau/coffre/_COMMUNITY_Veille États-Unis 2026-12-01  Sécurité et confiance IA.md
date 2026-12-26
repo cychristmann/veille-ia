@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille États-Unis 2026-12-01 : Sécurité et confiance IA
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
-- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Feuilleton  Exclusion de la musique générée par IA en Nouvelle-Zélande]] - document - feuilletons/f-0071.md
+- [[Fusemachines Inc.]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
+- [[HireFoundry.ai]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
+- [[Musique générée par IA]] - concept - veilles/veille-ia-fr-2026-12-06-t3.md
+- [[Nouvelle-Zélande]] - concept - feuilletons/f-0071.md
+- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - document - veilles/veille-ia-fr-2026-12-10-t4.md
+- [[Waleed Diab]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
+- [[YouTube]] - code - dossiers/2026-12-08-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,14 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Feuilleton  Sam Altman réclame une agence fédérale américaine de régulation de l'IA]]
-- 1 edge to [[_COMMUNITY_AWS]]
-- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Cognition]]
-- 1 edge to [[_COMMUNITY_Feuilleton Restrictions américaines sur les puces IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_DeepSeek_3]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-03]] - degree 16, connects to 8 communities
+- [[YouTube]] - degree 8, connects to 4 communities
+- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - degree 4, connects to 2 communities

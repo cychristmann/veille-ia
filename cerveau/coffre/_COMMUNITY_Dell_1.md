@@ -25,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Gemma 4]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-06]] - degree 8, connects to 1 community

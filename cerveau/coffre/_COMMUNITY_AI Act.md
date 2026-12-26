@@ -1,37 +1,26 @@
 ---
 type: community
-members: 24
+members: 13
 ---
 
 # AI Act
 
-**Members:** 24 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI Act]] - concept - dossiers/2026-11-16-3.md
-- [[AI Act  comment l’article 50 impose le marquage des contenus générés par IA]] - document - dossiers/2026-12-01-1.md
-- [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
-- [[Article 27]] - concept - dossiers/2026-11-17-1.md
-- [[Article 50]] - concept - dossiers/2026-11-17-1.md
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Code of Practice on Transparency of AI-Generated Content]] - document - dossiers/2026-12-01-1.md
-- [[Consultation publique]] - concept - dossiers/2026-11-17-1.md
-- [[Digital Omnibus on AI]] - document - dossiers/2026-12-01-1.md
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
-- [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - document - feuilletons/f-0022.md
-- [[Formal]] - concept - dossiers/2026-12-18-3.md
-- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
-- [[JDN]] - concept - feuilletons/f-0022.md
-- [[Journal du Net]] - concept - dossiers/2026-12-09-2.md
-- [[Journaldunet]] - concept - dossiers/2026-11-17-1.md
-- [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - document - dossiers/2026-12-01-1.md
-- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Veille France 2026-12-17  Régulation et éthique]] - document - veilles/veille-ia-fr-2026-12-17-t1.md
+- [[Accenture]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Auchan teste l’IA en hypermarché]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Conjecture de Poincaré]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[De faux skills Claude Code installent sous Windows un malware]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Grigori Perelman]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[L'IA, un défi stratégique pour les CTO en 2027]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Qantas]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
+- [[RELEX]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
+- [[Veille France 2026-11-30]] - document - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[Vusion]] - concept - veilles/veille-ia-fr-2026-11-30-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,24 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Agentic AI]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 2 edges to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20_1]]
 - 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]]
 
 ## Top bridge nodes
-- [[AI Act]] - degree 24, connects to 9 communities
-- [[Boursorama]] - degree 4, connects to 3 communities
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 1 community
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 1 community
-- [[Formal]] - degree 5, connects to 1 community
+- [[Veille France 2026-11-30]] - degree 12, connects to 6 communities
+- [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - degree 3, connects to 2 communities
+- [[De faux skills Claude Code installent sous Windows un malware]] - degree 2, connects to 1 community

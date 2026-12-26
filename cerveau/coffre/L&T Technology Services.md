@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "battle.training"
+community: "L&T Technology Services"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/battletraining
+  - community/LT_Technology_Services
 ---
 
 # L&T Technology Services
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SDVault.ai]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/battletraining
+#graphify/concept #graphify/EXTRACTED #community/LT_Technology_Services

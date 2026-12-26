@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t5.md"
 type: "document"
-community: "Veille France 2026-12-17 : Impact sociétal et emploi"
+community: "Veille Chine 2026-12-08 : Politiques, gouvernance et géopolitique IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17__Impact_sociétal_et_emploi
+  - community/Veille_Chine_2026-12-08__Politiques_gouvernance_et_géopolitique_IA
 ---
 
 # Veille France 2026-12-17 : Impact sociétal et emploi
@@ -14,4 +14,4 @@ tags:
 - [[Goldman Sachs AI Employment Report]] - `references` [EXTRACTED]
 - [[YOLO Algorithms]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-17__Impact_sociétal_et_emploi
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08__Politiques_gouvernance_et_géopolitique_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-12"
+community: "Veille États-Unis 2026-12-25 T1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12
+  - community/Veille_États-Unis_2026-12-25_T1
 ---
 
 # The Stanford Daily
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-19]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25_T1

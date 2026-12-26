@@ -15,6 +15,7 @@ tags:
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
 - [[Agentic Shield]] - `references` [EXTRACTED]
 - [[Antigravity]] - `references` [EXTRACTED]
+- [[BigQuery Graph]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Copilot]] - `references` [EXTRACTED]

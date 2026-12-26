@@ -28,11 +28,11 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Meta]]
 - 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_ARTEX_1]]
+- 1 edge to [[_COMMUNITY_Vercel]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-20]] - degree 9, connects to 6 communities

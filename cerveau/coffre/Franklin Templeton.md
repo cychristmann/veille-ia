@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-24 : Marchés financiers & Investissements"
+community: "Dossier: Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
+  - community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains
 ---
 
 # Franklin Templeton
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-24  Marchés financiers & Investissements]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Vers_une_interdiction_des_modèles_dIA_chinois_dans_les_systèmes_fédéraux_américains

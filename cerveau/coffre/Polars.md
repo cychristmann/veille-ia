@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t2.md"
 type: "concept"
-community: "User Access Reviews"
+community: "Superpowers Plugin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/User_Access_Reviews
+  - community/Superpowers_Plugin
 ---
 
 # Polars
 
-#graphify/concept #graphify/EXTRACTED #community/User_Access_Reviews
+#graphify/concept #graphify/EXTRACTED #community/Superpowers_Plugin

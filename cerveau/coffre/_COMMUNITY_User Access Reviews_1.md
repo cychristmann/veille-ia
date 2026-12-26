@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Citrini]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[AI Chatbot Toys]] - concept - feuilletons/f-0045.md
 
 ## Live Query (requires Dataview plugin)
 

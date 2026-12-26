@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AMD GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[Nvidia GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[VRAMShare]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

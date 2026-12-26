@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-20-t5.md
+- [[Claude Duet]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[LLM]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
+- [[Veille France 2026-12-11  Agents IA et applications grand public]] - document - veilles/veille-ia-fr-2026-12-11-t3.md
+- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
+- [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - document - veilles/veille-ia-dev-2026-12-11-t7.md
+- [[Veille Outils & code 2026-12-20 (T5)]] - document - veilles/veille-ia-dev-2026-12-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Feuilleton Restrictions américaines sur les puces IA]]
-- 1 edge to [[_COMMUNITY_Reuters]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Agentic AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 3 communities
-- [[The Korea Herald]] - degree 2, connects to 1 community
+- [[Claude Duet]] - degree 4, connects to 2 communities
+- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
+- [[Ollama]] - degree 5, connects to 1 community
+- [[LLM]] - degree 3, connects to 1 community

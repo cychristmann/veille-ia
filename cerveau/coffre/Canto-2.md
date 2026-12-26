@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t5.md"
 type: "concept"
-community: "JPMorgan"
+community: "Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
 ---
 
 # Canto-2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique

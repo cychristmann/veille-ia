@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t4.md"
 type: "concept"
-community: "YouTube"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # Waleed Diab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

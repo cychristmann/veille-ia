@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
-type: "concept"
-community: "Veille États-Unis 2026-12-12 : Sécurité, risques et éthique"
+source_file: "feuilletons/f-0030.md"
+type: "document"
+community: "FBI"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Sécurité_risques_et_éthique
+  - community/FBI
 ---
 
 # Superpower Daily
@@ -15,4 +15,4 @@ tags:
 - [[USA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Sécurité_risques_et_éthique
+#graphify/document #graphify/EXTRACTED #community/FBI

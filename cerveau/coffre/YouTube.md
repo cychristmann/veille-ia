@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-3.md"
 type: "code"
-community: "YouTube"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # YouTube
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - `references` [EXTRACTED]
 - [[Waleed Diab]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/YouTube
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24 : Autres articles"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24__Autres_articles
+  - community/FBI
 ---
 
 # LangGraph Portfolio Advisor
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/FBI

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Deletion Tuning]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[New York University]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
+- [[NIO]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[手机新浪网]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

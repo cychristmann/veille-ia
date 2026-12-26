@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t5.md"
 type: "document"
-community: "Muse"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Muse
+  - community/ICAID
 ---
 
 # Veille États-Unis 2026-12-13 : Recherche et Avancées Scientifiques
@@ -16,4 +16,4 @@ tags:
 - [[LLM Training]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Muse
+#graphify/document #graphify/EXTRACTED #community/ICAID

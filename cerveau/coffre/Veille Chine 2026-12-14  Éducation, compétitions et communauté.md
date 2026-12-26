@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t6.md"
 type: "document"
-community: "Canadian Medical Association"
+community: "Crunchbase"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Canadian_Medical_Association
+  - community/Crunchbase
 ---
 
 # Veille Chine 2026-12-14 : Éducation, compétitions et communauté
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Beijing AI Agent Conference]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Canadian_Medical_Association
+#graphify/document #graphify/EXTRACTED #community/Crunchbase

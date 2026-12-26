@@ -22,8 +22,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 
 ## Top bridge nodes
 - [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - degree 3, connects to 2 communities

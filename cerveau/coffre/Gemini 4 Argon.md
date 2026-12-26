@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "DeepMind"
+community: "Veille Outils & code 2026-12-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Veille_Outils__code_2026-12-12
 ---
 
 # Gemini 4 Argon
@@ -16,4 +16,4 @@ tags:
 - [[Molmo 3]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12

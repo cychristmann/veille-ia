@@ -35,9 +35,11 @@ tags:
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Inferentia]] - `references` [EXTRACTED]
 - [[MGM]] - `references` [EXTRACTED]
+- [[Meta AI]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA NeMo Switchyard]] - `conceptually_related_to` [EXTRACTED]
+- [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Panos Panay]] - `references` [EXTRACTED]
 - [[Panos Panay]] - `references` [EXTRACTED]
 - [[Project Starmind]] - `references` [EXTRACTED]
@@ -61,5 +63,6 @@ tags:
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Commerce, Consommation et Fêtes]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-26]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Amazon

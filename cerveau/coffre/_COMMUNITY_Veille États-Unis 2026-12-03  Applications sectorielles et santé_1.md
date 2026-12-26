@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
-- [[Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
-- [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
+- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
+- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-05  IA industrielle, matériel et puissance de calcul]] - document - veilles/veille-ia-cn-2026-12-05-t2.md
+- [[Tencent Cloud AI Gateway]] - concept - veilles/veille-ia-cn-2026-12-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

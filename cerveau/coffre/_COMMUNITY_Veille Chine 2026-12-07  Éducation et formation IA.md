@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Veille Chine 2026-12-07 : Éducation et formation IA
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
+- [[2026人工智能与产业数字化创新论坛在博鳌举行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[META接近与Crux AI达成数十亿美元芯片租赁协议]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Nvidia servers hit US$3m in China’s grey market as US closes loopholes]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - document - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[人工智能赋能中小企业全国行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,18 +23,3 @@ members: 12
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-
-## Top bridge nodes
-- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
-- [[Dan Ives]] - degree 2, connects to 1 community
-- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
-- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community

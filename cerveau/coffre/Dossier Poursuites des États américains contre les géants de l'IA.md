@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-17-1.md"
 type: "document"
-community: "Dossier: Poursuites des États américains contre les géants de l'IA"
+community: "London Stock Exchange Group"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+  - community/London_Stock_Exchange_Group
 ---
 
 # Dossier: Poursuites des États américains contre les géants de l'IA
@@ -14,4 +14,4 @@ tags:
 - [[Cryptopolitan]] - `cites` [EXTRACTED]
 - [[Radio-Canada]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+#graphify/document #graphify/EXTRACTED #community/London_Stock_Exchange_Group

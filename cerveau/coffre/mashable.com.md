@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "Ascend"
+community: "mashable.com"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/mashablecom
 ---
 
 # mashable.com
 
-#graphify/document #graphify/EXTRACTED #community/Ascend
+#graphify/document #graphify/EXTRACTED #community/mashablecom

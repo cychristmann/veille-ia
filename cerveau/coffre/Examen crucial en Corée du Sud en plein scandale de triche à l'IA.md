@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "document"
-community: "Dossier : IA et découvertes scientifiques"
+community: "Examen crucial en Corée du Sud en plein scandale de triche à l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__IA_et_découvertes_scientifiques
+  - community/Examen_crucial_en_Corée_du_Sud_en_plein_scandale_de_triche_à_lIA
 ---
 
 # Examen crucial en Corée du Sud en plein scandale de triche à l'IA
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques
+#graphify/document #graphify/EXTRACTED #community/Examen_crucial_en_Corée_du_Sud_en_plein_scandale_de_triche_à_lIA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t2.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Datasette"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Datasette
 ---
 
 # LLM CLI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Datasette]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Datasette

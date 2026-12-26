@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Bristol Myers Squibb (BMS)"
+community: "CVE-2025-3248"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bristol_Myers_Squibb_BMS
+  - community/CVE-2025-3248
 ---
 
 # Bank of England
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bailey]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS
+#graphify/concept #graphify/EXTRACTED #community/CVE-2025-3248

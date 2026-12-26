@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Biwin]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
-- [[Biwin M350A]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
-- [[Corbenic AI]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
-- [[Galahad]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
-- [[LG]] - concept - veilles/veille-ia-fr-2026-12-24-t2.md
-- [[Seoul National University]] - concept - veilles/veille-ia-us-2026-12-18-t6.md
-- [[Veille France 2026-12-24]] - document - veilles/veille-ia-fr-2026-12-24-t1.md
+- [[Analyse d'Anne Donou sur l'impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Analyse de Pimco sur le refroidissement du marché de l'IA]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Critique de l'IA comme drogue dure par Fanny Lederlin]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Expérience de mariage entre deux IA d'OpenAI]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Perception publique de l'IA en France]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Veille France 2026-12-23  Impacts sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-12-23-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,16 +21,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-19__Financement_et_marché
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-24]] - degree 11, connects to 8 communities

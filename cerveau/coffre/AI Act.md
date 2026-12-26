@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-16-3.md"
+source_file: "veilles/veille-ia-fr-2026-12-09-t2.md"
 type: "concept"
-community: "AI Act"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Act
+  - community/Federal_Reserve
 ---
 
 # AI Act
@@ -24,16 +24,16 @@ tags:
 - [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Dossier  Prolifération des agents IA en entreprise]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `references` [INFERRED]
+- [[European Union]] - `references` [EXTRACTED]
 - [[Feuilleton Pression européenne pour une régulation coordonnée de l'IA]] - `references` [EXTRACTED]
 - [[Formal]] - `conceptually_related_to` [INFERRED]
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 - [[Journaldunet]] - `references` [EXTRACTED]
 - [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - `cites` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
-- [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Régulation et éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Act
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

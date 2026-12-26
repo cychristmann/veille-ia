@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "GPT-6.3 Astra"
+community: "Datasette"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Datasette
 ---
 
 # Datasette
@@ -31,4 +31,4 @@ tags:
 - [[datasette-maplibre]] - `references` [EXTRACTED]
 - [[datasette-open-data-search]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/code #graphify/EXTRACTED #community/Datasette

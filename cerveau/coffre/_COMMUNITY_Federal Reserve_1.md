@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Federal Reserve
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Business AM]] - concept - feuilletons/f-0058.md
-- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
-- [[Euronews.com]] - document - feuilletons/f-0078.md
-- [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - document - feuilletons/f-0078.md
-- [[Intelligence Artificielle Militaire]] - concept - feuilletons/f-0078.md
-- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Mirage 2000]] - concept - feuilletons/f-0078.md
-- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Action News Jax Duval County Courts]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[AzerNews Elon Musk challenges rivals]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[BBC German voice actors]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[CNN Arts degrees in China]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Charleston Gazette-Mail Opinion pieces]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Complex Serena Williams AI agent]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Gizmodo AI Found a Nuclear Test]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[KOB 4 AI concerns]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[NBC Los Angeles God GPT]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[PBS 2026 last normal year]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[SCMP Expert interviews]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Boston Globe AI upending search]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Guardian King Charles AI warning]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Guardian Pope Leo AI risks]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Harvard Crimson Literature in age of AI]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Feuilleton  Turbulences financières d'OpenAI]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_Harbor]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-26  Avancées technologiques et applications]]
 
 ## Top bridge nodes
-- [[Emmanuel Macron]] - degree 17, connects to 11 communities
-- [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - degree 5, connects to 1 community
-- [[Business AM]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - degree 16, connects to 1 community

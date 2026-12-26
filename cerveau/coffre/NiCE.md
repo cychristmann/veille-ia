@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "EnBW"
+community: "Cheops Technology"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnBW
+  - community/Cheops_Technology
 ---
 
 # NiCE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EnBW]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnBW
+#graphify/code #graphify/EXTRACTED #community/Cheops_Technology

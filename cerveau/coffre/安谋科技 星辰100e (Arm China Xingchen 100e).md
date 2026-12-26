@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-07 : Autres articles"
+community: "Veille Chine 2026-11-23 : Matériel & puissance de calcul IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07__Autres_articles
+  - community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA
 ---
 
 # 安谋科技 星辰100e (Arm China Xingchen 100e)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-23  Matériel & puissance de calcul IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Matériel__puissance_de_calcul_IA

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Affaire Thélyson Orélien]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Docusign]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[EPFL]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Gods Don't Give Gifts (Film)]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[Jean-Paul Charpin]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Sarah El Haïry]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Veille France 2026-11-14  Société, éducation et culture]] - document - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - document - veilles/veille-ia-us-2026-12-05-t4.md
+- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Gemini Robotics 2.5]] - concept - feuilletons/f-0010.md
+- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Mistral_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-06]] - degree 6, connects to 3 communities
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
+- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
+- [[China Telecom]] - degree 3, connects to 1 community
+- [[Xing4.1-Preview]] - degree 3, connects to 1 community

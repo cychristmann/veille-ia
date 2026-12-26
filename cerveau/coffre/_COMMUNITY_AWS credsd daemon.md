@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AWS credsd daemon
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[ARC Mesh]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[ArcForge]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Agent Identity Authority]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Saviynt]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Veille Sécurité IA 2026-12-14  Produits et stratégies de sécurisation des agents IA]] - document - veilles/veille-ia-sec-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

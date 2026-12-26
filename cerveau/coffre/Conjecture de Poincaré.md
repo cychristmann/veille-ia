@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-02"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-02
+  - community/AI_Act
 ---
 
 # Conjecture de Poincaré
@@ -14,4 +14,4 @@ tags:
 - [[Grigori Perelman]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

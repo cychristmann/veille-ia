@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "concept"
-community: "启元 (Qiyuan)"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/启元_Qiyuan
+  - community/Intel
 ---
 
 # ALC01
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[启元 (Qiyuan)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/启元_Qiyuan
+#graphify/concept #graphify/EXTRACTED #community/Intel

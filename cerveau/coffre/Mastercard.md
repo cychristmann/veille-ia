@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "Alibaba"
+community: "Cognition"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Cognition
 ---
 
 # Mastercard
@@ -16,4 +16,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Alibaba
+#graphify/code #graphify/EXTRACTED #community/Cognition

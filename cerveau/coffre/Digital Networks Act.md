@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
 type: "code"
-community: "Cisco"
+community: "Shirudo"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Shirudo
 ---
 
 # Digital Networks Act
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cisco]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Cisco
+#graphify/code #graphify/EXTRACTED #community/Shirudo

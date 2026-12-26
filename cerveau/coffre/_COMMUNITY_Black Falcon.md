@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Black Falcon
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Black Falcon]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
-- [[Wan 4.0]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Alilo Smart AI Bunny]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Contixo Pixie Paw Plush Cat]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Macy's]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

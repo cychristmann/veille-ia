@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-16-2.md"
 type: "concept"
-community: "Veille France 2026-11-21 : Applications industrielles & produits"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-21__Applications_industrielles__produits
+  - community/FBI
 ---
 
 # Ari Weinstein
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Frontier Interfaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-21__Applications_industrielles__produits
+#graphify/concept #graphify/EXTRACTED #community/FBI

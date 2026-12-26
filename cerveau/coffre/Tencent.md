@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0014.md"
 type: "concept"
-community: "Alibaba"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Tencent
@@ -32,4 +32,4 @@ tags:
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 - [[Yuanbao AI App]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

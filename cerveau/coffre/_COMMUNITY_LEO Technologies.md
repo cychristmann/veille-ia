@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[3DGameAgentBench]] - concept - veilles/veille-ia-dev-2026-12-26-t4.md
+- [[Veille Outils & code 2026-12-26  Études, benchmarks et coûts]] - document - veilles/veille-ia-dev-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 

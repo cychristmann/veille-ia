@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Software Analyst Cyber Research (SACR)]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
+- [[Feuilleton f-0086]] - document - feuilletons/f-0086.md
 
 ## Live Query (requires Dataview plugin)
 

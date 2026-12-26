@@ -28,9 +28,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-13]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097_1]]
-- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
+- 1 edge to [[_COMMUNITY_AI Regulation_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - degree 4, connects to 2 communities

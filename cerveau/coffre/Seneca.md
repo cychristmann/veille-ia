@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "concept"
-community: "Cognition"
+community: "Cisco"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Cognition
+  - community/Cisco
 ---
 
 # Seneca
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Seneca AX-1]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Cognition
+#graphify/concept #graphify/INFERRED #community/Cisco

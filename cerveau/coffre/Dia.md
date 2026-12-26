@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t5.md"
 type: "concept"
-community: "Ripik.ai"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ripikai
+  - community/DORA
 ---
 
 # Dia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Arc]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ripikai
+#graphify/concept #graphify/EXTRACTED #community/DORA

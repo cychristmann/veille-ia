@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # Veille États-Unis 2026-12-11 : Innovations techniques et produits IA
@@ -19,4 +19,4 @@ tags:
 - [[Policy Compass]] - `references` [EXTRACTED]
 - [[ZAYA1.5-8B-Diffusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

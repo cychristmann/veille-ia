@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "document"
-community: "Coinbase"
+community: "Veille Outils & code 2026-12-15 : Modèles et performances"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Coinbase
+  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
 ---
 
 # Veille Chine 2026-12-07
@@ -23,4 +23,4 @@ tags:
 - [[VLAI Robotics]] - `references` [EXTRACTED]
 - [[Xiaomi AI Glasses Pro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Coinbase
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t1.md"
 type: "concept"
-community: "Ollama"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Artex AI Framework
@@ -15,4 +15,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-12]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ollama
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

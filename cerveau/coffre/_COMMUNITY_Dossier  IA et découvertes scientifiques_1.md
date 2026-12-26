@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
+- [[Daxly]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t5.md"
 type: "document"
-community: "Citizen Lab"
+community: "Veille France 2026-11-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Citizen_Lab
+  - community/Veille_France_2026-11-26__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-08 : Innovation technologique et standards
@@ -15,4 +15,4 @@ tags:
 - [[Overland AI]] - `references` [EXTRACTED]
 - [[Positron AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Citizen_Lab
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles

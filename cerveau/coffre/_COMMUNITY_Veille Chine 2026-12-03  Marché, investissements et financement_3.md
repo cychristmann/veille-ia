@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-03  Marché, investissements et financement]] - document - veilles/veille-ia-cn-2026-12-03-t4.md
+- [[Ternary Bonsai 2.5]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

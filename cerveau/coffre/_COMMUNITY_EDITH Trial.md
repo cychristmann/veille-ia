@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
-- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[GitHub MCP Registry]] - concept - veilles/veille-ia-dev-2026-12-22-t5.md
+- [[cTrader]] - code - veilles/veille-ia-dev-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

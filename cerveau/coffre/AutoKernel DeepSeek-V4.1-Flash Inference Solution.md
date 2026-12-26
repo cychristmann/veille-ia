@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t5.md"
 type: "concept"
-community: "Wikimedia Foundation"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wikimedia_Foundation
+  - community/Amazon
 ---
 
 # AutoKernel DeepSeek-V4.1-Flash Inference Solution
@@ -14,4 +14,4 @@ tags:
 - [[Huawei Ascend 950DT]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-24  Innovations technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Wikimedia_Foundation
+#graphify/concept #graphify/EXTRACTED #community/Amazon

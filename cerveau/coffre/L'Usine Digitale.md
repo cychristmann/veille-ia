@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "document"
-community: "Veille Outils & code 2026-12-10"
+community: "Agent Effectiveness"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-10
+  - community/Agent_Effectiveness
 ---
 
 # L'Usine Digitale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Discovery Loop lève 1,2 milliard]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10
+#graphify/document #graphify/EXTRACTED #community/Agent_Effectiveness

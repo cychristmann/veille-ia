@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "document"
-community: "Veille Chine 2026-12-01"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01
+  - community/Veille_France_2026-11-20
 ---
 
 # Nvidia : Hugging Face défend l’IA open source après le départ de Jensen Huang
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislation on AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-01
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20

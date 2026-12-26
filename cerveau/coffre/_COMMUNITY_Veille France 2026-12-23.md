@@ -26,10 +26,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-23]] - degree 12, connects to 6 communities

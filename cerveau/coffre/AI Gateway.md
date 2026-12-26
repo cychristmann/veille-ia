@@ -11,11 +11,13 @@ tags:
 # AI Gateway
 
 ## Connections
+- [[Kimi K3.2 Flash]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Nano Banana]] - `conceptually_related_to` [EXTRACTED]
 - [[Tinsel Alpha]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-24  Infrastructure & Performance]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-26 (T3)]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AI_Gateway

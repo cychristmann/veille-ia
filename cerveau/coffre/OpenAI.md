@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
-type: "concept"
+source_file: "feuilletons/f-0019.md"
+type: "code"
 community: "ICAID"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/ICAID
 ---
@@ -19,10 +19,10 @@ tags:
 - [[AI Kill-Switch]] - `references` [EXTRACTED]
 - [[AI Regulation]] - `references` [EXTRACTED]
 - [[Adobe Creative Cloud]] - `references` [EXTRACTED]
-- [[Agence fédérale américaine de régulation de l'IA]] - `references` [EXTRACTED]
 - [[Agence fédérale de régulation de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Agentic Commerce Protocol]] - `references` [EXTRACTED]
 - [[Agents IA]] - `conceptually_related_to` [EXTRACTED]
+- [[Amazon]] - `conceptually_related_to` [EXTRACTED]
 - [[Amplitude Wave]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Aolian (Shanghai) Supply Chain Management]] - `references` [EXTRACTED]
@@ -75,9 +75,11 @@ tags:
 - [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - `references` [EXTRACTED]
 - [[Dossier Déviation des agents IA autonomes]] - `references` [EXTRACTED]
 - [[Dossier NSA restrictions on AI-powered cryptography]] - `references` [EXTRACTED]
+- [[Dossier OpenAI en difficulté]] - `references` [EXTRACTED]
 - [[Dossier OpenAI sous le feu des enquêtes]] - `references` [EXTRACTED]
 - [[Dossier OpenAI vs Apple]] - `references` [EXTRACTED]
 - [[Dots]] - `references` [EXTRACTED]
+- [[Dots Agents]] - `references` [EXTRACTED]
 - [[Dynamic Weird Machine Programming]] - `references` [EXTRACTED]
 - [[EIM-1]] - `references` [EXTRACTED]
 - [[EIM-1 Model]] - `references` [EXTRACTED]
@@ -92,7 +94,6 @@ tags:
 - [[Federal AI Regulatory Agency]] - `references` [EXTRACTED]
 - [[Feuilleton 0099 OpenAI Dots Launch]] - `references` [EXTRACTED]
 - [[Feuilleton  Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI]] - `references` [EXTRACTED]
-- [[Feuilleton  Examen présidentiel des restrictions américaines sur l'export de puces IA vers la Chine]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI reprend l'utilisation d'une IA expérimentale]] - `references` [EXTRACTED]
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
@@ -103,7 +104,9 @@ tags:
 - [[Feuilleton OpenAI et Anthropic découvrent des failles cryptographiques critiques]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
 - [[Feuilleton Poursuites judiciaires d'États américains contre les géants de l'IA]] - `references` [EXTRACTED]
+- [[Feuilleton Sam Altman intensifie ses appels à Washington]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute après la chute des sociétés liées à l'IA]] - `references` [EXTRACTED]
+- [[Filiale OpenAI Chine]] - `references` [INFERRED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
 - [[Future of Life Institute]] - `references` [EXTRACTED]
 - [[GPT-5.6]] - `references` [EXTRACTED]
@@ -120,6 +123,7 @@ tags:
 - [[Greg Brockman]] - `references` [EXTRACTED]
 - [[Grok Build]] - `references` [EXTRACTED]
 - [[Hugging Face]] - `references` [EXTRACTED]
+- [[Hyperliquid]] - `conceptually_related_to` [EXTRACTED]
 - [[Insight Enterprises]] - `references` [EXTRACTED]
 - [[Jony Ive]] - `conceptually_related_to` [EXTRACTED]
 - [[July 2026 AI Incident]] - `references` [EXTRACTED]
@@ -130,6 +134,7 @@ tags:
 - [[Legislative Regulation of AI]] - `references` [EXTRACTED]
 - [[Leopold Aschenbrenner]] - `references` [EXTRACTED]
 - [[METR]] - `references` [EXTRACTED]
+- [[MGX]] - `references` [EXTRACTED]
 - [[ML-KEM]] - `references` [EXTRACTED]
 - [[Martel]] - `conceptually_related_to` [INFERRED]
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
@@ -164,6 +169,7 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[Satya Nadella]] - `references` [EXTRACTED]
 - [[Saudi Government]] - `references` [EXTRACTED]
+- [[Science (Journal)]] - `references` [EXTRACTED]
 - [[Shirudo]] - `conceptually_related_to` [EXTRACTED]
 - [[Skala Technologies]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
@@ -175,7 +181,6 @@ tags:
 - [[US Congress]] - `references` [EXTRACTED]
 - [[US Criminal Investigation]] - `references` [EXTRACTED]
 - [[US States]] - `references` [EXTRACTED]
-- [[Union Européenne]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
@@ -280,6 +285,7 @@ tags:
 - [[Veille États-Unis 2026-12-23  Avancées techniques et outils IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-24  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-26]] - `references` [EXTRACTED]
 - [[Web3]] - `conceptually_related_to` [INFERRED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
@@ -287,4 +293,4 @@ tags:
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/code #graphify/EXTRACTED #community/ICAID

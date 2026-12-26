@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[23 predictions for AI in 2027 and what they mean for you]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Can Google win the AI race without killing its cash cow]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Veille États-Unis 2026-12-22  Autres articles]] - document - veilles/veille-ia-us-2026-12-22-t6.md
+- [[AWS Strands Evals]] - concept - veilles/veille-ia-dev-2026-12-24-t5.md
+- [[Ethereum Foundation AI Coding Benchmark]] - concept - veilles/veille-ia-dev-2026-12-24-t5.md
+- [[Rambler Bench]] - concept - veilles/veille-ia-dev-2026-12-23-t4.md
+- [[The Register]] - concept - veilles/veille-ia-dev-2026-12-23-t4.md
+- [[Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]] - document - veilles/veille-ia-dev-2026-12-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

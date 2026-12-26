@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t2.md"
 type: "document"
-community: "Parallel AI"
+community: "AI-powered Malware"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Parallel_AI
+  - community/AI-powered_Malware
 ---
 
 # Veille Chine 2026-12-02: Santé et médecine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI in Health and Medicine]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Parallel_AI
+#graphify/document #graphify/EXTRACTED #community/AI-powered_Malware

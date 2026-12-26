@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Hugging Face Transformers"
+community: "CyberStrikeAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hugging_Face_Transformers
+  - community/CyberStrikeAI
 ---
 
 # CyberStrikeAI
 
-#graphify/concept #graphify/EXTRACTED #community/Hugging_Face_Transformers
+#graphify/concept #graphify/EXTRACTED #community/CyberStrikeAI

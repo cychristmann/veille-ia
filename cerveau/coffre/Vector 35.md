@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t2.md"
 type: "concept"
-community: "Dictator (Telegram Assistant)"
+community: "Vector 35"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dictator_Telegram_Assistant
+  - community/Vector_35
 ---
 
 # Vector 35
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Xusheng Li]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dictator_Telegram_Assistant
+#graphify/concept #graphify/EXTRACTED #community/Vector_35

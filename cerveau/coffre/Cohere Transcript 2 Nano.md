@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "GemJam"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GemJam
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # Cohere Transcript 2 Nano
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Earshot]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GemJam
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-23-t6.md"
 type: "concept"
-community: "Bionic"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bionic
+  - community/JPMorgan
 ---
 
 # LM Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bionic]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bionic
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

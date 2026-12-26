@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-21-t6.md"
 type: "document"
-community: "ChatGPT"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Google
 ---
 
 # Veille Chine 2026-12-21 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Rozz Games]] - `references` [EXTRACTED]
 - [[Éthique et risques de l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Google

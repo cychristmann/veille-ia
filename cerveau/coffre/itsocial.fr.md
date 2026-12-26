@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-22-2.md"
 type: "concept"
-community: "Feuilleton: Snowflake lance Cortex IA générative"
+community: "UK ICO"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+  - community/UK_ICO
 ---
 
 # itsocial.fr
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+#graphify/concept #graphify/EXTRACTED #community/UK_ICO

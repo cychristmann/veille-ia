@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t3.md"
 type: "concept"
-community: "DeepSeek"
+community: "Veille Sécurité IA 2026-12-12 T3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_Sécurité_IA_2026-12-12_T3
 ---
 
 # OptimPharma
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-24  Applications et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12_T3

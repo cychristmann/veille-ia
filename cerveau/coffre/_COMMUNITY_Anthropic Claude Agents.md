@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-09  Sécurité et conformité des agents IA]] - document - veilles/veille-ia-dev-2026-12-09-t4.md
+- [[Veille Chine 2026-12-25  Régulation, éthique et sécurité]] - document - veilles/veille-ia-cn-2026-12-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 

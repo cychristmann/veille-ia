@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GemJam]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
-- [[Google Creative Lab]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
+- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

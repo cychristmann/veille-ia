@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-20-t3.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-20 : Défenses"
+community: "États-Unis"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-20__Défenses
+  - community/États-Unis
 ---
 
 # Veille Sécurité IA 2026-12-20 : Défenses
@@ -15,4 +15,4 @@ tags:
 - [[Fiorano]] - `references` [EXTRACTED]
 - [[Upwind]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Défenses
+#graphify/document #graphify/EXTRACTED #community/États-Unis

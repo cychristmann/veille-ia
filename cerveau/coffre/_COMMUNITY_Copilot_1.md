@@ -1,32 +1,34 @@
 ---
 type: community
-members: 19
+members: 21
 ---
 
 # Copilot
 
-**Members:** 19 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Blackstone]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
-- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Canva]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
-- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
-- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Freedom Holding Corp.]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Friend (startup)]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Marvel Studios]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - document - veilles/veille-ia-fr-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,19 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 2 edges to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_FAA]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Adobe MAX 2026]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 8 communities
-- [[Crux]] - degree 4, connects to 2 communities
-- [[Blackstone]] - degree 4, connects to 2 communities
-- [[Senate Banking Committee]] - degree 3, connects to 1 community
-- [[Canva]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-26]] - degree 13, connects to 6 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community
+- [[Freedom Holding Corp.]] - degree 2, connects to 1 community

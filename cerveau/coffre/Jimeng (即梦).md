@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-08"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-08
+  - community/YouTube
 ---
 
 # Jimeng (即梦)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Doubao]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08
+#graphify/concept #graphify/EXTRACTED #community/YouTube

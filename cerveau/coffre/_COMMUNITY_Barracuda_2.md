@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Salesforce AI Research]] - concept - veilles/veille-ia-fr-2026-12-19-t1.md
+- [[Cyber Resilience Act]] - concept - dossiers/2026-12-04-3.md
 
 ## Live Query (requires Dataview plugin)
 

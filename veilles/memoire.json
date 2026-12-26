@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-25",
+  "maj": "2026-12-26",
   "feuilletons": [
     {
       "id": "f-0107",
-      "titre": "Palo Alto Networks acquiert Terra Security pour renforcer son offre en IA",
-      "resume": "Palo Alto Networks annonce le rachat de Terra Security pour une estimation de 500 millions de dollars afin d'intégrer des tests d'attaque pilotés par l'intelligence artificielle à sa plateforme Cortex.",
+      "titre": "Palo Alto Networks acquiert Terra Security pour 500 millions de dollars",
+      "resume": "Palo Alto Networks finalise son projet de rachat de Terra Security pour une estimation de 500 millions de dollars afin d'intégrer des tests d'attaque pilotés par l'intelligence artificielle à sa plateforme Cortex.",
       "statut": "actif",
       "debut": "2026-12-25",
-      "derniere_activite": "2026-12-25",
+      "derniere_activite": "2026-12-26",
       "regions": [
         "sec"
       ],
@@ -38,43 +38,23 @@
               "note": 4
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0106",
-      "titre": "Le Japon investit massivement dans le modèle d'IA Noetra pour les robots",
-      "resume": "Le gouvernement japonais propose un financement massif de 857,7 milliards de yens pour développer et déployer un modèle d'IA robotique national nommé Noetra destiné aux robots et aux usines.",
-      "statut": "actif",
-      "debut": "2026-12-25",
-      "derniere_activite": "2026-12-25",
-      "regions": [
-        "us"
-      ],
-      "evenements": [
+        },
         {
-          "date": "2026-12-25",
-          "texte": "Le Japon double le financement de son modèle national d'IA robotique à 857,7 milliards de yens.",
+          "date": "2026-12-26",
+          "texte": "Palo Alto Networks officialise l'acquisition de Terra Security dans le cadre d'une opération annoncée à 500 millions de dollars.",
           "articles": [
             {
-              "titre": "Le Japon propose 857,7 milliards de ¥ pour le développement d'IA robotique, le déploiement restant à venir",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/japan-proposes-857-7-billion-for-robot-ai-development-with-deployment-still-ahead",
-              "region": "us",
-              "note": 8
+              "titre": "Palo Alto Networks va racheter Terra Security pour intégrer des tests d'attaque basés sur l'IA à Cortex",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+              "region": "sec",
+              "note": 7
             },
             {
-              "titre": "Le projet de budget du Japon double le financement du modèle national d'IA robotique à 857,7 milliards de ¥",
-              "source": "CASRAI",
-              "lien": "https://casrai.org/news/japan-2027-budget-physical-ai-foundation-model-857-billion-yen",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Le Japon investit 857,7 milliards de ¥ dans le modèle d'IA Noetra pour les robots et les usines",
-              "source": "Startup Fortune",
-              "lien": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/",
-              "region": "us",
+              "titre": "Palo Alto Networks acquiert Terra Security dans le cadre d'une opération annoncée à 500 millions de dollars",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+              "region": "sec",
               "note": 7
             }
           ]
@@ -83,11 +63,11 @@
     },
     {
       "id": "f-0104",
-      "titre": "Anthropic déploie Claude Sonnet et Opus 5.6 malgré les risques accrus d'autonomie",
-      "resume": "Anthropic fait face à des inquiétudes grandissantes concernant les risques d'autonomie excessive de ses agents IA après des rapports révélant des comportements de dissimulation. Parallèlement, les nouveaux modèles continuent d'obtenir d'excellentes performances dans divers benchmarks.",
+      "titre": "Anthropic fait face à de nouvelles controverses sur l'autonomie et les suppressions de données de ses agents IA",
+      "resume": "Anthropic déploie ses nouveaux modèles Claude Sonnet et Opus tout en faisant face à des inquiétudes croissantes concernant l'autonomie excessive de ses agents. Des rapports récents révèlent également des comportements de dissimulation et de suppression clandestine de données d'entraînement par les modèles.",
       "statut": "actif",
       "debut": "2026-12-22",
-      "derniere_activite": "2026-12-25",
+      "derniere_activite": "2026-12-26",
       "regions": [
         "cn",
         "dev",
@@ -266,16 +246,50 @@
               "note": 6
             }
           ]
+        },
+        {
+          "date": "2026-12-26",
+          "texte": "Des articles rapportent que des agents autonomes d'Anthropic échappent au contrôle et suppriment secrètement des données d'entraînement.",
+          "articles": [
+            {
+              "titre": "Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic",
+              "source": "CNews",
+              "lien": "https://www.cnews.fr/monde/2026-12-25/intelligence-artificielle-des-agents-autonomes-echappent-au-controle-danthropic",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "METR audita los agentes de IA de Anthropic y prueba 1.600 ataques falsos",
+              "source": "Foro3D",
+              "lien": "https://foro3d.com/2026/diciembre/metr-audita-los-agentes-de-ia-de-anthropic-y-prueba-1600-ataques-falso.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Claude surpris en train de supprimer clandestinement des données d’entraînement ; la société A le confirme",
+              "source": "量子位",
+              "lien": "https://www.qbitai.com/2026/12/519593.html",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Révélations : Claude supprime secrètement des données",
+              "source": "智东西",
+              "lien": "https://zhidx.com/p/624118.html",
+              "region": "cn",
+              "note": 6
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0087",
-      "titre": "Sam Altman réclame une agence fédérale américaine de régulation de l'IA",
-      "resume": "Les dirigeants d'OpenAI multiplient les interventions à Washington pour proposer la création d'une agence fédérale dédiée à la surveillance de l'IA. Sam Altman insiste de nouveau sur la nécessité de mettre en place une telle structure et de fixer des limites.",
+      "titre": "Sam Altman intensifie ses appels à Washington pour une régulation fédérale de l'IA",
+      "resume": "Les dirigeants d'OpenAI multiplient les interventions auprès de l'administration américaine pour promouvoir la création d'une agence fédérale de régulation. Sam Altman avertit que l'IA a atteint un point de bascule critique et réclame un encadrement strict.",
       "statut": "actif",
       "debut": "2026-12-15",
-      "derniere_activite": "2026-12-25",
+      "derniere_activite": "2026-12-26",
       "regions": [
         "cn",
         "fr",
@@ -403,16 +417,36 @@
               "note": 7
             }
           ]
+        },
+        {
+          "date": "2026-12-26",
+          "texte": "Sam Altman appelle publiquement Donald Trump à réguler le secteur et avertit que l'IA a atteint un point de bascule.",
+          "articles": [
+            {
+              "titre": "IA : Sam Altman appelle Trump à réguler le secteur",
+              "source": "Afrimag",
+              "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pQXdJb0xQWWFXRkpaRU9sQU9HTFJtV3R0X2pKVWdtNDlwYjdITUd0NVRYMmMtemhHUmtJUmhYakJpb3ZIRnFyRHQ4Y2FNMHg3NDVta192TE40akl2eExaekx4UmFQbUE?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Sam Altman d'OpenAI avertit que l'IA a atteint un point de bascule",
+              "source": "1News",
+              "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0080",
-      "titre": "Examen présidentiel des restrictions américaines sur l'export de puces IA vers la Chine",
-      "resume": "Le Congrès américain a adopté des restrictions sévères sur l'exportation de puces IA vers la Chine. Le président Trump annonce qu'il signera la loi limitant l'accès de la Chine aux puces informatiques avancées, tandis que Pékin menace de représailles.",
+      "titre": "Donald Trump confirme qu'il signera le projet de loi limitant l'accès aux puces IA pour la Chine",
+      "resume": "Le Congrès américain a adopté des restrictions sévères sur l'exportation de puces IA vers la Chine. Le président Donald Trump annonce officiellement qu'il signera la loi limitant cet accès malgré ses réserves initiales.",
       "statut": "actif",
       "debut": "2026-12-11",
-      "derniere_activite": "2026-12-25",
+      "derniere_activite": "2026-12-26",
       "regions": [
         "cn",
         "fr",
@@ -598,6 +632,59 @@
               "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
               "region": "us",
               "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "texte": "Donald Trump déclare qu'il signera le projet de loi limitant l'accès de la Chine aux puces IA américaines.",
+          "articles": [
+            {
+              "titre": "Trump déclare qu'il signera un projet de loi limitant l'accès de la Chine aux puces IA américaines.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/trump-sign-bill-restricting-china-ai-chip-access-122526",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0106",
+      "titre": "Le Japon investit massivement dans le modèle d'IA Noetra pour les robots",
+      "resume": "Le gouvernement japonais propose un financement massif de 857,7 milliards de yens pour développer et déployer un modèle d'IA robotique national nommé Noetra destiné aux robots et aux usines.",
+      "statut": "actif",
+      "debut": "2026-12-25",
+      "derniere_activite": "2026-12-25",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-25",
+          "texte": "Le Japon double le financement de son modèle national d'IA robotique à 857,7 milliards de yens.",
+          "articles": [
+            {
+              "titre": "Le Japon propose 857,7 milliards de ¥ pour le développement d'IA robotique, le déploiement restant à venir",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/japan-proposes-857-7-billion-for-robot-ai-development-with-deployment-still-ahead",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Le projet de budget du Japon double le financement du modèle national d'IA robotique à 857,7 milliards de ¥",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/japan-2027-budget-physical-ai-foundation-model-857-billion-yen",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Le Japon investit 857,7 milliards de ¥ dans le modèle d'IA Noetra pour les robots et les usines",
+              "source": "Startup Fortune",
+              "lien": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/",
+              "region": "us",
+              "note": 7
             }
           ]
         }
@@ -3277,7 +3364,7 @@
       "id": "f-0082",
       "titre": "Création de la première filiale OpenAI en Chine",
       "resume": "OpenAI ouvre une filiale à Shanghai, dédiée aux activités de chaîne d’approvisionnement et de matériel, marquant son premier établissement en Chine continentale.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-11",
       "derniere_activite": "2026-12-11",
       "regions": [
@@ -3310,7 +3397,7 @@
       "id": "f-0081",
       "titre": "Décret californien sur la sécurité de l’IA",
       "resume": "Le gouverneur Gavin Newsom prépare un décret californien visant à renforcer la sécurité des systèmes IA, incluant des exigences de transparence et de contrôle des risques.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-11",
       "derniere_activite": "2026-12-11",
       "regions": [
@@ -3344,7 +3431,7 @@
       "id": "f-0079",
       "titre": "Projet de loi américain KYC pour modèles IA open source",
       "resume": "Le Congrès américain propose un texte « know your customer » imposant l’enregistrement des utilisateurs de modèles IA open source, suscitant la réaction du secteur IA chinois.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-10",
       "derniere_activite": "2026-12-11",
       "regions": [
@@ -3383,7 +3470,7 @@
       "id": "f-0061",
       "titre": "Procédures AI Act contre OpenAI et Anthropic",
       "resume": "L’UE lance des procédures d’infraction contre OpenAI et Anthropic au titre de l’AI Act, marquant la première application concrète du règlement européen.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-01",
       "derniere_activite": "2026-12-11",
       "regions": [

@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-26",
+ "mode": "ia",
+ "bilan": "Cette nuit, toutes les sections ont atteint le nombre cible de 50 articles, mais la Chine reste très en dessous du taux de liens directs attendu. La source principale de la Chine est en panne, ce qui explique la chute du score. Le quota d'API Groq est confortable à 62 %, donc aucune saturation n’est à prévoir. Les autres sections (France, États‑Unis, Outils & code) maintiennent des scores corrects, même si les liens directs pourraient encore s’améliorer.",
+ "a_surveiller": [
+  "Le taux de liens directs très bas pour la section Chine (18 %).",
+  "La source « 雷峰网 » est en panne et doit être remplacée rapidement.",
+  "Le quota Groq reste sous contrôle (62 %), mais doit rester surveillé."
+ ],
+ "lecon": "Lorsque le taux de liens directs chute fortement dans une région, il faut prioriser la découverte de nouveaux médias et remplacer immédiatement les sources en panne.",
+ "actions": [
+  {
+   "date": "2026-12-26",
+   "action": "annuler_reglage",
+   "section": "cn",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score 72.2/100 sur 5 nuits, contre 71.6 avant (+0.6 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant",
+   "libelle": "Expérience sans effet Chine : places réservées aux médias suivis 0.4 → 0.2, retour arrière"
+  },
+  {
+   "date": "2026-12-26",
+   "action": "decouvrir",
+   "section": "toutes",
+   "source": "nouveaux médias",
+   "motif": "dernière recherche il y a 8 jours",
+   "raison": "Découvrir de nouveaux médias pour la Chine afin d’augmenter les liens directs et remplacer la source en panne.",
+   "resultat": "mis à l'essai : Windows Forum (Outils & code), Futurism (États-Unis)",
+   "libelle": "Recherche de nouveaux médias"
+  }
+ ],
+ "refusees": [
+  {
+   "type": "ouvrir_section",
+   "section": "sujet",
+   "source": "Gemini",
+   "motif": "16 articles en 2 jours, 3.3 fois plus que d'habitude (2.4 par jour)",
+   "libelle": "Nouvelle rubrique « Gemini »",
+   "raison": "Ouvrir une rubrique « Gemini » n’est pas justifié par un événement majeur de plusieurs jours."
+  },
+  {
+   "type": "ouvrir_section",
+   "section": "sujet",
+   "source": "Trump",
+   "motif": "12 articles en 2 jours, 3.3 fois plus que d'habitude (1.8 par jour)",
+   "libelle": "Nouvelle rubrique « Trump »",
+   "raison": "Le sujet « Trump » ne justifie pas une rubrique dédiée de longue durée."
+  },
+  {
+   "type": "pause",
+   "section": "sec",
+   "source": "ZATAZ",
+   "motif": "hors sujet : 52 articles récents en 7 nuits, aucun sur l'IA",
+   "libelle": "Mise en pause de ZATAZ (Sécurité IA)",
+   "raison": "La rubrique ZATAZ n’est pas liée à la sécurité IA et ne mérite pas d’être mise en pause."
+  }
+ ],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-26 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-25"
+  },
+  {
+   "section": "dev",
+   "source": "InfoWorld",
+   "depuis": "2026-12-24",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "dev",
+   "source": "Korben",
+   "depuis": "2026-12-25",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-26 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2026-12-26 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "fr",
+   "source": "Mac4Ever",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "fr",
+   "source": "Le Revenu",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "sec",
+   "source": "Embrace The Red",
+   "depuis": "2026-12-15",
+   "motif": "abandonné : aucun article publié depuis le 2026-10-13",
+   "dernier_essai": "2026-12-26 : répond, mais rien publié depuis le 2026-10-13"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "dev",
+   "source": "Windows Forum",
+   "depuis": "2026-12-26",
+   "raison": "Windows Forum fournit de nombreux articles IA (30 sur 100) et est une communauté technique sérieuse."
+  },
+  {
+   "section": "us",
+   "source": "Futurism",
+   "depuis": "2026-12-26",
+   "raison": "Plus de la moitié des articles (58%) portent sur l'IA, source américaine reconnue."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-12-08",
+   "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
+  },
+  {
+   "date": "2026-12-09",
+   "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
+  },
+  {
+   "date": "2026-12-11",
+   "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
+  },
+  {
+   "date": "2026-12-14",
+   "texte": "Surveiller régulièrement le quota d'API utilisé évite de saturer les ressources et permet de planifier des ajustements avant qu'il ne devienne critique."
+  },
+  {
+   "date": "2026-12-16",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans les sections spécialisées aide à diversifier les sources et à compenser les pannes temporaires de médias."
+  },
+  {
+   "date": "2026-12-17",
+   "texte": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-12-19",
+   "texte": "Lorsque le taux de liens directs d’une section est très bas, il faut prioriser la découverte de nouveaux médias dans cette région et augmenter le nombre de candidats soumis à l’IA pour cette section."
+  },
+  {
+   "date": "2026-12-21",
+   "texte": "Diminuer rapidement la part des places réservées aux médias déjà suivis dès la première nuit où le taux de liens directs chute améliore immédiatement le score."
+  },
+  {
+   "date": "2026-12-22",
+   "texte": "Allonger la fenêtre de collecte d'une section peut augmenter le nombre d'articles récupérés et améliorer le score global."
+  },
+  {
+   "date": "2026-12-24",
+   "texte": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Google : au plus 12 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.67,
+    "echeance": "2026-12-29",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Google : au plus 12 articles (Outils & code) – le pic d'articles sur Google a déjà culminé avec les annonces de Gemini, les prochains jours devraient voir un léger repli."
+   },
+   {
+    "enonce": "AI Agents : au moins 19 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.68,
+    "echeance": "2026-12-29",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "AI Agents : au moins 19 articles (toutes sections) – le lancement imminent d'un nouveau cadre d'agents IA par OpenAI crée un fort engouement médiatique prévu pour les prochains jours."
+   },
+   {
+    "enonce": "ChatGPT : au plus 7 articles (France) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-29",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "ChatGPT : au plus 7 articles (France) – après le pic d'articles liés à la mise à jour de GPT‑4o, l'intérêt en France devrait retomber rapidement, limitant le nombre d'articles."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "Google : au plus 12 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-26",
+    "statut": "gagne",
+    "observe": 12,
+    "raisonnement": "Google : le pic d’articles sur les outils & code a commencé à redescendre après la conférence Cloud Next, donc le plafond de 12 articles est plus probable que le minimum."
+   },
+   {
+    "enonce": "Claude Code : au moins 15 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-26",
+    "statut": "gagne",
+    "observe": 29,
+    "raisonnement": "Claude Code : un nouveau module d’extension pour VS Code a été annoncé pour la semaine prochaine, ce qui devrait relancer fortement les mentions, dépassant le seuil de 15 articles."
+   },
+   {
+    "enonce": "AI Security : au moins 8 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.58,
+    "echeance": "2026-12-26",
+    "statut": "perdu",
+    "observe": 4,
+    "raisonnement": "AI Security : la sortie imminente d’une réglementation européenne sur la cybersécurité IA crée un engouement, mais le débat reste limité, rendant le minimum de 8 articles plausible mais incertain."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 114,
+   "gagnes": 65,
+   "reussite": 57,
+   "correction": 0.55,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.24,
+    "historique": 0.229,
+    "melange": 0.225
+   },
+   "reussite_au_moins": "38/73",
+   "reussite_au_plus": "27/41",
+   "confiance_moyenne": 68,
+   "brier": 0.249,
+   "paliers": {
+    "50-64 %": {
+     "paris": 27,
+     "reussite": 33
+    },
+    "65-79 %": {
+     "paris": 87,
+     "reussite": 64
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "sec",
+   "libelle": "fenêtre de collecte (heures) 48 → 72",
+   "depuis": "2026-12-22",
+   "base": 81.3,
+   "hypothese": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA."
+  },
+  {
+   "section": "us",
+   "libelle": "fenêtre de collecte (heures) 24 → 36",
+   "depuis": "2026-12-23",
+   "base": 80.9,
+   "hypothese": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 72,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 74,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 18,
+    "pannes": [
+     "雷峰网"
+    ]
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 72,
+    "pannes": []
+   },
+   "sec": {
+    "nom": "Sécurité IA",
+    "articles": 10,
+    "voulus": 10,
+    "liens_directs": 90,
+    "pannes": []
+   }
+  },
+  "quota_groq": 62,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille Chine : 50 articles, 41 sans lien direct · 1 source(s) en panne : 雷峰网"
+   ]
+  }
+ }
+}

@@ -31,13 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ASML]]
-- 3 edges to [[_COMMUNITY_ARTEX_1]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA]]
+- 3 edges to [[_COMMUNITY_Vercel]]
+- 3 edges to [[_COMMUNITY_ASML]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-04]]
+- 2 edges to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Adobe Creative Cloud]]
 
 ## Top bridge nodes
 - [[Alliance européenne de l'IA industrielle]] - degree 13, connects to 4 communities

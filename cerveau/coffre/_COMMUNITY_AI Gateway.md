@@ -26,11 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 
 ## Top bridge nodes
-- [[AI Gateway]] - degree 6, connects to 3 communities
+- [[AI Gateway]] - degree 8, connects to 5 communities
 - [[Tinsel Alpha]] - degree 2, connects to 1 community

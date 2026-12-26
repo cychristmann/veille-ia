@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Hackers Compromise 24 Check Point Management Servers]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Is AI destroying the arts These Tampa Bay professors are mixed]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Rome forum explores how AI can serve Catholicism]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[When AI Makes a Mistake, Who Is Held Accountable]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[Banking AI Governance]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[MIIT 2027 Task List (AI, 6G, Data Centers)]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Mianyang AI Supermarket]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[RayNeo AI Glasses Market]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Suzhou AI Economic Impact]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Veille Chine 2026-12-26  Industrie, Équipements et Infras]] - document - veilles/veille-ia-cn-2026-12-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 

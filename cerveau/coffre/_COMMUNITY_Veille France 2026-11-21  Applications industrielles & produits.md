@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille France 2026-11-21 : Applications industrielles & produits
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
-- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
-- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
-- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
-- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
-- [[Skydive]] - code - dossiers/2026-12-16-2.md
-- [[macOS]] - concept - dossiers/2026-12-16-2.md
+- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
+- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
+- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
+- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
+- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
+- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
 
 ## Top bridge nodes
-- [[Skydive]] - degree 9, connects to 4 communities
-- [[macOS]] - degree 2, connects to 1 community
-- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community
+- [[Commission européenne]] - degree 8, connects to 5 communities
+- [[Dossier Escalade des cyber-attaques assistées par IA]] - degree 6, connects to 1 community

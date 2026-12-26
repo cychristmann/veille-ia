@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "concept"
-community: "Feuilleton: Restrictions américaines sur les puces IA"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Restrictions_américaines_sur_les_puces_IA
+  - community/Veille_France_2026-12-11
 ---
 
 # Bureau of Industry and Security (BIS)
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Restrictions américaines sur les puces IA]] - `references` [EXTRACTED]
 - [[Jeffrey Kessler]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Restrictions_américaines_sur_les_puces_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

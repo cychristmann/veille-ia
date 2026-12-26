@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Bristol Myers Squibb (BMS)
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Bailey]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Bank of England]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Lightroom Classic]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Photoshop]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Gigapixel]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Photo AI]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 

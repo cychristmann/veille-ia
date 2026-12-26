@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Allspring Global Investments
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[2026 APAC Tech and Engineering Intelligence Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t7.md
-- [[Veille Chine 2026-12-14  Autres articles]] - document - veilles/veille-ia-cn-2026-12-14-t7.md
+- [[Brezhoweb]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Marie Demers]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

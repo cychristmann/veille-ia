@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Helsing]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Rafael]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t3.md
-- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Shield AI]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
-- [[Palantir]] - degree 3, connects to 1 community
-- [[Helsing]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
+- [[Mozilla]] - degree 3, connects to 1 community
+- [[ZAYA1.5 Diffusion]] - degree 2, connects to 1 community

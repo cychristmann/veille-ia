@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0035.md"
 type: "document"
-community: "Feuilleton : Turbulences financières d'OpenAI"
+community: "Veille États-Unis 2026-11-22 : Applications et outils IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Turbulences_financières_dOpenAI
+  - community/Veille_États-Unis_2026-11-22__Applications_et_outils_IA
 ---
 
 # Mac4Ever
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Applications_et_outils_IA

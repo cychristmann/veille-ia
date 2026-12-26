@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-24-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24"
+community: "Veille Outils & code 2026-12-03 T7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24
+  - community/Veille_Outils__code_2026-12-03_T7
 ---
 
 # Claude Sonnet
@@ -22,4 +22,4 @@ tags:
 - [[Veille Outils & code 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-23 (T1)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03_T7

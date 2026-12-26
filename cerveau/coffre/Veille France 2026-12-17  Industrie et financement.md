@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t2.md"
 type: "document"
-community: "Harbor"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Harbor
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # Veille France 2026-12-17 : Industrie et financement
@@ -22,4 +22,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Toobit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Harbor
+#graphify/document #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[GitHub Pull Request Artifacts]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Minisforum]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 

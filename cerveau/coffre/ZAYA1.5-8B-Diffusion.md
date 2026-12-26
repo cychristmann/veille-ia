@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # ZAYA1.5-8B-Diffusion
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t4.md"
 type: "document"
-community: "JPMorgan"
+community: "Dossier: Drones IA Seneca AX-1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Dossier_Drones_IA_Seneca_AX-1
 ---
 
 # Veille Chine 2026-12-10 : Recherche, innovation et modèles
@@ -20,4 +20,4 @@ tags:
 - [[Wangyu Group]] - `references` [EXTRACTED]
 - [[Yelp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/JPMorgan
+#graphify/document #graphify/EXTRACTED #community/Dossier_Drones_IA_Seneca_AX-1

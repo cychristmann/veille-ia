@@ -11,6 +11,7 @@ tags:
 # Feuilleton: Création de la première filiale OpenAI en Chine
 
 ## Connections
+- [[Filiale OpenAI Chine]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ICAID

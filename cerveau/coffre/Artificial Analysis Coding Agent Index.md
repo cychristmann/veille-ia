@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t2.md"
 type: "concept"
-community: "Copilot Fusion"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot_Fusion
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Artificial Analysis Coding Agent Index
@@ -16,4 +16,4 @@ tags:
 - [[IBM Bob Shell]] - `cites` [EXTRACTED]
 - [[ZCode]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot_Fusion
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

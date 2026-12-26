@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Epic]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Epic Games]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Fortnite]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[GTA 6]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
-- [[Tim Sweeney]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
+- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 

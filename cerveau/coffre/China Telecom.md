@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t1.md"
 type: "concept"
-community: "Huawei"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/DeepSeek
 ---
 
 # China Telecom
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 - [[Xing4.1-Preview]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

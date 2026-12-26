@@ -1,17 +1,16 @@
 ---
 type: community
-members: 23
+members: 21
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 23 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[AWS Nitro Sandboxes]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 - [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Datasette Charts]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Electron]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[F.A.S.T. AI Coding Copilot]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[LingSante-3.1-flash]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
@@ -28,7 +27,6 @@ members: 23
 - [[Veille Outils & code 2026-11-29]] - document - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Veille Outils & code 2026-11-30 (Part 3)]] - document - veilles/veille-ia-dev-2026-11-30-t3.md
 - [[Verified Garbage]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[datasette-charts-pie]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[llm.asm]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 - [[pg_pinecone]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
 
@@ -40,18 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Datasette]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 - 1 edge to [[_COMMUNITY_AI Gateway]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol]]
 - 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Qwen]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 6 communities
-- [[Datasette Charts]] - degree 4, connects to 2 communities
+- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 8 communities
 - [[T3 Code]] - degree 2, connects to 1 community
 - [[llm.asm]] - degree 2, connects to 1 community

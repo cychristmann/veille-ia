@@ -47,6 +47,7 @@ tags:
 - [[Veille Chine 2026-12-10]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-26  Économie et Médias]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - `references` [EXTRACTED]

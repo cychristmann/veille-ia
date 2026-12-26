@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-23"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-23
+  - community/Shirudo
 ---
 
 # Veille Chine 2026-12-25 : Marché, investissement et perspectives économiques
@@ -15,4 +15,4 @@ tags:
 - [[MiniMax]] - `references` [EXTRACTED]
 - [[Zhipu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-23
+#graphify/document #graphify/EXTRACTED #community/Shirudo

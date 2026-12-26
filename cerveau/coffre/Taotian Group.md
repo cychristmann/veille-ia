@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t5.md"
 type: "concept"
-community: "AWS AgentCore"
+community: "Bionic"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AgentCore
+  - community/Bionic
 ---
 
 # Taotian Group
@@ -14,4 +14,4 @@ tags:
 - [[Lv Chengfei (Lv Xing)]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-27  Éducation, recherche et société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/Bionic

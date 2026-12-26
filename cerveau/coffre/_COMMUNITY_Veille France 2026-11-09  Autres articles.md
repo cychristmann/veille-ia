@@ -1,23 +1,34 @@
 ---
 type: community
-members: 10
+members: 21
 ---
 
 # Veille France 2026-11-09 : Autres articles
 
-**Members:** 10 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Sony]] - concept - dossiers/2026-12-25-2.md
-- [[Straive]] - concept - veilles/veille-ia-fr-2026-12-25-t4.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Veille France 2026-12-25  Applications commerciales et marché]] - document - veilles/veille-ia-fr-2026-12-25-t4.md
-- [[Veille Outils & code 2026-12-18  Sécurité et menaces de l'IA]] - document - veilles/veille-ia-dev-2026-12-18-t3.md
-- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - document - veilles/veille-ia-dev-2026-12-18-t4.md
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - document - veilles/veille-ia-us-2026-11-14-t5.md
+- [[AI Coding Tip 043 - Stop Speeding Up the Wrong Step]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
+- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Decagon]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
+- [[Four open-source policies conditionally allow AI code]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
+- [[GPT-6.2 Sol]] - concept - feuilletons/f-0010.md
+- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Let the Elves See the Shoes Feedback Design for a Coding Agent on Real Hardware]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
+- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Veille Outils & code 2026-12-26  Autres articles]] - document - veilles/veille-ia-dev-2026-12-26-t5.md
+- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
+- [[When Bayes, Ockham, and Shannon come together to define machine learning]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +38,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Muse]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_GigaChat]]
+- 3 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Opus 5.5]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 4 communities
-- [[Coinbase]] - degree 6, connects to 2 communities
-- [[Veille France 2026-12-25  Applications commerciales et marché]] - degree 6, connects to 2 communities
-- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - degree 3, connects to 2 communities
-- [[Adobe]] - degree 2, connects to 1 community
+- [[GPT-6.2 Sol]] - degree 7, connects to 6 communities
+- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 4 communities
+- [[Vibe Coding]] - degree 5, connects to 1 community
+- [[MAI Code 2]] - degree 2, connects to 1 community

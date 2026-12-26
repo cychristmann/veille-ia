@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0076.md"
-type: "code"
+source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
+type: "concept"
 community: "Claude Code"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -48,4 +48,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

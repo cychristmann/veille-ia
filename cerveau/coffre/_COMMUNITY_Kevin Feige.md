@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  L’IA agentique intensifie les cyber‑attaques massives]] - document - feuilletons/f-0076.md
+- [[Alexander Stubb]] - concept - dossiers/2026-12-16-1.md
 
 ## Live Query (requires Dataview plugin)
 

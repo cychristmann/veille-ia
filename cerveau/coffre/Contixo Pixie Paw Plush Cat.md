@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t3.md"
 type: "concept"
-community: "Macy's"
+community: "Black Falcon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Macys
+  - community/Black_Falcon
 ---
 
 # Contixo Pixie Paw Plush Cat
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Macy's]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Macys
+#graphify/concept #graphify/EXTRACTED #community/Black_Falcon

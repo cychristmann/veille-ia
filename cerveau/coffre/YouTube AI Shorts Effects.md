@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # YouTube AI Shorts Effects
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

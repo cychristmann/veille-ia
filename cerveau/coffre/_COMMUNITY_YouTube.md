@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # YouTube
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Feuilleton  Exclusion de la musique générée par IA en Nouvelle-Zélande]] - document - feuilletons/f-0071.md
-- [[Fusemachines Inc.]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[HireFoundry.ai]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Musique générée par IA]] - concept - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Nouvelle-Zélande]] - concept - feuilletons/f-0071.md
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - document - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Waleed Diab]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[YouTube]] - code - dossiers/2026-12-08-3.md
+- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Jianying]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_DeepSeek_2]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA_2]]
 
 ## Top bridge nodes
-- [[YouTube]] - degree 8, connects to 4 communities
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - degree 4, connects to 2 communities
+- [[Doubao]] - degree 10, connects to 4 communities
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 2 communities
+- [[Deepal L07]] - degree 2, connects to 1 community
+- [[WPS]] - degree 2, connects to 1 community

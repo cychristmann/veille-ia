@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[JMIR IA]] - concept - veilles/veille-ia-fr-2026-12-25-t2.md
-- [[Science]] - concept - veilles/veille-ia-fr-2026-12-25-t2.md
-- [[Veille France 2026-12-25  Santé et bien‑être]] - document - veilles/veille-ia-fr-2026-12-25-t2.md
+- [[Cryptopolitan]] - concept - dossiers/2026-12-17-1.md
+- [[Dossier Poursuites des États américains contre les géants de l'IA]] - document - dossiers/2026-12-17-1.md
+- [[Radio-Canada]] - concept - dossiers/2026-12-17-1.md
 
 ## Live Query (requires Dataview plugin)
 

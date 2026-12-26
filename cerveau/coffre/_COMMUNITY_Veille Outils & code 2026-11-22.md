@@ -1,17 +1,17 @@
 ---
 type: community
-members: 86
+members: 88
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 86 nodes
+**Members:** 88 nodes
 
 ## Members
 - [[360 Group]] - concept - veilles/veille-ia-cn-2026-12-23-t5.md
+- [[AI Cyberattack]] - concept - dossiers/2026-11-18-2.md
 - [[AI Safety and Regulation]] - concept - veilles/veille-ia-us-2026-12-07-t5.md
 - [[AI-powered Defense]] - concept - veilles/veille-ia-sec-2026-12-24-t4.md
-- [[Agence fédérale de régulation de l'IA]] - concept - dossiers/2026-12-24-2.md
 - [[Anthropic]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
 - [[Apollo]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
 - [[Arm]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
@@ -22,24 +22,26 @@ members: 86
 - [[Claude Quick Write]] - concept - veilles/veille-ia-fr-2026-12-18-t1.md
 - [[Claude Sheet]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
 - [[Claude Whiteboards]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Clubic]] - concept - feuilletons/f-0058.md
 - [[Cryptography Security]] - concept - veilles/veille-ia-fr-2026-12-08-t1.md
 - [[DoNotSabotage]] - concept - dossiers/2026-12-24-1.md
 - [[Dossier  Débat international sur le ralentissement de l’IA]] - document - dossiers/2026-12-08-2.md
+- [[Dossier Agents autonomes d'Anthropic]] - document - dossiers/2026-12-26-1.md
+- [[Dossier OpenAI en difficulté]] - document - dossiers/2026-12-01-2.md
 - [[ETH Zurich]] - concept - veilles/veille-ia-us-2026-11-26-t5.md
 - [[Enquête de l’UE sur les fuites d’agents IA]] - concept - dossiers/2026-12-05-1.md
-- [[Equasens]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
 - [[Fable 5.2 & Mythos 5.2]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
 - [[Feng Ji]] - concept - veilles/veille-ia-cn-2026-11-28-t4.md
 - [[Fermat's Last Theorem]] - code - dossiers/2026-11-21-3.md
-- [[Feuilleton Anthropic déploie Claude Sonnet et Opus 5.6]] - document - feuilletons/f-0104.md
+- [[Feuilleton  Anthropic fait face à de nouvelles controverses]] - document - feuilletons/f-0104.md
 - [[Feuilleton Anthropic migre son API en Rust]] - document - feuilletons/f-0052.md
 - [[Feuilleton Anthropic prépare un centre de données IA en Corée du Sud]] - document - feuilletons/f-0056.md
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - document - feuilletons/f-0077.md
 - [[Feuilleton OpenAI et Anthropic découvrent des failles cryptographiques critiques]] - document - feuilletons/f-0067.md
 - [[Future of Life Institute]] - concept - dossiers/2026-12-19-3.md
-- [[G20]] - concept - feuilletons/f-0077.md
+- [[GCHQ]] - concept - dossiers/2026-11-18-2.md
 - [[Goldman Sachs]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
 - [[Greg Morrisett]] - concept - veilles/veille-ia-us-2026-11-11-t2.md
+- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
 - [[Inde]] - concept - veilles/veille-ia-fr-2026-12-19-t4.md
 - [[Jack Clark]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
 - [[Jacob Coxon]] - concept - dossiers/2026-11-14-3.md
@@ -55,27 +57,27 @@ members: 86
 - [[Mythos 5.2]] - concept - dossiers/2026-12-24-1.md
 - [[NEURA Robotics]] - concept - veilles/veille-ia-fr-2026-11-27-t5.md
 - [[Needham]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[OSS Scanner]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
 - [[Pause opérationnelle (Claude)]] - concept - dossiers/2026-12-08-2.md
 - [[PayPal]] - code - veilles/veille-ia-us-2026-12-24-t6.md
 - [[Pietro Schirano]] - concept - dossiers/2026-12-24-1.md
 - [[Prompt Injection]] - concept - veilles/veille-ia-sec-2026-12-24-t2.md
 - [[Punctua]] - concept - veilles/veille-ia-us-2026-12-09-t6.md
 - [[RIDs (Unsupervised Deployments)]] - concept - dossiers/2026-12-25-3.md
+- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Science (Journal)]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
 - [[Self-Improving AI]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
 - [[Skala Technologies]] - concept - veilles/veille-ia-fr-2026-12-15-t5.md
-- [[Synapse Medicine]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
 - [[VIA-align]] - concept - dossiers/2026-12-18-2.md
 - [[Veille Chine 2026-11-10  Investissements, valorisations et marchés]] - document - veilles/veille-ia-cn-2026-11-10-t4.md
 - [[Veille Chine 2026-11-28  Régulation, politique et gouvernance]] - document - veilles/veille-ia-cn-2026-11-28-t4.md
 - [[Veille Chine 2026-12-05  Gouvernance, sécurité et éthique de l'IA]] - document - veilles/veille-ia-cn-2026-12-05-t1.md
-- [[Veille Chine 2026-12-16]] - document - veilles/veille-ia-cn-2026-12-16-t6.md
+- [[Veille Chine 2026-12-16]] - document - veilles/veille-ia-cn-2026-12-16-t3.md
 - [[Veille Chine 2026-12-21]] - document - veilles/veille-ia-cn-2026-12-21-t1.md
 - [[Veille Chine 2026-12-23  Sécurité, éthique et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-12-23-t4.md
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-11-08-t3.md
 - [[Veille France 2026-11-09]] - document - veilles/veille-ia-fr-2026-11-09-t1.md
 - [[Veille France 2026-11-11  Recherche, modèles et hardware IA]] - document - veilles/veille-ia-fr-2026-11-11-t3.md
-- [[Veille France 2026-11-12  Applications IA en santé et société]] - document - veilles/veille-ia-fr-2026-11-12-t3.md
+- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
 - [[Veille France 2026-11-27  Société, éthique et culture]] - document - veilles/veille-ia-fr-2026-11-27-t5.md
 - [[Veille France 2026-12-01  Recherche et innovation]] - document - veilles/veille-ia-fr-2026-12-01-t3.md
 - [[Veille France 2026-12-15  Risques, éthique et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-15-t5.md
@@ -107,108 +109,115 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_NVIDIA]]
 - 10 edges to [[_COMMUNITY_NSA]]
 - 7 edges to [[_COMMUNITY_Claude]]
-- 5 edges to [[_COMMUNITY_FBI]]
-- 5 edges to [[_COMMUNITY_METR]]
-- 5 edges to [[_COMMUNITY_Claude Code]]
+- 7 edges to [[_COMMUNITY_Google_1]]
+- 6 edges to [[_COMMUNITY_FBI]]
+- 6 edges to [[_COMMUNITY_METR]]
+- 6 edges to [[_COMMUNITY_Claude Code_1]]
 - 5 edges to [[_COMMUNITY_SpaceX]]
-- 4 edges to [[_COMMUNITY_Google]]
+- 4 edges to [[_COMMUNITY_Claude Code]]
 - 4 edges to [[_COMMUNITY_Veille États-Unis 2026-12-20_1]]
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 4 edges to [[_COMMUNITY_Claude_1]]
-- 4 edges to [[_COMMUNITY_Huawei]]
+- 4 edges to [[_COMMUNITY_CoreWeave]]
+- 4 edges to [[_COMMUNITY_Samsung]]
 - 4 edges to [[_COMMUNITY_Jensen Huang]]
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-17]]
-- 3 edges to [[_COMMUNITY_Veille France 2026-12-21]]
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-13_1]]
+- 3 edges to [[_COMMUNITY_China]]
+- 3 edges to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
+- 3 edges to [[_COMMUNITY_AI Regulation]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
 - 3 edges to [[_COMMUNITY_Veille France 2026-12-10]]
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-11-13]]
 - 3 edges to [[_COMMUNITY_GPT-6 Astra]]
-- 3 edges to [[_COMMUNITY_Veille France 2026-11-25]]
 - 3 edges to [[_COMMUNITY_Zscaler]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
-- 2 edges to [[_COMMUNITY_Ollama_1]]
-- 2 edges to [[_COMMUNITY_Sam Altman]]
 - 2 edges to [[_COMMUNITY_Agentic AI]]
-- 2 edges to [[_COMMUNITY_Apple]]
-- 2 edges to [[_COMMUNITY_AI Agents]]
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 2 edges to [[_COMMUNITY_Copilot_1]]
-- 2 edges to [[_COMMUNITY_CoreWeave]]
-- 2 edges to [[_COMMUNITY_Lenovo]]
 - 2 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_ChatGPT]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-30  Infrastructure et performances techniques]]
-- 2 edges to [[_COMMUNITY_OpenRouter]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-26]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
+- 2 edges to [[_COMMUNITY_Apple]]
+- 2 edges to [[_COMMUNITY_NSA_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-03 T7]]
+- 2 edges to [[_COMMUNITY_AI Agents]]
+- 2 edges to [[_COMMUNITY_Baidu_1]]
+- 2 edges to [[_COMMUNITY_Lenovo]]
 - 2 edges to [[_COMMUNITY_DeepSeek]]
-- 2 edges to [[_COMMUNITY_Amazon]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-13]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
-- 1 edge to [[_COMMUNITY_Siri]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Ollama]]
-- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique_1]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-22]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-10]]
+- 2 edges to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
+- 2 edges to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-24  Marchés financiers & Investissements]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA]]
+- 1 edge to [[_COMMUNITY_Siri_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-03  Applications sectorielles de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
+- 1 edge to [[_COMMUNITY_European Union]]
+- 1 edge to [[_COMMUNITY_Agents IA]]
 - 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)_1]]
-- 1 edge to [[_COMMUNITY_SpaceX and Anthropic listings flip the US stock supply story]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-30  Éthique, société et régulation]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-20]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Cisco]]
-- 1 edge to [[_COMMUNITY_Claude Sonnet]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-03 T7]]
-- 1 edge to [[_COMMUNITY_无界进化 (INFevo)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10  Financement, marchés et IPO_2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-24]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Recherche, innovation et futur de l’IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
-- 1 edge to [[_COMMUNITY_Harbor]]
-- 1 edge to [[_COMMUNITY_GPT-6.2 Cyber]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-23]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-19  Financement et marché]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA_1]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
-- 1 edge to [[_COMMUNITY_Federal AI Agency]]
-- 1 edge to [[_COMMUNITY_Recursive Self-Improvement (RSI)]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-07  Éducation et formation IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
-- 1 edge to [[_COMMUNITY_Epic Games]]
-- 1 edge to [[_COMMUNITY_Gavin Newsom]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_ANSSI]]
-- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
 - 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097_1]]
+- 1 edge to [[_COMMUNITY_SpaceX and Anthropic listings flip the US stock supply story_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-30  Éthique, société et régulation]]
+- 1 edge to [[_COMMUNITY_Dossier  IA générative  un nouveau vecteur de menaces nucléaires]]
+- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 1 edge to [[_COMMUNITY_Union Européenne]]
+- 1 edge to [[_COMMUNITY_CASRAI_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-07  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_IT之家]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-03 T7_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-18 (t7)_1]]
+- 1 edge to [[_COMMUNITY_Synapse Medicine]]
+- 1 edge to [[_COMMUNITY_Epic Games]]
+- 1 edge to [[_COMMUNITY_Adobe MAX 2026]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Claude Meetings]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-14]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
+- 1 edge to [[_COMMUNITY_Dossier Escalade des cyberattaques assistées par IA]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-23]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-24]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-22 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-20]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-08  Innovation technologique et standards]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_ANSSI]]
+- 1 edge to [[_COMMUNITY_Wikimedia Foundation_1]]
+- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12 T3_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-21]]
 
 ## Top bridge nodes
-- [[Anthropic]] - degree 252, connects to 96 communities
+- [[Anthropic]] - degree 256, connects to 99 communities
 - [[Goldman Sachs]] - degree 8, connects to 5 communities
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - degree 7, connects to 4 communities
+- [[AI Cyberattack]] - degree 7, connects to 5 communities
 - [[Veille France 2026-12-19]] - degree 5, connects to 3 communities
-- [[Mercor]] - degree 5, connects to 2 communities
+- [[Clubic]] - degree 4, connects to 3 communities

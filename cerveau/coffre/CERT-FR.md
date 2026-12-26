@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Autres articles"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-18__Autres_articles
+  - community/Gemini
 ---
 
 # CERT-FR
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ICAID]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-18__Autres_articles
+#graphify/concept #graphify/INFERRED #community/Gemini

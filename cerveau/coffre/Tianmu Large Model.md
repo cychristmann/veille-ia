@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-21-t2.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Veille Chine 2026-12-21 : Applications et produits"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Chine_2026-12-21__Applications_et_produits
 ---
 
 # Tianmu Large Model
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-21  Applications et produits]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Applications_et_produits

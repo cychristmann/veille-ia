@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t4.md"
 type: "document"
-community: "ChatGPT"
+community: "Google"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Google
 ---
 
 # Veille Chine 2026-12-20 : Applications et produits IA
@@ -17,4 +17,4 @@ tags:
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
 - [[Siri]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/Google

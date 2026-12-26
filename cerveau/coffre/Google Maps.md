@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille France 2026-11-17"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-17
+  - community/Copilot
 ---
 
 # Google Maps
@@ -14,4 +14,4 @@ tags:
 - [[Gemini 4 Hydrogen]] - `references` [INFERRED]
 - [[Veille France 2026-11-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-17
+#graphify/concept #graphify/EXTRACTED #community/Copilot

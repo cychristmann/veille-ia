@@ -1,20 +1,22 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "concept"
-community: "Sam Altman"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Claude_Code
 ---
 
 # Sam Altman
 
 ## Connections
 - [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
+- [[Agence fédérale de régulation de l'IA]] - `references` [EXTRACTED]
 - [[Appel de Paris]] - `references` [EXTRACTED]
-- [[Donald Trump]] - `references` [EXTRACTED]
+- [[Donald Trump]] - `conceptually_related_to` [EXTRACTED]
 - [[Federal AI Agency]] - `references` [EXTRACTED]
+- [[Feuilleton Sam Altman intensifie ses appels à Washington]] - `references` [EXTRACTED]
 - [[G20 Summit]] - `references` [EXTRACTED]
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
@@ -25,8 +27,9 @@ tags:
 - [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-25  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-26  Gouvernance et régulation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-25 T1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

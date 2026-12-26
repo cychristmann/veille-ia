@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-12-11 : Sécurité et vulnérabilités des IA"
+community: "Abstract Agentic Detection and Response"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11__Sécurité_et_vulnérabilités_des_IA
+  - community/Abstract_Agentic_Detection_and_Response
 ---
 
 # Veille Sécurité IA 2026-12-23 (T2)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Abstract Agentic Detection and Response]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11__Sécurité_et_vulnérabilités_des_IA
+#graphify/document #graphify/EXTRACTED #community/Abstract_Agentic_Detection_and_Response

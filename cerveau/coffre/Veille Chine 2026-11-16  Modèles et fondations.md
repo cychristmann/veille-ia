@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t1.md"
 type: "document"
-community: "Alibaba"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Veille Chine 2026-11-16 : Modèles et fondations
@@ -15,4 +15,4 @@ tags:
 - [[MotrixSim1.0]] - `references` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

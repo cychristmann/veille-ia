@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Cohere Transcribe 2"
+community: "Gusto"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cohere_Transcribe_2
+  - community/Gusto
 ---
 
 # Gusto
 
-#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcribe_2
+#graphify/concept #graphify/EXTRACTED #community/Gusto

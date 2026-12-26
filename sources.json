@@ -39,7 +39,8 @@
       "TechTarget": "https://www.techtarget.com/feeds/news/",
       "Crypto Briefing": "https://cryptobriefing.com/feed/",
       "Superpower Daily": "https://superpowerdaily.com/rss.xml",
-      "PPC Land": "https://ppc.land/rss/"
+      "PPC Land": "https://ppc.land/rss/",
+      "Futurism": "https://futurism.com/feed"
     },
     "cn": {
       "InfoQ.cn": "https://www.infoq.cn/feed",
@@ -60,7 +61,8 @@
       "NeoTeo": "https://www.neoteo.com/es/feed",
       "Superpower Daily": "https://superpowerdaily.com/rss.xml",
       "The Register": "https://www.theregister.com/feed",
-      "explainx.ai": "https://explainx.ai/blog/rss.xml"
+      "explainx.ai": "https://explainx.ai/blog/rss.xml",
+      "Windows Forum": "https://windowsforum.com/rss/?format=rss"
     },
     "sec": {}
   },
@@ -264,24 +266,6 @@
     },
     {
       "region": "us",
-      "nom": "Futurism",
-      "site": "https://futurism.com",
-      "domaine": "futurism.com",
-      "apparitions": 4,
-      "flux": "https://futurism.com/feed",
-      "articles_72h": 29,
-      "articles_ia_72h": 17,
-      "exemples": [
-        "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
-        "Microsoft AI Head Says Humans Are Frogs Boiling in Water",
-        "Hundreds of Shredded Epstein Documents Reassembled Using AI"
-      ],
-      "categorie": "média spécialisé IA",
-      "raison": "Plus de la moitié des articles (58%) portent sur l'IA, source américaine reconnue.",
-      "trouvee_le": "2026-12-18T06:24+01:00"
-    },
-    {
-      "region": "us",
       "nom": "Gizmodo",
       "site": "https://gizmodo.com",
       "domaine": "gizmodo.com",
@@ -405,6 +389,185 @@
       "categorie": "média spécialisé IA",
       "raison": "30% d'articles IA, traite spécifiquement de sécurité IA, source reconnue.",
       "trouvee_le": "2026-12-18T06:24+01:00"
+    },
+    {
+      "region": "fr",
+      "nom": "Linformatique.org",
+      "site": "https://www.linformatique.org",
+      "domaine": "linformatique.org",
+      "apparitions": 8,
+      "flux": "https://www.linformatique.org/feed/",
+      "articles_72h": 20,
+      "articles_ia_72h": 5,
+      "exemples": [
+        "Configurer les extensions Linkwarden, import Chrome et Ollama",
+        "Les implants cérébraux dopés à l’IA inquiètent sur la vie privée",
+        "Comparer Linkwarden à Karakeep, Wallabag, Linkding et Raindrop"
+      ],
+      "categorie": "média tech",
+      "raison": "Linformatique.org publie régulièrement des articles sur l'IA (5 sur 20 en 72 h) et propose des contenus de qualité technique.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "fr",
+      "nom": "MacGeneration",
+      "site": "https://www.macg.co",
+      "domaine": "macg.co",
+      "apparitions": 8,
+      "flux": "https://rss.macg.co",
+      "articles_72h": 25,
+      "articles_ia_72h": 6,
+      "exemples": [
+        "Avez-vous déjà adopté un agent IA ?",
+        "OpenAI abandonne déjà les Mac Intel avec ChatGPT et Codex",
+        "Avec Friend, avoir un ami imaginaire vous coûtera désormais 12 000 dollars par an"
+      ],
+      "categorie": "média tech",
+      "raison": "MacGeneration offre une bonne proportion d'articles IA (6 sur 25) avec des sujets pertinents pour les utilisateurs Apple.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "fr",
+      "nom": "Business Model Analyst",
+      "site": "https://businessmodelanalyst.com",
+      "domaine": "businessmodelanalyst.com",
+      "apparitions": 3,
+      "flux": "https://businessmodelanalyst.com/feed/",
+      "articles_72h": 10,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "OpenAI Is Building a School for Bosses. Harvard Charges $12,000",
+        "Nvidia’s Credit Rating Was Cut. OpenAI Is Still Borrowing It",
+        "To-Do App Things Adds ChatGPT and Claude. You Bring the AI Plan"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "Business Model Analyst diffuse fréquemment des analyses IA (3 sur 10) et cible un public professionnel.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "fr",
+      "nom": "Pasquale Pillitteri",
+      "site": "https://pasqualepillitteri.it",
+      "domaine": "pasqualepillitteri.it",
+      "apparitions": 3,
+      "flux": "https://pasqualepillitteri.it/feed",
+      "articles_72h": 30,
+      "articles_ia_72h": 8,
+      "exemples": [
+        "29 IA cercano la posizione migliore a letto, primo Claude Opus 5.6",
+        "Porsche si oppone al marchio Cayenne che OpenAI vuole usare per i chip",
+        "Claude 3D Builds, come creare un oggetto da stampare in 3D descrivendolo"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "Pasquale Pillitteri propose un flux très riche en IA (8 sur 30) et publie des articles approfondis.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "us",
+      "nom": "The Next Web",
+      "site": "https://thenextweb.com",
+      "domaine": "thenextweb.com",
+      "apparitions": 4,
+      "flux": "https://thenextweb.com/feed",
+      "articles_72h": 10,
+      "articles_ia_72h": 6,
+      "exemples": [
+        "Open-source AI backers plan Washington push against ID checks for models",
+        "UK judge publishes AI prompts after chatbot-written claims slow tribunals",
+        "Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests"
+      ],
+      "categorie": "média tech",
+      "raison": "The Next Web a une forte proportion d'articles IA (6 sur 10) et est reconnu comme source fiable d'actualités technologiques.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "us",
+      "nom": "Morning Brew",
+      "site": "https://www.morningbrew.com",
+      "domaine": "morningbrew.com",
+      "apparitions": 3,
+      "flux": "https://www.morningbrew.com/feed",
+      "articles_72h": 8,
+      "articles_ia_72h": 3,
+      "exemples": [
+        "Cybertruck Memorial Flop Award: Lettuce",
+        "In Memoriam: We lost a world without rogue AI",
+        "Anthropic can’t keep up with its AI agents’ lies, study says"
+      ],
+      "categorie": "média tech",
+      "raison": "Morning Brew publie régulièrement des contenus IA (3 sur 8) tout en restant une newsletter professionnelle reconnue.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "dev",
+      "nom": "Fello AI",
+      "site": "https://felloai.com",
+      "domaine": "felloai.com",
+      "apparitions": 3,
+      "flux": "https://felloai.com/feed.xml",
+      "articles_72h": 5,
+      "articles_ia_72h": 4,
+      "exemples": [
+        "Gemini Alternatives: 10 AI Apps Like Gemini, Matched to Why You Are Leaving",
+        "Best AI Infographic Generator: ChatGPT, Gemini and Claude Tested on the Same Data",
+        "What Is Mistral Vibe? Le Chat&#8217;s New Name and the Mistral Vibe CLI, Explained"
+      ],
+      "categorie": "média spécialisé IA",
+      "raison": "Fello AI a une très forte proportion d'articles IA (4 sur 5) et se positionne comme source spécialisée.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "sec",
+      "nom": "CyberScoop",
+      "site": "https://cyberscoop.com",
+      "domaine": "cyberscoop.com",
+      "apparitions": 4,
+      "flux": "https://cyberscoop.com/feed/",
+      "articles_72h": 5,
+      "articles_ia_72h": 4,
+      "exemples": [
+        "Exposed servers reveal how AI agents are going after the US government",
+        "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+        "Trump’s AI task force tells agencies to address risks with existing laws"
+      ],
+      "categorie": "presse sécurité IA",
+      "raison": "CyberScoop publie régulièrement des articles IA (4 sur 5) et traite de la sécurité liée à l'IA, ce qui enrichit la veille.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "sec",
+      "nom": "GitGuardian Blog",
+      "site": "https://blog.gitguardian.com",
+      "domaine": "gitguardian.com",
+      "apparitions": 3,
+      "flux": "https://blog.gitguardian.com/rss/",
+      "articles_72h": 3,
+      "articles_ia_72h": 2,
+      "exemples": [
+        "AI Security Posture Management (AISPM): An Eight-Phase Guide to Auditing Agent Access",
+        "AI Coding Agents Are Leaking Credentials: Cursor, Claude Code, Copilot, and MCP"
+      ],
+      "categorie": "presse sécurité IA",
+      "raison": "GitGuardian Blog propose des contenus IA de haute qualité (2 sur 3) orientés sécurité et développement.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
+    },
+    {
+      "region": "sec",
+      "nom": "TechCrunch",
+      "site": "https://techcrunch.com",
+      "domaine": "techcrunch.com",
+      "apparitions": 3,
+      "flux": "https://techcrunch.com/feed/",
+      "articles_72h": 14,
+      "articles_ia_72h": 9,
+      "exemples": [
+        "2026 was the year AI pace-quitting became a thing",
+        "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "Maven Pet tracks your dog’s vitals so you can chew them over with AI"
+      ],
+      "categorie": "presse sécurité IA",
+      "raison": "TechCrunch offre une forte couverture IA (9 sur 14) et est une source reconnue d'actualités technologiques.",
+      "trouvee_le": "2026-12-26T07:08+01:00"
     }
   ],
   "refusees": [

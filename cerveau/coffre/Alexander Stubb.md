@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-16-1.md"
 type: "concept"
-community: "Alexander Stubb"
+community: "Kevin Feige"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alexander_Stubb
+  - community/Kevin_Feige
 ---
 
 # Alexander Stubb
 
-#graphify/concept #graphify/EXTRACTED #community/Alexander_Stubb
+#graphify/concept #graphify/EXTRACTED #community/Kevin_Feige

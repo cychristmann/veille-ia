@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-12-03 : Modèles et performances des LLM"
+community: "Veille Outils & code 2026-12-07 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+  - community/Veille_Outils__code_2026-12-07__Autres_articles
 ---
 
 # Veille Outils & code 2026-12-03 : Modèles et performances des LLM
@@ -15,4 +15,4 @@ tags:
 - [[StepFun Step 5]] - `references` [EXTRACTED]
 - [[Ultralytics VLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07__Autres_articles

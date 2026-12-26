@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "document"
-community: "Feuilleton : Turbulences financières d'OpenAI"
+community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Turbulences_financières_dOpenAI
+  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
 ---
 
 # Feuilleton : Turbulences financières d'OpenAI
@@ -22,4 +22,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[TechCrunch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Turbulences_financières_dOpenAI
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA

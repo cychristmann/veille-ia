@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-23"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-23
+  - community/Shirudo
 ---
 
 # IDC (Trusted Tech Intelligence)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-25  Marché, investissement et perspectives économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-23
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

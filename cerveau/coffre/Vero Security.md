@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-19 : Applications sectorielles"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-19__Applications_sectorielles
+  - community/Shirudo
 ---
 
 # Vero Security
@@ -14,4 +14,4 @@ tags:
 - [[Palo Alto Networks]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-11-19  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Applications_sectorielles
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

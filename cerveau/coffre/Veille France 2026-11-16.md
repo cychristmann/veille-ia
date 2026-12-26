@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t6.md"
 type: "document"
-community: "Aolian (Shanghai) Supply Chain Management"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Aolian_Shanghai_Supply_Chain_Management
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Veille France 2026-11-16
@@ -20,4 +20,4 @@ tags:
 - [[SambaNova associe les GPU Intel au SN50]] - `references` [EXTRACTED]
 - [[Wotton Kearney déploie l’IA juridique Harvey]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

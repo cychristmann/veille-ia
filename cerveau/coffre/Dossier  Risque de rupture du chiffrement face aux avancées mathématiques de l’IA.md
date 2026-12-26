@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-28-2.md"
 type: "document"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA
@@ -22,4 +22,4 @@ tags:
 - [[note.com]] - `cites` [EXTRACTED]
 - [[numerama.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

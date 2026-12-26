@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0098.md"
 type: "document"
-community: "FAA"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FAA
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Feuilleton 0098: FAA AI Integration
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[FAA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FAA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

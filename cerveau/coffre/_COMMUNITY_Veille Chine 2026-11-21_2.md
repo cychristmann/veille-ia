@@ -1,28 +1,21 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Governance and Regulation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[AI Misinformation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[Academic Integrity and AI Detection]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Alipay]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Huawei Xingmang]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[Faire la guerre avec l’IA  Pour l’Ukraine, un cas de conscience moral et politique]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Gemini 4 Hydrogène]] - concept - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Kitesurf  Cloudflare libère le code source de son navigateur pour agents IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[La IA generativa divide a los desarrolladores]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[OT Montlouis-Vouvray chatbot sans IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[SambaNova associe les GPU Intel au SN50]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Veille France 2026-11-16]] - document - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Wotton Kearney déploie l’IA juridique Harvey]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-21]] - degree 10, connects to 3 communities
-- [[Huawei Xingmang]] - degree 2, connects to 1 community
-- [[Alipay]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-16]] - degree 8, connects to 1 community

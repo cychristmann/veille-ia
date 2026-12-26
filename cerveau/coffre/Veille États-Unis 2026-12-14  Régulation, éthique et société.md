@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t3.md"
 type: "document"
-community: "Informotion"
+community: "Robinhood"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Informotion
+  - community/Robinhood
 ---
 
 # Veille États-Unis 2026-12-14 : Régulation, éthique et société
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Global observatory for AI-enabled biological threats]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Informotion
+#graphify/document #graphify/EXTRACTED #community/Robinhood

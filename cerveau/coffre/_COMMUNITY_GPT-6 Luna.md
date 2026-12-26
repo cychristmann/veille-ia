@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # GPT-6 Luna
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI Literacy]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[GitHub AI Scan]] - code - veilles/veille-ia-sec-2026-12-21-t1.md
+- [[Veille Sécurité IA 2026-12-21]] - document - veilles/veille-ia-sec-2026-12-21-t1.md
 
 ## Live Query (requires Dataview plugin)
 

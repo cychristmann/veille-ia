@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t1.md"
 type: "concept"
-community: "Copilot"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/AI_Agents
 ---
 
 # HM Treasury
@@ -15,4 +15,4 @@ tags:
 - [[Harriet Rees]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

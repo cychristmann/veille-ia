@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille États-Unis 2026-12-11 T5
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
+- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +22,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-11_T5
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community

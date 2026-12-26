@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[AI Impact on Employment and Productivity]] - concept - veilles/veille-ia-cn-2026-12-26-t6.md
+- [[Veille Chine 2026-12-26  Travail et Efficacité]] - document - veilles/veille-ia-cn-2026-12-26-t6.md
 
 ## Live Query (requires Dataview plugin)
 

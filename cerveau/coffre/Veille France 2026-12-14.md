@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t6.md"
 type: "document"
-community: "Alibaba"
+community: "Veille France 2026-12-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_France_2026-12-14
 ---
 
 # Veille France 2026-12-14
@@ -20,4 +20,4 @@ tags:
 - [[JIEC]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-14

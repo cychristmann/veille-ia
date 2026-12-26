@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-15-t1.md"
 type: "document"
-community: "Aurascape"
+community: "Amazon EC2 P6-B200"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Aurascape
+  - community/Amazon_EC2_P6-B200
 ---
 
 # Veille Sécurité IA 2026-12-15 : Financement IA sécurité
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Aurascape]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Aurascape
+#graphify/document #graphify/EXTRACTED #community/Amazon_EC2_P6-B200

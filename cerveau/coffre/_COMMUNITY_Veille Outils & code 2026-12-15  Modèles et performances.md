@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Veille Outils & code 2026-12-15 : Modèles et performances
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[AIVA]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
-- [[Volcano Engine]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities

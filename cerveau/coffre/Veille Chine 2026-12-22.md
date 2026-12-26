@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t1.md"
 type: "document"
-community: "Veille Chine 2026-12-22"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22
+  - community/DeepMind
 ---
 
 # Veille Chine 2026-12-22
@@ -20,4 +20,4 @@ tags:
 - [[Xiaomi]] - `cites` [EXTRACTED]
 - [[万策企业AI操作系统 (Wance Enterprise AI OS)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22
+#graphify/document #graphify/EXTRACTED #community/DeepMind

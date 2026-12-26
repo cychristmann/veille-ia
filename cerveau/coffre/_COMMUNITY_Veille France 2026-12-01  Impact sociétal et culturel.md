@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
-- [[Intelligence Artificielle]] - concept - feuilletons/f-0047.md
-- [[LibreOffice]] - concept - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
 
 ## Live Query (requires Dataview plugin)
 

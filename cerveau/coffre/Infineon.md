@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t2.md"
 type: "concept"
-community: "Veille France 2026-11-10 : Financement, marchés et IPO"
+community: "Veille Outils & code 2026-12-18 (t7)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+  - community/Veille_Outils__code_2026-12-18_t7
 ---
 
 # Infineon
@@ -15,4 +15,4 @@ tags:
 - [[Veille France 2026-11-10  Financement, marchés et IPO]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Infrastructure et data‑centers]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t7

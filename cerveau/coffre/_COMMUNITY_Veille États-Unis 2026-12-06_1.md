@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille États-Unis 2026-12-06
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Stocks]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Boeing]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Everful]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Fujitsu]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
-- [[IONOS]] - concept - dossiers/2026-11-27-2.md
-- [[Marvell]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[NSF]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Priyanka Sharma]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Puces photoniques IA]] - concept - dossiers/2026-11-27-2.md
-- [[Q.ANT]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Tower Semiconductor]] - concept - dossiers/2026-11-27-2.md
-- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - document - veilles/veille-ia-us-2026-11-27-t3.md
-- [[Veille États-Unis 2026-12-06]] - document - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Cyberattaques dopées à l’IA]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA au Stade Brestois]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA autonome et cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA dans les élections espagnoles]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA et travail]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA norvégienne]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[International Energy Agency]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[ShellBench]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Tidal IA ban]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Veille France 2026-11-25]] - document - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-23  Marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Data Centers]]
-- 1 edge to [[_COMMUNITY_Adobe MAX 2026]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-06]] - degree 11, connects to 8 communities
-- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - degree 6, connects to 2 communities
-- [[Fujitsu]] - degree 3, connects to 1 community
-- [[Marvell]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-25]] - degree 14, connects to 5 communities

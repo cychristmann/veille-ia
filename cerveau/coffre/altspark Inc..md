@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t4.md"
 type: "code"
-community: "altspark Inc."
+community: "Morningstar"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/altspark_Inc
+  - community/Morningstar
 ---
 
 # altspark Inc.
 
-#graphify/code #graphify/EXTRACTED #community/altspark_Inc
+#graphify/code #graphify/EXTRACTED #community/Morningstar

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Cisco"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Shirudo
 ---
 
 # Hammerspace
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Patriot SI Factory]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cisco
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

@@ -1,16 +1,17 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "US Congress"
+community: "AMD"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/AMD
 ---
 
 # US Congress
 
 ## Connections
+- [[Export Controls Modernization Act]] - `references` [EXTRACTED]
 - [[FAA]] - `references` [EXTRACTED]
 - [[FIS]] - `references` [EXTRACTED]
 - [[Government Accountability Project]] - `references` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[Veille États-Unis 2026-12-21  Régulation et politique de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22  Régulation et législation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Congress
+#graphify/concept #graphify/EXTRACTED #community/AMD

@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-12-15 : Applications sectorielles
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Google FTC Settlement]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Nvidia AI Chip Exports]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Springfield AI Moratorium]] - concept - veilles/veille-ia-us-2026-12-18-t2.md
+- [[Veille États-Unis 2026-12-18 (Régulation)]] - document - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Veille États-Unis 2026-12-18 (Éducation)]] - document - veilles/veille-ia-us-2026-12-18-t2.md
 
 ## Live Query (requires Dataview plugin)
 

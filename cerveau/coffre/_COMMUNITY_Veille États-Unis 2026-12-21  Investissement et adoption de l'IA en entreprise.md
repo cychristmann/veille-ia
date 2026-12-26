@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

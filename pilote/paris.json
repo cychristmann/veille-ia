@@ -2800,7 +2800,7 @@
    "id": "2026-12-23-1",
    "date": "2026-12-23",
    "echeance": "2026-12-26",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Google",
    "sections": [
     "dev"
@@ -2816,13 +2816,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 12,
+   "resolu_le": "2026-12-26"
   },
   {
    "id": "2026-12-23-2",
    "date": "2026-12-23",
    "echeance": "2026-12-26",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Claude Code",
    "sections": [
     "fr",
@@ -2842,13 +2844,15 @@
    "probabilite_ia": 0.74,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 29,
+   "resolu_le": "2026-12-26"
   },
   {
    "id": "2026-12-23-3",
    "date": "2026-12-23",
    "echeance": "2026-12-26",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "AI Security",
    "sections": [
     "fr",
@@ -2868,7 +2872,9 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 4,
+   "resolu_le": "2026-12-26"
   },
   {
    "id": "2026-12-24-1",
@@ -3008,6 +3014,76 @@
    "probabilite_ia": 0.59,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-26-1",
+   "date": "2026-12-26",
+   "echeance": "2026-12-29",
+   "statut": "en_cours",
+   "entite": "Google",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 12,
+   "horizon": 3,
+   "probabilite": 0.67,
+   "enonce": "Google : au plus 12 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Google : au plus 12 articles (Outils & code) – le pic d'articles sur Google a déjà culminé avec les annonces de Gemini, les prochains jours devraient voir un léger repli.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-26-2",
+   "date": "2026-12-26",
+   "echeance": "2026-12-29",
+   "statut": "en_cours",
+   "entite": "AI Agents",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 19,
+   "horizon": 3,
+   "probabilite": 0.68,
+   "enonce": "AI Agents : au moins 19 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "AI Agents : au moins 19 articles (toutes sections) – le lancement imminent d'un nouveau cadre d'agents IA par OpenAI crée un fort engouement médiatique prévu pour les prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.82,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-26-3",
+   "date": "2026-12-26",
+   "echeance": "2026-12-29",
+   "statut": "en_cours",
+   "entite": "ChatGPT",
+   "sections": [
+    "fr"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 7,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "ChatGPT : au plus 7 articles (France) sur les 3 prochains jours",
+   "raisonnement": "ChatGPT : au plus 7 articles (France) – après le pic d'articles liés à la mise à jour de GPT‑4o, l'intérêt en France devrait retomber rapidement, limitant le nombre d'articles.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.74,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
    "methode": "melange"
   }
  ]

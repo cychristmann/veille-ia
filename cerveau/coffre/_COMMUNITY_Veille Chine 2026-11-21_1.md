@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Cortex]] - concept - feuilletons/f-0013.md
-- [[Cortex Platform]] - concept - feuilletons/f-0107.md
-- [[Feuilleton 0042]] - document - feuilletons/f-0042.md
-- [[Palo Alto Networks]] - concept - veilles/veille-ia-sec-2026-12-25-t1.md
-- [[Snowflake]] - concept - feuilletons/f-0013.md
-- [[Terra Security]] - concept - veilles/veille-ia-sec-2026-12-25-t1.md
-- [[Veille Sécurité IA 2026-12-25 (T1)]] - document - veilles/veille-ia-sec-2026-12-25-t1.md
+- [[AI Governance and Regulation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[AI Misinformation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[Academic Integrity and AI Detection]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
+- [[Huawei Xingmang]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t5.md
+- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,16 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-23]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-19  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_Feuilleton Palo Alto Networks acquiert Terra Security]]
-- 1 edge to [[_COMMUNITY_Cisco_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Mistral_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Palo Alto Networks]] - degree 7, connects to 4 communities
-- [[Cortex]] - degree 3, connects to 1 community
-- [[Snowflake]] - degree 3, connects to 1 community
-- [[Feuilleton 0042]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-21]] - degree 10, connects to 4 communities
+- [[Huawei Xingmang]] - degree 2, connects to 1 community

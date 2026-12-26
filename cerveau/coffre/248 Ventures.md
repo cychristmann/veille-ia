@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-16-2.md"
 type: "concept"
-community: "Feuilleton: Snowflake lance Cortex IA générative"
+community: "Veille Chine 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+  - community/Veille_Chine_2026-11-25
 ---
 
 # 248 Ventures
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Steam]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Valve]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Projet de loi américain KYC pour modèles IA open source]] - concept - feuilletons/f-0079.md
+- [[Secteur IA chinois]] - concept - feuilletons/f-0079.md
 
 ## Live Query (requires Dataview plugin)
 

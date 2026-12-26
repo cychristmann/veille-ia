@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "Intimissimi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/Intimissimi
 ---
 
 # Arkestro AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Phillips 66]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/Intimissimi

@@ -37,12 +37,12 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_ICAID]]
 - 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-13]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
 - 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]]
 - 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Ascend]]
 
 ## Top bridge nodes
 - [[Zscaler]] - degree 6, connects to 3 communities

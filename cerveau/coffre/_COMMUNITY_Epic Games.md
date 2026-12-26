@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Epic Games
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[IBM Bob]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
-- [[OpenHands]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
-- [[Recursive Self-Improvement]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
-- [[Veille Outils & code 2026-12-22 (T4)]] - document - veilles/veille-ia-dev-2026-12-22-t4.md
-- [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-08-t1.md
-- [[micro1]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
+- [[Acer Aspire 14 AI]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Architect Labs]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Frostbite]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Praxis Tech]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - document - veilles/veille-ia-fr-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +23,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Vercel]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - degree 7, connects to 4 communities

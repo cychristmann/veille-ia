@@ -24,7 +24,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 
 ## Top bridge nodes
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - degree 4, connects to 2 communities

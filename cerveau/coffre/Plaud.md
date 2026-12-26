@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "concept"
-community: "Traficom (Finland)"
+community: "Feuilleton: Snowflake lance Cortex IA générative"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Traficom_Finland
+  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
 ---
 
 # Plaud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Plaud Intelligence 3.0]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t2.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_France_2026-12-11
 ---
 
 # Ursula von der Leyen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Sommet Tech Creators]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

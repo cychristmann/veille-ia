@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t4.md"
 type: "concept"
-community: "Claude"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/FBI
 ---
 
 # Bruno Retailleau
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/FBI

@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-29-1.md"
+source_file: "veilles/veille-ia-us-2026-12-19-t3.md"
 type: "concept"
 community: "METR"
 tags:

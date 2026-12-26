@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "InvestAI"
+community: "Astra 6.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/InvestAI
+  - community/Astra_62
 ---
 
 # Cailianshe
 
-#graphify/concept #graphify/EXTRACTED #community/InvestAI
+#graphify/concept #graphify/EXTRACTED #community/Astra_62

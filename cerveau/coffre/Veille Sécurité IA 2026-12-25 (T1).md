@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-25-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-21"
+community: "Shirudo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Shirudo
 ---
 
 # Veille Sécurité IA 2026-12-25 (T1)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Palo Alto Networks]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Shirudo

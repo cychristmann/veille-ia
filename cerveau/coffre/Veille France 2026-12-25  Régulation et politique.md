@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-25-t1.md"
 type: "document"
-community: "Sam Altman"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Claude_Code
 ---
 
 # Veille France 2026-12-25 : Régulation et politique
@@ -19,4 +19,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

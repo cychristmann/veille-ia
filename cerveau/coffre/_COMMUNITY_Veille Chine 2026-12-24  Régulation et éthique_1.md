@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
-- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
-- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Régulation de l'IA en Chine]] - concept - veilles/veille-ia-cn-2026-12-24-t2.md
+- [[Veille Chine 2026-12-24  Régulation et éthique]] - document - veilles/veille-ia-cn-2026-12-24-t2.md
+- [[广州市人工智能发展促进条例]] - concept - veilles/veille-ia-cn-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 

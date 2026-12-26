@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Cognition (Start-up)]] - concept - feuilletons/f-0069.md
-- [[Feuilleton Cognition valorisée à 78 milliards $]] - document - feuilletons/f-0069.md
+- [[Dan Daugherty]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[Shutterstock]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 

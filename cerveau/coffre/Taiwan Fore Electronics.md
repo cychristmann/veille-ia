@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "Beijing AI Agent Conference"
+community: "Finlande"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_AI_Agent_Conference
+  - community/Finlande
 ---
 
 # Taiwan Fore Electronics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASE Technology]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference
+#graphify/concept #graphify/EXTRACTED #community/Finlande

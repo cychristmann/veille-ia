@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-18-t2.md"
 type: "document"
-community: "DeepSeek"
+community: "Veille États-Unis 2026-12-04 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_États-Unis_2026-12-04__Autres_articles
 ---
 
 # Veille Chine 2026-12-18
@@ -21,4 +21,4 @@ tags:
 - [[Xi-Trump private dinner at G20; Chinese student’s AI solve claim SCMP’s 7 highlights]] - `cites` [EXTRACTED]
 - [[中国经济面面观丨解读中央经济工作会议：AI赋能构建就业友好型发展]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04__Autres_articles

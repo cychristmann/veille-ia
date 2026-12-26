@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # JPMorgan
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Claude Plugins API]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[FXCubic MCP Server]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Nanolize]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Oracle Database]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Tabular Foundation Models]] - concept - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Veille Outils & code 2026-12-15 T6]] - document - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Xcode 27.3]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +22,11 @@ members: 9
 TABLE source_file, type FROM #community/JPMorgan
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+
+## Top bridge nodes
+- [[Xcode 27.3]] - degree 3, connects to 1 community
+- [[FXCubic MCP Server]] - degree 2, connects to 1 community

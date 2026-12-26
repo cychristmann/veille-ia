@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0041.md"
 type: "document"
-community: "Veille Outils & code 2026-12-14 : SaaS"
+community: "Studocu Ace"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-14__SaaS
+  - community/Studocu_Ace
 ---
 
 # Feuilleton: Amazon acquiert la startup IA Decart
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__SaaS
+#graphify/document #graphify/EXTRACTED #community/Studocu_Ace

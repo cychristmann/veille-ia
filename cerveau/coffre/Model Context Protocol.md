@@ -29,6 +29,7 @@ tags:
 - [[HProxy]] - `references` [EXTRACTED]
 - [[MoEngage Merlin AI]] - `references` [EXTRACTED]
 - [[PostHog]] - `references` [EXTRACTED]
+- [[Things 3.26]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T5)]] - `references` [EXTRACTED]

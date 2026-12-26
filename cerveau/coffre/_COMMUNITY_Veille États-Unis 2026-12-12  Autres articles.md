@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AI app builders Anything, Rocket shut down]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Florida Supreme Court seeks 24 more judges, citing added work from AI filings]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Google Analytics shows AI search clicks]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Guns, Cash and Air Filters AI Doom Prep Widens Beyond Tech Super Rich]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[OpenAI’s revenue grew 3% from October to November]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Veille États-Unis 2026-12-12  Autres articles]] - document - veilles/veille-ia-us-2026-12-12-t7.md
+- [[2026 Node Kunpeng List]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[AI Training Data Disclosure Act (A6578BS6955A)]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[Digital Content Provenance Act (S6954BA6540E)]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[New York AI Laws]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[Token as AI Currency]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[UK AI Taxation]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[Veille Chine 2026-12-22  Régulation, fiscalité et gouvernance publique]] - document - veilles/veille-ia-cn-2026-12-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 

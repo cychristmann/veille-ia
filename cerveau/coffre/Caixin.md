@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Kairos Materials"
+community: "IBOU"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kairos_Materials
+  - community/IBOU
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials
+#graphify/concept #graphify/EXTRACTED #community/IBOU

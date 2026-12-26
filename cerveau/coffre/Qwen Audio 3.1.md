@@ -1,13 +1,16 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t1.md"
 type: "concept"
-community: "Qwen Audio 3.1"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen_Audio_31
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Qwen Audio 3.1
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen_Audio_31
+## Connections
+- [[Veille Outils & code 2026-12-26 (T3)]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

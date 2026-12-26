@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Informotion]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
-- [[ThinkingStreams]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[LeaderboardCoup]] - concept - veilles/veille-ia-sec-2026-12-22-t5.md
+- [[Veille Sécurité IA 2026-12-22  Faux profils IA et phishing]] - document - veilles/veille-ia-sec-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

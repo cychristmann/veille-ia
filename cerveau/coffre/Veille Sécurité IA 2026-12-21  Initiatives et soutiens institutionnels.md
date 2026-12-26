@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-21-t3.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-21 : Initiatives et soutiens institutionnels"
+community: "AI Gateway"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-21__Initiatives_et_soutiens_institutionnels
+  - community/AI_Gateway
 ---
 
 # Veille Sécurité IA 2026-12-21 : Initiatives et soutiens institutionnels
@@ -15,4 +15,4 @@ tags:
 - [[Naru Security]] - `references` [EXTRACTED]
 - [[icetana]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-21__Initiatives_et_soutiens_institutionnels
+#graphify/document #graphify/EXTRACTED #community/AI_Gateway

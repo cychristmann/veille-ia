@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Delaware Proposal]] - concept - veilles/veille-ia-us-2026-12-08-t1.md
+- [[Veille Sécurité IA 2026-12-13 (Scans)]] - document - veilles/veille-ia-sec-2026-12-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 

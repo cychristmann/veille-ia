@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-25-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05 (t4)"
+community: "Agentic AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05_t4
+  - community/Agentic_AI
 ---
 
 # JFrog
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4
+#graphify/concept #graphify/EXTRACTED #community/Agentic_AI

@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Veille États-Unis 2026-11-16
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Alibaba AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Bitcoin Miners AI]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Gemini Decisions]] - concept - feuilletons/f-0010.md
+- [[Google AI Studio]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Google Gemini CarPlay]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Harbor Claris]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[JioStar]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Local LLM Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[MEL Conference]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[NAS AI Server]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Omnii Defense]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[Veille France 2026-11-12]] - document - veilles/veille-ia-fr-2026-11-12-t2.md
+- [[rLocalLLM]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 2 communities
-- [[Pony.ai]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-12]] - degree 14, connects to 4 communities
+- [[Gemini Decisions]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-25-t4.md"
 type: "document"
-community: "Veille France 2026-11-09 : Autres articles"
+community: "China"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Autres_articles
+  - community/China
 ---
 
 # Veille France 2026-12-25 : Applications commerciales et marché
@@ -18,4 +18,4 @@ tags:
 - [[Sony]] - `references` [EXTRACTED]
 - [[Straive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/China

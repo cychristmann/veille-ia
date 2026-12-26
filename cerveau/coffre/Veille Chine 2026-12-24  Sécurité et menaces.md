@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-24 : Sécurité et menaces"
+community: "Veille Chine 2026-11-30 : Grandes modèles et recherche IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-24__Sécurité_et_menaces
+  - community/Veille_Chine_2026-11-30__Grandes_modèles_et_recherche_IA
 ---
 
 # Veille Chine 2026-12-24 : Sécurité et menaces
@@ -17,4 +17,4 @@ tags:
 - [[Claude]] - `references` [EXTRACTED]
 - [[美国警方试用 AI 转录工具]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-24__Sécurité_et_menaces
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Grandes_modèles_et_recherche_IA

@@ -1,18 +1,19 @@
 ---
-source_file: "feuilletons/f-0013.md"
+source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-21"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Shirudo
 ---
 
 # Cortex
 
 ## Connections
-- [[Palo Alto Networks]] - `references` [EXTRACTED]
+- [[Palo Alto Networks]] - `conceptually_related_to` [EXTRACTED]
 - [[Snowflake]] - `calls` [EXTRACTED]
+- [[Terra Security]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

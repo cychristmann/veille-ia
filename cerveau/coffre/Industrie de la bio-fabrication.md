@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-18-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-08 : Innovation technologique et standards"
+community: "Applications biomédicales de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+  - community/Applications_biomédicales_de_lIA
 ---
 
 # Industrie de la bio-fabrication
@@ -14,4 +14,4 @@ tags:
 - [[Applications biomédicales de l'IA]] - `semantically_similar_to` [INFERRED]
 - [[Veille Chine 2026-12-18  Modèles fondamentaux et infrastructures]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+#graphify/concept #graphify/EXTRACTED #community/Applications_biomédicales_de_lIA

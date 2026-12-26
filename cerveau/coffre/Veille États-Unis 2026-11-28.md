@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-07 : Éducation et formation IA"
+community: "Veille Chine 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+  - community/Veille_Chine_2026-11-22
 ---
 
 # Veille États-Unis 2026-11-28
@@ -22,4 +22,4 @@ tags:
 - [[Opera]] - `references` [EXTRACTED]
 - [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-22

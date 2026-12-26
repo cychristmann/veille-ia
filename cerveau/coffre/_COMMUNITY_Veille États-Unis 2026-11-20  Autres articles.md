@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Kyndryl]] - concept - veilles/veille-ia-sec-2026-12-15-t2.md
-- [[Veille Sécurité IA 2026-12-15  Services IA pour systèmes legacy]] - document - veilles/veille-ia-sec-2026-12-15-t2.md
+- [[Cohere]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
+- [[North Code]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

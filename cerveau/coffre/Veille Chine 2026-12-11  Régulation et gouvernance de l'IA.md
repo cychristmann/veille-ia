@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-14 : Grands modèles et multimodalité"
+community: "IT之家"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-14__Grands_modèles_et_multimodalité
+  - community/IT之家
 ---
 
 # Veille Chine 2026-12-11 : Régulation et gouvernance de l'IA
@@ -16,4 +16,4 @@ tags:
 - [[智东西]] - `references` [EXTRACTED]
 - [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-14__Grands_modèles_et_multimodalité
+#graphify/document #graphify/EXTRACTED #community/IT之家

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Hetzner]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Hetzner Inference API]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Veille Chine 2026-12-16  Sécurité, risques et cyber‑menaces]] - document - veilles/veille-ia-cn-2026-12-16-t5.md
+- [[日经指数收跌0.83% AI投资警惕情绪引发卖盘]] - concept - veilles/veille-ia-cn-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Agent Client Protocol (ACP)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Agent_Client_Protocol_ACP
 ---
 
 # Cybersecurity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anglo-Eastern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Agent_Client_Protocol_ACP

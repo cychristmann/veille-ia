@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "Veille Chine 2026-12-15 : Régulation et gouvernance"
+community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-15__Régulation_et_gouvernance
+  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
 ---
 
 # Job Market
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Automation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Régulation_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités

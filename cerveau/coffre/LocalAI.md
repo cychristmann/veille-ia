@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "LocalAI"
+community: "User Access Reviews"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/User_Access_Reviews
 ---
 
 # LocalAI
 
-#graphify/code #graphify/EXTRACTED #community/LocalAI
+#graphify/code #graphify/EXTRACTED #community/User_Access_Reviews

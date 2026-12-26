@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Steam"
+community: "AWS Budgets"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Steam
+  - community/AWS_Budgets
 ---
 
 # Valve
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Steam]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Steam
+#graphify/concept #graphify/EXTRACTED #community/AWS_Budgets

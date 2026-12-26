@@ -1,22 +1,29 @@
 ---
 type: community
-members: 9
+members: 16
 ---
 
 # Veille États-Unis 2026-12-06
 
-**Members:** 9 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[AWS Quick]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[BigQuery Graph]] - concept - veilles/veille-ia-dev-2026-12-26-t3.md
+- [[CentralSquare Technologies]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Colossal-AI]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
+- [[Google Cloud AI Stack]] - concept - veilles/veille-ia-dev-2026-12-25-t3.md
+- [[MCP Observability]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[Meta Ads]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[OpenAI Codex Micro Keyboard]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[Qwen Audio 3.1]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
+- [[Railway Express]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[TestMu AI Agent Assurance]] - concept - veilles/veille-ia-dev-2026-12-25-t3.md
+- [[Veille Outils & code 2026-12-25 (T3)]] - document - veilles/veille-ia-dev-2026-12-25-t3.md
+- [[Veille Outils & code 2026-12-25 (T4)]] - document - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[Veille Outils & code 2026-12-26 (T3)]] - document - veilles/veille-ia-dev-2026-12-26-t3.md
+- [[n8n Werk]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[vgpu]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +31,22 @@ members: 9
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-06
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Opus 5.5]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Amazon SageMaker HyperPod]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+
+## Top bridge nodes
+- [[AWS Quick]] - degree 8, connects to 5 communities
+- [[Veille Outils & code 2026-12-25 (T3)]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-12-26 (T3)]] - degree 5, connects to 1 community
+- [[Colossal-AI]] - degree 2, connects to 1 community
+- [[BigQuery Graph]] - degree 2, connects to 1 community

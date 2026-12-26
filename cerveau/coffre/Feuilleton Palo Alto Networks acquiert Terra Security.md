@@ -1,19 +1,18 @@
 ---
 source_file: "feuilletons/f-0107.md"
 type: "document"
-community: "Feuilleton: Palo Alto Networks acquiert Terra Security"
+community: "Veille États-Unis 2026-12-25 T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Palo_Alto_Networks_acquiert_Terra_Security
+  - community/Veille_États-Unis_2026-12-25_T1
 ---
 
 # Feuilleton: Palo Alto Networks acquiert Terra Security
 
 ## Connections
 - [[CSO Online]] - `cites` [EXTRACTED]
-- [[Palo Alto Networks]] - `references` [EXTRACTED]
 - [[SecurityWeek]] - `cites` [EXTRACTED]
 - [[Yahoo Finance]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Palo_Alto_Networks_acquiert_Terra_Security
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25_T1

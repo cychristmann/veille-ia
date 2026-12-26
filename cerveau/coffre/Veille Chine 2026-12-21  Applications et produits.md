@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-21-t2.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Veille Chine 2026-12-21 : Applications et produits"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Chine_2026-12-21__Applications_et_produits
 ---
 
 # Veille Chine 2026-12-21 : Applications et produits
@@ -17,4 +17,4 @@ tags:
 - [[Team Buddies (Steam Release)]] - `references` [EXTRACTED]
 - [[Tianmu Large Model]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Applications_et_produits

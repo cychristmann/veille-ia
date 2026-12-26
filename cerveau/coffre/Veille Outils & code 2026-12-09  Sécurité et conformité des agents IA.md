@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t4.md"
 type: "document"
-community: "Anthropic Claude Agents"
+community: "Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Anthropic_Claude_Agents
+  - community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA
 ---
 
 # Veille Outils & code 2026-12-09 : Sécurité et conformité des agents IA
 
-#graphify/document #graphify/EXTRACTED #community/Anthropic_Claude_Agents
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Sécurité_et_conformité_des_agents_IA

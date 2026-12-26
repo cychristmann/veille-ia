@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t5.md"
 type: "concept"
-community: "Wikimedia Foundation"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wikimedia_Foundation
+  - community/Amazon
 ---
 
 # Huawei Ascend 950DT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AutoKernel DeepSeek-V4.1-Flash Inference Solution]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Wikimedia_Foundation
+#graphify/concept #graphify/EXTRACTED #community/Amazon

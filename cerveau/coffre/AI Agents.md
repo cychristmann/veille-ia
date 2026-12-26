@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "AI Agents"
+community: "NSA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Agents
+  - community/NSA
 ---
 
 # AI Agents
@@ -41,4 +41,4 @@ tags:
 - [[Zenity]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Agents
+#graphify/code #graphify/EXTRACTED #community/NSA

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-12-01  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-12-01-t5.md
+- [[HPE]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

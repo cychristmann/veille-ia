@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t1.md"
 type: "concept"
-community: "Google FTC Settlement"
+community: "Veille Sécurité IA 2026-12-23 (T1)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google_FTC_Settlement
+  - community/Veille_Sécurité_IA_2026-12-23_T1
 ---
 
 # PyMilvus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-23 (T1)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google_FTC_Settlement
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-23_T1

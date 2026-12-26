@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # AMD
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
 - [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
+- [[Bloomberg]] - document - dossiers/2026-12-19-2.md
+- [[Dossier  Désactivation à distance des puces IA]] - document - dossiers/2026-12-19-2.md
+- [[Kill-switch technology]] - concept - dossiers/2026-12-19-2.md
 - [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[The Next Web]] - document - dossiers/2026-12-19-2.md
 - [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
 - [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
 - [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Veille États-Unis 2026-11-08]] - document - veilles/veille-ia-us-2026-11-08-t4.md
-- [[Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042]] - paper - veilles/veille-ia-us-2026-11-08-t4.md
 - [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[cryptobriefing.com]] - document - dossiers/2026-12-19-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,22 +29,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Intel_1]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_T-Head]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Dossier  Désactivation à distance des puces IA]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
 - 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-03  Applications sectorielles de l'IA_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[AMD]] - degree 14, connects to 7 communities
-- [[Veille États-Unis 2026-11-08]] - degree 5, connects to 3 communities
+- [[AMD]] - degree 14, connects to 8 communities
+- [[Dossier  Désactivation à distance des puces IA]] - degree 7, connects to 2 communities
 - [[Veille France 2026-11-28]] - degree 3, connects to 2 communities
-- [[Feuilleton 0038]] - degree 3, connects to 1 community

@@ -11,6 +11,7 @@ tags:
 # AI Governance
 
 ## Connections
+- [[AI Cybersecurity and Threats]] - `conceptually_related_to` [INFERRED]
 - [[AI Security]] - `conceptually_related_to` [INFERRED]
 - [[Li Qiang]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
@@ -22,5 +23,6 @@ tags:
 - [[Veille Chine 2026-12-20]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-23  Régulation et gouvernance de l’IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille États-Unis 2026-12-26  Gouvernance et régulation]] - `conceptually_related_to` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/AI_Governance

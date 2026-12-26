@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "Vercel"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Vercel
+  - community/Veille_Chine_2026-12-15
 ---
 
 # Vercel
@@ -19,4 +19,4 @@ tags:
 - [[TypeSafe AI Jev]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Vercel
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

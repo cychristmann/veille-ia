@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Agent Identity Authority]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
-- [[Saviynt]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
-- [[Veille Sécurité IA 2026-12-14  Produits et stratégies de sécurisation des agents IA]] - document - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
 
 ## Live Query (requires Dataview plugin)
 

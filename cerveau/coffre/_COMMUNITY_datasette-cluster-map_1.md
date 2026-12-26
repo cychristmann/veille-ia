@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Parallel AI]] - concept - veilles/veille-ia-dev-2026-11-30-t5.md
-- [[Veille Outils & code 2026-11-30  Lancements de produits IA orientés marché]] - document - veilles/veille-ia-dev-2026-11-30-t5.md
+- [[AWS credsd daemon]] - concept - veilles/veille-ia-dev-2026-12-05-t6.md
+- [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - document - veilles/veille-ia-dev-2026-12-05-t6.md
 
 ## Live Query (requires Dataview plugin)
 

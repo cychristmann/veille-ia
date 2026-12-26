@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-12  IA en santé et sciences de la vie]] - document - veilles/veille-ia-us-2026-11-12-t5.md
+- [[Hôpital Émile-Muller]] - concept - veilles/veille-ia-fr-2026-11-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 

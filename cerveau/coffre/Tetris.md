@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "豆包工作 (Doubao Work)"
+community: "Tetris"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/豆包工作_Doubao_Work
+  - community/Tetris
 ---
 
 # Tetris
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-13  Société et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/豆包工作_Doubao_Work
+#graphify/concept #graphify/EXTRACTED #community/Tetris

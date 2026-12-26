@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t4.md"
 type: "concept"
-community: "ChatGPT"
+community: "Google"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Google
 ---
 
 # Mustafa Suleyman
@@ -17,4 +17,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-20  Applications et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Google

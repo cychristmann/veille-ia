@@ -1,17 +1,18 @@
 ---
-source_file: "dossiers/2026-11-23-1.md"
+source_file: "dossiers/2026-12-01-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-05 (t4)"
+community: "Agentic AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05_t4
+  - community/Agentic_AI
 ---
 
 # Hugging Face
 
 ## Connections
 - [[AI Cyberattack]] - `conceptually_related_to` [EXTRACTED]
+- [[Clément Delangue]] - `conceptually_related_to` [INFERRED]
 - [[European Union]] - `references` [EXTRACTED]
 - [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - `references` [EXTRACTED]
 - [[GLM 5.2]] - `references` [EXTRACTED]
@@ -25,8 +26,10 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenRouter]] - `conceptually_related_to` [EXTRACTED]
-- [[US Legislation on AI]] - `references` [EXTRACTED]
+- [[US Legislation on AI]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-25 T2]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-26 (T2)]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-26 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4
+#graphify/concept #graphify/EXTRACTED #community/Agentic_AI

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-17 : Plateformes et extensions"
+community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
 ---
 
 # Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul

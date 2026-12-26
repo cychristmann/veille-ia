@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Figma Multiplayer Agent Platform]] - concept - veilles/veille-ia-dev-2026-12-02-t4.md
+- [[Veille Outils & code 2026-12-17  Plateformes et extensions]] - document - veilles/veille-ia-dev-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

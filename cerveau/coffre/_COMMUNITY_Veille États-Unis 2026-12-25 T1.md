@@ -1,17 +1,26 @@
 ---
 type: community
-members: 4
+members: 13
 ---
 
 # Veille États-Unis 2026-12-25 T1
 
-**Members:** 4 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Angela Paxton]] - concept - veilles/veille-ia-us-2026-12-25-t1.md
-- [[National Policing Institute]] - concept - veilles/veille-ia-us-2026-12-25-t1.md
-- [[Senate Bill 594]] - concept - veilles/veille-ia-us-2026-12-25-t1.md
-- [[Veille États-Unis 2026-12-25 T1]] - document - veilles/veille-ia-us-2026-12-25-t1.md
+- [[CSO Online]] - concept - feuilletons/f-0107.md
+- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Feuilleton Palo Alto Networks acquiert Terra Security]] - document - feuilletons/f-0107.md
+- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[SecurityWeek]] - concept - feuilletons/f-0107.md
+- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Yahoo Finance]] - concept - feuilletons/f-0107.md
+- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-25 T1]] - degree 4, connects to 2 communities
+- [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community

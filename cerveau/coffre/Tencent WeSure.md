@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+community: "SpaceX and Anthropic listings flip the US stock supply story"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
 ---
 
 # Tencent WeSure
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/concept #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story

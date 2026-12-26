@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

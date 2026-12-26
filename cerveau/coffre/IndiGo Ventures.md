@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Veille Outils & code 2026-11-24 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_Outils__code_2026-11-24_T3
 ---
 
 # IndiGo Ventures
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NuPlay AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3

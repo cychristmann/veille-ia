@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0043.md"
 type: "concept"
-community: "FAA"
+community: "António Guterres"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FAA
+  - community/António_Guterres
 ---
 
 # Global AI Safety Framework
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[António Guterres]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FAA
+#graphify/concept #graphify/EXTRACTED #community/António_Guterres

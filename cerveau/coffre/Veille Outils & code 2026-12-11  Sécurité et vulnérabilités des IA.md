@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t4.md"
 type: "document"
-community: "Sécurité et risques de l'IA"
+community: "Veille Outils & code 2026-12-11 : Sécurité et vulnérabilités des IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sécurité_et_risques_de_lIA
+  - community/Veille_Outils__code_2026-12-11__Sécurité_et_vulnérabilités_des_IA
 ---
 
 # Veille Outils & code 2026-12-11 : Sécurité et vulnérabilités des IA
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI DNS Sandbox Escape]] - `references` [EXTRACTED]
 - [[orjson Vulnerabilities]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sécurité_et_risques_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11__Sécurité_et_vulnérabilités_des_IA

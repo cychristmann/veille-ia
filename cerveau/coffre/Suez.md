@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t3.md"
 type: "concept"
-community: "Bay Security"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Suez
 
-#graphify/concept #graphify/EXTRACTED #community/Bay_Security
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

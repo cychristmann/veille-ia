@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-22-t4.md"
 type: "document"
-community: "GPT-6.2 Cyber"
+community: "Moonshot AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-62_Cyber
+  - community/Moonshot_AI
 ---
 
 # Veille Sécurité IA 2026-12-22 : Nouveaux modèles IA et risques de sécurité
@@ -15,4 +15,4 @@ tags:
 - [[EIM1]] - `references` [EXTRACTED]
 - [[GPT-6.2 Cyber]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-62_Cyber
+#graphify/document #graphify/EXTRACTED #community/Moonshot_AI

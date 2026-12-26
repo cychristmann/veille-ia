@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Veille Chine 2026-12-16 : Impact sociétal et questions éthiques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Veille_Chine_2026-12-16__Impact_sociétal_et_questions_éthiques
 ---
 
 # Veille Chine 2026-12-16 : Impact sociétal et questions éthiques
@@ -21,4 +21,4 @@ tags:
 - [[清华教授刘嘉称AI时代考清北已没意义]] - `references` [EXTRACTED]
 - [[莫言谈AI写作：“它没有人味儿”]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-16__Impact_sociétal_et_questions_éthiques

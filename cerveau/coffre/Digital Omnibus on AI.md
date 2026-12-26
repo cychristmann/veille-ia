@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-1.md"
 type: "document"
-community: "AI Act"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/AI_Act
+  - community/Federal_Reserve
 ---
 
 # Digital Omnibus on AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Act]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/AI_Act
+#graphify/document #graphify/INFERRED #community/Federal_Reserve

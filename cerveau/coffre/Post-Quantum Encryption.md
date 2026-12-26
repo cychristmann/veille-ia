@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-16"
+community: "AI Regulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-16
+  - community/AI_Regulation
 ---
 
 # Post-Quantum Encryption
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16
+#graphify/concept #graphify/EXTRACTED #community/AI_Regulation

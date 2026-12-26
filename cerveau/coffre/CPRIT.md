@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-21 : Investissement et adoption de l'IA en entreprise"
+community: "Blaze AutoPose 2.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-21__Investissement_et_adoption_de_lIA_en_entreprise
+  - community/Blaze_AutoPose_20
 ---
 
 # CPRIT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[UT Health San Antonio]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-21__Investissement_et_adoption_de_lIA_en_entreprise
+#graphify/concept #graphify/EXTRACTED #community/Blaze_AutoPose_20

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "AWS credsd daemon"
+community: "Crunchbase"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AWS_credsd_daemon
+  - community/Crunchbase
 ---
 
 # ArcForge
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARC Mesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AWS_credsd_daemon
+#graphify/code #graphify/EXTRACTED #community/Crunchbase

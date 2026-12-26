@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0098.md"
 type: "concept"
-community: "FAA"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FAA
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # FAA
@@ -21,4 +21,4 @@ tags:
 - [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FAA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

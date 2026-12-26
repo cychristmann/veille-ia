@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0095.md"
 type: "document"
-community: "Veille États-Unis 2026-12-08 : Innovation technologique et standards"
+community: "Applications biomédicales de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+  - community/Applications_biomédicales_de_lIA
 ---
 
 # Feuilleton : Anthropic finance des recherches en biologie moléculaire
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Applications biomédicales de l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+#graphify/document #graphify/EXTRACTED #community/Applications_biomédicales_de_lIA

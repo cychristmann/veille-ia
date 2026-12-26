@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+community: "SpaceX and Anthropic listings flip the US stock supply story"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
 ---
 
 # Veille Chine 2026-12-14
@@ -17,4 +17,4 @@ tags:
 - [[Wuhan Textile University]] - `references` [EXTRACTED]
 - [[Zhipu Alpha]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/document #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story

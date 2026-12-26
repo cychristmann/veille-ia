@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Claude Haiku 4.5
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[Pentera Apps]] - concept - veilles/veille-ia-sec-2026-12-11-t4.md
+- [[Veille Sécurité IA 2026-12-11 T4]] - document - veilles/veille-ia-sec-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,35 +1,37 @@
 ---
 type: community
-members: 24
+members: 26
 ---
 
 # Veille Outils & code 2026-12-09
 
-**Members:** 24 nodes
+**Members:** 26 nodes
 
 ## Members
+- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
 - [[Adversa AI AIDR platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Bedrock]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
 - [[Blitzy]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
 - [[ClickFix Campaign]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
 - [[Copado Agentia Headless]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
 - [[Ergo (Amazon)]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Foundry]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
 - [[GitHub Copilot CLI]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Haiku 5.5]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
 - [[Microsoft Freehand Framework]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 - [[Momentic AI Platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 - [[OpenCode]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
 - [[RawTrail]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - document - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Veille Outils & code 2026-11-15 (T4)]] - document - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Torus]] - code - feuilletons/f-0012.md
+- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
 - [[Veille Outils & code 2026-12-09]] - document - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Vertex AI]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
 - [[Zscaler AI agent security tools]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 - [[theCloaq]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 
@@ -41,25 +43,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Bedrock AgentCore]]
-- 2 edges to [[_COMMUNITY_DeepMind]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 3 edges to [[_COMMUNITY_Gemini]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Cursor_1]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-24  Marchés financiers & Investissements]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Qwen]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Nano Banana]]
-- 1 edge to [[_COMMUNITY_Copilot Fusion]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
 - 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Zscaler]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 5 communities
+- [[Grok Build]] - degree 8, connects to 5 communities
+- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 4 communities
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 4 communities
 - [[OpenCode]] - degree 6, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 2 communities
-- [[ClickFix Campaign]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t1.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-16"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-16
+  - community/NSA_National_Security_Agency
 ---
 
 # Citrix NetScaler
@@ -14,4 +14,4 @@ tags:
 - [[CVE-2026-141110]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-16
+#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency

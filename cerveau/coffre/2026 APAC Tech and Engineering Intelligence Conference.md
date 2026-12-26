@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t7.md"
 type: "concept"
-community: "Allspring Global Investments"
+community: "Hetzner"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allspring_Global_Investments
+  - community/Hetzner
 ---
 
 # 2026 APAC Tech and Engineering Intelligence Conference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments
+#graphify/concept #graphify/EXTRACTED #community/Hetzner

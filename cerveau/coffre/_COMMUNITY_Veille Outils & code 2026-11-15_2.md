@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[AI Transformation]] - concept - feuilletons/f-0050.md
-- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
-- [[Feuilleton SAP acquiert la société française d'IA Pigment]] - document - feuilletons/f-0105.md
-- [[McKinsey]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Pigment]] - concept - feuilletons/f-0105.md
-- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[SAP]] - concept - feuilletons/f-0105.md
-- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[AI Agent Retry Backoff Strategy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Agents Liability]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Hacking Tools Tracking]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Toys Safety Concerns]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Anthropic AI Agent Bureaucracy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[GitHub Copilot Cloud Sessions]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Neel Nanda DeepMind Resignation]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[SKKU Next-Generation AI Vision Sensor]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Veille États-Unis 2026-12-21]] - document - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Workplace AI Data Security]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[YouTube AI Shorts Effects]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[iOS 27.3 Siri AI]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +27,3 @@ members: 12
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-15
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-
-## Top bridge nodes
-- [[SAP]] - degree 13, connects to 5 communities

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "Microsoft’s Agent 365 tackles multicloud AI governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/Microsofts_Agent_365_tackles_multicloud_AI_governance
 ---
 
 # UNISOC
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/concept #graphify/EXTRACTED #community/Microsofts_Agent_365_tackles_multicloud_AI_governance

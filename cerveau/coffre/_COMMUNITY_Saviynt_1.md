@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Enhance Lab]] - concept - veilles/veille-ia-fr-2026-12-25-t5.md
-- [[Jean Ponce]] - concept - veilles/veille-ia-fr-2026-12-25-t5.md
-- [[Veille France 2026-12-25 (T5)]] - document - veilles/veille-ia-fr-2026-12-25-t5.md
+- [[Cipher]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
+- [[IREN]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
+- [[TeraWulf]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +18,3 @@ members: 3
 TABLE source_file, type FROM #community/Saviynt
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-25 (T5)]] - degree 2, connects to 1 community

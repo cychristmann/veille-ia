@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[S&P 500]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Veille Sécurité IA 2026-12-23 (T4)]] - document - veilles/veille-ia-sec-2026-12-23-t4.md
 
 ## Live Query (requires Dataview plugin)
 

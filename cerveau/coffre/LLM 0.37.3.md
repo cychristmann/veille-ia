@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Régulation, géopolitique et politique"
+community: "LLM 0.37.3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+  - community/LLM_0373
 ---
 
 # LLM 0.37.3
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SQLite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+#graphify/concept #graphify/EXTRACTED #community/LLM_0373

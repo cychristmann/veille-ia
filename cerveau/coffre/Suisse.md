@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-22-t1.md"
-type: "concept"
-community: "FBI"
+source_file: "feuilletons/f-0030.md"
+type: "code"
+community: "Moonshot AI"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Moonshot_AI
 ---
 
 # Suisse
@@ -15,4 +15,4 @@ tags:
 - [[The Hacker News]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/code #graphify/EXTRACTED #community/Moonshot_AI

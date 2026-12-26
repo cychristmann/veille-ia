@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[AWS Strands Evals]] - concept - veilles/veille-ia-dev-2026-12-24-t5.md
-- [[Ethereum Foundation AI Coding Benchmark]] - concept - veilles/veille-ia-dev-2026-12-24-t5.md
-- [[Rambler Bench]] - concept - veilles/veille-ia-dev-2026-12-23-t4.md
-- [[The Register]] - concept - veilles/veille-ia-dev-2026-12-23-t4.md
-- [[Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]] - document - veilles/veille-ia-dev-2026-12-24-t5.md
+- [[Global TIPS]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Korea Internet & Security Agency (KISA)]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Naru Security]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Veille Sécurité IA 2026-12-21  Initiatives et soutiens institutionnels]] - document - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[icetana]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

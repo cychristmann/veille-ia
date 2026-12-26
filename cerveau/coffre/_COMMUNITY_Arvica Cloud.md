@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Perfect Corp]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
-- [[YouCam Apps]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
+- [[Arvica Cloud]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
+- [[South Pacific (Singapore) Energy Technology Group]] - concept - veilles/veille-ia-fr-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "Kunlunxin"
+community: "Bifrost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kunlunxin
+  - community/Bifrost
 ---
 
 # Kunlunxin
 
-#graphify/concept #graphify/EXTRACTED #community/Kunlunxin
+#graphify/concept #graphify/EXTRACTED #community/Bifrost

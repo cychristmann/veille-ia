@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-17"
+community: "Samsung"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17
+  - community/Samsung
 ---
 
 # Veille Chine 2026-12-17
@@ -19,4 +19,4 @@ tags:
 - [[慧为智能 (Huiwei Intelligent)]] - `references` [EXTRACTED]
 - [[炬芯科技 (Actions Semiconductor)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-17
+#graphify/document #graphify/EXTRACTED #community/Samsung

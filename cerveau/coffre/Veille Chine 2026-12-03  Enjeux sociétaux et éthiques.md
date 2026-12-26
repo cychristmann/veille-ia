@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "document"
-community: "Risques et dysfonctionnements liés à l'IA"
+community: "Propriété intellectuelle et IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Risques_et_dysfonctionnements_liés_à_lIA
+  - community/Propriété_intellectuelle_et_IA
 ---
 
 # Veille Chine 2026-12-03 : Enjeux sociétaux et éthiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Propriété intellectuelle et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA
+#graphify/document #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-1.md"
 type: "document"
-community: "Veille France 2026-12-17"
+community: "Salesforce AI Research"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17
+  - community/Salesforce_AI_Research
 ---
 
 # Dossier: L'IA menace la cryptographie
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-17
+#graphify/document #graphify/EXTRACTED #community/Salesforce_AI_Research

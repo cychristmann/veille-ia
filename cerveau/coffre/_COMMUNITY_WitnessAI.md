@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # WitnessAI
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[WitnessAI]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[GemJam]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
+- [[Google Creative Lab]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 

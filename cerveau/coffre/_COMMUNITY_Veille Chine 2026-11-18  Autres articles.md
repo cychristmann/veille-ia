@@ -1,28 +1,24 @@
 ---
 type: community
-members: 15
+members: 11
 ---
 
 # Veille Chine 2026-11-18 : Autres articles
 
-**Members:** 15 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
-- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
-- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
-- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
-- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
-- [[DGA]] - concept - dossiers/2026-11-15-3.md
-- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
-- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
-- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
-- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Rennes]] - concept - dossiers/2026-11-15-3.md
-- [[boursorama.com]] - concept - dossiers/2026-11-14-1.md
-- [[lefigaro.fr]] - concept - dossiers/2026-11-14-1.md
+- [[AI信贷链条先绷紧：债市信号如何传导到科技股估值]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[“AI股神”167页内部信曝光：A社之外，皆为输家]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[中青视线｜每分钟报价最低100元，警惕AI仿冒名人带货视频批量定制]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[杨光：AI元年，中国隐形冠军的必答题已经到来]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[海外AI资本开支预期下修，会不会打断大基金概念的国内传导链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓三个月后，25岁“AI股神“交出167页投资人信]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[美股AI风向变了：软件硬件？]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +26,3 @@ members: 15
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-18__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-17  Marché, financement et régulation]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Applications et outils IA]]
-- 1 edge to [[_COMMUNITY_ANSSI]]
-
-## Top bridge nodes
-- [[ICAID]] - degree 13, connects to 3 communities
-- [[OTAN]] - degree 2, connects to 1 community

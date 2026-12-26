@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "concept"
-community: "Alpamayo 2 Edge"
+community: "ISO/IEC 42001:2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/ISO/IEC_420012026
 ---
 
 # Laurent Caron
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Institut EuropIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026

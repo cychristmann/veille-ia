@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0063.md"
 type: "concept"
-community: "ICAID"
+community: "Union Européenne"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Union_Européenne
 ---
 
 # État de New York
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Renforcement de la régulation de l'IA par les États américains]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Union_Européenne

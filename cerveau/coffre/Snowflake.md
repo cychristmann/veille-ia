@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "concept"
-community: "Veille Chine 2026-11-21"
+community: "Shirudo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Shirudo
 ---
 
 # Snowflake
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Shirudo

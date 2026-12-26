@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[InvestAI]] - concept - dossiers/2026-11-19-3.md
+- [[s2pmag.ch]] - concept - dossiers/2026-12-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

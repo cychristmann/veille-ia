@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-19 : Politiques, régulation et standards IA"
+community: "Veille Outils & code 2026-12-14 : Infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-19__Politiques_régulation_et_standards_IA
+  - community/Veille_Outils__code_2026-12-14__Infrastructure
 ---
 
 # Veille Chine 2026-11-25
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-19__Politiques_régulation_et_standards_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Infrastructure

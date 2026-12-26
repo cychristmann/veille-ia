@@ -27,13 +27,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13_1]]
-- 1 edge to [[_COMMUNITY_Feuilleton  Sam Altman réclame une agence fédérale américaine de régulation de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
 
 ## Top bridge nodes
 - [[Feuilleton OpenAI BSD Conjecture]] - degree 4, connects to 1 community
 - [[BSD Rank Conjecture]] - degree 3, connects to 1 community
-- [[unite.ai]] - degree 3, connects to 1 community
 - [[Clay Institute]] - degree 2, connects to 1 community
 - [[Le Figaro]] - degree 2, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Institut EuropIA]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
-- [[Laurent Caron]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[Employé OpenAI]] - concept - feuilletons/f-0102.md
+- [[Surveillance de la sécurité IA]] - concept - feuilletons/f-0102.md
 
 ## Live Query (requires Dataview plugin)
 

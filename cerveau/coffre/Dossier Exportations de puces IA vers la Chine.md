@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-25-1.md"
 type: "document"
-community: "Veille France 2026-12-11"
+community: "AMD"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/AMD
 ---
 
 # Dossier: Exportations de puces IA vers la Chine
@@ -18,4 +18,4 @@ tags:
 - [[MATCH Act]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/AMD

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
 
 ## Live Query (requires Dataview plugin)
 

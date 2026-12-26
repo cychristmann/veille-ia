@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-14-t2.md"
-type: "concept"
+source_file: "feuilletons/f-0076.md"
+type: "code"
 community: "ARTEX"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/ARTEX
 ---
@@ -53,5 +53,6 @@ tags:
 - [[Veille Sécurité IA 2026-12-21  Usage malveillant d'outils IA]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-25 T2]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-26 (T2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ARTEX
+#graphify/code #graphify/EXTRACTED #community/ARTEX

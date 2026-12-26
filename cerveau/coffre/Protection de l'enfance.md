@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Federal Reserve"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Federal_Reserve
+  - community/Veille_France_2026-12-11
 ---
 
 # Protection de l'enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Emmanuel Macron]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Federal_Reserve
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-11

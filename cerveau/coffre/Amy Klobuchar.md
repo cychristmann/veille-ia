@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-15-3.md"
 type: "code"
-community: "Federal AI Agency"
+community: "Claude Code"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Federal_AI_Agency
+  - community/Claude_Code
 ---
 
 # Amy Klobuchar
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Federal_AI_Agency
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

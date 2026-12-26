@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # AI-powered cyberattacks
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Motorola]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Motorola AI Badge]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
+- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

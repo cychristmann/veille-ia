@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Alibaba_1]]
+- 2 edges to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes

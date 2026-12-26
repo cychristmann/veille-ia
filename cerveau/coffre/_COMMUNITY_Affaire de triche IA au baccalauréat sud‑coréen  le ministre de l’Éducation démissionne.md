@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Affaire de triche IA au baccalauréat sud‑coréen : le ministre de l’Éducation démissionne
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
+- [[Atom Inc.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
+- [[Renesas Electronics Corp.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 

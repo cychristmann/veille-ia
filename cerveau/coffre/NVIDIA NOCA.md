@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "code"
-community: "Agence du médicament"
+community: "WSJ"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/WSJ
 ---
 
 # NVIDIA NOCA
 
-#graphify/code #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/code #graphify/EXTRACTED #community/WSJ

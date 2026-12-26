@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA"
+community: "Microduck Obstacle Avoidance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
+  - community/Microduck_Obstacle_Avoidance
 ---
 
 # Microduck Obstacle Avoidance
@@ -14,4 +14,4 @@ tags:
 - [[Isaac Lab]] - `references` [EXTRACTED]
 - [[Newton]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Microduck_Obstacle_Avoidance

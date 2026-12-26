@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Feuilleton: Snowflake lance Cortex IA générative
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[248 Ventures]] - concept - dossiers/2026-11-16-2.md
+- [[Plaud]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[Plaud Intelligence 3.0]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

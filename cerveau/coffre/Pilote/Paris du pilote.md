@@ -3,24 +3,27 @@
 > Chaque nuit, le pilote parie sur l'actualité des jours suivants ; les veilles
 > suivantes tranchent. Note réécrite chaque nuit.
 
-**63 gagnés sur 111** (57 %), pour une confiance moyenne de 68 %. Score de Brier : 0.251 (0,25 = hasard, 0 = parfait).
+**65 gagnés sur 114** (57 %), pour une confiance moyenne de 68 %. Score de Brier : 0.249 (0,25 = hasard, 0 = parfait).
 
-Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.24, historique 0.23, moyenne 0.226).
+Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.24, historique 0.229, moyenne 0.225).
 
 ## En cours
 
-- Google : au plus 12 articles (Outils & code) sur les 3 prochains jours — 64 %, échéance 2026-12-26 · [[Google]]
-- Claude Code : au moins 15 articles (toutes sections) sur les 3 prochains jours — 64 %, échéance 2026-12-26 · [[Claude Code]]
-- AI Security : au moins 8 articles (toutes sections) sur les 3 prochains jours — 58 %, échéance 2026-12-26 · [[AI Security]]
 - Agents IA : au plus 8 articles (Outils & code) sur les 3 prochains jours — 64 %, échéance 2026-12-27 · [[Agents IA]]
 - GPT : au moins 5 articles (toutes sections) sur les 3 prochains jours — 68 %, échéance 2026-12-27 · [[GPT]]
 - Copilot : au plus 13 articles (Outils & code) sur les 3 prochains jours — 63 %, échéance 2026-12-27 · [[Copilot]]
 - Anthropic : au moins 9 articles (Outils & code) sur les 3 prochains jours — 64 %, échéance 2026-12-28 · [[Anthropic]]
 - Gemini : au plus 19 articles (toutes sections) sur les 3 prochains jours — 62 %, échéance 2026-12-28 · [[Gemini]]
 - NVIDIA : au plus 5 articles (France) sur les 3 prochains jours — 61 %, échéance 2026-12-28 · [[NVIDIA]]
+- Google : au plus 12 articles (Outils & code) sur les 3 prochains jours — 67 %, échéance 2026-12-29 · [[Google]]
+- AI Agents : au moins 19 articles (toutes sections) sur les 3 prochains jours — 68 %, échéance 2026-12-29 · [[AI Agents]]
+- ChatGPT : au plus 7 articles (France) sur les 3 prochains jours — 64 %, échéance 2026-12-29 · [[ChatGPT]]
 
 ## Tranchés
 
+- ❌ AI Security : au moins 8 articles (toutes sections) sur les 3 prochains jours (58 %) → 4 article(s) · [[AI Security]]
+- ✅ Claude Code : au moins 15 articles (toutes sections) sur les 3 prochains jours (64 %) → 29 article(s) · [[Claude Code]]
+- ✅ Google : au plus 12 articles (Outils & code) sur les 3 prochains jours (64 %) → 12 article(s) · [[Google]]
 - ❌ Microsoft : au moins 4 articles (France) sur les 3 prochains jours (62 %) → 3 article(s) · [[Microsoft]]
 - ✅ Gemini : au moins 16 articles (toutes sections) sur les 3 prochains jours (60 %) → 16 article(s) · [[Gemini]]
 - ❌ Anthropic : au plus 11 articles (Outils & code) sur les 3 prochains jours (61 %) → 18 article(s) · [[Anthropic]]
@@ -48,6 +51,3 @@ Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier —
 - ✅ Free : au moins 6 articles (toutes sections) sur les 3 prochains jours (58 %) → 23 article(s) · [[Free]]
 - ✅ ChatGPT : au plus 8 articles (France) sur les 3 prochains jours (61 %) → 5 article(s) · [[ChatGPT]]
 - ✅ AI Agents : au moins 16 articles (toutes sections) sur les 3 prochains jours (62 %) → 19 article(s) · [[AI Agents]]
-- ✅ Gemini : au moins 4 articles (Outils & code) sur les 3 prochains jours (64 %) → 12 article(s) · [[Gemini]]
-- ❌ Google : au plus 8 articles (France) sur les 3 prochains jours (58 %) → 11 article(s) · [[Google]]
-- ✅ Anthropic : au moins 31 articles (toutes sections) sur les 3 prochains jours (60 %) → 37 article(s) · [[Anthropic]]

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # 36Kr
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[36Kr]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

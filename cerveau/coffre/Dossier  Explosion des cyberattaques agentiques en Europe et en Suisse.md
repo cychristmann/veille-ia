@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-30-1.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "Veille États-Unis 2026-11-24 : Marchés financiers & Investissements"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
 ---
 
 # Dossier : Explosion des cyberattaques agentiques en Europe et en Suisse
@@ -17,4 +17,4 @@ tags:
 - [[Office fédéral de la cybersécurité (OFCS)]] - `references` [EXTRACTED]
 - [[lesnumeriques.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements

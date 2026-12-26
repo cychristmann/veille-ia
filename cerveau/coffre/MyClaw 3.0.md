@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "Veille France 2026-11-18"
+community: "Veille Outils & code 2026-12-09 : Infrastructure et plateformes IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA
 ---
 
 # MyClaw 3.0
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Infrastructure_et_plateformes_IA

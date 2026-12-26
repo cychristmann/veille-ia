@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
+source_file: "veilles/veille-ia-fr-2026-12-22-t3.md"
 type: "document"
-community: "GPT-6.2 Cyber"
+community: "Moonshot AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-62_Cyber
+  - community/Moonshot_AI
 ---
 
 # Veille France 2026-12-22
@@ -21,4 +21,4 @@ tags:
 - [[Voxtral 3.1]] - `references` [EXTRACTED]
 - [[freee]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-62_Cyber
+#graphify/document #graphify/EXTRACTED #community/Moonshot_AI

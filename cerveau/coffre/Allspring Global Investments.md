@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "concept"
-community: "Olala mini 7A1B"
+community: "Global observatory for AI-enabled biological threats"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Olala_mini_7A1B
+  - community/Global_observatory_for_AI-enabled_biological_threats
 ---
 
 # Allspring Global Investments
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gary Tan]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Olala_mini_7A1B
+#graphify/concept #graphify/EXTRACTED #community/Global_observatory_for_AI-enabled_biological_threats

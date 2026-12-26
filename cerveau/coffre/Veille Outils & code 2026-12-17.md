@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t5.md"
 type: "document"
-community: "Veille France 2026-11-26"
+community: "Greenlight"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Greenlight
 ---
 
 # Veille Outils & code 2026-12-17
@@ -16,4 +16,4 @@ tags:
 - [[HoloAgent-1]] - `references` [EXTRACTED]
 - [[Pydantic Logfire]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/Greenlight

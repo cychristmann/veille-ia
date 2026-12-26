@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0050.md"
 type: "document"
-community: "Veille Outils & code 2026-11-15"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-15
+  - community/SAP
 ---
 
 # Feuilleton 0050
@@ -14,4 +14,4 @@ tags:
 - [[AI Transformation]] - `references` [EXTRACTED]
 - [[SAP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15
+#graphify/document #graphify/EXTRACTED #community/SAP

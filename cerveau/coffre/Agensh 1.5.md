@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-25-t2.md"
-type: "concept"
-community: "Agensh 1.5"
+source_file: "veilles/veille-ia-dev-2026-12-26-t1.md"
+type: "code"
+community: "Claude"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Agensh_15
+  - community/Claude
 ---
 
 # Agensh 1.5
 
 ## Connections
+- [[Claude]] - `references` [EXTRACTED]
 - [[ProgramBench]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agensh_15
+#graphify/code #graphify/EXTRACTED #community/Claude

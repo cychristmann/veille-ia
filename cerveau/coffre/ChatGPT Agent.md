@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-18"
+community: "ATEC2026 (AI and Robotics Real-World Extreme Challenge)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18
+  - community/ATEC2026_AI_and_Robotics_Real-World_Extreme_Challenge
 ---
 
 # ChatGPT Agent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-19  Agents IA et intégration]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/ATEC2026_AI_and_Robotics_Real-World_Extreme_Challenge

@@ -34,6 +34,7 @@ tags:
 - [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-26]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 - [[Zhang Xiwei]] - `references` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t2.md"
 type: "concept"
-community: "Harbor"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Harbor
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # UVB-76
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-14  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Harbor
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

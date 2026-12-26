@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t7.md"
 type: "document"
-community: "Anglo-Eastern"
+community: "E310 Starcore Pro AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Anglo-Eastern
+  - community/E310_Starcore_Pro_AI
 ---
 
 # Veille Outils & code 2026-12-05 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[GNAT Foundry AI Safety Code]] - `references` [EXTRACTED]
 - [[OpenAI dot]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Anglo-Eastern
+#graphify/document #graphify/EXTRACTED #community/E310_Starcore_Pro_AI

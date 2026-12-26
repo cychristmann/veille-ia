@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0065.md"
-type: "concept"
-community: "Reuters"
+source_file: "dossiers/2026-12-15-1.md"
+type: "document"
+community: "Veille France 2026-12-11"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Reuters
+  - community/Veille_France_2026-12-11
 ---
 
 # Reuters
@@ -19,4 +19,4 @@ tags:
 - [[Veille France 2026-12-22  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reuters
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

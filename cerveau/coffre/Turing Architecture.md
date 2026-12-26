@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Adobe MAX 2026"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Turing Architecture
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton 0049]] - `references` [EXTRACTED]
 - [[VLA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

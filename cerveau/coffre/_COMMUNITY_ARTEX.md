@@ -1,46 +1,36 @@
 ---
 type: community
-members: 33
+members: 23
 ---
 
 # ARTEX
 
-**Members:** 33 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[ARTEX]] - concept - veilles/veille-ia-sec-2026-12-14-t2.md
+- [[ARTEX]] - code - feuilletons/f-0076.md
 - [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
 - [[CrowdStrike]] - concept - veilles/veille-ia-sec-2026-12-21-t2.md
 - [[Crystal Typhoon]] - concept - dossiers/2026-12-21-2.md
 - [[Dossier Détournement de l’outil de cybersécurité IA ARTEX]] - document - dossiers/2026-12-21-2.md
 - [[European Commission]] - concept - dossiers/2026-11-21-1.md
 - [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
-- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
 - [[Microsoft Defender]] - concept - veilles/veille-ia-us-2026-12-22-t3.md
 - [[Microsoft Perception]] - concept - veilles/veille-ia-us-2026-12-22-t3.md
 - [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[NemesIIS]] - concept - veilles/veille-ia-sec-2026-12-14-t2.md
-- [[Nmap]] - concept - dossiers/2026-11-16-1.md
+- [[NemesIIS]] - concept - dossiers/2026-12-18-3.md
 - [[ODNI]] - concept - dossiers/2026-11-27-1.md
 - [[Onyx Sleet]] - concept - dossiers/2026-12-21-2.md
-- [[Orlando Health]] - concept - veilles/veille-ia-us-2026-12-25-t2.md
-- [[PaperCut NGMF]] - code - veilles/veille-ia-sec-2026-12-25-t2.md
 - [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
 - [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
-- [[Storm-0940]] - concept - dossiers/2026-11-21-1.md
-- [[Storm-3358]] - concept - dossiers/2026-11-16-1.md
 - [[Storm-3429]] - concept - veilles/veille-ia-sec-2026-12-22-t3.md
 - [[Sysper]] - concept - dossiers/2026-11-21-1.md
 - [[Teleport]] - concept - veilles/veille-ia-sec-2026-12-13-t2.md
-- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
 - [[Veille Sécurité IA 2026-12-13 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-13-t3.md
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - document - veilles/veille-ia-sec-2026-12-13-t2.md
 - [[Veille Sécurité IA 2026-12-14  Attaques AI‑driven sur infrastructures gouvernementales]] - document - veilles/veille-ia-sec-2026-12-14-t2.md
 - [[Veille Sécurité IA 2026-12-21  Usage malveillant d'outils IA]] - document - veilles/veille-ia-sec-2026-12-21-t2.md
 - [[Veille Sécurité IA 2026-12-22  Abus d’IA par des attaquants]] - document - veilles/veille-ia-sec-2026-12-22-t3.md
-- [[Veille Sécurité IA 2026-12-25 T2]] - document - veilles/veille-ia-sec-2026-12-25-t2.md
-- [[Veille États-Unis 2026-12-25  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-12-25-t2.md
-- [[curl]] - concept - dossiers/2026-11-16-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,30 +41,33 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_FBI]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 3 edges to [[_COMMUNITY_AI Regulation]]
+- 2 edges to [[_COMMUNITY_Storm-3358]]
+- 2 edges to [[_COMMUNITY_Agentic AI]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-24  Marchés financiers & Investissements]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
 - 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
 - 1 edge to [[_COMMUNITY_Zscaler]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Agentic AI]]
 - 1 edge to [[_COMMUNITY_ANSSI]]
-- 1 edge to [[_COMMUNITY_Harbor]]
-- 1 edge to [[_COMMUNITY_GPT-6.2 Cyber]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)_1]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]]
+- 1 edge to [[_COMMUNITY_Bristol Myers Squibb (BMS)_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15 (T5)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
+- 1 edge to [[_COMMUNITY_Dossier Escalade des cyberattaques assistées par IA]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
 
 ## Top bridge nodes
-- [[ARTEX]] - degree 42, connects to 15 communities
+- [[ARTEX]] - degree 43, connects to 20 communities
 - [[NemesIIS]] - degree 8, connects to 3 communities
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community
-- [[Veille Sécurité IA 2026-12-25 T2]] - degree 3, connects to 1 community
+- [[Microsoft Defender]] - degree 2, connects to 1 community
+- [[Microsoft Perception]] - degree 2, connects to 1 community

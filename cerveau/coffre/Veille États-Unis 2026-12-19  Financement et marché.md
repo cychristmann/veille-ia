@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t5.md"
 type: "document"
-community: "Allstate"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Allstate
+  - community/Veille_France_2026-12-15
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
@@ -17,4 +17,4 @@ tags:
 - [[Is VGT an AI Bubble Waiting to Pop]] - `references` [EXTRACTED]
 - [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Allstate
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15

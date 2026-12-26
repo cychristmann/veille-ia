@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # itsocial.fr
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Comité de Bâle]] - concept - dossiers/2026-12-21-3.md
+- [[AI-Driven Hiring Freeze]] - concept - veilles/veille-ia-us-2026-12-16-t5.md
+- [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 

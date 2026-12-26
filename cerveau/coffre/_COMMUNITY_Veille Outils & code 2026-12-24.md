@@ -1,23 +1,43 @@
 ---
 type: community
-members: 10
+members: 30
 ---
 
 # Veille Outils & code 2026-12-24
 
-**Members:** 10 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[AIHubMix]] - concept - veilles/veille-ia-dev-2026-12-22-t1.md
-- [[Boxbox]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Claude 3D Builds]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Claude Sonnet]] - concept - dossiers/2026-12-24-1.md
-- [[Falcon Guardian]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Gauge]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Nested-MoE]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[TestMu AI]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Veille Outils & code 2026-12-24]] - document - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[claude-config]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
+- [[AI Is Not Intelligent]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[AWS details how Zuora improved AI incident recall using another AI as its reference]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Agents take the wheel Robinhood’s AI trading leap]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Ari Emanuel says years of representing talent taught him something he still thinks AI lacks]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[Beyond the Superintelligence Race A Humanist AI Strategy for Europe]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[Bitcoin rallies after Anthropic research appears to temper quantum jitters]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Build an AI agent kill switch that stops a runaway run in seconds]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[Everyone is tiring of AI content, especially Gen Z]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Google lets schools turn off AI in search but leaves an oversight gap]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[How to Set an AI Agent Confidence Threshold Escalation Rule That Holds]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[Job Postings Show Early Signs of AI Automation Impact]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Kansas declares disaster as AI hack leaves thousands waiting for unemployment checks]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Kwik Trip, Speedway and Wawa Sued Over Alleged AI Gas Price Fixing]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[OpenAI makes safety cases mandatory for all frontier AI research projects]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[OpenAI’s ‘wedding’ report shows the risks of humanizing AI]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[OpenClaw lets users ask about files without interrupting ongoing work]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Researchers outline guardrails for responsible AI use in healthcare]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[SAP is buying French AI firm Pigment]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Samsung and Intel bring AI-powered vRAN to commercial networks]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Superhuman agrees to settlement of up to $3.5 million over Grammarly’s AI experts]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Texas bill would bar AI from marriage, property ownership and legal personhood]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[The AI Agent Is Becoming a Private Employee]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
+- [[The geography of risk How geospatial intelligence informs AI infrastructure investment]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Thousands of California Nurses on Strike Over AI Concerns]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Trump says, 'We'll see' when asked if he will sign AI chips export control bill]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Veille États-Unis 2026-12-22  Éthique, société et perception de l’IA]] - document - veilles/veille-ia-us-2026-12-22-t5.md
+- [[Veille États-Unis 2026-12-23]] - document - veilles/veille-ia-us-2026-12-23-t6.md
+- [[Who Decides What A.I. Music Is]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,21 +45,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-24
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_METR]]
-- 1 edge to [[_COMMUNITY_Google FTC Settlement]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-
-## Top bridge nodes
-- [[Claude Sonnet]] - degree 10, connects to 8 communities
-- [[Veille Outils & code 2026-12-24]] - degree 11, connects to 3 communities
-- [[Claude 3D Builds]] - degree 2, connects to 1 community
-- [[claude-config]] - degree 2, connects to 1 community

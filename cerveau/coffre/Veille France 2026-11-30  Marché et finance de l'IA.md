@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t1.md"
 type: "document"
-community: "Veille France 2026-11-26 : Impact sociétal et économique"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # Veille France 2026-11-30 : Marché et finance de l'IA
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[Financement et dette IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

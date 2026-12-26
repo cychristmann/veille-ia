@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "document"
-community: "Kevin Feige"
+community: "Corvic AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Kevin_Feige
+  - community/Corvic_AI
 ---
 
 # Feuilleton : L’IA agentique intensifie les cyber‑attaques massives
 
-#graphify/document #graphify/EXTRACTED #community/Kevin_Feige
+#graphify/document #graphify/EXTRACTED #community/Corvic_AI

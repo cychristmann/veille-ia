@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "AI Bill of Rights"
+community: "Edelbyte"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Bill_of_Rights
+  - community/Edelbyte
 ---
 
 # Inspect
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights
+#graphify/concept #graphify/EXTRACTED #community/Edelbyte

@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Veille France 2026-12-11
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AIR Security]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Amazon Mobile AI Devices]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Apple HomeView Software 27.3]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[ChatGPT Health]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[Hangzhou Pipiivo Technology]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[Nscale Anthropic Datacenter Project]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[PettiChat]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[SAS AI Predictions 2027]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Veille France 2026-12-11]] - document - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Australie]] - code - feuilletons/f-0030.md
+- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
+- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
+- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Reuters]] - document - dossiers/2026-12-15-1.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,17 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Agentic AI]]
-- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
-- 1 edge to [[_COMMUNITY_Gavin Newsom]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_ANSSI]]
+- 1 edge to [[_COMMUNITY_CASRAI_1]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-25 T1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-11]] - degree 17, connects to 10 communities
-- [[ChatGPT Health]] - degree 2, connects to 1 community
+- [[Reuters]] - degree 7, connects to 4 communities
+- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
+- [[The Korea Herald]] - degree 2, connects to 1 community

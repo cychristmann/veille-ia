@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t4.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Impact sociétal et économique"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # IA et Responsabilité Sociétale des Entreprises
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

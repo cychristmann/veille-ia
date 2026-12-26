@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0083.md"
 type: "concept"
-community: "Cognition"
+community: "Cisco"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cognition
+  - community/Cisco
 ---
 
 # Seneca AX-1
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - `references` [EXTRACTED]
 - [[Seneca]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cognition
+#graphify/concept #graphify/EXTRACTED #community/Cisco

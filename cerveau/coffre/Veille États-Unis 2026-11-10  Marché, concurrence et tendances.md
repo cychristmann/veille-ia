@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t6.md"
 type: "document"
-community: "Alibaba"
+community: "Veille Outils & code 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Veille_Outils__code_2026-11-29
 ---
 
 # Veille États-Unis 2026-11-10 : Marché, concurrence et tendances
@@ -14,4 +14,4 @@ tags:
 - [[Sanmina]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29

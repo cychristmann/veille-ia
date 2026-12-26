@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-30 : IA industrielle & infrastructure"
+community: "Brevis Arca AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
+  - community/Brevis_Arca_AI
 ---
 
 # Kalray
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__IA_industrielle__infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Brevis_Arca_AI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t1.md"
 type: "document"
-community: "Google FTC Settlement"
+community: "Veille Sécurité IA 2026-12-23 (T1)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google_FTC_Settlement
+  - community/Veille_Sécurité_IA_2026-12-23_T1
 ---
 
 # Veille Sécurité IA 2026-12-23 (T1)
@@ -17,4 +17,4 @@ tags:
 - [[Gemini Titanium]] - `references` [EXTRACTED]
 - [[PyMilvus]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google_FTC_Settlement
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-23_T1

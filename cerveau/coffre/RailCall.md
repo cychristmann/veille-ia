@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-17 : Sécurité et gouvernance"
+community: "Barracuda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
+  - community/Barracuda
 ---
 
 # RailCall
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Barracuda

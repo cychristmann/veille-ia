@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-29-1.md"
 type: "document"
-community: "Recursive Self-Improvement (RSI)"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Recursive_Self-Improvement_RSI
+  - community/DeepMind
 ---
 
 # Dossier: L'auto-amélioration chez DeepMind
@@ -14,4 +14,4 @@ tags:
 - [[DeepMind]] - `references` [EXTRACTED]
 - [[Recursive Self-Improvement (RSI)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Recursive_Self-Improvement_RSI
+#graphify/document #graphify/EXTRACTED #community/DeepMind

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t1.md"
 type: "code"
-community: "Veille Outils & code 2026-11-29"
+community: "Datasette"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29
+  - community/Datasette
 ---
 
 # Datasette Charts
@@ -16,4 +16,4 @@ tags:
 - [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - `references` [EXTRACTED]
 - [[datasette-charts-pie]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29
+#graphify/code #graphify/EXTRACTED #community/Datasette

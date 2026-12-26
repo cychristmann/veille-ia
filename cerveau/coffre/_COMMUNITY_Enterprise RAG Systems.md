@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Saft]] - concept - dossiers/2026-12-03-3.md
-- [[TotalEnergies]] - concept - dossiers/2026-12-03-3.md
+- [[CircleCI Smarter Testing]] - concept - veilles/veille-ia-dev-2026-12-06-t5.md
+- [[Veille Outils & code 2026-12-06  Autres articles]] - document - veilles/veille-ia-dev-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 

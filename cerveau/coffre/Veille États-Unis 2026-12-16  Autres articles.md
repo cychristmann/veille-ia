@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t6.md"
 type: "document"
-community: "Veille France 2026-11-10 : Financement, marchés et IPO"
+community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
 ---
 
 # Veille États-Unis 2026-12-16 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[OpenAI Federal Regulatory Agency Proposal]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10__Financement_marchés_et_IPO
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance

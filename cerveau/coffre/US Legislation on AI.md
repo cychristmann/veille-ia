@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-10-t2.md"
+source_file: "dossiers/2026-12-10-1.md"
 type: "concept"
-community: "Veille Chine 2026-12-01"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01
+  - community/Veille_France_2026-11-20
 ---
 
 # US Legislation on AI
@@ -15,7 +15,7 @@ tags:
 - [[Département du Commerce]] - `references` [EXTRACTED]
 - [[GitHub]] - `references` [EXTRACTED]
 - [[House Energy and Commerce Committee]] - `references` [EXTRACTED]
-- [[Hugging Face]] - `references` [EXTRACTED]
+- [[Hugging Face]] - `conceptually_related_to` [EXTRACTED]
 - [[John Moolenaar]] - `references` [EXTRACTED]
 - [[Josh Gottheimer]] - `references` [EXTRACTED]
 - [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - `cites` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Veille Chine 2026-12-10  Politique & Régulation]] - `references` [EXTRACTED]
 - [[雷峰网]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20

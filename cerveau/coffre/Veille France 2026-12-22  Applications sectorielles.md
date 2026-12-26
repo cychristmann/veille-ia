@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t2.md"
 type: "document"
-community: "Reuters"
+community: "ANSSI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Reuters
+  - community/ANSSI
 ---
 
 # Veille France 2026-12-22 : Applications sectorielles
@@ -18,4 +18,4 @@ tags:
 - [[Orsia]] - `references` [EXTRACTED]
 - [[Reuters]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Reuters
+#graphify/document #graphify/EXTRACTED #community/ANSSI

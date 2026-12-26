@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Tencent
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Kaszek]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[MetaReal]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[New Era Energy]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[Pampa Energía]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[Texas Critical Data Centers]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[Veille États-Unis 2026-12-24]] - document - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-24]] - degree 6, connects to 3 communities
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 2 communities

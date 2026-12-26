@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Atom Inc.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
-- [[Renesas Electronics Corp.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
+- [[Ce que l’IA change dans le métier d’expert en cybersécurité]] - concept - veilles/veille-ia-sec-2026-12-18-t4.md
+- [[Veille Sécurité IA 2026-12-18]] - document - veilles/veille-ia-sec-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

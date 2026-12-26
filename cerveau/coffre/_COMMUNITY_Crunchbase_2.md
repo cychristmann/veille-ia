@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AlphaProof Code]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
-- [[libsignal]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
+- [[Beijing AI Agent Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t6.md
+- [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - document - veilles/veille-ia-cn-2026-12-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

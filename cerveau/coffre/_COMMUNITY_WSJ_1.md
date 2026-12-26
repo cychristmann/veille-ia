@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Sécurité IA 2026-12-15  Autres articles]] - document - veilles/veille-ia-sec-2026-12-15-t5.md
+- [[NVIDIA NOCA]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

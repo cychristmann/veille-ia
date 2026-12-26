@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0040.md"
 type: "concept"
-community: "NSA"
+community: "Adobe MAX 2026"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Adobe_MAX_2026
 ---
 
 # Scandale de triche à l'IA en Corée du Sud
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton  Scandale de triche à l'IA en Corée du Sud]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-22  Applications grand public]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Adobe_MAX_2026

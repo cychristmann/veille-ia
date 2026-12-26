@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t4.md"
 type: "concept"
-community: "E310 Starcore Pro AI"
+community: "AWS AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/E310_Starcore_Pro_AI
+  - community/AWS_AgentCore
 ---
 
 # Sarvam
@@ -14,4 +14,4 @@ tags:
 - [[Entire]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/E310_Starcore_Pro_AI
+#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore

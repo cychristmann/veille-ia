@@ -1,27 +1,17 @@
 ---
 type: community
-members: 14
+members: 4
 ---
 
 # Wikimedia Foundation
 
-**Members:** 14 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI algorithm for lung nodule surgery]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
-- [[AutoKernel DeepSeek-V4.1-Flash Inference Solution]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
-- [[Baidu World 2026]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[GAIR 2026 Conference]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
-- [[Huawei Ascend 950DT]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
-- [[Intelligent Organization (智能组织)]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Robin Li]] - concept - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Su Hao]] - concept - veilles/veille-ia-cn-2026-12-24-t5.md
-- [[Veille Chine 2026-11-12  Matériel, calcul et infrastructure]] - document - veilles/veille-ia-cn-2026-11-12-t6.md
-- [[Veille Chine 2026-11-12  Organisations intelligentes]] - document - veilles/veille-ia-cn-2026-11-12-t1.md
-- [[Veille Chine 2026-12-24  Innovations technologiques]] - document - veilles/veille-ia-cn-2026-12-24-t5.md
-- [[刘缘 (Liu Yuan)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
-- [[香港科技大学智能图形实验室 (HKUST Intelligent Graphics Lab)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
+- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 2 edges to [[_COMMUNITY_Google_1]]
 
 ## Top bridge nodes
-- [[Robin Li]] - degree 6, connects to 1 community
-- [[GAIR 2026 Conference]] - degree 3, connects to 1 community
+- [[Gemini Decision 2]] - degree 3, connects to 1 community

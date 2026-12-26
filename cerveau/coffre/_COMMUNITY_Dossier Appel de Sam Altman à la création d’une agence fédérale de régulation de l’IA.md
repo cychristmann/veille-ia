@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
-- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
+- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
+- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
+- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
+- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/Dossier_Appel_de_Sam_Altman_à_la_création_dune_agence_fédérale_de_régulation_de_lIA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20_1]]
+
+## Top bridge nodes
+- [[John Moolenaar]] - degree 2, connects to 1 community

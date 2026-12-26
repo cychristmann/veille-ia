@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Bulle spéculative de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Dollar IA (ROI)]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Déploiement de l'IA à l'échelle]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Gains de productivité de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Recrutement en IA]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Startups IA azuréennes]] - concept - veilles/veille-ia-fr-2026-11-19-t5.md
-- [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - document - veilles/veille-ia-fr-2026-11-19-t5.md
+- [[Datasette Lite]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[InfoHawk]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Martin Casado]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Satya Nadella]] - concept - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille Outils & code 2026-12-21 (T8)]] - document - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - document - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Yubikey-Agent]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +22,15 @@ members: 7
 TABLE source_file, type FROM #community/Agents_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
+
+## Top bridge nodes
+- [[Satya Nadella]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-12-21 (T8)]] - degree 4, connects to 1 community

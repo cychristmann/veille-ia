@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t3.md"
 type: "concept"
-community: "无界进化 (INFevo)"
+community: "Veille Outils & code 2026-12-19 T4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/无界进化_INFevo
+  - community/Veille_Outils__code_2026-12-19_T4
 ---
 
 # Mitchell Hashimoto
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ghostty]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/无界进化_INFevo
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19_T4

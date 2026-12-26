@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Dossier: Escalade des cyberattaques assistées par IA
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AI-Assisted Cyberattacks]] - concept - dossiers/2026-12-12-1.md
-- [[Cyberattaque  les sites de l'Assurance chômage piratés dans 17 États américains]] - document - dossiers/2026-12-12-1.md
-- [[Dossier Escalade des cyberattaques assistées par IA]] - document - dossiers/2026-12-12-1.md
-- [[Face aux pirates dopés à l'IA, les Etats cherchent la parade et misent sur une riposte technologique]] - document - dossiers/2026-12-12-1.md
-- [[L'armée américaine affirme que ses systèmes informatiques sont sécurisés, après une possible cyberattaque]] - document - dossiers/2026-12-12-1.md
-- [[Pentagon]] - concept - dossiers/2026-12-12-1.md
-- [[Trump Federal Cybersecurity Memorandum]] - concept - dossiers/2026-12-12-1.md
-- [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - document - dossiers/2026-12-12-1.md
+- [[Blacklight Science]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Generali]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Général Philippe Suhr]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
+- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
+- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
+- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Projet HypAIRion]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
+- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Toobit]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-17  Industrie et financement]] - document - veilles/veille-ia-fr-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +29,20 @@ members: 8
 TABLE source_file, type FROM #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-17  Industrie et financement]] - degree 10, connects to 6 communities
+- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community

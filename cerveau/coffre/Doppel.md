@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t3.md"
 type: "concept"
-community: "Affaire de triche IA au baccalauréat sud‑coréen : le ministre de l’Éducation démissionne"
+community: "Veille Chine 2026-11-25 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Affaire_de_triche_IA_au_baccalauréat_sudcoréen__le_ministre_de_lÉducation_démissionne
+  - community/Veille_Chine_2026-11-25__Autres_articles
 ---
 
 # Doppel
 
-#graphify/concept #graphify/EXTRACTED #community/Affaire_de_triche_IA_au_baccalauréat_sudcoréen__le_ministre_de_lÉducation_démissionne
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles

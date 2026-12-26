@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Intel
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - concept - dossiers/2026-12-19-2.md
-- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - document - veilles/veille-ia-us-2026-12-23-t3.md
-- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
-- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
-- [[川崎重工 (Kawasaki Heavy Industries)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
-- [[鸿海-川崎合资AI机器人企业]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[ALC01]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[启元 (Qiyuan)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[西湖大学 (Westlake University)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[阿里巴巴达摩院 (Alibaba DAMO Academy)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +19,3 @@ members: 10
 TABLE source_file, type FROM #community/Intel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Dossier  Désactivation à distance des puces IA]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Intel]] - degree 10, connects to 4 communities
-- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - degree 3, connects to 1 community

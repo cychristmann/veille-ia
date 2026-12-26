@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Veille Outils & code 2026-12-13
@@ -24,4 +24,4 @@ tags:
 - [[PostHog]] - `references` [EXTRACTED]
 - [[ZAYA1.5 Diffusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

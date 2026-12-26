@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-17 : Marché, financement et régulation"
+community: "Feuilleton: Amazon lève 13 milliards de dollars"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
 ---
 
 # Jean-Gabriel Ganascia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Débats à Saint-Tropez]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-17__Marché_financement_et_régulation
+#graphify/concept #graphify/INFERRED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars

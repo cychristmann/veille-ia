@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Amazon SageMaker HyperPod
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Claude Meetings]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,8 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Copilot Fusion]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Copilot_2]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes
-- [[Amazon SageMaker HyperPod]] - degree 4, connects to 2 communities
+- [[Claude Meetings]] - degree 4, connects to 3 communities
+- [[Veille Outils & code 2026-11-13 (T6)]] - degree 4, connects to 1 community
+- [[Amplitude Wave]] - degree 2, connects to 1 community

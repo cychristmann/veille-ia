@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t1.md"
 type: "concept"
-community: "Veille France 2026-11-26"
+community: "Greenlight"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Greenlight
 ---
 
 # Greenlight
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Greenlight

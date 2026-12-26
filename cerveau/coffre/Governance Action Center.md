@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t2.md"
 type: "concept"
-community: "Airia"
+community: "Consommation d'eau de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Airia
+  - community/Consommation_deau_de_lIA
 ---
 
 # Governance Action Center
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Airia]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Airia
+#graphify/concept #graphify/EXTRACTED #community/Consommation_deau_de_lIA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t3.md"
 type: "concept"
-community: "AWS Budgets"
+community: "OpenFrogNano-4B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_Budgets
+  - community/OpenFrogNano-4B
 ---
 
 # Zhai Jingyong
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Rongshu Investment]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_Budgets
+#graphify/concept #graphify/EXTRACTED #community/OpenFrogNano-4B

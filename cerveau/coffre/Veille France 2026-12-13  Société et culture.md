@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-13-t2.md"
 type: "document"
-community: "豆包工作 (Doubao Work)"
+community: "Tetris"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/豆包工作_Doubao_Work
+  - community/Tetris
 ---
 
 # Veille France 2026-12-13 : Société et culture
@@ -14,4 +14,4 @@ tags:
 - [[Cyberattaques menées par l'IA]] - `references` [EXTRACTED]
 - [[Tetris]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/豆包工作_Doubao_Work
+#graphify/document #graphify/EXTRACTED #community/Tetris

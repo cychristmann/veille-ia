@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille France 2026-12-20 : Adoption industrielle & économique
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
-- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
-- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[Artificial]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
+- [[Mira Murati]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
+- [[Murati]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Thinking Machines]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +19,9 @@ members: 3
 TABLE source_file, type FROM #community/Veille_France_2026-12-20__Adoption_industrielle__économique
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Mira Murati]] - degree 3, connects to 1 community

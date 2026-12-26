@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "DeepMind"
+community: "Copilot"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Copilot
 ---
 
 # Antigravity
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DeepMind
+#graphify/code #graphify/EXTRACTED #community/Copilot

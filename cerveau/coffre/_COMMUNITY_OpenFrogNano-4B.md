@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[OpenFrogNano-4B]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
-- [[Qwen3.5-4]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
+- [[OpenFrogNano-4B]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
+- [[Qwen3.5-4]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

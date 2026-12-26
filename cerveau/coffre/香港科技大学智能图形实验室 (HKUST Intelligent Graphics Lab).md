@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t5.md"
 type: "concept"
-community: "Wikimedia Foundation"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wikimedia_Foundation
+  - community/Amazon
 ---
 
 # 香港科技大学智能图形实验室 (HKUST Intelligent Graphics Lab)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[刘缘 (Liu Yuan)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Wikimedia_Foundation
+#graphify/concept #graphify/EXTRACTED #community/Amazon

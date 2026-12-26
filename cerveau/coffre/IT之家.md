@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
+source_file: "veilles/veille-ia-cn-2026-11-28-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-14 : Grands modèles et multimodalité"
+community: "IT之家"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-14__Grands_modèles_et_multimodalité
+  - community/IT之家
 ---
 
 # IT之家
@@ -17,4 +17,4 @@ tags:
 - [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - `cites` [EXTRACTED]
 - [[闲鱼]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-14__Grands_modèles_et_multimodalité
+#graphify/concept #graphify/EXTRACTED #community/IT之家

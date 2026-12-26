@@ -36,12 +36,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_NSA]]
 - 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
 - 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-21]]
+- 1 edge to [[_COMMUNITY_SAP]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-10]] - degree 9, connects to 4 communities

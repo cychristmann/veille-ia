@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "document"
-community: "Codex"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Codex
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # Veille France 2026-11-12
@@ -26,4 +26,4 @@ tags:
 - [[Omnii Defense]] - `references` [EXTRACTED]
 - [[United Airlines]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Codex
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

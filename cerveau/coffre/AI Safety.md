@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027"
+community: "Feuilleton: Snowflake lance Cortex IA générative"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
 ---
 
 # AI Safety
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Guides_listes_et_compétences_IA_2027
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t5.md"
 type: "concept"
-community: "Citizen Lab"
+community: "Veille France 2026-11-26 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Citizen_Lab
+  - community/Veille_France_2026-11-26__Autres_articles
 ---
 
 # Overland AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Citizen_Lab
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles

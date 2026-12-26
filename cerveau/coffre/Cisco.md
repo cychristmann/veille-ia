@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t1.md"
 type: "code"
-community: "Cisco"
+community: "Shirudo"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Shirudo
 ---
 
 # Cisco
@@ -21,4 +21,4 @@ tags:
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Cisco
+#graphify/code #graphify/EXTRACTED #community/Shirudo

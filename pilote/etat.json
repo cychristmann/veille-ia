@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-25 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-26 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -24,14 +24,14 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-25 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-26 : répond, mais rien publié depuis le 2018-09-23"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-25 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-26 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -55,7 +55,7 @@
    "Embrace The Red": {
     "depuis": "2026-12-15",
     "motif": "abandonné : aucun article publié depuis le 2026-10-13",
-    "dernier_essai": "2026-12-25 : répond, mais rien publié depuis le 2026-10-13"
+    "dernier_essai": "2026-12-26 : répond, mais rien publié depuis le 2026-10-13"
    }
   }
  },
@@ -932,9 +932,42 @@
    "motif": "liens directs sous 30 % depuis 3 nuits (24 %, 24 %, 22 %) : recherche ciblée",
    "raison": "Les liens directs en Chine sont sous 30 % depuis trois nuits, il faut donc découvrir de nouveaux médias chinois pour améliorer ce taux.",
    "resultat": "aucun nouveau média intéressant trouvé"
+  },
+  {
+   "date": "2026-12-26",
+   "action": "annuler_reglage",
+   "section": "cn",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score 72.2/100 sur 5 nuits, contre 71.6 avant (+0.6 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-26",
+   "action": "decouvrir",
+   "section": "toutes",
+   "source": "nouveaux médias",
+   "motif": "dernière recherche il y a 8 jours",
+   "raison": "Découvrir de nouveaux médias pour la Chine afin d’augmenter les liens directs et remplacer la source en panne.",
+   "resultat": "mis à l'essai : Windows Forum (Outils & code), Futurism (États-Unis)"
   }
  ],
- "essais": {},
+ "essais": {
+  "dev": {
+   "Windows Forum": {
+    "depuis": "2026-12-26",
+    "domaine": "windowsforum.com",
+    "raison": "Windows Forum fournit de nombreux articles IA (30 sur 100) et est une communauté technique sérieuse."
+   }
+  },
+  "us": {
+   "Futurism": {
+    "depuis": "2026-12-26",
+    "domaine": "futurism.com",
+    "raison": "Plus de la moitié des articles (58%) portent sur l'IA, source américaine reconnue."
+   }
+  }
+ },
  "lecons": [
   {
    "date": "2026-12-08",
@@ -977,12 +1010,12 @@
    "texte": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes."
   }
  ],
- "derniere_decouverte": "2026-12-18",
+ "derniere_decouverte": "2026-12-26",
  "reglages": {
   "cn": {
    "part_google": 1.0,
    "marge": 1.5,
-   "garantie": 0.2
+   "garantie": 0.4
   },
   "dev": {
    "part_google": 0.35,
@@ -1006,15 +1039,6 @@
   }
  },
  "experiences": {
-  "cn": {
-   "param": "garantie",
-   "avant": 0.4,
-   "apres": 0.2,
-   "base": 71.6,
-   "seuil": 2.0,
-   "depuis": "2026-12-21",
-   "hypothese": "Réduire les places réservées aux médias déjà suivis (0.4→0.2) devrait augmenter la diversité et le taux de liens directs, ce qui est crucial pour la Chine."
-  },
   "sec": {
    "param": "heures_min",
    "avant": 48,
@@ -1288,6 +1312,19 @@
    "section": "dev",
    "fin": "2026-12-25",
    "score_apres": 79.4,
+   "verdict": "annule"
+  },
+  {
+   "param": "garantie",
+   "avant": 0.4,
+   "apres": 0.2,
+   "base": 71.6,
+   "seuil": 2.0,
+   "depuis": "2026-12-21",
+   "hypothese": "Réduire les places réservées aux médias déjà suivis (0.4→0.2) devrait augmenter la diversité et le taux de liens directs, ce qui est crucial pour la Chine.",
+   "section": "cn",
+   "fin": "2026-12-26",
+   "score_apres": 72.2,
    "verdict": "annule"
   }
  ],

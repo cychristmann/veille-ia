@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Adobe MAX 2026"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Adobe_MAX_2026
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # Apple at Work Event
@@ -17,4 +17,4 @@ tags:
 - [[哈啰 (Hello Bike)]] - `references` [EXTRACTED]
 - [[汪氏皮影 (Wang's Shadow Puppetry)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Adobe_MAX_2026
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

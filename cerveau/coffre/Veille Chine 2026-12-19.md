@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-19-t1.md"
 type: "document"
-community: "Meta"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/DeepSeek
 ---
 
 # Veille Chine 2026-12-19
@@ -17,4 +17,4 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[Tencent WorkBuddy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

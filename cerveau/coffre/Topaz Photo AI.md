@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t6.md"
 type: "code"
-community: "Lightroom Classic"
+community: "Bristol Myers Squibb (BMS)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Lightroom_Classic
+  - community/Bristol_Myers_Squibb_BMS
 ---
 
 # Topaz Photo AI
@@ -14,4 +14,4 @@ tags:
 - [[Lightroom Classic]] - `references` [EXTRACTED]
 - [[Photoshop]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Lightroom_Classic
+#graphify/code #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS

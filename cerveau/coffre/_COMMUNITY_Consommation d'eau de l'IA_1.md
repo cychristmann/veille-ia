@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Airia]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Governance Action Center]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

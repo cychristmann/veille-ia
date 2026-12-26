@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-25 T1"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-25_T1
+  - community/Claude_Code
 ---
 
 # Veille États-Unis 2026-12-25 T1
@@ -16,4 +16,4 @@ tags:
 - [[National Policing Institute]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25_T1
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "document"
-community: "Feuilleton: OpenAI poursuit Apple"
+community: "Verda"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_OpenAI_poursuit_Apple
+  - community/Verda
 ---
 
 # Feuilleton: OpenAI poursuit Apple
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_OpenAI_poursuit_Apple
+#graphify/document #graphify/EXTRACTED #community/Verda

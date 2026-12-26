@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-16 : Infrastructure et puissance de calcul"
+community: "Huawei Mate 90"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
+  - community/Huawei_Mate_90
 ---
 
 # Robert Kiyosaki
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
+#graphify/concept #graphify/EXTRACTED #community/Huawei_Mate_90

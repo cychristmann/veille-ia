@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t4.md"
 type: "document"
-community: "Epic Games"
+community: "Veille Outils & code 2026-12-22 (T4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Veille_Outils__code_2026-12-22_T4
 ---
 
 # Veille Outils & code 2026-12-22 (T4)
@@ -15,4 +15,4 @@ tags:
 - [[Recursive Self-Improvement]] - `references` [EXTRACTED]
 - [[micro1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Epic_Games
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-22_T4

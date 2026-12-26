@@ -1,30 +1,36 @@
 ---
 type: community
-members: 17
+members: 23
 ---
 
 # NSA
 
-**Members:** 17 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Feuilleton  Scandale de triche à l'IA en Corée du Sud]] - document - feuilletons/f-0040.md
-- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Scandale de triche à l'IA en Corée du Sud]] - concept - feuilletons/f-0040.md
-- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[AI Agents]] - code - feuilletons/f-0009.md
+- [[AI Market and Valuation]] - concept - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Breakout]] - concept - feuilletons/f-0086.md
+- [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
+- [[Cyber-attacks]] - concept - feuilletons/f-0086.md
+- [[Formal Verification]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Frogger]] - concept - feuilletons/f-0086.md
+- [[Hailiang Kefu]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Kia]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
+- [[Lovesac]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
+- [[Milliman]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
+- [[Pong]] - concept - feuilletons/f-0086.md
+- [[Public]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
+- [[Sanqi Huyu (002555.SZ)]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[TensorLean]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille Chine 2026-12-21  Économie et marché]] - document - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Veille Outils & code 2026-11-22 (t5)]] - document - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Veille Outils & code 2026-12-18  Sécurité et menaces de l'IA]] - document - veilles/veille-ia-dev-2026-12-18-t3.md
+- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - document - veilles/veille-ia-dev-2026-12-18-t4.md
+- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
+- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
+- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - document - veilles/veille-ia-us-2026-11-14-t5.md
+- [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - document - veilles/veille-ia-us-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +40,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Orange]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Ascend]]
+- 2 edges to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
+- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 1 edge to [[_COMMUNITY_Tetris]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_China]]
 
 ## Top bridge nodes
-- [[Google Pixel 11]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
-- [[Anthropic millionnaires]] - degree 2, connects to 1 community
+- [[AI Agents]] - degree 29, connects to 13 communities
+- [[Coinbase]] - degree 6, connects to 3 communities
+- [[Veille Chine 2026-12-21  Économie et marché]] - degree 5, connects to 1 community
+- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - degree 3, connects to 1 community
+- [[TensorLean]] - degree 2, connects to 1 community

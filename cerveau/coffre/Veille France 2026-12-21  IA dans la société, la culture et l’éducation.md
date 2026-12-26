@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Applications sectorielles"
+community: "Allspring Global Investments"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+  - community/Allspring_Global_Investments
 ---
 
 # Veille France 2026-12-21 : IA dans la société, la culture et l’éducation
@@ -14,4 +14,4 @@ tags:
 - [[Brezhoweb]] - `references` [EXTRACTED]
 - [[Marie Demers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Applications_sectorielles
+#graphify/document #graphify/EXTRACTED #community/Allspring_Global_Investments

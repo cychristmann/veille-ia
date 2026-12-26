@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Investing.com]] - concept - feuilletons/f-0025.md
+- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 

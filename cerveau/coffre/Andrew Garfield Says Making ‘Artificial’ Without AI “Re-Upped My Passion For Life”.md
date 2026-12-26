@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t5.md"
 type: "concept"
-community: "Allstate"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Allstate
+  - community/Veille_France_2026-12-15
 ---
 
 # Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-19  Financement et marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Allstate
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-15

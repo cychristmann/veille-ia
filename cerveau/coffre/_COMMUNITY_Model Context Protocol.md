@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Model Context Protocol
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[A2a-gateway]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
@@ -21,6 +21,7 @@ members: 18
 - [[Model Context Protocol]] - code - veilles/veille-ia-dev-2026-12-17-t3.md
 - [[Shoply AI]] - concept - veilles/veille-ia-dev-2026-11-20-t5.md
 - [[Speculative Decoding]] - concept - veilles/veille-ia-dev-2026-11-28-t4.md
+- [[Things 3.26]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
 - [[Veille IA Dev 2026-11-20 T5]] - document - veilles/veille-ia-dev-2026-11-20-t5.md
 - [[Veille Outils & code 2026-11-27 (T5)]] - document - veilles/veille-ia-dev-2026-11-27-t5.md
 - [[Veille Outils & code 2026-11-28]] - document - veilles/veille-ia-dev-2026-11-28-t2.md
@@ -36,25 +37,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Claude Code]]
-- 3 edges to [[_COMMUNITY_GPT-6.3 Astra]]
 - 2 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Datasette]]
 - 2 edges to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_AI Gateway]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
-- 1 edge to [[_COMMUNITY_Vercel]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T6]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
 - 1 edge to [[_COMMUNITY_Qwen]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
+- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15]]
 
 ## Top bridge nodes
-- [[Model Context Protocol]] - degree 32, connects to 17 communities
+- [[Model Context Protocol]] - degree 33, connects to 18 communities
 - [[Veille Outils & code 2026-11-28]] - degree 3, connects to 1 community
 - [[Veille IA Dev 2026-11-20 T5]] - degree 3, connects to 1 community
 - [[HProxy]] - degree 2, connects to 1 community

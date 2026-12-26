@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "Delaware Proposal"
+community: "Trust3 AI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Delaware_Proposal
+  - community/Trust3_AI
 ---
 
 # Trust3 AI
 
-#graphify/code #graphify/EXTRACTED #community/Delaware_Proposal
+#graphify/code #graphify/EXTRACTED #community/Trust3_AI
