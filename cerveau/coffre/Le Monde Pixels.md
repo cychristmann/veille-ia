@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-08-t4.md"
-type: "concept"
-community: "SAP"
+source_file: "veilles/veille-ia-fr-2026-12-27-t3.md"
+type: "document"
+community: "Veille États-Unis 2026-12-11 T5"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_États-Unis_2026-12-11_T5
 ---
 
 # Le Monde Pixels
 
 ## Connections
 - [[Fondation pour l'enfance Report]] - `cites` [EXTRACTED]
+- [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T5

@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
 - [[Tetris]] - degree 4, connects to 1 community

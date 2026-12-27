@@ -1,17 +1,19 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-25-t2.md"
-type: "concept"
-community: "Bristol Myers Squibb (BMS)"
+source_file: "veilles/veille-ia-us-2026-12-27-t3.md"
+type: "code"
+community: "Veille États-Unis 2026-12-05"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Bristol_Myers_Squibb_BMS
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Orlando Health
 
 ## Connections
 - [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
+- [[ARTEX AI framework]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-25  Sécurité et cybermenaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

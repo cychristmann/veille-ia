@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-11"
+community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11
+  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
 ---
 
 # Policy Compass
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA

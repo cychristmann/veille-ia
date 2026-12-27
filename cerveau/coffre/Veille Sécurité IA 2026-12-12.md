@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[AI Agents]] - `references` [EXTRACTED]
-- [[Artex AI Framework]] - `references` [EXTRACTED]
+- [[ARTEX AI framework]] - `references` [EXTRACTED]
 - [[F5 BIG-IP]] - `references` [EXTRACTED]
 - [[GitHub Bug Bounty Program]] - `references` [EXTRACTED]
 - [[Tracebit AI Defense Research]] - `references` [EXTRACTED]

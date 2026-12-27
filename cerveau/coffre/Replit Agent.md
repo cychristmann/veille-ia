@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t1.md"
 type: "code"
-community: "DERM"
+community: "HPE"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DERM
+  - community/HPE
 ---
 
 # Replit Agent
 
-#graphify/code #graphify/EXTRACTED #community/DERM
+#graphify/code #graphify/EXTRACTED #community/HPE

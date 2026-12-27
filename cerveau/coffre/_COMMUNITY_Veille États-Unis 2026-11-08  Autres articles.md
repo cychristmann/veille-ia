@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Veille Chine 2026-12-27  Éthique, régulation et société IA]] - document - veilles/veille-ia-cn-2026-12-27-t4.md
+- [[兰德报告：人工智能分布式生态的治理挑战]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
+- [[多家期刊声明AI使用规范]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

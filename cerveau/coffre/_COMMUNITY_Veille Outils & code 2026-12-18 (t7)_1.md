@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille Outils & code 2026-12-18 (t7)
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Bay (start-up)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[Feuilleton Infineon mise sur la croissance des data‑centres IA malgré la contestation]] - document - feuilletons/f-0007.md
-- [[Feuilleton Levée de fonds de 50 M$ pour la start‑up israélienne de cybersécurité IA Bay]] - document - feuilletons/f-0004.md
-- [[Infineon]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[T-Head (Alibaba)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[Veille France 2026-11-10  Financement, marchés et IPO]] - document - veilles/veille-ia-fr-2026-11-10-t2.md
-- [[Veille États-Unis 2026-11-10  Infrastructure et data‑centers]] - document - veilles/veille-ia-us-2026-11-10-t4.md
+- [[Agnes AI]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[Douyin Group]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[Veille Chine 2026-12-26  Économie et Médias]] - document - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[Y Combinator (YC)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[南京鼓楼“灯塔计划” (Nanjing Gulou Lighthouse Project)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[珠海·模数空间 (Zhuhai Modu Space)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-10  Financement, marchés et IPO]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-12-26  Économie et Médias]] - degree 6, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "AWS Budgets"
+community: "Cohere"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_Budgets
+  - community/Cohere
 ---
 
 # DATAW.AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[RWIP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_Budgets
+#graphify/concept #graphify/EXTRACTED #community/Cohere

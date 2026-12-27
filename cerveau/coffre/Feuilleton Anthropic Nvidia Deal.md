@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0100.md"
 type: "document"
-community: "NVIDIA"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Feuilleton: Anthropic Nvidia Deal
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NeoTeo]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NVIDIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

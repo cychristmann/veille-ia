@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t6.md"
 type: "concept"
-community: "Dossier : IA et découvertes scientifiques"
+community: "Comité de Bâle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__IA_et_découvertes_scientifiques
+  - community/Comité_de_Bâle
 ---
 
 # AI agent loop detection threshold
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques
+#graphify/concept #graphify/EXTRACTED #community/Comité_de_Bâle

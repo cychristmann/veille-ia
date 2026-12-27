@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[MarkTechPost]] - concept - feuilletons/f-0031.md
+- [[Naura Technology Group]] - concept - dossiers/2026-12-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

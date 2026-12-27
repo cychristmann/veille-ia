@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Veille Chine 2026-11-19 : Régulation & Gouvernance IA
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Fitch Ratings]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[TCL]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
-- [[University of British Columbia]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-19-t2.md
+- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
+- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Dossier  Prolifération des agents IA en entreprise]] - document - dossiers/2026-12-08-1.md
+- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
+- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
+- [[Okta]] - code - feuilletons/f-0076.md
+- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
+- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
+- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 2 communities
-- [[Fitch Ratings]] - degree 2, connects to 1 community
+- [[Commission européenne]] - degree 8, connects to 5 communities
+- [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 4 communities
+- [[Okta]] - degree 3, connects to 1 community

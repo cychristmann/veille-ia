@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t1.md"
 type: "concept"
-community: "DeepSeek"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/YouTube
 ---
 
 # Affaire Thélyson Orélien
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-14  Société, éducation et culture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/YouTube

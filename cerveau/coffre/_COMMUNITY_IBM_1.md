@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # IBM
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
+- [[Bedrock]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Foundry]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Haiku 5.5]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Torus]] - code - feuilletons/f-0012.md
+- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Vertex AI]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +24,21 @@ members: 5
 TABLE source_file, type FROM #community/IBM
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15]]
+
+## Top bridge nodes
+- [[IBM]] - degree 9, connects to 6 communities
+- [[Haiku 5.5]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 1 community
+- [[Foundry]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - degree 2, connects to 1 community

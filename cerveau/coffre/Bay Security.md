@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Bay Security"
+community: "Workiva"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/Workiva
 ---
 
 # Bay Security
 
-#graphify/concept #graphify/EXTRACTED #community/Bay_Security
+#graphify/concept #graphify/EXTRACTED #community/Workiva

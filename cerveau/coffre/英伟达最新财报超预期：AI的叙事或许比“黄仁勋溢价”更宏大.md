@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t7.md"
 type: "document"
-community: "Formal Verification"
+community: "Opus 5.5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Formal_Verification
+  - community/Opus_55
 ---
 
 # 英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-18  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Formal_Verification
+#graphify/document #graphify/EXTRACTED #community/Opus_55

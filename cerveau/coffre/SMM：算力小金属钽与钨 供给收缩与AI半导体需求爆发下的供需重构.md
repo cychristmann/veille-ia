@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t7.md"
 type: "document"
-community: "Formal Verification"
+community: "Opus 5.5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Formal_Verification
+  - community/Opus_55
 ---
 
 # SMM：算力小金属钽与钨 供给收缩与AI/半导体需求爆发下的供需重构
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-18  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Formal_Verification
+#graphify/document #graphify/EXTRACTED #community/Opus_55

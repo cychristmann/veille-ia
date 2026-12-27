@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0099.md"
 type: "document"
-community: "ICAID"
+community: "Apple Watch"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Apple_Watch
 ---
 
 # Feuilleton 0099: OpenAI Dots Launch
@@ -15,4 +15,4 @@ tags:
 - [[Dots]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/Apple_Watch

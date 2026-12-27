@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t1.md"
 type: "concept"
-community: "AI Regulation"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Regulation
+  - community/Veille_France_2026-12-05
 ---
 
 # RDMA over USB4
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Windows 11]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Regulation
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

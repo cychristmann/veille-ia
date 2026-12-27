@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t1.md"
 type: "concept"
-community: "Feuilleton f-0086"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_f-0086
+  - community/Ascend
 ---
 
 # Bolt
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_f-0086
+#graphify/concept #graphify/EXTRACTED #community/Ascend

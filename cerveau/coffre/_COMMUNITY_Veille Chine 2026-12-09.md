@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-12-09]] - document - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[北京市促进人工智能+视听”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[新老侨商广西南宁共话AI时代跨境合作]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[第三届“京沪论坛”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
-- [[较真局 AI学习机批改出错算不算产品缺陷？]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
+- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,19 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-25-t1.md"
-type: "concept"
-community: "Shirudo"
+source_file: "feuilletons/f-0107.md"
+type: "code"
+community: "Veille France 2026-11-12"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/Veille_France_2026-11-12
 ---
 
 # Terra Security
 
 ## Connections
 - [[Cortex]] - `conceptually_related_to` [EXTRACTED]
+- [[Cortex]] - `references` [EXTRACTED]
 - [[Palo Alto Networks]] - `conceptually_related_to` [EXTRACTED]
+- [[Palo Alto Networks]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shirudo
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-12

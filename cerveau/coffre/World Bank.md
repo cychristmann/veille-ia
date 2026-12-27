@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "concept"
-community: "Sciences et Avenir"
+community: "World Bank"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sciences_et_Avenir
+  - community/World_Bank
 ---
 
 # World Bank
 
-#graphify/concept #graphify/EXTRACTED #community/Sciences_et_Avenir
+#graphify/concept #graphify/EXTRACTED #community/World_Bank

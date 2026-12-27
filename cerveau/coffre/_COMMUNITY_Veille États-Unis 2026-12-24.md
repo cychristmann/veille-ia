@@ -24,8 +24,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-24]] - degree 6, connects to 3 communities

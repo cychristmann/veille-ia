@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "CASRAI"
+community: "Veille France 2026-12-03"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Veille_France_2026-12-03
 ---
 
 # AP News
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Département du travail américain]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CASRAI
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-03

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Keeper Developer Centre]] - concept - veilles/veille-ia-dev-2026-12-22-t6.md
+- [[Xavier Schällebaum]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

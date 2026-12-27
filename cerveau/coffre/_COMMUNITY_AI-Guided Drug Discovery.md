@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI-Guided Drug Discovery]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Enamine]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[NamuICT]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Culture Numérique]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
+- [[Tongji University (同济大学)]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
+- [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - document - veilles/veille-ia-cn-2026-11-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

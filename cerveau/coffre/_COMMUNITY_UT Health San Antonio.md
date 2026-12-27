@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-11-15  Éducation, formation et talents IA]] - document - veilles/veille-ia-cn-2026-11-15-t4.md
-- [[山东商务职业学院]] - concept - veilles/veille-ia-cn-2026-11-15-t4.md
-- [[广东“AI智能体”数字人才培训计划]] - concept - veilles/veille-ia-cn-2026-11-15-t4.md
+- [[CPRIT]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Dr. K. Ian White]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[UT Health San Antonio]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

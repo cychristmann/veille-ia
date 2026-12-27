@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille France 2026-12-15
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Indian AI Funding $399M in 9 Rounds, 87% to Sarvam]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Is VGT an AI Bubble Waiting to Pop]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Veille États-Unis 2026-12-19  Financement et marché]] - document - veilles/veille-ia-us-2026-12-19-t5.md
+- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 

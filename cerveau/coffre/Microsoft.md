@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "AI Regulation"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Regulation
+  - community/Veille_France_2026-12-05
 ---
 
 # Microsoft
 
 ## Connections
+- [[10 Microsoft Copilot Workflows]] - `references` [INFERRED]
 - [[AI Governance]] - `references` [EXTRACTED]
 - [[AI Transparency Initiative]] - `references` [EXTRACTED]
 - [[AWS]] - `conceptually_related_to` [INFERRED]
@@ -47,6 +48,8 @@ tags:
 - [[John Langford]] - `references` [EXTRACTED]
 - [[Journal du Net]] - `cites` [EXTRACTED]
 - [[Legislative Regulation of AI]] - `references` [EXTRACTED]
+- [[Microsoft Copilot Autopilot Preview]] - `references` [INFERRED]
+- [[Microsoft Copilot Super App]] - `references` [INFERRED]
 - [[Microsoft Defender]] - `references` [EXTRACTED]
 - [[Microsoft Ignite]] - `references` [EXTRACTED]
 - [[Microsoft Ignite 2026]] - `conceptually_related_to` [EXTRACTED]
@@ -114,4 +117,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Regulation
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Moonshot AI"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Moonshot_AI
+  - community/Gemini
 ---
 
 # Feuilleton: Compromission du Microsoft Agent Framework
@@ -19,4 +19,4 @@ tags:
 - [[The New Stack]] - `cites` [EXTRACTED]
 - [[wiz.io]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Moonshot_AI
+#graphify/document #graphify/EXTRACTED #community/Gemini

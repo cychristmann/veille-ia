@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Barron's]] - document - feuilletons/f-0059.md
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - document - feuilletons/f-0059.md
+- [[GeekWire]] - document - feuilletons/f-0059.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - degree 3, connects to 1 community

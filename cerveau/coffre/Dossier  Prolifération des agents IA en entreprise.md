@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-1.md"
 type: "document"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "Veille Chine 2026-11-19 : Régulation & Gouvernance IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
 ---
 
 # Dossier : Prolifération des agents IA en entreprise
@@ -17,4 +17,4 @@ tags:
 - [[Mistral]] - `references` [EXTRACTED]
 - [[Okta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA

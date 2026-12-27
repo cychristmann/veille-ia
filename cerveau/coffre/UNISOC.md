@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Microsoft’s Agent 365 tackles multicloud AI governance"
+community: "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsofts_Agent_365_tackles_multicloud_AI_governance
+  - community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models
 ---
 
 # UNISOC
 
-#graphify/concept #graphify/EXTRACTED #community/Microsofts_Agent_365_tackles_multicloud_AI_governance
+#graphify/concept #graphify/EXTRACTED #community/Vercels_CEO_thinks_the_next_big_AI_speedup_wont_come_from_smarter_models

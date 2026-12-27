@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t1.md"
 type: "concept"
-community: "Greenlight"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Greenlight
+  - community/Veille_France_2026-11-25
 ---
 
 # Infrastructure IA Chine
@@ -14,4 +14,4 @@ tags:
 - [[Seed3D 3.0]] - `conceptually_related_to` [INFERRED]
 - [[TDSQL-C 2.0]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Greenlight
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-25

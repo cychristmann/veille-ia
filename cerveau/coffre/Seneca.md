@@ -1,16 +1,16 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "concept"
-community: "Cisco"
+community: "Discovery Loop"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Cisco
+  - community/Discovery_Loop
 ---
 
 # Seneca
 
 ## Connections
-- [[Seneca AX-1]] - `references` [INFERRED]
+- [[Seneca AX-1 Drone]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Cisco
+#graphify/concept #graphify/INFERRED #community/Discovery_Loop

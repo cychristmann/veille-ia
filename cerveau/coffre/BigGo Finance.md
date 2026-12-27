@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "BigGo Finance"
+community: "Veille Chine 2026-11-25 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/BigGo_Finance
+  - community/Veille_Chine_2026-11-25__Autres_articles
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/BigGo_Finance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Autres_articles

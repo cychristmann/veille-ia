@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "document"
-community: "Veille France 2026-12-05"
+community: "Claude Ship"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Claude_Ship
 ---
 
 # Veille Outils & code 2026-12-15
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GitHub]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Claude_Ship

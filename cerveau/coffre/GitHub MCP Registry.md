@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t5.md"
 type: "concept"
-community: "EDITH Trial"
+community: "Philippe Bihouix"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EDITH_Trial
+  - community/Philippe_Bihouix
 ---
 
 # GitHub MCP Registry
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[cTrader]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/EDITH_Trial
+#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix

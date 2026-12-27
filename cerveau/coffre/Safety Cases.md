@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24 : Sécurité, Guardrails et Gouvernance"
+community: "AWS credsd daemon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24__Sécurité_Guardrails_et_Gouvernance
+  - community/AWS_credsd_daemon
 ---
 
 # Safety Cases
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-24  Sécurité, Guardrails et Gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Sécurité_Guardrails_et_Gouvernance
+#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon

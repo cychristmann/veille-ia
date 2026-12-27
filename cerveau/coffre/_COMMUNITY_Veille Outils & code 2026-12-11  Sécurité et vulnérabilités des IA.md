@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[OpenAI DNS Sandbox Escape]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
-- [[Veille Outils & code 2026-12-11  Sécurité et vulnérabilités des IA]] - document - veilles/veille-ia-dev-2026-12-11-t4.md
-- [[orjson Vulnerabilities]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[GNAT Foundry AI Safety Code]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[OpenAI dot]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[Veille Outils & code 2026-12-05  Autres articles]] - document - veilles/veille-ia-dev-2026-12-05-t7.md
 
 ## Live Query (requires Dataview plugin)
 

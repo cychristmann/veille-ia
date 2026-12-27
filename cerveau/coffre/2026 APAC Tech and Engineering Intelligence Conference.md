@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t7.md"
 type: "concept"
-community: "Hetzner"
+community: "Crunchbase"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hetzner
+  - community/Crunchbase
 ---
 
 # 2026 APAC Tech and Engineering Intelligence Conference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hetzner
+#graphify/concept #graphify/EXTRACTED #community/Crunchbase

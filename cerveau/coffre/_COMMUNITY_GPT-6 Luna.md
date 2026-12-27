@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GitHub AI Scan]] - code - veilles/veille-ia-sec-2026-12-21-t1.md
-- [[Veille Sécurité IA 2026-12-21]] - document - veilles/veille-ia-sec-2026-12-21-t1.md
+- [[Spyro A Realm Beyond]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
+- [[Toys For Bob]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
 
 ## Live Query (requires Dataview plugin)
 

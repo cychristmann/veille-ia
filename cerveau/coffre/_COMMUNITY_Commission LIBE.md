@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
 - 1 edge to [[_COMMUNITY_Elon Musk]]
 

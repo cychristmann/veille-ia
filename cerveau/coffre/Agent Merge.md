@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "协创数据"
+community: "Suncly"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/协创数据
+  - community/Suncly
 ---
 
 # Agent Merge
 
-#graphify/concept #graphify/EXTRACTED #community/协创数据
+#graphify/concept #graphify/EXTRACTED #community/Suncly

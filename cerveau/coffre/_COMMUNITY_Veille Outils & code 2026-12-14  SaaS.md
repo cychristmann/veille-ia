@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ringleader]] - code - veilles/veille-ia-dev-2026-12-09-t4.md
+- [[HexStrike]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

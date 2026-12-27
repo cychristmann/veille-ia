@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t2.md"
 type: "concept"
-community: "Agentic AI"
+community: "Model Context Protocol"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agentic_AI
+  - community/Model_Context_Protocol
 ---
 
 # Irene Solaiman
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agentic_AI
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol

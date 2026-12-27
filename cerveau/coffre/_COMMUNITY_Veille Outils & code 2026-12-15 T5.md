@@ -30,10 +30,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Siri_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Siri]]
 
 ## Top bridge nodes
 - [[Lyria 4]] - degree 4, connects to 2 communities

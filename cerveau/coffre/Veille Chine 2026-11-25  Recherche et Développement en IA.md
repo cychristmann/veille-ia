@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "document"
-community: "IA dans l'enseignement supérieur"
+community: "Veille Chine 2026-12-19 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IA_dans_lenseignement_supérieur
+  - community/Veille_Chine_2026-12-19__Autres_articles
 ---
 
 # Veille Chine 2026-11-25 : Recherche et Développement en IA
@@ -14,4 +14,4 @@ tags:
 - [[MAGI-2]] - `references` [EXTRACTED]
 - [[gBench]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-19__Autres_articles

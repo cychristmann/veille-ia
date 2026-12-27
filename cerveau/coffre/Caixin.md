@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "IBOU"
+community: "Caixin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IBOU
+  - community/Caixin
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/IBOU
+#graphify/concept #graphify/EXTRACTED #community/Caixin

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Traficom (Finland)
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Motorola]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Motorola AI Badge]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
+- [[AirPlus]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 

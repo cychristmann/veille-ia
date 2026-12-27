@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-24-t3.md"
 type: "concept"
-community: "AWS"
+community: "Zscaler"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS
+  - community/Zscaler
 ---
 
 # IA et bien-être animal
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-24  Applications santé et société]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS
+#graphify/concept #graphify/EXTRACTED #community/Zscaler

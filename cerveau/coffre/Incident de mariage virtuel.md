@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0102.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "EIM1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/EIM1
 ---
 
 # Incident de mariage virtuel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EIM1]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/EIM1

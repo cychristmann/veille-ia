@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Deepfakes]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
-- [[AI in Education]] - concept - veilles/veille-ia-cn-2026-12-04-t5.md
-- [[AI-generated content]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
-- [[Veille Chine 2026-12-04  Société, éducation et talents]] - document - veilles/veille-ia-cn-2026-12-04-t5.md
-- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - document - veilles/veille-ia-us-2026-12-13-t4.md
+- [[CNBC]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[San Francisco Unified School District]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[USA Today]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - document - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Westborough Public Schools]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Autres articles]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - degree 6, connects to 2 communities
+- [[CNBC]] - degree 3, connects to 1 community

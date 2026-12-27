@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Veille Outils & code 2026-11-15
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[CSE]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Formal]] - concept - dossiers/2026-12-18-3.md
-- [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Stack Overflow]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
 
 ## Top bridge nodes
-- [[Formal]] - degree 5, connects to 3 communities
-- [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 2 communities
-- [[Banque centrale européenne]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities

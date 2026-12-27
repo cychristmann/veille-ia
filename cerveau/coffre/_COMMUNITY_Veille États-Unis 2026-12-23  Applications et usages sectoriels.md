@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-12-23  Applications et usages sectoriels]] - document - veilles/veille-ia-us-2026-12-23-t5.md
+- [[Veille Outils & code 2026-12-17  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

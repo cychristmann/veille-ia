@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Agent Client Protocol (ACP)"
+community: "Allspring Global Investments"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Client_Protocol_ACP
+  - community/Allspring_Global_Investments
 ---
 
 # Cybersecurity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Anglo-Eastern]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Client_Protocol_ACP
+#graphify/concept #graphify/EXTRACTED #community/Allspring_Global_Investments

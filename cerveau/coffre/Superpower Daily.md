@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0030.md"
-type: "document"
-community: "FBI"
+source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
+type: "concept"
+community: "Chine"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Chine
 ---
 
 # Superpower Daily
@@ -15,4 +15,4 @@ tags:
 - [[USA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Chine

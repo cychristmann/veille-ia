@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Sam Altman
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI Pays Off When You Understand Your Development Bottleneck]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Defense Ministry's new AI vision vows more use, stresses human role]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Inside Taiwan’s sovereign AI strategy]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Japan's Second AI Correction May Be Bottoming]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Los Angeles disables Google AI search features as school pushback grows]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Nuclear unicorns gallop to meet rising AI energy demand]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Quantum Vault Holding Heads 3 Canadian AI Infrastructure Stocks To Watch]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Retailers enter the unknown with AI shopping assistants on Black Friday]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Russian AI model fills void in unfinished Gogol novel]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[SAP Says No Decisions Made on Job Cuts as AI Reshapes Landscape]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Should You Use AI To Write Work Emails]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Snowflake Startup Spotlight Sema4.ai]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[The Global AI Governance Index (2026)]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Tokayev Outlines AI Ambitions, Digital Transport Corridor in Kazakhstan-Russia Partnership]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Veille États-Unis 2026-11-27  Autres articles]] - document - veilles/veille-ia-us-2026-11-27-t6.md
-- [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - concept - veilles/veille-ia-us-2026-11-27-t6.md
+- [[Agence fédérale de régulation de l'IA]] - concept - dossiers/2026-12-24-2.md
+- [[Amy Klobuchar]] - code - dossiers/2026-12-15-3.md
+- [[Anthropic Biology Research]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
+- [[Appel de Paris]] - code - veilles/veille-ia-fr-2026-11-09-t3.md
+- [[Dario Amodei]] - concept - veilles/veille-ia-us-2026-12-20-t5.md
+- [[Federal AI Agency]] - concept - veilles/veille-ia-us-2026-12-16-t2.md
+- [[G20 Summit]] - concept - veilles/veille-ia-us-2026-12-16-t2.md
+- [[Greg Brockman]] - concept - feuilletons/f-0058.md
+- [[IA militaires]] - concept - dossiers/2026-11-25-1.md
+- [[John Thune]] - code - dossiers/2026-12-15-3.md
+- [[Sam Altman]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
+- [[Sénat australien]] - concept - dossiers/2026-12-05-1.md
+- [[Ted Cruz]] - code - dossiers/2026-12-15-3.md
+- [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-08-t1.md
+- [[Veille États-Unis 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-01-t1.md
+- [[Veille États-Unis 2026-12-20  Perception publique et backlash]] - document - veilles/veille-ia-us-2026-12-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +31,33 @@ members: 17
 TABLE source_file, type FROM #community/Sam_Altman
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_ICAID]]
+- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Jensen Huang]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-24_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-25 T1_1]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_DeepSeek_2]]
+
+## Top bridge nodes
+- [[Sam Altman]] - degree 19, connects to 8 communities
+- [[Dario Amodei]] - degree 11, connects to 5 communities
+- [[Federal AI Agency]] - degree 9, connects to 4 communities
+- [[Veille États-Unis 2026-12-01  Régulation et politique]] - degree 5, connects to 3 communities
+- [[Greg Brockman]] - degree 6, connects to 2 communities

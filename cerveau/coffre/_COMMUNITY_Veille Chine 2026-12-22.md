@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Chine 2026-12-22
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - document - dossiers/2026-12-18-3.md
-- [[Jérémy Voisin]] - concept - dossiers/2026-12-18-3.md
-- [[PHP2shell]] - concept - dossiers/2026-12-18-3.md
-- [[Unit 42]] - concept - dossiers/2026-12-18-3.md
-- [[channelnews.fr]] - concept - dossiers/2026-12-18-3.md
-- [[hackernoon.com]] - concept - dossiers/2026-12-18-3.md
+- [[Muyuan]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Veille Chine 2026-12-22]] - document - veilles/veille-ia-cn-2026-12-22-t1.md
+- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[万策企业AI操作系统 (Wance Enterprise AI OS)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
+- [[李开复 (Kai-Fu Lee)]] - concept - veilles/veille-ia-cn-2026-12-22-t5.md
+- [[蚂蚁灵影 (Ant Lingying)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +24,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Zscaler]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Ant]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
 
 ## Top bridge nodes
-- [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - degree 9, connects to 4 communities
+- [[Veille Chine 2026-12-22]] - degree 8, connects to 5 communities
+- [[Xiaomi]] - degree 4, connects to 2 communities
+- [[Xiaomi AI Glasses Pro]] - degree 3, connects to 1 community

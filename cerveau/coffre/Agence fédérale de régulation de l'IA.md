@@ -1,20 +1,19 @@
 ---
-source_file: "feuilletons/f-0087.md"
+source_file: "dossiers/2026-12-24-2.md"
 type: "concept"
-community: "Claude Code"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Sam_Altman
 ---
 
 # Agence fédérale de régulation de l'IA
 
 ## Connections
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
-- [[Feuilleton Sam Altman intensifie ses appels à Washington]] - `references` [EXTRACTED]
 - [[Greg Brockman]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

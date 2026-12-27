@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t5.md"
 type: "concept"
-community: "NVIDIA MPS"
+community: "CVE-2026-140097"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/CVE-2026-140097
 ---
 
 # LLM Training
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA MPS]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t1.md"
 type: "concept"
-community: "AI Short Dramas"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Short_Dramas
+  - community/Baidu
 ---
 
 # AI Short Dramas
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Short_Dramas
+#graphify/concept #graphify/EXTRACTED #community/Baidu

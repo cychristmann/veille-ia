@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Regulation]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-13 (T5)]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
-- [[Mozilla]] - degree 3, connects to 1 community
-- [[ZAYA1.5 Diffusion]] - degree 2, connects to 1 community
+- [[SeedRealtime 1.0]] - degree 4, connects to 1 community
+- [[RISC-V]] - degree 3, connects to 1 community

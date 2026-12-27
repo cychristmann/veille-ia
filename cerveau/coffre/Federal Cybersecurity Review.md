@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t3.md"
 type: "concept"
-community: "Claude Code"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Jensen_Huang
 ---
 
 # Federal Cybersecurity Review
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trump]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

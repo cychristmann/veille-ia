@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Amazon SageMaker HyperPod
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Claude Meetings]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
-- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Bitcoin at $50,000 Is AI a Real Threat to Its Encryption]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[How AI could affect your holiday return refunds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Milan Becomes Europe’s First Agentic-AI City Testbed]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[So I Hired an AI Wife]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[Veille États-Unis 2026-12-12  Perception publique et culture]] - document - veilles/veille-ia-us-2026-12-12-t6.md
+- [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,15 +22,3 @@ members: 5
 TABLE source_file, type FROM #community/Amazon_SageMaker_HyperPod
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-
-## Top bridge nodes
-- [[Claude Meetings]] - degree 4, connects to 3 communities
-- [[Veille Outils & code 2026-11-13 (T6)]] - degree 4, connects to 1 community
-- [[Amplitude Wave]] - degree 2, connects to 1 community

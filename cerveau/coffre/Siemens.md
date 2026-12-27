@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0062.md"
-type: "concept"
+source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
+type: "code"
 community: "Alliance européenne de l'IA industrielle"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Alliance_européenne_de_lIA_industrielle
 ---
@@ -21,4 +21,4 @@ tags:
 - [[Veille France 2026-12-01  Industrie et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle
+#graphify/code #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle

@@ -1,16 +1,13 @@
 ---
 source_file: "feuilletons/f-0107.md"
-type: "concept"
-community: "Veille États-Unis 2026-12-25 T1"
+type: "document"
+community: "Veille France 2026-11-09 : Régulation, sécurité et enjeux géopolitiques"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-25_T1
+  - community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques
 ---
 
 # CSO Online
 
-## Connections
-- [[Feuilleton Palo Alto Networks acquiert Terra Security]] - `cites` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25_T1
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Régulation_sécurité_et_enjeux_géopolitiques

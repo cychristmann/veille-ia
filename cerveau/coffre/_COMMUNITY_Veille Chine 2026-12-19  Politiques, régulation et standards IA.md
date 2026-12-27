@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ripik.ai]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[InvestAI]] - concept - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 

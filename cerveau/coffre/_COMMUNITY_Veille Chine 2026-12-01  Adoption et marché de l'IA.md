@@ -30,9 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_IT之家]]
+- 2 edges to [[_COMMUNITY_IT之家_1]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
 

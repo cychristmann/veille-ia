@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-28-t3.md"
 type: "concept"
-community: "China"
+community: "Veille France 2026-12-25 : Applications commerciales et marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Veille_France_2026-12-25__Applications_commerciales_et_marché
 ---
 
 # GigaChat
@@ -15,4 +15,4 @@ tags:
 - [[Sber]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-25__Applications_commerciales_et_marché

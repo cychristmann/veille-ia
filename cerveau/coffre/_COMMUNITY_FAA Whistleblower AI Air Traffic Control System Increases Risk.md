@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # FAA Whistleblower: AI Air Traffic Control System Increases Risk
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CAIRN]] - concept - dossiers/2026-11-26-1.md
+- [[Plaud]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[Plaud Intelligence 3.0]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

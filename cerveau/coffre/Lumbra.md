@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Veille France 2026-11-28 : Autres articles"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Autres_articles
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Lumbra
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

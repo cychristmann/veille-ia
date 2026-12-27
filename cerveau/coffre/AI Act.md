@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-09-t2.md"
+source_file: "dossiers/2026-11-16-3.md"
 type: "concept"
-community: "Federal Reserve"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/AI_Act
 ---
 
 # AI Act
@@ -36,4 +36,4 @@ tags:
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17  Régulation et éthique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

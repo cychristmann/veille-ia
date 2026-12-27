@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-24-t4.md"
 type: "document"
-community: "Copilot"
+community: "Veille États-Unis 2026-12-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_États-Unis_2026-12-20
 ---
 
 # Veille France 2026-12-24 : Culture, médias et divertissement
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Spotify]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20

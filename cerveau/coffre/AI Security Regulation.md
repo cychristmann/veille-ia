@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-13-t5.md"
 type: "concept"
-community: "AI Agent Risk and Misbehavior"
+community: "米哈游"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agent_Risk_and_Misbehavior
+  - community/米哈游
 ---
 
 # AI Security Regulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-13 (T5)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agent_Risk_and_Misbehavior
+#graphify/concept #graphify/EXTRACTED #community/米哈游

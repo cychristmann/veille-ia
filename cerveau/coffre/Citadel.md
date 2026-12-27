@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Wuhan University of Science and Technology"
+community: "france24.com"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Wuhan_University_of_Science_and_Technology
+  - community/france24com
 ---
 
 # Citadel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Situational Awareness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology
+#graphify/concept #graphify/EXTRACTED #community/france24com

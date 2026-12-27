@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "code"
-community: "Veille États-Unis 2026-11-11 : Éducation et formation à l'IA"
+community: "UK ICO"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+  - community/UK_ICO
 ---
 
 # Anthropic Claude Agents
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-11__Éducation_et_formation_à_lIA
+#graphify/code #graphify/EXTRACTED #community/UK_ICO

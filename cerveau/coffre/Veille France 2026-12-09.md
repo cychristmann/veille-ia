@@ -19,6 +19,6 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[NSA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
-- [[Yann Le Cun]] - `references` [EXTRACTED]
+- [[Yann LeCun]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/FBI

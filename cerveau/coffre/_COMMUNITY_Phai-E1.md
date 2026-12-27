@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Joyoung]] - concept - veilles/veille-ia-cn-2026-11-27-t6.md
-- [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - document - veilles/veille-ia-cn-2026-11-27-t6.md
+- [[Feuilleton Discovery Loop lève 1,2 milliard]] - document - feuilletons/f-0072.md
+- [[L'Usine Digitale]] - document - feuilletons/f-0072.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-12-26 : Avancées technologiques et applications"
+community: "Veille Chine 2026-12-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-26__Avancées_technologiques_et_applications
+  - community/Veille_Chine_2026-12-20
 ---
 
 # Phoronix: Linux 7.5 AI activity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26  Avancées technologiques et applications]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-26__Avancées_technologiques_et_applications
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-20

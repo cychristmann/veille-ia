@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t4.md"
 type: "concept"
-community: "SAP"
+community: "Veille États-Unis 2026-12-11 T5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_États-Unis_2026-12-11_T5
 ---
 
 # Quartz
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI Training Incident]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T5

@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Hackers Compromise 24 Check Point Management Servers]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Is AI destroying the arts These Tampa Bay professors are mixed]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Rome forum explores how AI can serve Catholicism]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Veille États-Unis 2026-11-25  Régulation, éthique et société]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - document - veilles/veille-ia-us-2026-11-25-t4.md
-- [[When AI Makes a Mistake, Who Is Held Accountable]] - document - veilles/veille-ia-us-2026-11-25-t4.md
+- [[AI转型与碳硅能力——“非凡2026”调研报告]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[DoorDash AI Agent]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[JioHotstar AI Coding Agent Study]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[Veille Chine 2026-11-27  Agents et applications métier]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[猎聘招聘智能体Lily]] - concept - veilles/veille-ia-cn-2026-11-27-t1.md
+- [[生成式人工智能零售业全景深化白皮书（2026）]] - document - veilles/veille-ia-cn-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

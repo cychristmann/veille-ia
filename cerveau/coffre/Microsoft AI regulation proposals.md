@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t1.md"
 type: "concept"
-community: "Dossier: Failles de chiffrement révélées par les IA"
+community: "Veille États-Unis 2026-12-08 : Innovation technologique et standards"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
+  - community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
 ---
 
 # Microsoft AI regulation proposals
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-12  Régulation & Politiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards

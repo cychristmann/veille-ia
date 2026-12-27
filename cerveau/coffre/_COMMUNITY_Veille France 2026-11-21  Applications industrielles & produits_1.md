@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille France 2026-11-21 : Applications industrielles & produits
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Are the recent tech outages connected Ex-NSA hacker points to AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Meta's AI ambitions circle back to advertising]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Need To Improve Your AI Skillset Create An ‘AI Fingerprint.’]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Privacy And Security Considerations When Deploying Agentic AI]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[UW Nobel laureate apologizes after AI review flags papers]] - concept - veilles/veille-ia-us-2026-12-19-t6.md
-- [[Veille États-Unis 2026-12-19]] - document - veilles/veille-ia-us-2026-12-19-t6.md
+- [[Acer Aspire 14 AI]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Architect Labs]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Frostbite]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Praxis Tech]] - concept - veilles/veille-ia-fr-2026-11-21-t4.md
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - document - veilles/veille-ia-fr-2026-11-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,12 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-21__Applications_industrielles__produits
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Vercel]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-21  Applications industrielles & produits]] - degree 7, connects to 4 communities

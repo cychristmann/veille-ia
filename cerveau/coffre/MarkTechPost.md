@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "Veille France 2026-11-22 : Industrie et infrastructure"
+community: "Top AI Tools to Learn in 2027, Ranked by Return on Your Time"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
+  - community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Brevis Arca AI"
+community: "Bifrost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brevis_Arca_AI
+  - community/Bifrost
 ---
 
 # Kalray
 
-#graphify/concept #graphify/EXTRACTED #community/Brevis_Arca_AI
+#graphify/concept #graphify/EXTRACTED #community/Bifrost

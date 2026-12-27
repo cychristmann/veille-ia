@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
-- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Apache Kafka]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[KubeMQ]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

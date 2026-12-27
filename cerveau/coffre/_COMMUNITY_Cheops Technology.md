@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
-- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[AI Swarms]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[VMware vCenter]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

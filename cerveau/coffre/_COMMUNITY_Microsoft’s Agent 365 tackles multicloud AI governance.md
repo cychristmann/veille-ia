@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[UNISOC]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[MIT + NO CLAUDE license]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

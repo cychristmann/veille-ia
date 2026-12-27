@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t1.md"
 type: "document"
-community: "Codex"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Codex
+  - community/YouTube
 ---
 
 # Veille France 2026-12-01 : Régulation et politique
@@ -17,4 +17,4 @@ tags:
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
 - [[Gabriel Attal]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Codex
+#graphify/document #graphify/EXTRACTED #community/YouTube

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "AI-Guided Drug Discovery"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/AI-Guided_Drug_Discovery
 ---
 
 # Veille Chine 2026-11-24 : Recherche académique et collaborations
@@ -14,4 +14,4 @@ tags:
 - [[Culture Numérique]] - `conceptually_related_to` [EXTRACTED]
 - [[Tongji University (同济大学)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery

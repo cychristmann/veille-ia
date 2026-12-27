@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
-- [[US Legislators]] - concept - feuilletons/f-0064.md
+- [[Miss France 2027]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Shana Mendes]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

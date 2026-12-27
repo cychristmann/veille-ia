@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-1.md"
 type: "concept"
-community: "Federal Reserve"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/AI_Act
 ---
 
 # Consultation publique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Article 27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

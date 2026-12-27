@@ -36,15 +36,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
 - 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_DeepSeek_2]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6]]
 
 ## Top bridge nodes
 - [[Veille France 2026-12-10]] - degree 9, connects to 4 communities
-- [[Bill Gates]] - degree 7, connects to 3 communities
+- [[Bill Gates]] - degree 8, connects to 4 communities
 - [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
 - [[Dossier Cyberattaques massives assistées par IA]] - degree 4, connects to 2 communities

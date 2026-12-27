@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # AI Gateway
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
 - [[AI Gateway]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
@@ -16,6 +16,7 @@ members: 9
 - [[Tinsel Alpha]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
 - [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - document - veilles/veille-ia-dev-2026-11-28-t3.md
 - [[Veille Outils & code 2026-12-24  Infrastructure & Performance]] - document - veilles/veille-ia-dev-2026-12-24-t4.md
+- [[Veille États-Unis 2026-12-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-27-t1.md
 - [[nexos.ai AI Adoption Platform]] - concept - veilles/veille-ia-dev-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -29,10 +30,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Moonshot AI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-25 (T3)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 
 ## Top bridge nodes
-- [[AI Gateway]] - degree 8, connects to 5 communities
+- [[AI Gateway]] - degree 10, connects to 6 communities
 - [[Tinsel Alpha]] - degree 2, connects to 1 community

@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Gemma 4
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[DeepSeek AI Risk Management Policy]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Gemma 4]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[LiteRT]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
-- [[MedGemma 2]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Nimble]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Chine 2026-12-04  Recherche, modèles et technologies avancées]] - document - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[openJiuwen]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[AST SpaceMobile]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Amnon Shashua]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Corma]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Gina Raimondo]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Rocket Lab]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
+- [[SoundHound AI]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - document - veilles/veille-ia-us-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Dell_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
 
 ## Top bridge nodes
-- [[MedGemma 2]] - degree 5, connects to 3 communities
-- [[Gemma 4]] - degree 6, connects to 1 community
-- [[Nimble]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - degree 11, connects to 4 communities
+- [[Decart]] - degree 7, connects to 3 communities
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 2 communities

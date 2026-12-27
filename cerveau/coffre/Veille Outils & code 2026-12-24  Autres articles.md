@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t6.md"
 type: "document"
-community: "FBI"
+community: "Veille Chine 2026-12-11 : Accélération et productivité IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
 ---
 
 # Veille Outils & code 2026-12-24 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[LangGraph Portfolio Advisor]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA

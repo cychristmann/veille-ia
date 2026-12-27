@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t4.md"
 type: "document"
-community: "Claude Haiku 4.5"
+community: "itsocial.fr"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Haiku_45
+  - community/itsocialfr
 ---
 
 # Veille États-Unis 2026-11-09 (Applications)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Elvis Presley]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Haiku_45
+#graphify/document #graphify/EXTRACTED #community/itsocialfr

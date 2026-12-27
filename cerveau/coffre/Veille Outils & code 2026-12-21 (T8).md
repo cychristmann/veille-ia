@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t8.md"
 type: "document"
-community: "Agents IA"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agents_IA
+  - community/Veille_France_2026-11-20
 ---
 
 # Veille Outils & code 2026-12-21 (T8)
@@ -16,4 +16,4 @@ tags:
 - [[Satya Nadella]] - `cites` [EXTRACTED]
 - [[Yubikey-Agent]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agents_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20

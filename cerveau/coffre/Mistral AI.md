@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-2.md"
 type: "concept"
-community: "Meta"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Mistral_AI
 ---
 
 # Mistral AI
@@ -33,5 +33,6 @@ tags:
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15  Financement, investissements et marché]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-18  Industrie & Applications Business]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-27  Recherche, langage et impacts sociétaux de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

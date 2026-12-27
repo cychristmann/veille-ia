@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[AI in Healthcare]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Impact of AI on Labor Market]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Robert Kiyosaki]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - document - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Anaconda]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[Fiorano]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[Upwind]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[Veille Sécurité IA 2026-12-20  Défenses]] - document - veilles/veille-ia-sec-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Huawei_Mate_90
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community

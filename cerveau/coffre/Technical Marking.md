@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-2.md"
 type: "concept"
-community: "Gemini"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Gemini
+  - community/Technical_Marking
 ---
 
 # Technical Marking
@@ -18,4 +18,4 @@ tags:
 - [[Gemini]] - `conceptually_related_to` [INFERRED]
 - [[Midjourney]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Gemini
+#graphify/concept #graphify/INFERRED #community/Technical_Marking

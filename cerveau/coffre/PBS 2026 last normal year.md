@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t4.md"
 type: "document"
-community: "Federal Reserve"
+community: "Veille France 2026-11-22 : Marchés et finance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_France_2026-11-22__Marchés_et_finance
 ---
 
 # PBS: 2026 last normal year
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance

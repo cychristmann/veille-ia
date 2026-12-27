@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques"
+community: "ATEC2026 (AI and Robotics Real-World Extreme Challenge)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques
+  - community/ATEC2026_AI_and_Robotics_Real-World_Extreme_Challenge
 ---
 
 # Veille France 2026-11-13 : Applications & Outils IA
@@ -22,4 +22,4 @@ tags:
 - [[Ogilvy]] - `references` [EXTRACTED]
 - [[Palo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques
+#graphify/document #graphify/EXTRACTED #community/ATEC2026_AI_and_Robotics_Real-World_Extreme_Challenge

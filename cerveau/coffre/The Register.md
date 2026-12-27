@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-23-t4.md"
 type: "concept"
-community: "Veille France 2026-11-29"
+community: "Citizen Lab"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-29
+  - community/Citizen_Lab
 ---
 
 # The Register
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Rambler Bench]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Citizen_Lab

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-07-1.md"
 type: "document"
-community: "NSA"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/DeepMind
 ---
 
 # Dossier: NSA restrictions on AI-powered cryptography
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/DeepMind

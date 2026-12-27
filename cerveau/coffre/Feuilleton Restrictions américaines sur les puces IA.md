@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "document"
-community: "Veille France 2026-12-11"
+community: "Veille Chine 2026-12-26 : Économie et Médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Veille_Chine_2026-12-26__Économie_et_Médias
 ---
 
 # Feuilleton: Restrictions américaines sur les puces IA
@@ -18,4 +18,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[SCMP Tech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Économie_et_Médias

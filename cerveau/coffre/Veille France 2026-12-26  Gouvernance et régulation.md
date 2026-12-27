@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t1.md"
 type: "document"
-community: "Claude Code"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Jensen_Huang
 ---
 
 # Veille France 2026-12-26 : Gouvernance et régulation
@@ -16,4 +16,4 @@ tags:
 - [[Roi Charles III]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Code
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

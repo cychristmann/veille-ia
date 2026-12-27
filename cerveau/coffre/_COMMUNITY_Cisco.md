@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
-- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
-- [[Feuilleton Déploiement de drones IA Seneca AX‑1]] - document - feuilletons/f-0083.md
-- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
-- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
-- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
-- [[Seneca]] - concept - dossiers/2026-12-12-3.md
-- [[Seneca AX-1]] - concept - feuilletons/f-0083.md
-- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
-- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
+- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +25,3 @@ members: 10
 TABLE source_file, type FROM #community/Cisco
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Regulation]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
-
-## Top bridge nodes
-- [[Foro3D]] - degree 5, connects to 3 communities
-- [[Feuilleton Microsoft impulsa standards ouverts]] - degree 2, connects to 1 community

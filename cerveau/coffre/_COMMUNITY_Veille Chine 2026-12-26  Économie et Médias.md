@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille Chine 2026-12-26 : Économie et Médias
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Agnes AI]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
-- [[Douyin Group]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
-- [[Veille Chine 2026-12-26  Économie et Médias]] - document - veilles/veille-ia-cn-2026-12-26-t4.md
-- [[Y Combinator (YC)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
-- [[南京鼓楼“灯塔计划” (Nanjing Gulou Lighthouse Project)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
-- [[珠海·模数空间 (Zhuhai Modu Space)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
+- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
+- [[Dossier Projet de loi américain KYC pour les modèles IA open source]] - document - dossiers/2026-12-11-3.md
+- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
+- [[Numerama]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Projet de loi américain KYC pour modèles IA]] - concept - dossiers/2026-12-11-3.md
+- [[Ryan Lee]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[SCMP Tech]] - concept - feuilletons/f-0065.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +26,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Baidu_1]]
+- 1 edge to [[_COMMUNITY_DeepMind_2]]
+- 1 edge to [[_COMMUNITY_IT之家_1]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-26  Économie et Médias]] - degree 6, connects to 1 community
+- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
+- [[SCMP Tech]] - degree 5, connects to 2 communities
+- [[Ryan Lee]] - degree 3, connects to 1 community
+- [[Bloomberg Technology]] - degree 2, connects to 1 community
+- [[Numerama]] - degree 2, connects to 1 community

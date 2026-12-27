@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-12-t3.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-12 T3"
+community: "Veille Chine 2026-12-10 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-12_T3
+  - community/Veille_Chine_2026-12-10__Autres_articles
 ---
 
 # Veille Sécurité IA 2026-12-12 T3
@@ -15,4 +15,4 @@ tags:
 - [[Proofpoint]] - `references` [EXTRACTED]
 - [[UAE Cybersecurity Council]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-12_T3
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles

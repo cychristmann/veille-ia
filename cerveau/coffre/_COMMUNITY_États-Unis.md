@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Anaconda]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Fiorano]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Upwind]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Veille Sécurité IA 2026-12-20  Défenses]] - document - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[ABB]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[HiPerGuard 34,5 kV]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Intelleqt]] - concept - veilles/veille-ia-us-2026-11-24-t4.md
+- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - document - veilles/veille-ia-us-2026-11-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/États-Unis
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Meta_1]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-24  Produits, Services & Expériences utilisateur]] - degree 2, connects to 1 community

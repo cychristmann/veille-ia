@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t6.md"
 type: "document"
-community: "Citizen Lab"
+community: "Veille États-Unis 2026-12-22 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Citizen_Lab
+  - community/Veille_États-Unis_2026-12-22__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-22 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - `references` [EXTRACTED]
 - [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Citizen_Lab
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-22__Autres_articles

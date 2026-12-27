@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-3.md"
 type: "concept"
-community: "Gemini"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/ICAID
 ---
 
 # Rennes
@@ -15,4 +15,4 @@ tags:
 - [[DGA]] - `conceptually_related_to` [EXTRACTED]
 - [[ICAID]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/ICAID

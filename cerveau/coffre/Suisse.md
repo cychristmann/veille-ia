@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0030.md"
-type: "code"
-community: "Moonshot AI"
+source_file: "veilles/veille-ia-fr-2026-12-22-t1.md"
+type: "concept"
+community: "Gemini"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Moonshot_AI
+  - community/Gemini
 ---
 
 # Suisse
@@ -15,4 +15,4 @@ tags:
 - [[The Hacker News]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Moonshot_AI
+#graphify/concept #graphify/EXTRACTED #community/Gemini

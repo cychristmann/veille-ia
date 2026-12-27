@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "concept"
-community: "ChatGPT"
+community: "Synapse Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Synapse_Medicine
 ---
 
 # Financial Stability Board (FSB)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  IA  risque systémique pour la stabilité financière]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Synapse_Medicine

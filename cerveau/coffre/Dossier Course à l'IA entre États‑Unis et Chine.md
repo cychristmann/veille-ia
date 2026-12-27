@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-12-3.md"
 type: "document"
-community: "Veille France 2026-11-26 : Impact sociétal et économique"
+community: "NSA (National Security Agency)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+  - community/NSA_National_Security_Agency
 ---
 
 # Dossier: Course à l'IA entre États‑Unis et Chine
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Impact_sociétal_et_économique
+#graphify/document #graphify/EXTRACTED #community/NSA_National_Security_Agency

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques"
+community: "ATEC2026 (AI and Robotics Real-World Extreme Challenge)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques
+  - community/ATEC2026_AI_and_Robotics_Real-World_Extreme_Challenge
 ---
 
 # Veille Chine 2026-11-11 : Applications sectorielles
@@ -16,4 +16,4 @@ tags:
 - [[Google DeepMind Hurricane Model]] - `references` [EXTRACTED]
 - [[MiniMax Model]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques
+#graphify/document #graphify/EXTRACTED #community/ATEC2026_AI_and_Robotics_Real-World_Extreme_Challenge

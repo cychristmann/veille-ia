@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
-- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[Oku Dating Platform]] - concept - veilles/veille-ia-dev-2026-11-16-t6.md
+- [[Veille Outils & code 2026-11-16  Autres articles]] - document - veilles/veille-ia-dev-2026-11-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
-- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-24 : Marchés financiers & Investissements"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
+  - community/IBM
 ---
 
 # Veille États-Unis 2026-11-10 : Agents IA et plateformes
@@ -14,4 +14,4 @@ tags:
 - [[IBM]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
+#graphify/document #graphify/EXTRACTED #community/IBM

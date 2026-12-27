@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-27",
+ "mode": "ia",
+ "bilan": "Cette nuit, toutes les sections ont atteint le quota d'articles, mais la France et les États‑Unis restent correctes tandis que la Chine montre un taux de liens directs très faible (18 %) et une source en panne. Le quota Groq est bien maîtrisé à 62 %. Les scores des expériences en cours n'ont pas encore apporté d'amélioration notable.",
+ "a_surveiller": [
+  "Disponibilité des sources, notamment en Chine, pour éviter les pannes prolongées.",
+  "Pourcentage de liens directs dans la section Chine, qui reste très bas.",
+  "Utilisation du quota Groq, qui doit rester sous le seuil critique."
+ ],
+ "lecon": "Lorsque le taux de liens directs chute brutalement dans une section, il faut immédiatement élargir la fenêtre de collecte et chercher de nouveaux médias afin de restaurer la qualité de la veille.",
+ "actions": [
+  {
+   "date": "2026-12-27",
+   "action": "annuler_reglage",
+   "section": "sec",
+   "source": "fenêtre de collecte (heures) 48 → 72",
+   "motif": "score 80.6/100 sur 5 nuits, contre 81.3 avant (-0.7 ; gain exigé : +2.6)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant",
+   "libelle": "Expérience sans effet Sécurité IA : fenêtre de collecte (heures) 48 → 72, retour arrière"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "pause",
+   "section": "cn",
+   "source": "雷峰网",
+   "motif": "en panne 3 nuits d'affilée",
+   "raison": "雷峰网 est en panne depuis trois nuits, ce qui réduit le taux de liens directs en Chine ; le mettre en pause évite de compter des articles incomplets.",
+   "resultat": "",
+   "libelle": "Mise en pause de 雷峰网 (Chine)"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "fenêtre de collecte (heures) 24 → 36",
+   "motif": "score actuel 71.6/100",
+   "raison": "Allonger la fenêtre de collecte pour la Chine (24 h → 36 h) devrait permettre de récupérer plus d'articles récents et d'augmenter le pourcentage de liens directs.",
+   "resultat": "essai pendant 5 nuits",
+   "libelle": "Expérience Chine : fenêtre de collecte (heures) 24 → 36"
+  }
+ ],
+ "refusees": [
+  {
+   "type": "pause",
+   "section": "us",
+   "source": "Engadget",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "libelle": "Mise en pause de Engadget (États-Unis)",
+   "raison": "Non examinée par l'IA."
+  },
+  {
+   "type": "pause",
+   "section": "sec",
+   "source": "Schneier on Security",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "libelle": "Mise en pause de Schneier on Security (Sécurité IA)",
+   "raison": "Non examinée par l'IA."
+  },
+  {
+   "type": "pause",
+   "section": "sec",
+   "source": "ZATAZ",
+   "motif": "hors sujet : 45 articles récents en 7 nuits, aucun sur l'IA",
+   "libelle": "Mise en pause de ZATAZ (Sécurité IA)",
+   "raison": "Non examinée par l'IA."
+  }
+ ],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2026-12-27 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-25"
+  },
+  {
+   "section": "dev",
+   "source": "InfoWorld",
+   "depuis": "2026-12-24",
+   "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "dev",
+   "source": "Korben",
+   "depuis": "2026-12-25",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2026-12-27 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "cn",
+   "source": "雷峰网",
+   "depuis": "2026-12-27",
+   "motif": "en panne 3 nuits d'affilée"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2026-12-27 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "fr",
+   "source": "Mac4Ever",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "fr",
+   "source": "Le Revenu",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-22"
+  },
+  {
+   "section": "sec",
+   "source": "Embrace The Red",
+   "depuis": "2026-12-15",
+   "motif": "abandonné : aucun article publié depuis le 2026-10-13",
+   "dernier_essai": "2026-12-27 : répond, mais rien publié depuis le 2026-10-13"
+  }
+ ],
+ "en_essai": [
+  {
+   "section": "dev",
+   "source": "Windows Forum",
+   "depuis": "2026-12-26",
+   "raison": "Windows Forum fournit de nombreux articles IA (30 sur 100) et est une communauté technique sérieuse."
+  },
+  {
+   "section": "us",
+   "source": "Futurism",
+   "depuis": "2026-12-26",
+   "raison": "Plus de la moitié des articles (58%) portent sur l'IA, source américaine reconnue."
+  }
+ ],
+ "lecons": [
+  {
+   "date": "2026-12-09",
+   "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
+  },
+  {
+   "date": "2026-12-11",
+   "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
+  },
+  {
+   "date": "2026-12-14",
+   "texte": "Surveiller régulièrement le quota d'API utilisé évite de saturer les ressources et permet de planifier des ajustements avant qu'il ne devienne critique."
+  },
+  {
+   "date": "2026-12-16",
+   "texte": "Augmenter le nombre de candidats soumis à l'IA dans les sections spécialisées aide à diversifier les sources et à compenser les pannes temporaires de médias."
+  },
+  {
+   "date": "2026-12-17",
+   "texte": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-12-19",
+   "texte": "Lorsque le taux de liens directs d’une section est très bas, il faut prioriser la découverte de nouveaux médias dans cette région et augmenter le nombre de candidats soumis à l’IA pour cette section."
+  },
+  {
+   "date": "2026-12-21",
+   "texte": "Diminuer rapidement la part des places réservées aux médias déjà suivis dès la première nuit où le taux de liens directs chute améliore immédiatement le score."
+  },
+  {
+   "date": "2026-12-22",
+   "texte": "Allonger la fenêtre de collecte d'une section peut augmenter le nombre d'articles récupérés et améliorer le score global."
+  },
+  {
+   "date": "2026-12-24",
+   "texte": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes."
+  },
+  {
+   "date": "2026-12-27",
+   "texte": "Lorsque le taux de liens directs chute brutalement dans une section, il faut immédiatement élargir la fenêtre de collecte et chercher de nouveaux médias afin de restaurer la qualité de la veille."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Agents IA : au plus 8 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.63,
+    "echeance": "2026-12-30",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Agents IA au plus 8 articles (Outils & code) : la récente vague d'articles sur les agents IA montre déjà un pic, les prochains jours devraient voir une baisse."
+   },
+   {
+    "enonce": "GPT : au moins 8 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.65,
+    "echeance": "2026-12-30",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "GPT au moins 8 articles (toutes sections) : un nouveau modèle GPT‑5 sera annoncé la semaine prochaine, ce qui va relancer fortement la couverture médiatique."
+   },
+   {
+    "enonce": "Trump : au plus 9 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.63,
+    "echeance": "2026-12-30",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Trump au plus 9 articles (toutes sections) : après les dernières déclarations controversées, le volume d'articles a atteint un sommet et devrait retomber rapidement."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "Agents IA : au plus 8 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.64,
+    "echeance": "2026-12-27",
+    "statut": "perdu",
+    "observe": 11,
+    "raisonnement": "AI Agents : le nombre d'articles aux États‑Unis a récemment explosé avec plusieurs annonces de partenariats IA, mais on anticipe déjà un léger repli après le pic, ce qui rend le pari \"au plus 8\" plausible."
+   },
+   {
+    "enonce": "GPT : au moins 5 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.68,
+    "echeance": "2026-12-27",
+    "statut": "gagne",
+    "observe": 8,
+    "raisonnement": "GPT : la sortie prévue de la mise à jour du modèle GPT‑5 crée un engouement qui devrait pousser le nombre d'articles au minimum de 5 dans toutes les sections pendant les trois prochains jours."
+   },
+   {
+    "enonce": "Copilot : au plus 13 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.63,
+    "echeance": "2026-12-27",
+    "statut": "gagne",
+    "observe": 10,
+    "raisonnement": "Copilot : les dernières semaines ont vu un pic d'intérêt autour des nouvelles fonctionnalités de Copilot, mais la couverture médiatique devrait se stabiliser, rendant le pari \"au plus 13\" articles en Outils & code raisonnable."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 117,
+   "gagnes": 67,
+   "reussite": 57,
+   "correction": 0.55,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.239,
+    "historique": 0.229,
+    "melange": 0.225
+   },
+   "reussite_au_moins": "39/74",
+   "reussite_au_plus": "28/43",
+   "confiance_moyenne": 68,
+   "brier": 0.248,
+   "paliers": {
+    "50-64 %": {
+     "paris": 27,
+     "reussite": 33
+    },
+    "65-79 %": {
+     "paris": 90,
+     "reussite": 64
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "us",
+   "libelle": "fenêtre de collecte (heures) 24 → 36",
+   "depuis": "2026-12-23",
+   "base": 80.9,
+   "hypothese": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs."
+  },
+  {
+   "section": "cn",
+   "libelle": "fenêtre de collecte (heures) 24 → 36",
+   "depuis": "2026-12-27",
+   "base": 71.6,
+   "hypothese": "Allonger la fenêtre de collecte pour la Chine (24 h → 36 h) devrait permettre de récupérer plus d'articles récents et d'augmenter le pourcentage de liens directs."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 68,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 52,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 18,
+    "pannes": [
+     "雷峰网"
+    ]
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 84,
+    "pannes": []
+   },
+   "sec": {
+    "nom": "Sécurité IA",
+    "articles": 10,
+    "voulus": 10,
+    "liens_directs": 80,
+    "pannes": []
+   }
+  },
+  "quota_groq": 62,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille Chine : 50 articles, 41 sans lien direct · 1 source(s) en panne : 雷峰网"
+   ]
+  }
+ }
+}

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-11-29  Guides, listes et compétences IA 2027]] - document - veilles/veille-ia-dev-2026-11-29-t5.md
+- [[SpaceXSI]] - concept - veilles/veille-ia-us-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

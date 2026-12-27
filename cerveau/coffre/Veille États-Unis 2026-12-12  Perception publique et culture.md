@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-11-16"
+community: "Amazon SageMaker HyperPod"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/Amazon_SageMaker_HyperPod
 ---
 
 # Veille États-Unis 2026-12-12 : Perception publique et culture
@@ -18,4 +18,4 @@ tags:
 - [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - `cites` [EXTRACTED]
 - [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/Amazon_SageMaker_HyperPod

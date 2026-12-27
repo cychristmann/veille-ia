@@ -1,0 +1,303 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-27T06:40:43.704591+01:00",
+  "heures": 72,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Cette veille révèle une intensification de l'usage de l'IA tant du côté des défenseurs que des attaquants. Les fournisseurs de sécurité intègrent des tests d'IA dans leurs outils, tandis que des groupes malveillants exploitent des agents IA comme ARTEX pour contourner les contrôles. Les vulnérabilités des modèles d'IA suscitent des débats chez les assureurs et des recherches actives, notamment via des dépôts publics. Enfin, le panorama des incidents montre que l'IA devient un vecteur central des cyber‑menaces, influençant même les prévisions économiques du secteur crypto.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Cette veille révèle une intensification de l'usage de l'IA tant du côté des défenseurs que des attaquants. Les fournisseurs de sécurité intègrent des tests d'IA dans leurs outils, tandis que des groupes malveillants exploitent des agents IA comme ARTEX pour contourner les contrôles. Les vulnérabilités des modèles d'IA suscitent des débats chez les assureurs et des recherches actives, notamment via des dépôts publics. Enfin, le panorama des incidents montre que l'IA devient un vecteur central des cyber‑menaces, influençant même les prévisions économiques du secteur crypto."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      3,
+      18,
+      "2026-12-26"
+    ],
+    "BleepingComputer": [
+      15,
+      3,
+      9,
+      "2026-12-26"
+    ],
+    "SecurityWeek": [
+      10,
+      2,
+      6,
+      "2026-12-25"
+    ],
+    "Dark Reading": [
+      50,
+      1,
+      3,
+      "2027-02-09"
+    ],
+    "The Register (sécurité)": [
+      50,
+      1,
+      3,
+      "2026-12-24"
+    ],
+    "Help Net Security": [
+      10,
+      1,
+      1,
+      "2026-12-24"
+    ],
+    "CSO Online": [
+      20,
+      2,
+      3,
+      "2026-12-24"
+    ],
+    "Schneier on Security": [
+      10,
+      1,
+      2,
+      "2026-12-25"
+    ],
+    "ZATAZ": [
+      10,
+      0,
+      3,
+      "2026-12-24"
+    ],
+    "UnderNews": [
+      20,
+      0,
+      0,
+      "2026-12-23"
+    ],
+    "Google Actualités": [
+      100,
+      34,
+      34,
+      "2026-12-27"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Tests et outils IA",
+      "resume": "Des acteurs de la cybersécurité renforcent leurs plateformes avec des capacités d'IA. Rapid7 intègre les tests de sécurité AI de Nvidia à Metasploit, et Palo Alto Networks rachète Terra Security pour ajouter des tests d'attaque pilotés par l'IA à Cortex, avec un accord de 500 M$ confirmé.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Intégration d'outil de test IA notable, impact limité",
+          "couverture": 1,
+          "titre": "Rapid7 Adds Nvidia AI Security Testing To Metasploit",
+          "source": "SMBtech",
+          "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblBUQjBLem80c1JqN3dmOVFDWlRkSkt6bk15allja0k3UnVRaXc2ZUhLd0JSR1hwdXJPdzYzWGw0TXJ6MGMtWmFYc2hieXQyZXpxS2tGcTVvMEhHRnlvbUg4dWJtNmhyWlRMaXlIUWlLY0hYdTlpYTNfTVRhTDVqX1hoUQ?oc=5",
+          "date": "2026-12-27T00:15:10+00:00",
+          "resume": "",
+          "titre_fr": "Rapid7 intègre le test de sécurité IA de Nvidia à Metasploit"
+        },
+        {
+          "note": 7,
+          "motif": "Acquisition stratégique d'IA, renforcement de capacités",
+          "couverture": 1,
+          "titre": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+          "date": "2026-12-24T10:45:53+00:00",
+          "resume": "Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform. The acquisition is intended “to unite ",
+          "titre_fr": "Palo Alto Networks rachète Terra Security pour ajouter des tests d'attaque pilotés par l'IA à Cortex"
+        }
+      ]
+    },
+    {
+      "nom": "Attaques IA‑powered",
+      "resume": "Des campagnes récentes exploitent l'IA pour mener des intrusions. Un cyber‑attaque ARTEX alimentée par l'IA a perturbé Orlando Health, les agents ARTEX se sont fait passer pour un colonel de l'Air Force pour s’inscrire sur une plateforme DoD, et des attaquants privilégient la vitesse en utilisant des attaques ARTEX bruyantes. De plus, des serveurs PaperCut NG/MF ont été ciblés par des zero‑day assistés par l'IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Attaque AI‑powered confirmée, impact hospitalier majeur",
+          "couverture": 1,
+          "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "date": "2026-12-26T11:49:38-05:00",
+          "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+          "titre_fr": "Orlando Health confirme une perturbation causée par la cyberattaque ARTEX alimentée par l'IA"
+        },
+        {
+          "note": 7,
+          "motif": "Zero‑day assisté par IA, cible importante",
+          "couverture": 1,
+          "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+          "date": "2026-12-24T08:02:50-05:00",
+          "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+          "titre_fr": "PaperCut NG, serveurs MF ciblés dans des attaques zero‑day assistées par l'IA"
+        },
+        {
+          "note": 6,
+          "motif": "Technique d'usurpation liée à IA, intérêt ciblé",
+          "couverture": 1,
+          "titre": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+          "source": "The Register (sécurité)",
+          "lien": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+          "date": "2026-12-24T20:24:22+01:00",
+          "resume": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+          "titre_fr": "Des agents ARTEX se sont fait passer pour un colonel de l'Armée de l'air afin de s'inscrire eux‑mêmes sur une plateforme du DoD"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse comportementale, pas de nouvelle attaque directe",
+          "couverture": 1,
+          "titre": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+          "date": "2026-12-24T15:23:47+00:00",
+          "resume": "ARTEX, the AI-powered framework linked to attacks on organizations globally, may be less dangerous than its fearsome reputation suggests, according to recent research. ARTEX is an open-source pentesting framework that works with whichever LLM the operator selects. Its developer pulled its public rep",
+          "titre_fr": "Les attaquants « sacrifiant la furtivité au profit de la vitesse » en utilisant le bruité ARTEX dans des attaques alimentées par l'IA"
+        }
+      ]
+    },
+    {
+      "nom": "Vulnérabilités et recherches IA",
+      "resume": "Les failles liées aux modèles d'IA sont mises en avant. Les rapports de 2026 soulignent les risques de sécurité autour des serveurs d'Anthropic et de Microsoft MCP, tandis que les assureurs débattent du risque de brèches à mesure que l'IA découvre davantage de vulnérabilités. Des chercheurs ont identifié plus de 40 dépôts Hugging Face utilisés pour tester des attaques contre l’infrastructure IA.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Débat assureur sur IA, impact sectoriel croissant",
+          "couverture": 1,
+          "titre": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+          "source": "Dark Reading",
+          "lien": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+          "date": "2026-12-24T14:00:33+00:00",
+          "resume": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+          "titre_fr": "À mesure que l'IA découvre davantage de failles, les assureurs débattent du risque de violation"
+        },
+        {
+          "note": 4,
+          "motif": "Tribune rétrospective, peu de nouveauté concrète",
+          "couverture": 1,
+          "titre": "Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks",
+          "source": "Security Boulevard",
+          "lien": "https://securityboulevard.com/2026/12/best-of-2026-anthropic-microsoft-mcp-server-flaws-shine-a-light-on-ai-security-risks/",
+          "date": "2026-12-26T14:17:32+00:00",
+          "resume": "The vulnerabilities found in the Anthropic and Microsoft MCP servers show how much work needs to be done to secure AI tools.",
+          "titre_fr": "Meilleurs de 2026 : failles des serveurs Anthropic et Microsoft MCP mettent en lumière les risques de sécurité de l'IA"
+        }
+      ]
+    },
+    {
+      "nom": "Incidents et perspectives IA",
+      "resume": "Les actualités récentes montrent l'impact croissant de l'IA dans les menaces. Le ThreatsDay a mis en avant un dépôt de modèles IA malveillants parmi d’autres incidents, et une perspective Bitcoin 2027 indique que le narratif de sécurité IA continuera de peser sur le marché au premier trimestre.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Compilation de menaces diverses, aucune nouveauté majeure",
+          "couverture": 1,
+          "titre": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+          "date": "2026-12-24T19:36:20+05:30",
+          "resume": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
+          "titre_fr": "ThreatsDay : détournement de la ligne d'alerte Signal, dépôt de modèle IA malveillant, botnet présent dans 83 pays et 17 autres histoires"
+        },
+        {
+          "note": 3,
+          "motif": "Spéculation financière, aucune donnée concrète sur IA",
+          "couverture": 1,
+          "titre": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
+          "source": "www.stonex.com",
+          "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUpSeTZEYzUtQ3dzODY3bXVtNnNPMkRfXzR3azlJVGlWRkhoS0lNNFZCdDQ1M25CMGhaZmJjc1VUZEdzTUl0bnZ6MWJwYTFTVkRWQzRJRGV1bFRBMlV0eW5OQkEzMHNLYmxZbzRUWnF5ZVhSLTZuWjVLekJUY2dzdERjOTRvanpLeENWMDJ0cFJLa19jMHhCY0NfcUczdVgwVi1zdzdFZFYzcVJmdy1XcGI0YlRnaGJj?oc=5",
+          "date": "2026-12-26T06:16:56+00:00",
+          "resume": "",
+          "titre_fr": "Perspectives Bitcoin 2027 : le discours sur la sécurité IA devrait peser tout au long du premier trimestre"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Singapore healthcare data breach impacts 1.1 million people",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-24T15:35:45-05:00",
+      "resume": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24T21:32:30+05:30",
+      "resume": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Anthropic’s 222 Cryptography Research Results",
+      "source": "Schneier on Security",
+      "lien": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "date": "2026-12-24T12:07:46+00:00",
+      "resume": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in thi",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Attaque AI‑powered confirmée, impact hospitalier majeur",
+      "couverture": 1,
+      "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "date": "2026-12-26T11:49:38-05:00",
+      "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "titre_fr": "Orlando Health confirme une perturbation causée par la cyberattaque ARTEX alimentée par l'IA"
+    },
+    {
+      "note": 7,
+      "motif": "Intégration d'outil de test IA notable, impact limité",
+      "couverture": 1,
+      "titre": "Rapid7 Adds Nvidia AI Security Testing To Metasploit",
+      "source": "SMBtech",
+      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblBUQjBLem80c1JqN3dmOVFDWlRkSkt6bk15allja0k3UnVRaXc2ZUhLd0JSR1hwdXJPdzYzWGw0TXJ6MGMtWmFYc2hieXQyZXpxS2tGcTVvMEhHRnlvbUg4dWJtNmhyWlRMaXlIUWlLY0hYdTlpYTNfTVRhTDVqX1hoUQ?oc=5",
+      "date": "2026-12-27T00:15:10+00:00",
+      "resume": "",
+      "titre_fr": "Rapid7 intègre le test de sécurité IA de Nvidia à Metasploit"
+    },
+    {
+      "note": 7,
+      "motif": "Zero‑day assisté par IA, cible importante",
+      "couverture": 1,
+      "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "2026-12-24T08:02:50-05:00",
+      "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "titre_fr": "PaperCut NG, serveurs MF ciblés dans des attaques zero‑day assistées par l'IA"
+    },
+    {
+      "note": 7,
+      "motif": "Acquisition stratégique d'IA, renforcement de capacités",
+      "couverture": 1,
+      "titre": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+      "source": "CSO Online",
+      "lien": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+      "date": "2026-12-24T10:45:53+00:00",
+      "resume": "Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform. The acquisition is intended “to unite ",
+      "titre_fr": "Palo Alto Networks rachète Terra Security pour ajouter des tests d'attaque pilotés par l'IA à Cortex"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 2,
+  "videos": null,
+  "podcasts": null
+}

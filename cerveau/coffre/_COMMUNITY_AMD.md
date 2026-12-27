@@ -29,16 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Intel_1]]
+- 2 edges to [[_COMMUNITY_Intel]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_T-Head]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Orange]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-03  Applications sectorielles de l'IA_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_T-Head_1]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
 - 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes

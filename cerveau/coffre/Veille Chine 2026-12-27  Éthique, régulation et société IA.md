@@ -1,0 +1,17 @@
+---
+source_file: "veilles/veille-ia-cn-2026-12-27-t4.md"
+type: "document"
+community: "Veille États-Unis 2026-11-08 : Autres articles"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Veille_États-Unis_2026-11-08__Autres_articles
+---
+
+# Veille Chine 2026-12-27 : Éthique, régulation et société IA
+
+## Connections
+- [[兰德报告：人工智能分布式生态的治理挑战]] - `references` [EXTRACTED]
+- [[多家期刊声明AI使用规范]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t3.md"
 type: "concept"
-community: "Google"
+community: "ChatGPT"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/ChatGPT
 ---
 
 # UPLIKE
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ChatGPT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/ChatGPT

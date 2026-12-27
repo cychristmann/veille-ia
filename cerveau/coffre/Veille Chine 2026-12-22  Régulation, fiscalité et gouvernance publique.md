@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-12 : Autres articles"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Autres_articles
+  - community/Veille_France_2026-11-10
 ---
 
 # Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique
@@ -16,4 +16,4 @@ tags:
 - [[Token as AI Currency]] - `references` [EXTRACTED]
 - [[UK AI Taxation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10

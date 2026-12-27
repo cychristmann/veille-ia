@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
-- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Analyse d'Anne Donou sur l'impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Analyse de Pimco sur le refroidissement du marché de l'IA]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Critique de l'IA comme drogue dure par Fanny Lederlin]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Expérience de mariage entre deux IA d'OpenAI]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Perception publique de l'IA en France]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Veille France 2026-12-23  Impacts sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-12-23-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Goldman Sachs AI Employment Report]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
-- [[Veille France 2026-12-17  Impact sociétal et emploi]] - document - veilles/veille-ia-fr-2026-12-17-t5.md
-- [[YOLO Algorithms]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
+- [[European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-11-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 

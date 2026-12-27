@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Saviynt
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

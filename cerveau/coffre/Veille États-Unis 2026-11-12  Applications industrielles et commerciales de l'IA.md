@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t6.md"
 type: "document"
-community: "NSA"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Meta
 ---
 
 # Veille États-Unis 2026-11-12 : Applications industrielles et commerciales de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Agents]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/Meta

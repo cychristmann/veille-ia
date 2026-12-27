@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Siri
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[ChatGPTforce]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[CrewAI]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[DataRobot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Flue]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Google ADK 2.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Harika Gajjela]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
-- [[Haystack 3.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Missionforce Foundry]] - code - veilles/veille-ia-us-2026-12-01-t5.md
-- [[Neo4j]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
-- [[Salesforce]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[Veille France 2026-12-08  Agents IA & Applications]] - document - veilles/veille-ia-fr-2026-12-08-t3.md
+- [[Apple Siri AI Agents]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
+- [[CERN]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
+- [[Nolej]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
+- [[Siri]] - concept - veilles/veille-ia-cn-2026-12-25-t5.md
+- [[Take Two]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
+- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
+- [[Veille France 2026-12-15  Technologie, modèles et outils IA]] - document - veilles/veille-ia-fr-2026-12-15-t4.md
+- [[iOS 27.4]] - concept - veilles/veille-ia-fr-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Greenlight]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Applications industrielles et technologiques]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_HomeView]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 
 ## Top bridge nodes
-- [[Salesforce]] - degree 8, connects to 4 communities
-- [[ChatGPTforce]] - degree 4, connects to 2 communities
-- [[Veille France 2026-12-08  Agents IA & Applications]] - degree 3, connects to 2 communities
+- [[Siri]] - degree 6, connects to 3 communities
+- [[Veille France 2026-12-15  Technologie, modèles et outils IA]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - degree 5, connects to 1 community
+- [[iOS 27.4]] - degree 3, connects to 1 community

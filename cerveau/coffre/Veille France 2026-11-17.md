@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-17-t3.md"
+source_file: "veilles/veille-ia-fr-2026-11-17-t1.md"
 type: "document"
-community: "Veille France 2026-11-19 : Autres articles"
+community: "Veille France 2026-11-17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Autres_articles
+  - community/Veille_France_2026-11-17
 ---
 
 # Veille France 2026-11-17
@@ -35,4 +35,4 @@ tags:
 - [[Samsung One UI 9.5]] - `references` [EXTRACTED]
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-17

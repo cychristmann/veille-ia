@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24
+  - community/GPT-63_Astra
 ---
 
 # Ari Emanuel says years of representing talent taught him something he still thinks AI lacks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-22  Éthique, société et perception de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24
+#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra

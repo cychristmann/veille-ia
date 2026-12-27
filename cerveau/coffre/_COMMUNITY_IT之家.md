@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # IT之家
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
-- [[Interim Measures for the Management of Generative AI Services]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - document - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[Veille Chine 2026-11-28  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-28-t2.md
-- [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - document - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[skills.sh]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[中国新闻网]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
-- [[华尔街见闻]] - concept - feuilletons/f-0033.md
-- [[智东西]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[证券之星]] - concept - feuilletons/f-0033.md
-- [[闲鱼]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[雷峰网]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
+- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
+- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
+- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
+- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
+- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
+- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,15 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_SCMP Tech]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol_1]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Politique & Régulation]]
+- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
+- 1 edge to [[_COMMUNITY_IT之家_1]]
 
 ## Top bridge nodes
-- [[IT之家]] - degree 5, connects to 2 communities
-- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - degree 5, connects to 1 community
-- [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - degree 4, connects to 1 community
-- [[智东西]] - degree 3, connects to 1 community
-- [[雷峰网]] - degree 2, connects to 1 community
+- [[US Legislation on AI]] - degree 11, connects to 5 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t2.md"
 type: "document"
-community: "Bristol Myers Squibb (BMS)"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bristol_Myers_Squibb_BMS
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Veille États-Unis 2026-12-25 : Sécurité et cybermenaces
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Orlando Health]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

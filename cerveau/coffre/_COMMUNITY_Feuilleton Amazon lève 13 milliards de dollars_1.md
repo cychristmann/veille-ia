@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Feuilleton: Amazon lève 13 milliards de dollars
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[Global TIPS]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Korea Internet & Security Agency (KISA)]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Naru Security]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Veille Sécurité IA 2026-12-21  Initiatives et soutiens institutionnels]] - document - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[icetana]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 

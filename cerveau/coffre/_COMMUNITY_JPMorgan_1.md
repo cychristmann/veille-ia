@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # JPMorgan
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Claude Plugins API]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[FXCubic MCP Server]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Nanolize]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Oracle Database]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Tabular Foundation Models]] - concept - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Veille Outils & code 2026-12-15 T6]] - document - veilles/veille-ia-dev-2026-12-15-t6.md
-- [[Xcode 27.3]] - code - veilles/veille-ia-dev-2026-12-15-t6.md
+- [[Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Central South University]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Veille Chine 2026-11-19  Recherche et Éthique]] - document - veilles/veille-ia-cn-2026-11-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +18,3 @@ members: 7
 TABLE source_file, type FROM #community/JPMorgan
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-
-## Top bridge nodes
-- [[Xcode 27.3]] - degree 3, connects to 1 community
-- [[FXCubic MCP Server]] - degree 2, connects to 1 community

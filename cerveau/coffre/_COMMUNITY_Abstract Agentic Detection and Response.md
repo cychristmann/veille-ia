@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Abstract Agentic Detection and Response
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Abstract Agentic Detection and Response]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
-- [[Astro AI]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
-- [[Veille Sécurité IA 2026-12-23 (T2)]] - document - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Lightroom Classic]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Photoshop]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Gigapixel]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Photo AI]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 

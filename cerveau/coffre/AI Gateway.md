@@ -19,5 +19,7 @@ tags:
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-24  Infrastructure & Performance]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-26 (T3)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-27]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-27  Régulation et gouvernance]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AI_Gateway

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t3.md"
 type: "code"
-community: "Adobe Creative Cloud"
+community: "Claude"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Adobe_Creative_Cloud
+  - community/Claude
 ---
 
 # Travelport
@@ -14,4 +14,4 @@ tags:
 - [[Cognizant]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-08  Applications industrielles et commerciales]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Adobe_Creative_Cloud
+#graphify/code #graphify/EXTRACTED #community/Claude

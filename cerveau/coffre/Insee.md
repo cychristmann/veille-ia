@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-18 : Sécurité, abus et cybermenaces"
+community: "Insee"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces
+  - community/Insee
 ---
 
 # Insee
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces
+#graphify/concept #graphify/EXTRACTED #community/Insee

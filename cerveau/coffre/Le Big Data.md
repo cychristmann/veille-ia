@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t3.md"
 type: "concept"
-community: "Moonshot AI"
+community: "Veille France 2026-12-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Moonshot_AI
+  - community/Veille_France_2026-12-22
 ---
 
 # Le Big Data
@@ -15,4 +15,4 @@ tags:
 - [[Kimi K3.2 Flash]] - `cites` [EXTRACTED]
 - [[Voxtral 3.1]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Moonshot_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-22

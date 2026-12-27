@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-3.md"
 type: "document"
-community: "Veille Chine 2026-11-21"
+community: "Mistral"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Mistral
 ---
 
 # Dossier: Jeux vidéo comme déflecteurs contre les agents IA malveillants
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tracebit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/document #graphify/EXTRACTED #community/Mistral

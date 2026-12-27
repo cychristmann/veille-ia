@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Insee
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Graph Neural Networks]] - concept - veilles/veille-ia-dev-2026-11-23-t1.md
+- [[Buncha.ai]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[boristsr]] - code - veilles/veille-ia-us-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

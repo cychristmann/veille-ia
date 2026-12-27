@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t2.md"
 type: "concept"
-community: "ChatGPT"
+community: "Veille États-Unis 2026-11-19 : Régulation et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_États-Unis_2026-11-19__Régulation_et_politique
 ---
 
 # South Korean Financial Watchdog
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-19  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Régulation_et_politique

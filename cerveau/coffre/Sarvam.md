@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t4.md"
 type: "concept"
-community: "AWS AgentCore"
+community: "IA dans l'enseignement supérieur"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AgentCore
+  - community/IA_dans_lenseignement_supérieur
 ---
 
 # Sarvam
@@ -14,4 +14,4 @@ tags:
 - [[Entire]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-11-25  Collaborations et partenariats stratégiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur

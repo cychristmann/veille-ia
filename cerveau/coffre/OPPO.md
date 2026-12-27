@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t3.md"
 type: "concept"
-community: "Mistral"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Alibaba
 ---
 
 # OPPO
@@ -16,4 +16,4 @@ tags:
 - [[ColorOS 17]] - `references` [INFERRED]
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

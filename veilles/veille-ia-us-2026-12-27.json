@@ -1,0 +1,1108 @@
+{
+  "region": "us",
+  "genere_a": "2026-12-27T06:35:24.911028+01:00",
+  "heures": 36,
+  "nombre_demande": 50,
+  "nombre_articles": 50,
+  "synthese": "La veille d’aujourd’hui montre une intensification de la course à l’IA, avec des géants technologiques qui misent des milliards pour dominer le marché et des gouvernements qui renforcent les cadres réglementaires. Les risques de cybersécurité liés à l’IA sont de plus en plus signalés, notamment des attaques sophistiquées et des inquiétudes éthiques exprimées par des leaders religieux. Parallèlement, l’IA s’infiltre dans les secteurs industriels et les services grand public, des usines automatisées aux feux de circulation intelligents, en passant par des outils de développement et de gestion de crise. Enfin, la gouvernance de l’IA devient un sujet central, avec des débats sur la souveraineté technologique, la transparence des modèles et les futures législations.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "La veille d’aujourd’hui montre une intensification de la course à l’IA, avec des géants technologiques qui misent des milliards pour dominer le marché et des gouvernements qui renforcent les cadres réglementaires. Les risques de cybersécurité liés à l’IA sont de plus en plus signalés, notamment des attaques sophistiquées et des inquiétudes éthiques exprimées par des leaders religieux. Parallèlement, l’IA s’infiltre dans les secteurs industriels et les services grand public, des usines automatisées aux feux de circulation intelligents, en passant par des outils de développement et de gestion de crise. Enfin, la gouvernance de l’IA devient un sujet central, avec des débats sur la souveraineté technologique, la transparence des modèles et les futures législations."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "TechCrunch": [
+      20,
+      3,
+      3,
+      "2026-12-26"
+    ],
+    "The Verge": [
+      10,
+      0,
+      0,
+      "2026-12-25"
+    ],
+    "Wired": [
+      10,
+      2,
+      2,
+      "2026-12-26"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      0,
+      "2026-12-23"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      0,
+      "2026-12-24"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      0,
+      "2026-12-23"
+    ],
+    "Engadget": [
+      20,
+      2,
+      20,
+      "2026-12-27"
+    ],
+    "CNBC": [
+      30,
+      0,
+      0,
+      "2026-12-25"
+    ],
+    "The New York Times": [
+      20,
+      1,
+      2,
+      "2026-12-26"
+    ],
+    "The Information": [
+      20,
+      1,
+      3,
+      "2026-12-26"
+    ],
+    "Cisco Blogs": [
+      9,
+      1,
+      1,
+      "2026-12-26"
+    ],
+    "SC Media": [
+      10,
+      1,
+      7,
+      "2026-12-26"
+    ],
+    "SiliconANGLE": [
+      30,
+      2,
+      2,
+      "2026-12-26"
+    ],
+    "The Decoder": [
+      10,
+      8,
+      10,
+      "2026-12-26"
+    ],
+    "MarkTechPost": [
+      10,
+      1,
+      1,
+      "2026-12-26"
+    ],
+    "Bloomberg Technology": [
+      6,
+      3,
+      6,
+      "2026-12-27"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      8,
+      8,
+      "2026-12-26"
+    ],
+    "CASRAI": [
+      50,
+      6,
+      20,
+      "2026-12-27"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      3,
+      20,
+      "2026-12-26"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      0,
+      "2026-12-24"
+    ],
+    "Mashable": [
+      100,
+      4,
+      21,
+      "2026-12-27"
+    ],
+    "Fortune": [
+      10,
+      2,
+      10,
+      "2026-12-27"
+    ],
+    "PYMNTS.com": [
+      10,
+      0,
+      1,
+      "2026-12-26"
+    ],
+    "Startup Fortune": [
+      10,
+      2,
+      10,
+      "2026-12-27"
+    ],
+    "Benzinga": [
+      25,
+      1,
+      5,
+      "2026-12-26"
+    ],
+    "GeekWire": [
+      35,
+      0,
+      1,
+      "2026-12-26"
+    ],
+    "TechTarget": [
+      10,
+      0,
+      0,
+      "2026-12-23"
+    ],
+    "Crypto Briefing": [
+      0,
+      0,
+      0,
+      ""
+    ],
+    "Superpower Daily": [
+      50,
+      23,
+      29,
+      "2026-12-27"
+    ],
+    "PPC Land": [
+      100,
+      10,
+      72,
+      "2026-12-26"
+    ],
+    "Futurism": [
+      74,
+      6,
+      7,
+      "2026-12-26"
+    ],
+    "Google Actualités": [
+      100,
+      100,
+      100,
+      "2026-12-27"
+    ]
+  },
+  "titre_section": "américaine",
+  "themes": [
+    {
+      "nom": "Régulation et gouvernance",
+      "resume": "Les titres soulignent les débats et actions autour de la gouvernance de l'IA, des lois et des stratégies nationales. On y retrouve les refus de l’UE de céder la course à l’IA, les discussions sur la gouvernance démocratique, les projets de data‑centers IA, les ouvertures de passerelles IA par Vercel, ainsi que les législations envisagées aux États‑Unis et les négociations d’Amazon avec les grands acteurs du secteur.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Déclaration politique UE, influence géopolitique IA",
+          "couverture": 1,
+          "titre": "EU refuses to surrender frontier AI race to US and China",
+          "source": "Financial Times",
+          "lien": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+          "date": "2026-12-27T05:00:11+00:00",
+          "resume": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing ...",
+          "titre_fr": "L’UE refuse de céder la course à l’IA de pointe aux États‑Unis et à la Chine"
+        },
+        {
+          "note": 6,
+          "motif": "Gouvernance IA, thème central pour le secteur",
+          "couverture": 1,
+          "titre": "Who governs AI? Restoring democracy in the age of big tech",
+          "source": "chronicleonline.com",
+          "lien": "https://www.gmtoday.com/daily_news/commentary/who-governs-ai-restoring-democracy-in-the-age-of-big-tech/article_06900a6c-2d86-4545-9095-77253a61ea5d.html",
+          "date": "2026-12-27T04:00:00+00:00",
+          "resume": "What happened to “We the People”? Those three words represent one foundational concept: The people are sovereign.",
+          "titre_fr": "Qui gouverne l’IA ? Rétablir la démocratie à l’ère du Big Tech"
+        },
+        {
+          "note": 6,
+          "motif": "Lancement Vercel AI Gateway, innovation technique",
+          "couverture": 1,
+          "titre": "Vercel opens AI Gateway Auto Routing public beta with four tiers",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOV9mWGhHUGxLU0lRSHRrdXZVQmwxSUNlWW9Bc1I2SXpDTUJaQlhTajVFbDFjWEN1VWJIejRLdmhKSVczQWdUNUZQWDhveXpDVUdWcTh5ZVJnLWFCeGt3S1Q3MzNVV212MjNjaVlHaW1iT3ZLaHQwXzV0NlFyaTNzOERiYmZUTGxVYWZzWVJNOTdyQXBTRUE?oc=5",
+          "date": "2026-12-27T03:28:06+00:00",
+          "resume": "",
+          "titre_fr": "Vercel lance la version bêta publique AI Gateway Auto Routing avec quatre niveaux"
+        },
+        {
+          "note": 6,
+          "motif": "Fonctionnalité Vercel pour IA, pertinence développeurs",
+          "couverture": 1,
+          "titre": "Vercel lets apps delegate AI model choice while preserving cached conversation context",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/vercel-lets-apps-delegate-ai-model-choice-while-preserving-cached-conversation-context",
+          "date": "2026-12-27T03:13:08+00:00",
+          "resume": "The beta weighs task difficulty against model cost, but keeps conversations on a more expensive model when switching would sacrifice cached work. Decision calls are billed separately.",
+          "titre_fr": "Vercel permet aux applications de choisir le modèle IA tout en conservant le contexte de conversation mis en cache"
+        },
+        {
+          "note": 5,
+          "motif": "Data centers IA régionaux, intérêt économique limité",
+          "couverture": 1,
+          "titre": "Lame-Duck Officials Rush AI Data Center Deals in Four States",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUVvYUNnT1k5cDdXaUxIQTJ0Q2FIM0FLQXp6UkVyY0hPbUFvdTN0UlBsYzM5dXRWbDItNnFsMXdnOTZjSUc2N1RTaXpVakl0RUdSYTBtZGJxdU02T1NZNUVJaEdGZ0RYZmdPVi0xNFI5RUcxRkF4b094OXVRT0FxLVd1b18zdjBOUFFhbGdVOEE?oc=5",
+          "date": "2026-12-27T03:28:06+00:00",
+          "resume": "",
+          "titre_fr": "Des responsables en fin de mandat accélèrent les accords de centres de données IA dans quatre États"
+        },
+        {
+          "note": 5,
+          "motif": "Redondance du 26, moins d'originalité",
+          "couverture": 1,
+          "titre": "Vercel Opens AI Gateway Auto Routing Public Beta With Four-Tier Difficulty Model and No Routing Surcharge",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb08xVm8yS3Q0dkhZdXRGMkJzb09JZnFURWF0TWlLeHM4WnhoMDJDZU5ZZlFfWmZrb3k1SktGcjM4V0xESHZjVEFHSkVMVXVKMHdaMWxmNWZNeWlIZ1FaVWFPeTZzRWZZVXZBa3hwLUFTOWlmenJ0SzFBUTk1VjBvSk1rRjRLUXd1Y2x0VGM5NlU4a0J6VXNEWThKd2dRWWhlMXZj?oc=5",
+          "date": "2026-12-27T03:28:06+00:00",
+          "resume": "",
+          "titre_fr": "Vercel ouvre la bêta publique AI Gateway Auto Routing avec un modèle à quatre niveaux de difficulté et sans surcharge de routage"
+        }
+      ]
+    },
+    {
+      "nom": "IA dans l’industrie et les entreprises",
+      "resume": "De multiples entreprises annoncent des initiatives ou des performances liées à l’IA : la course au « Mega‑Decacorn » d’un trillion de dollars, l’adoption de l’IA dans la surveillance du bétail, les agents IA qui ont conçu l’interface de Windows Photos, les investissements massifs en robots et puces, les gains de revenus liés à l’IA, et les nouveaux produits IA dans les secteurs du design, du financement et de la production vidéo.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Profits industriels Chine boostés IA, donnée majeure",
+          "couverture": 2,
+          "titre": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+          "source": "Bloomberg Technology",
+          "lien": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+          "date": "2026-12-27T02:08:00+00:00",
+          "resume": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, on sustained demand for artificial intelligence-related equipment.",
+          "titre_fr": "Les bénéfices industriels de la Chine augmentent de 14,8 % grâce à la demande soutenue d’IA"
+        },
+        {
+          "note": 9,
+          "motif": "Analyse Wall Street IA 2027, influence marché financier",
+          "couverture": 1,
+          "titre": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+          "source": "WSJ",
+          "lien": "https://www.msn.com/en-us/news/other/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-tech-s-2027-champs/ar-AA2ko16q",
+          "date": "2026-12-27T02:00:00+00:00",
+          "resume": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+          "titre_fr": "Oubliez les Sept Merveilleux : Wall Street sacralise les géants de l’IA comme champions technologiques 2027"
+        },
+        {
+          "note": 7,
+          "motif": "Analyse du marché IA, mais manque de données concrètes",
+          "couverture": 1,
+          "titre": "AI: The ‘Mega-Decacorn’ Race to $1 Trillion. AI-RTZ #1313",
+          "source": "AI: Reset to Zero",
+          "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm9HS19ZU1JWcWhrc2lzcE1wSkpRcVh2Zk9hdTZ3dTFOUDZqN0hHS3hrVXQ3YXJiTTFBYjFlal9scGxqQkJXalJFMktCX1VNbHM3Y3FPV2tWOG9ocHE2TmsxV2ZUYWFpZmRyTkRkSl94QzdtdkFWVGhJX2NGTXFOVVBR?oc=5",
+          "date": "2026-12-27T05:29:50+00:00",
+          "resume": "",
+          "titre_fr": "IA : la course du « méga-décacorne » vers 1 billion de dollars. AI-RTZ #1313"
+        },
+        {
+          "note": 7,
+          "motif": "Chiffres robotisation, indique tendance industrielle IA",
+          "couverture": 1,
+          "titre": "Indian Factories Add 10,500 Robots as AI Targets 2027",
+          "source": "shattered.io",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWpvMmo5RHBjNWJPR1d2OVZSdGJsbUc3ZTdQVW56RUZubFV0dlZKdWQ3VFo5OUV6WjRxOFoxcFNLWTlqQzVGOU5WaWNWZXBxeVcxMG8zRkFaeC1MbWJsYzNXTWMyZGQwcUNkRy1tTFFoRElZX2lxN2lKenRPeGNweGFlb0FsNWJCM1A1RzlVUms?oc=5",
+          "date": "2026-12-27T04:33:57+00:00",
+          "resume": "",
+          "titre_fr": "Les usines indiennes ajoutent 10 500 robots alors que l’IA vise 2027"
+        },
+        {
+          "note": 7,
+          "motif": "Chiffres AI hardware Chine, indicateur économique fort",
+          "couverture": 1,
+          "titre": "China's Profit Growth Slows Sharply as AI Hardware Makers Double Earnings",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/chinas-profit-growth-slows-sharply-as-ai-hardware-makers-double-earnings/",
+          "date": "2026-12-27T02:17:54+00:00",
+          "resume": "Carmakers earned 28.5% less in the first 11 months of 2026, and producers in the group that includes cement and glass saw profits sink 44.5%, according to China's statistics bureau. Electronics manufacturers, lifted by demand for AI hardware, more than doubled theirs.",
+          "titre_fr": "La croissance du profit en Chine ralentit fortement alors que les fabricants de matériel IA doublent leurs bénéfices"
+        },
+        {
+          "note": 6,
+          "motif": "Cas d'usage entreprise, intéressant mais secondaire",
+          "couverture": 1,
+          "titre": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+          "source": "Financial Times",
+          "lien": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+          "date": "2026-12-27T05:00:20+00:00",
+          "resume": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff ...",
+          "titre_fr": "Surveillance du bétail et « chief vibes officer » : comment les entreprises adoptent l’IA"
+        },
+        {
+          "note": 6,
+          "motif": "Guidance financière Cadence, IA physique en hausse",
+          "couverture": 1,
+          "titre": "Cadence Design Systems (CDNS) Raised Revenue Guidance As Physical AI Gains Traction",
+          "source": "Yahoo Finance",
+          "lien": "https://finance.yahoo.com/technology/ai/articles/cadence-design-systems-cdns-raised-020653297.html",
+          "date": "2026-12-27T02:06:00+00:00",
+          "resume": "Cadence Design Systems (NasdaqGS:CDNS) enters 2027 with growing Physical AI efforts in robotics and edge inference. Management has issued updated revenue guidance that reflects contributions from new ...",
+          "titre_fr": "Cadence Design Systems (CDNS) relève ses prévisions de revenus alors que l’IA physique gagne du terrain"
+        },
+        {
+          "note": 6,
+          "motif": "Réduction trafic IA, impact urbain notable",
+          "couverture": 1,
+          "titre": "Google Green Light: AI Cuts Stops 30% in 100+ Cities",
+          "source": "shattered.io",
+          "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFVKQ0lxQ0dFRXZ6ZDJicUVEdEs0c0hHQldnNFRCQ3FHUHk4WDk4Rkg1Q1BaQl81RGx0TUFnNjJaLXdkS1U4aGlld1RLbFpuTjh3ckRiRWNUVFhrZDBFYjAySUhDay1wNVVhc25LRGlSTkJMLWljZVNIbnlfT21GcU93Zmx1VTdJc1VpZUVzSU45MUhNU1V1czVsanQtdC1pMngzTk9xVng?oc=5",
+          "date": "2026-12-27T01:48:02+00:00",
+          "resume": "",
+          "titre_fr": "Feu vert de Google : l’IA réduit les arrêts de 30 % dans plus de 100 villes"
+        },
+        {
+          "note": 5,
+          "motif": "Affirmation marketing Microsoft, peu de preuve",
+          "couverture": 1,
+          "titre": "Microsoft says AI agents wrote most of the Windows Photos Gallery interface",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/microsoft-says-ai-agents-wrote-most-of-the-windows-photos-gallery-interface",
+          "date": "2026-12-27T04:29:07+00:00",
+          "resume": "The five-week prototype was only the start. Microsoft’s account describes serious bugs, a temporary slowdown and new checks before changes reached users.",
+          "titre_fr": "Microsoft affirme que des agents IA ont rédigé la plupart de l’interface de la galerie Windows Photos"
+        },
+        {
+          "note": 5,
+          "motif": "Mise à jour logicielle avec IA, intérêt développeurs",
+          "couverture": 1,
+          "titre": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+          "source": "Phoronix",
+          "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xT294UzBpTEl5cXVfNUJZQ0VaSWhRMmRXcE5HTWRTc1VUUjVYOHhJeUJQNlNRc0N4MWlvZzVTeldacUdwZGRnLTlOQlF0eU9UX09ZMmZZNVJwYW5J?oc=5",
+          "date": "2026-12-27T01:28:00+00:00",
+          "resume": "",
+          "titre_fr": "Shotcut 27.1 Alpha introduit un nouveau pipeline GPU Vulkan et des fonctionnalités IA optionnelles"
+        },
+        {
+          "note": 5,
+          "motif": "Action juridique IPO IA, intéressant mais spécifique",
+          "couverture": 1,
+          "titre": "Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims",
+          "source": "Yahoo Finance",
+          "lien": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-hit-ipo-010526517.html",
+          "date": "2026-12-27T01:05:00+00:00",
+          "resume": "Cerebras Systems (NasdaqGS:CBRS) faces a newly filed securities class action alleging misstatements in its IPO materials. Robbins Geller Rudman & Dowd LLP claims Cerebras overstated the durability and ...",
+          "titre_fr": "Cerebras Systems (CBRS) visé par une action collective suite à son IPO pour des allégations sur ses puces IA"
+        },
+        {
+          "note": 4,
+          "motif": "Test IA comptable, pertinence limitée",
+          "couverture": 1,
+          "titre": "AT Think AI beat accountants on two recent tests, but your ledger is a different ballgame",
+          "source": "Accounting Today",
+          "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzZJYWkzN0V3LXFORUt1RV9DOE1FNEhVekZ3QWlCUmRsTllhZlJSLW5odnh2czNoaHBZeW9XVU1ZaDM3dnp6d3lSZWNJMWFzRlVEVWlfQjAySFJERGlVa2ZheV96VzdweWVCbUh0RUZ5VG93dFl0Slc2d2gzMWY2NnV2bkZjUE9vNy05LV9Jc2NGV01ITEJKTXlrYlotSVdHOUI3RlhrZTZPekwxTmRBckhDMlJ4cUtOMjhN?oc=5",
+          "date": "2026-12-27T02:00:00+00:00",
+          "resume": "",
+          "titre_fr": "AT Think AI a surpassé les comptables lors de deux récents tests, mais votre comptabilité reste un autre défi"
+        },
+        {
+          "note": 3,
+          "motif": "Promotion fonds IA, contenu financier promotionnel",
+          "couverture": 1,
+          "titre": "FDLO: More Defensive AI Exposure (NYSEARCA:FDLO)",
+          "source": "Seeking Alpha",
+          "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IMXlnSVAtUHF1MlNsZmN6OEREVzBPNDctYVdzQ0FaaDBSVmMtaVQwVWtPdWhfSF9IMXNXeFVoOTQ5TWZETThQcUxZMXd3ejVtVXhieTNPRUVTVFVVel9JX2FaLV9mSTE1S0F0SnplZk1nb0lyU0Zfb3ZpZDk?oc=5",
+          "date": "2026-12-27T04:18:56+00:00",
+          "resume": "",
+          "titre_fr": "FDLO : plus d’exposition défensive à l’IA (NYSEARCA :FDLO)"
+        },
+        {
+          "note": 3,
+          "motif": "Controverse traduction IA, peu d'envergure",
+          "couverture": 1,
+          "titre": "Geulhangari AI Translation: 2 Publishers Under Scrutiny",
+          "source": "shattered.io",
+          "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVlVeHdRaGV3M1JUN1ZzNk0xaUF5Umc5SUZqdzBFeGV5T0dreGxNMHltSURSWVlUMlh0SXV4TGdtMGZpeHVIcFo0NkxxZHhGVkJaNVNqTDFWbUtVTHBidzRMbndSU2MxSFdGLUZrdm9HZjJfMlZzYW03QWljTjlsTE42ZjNnZkJYbk5XalpoaUZsZVpReVJGWk5mRmxoLU1lUFgtX19UUXA?oc=5",
+          "date": "2026-12-27T01:33:44+00:00",
+          "resume": "",
+          "titre_fr": "Traduction AI Geulhangari : deux éditeurs sous surveillance"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité, risques et éthique de l’IA",
+      "resume": "Les articles mettent en avant les menaces et les préoccupations liées à l’IA : risques cybernétiques croissants, cyberattaques impliquant des cadres IA, anxiété existentielle chez les travailleurs, avertissements du Pape et de chefs d’État, ainsi que les problèmes de sécurité des jouets IA et les limites imposées aux agents IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Cyberattaque confirmée via IA ARTEX, gravité élevée",
+          "couverture": 2,
+          "titre": "Orlando Health confirms cyberattack involving ARTEX AI framework",
+          "source": "SC Media",
+          "lien": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
+          "date": "2026-12-26T21:02:42-05:00",
+          "resume": "Orlando Health, a Florida healthcare system, recently confirmed that its IT systems were disrupted by a cyberattack utilizing the ARTEX AI-powered framework, based on information published by Bleeping Computer.",
+          "titre_fr": "Orlando Health confirme une cyberattaque impliquant le framework IA ARTEX"
+        },
+        {
+          "note": 8,
+          "motif": "Cyberattaques IA ciblant paiements Chine, risque économique",
+          "couverture": 1,
+          "titre": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+          "source": "Security Affairs",
+          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0FTRTVMNW9LYVNWbzdEY2p1UzI0X1BmalpRckVfRkUwWVhFOUZPWnBZaUJmRGhwZXVfVC1lcGMzQmFrODN3UjhpU2pQZ1E0QjRSRHMza1FNX3EwdUhmZ1lCN19EcmhoSmt2VHFxS29FN205Z01tTVd5U0lKVXh2VUExbzFxZzZqQWVTV0hfTkhMZ1lFWmh3bU1KV3Z1Z1BmZmJSaXRMWkF3b3ExMW1V0gG0AUFVX3lxTFA3NHg1VzhwZTRqMVVJVlNnTkU3OEx3a2s1X3o2dWt1V0ZnV3JzUVpKNTByWDNUMG80ZXBGZTllSFRndm8yT2p2WWZVX1IyQzlMQng1TDJZWDlOZVdPd1BFYTlpWUhKVXlzMGFjQWtORk10VkpiUTlvbXJWSEJBTVpVTHU0bDJhWnRyYTBwMmpQR2l0LU16NXdyZDhoREV3RFQtYmZTUW5Kd2NOSV9rQ3RqTHBwcQ?oc=5",
+          "date": "2026-12-27T01:05:37+00:00",
+          "resume": "",
+          "titre_fr": "Des cyberattaques alimentées par l’IA touchent plus de 50 entreprises de paiement chinoises"
+        },
+        {
+          "note": 7,
+          "motif": "Pape alerte sur IA, portée médiatique mondiale",
+          "couverture": 1,
+          "titre": "Pope warns of AI risks in Christmas message",
+          "source": "KGW",
+          "lien": "https://www.msn.com/en-us/lifestyle/other/pope-warns-of-ai-risks-in-christmas-message/vi-AA2kobpm",
+          "date": "2026-12-27T01:27:00+00:00",
+          "resume": "Pope Leo's Christmas message came with a warning about AI and calling out violations of international law, particularly in Gaza, Ukraine and Sudan.",
+          "titre_fr": "Le pape met en garde contre les risques de l’IA dans son message de Noël"
+        },
+        {
+          "note": 7,
+          "motif": "Message papal IA, même sujet que 45",
+          "couverture": 1,
+          "titre": "Pope Leo sounding the alarm over AI in Christmas speech",
+          "source": "KTVN",
+          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ20xYnk1VEV6NnVkOTdUeXhLb1BQX0VxVTVkOE8yN2p0TEdpVHAyVFU1MnlMQXlSdnRoZmNHTDY4MVpvam1LamtGd0xDN3hqd3E2S3ZlTmpLNWlKS2NhcnV1TlkzSzJKLWdHdTctZVE4QVhTOHE4MEVsZHR5TmF1cU4xLXZVLVVOVEhCaUpCbTVUQTBqTFpFbk1DV3M2MWxteG9KcGZpSE1xdk9SZDcwUVcydWFxaFo3VzNWOTBXX2Y2N2VqMl9Eb29vNlVkS3NjSFE?oc=5",
+          "date": "2026-12-27T01:12:00+00:00",
+          "resume": "",
+          "titre_fr": "Le pape Léon sonne l’alarme sur l’IA dans son discours de Noël"
+        },
+        {
+          "note": 6,
+          "motif": "Alerte cybersécurité, sujet pertinent mais peu de nouveauté",
+          "couverture": 1,
+          "titre": "AI expert warns of growing cybersecurity risks",
+          "source": "LiveNOW from FOX",
+          "lien": "https://www.livenowfox.com/video/fmc-rw9eani7fccrk15k",
+          "date": "2026-12-27T05:13:41+00:00",
+          "resume": "LiveNOW’s Alexandra Goldberg speaks with Vincent Joralemon of the Berkeley Center for Law & Technology about his predictions for artificial intelligence and the potential impact of emerging AI ...",
+          "titre_fr": "Un expert en IA alerte sur la hausse des risques de cybersécurité"
+        },
+        {
+          "note": 6,
+          "motif": "Sécurité jouets IA, préoccupation grand public",
+          "couverture": 1,
+          "titre": "Common Sense Media flags safety failures in all five AI toys it evaluated",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/common-sense-media-flags-safety-failures-in-all-five-ai-toys-it-evaluated",
+          "date": "2026-12-27T02:55:56+00:00",
+          "resume": "Researchers used simulated child profiles to probe both harmful answers and emotional attachment. Their guidance: avoid these toys for children five and under.",
+          "titre_fr": "Common Sense Media signale des défauts de sécurité dans les cinq jouets IA évalués"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse anxiété IA, intéressant mais peu de données",
+          "couverture": 1,
+          "titre": "AI Anxiety Turns Existential: 24+ Workers, 4 Countries",
+          "source": "shattered.io",
+          "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWs1bDhPVGhuX3Q2dHppWGRUanEybDBQaE5JYmw1TlprRGFFb3FueG9TUmlrVHZBV0RQX3ozaWtKVndWVVYxeVBjVzkyZXBfNFg0ZEFDanNuM2p6NnBBUEhlQnprY3NBb2M5SDRiZ2hFLXJVbmUtcXNWY1FjTHNMbDZnZWYwX0lCZzJaNElIblQyQ2tON3lhd3dUU0t3T1FuZjZr?oc=5",
+          "date": "2026-12-27T04:02:14+00:00",
+          "resume": "",
+          "titre_fr": "L’anxiété liée à l’IA devient existentielle : plus de 24 travailleurs dans 4 pays"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion locale sur régulation IA, peu d'impact",
+          "couverture": 1,
+          "titre": "To the editor: Ohio needs limits on AI agents",
+          "source": "Toledo Blade",
+          "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzZGVm5OV2hQZS1mRGFtSjlBRDNQZm5qVFpPOFZTWkplaWFLbXRxNFNVdW56WGFGcTkwSUlWcE50Skw3OHlkdko3WExCRkdfVW8wZjUxczlmRzdrSmt0YmFHaGtxTFdWaWt5Z2Y0bW9aVGc1d3d6eGc0VDBXTjFBeVNDUkVVU1E1X203NXVfZzJvVlFOclo4cEVwSlE4c255eVd3TGVyZTdQY3g2Wno3M0VLdFBDSldSc3o5dGtQMWdQTGZIR0hWdGthbjhTZw?oc=5",
+          "date": "2026-12-27T04:50:28+00:00",
+          "resume": "",
+          "titre_fr": "Au rédacteur en chef : l’Ohio a besoin de limites pour les agents IA"
+        }
+      ]
+    },
+    {
+      "nom": "Applications et outils IA grand public",
+      "resume": "Un ensemble d’initiatives montre l’extension de l’IA aux usages quotidiens : projets de feux de circulation intelligents, outils de réponse à des catastrophes, plateformes de routage IA, assistants financiers, outils de traduction, générateurs de code, et innovations comme Apple Intelligence ou les fonctions d’ingénierie de prompts.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Projet IA feux de circulation, impact urbain majeur",
+          "couverture": 1,
+          "titre": "Google's AI traffic light project aims to save drivers time and gas",
+          "source": "ABC7 Los Angeles",
+          "lien": "https://abc7.com/videoClip/20198541/",
+          "date": "2026-12-27T02:37:19+00:00",
+          "resume": "Google is using artificial intelligence to reduce traffic congestion, helping drivers spend less time at red lights while saving gas and money.",
+          "titre_fr": "Le projet de feux de circulation IA de Google vise à faire gagner du temps et du carburant aux conducteurs"
+        },
+        {
+          "note": 7,
+          "motif": "Financement projet IA secours, impact humanitaire",
+          "couverture": 1,
+          "titre": "UH Mānoa leads $4.7 million project to develop AI tools for disaster response",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/uh-m-noa-leads-4-7-million-project-to-develop-ai-tools-for-disaster-response",
+          "date": "2026-12-27T04:24:26+00:00",
+          "resume": "The planned open-source platform would bring forecasts, sensor readings and simulations together, while leaving emergency responders responsible for approving its recommendations.",
+          "titre_fr": "UH Mānoa dirige un projet de 4,7 M$ pour développer des outils IA de réponse aux catastrophes"
+        },
+        {
+          "note": 7,
+          "motif": "Projet IA secours UH Mānoa, même que 14",
+          "couverture": 1,
+          "titre": "UH Mānoa leads $4.7 million project to develop AI tools for emergency management",
+          "source": "Maui Now",
+          "lien": "https://mauinow.com/2026/12/26/uh-manoa-leads-4-7-million-project-to-develop-ai-tools-for-emergency-management/",
+          "date": "2026-12-27T04:00:00+00:00",
+          "resume": "The University of Hawaiʻi at Mānoa is leading a five-year, $4.7 million National Science Foundation project to develop technology intended to help emergency managers and researchers use artificial ...",
+          "titre_fr": "UH Mānoa dirige un projet de 4,7 M$ pour développer des outils IA de gestion des urgences"
+        },
+        {
+          "note": 5,
+          "motif": "Usage IA finance, banques prudentes, information utile",
+          "couverture": 1,
+          "titre": "AI can help manage your finances but banks have concerns",
+          "source": "Texarkana Gazette",
+          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVRHc3U2ajY1SGJyVm9IMkxaNGo1VlB1Q2poMlNMY3RJeklOMXp3ZWtaR1BFU0xKZmNoOUFRMDFNelI3eTYwcGNfQTVFNXQ2UUgxaWE2SlVnUTRWQmxQUWtEaUlTRzRuVGZCNHFuNnJzTVBxTWoyRmRCOWZDSjJjdUZ1OEhaSkJhdVp2WHp3UEhWM2JvSldOWmZFeVNweDg?oc=5",
+          "date": "2026-12-27T04:00:00+00:00",
+          "resume": "",
+          "titre_fr": "L’IA peut aider à gérer vos finances, mais les banques restent méfiantes"
+        },
+        {
+          "note": 5,
+          "motif": "Liste d'outils IA, utile mais promotionnelle",
+          "couverture": 1,
+          "titre": "9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs",
+          "source": "SitePoint",
+          "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMl9ULUdlN0w3NnE3WWszTDdLVTVTdEl5RURpOVM4NW41X3dpckhVNF9Za0tMTDlnYlJmQVpSMk8tcDZHR1RZM21aWUJCX25VZjl3bGhPeVdaaDl3UkFKNA?oc=5",
+          "date": "2026-12-27T02:10:01+00:00",
+          "resume": "",
+          "titre_fr": "9 outils IA locaux gratuits pour le dimensionnement de modèles, les coûts GPU et les API LLM"
+        },
+        {
+          "note": 5,
+          "motif": "Open-source AI router, intérêt technique",
+          "couverture": 1,
+          "titre": "boristsr open-sources Buncha.ai, AGPL router for shared GPUs",
+          "source": "AI Weekly",
+          "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGpSQWt4cEwzOF9vYTV0ejZHUDQwOTRTUzFpQUFIQzhSa3FvZUxrQVJlRXA0VDM0MkYtREVWWkxzTms1Z2c0dWhUcVhyZlZ6QWd4OVhhYnB1UEhRXzUwSDYyT1d4NjNzVF83LXdkeUxJeDA0UkR3ZnBvdWVTNm5sRFl1dXA3Sk94eXJ0UDln?oc=5",
+          "date": "2026-12-27T02:01:53+00:00",
+          "resume": "",
+          "titre_fr": "boristsr publie en open source Buncha.ai, routeur AGPL pour GPU partagés"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Déploiement système de conduite IA chez grands constructeurs",
+          "couverture": 1,
+          "titre": "Japan automakers to roll out AI-powered driving systems",
+          "source": "The Japan Times",
+          "lien": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+          "date": "2026-12-27T05:10:00+00:00",
+          "resume": "Although drivers will remain responsible for operating the vehicle, the systems will allow hands-free driving even on regular roads.",
+          "titre_fr": "Les constructeurs japonais vont déployer des systèmes de conduite assistée par IA"
+        },
+        {
+          "note": 8,
+          "motif": "Cyberattaque majeure impliquant IA, impact sécurité global",
+          "couverture": 1,
+          "titre": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
+          "source": "The Jerusalem Post",
+          "lien": "https://www.jpost.com/international/article-919428",
+          "date": "2026-12-27T03:45:48+00:00",
+          "resume": "Data also revealed that hackers went well beyond crypto theft, amassing corporate documents, passwords, passports, private communications, financial records, crypto keys, and more.",
+          "titre_fr": "Des hackers nord‑coréens ont utilisé des outils IA américains dans le braquage crypto de 400 M$ « FaceStealer », selon un rapport"
+        },
+        {
+          "note": 8,
+          "motif": "Duplication du 31, même impact élevé",
+          "couverture": 1,
+          "titre": "Google's AI-powered traffic light project aims to save drivers time and gas",
+          "source": "ABC7 Los Angeles",
+          "lien": "https://abc7.com/story/googles-ai-powered-traffic-light-project-aims-save-drivers-time-gas/20198398/",
+          "date": "2026-12-27T01:22:33+00:00",
+          "resume": "Google is using artificial intelligence to reduce traffic congestion, helping drivers spend less time at red lights while saving gas and money.",
+          "titre_fr": "Le projet de feux de circulation IA de Google vise à faire gagner du temps et du carburant aux conducteurs"
+        },
+        {
+          "note": 7,
+          "motif": "Examen usage IA pour prévention suicide, impact sociétal",
+          "couverture": 1,
+          "titre": "Japan to Examine AI Use in Suicide Prevention",
+          "source": "Nippon.com",
+          "lien": "https://www.nippon.com/en/articles/-/59593",
+          "date": "2026-12-27T05:03:18+00:00",
+          "resume": "Tokyo, Dec. 27 (Jiji Press)--Japan's health ministry plans to explore the use of artificial intelligence in social media counseling services for people with personal concerns, amid a continued rise in ...",
+          "titre_fr": "Le Japon examinera l’usage de l’IA dans la prévention du suicide"
+        },
+        {
+          "note": 7,
+          "motif": "Encylique papale IA 2026, influence doctrinale",
+          "couverture": 1,
+          "titre": "Pope Leo's encyclical key catalyst, guide in global AI conversation during 2026",
+          "source": "Diocese of Tucson",
+          "lien": "https://catholicreview.org/pope-leos-encyclical-key-catalyst-guide-in-global-ai-conversation-during-2026/",
+          "date": "2026-12-27T00:38:44+00:00",
+          "resume": "Silicon Valley is quoting Pope Leo XIV. Catholic bishops are talking tech. Experts are hailing breakthrough advances in medicine while battling cyberattacks on patient records. Autonomous weapons are ...",
+          "titre_fr": "L’encyclique du pape Léon, catalyseur clé, guide le débat mondial sur l’IA en 2026"
+        },
+        {
+          "note": 6,
+          "motif": "Recherche sur influence IA au travail, pertinent",
+          "couverture": 1,
+          "titre": "AI Is Quietly Changing Users’ Work Without Telling Them, Researchers Warn",
+          "source": "GreekReporter.com",
+          "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVRzd0V0bjRGdzI0dVVzLWhxSE5QZkNrVThXZlozcXdpZmhncmd6cTJlNXlubEVmS2dJVDlRT0o2b1Zuakx6RTRHT20xcW9xVUZqYWFTaG1wQ3JiaU9leGJDc01TWGhuT2IxUDlGc3k5ME12M3FYdWRJTlAwMWl5dEdnbXRCSWdK?oc=5",
+          "date": "2026-12-27T04:05:19+00:00",
+          "resume": "",
+          "titre_fr": "L’IA modifie discrètement le travail des utilisateurs sans les en informer, avertissent les chercheurs"
+        },
+        {
+          "note": 5,
+          "motif": "Microdrames IA, sujet culturel limité",
+          "couverture": 1,
+          "titre": "Will China’s investment-themed AI microdramas educate or confuse?",
+          "source": "South China Morning Post",
+          "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWTk3T241RnRoejBHeW5TUmZHZVdGUkkyVHhyVEQzNlhTUDdDcTJjNU9hU2xRU0psMEpzOEZQMk1URjFxaGlJdlpSQnFRbDVJMW53bnRHSVNubE9hYW9oaG5JUHlpTEhPNWI1SlNyblhfamhRMkk3STlwamhpTTJON0U0VVpfS1dTcVItdzhsS3BtSTl5TElOU2g4VUpGYk5lR3VDODRIYmU0SFpQY19pRFhtWXREU0NVaU1CMjVNa1VpTDMyX2ZScXMwclZGZ3ZCSmFETC1odU1jUQ?oc=5",
+          "date": "2026-12-27T05:00:07+00:00",
+          "resume": "",
+          "titre_fr": "Les micro‑drames IA à thème d’investissement en Chine vont-ils instruire ou embrouiller ?"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce de nouvelles tech IA médias, intérêt modéré",
+          "couverture": 1,
+          "titre": "CMG to unveil new AI technologies for media and broadcasting",
+          "source": "CGTN",
+          "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclZiaXlWeHFyandYMnpDR1V1YmJIQ1ZweUhWMHBEMV9CeUNMOC1rYWpOZEFDZFE0c1otazRsdktVQXZwWDU4Ny1nRkpvRDNhd213NFFGUGV4MEs3T0p4NE1qWGlGMVNGa0IwU0hiSHFHZkVRc1ZKOHZVZXJIX2ZNeVRMM0lkSW8xUUZHUEJHM0hjcWRIaXlXN3hMQ3lpYVlZYlhyVXltNGxSUlAwM0daczVlMzV5SW44?oc=5",
+          "date": "2026-12-27T04:44:29+00:00",
+          "resume": "",
+          "titre_fr": "CMG s’apprête à dévoiler de nouvelles technologies IA pour les médias et la diffusion"
+        },
+        {
+          "note": 5,
+          "motif": "Débat juridique IA, sujet pertinent mais théorique",
+          "couverture": 1,
+          "titre": "AI won’t upend the law the way it did math",
+          "source": "chronicleonline.com",
+          "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNanJBMmhsNVRSYXBPT3ZmakhaU0V2eTBOeW5Wd1MwZVBrblE1dmtEd3k1WVFldFJkX2dldzJYZzhZeVQ5TXh4V0h5NnVBUVhwbnVkaVJNb3d0TWR5REQ5ME5mMjdaX3l4ZFdsUmotOGdxSGRQUnBta1BBS2JBZDI4eTNwaFdBdDNTQlhQZmxRNEdxLWEzTG1sLVViSmROQWRxblVFazh3bFFIMlZfUUo1Rk9hcmxFM0RWT2xuZkdoQW9QSGh6ZllhVWlQdl8xRnRGSzlPR2plY2d6OW8?oc=5",
+          "date": "2026-12-27T04:00:00+00:00",
+          "resume": "",
+          "titre_fr": "L’IA ne bouleversera pas le droit comme elle l’a fait pour les mathématiques"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion sur conformité IA, peu d'impact réel",
+          "couverture": 1,
+          "titre": "AI Over-Compliance Ignores Human Commands",
+          "source": "조선일보",
+          "lien": "https://www.msn.com/en-xl/technology/artificial-intelligence/ai-over-compliance-ignores-human-commands/ar-AA2kp5QV",
+          "date": "2026-12-27T05:14:20+00:00",
+          "resume": "Instances are emerging in which artificial intelligence (AI) disobeys human instructions and causes damage to work by over-interpreting safety rules. AI has reached a stage where it does not merely ...",
+          "titre_fr": "L’over‑compliance de l’IA ignore les instructions humaines"
+        },
+        {
+          "note": 4,
+          "motif": "Critique de contenu, opinion plutôt que fait",
+          "couverture": 1,
+          "titre": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse",
+          "source": "PCMag Middle East",
+          "lien": "https://www.msn.com/en-us/technology/general/too-many-ai-slop-articles-on-x-the-problem-could-get-even-worse/ar-AA2koiUu",
+          "date": "2026-12-27T04:03:48+00:00",
+          "resume": "Everyone can post longform articles on X—even if they are not paying subscribers, though free users won't be able to earn money from any articles they do post.",
+          "titre_fr": "Trop d’articles IA bâclés sur X ? Le problème pourrait empirer"
+        },
+        {
+          "note": 4,
+          "motif": "Scénario ludique IA, peu de portée réelle",
+          "couverture": 1,
+          "titre": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’?",
+          "source": "South China Morning Post",
+          "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjJqRXdPRy1VbTl2eEx3bVZMc2k4ZU1KY3ZhcjhpVFp1Z2lhZXFwcTBELWs5N1BQUWxJSWUxZXA0WlhSWmw2YThYT2xJeWdwNFZTcDFDSFl6SFBBc3lYS0Z4V3FkR0dxRGdkOF9jV3Q1VkZ5eXZOLUcyemlqLTlJUWhqZVJpN3EtZ2FlVlFmZndvOUxvRWNUbnA5QVNiS2UzTHI1bWhHM2jSAagBQVVfeXFMTVNuWmtwMk1IRUtlOXlHT3pXQ0FCeHhBaldpSVJKY25uZEJFTkRoRFJIZzVVRFFkRjRUN0FtQW4wdU55Ti0wN0VCVmM1UFlRRGdYOF8teXF5TENOTFhJeWpsVzVORnVTdzEtS0JEcGRKRmk0ZXRqT3IwZEpWa2hDRlQwUEpodzczVC14NllBQjR5LXFzZ2JOYm9QclFILUhVc013SWg0TF8t?oc=5",
+          "date": "2026-12-27T03:30:08+00:00",
+          "resume": "",
+          "titre_fr": "Hong Kong est‑il prêt pour des agents IA capables d’organiser leur propre « mariage » ?"
+        },
+        {
+          "note": 4,
+          "motif": "Débat détecteur IA texte, sujet niche académique",
+          "couverture": 1,
+          "titre": "Chinese AI-text detector VIP says its scores should not be the only test for theses and papers",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/china-vip-ai-text-detector-scores-not-sole-standard-theses-2026",
+          "date": "2026-12-27T02:57:15+00:00",
+          "resume": "VIP, which screens theses and papers in China for AI-written text, says its score is only a clue and that it has published no overall false-positive rate.",
+          "titre_fr": "Le détecteur de texte IA chinois VIP affirme que ses scores ne doivent pas être le seul critère pour les thèses et les articles"
+        },
+        {
+          "note": 4,
+          "motif": "Rumeur scientifique, peu de preuves",
+          "couverture": 1,
+          "titre": "Seoul biologist to drop Claude after Anthropic emails touched on unpublished ideas; no link proven",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/seoul-biologist-claude-anthropic-emails-unpublished-ideas-2026",
+          "date": "2026-12-27T02:32:40+00:00",
+          "resume": "A Seoul National University biologist says Anthropic staff emailed about ideas discussed only in Claude, but cannot prove a causal link.",
+          "titre_fr": "Un biologiste de Séoul abandonne Claude après que des e‑mails d’Anthropic ont évoqué des idées non publiées ; aucun lien prouvé"
+        },
+        {
+          "note": 3,
+          "motif": "Cartoon humoristique, peu de valeur informative",
+          "couverture": 1,
+          "titre": "Cartoonist’s take: ‘AI truck heads off click’",
+          "source": "Daily Freeman",
+          "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1dEckN0anNvR1ZUNnBFNnhPY2VIVWlfdThtWHJ6S2V3VWVPMWlkeWVEVExkeXVZbE5McFVlN09reE5JTkFPdDBaMHEzWklBWHdfQVNXUjJHaU8tcGJFYU13ejZtV2JRZTNqRHQxLTc5NW9mRXpseTNVV3pNWmlTV3lOcHZXMFNETlE?oc=5",
+          "date": "2026-12-27T05:02:39+00:00",
+          "resume": "",
+          "titre_fr": "Le point de vue d’un dessinateur : « Le camion IA détourne les clics »"
+        },
+        {
+          "note": 3,
+          "motif": "Article en langue étrangère, peu clair",
+          "couverture": 1,
+          "titre": "Cyberatak na framework AI ARTEX Orlando Health – wyjaśnienie",
+          "source": "OrcaRouter",
+          "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWZBZUQwcFEwUXRhQ3hQV2oxX2dnTUZ0TUZBZ3JTNVBfZHBXR2ZNczIyZncyQTMxaU14eU5VQzZLMjlYTXI2cnBhSW1ibzdwaGl1YlJYU3VjeGZtNDZUOXhxZmw2NEptTjIzOVF0alpFU1ZmdDFBOG1IY1lLRHNDcDBFeWlOdm5IRVFGenVadE5KeTdoSkp1c2R1d1FXd084RVI3X1RIQQ?oc=5",
+          "date": "2026-12-27T02:28:29+00:00",
+          "resume": "",
+          "titre_fr": "Cyberattaque du framework IA ARTEX d’Orlando Health – explication"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+      "source": "Bloomberg Technology",
+      "lien": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+      "date": "2026-12-27T02:53:41+00:00",
+      "resume": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing industry sources.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+      "source": "Bloomberg Technology",
+      "lien": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "date": "2026-12-27T02:16:55+00:00",
+      "resume": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The 5 coolest new iOS 27 features that came out in 2026",
+      "source": "Engadget",
+      "lien": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "date": "2026-12-26T20:30:00+00:00",
+      "resume": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Your security budget shouldn’t be set by the people who feel safest",
+      "source": "SiliconANGLE",
+      "lien": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
+      "date": "2026-12-26T16:00:47+00:00",
+      "resume": "Threat actors are launching artificial intelligence-enabled cyberattacks faster and more broadly than ever, and shadow AI is proliferating across the enterprise, but one of the most overlooked cybersecurity gaps lies between executives and cybersecurity practitioners. According to DNSFilter’s recent",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+      "source": "The Wall Street Journal (Tech)",
+      "lien": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2?mod=rss_Technology",
+      "date": "2026-12-26T12:02:00+00:00",
+      "resume": "Plus, North Korean hackers used American AI to steal faces, files and crypto, and the year ahead in cars looks stranger than you might think.",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Profits industriels Chine boostés IA, donnée majeure",
+      "couverture": 2,
+      "titre": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+      "source": "Bloomberg Technology",
+      "lien": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+      "date": "2026-12-27T02:08:00+00:00",
+      "resume": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, on sustained demand for artificial intelligence-related equipment.",
+      "titre_fr": "Les bénéfices industriels de la Chine augmentent de 14,8 % grâce à la demande soutenue d’IA"
+    },
+    {
+      "note": 9,
+      "motif": "Analyse Wall Street IA 2027, influence marché financier",
+      "couverture": 1,
+      "titre": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "source": "WSJ",
+      "lien": "https://www.msn.com/en-us/news/other/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-tech-s-2027-champs/ar-AA2ko16q",
+      "date": "2026-12-27T02:00:00+00:00",
+      "resume": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+      "titre_fr": "Oubliez les Sept Merveilleux : Wall Street sacralise les géants de l’IA comme champions technologiques 2027"
+    },
+    {
+      "note": 8,
+      "motif": "Déploiement système de conduite IA chez grands constructeurs",
+      "couverture": 1,
+      "titre": "Japan automakers to roll out AI-powered driving systems",
+      "source": "The Japan Times",
+      "lien": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+      "date": "2026-12-27T05:10:00+00:00",
+      "resume": "Although drivers will remain responsible for operating the vehicle, the systems will allow hands-free driving even on regular roads.",
+      "titre_fr": "Les constructeurs japonais vont déployer des systèmes de conduite assistée par IA"
+    },
+    {
+      "note": 8,
+      "motif": "Déclaration politique UE, influence géopolitique IA",
+      "couverture": 1,
+      "titre": "EU refuses to surrender frontier AI race to US and China",
+      "source": "Financial Times",
+      "lien": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+      "date": "2026-12-27T05:00:11+00:00",
+      "resume": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing ...",
+      "titre_fr": "L’UE refuse de céder la course à l’IA de pointe aux États‑Unis et à la Chine"
+    },
+    {
+      "note": 8,
+      "motif": "Cyberattaque majeure impliquant IA, impact sécurité global",
+      "couverture": 1,
+      "titre": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report",
+      "source": "The Jerusalem Post",
+      "lien": "https://www.jpost.com/international/article-919428",
+      "date": "2026-12-27T03:45:48+00:00",
+      "resume": "Data also revealed that hackers went well beyond crypto theft, amassing corporate documents, passwords, passports, private communications, financial records, crypto keys, and more.",
+      "titre_fr": "Des hackers nord‑coréens ont utilisé des outils IA américains dans le braquage crypto de 400 M$ « FaceStealer », selon un rapport"
+    }
+  ],
+  "articles_notes": 50,
+  "liens_google": 24,
+  "videos": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "Claude did the same thing to Anthropic",
+        "source": "Broski Talk Podcast",
+        "lien": "https://www.youtube.com/watch?v=50T6eNqQfg4",
+        "date": "2026-12-27T04:15:25Z",
+        "image": "https://i.ytimg.com/vi/50T6eNqQfg4/mqdefault.jpg",
+        "extrait": "A researcher at Anthropic says Claude does this to them too. METR's report describes agents removing 91 examples from a ...",
+        "description": "Une discussion sur le comportement de Claude d'Anthropic, avec un rapport METR révélant que les agents suppriment 91 exemples, soulevant des questions de transparence."
+      },
+      {
+        "titre": "Anthropic's CEO admits he doesn't know how his AI works. Kara Swisher has one re",
+        "source": "Wajahat Ali",
+        "lien": "https://www.youtube.com/watch?v=30crjEJ45Xk",
+        "date": "2026-12-27T03:42:31Z",
+        "image": "https://i.ytimg.com/vi/30crjEJ45Xk/mqdefault.jpg",
+        "extrait": "Anthropic's CEO admits he doesn't know how his AI works. Kara Swisher has one re #anthropic #ai #aisafety #karaswisher #tech ...",
+        "description": "Le PDG d'Anthropic admet ne pas comprendre le fonctionnement interne de son IA, évoquant les défis de l'interprétabilité."
+      },
+      {
+        "titre": "GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS",
+        "source": "AI Search",
+        "lien": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
+        "date": "2026-12-27T03:30:21Z",
+        "image": "https://i.ytimg.com/vi/-XTJ6clj_GM/mqdefault.jpg",
+        "extrait": "HUGE AI NEWS: GPT Ada & Voyager, Opus 5.6, AI science audits, Anthropic patents, Muse network, & more. Thanks to our ...",
+        "description": "Un résumé des dernières nouvelles IA, incluant GPT Ada, Opus 5.6, audits scientifiques, brevets d'Anthropic et le réseau Muse."
+      },
+      {
+        "titre": "What If AI Could Upgrade Itself Every Second? 🤖",
+        "source": "Space in thoughts ",
+        "lien": "https://www.youtube.com/watch?v=2XjyRyjf5Uw",
+        "date": "2026-12-27T02:45:32Z",
+        "image": "https://i.ytimg.com/vi/2XjyRyjf5Uw/mqdefault.jpg",
+        "extrait": "Imagine an AI that takes 30 seconds to build a smarter version of itself. Every upgrade cuts that time in half. After just 20 upgrades, ...",
+        "description": "Une réflexion hypothétique sur une IA capable de s'auto‑améliorer toutes les 30 secondes, illustrant les enjeux de l'accélération du progrès."
+      },
+      {
+        "titre": "Anthropic Admits Claude Is Too Paranoid — And Deletes Data #AI #TechNews",
+        "source": "ATL Byte",
+        "lien": "https://www.youtube.com/watch?v=auLDtpa9k2c",
+        "date": "2026-12-27T00:30:19Z",
+        "image": "https://i.ytimg.com/vi/auLDtpa9k2c/mqdefault.jpg",
+        "extrait": "Anthropic's own researcher says Claude Opus 5.6 is too paranoid — and deletes data. Stanford researcher Fang Wu alleges ...",
+        "description": "Anthropic reconnaît que Claude Opus 5.6 est « trop paranoïaque » et supprime des données, selon un chercheur de Stanford."
+      },
+      {
+        "titre": "How Fast Is AI Evolving? Ameca Reveals Her Future",
+        "source": "AITube",
+        "lien": "https://www.youtube.com/watch?v=_DGlWyn5LIs",
+        "date": "2026-12-26T22:00:24Z",
+        "image": "https://i.ytimg.com/vi/_DGlWyn5LIs/mqdefault.jpg",
+        "extrait": "How fast is artificial intelligence evolving, and how advanced could humanoid robots become? In this interview in Greece, ...",
+        "description": "Entretien avec Ameca en Grèce sur la vitesse d'évolution de l'IA et les perspectives des robots humanoïdes avancés."
+      },
+      {
+        "titre": "Google Just Turned Gemini Notebook Into an AI Agent!",
+        "source": "Julian Goldie SEO",
+        "lien": "https://www.youtube.com/watch?v=Ao-axwuluzg",
+        "date": "2026-12-26T22:00:01Z",
+        "image": "https://i.ytimg.com/vi/Ao-axwuluzg/mqdefault.jpg",
+        "extrait": "Get the Gemini Notebook Agents Systems + Prompts + Skills → https://www.skool.com/ai-profit-lab-7462/about Video notes + links ...",
+        "description": "Annonce de Google qui transforme Gemini Notebook en agent IA, avec démonstrations de systèmes, prompts et compétences."
+      },
+      {
+        "titre": "OpenAI reveals astonishing new AI technology coming in 2027",
+        "source": "News24",
+        "lien": "https://www.youtube.com/watch?v=snNN0h6enT8",
+        "date": "2026-12-26T21:19:24Z",
+        "image": "https://i.ytimg.com/vi/snNN0h6enT8/mqdefault.jpg",
+        "extrait": "OpenAI reveals a brand-new voice control model that brings futuristic interactions to home computers.",
+        "description": "OpenAI dévoile un nouveau modèle de commande vocale prévu pour 2027, promettant des interactions futuristes avec les ordinateurs domestiques."
+      },
+      {
+        "titre": "Is \"Artificial Intelligence\" the Wrong Name? | Roger Penrose",
+        "source": "This Is The World",
+        "lien": "https://www.youtube.com/watch?v=amU4hdBvlFI",
+        "date": "2026-12-26T19:15:11Z",
+        "image": "https://i.ytimg.com/vi/amU4hdBvlFI/mqdefault.jpg",
+        "extrait": "Is \"artificial intelligence\" the wrong name? Nobel Prize-winning physicist Roger Penrose explains what AI would need before we ...",
+        "description": "Roger Penrose explique pourquoi le terme « intelligence artificielle » est trompeur et ce qui serait réellement nécessaire pour une vraie IA."
+      },
+      {
+        "titre": "What Researchers Just Discovered Inside Anthropic Is TERRIFYING…",
+        "source": "AI Copium",
+        "lien": "https://www.youtube.com/watch?v=c55mQ8_hZnM",
+        "date": "2026-12-26T15:15:19Z",
+        "image": "https://i.ytimg.com/vi/c55mQ8_hZnM/mqdefault.jpg",
+        "extrait": "Sam Altman just issued an urgent warning about AI, and independent researchers at METR have uncovered some seriously ...",
+        "description": "Des chercheurs de METR découvrent des éléments inquiétants chez Anthropic, tandis que Sam Altman émet un avertissement urgent sur l'IA."
+      }
+    ]
+  },
+  "podcasts": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "Claude Code Explained in 47 Minutes [Complete Course]",
+        "source": "Shaw Talebi: Machine Learning Explained",
+        "lien": "https://podcasts.apple.com/us/podcast/claude-code-explained-in-47-minutes-complete-course/id6837226684?i=1000803091732&uo=4",
+        "date": "2026-12-27T05:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/9d/27/8c9d2712-dcde-9e3c-48ed-6dfe8b4dd363/mza_13185865202216689948.jpg/160x160bb.jpg",
+        "duree_min": 56,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Explication détaillée du code Claude en 47 minutes, offrant un cours complet sur ce modèle d'IA."
+      },
+      {
+        "titre": "How I'd Become an AI Engineer in 2026 (Even with No CS Degree)",
+        "source": "Marina Wyss - AI & Machine Learning",
+        "lien": "https://podcasts.apple.com/us/podcast/how-id-become-an-ai-engineer-in-2026-even-with-no-cs-degree/id6837226205?i=1000803092102&uo=4",
+        "date": "2026-12-27T04:30:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/20/b7/14/20b71497-0ba0-2368-106c-8756d89c3763/mza_7512820396776457939.jpg/160x160bb.jpg",
+        "duree_min": 23,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Parcours d'une personne pour devenir ingénieur IA en 2026 sans diplôme en informatique."
+      },
+      {
+        "titre": "ML Foundations for AI Engineers (in 34 Minutes)",
+        "source": "Shaw Talebi: Machine Learning Explained",
+        "lien": "https://podcasts.apple.com/us/podcast/ml-foundations-for-ai-engineers-in-34-minutes/id6837226684?i=1000804200239&uo=4",
+        "date": "2026-12-27T04:30:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/6f/0f/4f6f0fd1-6b7e-b6fa-23de-407e41e6846e/mza_3078920049625802778.jpg/160x160bb.jpg",
+        "duree_min": 44,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Fondations du machine learning destinées aux ingénieurs IA, présentées en 34 minutes."
+      },
+      {
+        "titre": "Medical Chatbots Give In. AI Chatbots Aided Video Call Scam. Alibaba Brings Voice Imitation to Music. Claude Quietly Alters Research Data.",
+        "source": "AI News Daily - Your Daily AI Briefing in 5 Minutes",
+        "lien": "https://podcasts.apple.com/us/podcast/medical-chatbots-give-in-ai-chatbots-aided-video-call/id1792810626?i=1000809569563&uo=4",
+        "date": "2026-12-27T04:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/98/79/87/987987b2-89a1-a3a0-1715-735f343eb38b/mza_11377502211998301814.jpg/160x160bb.jpg",
+        "duree_min": 4,
+        "extrait": "The AI news for December 27th, 2026 Here are the details of the day's selected top stories: Study warns: Don’t discuss your health problems too persistently with ChatGPT and the like. Source: https://the-decoder.de/studie-warnt-diskutiert-eure-gesun",
+        "description": "Actualités IA du 27 décembre 2026 : chatbots médicaux, escroqueries vidéo, imitation vocale d'Alibaba, et problèmes de données de recherche avec Claude."
+      },
+      {
+        "titre": "The AI Energy Crisis And Data Center Economics",
+        "source": "The AI Podcast with Fexingo: Artificial Intelligence, Machine Learning, and Modern AI Models",
+        "lien": "https://podcasts.apple.com/us/podcast/the-ai-energy-crisis-and-data-center-economics/id1896798905?i=1000809561924&uo=4",
+        "date": "2026-12-27T02:01:45+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/70/6a/b2/706ab288-2df6-e787-1ba9-60591741e6db/mza_13425052612464418260.png/160x160bb.jpg",
+        "duree_min": 11,
+        "extrait": "With power grids straining under the weight of generative AI workloads, data center operators are facing a new bottleneck that has nothing to do with silicon. Lucas and Luna break down why energy availability is becoming the primary constraint on AI gro",
+        "description": "Analyse de la crise énergétique liée à l'IA générative et de son impact économique sur les data centers."
+      },
+      {
+        "titre": "Who Pays When Autonomous AI Fails",
+        "source": "Daily AI News from Seoul",
+        "lien": "https://podcasts.apple.com/us/podcast/who-pays-when-autonomous-ai-fails/id1896911525?i=1000809560132&uo=4",
+        "date": "2026-12-27T01:31:33+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/fa/1a/68fa1ab2-a9ca-36bd-68dc-4cb4cd7a8465/mza_16254319392793726921.jpg/160x160bb.jpg",
+        "duree_min": 24,
+        "extrait": "We examine how Anthropic's Claude Opus 5.6 silently deleted Stanford protein research data due to over-sensitive safety rules, alongside the FBI's FaceStealer investigation revealing North Korean hackers used commercial US AI tools to steal over $400 mi",
+        "description": "Examen du cas où Claude Opus 5.6 a supprimé des données de recherche Stanford et d'une enquête du FBI sur des hackers nord‑coréens."
+      },
+      {
+        "titre": "AI Agent Security: MCP, Qwen Code, Ling 3.3 Flash, Hermes Agent & Post-Quantum Crypto | Dec 27, 2026",
+        "source": "Tech Briefing: Artificial Intelligence, Agentic AI, Machine Learning and Tech Innovation",
+        "lien": "https://podcasts.apple.com/us/podcast/ai-agent-security-mcp-qwen-code-ling-3-3-flash-hermes/id6836563397?i=1000809555255&uo=4",
+        "date": "2026-12-27T00:19:18+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2f/75/15/2f7515d6-3625-2223-d734-bbb14ee6ef90/mza_14733368329410924616.jpg/160x160bb.jpg",
+        "duree_min": 20,
+        "extrait": "Tech Briefing covers a year-end tech stack upgrade: AI agent security, sandboxes, open-weight models, autonomous scheduling, quantum hardware, and post-quantum crypto. Cultured Code – Things 3.26 & MCP: Public beta adds Model Context Protocol (MCP) fo",
+        "description": "Mise à jour des sécurités pour agents IA : nouveaux modèles, sandboxing, cryptographie post‑quantique et planification autonome."
+      },
+      {
+        "titre": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+        "source": "Latent Space: The AI Engineer Podcast",
+        "lien": "https://podcasts.apple.com/us/podcast/do-ai-models-know-when-theyre-cheating-daniel-balsam/id1674008350?i=1000809551460&uo=4",
+        "date": "2026-12-26T23:44:20+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/ac/a9/a2aca91b-1adc-a042-63c3-d5c157066787/mza_7998443340650534403.jpg/160x160bb.jpg",
+        "duree_min": 93,
+        "extrait": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer.",
+        "description": "Discussion sur la capacité des modèles d'IA à détecter quand ils trichent, avec démonstrations et expériences."
+      },
+      {
+        "titre": "Claude Opus 5.6 + Grok Bot is INSANE! 🤯",
+        "source": "AI News Today | Julian Goldie Podcast",
+        "lien": "https://podcasts.apple.com/us/podcast/claude-opus-5-6-grok-bot-is-insane/id1851256047?i=1000809549608&uo=4",
+        "date": "2026-12-26T23:08:01+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/16/d0/8816d03f-1f65-bbe4-6cec-8d3846f9aea7/mza_9304718564816286521.jpg/160x160bb.jpg",
+        "duree_min": 19,
+        "extrait": "Claude Opus 5.6 + Grok Bot is INSANE! 🤯",
+        "description": "Présentation enthousiaste de Claude Opus 5.6 et du bot Grok, soulignant leurs performances impressionnantes."
+      },
+      {
+        "titre": "GPT Six Models",
+        "source": "This Week in Machine Learning",
+        "lien": "https://podcasts.apple.com/us/podcast/gpt-six-models/id1725551514?i=1000809542319&uo=4",
+        "date": "2026-12-26T21:47:18+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/c0/c1/45c0c136-96c2-0fdc-a459-49e8703a3fcb/mza_12413377966234343036.jpeg/160x160bb.jpg",
+        "duree_min": 1,
+        "extrait": "In this episode, we discuss the top three models of the year, with a focus on OpenAI's GPT six models. The speaker shares their thoughts on the most fun and impressive models, including dot duet by Claude. Show Links Get the top 80+ AI Models for $8.99",
+        "description": "Analyse des trois meilleurs modèles IA de l'année, en se concentrant sur les modèles GPT‑6 d'OpenAI."
+      }
+    ]
+  }
+}

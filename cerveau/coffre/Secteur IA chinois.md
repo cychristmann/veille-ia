@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "concept"
-community: "Steam"
+community: "Veille France 2026-12-25 : Santé et bien‑être"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Steam
+  - community/Veille_France_2026-12-25__Santé_et_bienêtre
 ---
 
 # Secteur IA chinois
 
 ## Connections
-- [[Projet de loi américain KYC pour modèles IA open source]] - `conceptually_related_to` [EXTRACTED]
+- [[Projet de loi américain KYC]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Steam
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-25__Santé_et_bienêtre

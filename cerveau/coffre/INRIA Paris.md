@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "CASRAI"
+community: "Veille France 2026-12-03"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Veille_France_2026-12-03
 ---
 
 # INRIA Paris
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Justine Cassell]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CASRAI
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-03

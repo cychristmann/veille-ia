@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "document"
-community: "Xero"
+community: "Veille États-Unis 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Xero
+  - community/Veille_États-Unis_2026-12-02
 ---
 
 # Veille États-Unis 2026-12-02
 
-#graphify/document #graphify/EXTRACTED #community/Xero
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02

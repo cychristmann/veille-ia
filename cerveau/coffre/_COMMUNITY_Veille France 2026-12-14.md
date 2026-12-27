@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille France 2026-12-14
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI46]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[CNTXT]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Capgemini]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[JIEC]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Veille France 2026-12-14]] - document - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[FastAPI]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
+- [[LangGraph]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[OpenSearch]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Portfolio Agents]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[Redis]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[SqliteSaver]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
+- [[Uber Legal Redlining Agent]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +22,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-12-14
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-14]] - degree 8, connects to 4 communities

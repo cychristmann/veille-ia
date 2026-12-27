@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
-- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Informotion]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[ThinkingStreams]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

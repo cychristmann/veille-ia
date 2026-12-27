@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t1.md"
 type: "document"
-community: "FBI"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # Veille Chine 2026-12-15 : Modèles et plateformes IA
@@ -16,4 +16,4 @@ tags:
 - [[SenseNova 6.9 Flash]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

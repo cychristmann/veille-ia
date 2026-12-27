@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-24-2.md"
+source_file: "veilles/veille-ia-dev-2026-12-19-t3.md"
 type: "concept"
-community: "ASML"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/DeepSeek
 ---
 
 # AI Chips
@@ -14,4 +14,4 @@ tags:
 - [[EUV Lithography]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

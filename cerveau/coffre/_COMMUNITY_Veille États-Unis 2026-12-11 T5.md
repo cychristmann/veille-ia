@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille États-Unis 2026-12-11 T5
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
-- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
-- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Le Monde Pixels]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +20,11 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-11_T5
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-08]] - degree 3, connects to 1 community
+- [[Le Monde Pixels]] - degree 2, connects to 1 community

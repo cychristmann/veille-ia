@@ -21,7 +21,7 @@ members: 14
 - [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 - [[NVIDIA Kumo-Labs Tabular Model]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
 - [[Terminal Bench]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Veille Outils & code 2026-12-16]] - document - veilles/veille-ia-dev-2026-12-16-t1.md
+- [[Veille Outils & code 2026-12-16]] - document - veilles/veille-ia-dev-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +32,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
-- 1 edge to [[_COMMUNITY_AI Regulation]]
-- 1 edge to [[_COMMUNITY_FBI_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-11  Accélération et productivité IA]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Ascend]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 1 edge to [[_COMMUNITY_Ascend_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-12-16]] - degree 15, connects to 6 communities

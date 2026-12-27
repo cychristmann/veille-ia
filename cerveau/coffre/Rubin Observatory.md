@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-3.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Veille États-Unis 2026-12-25 T1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_États-Unis_2026-12-25_T1
 ---
 
 # Rubin Observatory
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Fable 5.2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25_T1

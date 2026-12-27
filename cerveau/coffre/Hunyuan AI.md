@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t6.md"
 type: "concept"
-community: "Siri"
+community: "HomeView"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Siri
+  - community/HomeView
 ---
 
 # Hunyuan AI
@@ -14,4 +14,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-25]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Siri
+#graphify/concept #graphify/EXTRACTED #community/HomeView

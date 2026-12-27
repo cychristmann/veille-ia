@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0082.md"
 type: "concept"
-community: "ICAID"
+community: "Filiale OpenAI Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Filiale_OpenAI_Chine
 ---
 
 # Filiale OpenAI Chine
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [INFERRED]
 - [[Shanghai]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Filiale_OpenAI_Chine

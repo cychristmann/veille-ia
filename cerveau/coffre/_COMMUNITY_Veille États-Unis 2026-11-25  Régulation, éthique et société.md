@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Banking AI Governance]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[MIIT 2027 Task List (AI, 6G, Data Centers)]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[Mianyang AI Supermarket]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[RayNeo AI Glasses Market]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[Suzhou AI Economic Impact]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[Veille Chine 2026-12-26  Industrie, Équipements et Infras]] - document - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[CISA Warning on Agentic Offensive Frameworks]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[EU AI Act Nudification Ban]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[Microsoft CyberStrikeAI ISP Breach]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[NSA Post-Quantum Cryptography Advisory]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[Patients Before Algorithms Act]] - concept - veilles/veille-ia-us-2026-12-02-t1.md
+- [[Veille États-Unis 2026-12-02  Régulation et politique]] - document - veilles/veille-ia-us-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 

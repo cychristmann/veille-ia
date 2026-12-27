@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI-powered Hacking]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
-- [[Rogue AI Agents]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
-- [[Veille États-Unis 2026-12-20  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-20-t2.md
+- [[Agent Identity Authority]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Saviynt]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Veille Sécurité IA 2026-12-14  Produits et stratégies de sécurisation des agents IA]] - document - veilles/veille-ia-sec-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

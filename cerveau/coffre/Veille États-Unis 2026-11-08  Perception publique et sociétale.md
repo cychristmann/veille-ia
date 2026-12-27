@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
+community: "Veille France 2026-11-18 (T5)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+  - community/Veille_France_2026-11-18_T5
 ---
 
 # Veille États-Unis 2026-11-08 : Perception publique et sociétale
@@ -15,4 +15,4 @@ tags:
 - [[tech-insider.org]] - `cites` [EXTRACTED]
 - [[vr.org]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-18_T5

@@ -1,17 +1,20 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
-type: "concept"
-community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
+source_file: "veilles/veille-ia-fr-2026-12-27-t3.md"
+type: "document"
+community: "Veille France 2026-12-26"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+  - community/Veille_France_2026-12-26
 ---
 
 # Le Figaro
 
 ## Connections
+- [[Disney]] - `references` [EXTRACTED]
 - [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - `references` [EXTRACTED]
+- [[Netflix]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - `cites` [EXTRACTED]
+- [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-26

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t2.md"
 type: "document"
-community: "Samsung"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Samsung
+  - community/Veille_Chine_2026-12-15
 ---
 
 # Veille États-Unis 2026-12-07 : Marchés & finance
@@ -22,4 +22,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Samsung
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

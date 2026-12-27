@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS AgentCore]] - concept - veilles/veille-ia-dev-2026-12-03-t4.md
-- [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - document - veilles/veille-ia-dev-2026-12-03-t4.md
+- [[AI Security Regulation]] - concept - veilles/veille-ia-sec-2026-12-13-t5.md
+- [[Veille Sécurité IA 2026-12-13 (T5)]] - document - veilles/veille-ia-sec-2026-12-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

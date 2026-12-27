@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Veille Chine 2026-12-20 : Sécurité et risques"
+community: "Solana"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-20__Sécurité_et_risques
+  - community/Solana
 ---
 
 # NIQ and Similarweb
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic Commerce Measurement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20__Sécurité_et_risques
+#graphify/concept #graphify/EXTRACTED #community/Solana

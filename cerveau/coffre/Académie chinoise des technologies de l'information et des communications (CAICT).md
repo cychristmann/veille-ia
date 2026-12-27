@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t2.md"
 type: "concept"
-community: "MiniMax"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/DeepMind
 ---
 
 # Académie chinoise des technologies de l'information et des communications (CAICT)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MiniMax]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MiniMax
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

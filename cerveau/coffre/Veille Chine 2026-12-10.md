@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-11-20 : Impact sociétal et culturel"
+community: "Dell"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+  - community/Dell
 ---
 
 # Veille Chine 2026-12-10
@@ -19,4 +19,4 @@ tags:
 - [[McKinsey AI Report]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Dell

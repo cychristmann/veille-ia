@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
-- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
-- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
+- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Feuilleton  Exclusion de la musique générée par IA en Nouvelle-Zélande]] - document - feuilletons/f-0071.md
-- [[Fusemachines Inc.]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[HireFoundry.ai]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Musique générée par IA]] - concept - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Nouvelle-Zélande]] - concept - feuilletons/f-0071.md
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - document - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Waleed Diab]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[YouTube]] - code - dossiers/2026-12-08-3.md
+- [[Clubic]] - concept - feuilletons/f-0058.md
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
+- [[Gizmodo]] - document - feuilletons/f-0035.md
+- [[Mac4Ever]] - document - feuilletons/f-0035.md
+- [[MacGeneration]] - document - feuilletons/f-0035.md
+- [[Nacionale]] - document - feuilletons/f-0035.md
+- [[Science (Journal)]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
+- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_DeepSeek_3]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Google_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[YouTube]] - degree 8, connects to 4 communities
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - degree 4, connects to 2 communities
+- [[Science (Journal)]] - degree 4, connects to 3 communities
+- [[Clubic]] - degree 4, connects to 2 communities
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
+- [[Gizmodo]] - degree 2, connects to 1 community

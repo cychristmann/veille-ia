@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Astra 6.2"
+community: "Cohere Transcribe 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Astra_62
+  - community/Cohere_Transcribe_2
 ---
 
 # Cailianshe
 
-#graphify/concept #graphify/EXTRACTED #community/Astra_62
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcribe_2

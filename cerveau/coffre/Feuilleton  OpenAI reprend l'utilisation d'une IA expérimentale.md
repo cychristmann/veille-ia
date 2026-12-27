@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0102.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "EIM1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/EIM1
 ---
 
 # Feuilleton : OpenAI reprend l'utilisation d'une IA expérimentale
@@ -14,4 +14,4 @@ tags:
 - [[EIM1]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/EIM1

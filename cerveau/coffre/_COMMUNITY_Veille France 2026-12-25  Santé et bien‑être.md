@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[JMIR IA]] - concept - veilles/veille-ia-fr-2026-12-25-t2.md
-- [[Science]] - concept - veilles/veille-ia-fr-2026-12-25-t2.md
-- [[Veille France 2026-12-25  Santé et bien‑être]] - document - veilles/veille-ia-fr-2026-12-25-t2.md
+- [[Projet de loi américain KYC]] - concept - feuilletons/f-0079.md
+- [[Projet de loi américain KYC pour modèles IA open source]] - document - feuilletons/f-0079.md
+- [[Secteur IA chinois]] - concept - feuilletons/f-0079.md
 
 ## Live Query (requires Dataview plugin)
 

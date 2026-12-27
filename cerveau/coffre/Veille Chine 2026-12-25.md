@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t5.md"
 type: "document"
-community: "Siri"
+community: "HomeView"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Siri
+  - community/HomeView
 ---
 
 # Veille Chine 2026-12-25
@@ -15,4 +15,4 @@ tags:
 - [[Hunyuan AI]] - `references` [EXTRACTED]
 - [[Rabbit R1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Siri
+#graphify/document #graphify/EXTRACTED #community/HomeView

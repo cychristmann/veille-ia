@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Veille France 2026-11-27 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
-- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Banking AI Governance]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[MIIT 2027 Task List (AI, 6G, Data Centers)]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Mianyang AI Supermarket]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[RayNeo AI Glasses Market]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Suzhou AI Economic Impact]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Veille Chine 2026-12-26  Industrie, Équipements et Infras]] - document - veilles/veille-ia-cn-2026-12-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 

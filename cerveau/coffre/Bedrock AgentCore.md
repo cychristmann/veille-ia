@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Opus 5.5"
+community: "Veille Outils & code 2026-11-12 : Déploiement et infrastructure IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Opus_55
+  - community/Veille_Outils__code_2026-11-12__Déploiement_et_infrastructure_IA
 ---
 
 # Bedrock AgentCore
@@ -30,4 +30,4 @@ tags:
 - [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-25 (T3)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Opus_55
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12__Déploiement_et_infrastructure_IA

@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Axios]] - document - dossiers/2026-12-15-3.md
-- [[BSD Rank Conjecture]] - concept - feuilletons/f-0101.md
-- [[Clay Institute]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
-- [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - document - dossiers/2026-12-15-3.md
-- [[Feuilleton OpenAI BSD Conjecture]] - document - feuilletons/f-0101.md
-- [[Le Figaro]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Startup Fortune]] - concept - feuilletons/f-0101.md
-- [[techflowpost.com]] - document - dossiers/2026-12-15-3.md
-- [[unite.ai]] - document - dossiers/2026-12-15-3.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 
 ## Top bridge nodes
-- [[Feuilleton OpenAI BSD Conjecture]] - degree 4, connects to 1 community
-- [[BSD Rank Conjecture]] - degree 3, connects to 1 community
-- [[Clay Institute]] - degree 2, connects to 1 community
-- [[Le Figaro]] - degree 2, connects to 1 community
+- [[GPT-4.1]] - degree 2, connects to 1 community
+- [[KAIST]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

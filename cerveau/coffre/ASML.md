@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "concept"
-community: "ASML"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Veille_Chine_2026-12-15
 ---
 
 # ASML
@@ -30,4 +30,4 @@ tags:
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 - [[Zeiss]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

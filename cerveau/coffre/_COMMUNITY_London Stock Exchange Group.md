@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Cryptopolitan]] - concept - dossiers/2026-12-17-1.md
-- [[Dossier Poursuites des États américains contre les géants de l'IA]] - document - dossiers/2026-12-17-1.md
-- [[Radio-Canada]] - concept - dossiers/2026-12-17-1.md
+- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-15-t1.md"
 type: "concept"
-community: "NSA"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Meta
 ---
 
 # Lovesac
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Agents]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/Meta

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0067.md"
 type: "concept"
-community: "NSA"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/NSA
+  - community/DeepMind
 ---
 
 # Cryptographie post-quantique
@@ -21,4 +21,4 @@ tags:
 - [[RSA 2048 bits]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/NSA
+#graphify/concept #graphify/INFERRED #community/DeepMind

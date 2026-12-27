@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Dossier: Intensification des cyberattaques assistées par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
 ---
 
 # Dossier: Intensification des cyberattaques assistées par IA
@@ -13,11 +13,10 @@ tags:
 ## Connections
 - [[AI is helping power large-scale cyberattacks. What can be done about them]] - `cites` [EXTRACTED]
 - [[AI-Powered Tools Fuel Healthcare Cyber Attacks in Connecticut]] - `cites` [EXTRACTED]
+- [[ARTEX]] - `references` [EXTRACTED]
 - [[Allstate]] - `references` [EXTRACTED]
-- [[Artex (IA Tool)]] - `references` [EXTRACTED]
-- [[Artex (outil de piratage)]] - `references` [EXTRACTED]
 - [[Cierant Corporation]] - `references` [EXTRACTED]
 - [[Hôpital Brockton]] - `references` [EXTRACTED]
 - [[In AI-powered cyberattacks, it’s all about speed]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/document #graphify/EXTRACTED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA

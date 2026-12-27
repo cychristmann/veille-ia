@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Feuilleton: Amazon lève 13 milliards de dollars
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [['The King and AI' and 'Cancer waiting time target missed']] - concept - veilles/veille-ia-us-2026-12-26-t6.md
+- [[2026 was the year AI pace-quitting became a thing]] - concept - veilles/veille-ia-us-2026-12-26-t6.md
+- [[Banks face surge in cyberattacks powered by artificial intelligence]] - concept - veilles/veille-ia-us-2026-12-26-t6.md
+- [[Hyperliquid]] - concept - veilles/veille-ia-us-2026-12-26-t3.md
+- [[OpenAI's Sam Altman warns AI has reached turning point]] - concept - veilles/veille-ia-us-2026-12-26-t6.md
+- [[SentinelOne]] - concept - veilles/veille-ia-us-2026-12-26-t3.md
+- [[Veille États-Unis 2026-12-26]] - document - veilles/veille-ia-us-2026-12-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek_1]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-18 (t7)]]
 
 ## Top bridge nodes
-- [[Débats à Saint-Tropez]] - degree 5, connects to 1 community
+- [[Veille États-Unis 2026-12-26]] - degree 11, connects to 5 communities
+- [[Hyperliquid]] - degree 2, connects to 1 community

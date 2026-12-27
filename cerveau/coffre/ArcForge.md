@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Crunchbase"
+community: "ARC Mesh"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Crunchbase
+  - community/ARC_Mesh
 ---
 
 # ArcForge
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARC Mesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Crunchbase
+#graphify/code #graphify/EXTRACTED #community/ARC_Mesh

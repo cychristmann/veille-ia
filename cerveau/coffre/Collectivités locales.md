@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t3.md"
 type: "concept"
-community: "Copilot"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Copilot
+  - community/Veille_France_2026-11-20
 ---
 
 # Collectivités locales
@@ -14,4 +14,4 @@ tags:
 - [[Département du Var]] - `conceptually_related_to` [INFERRED]
 - [[Métropole toulonnaise]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Copilot
+#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-20

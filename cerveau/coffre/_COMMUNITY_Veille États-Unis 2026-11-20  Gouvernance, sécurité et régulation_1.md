@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-20 : Gouvernance, sécurité et régulation
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
-- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
-- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Air Space Intelligence]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[Portland City Council]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[SMART]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[Veille États-Unis 2026-12-19  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 

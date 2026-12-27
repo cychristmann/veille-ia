@@ -13,8 +13,8 @@ tags:
 ## Connections
 - [[AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC]] - `references` [EXTRACTED]
 - [[AI, quantum tech threaten Bitcoin’s cryptographic security]] - `references` [EXTRACTED]
+- [[ARTEX AI framework]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
-- [[Artex AI Framework]] - `references` [EXTRACTED]
 - [[CIA and FBI Network Breaches]] - `references` [EXTRACTED]
 - [[CME Group]] - `references` [EXTRACTED]
 - [[Federal Reserve Bank of San Francisco]] - `references` [EXTRACTED]

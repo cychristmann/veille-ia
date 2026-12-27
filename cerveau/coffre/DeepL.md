@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Meshy"
+community: "Oaktree"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meshy
+  - community/Oaktree
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/Meshy
+#graphify/concept #graphify/EXTRACTED #community/Oaktree

@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Taotian Group
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Pentera]] - concept - veilles/veille-ia-sec-2026-12-12-t2.md
-- [[VERIMORPH]] - concept - veilles/veille-ia-sec-2026-12-11-t3.md
-- [[Veille Sécurité IA 2026-12-11 T3]] - document - veilles/veille-ia-sec-2026-12-11-t3.md
-- [[Veille Sécurité IA 2026-12-12 T2]] - document - veilles/veille-ia-sec-2026-12-12-t2.md
+- [[Lv Chengfei (Lv Xing)]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Taotian Group]] - concept - veilles/veille-ia-cn-2026-11-27-t5.md
+- [[Veille Chine 2026-11-27  Éducation, recherche et société]] - document - veilles/veille-ia-cn-2026-11-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 

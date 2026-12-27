@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-16-1.md"
 type: "concept"
-community: "ConnectWise"
+community: "Meshy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ConnectWise
+  - community/Meshy
 ---
 
 # ConnectWise
 
-#graphify/concept #graphify/EXTRACTED #community/ConnectWise
+#graphify/concept #graphify/EXTRACTED #community/Meshy

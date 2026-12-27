@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Dossier : Gouvernance sécurisée des agents IA en entreprise
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - document - dossiers/2026-12-09-2.md
-- [[Dossier  Prolifération des agents IA en entreprise]] - document - dossiers/2026-12-08-1.md
-- [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
-- [[Journal du Net]] - document - dossiers/2026-11-18-1.md
-- [[Okta]] - code - feuilletons/f-0076.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Australie]] - code - feuilletons/f-0030.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Reuters]] - concept - feuilletons/f-0065.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,20 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Greenlight]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_AI Regulation]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société_1]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20_1]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-26  Économie et Médias]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Chine]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_ANSSI_1]]
+- 1 edge to [[_COMMUNITY_Adobe Creative Cloud]]
 
 ## Top bridge nodes
-- [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 4 communities
-- [[Boursorama]] - degree 4, connects to 3 communities
-- [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - degree 6, connects to 2 communities
-- [[Okta]] - degree 3, connects to 1 community
-- [[Journal du Net]] - degree 2, connects to 1 community
+- [[Reuters]] - degree 7, connects to 5 communities
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 2 communities
+- [[The Korea Herald]] - degree 2, connects to 1 community

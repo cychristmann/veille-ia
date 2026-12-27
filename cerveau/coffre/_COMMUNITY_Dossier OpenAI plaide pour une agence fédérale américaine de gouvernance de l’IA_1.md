@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Amazon Bedrock Trusted Access API]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Attentive Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Snowflake Marketplace]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Strands Decider v2]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Veille Outils & code 2026-11-24 (T3)]] - document - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[Axios]] - document - dossiers/2026-12-15-3.md
+- [[BSD Rank Conjecture]] - concept - feuilletons/f-0101.md
+- [[Clay Institute]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - document - dossiers/2026-12-15-3.md
+- [[Feuilleton OpenAI BSD Conjecture]] - document - feuilletons/f-0101.md
+- [[Startup Fortune]] - concept - feuilletons/f-0101.md
+- [[techflowpost.com]] - document - dossiers/2026-12-15-3.md
+- [[unite.ai]] - document - dossiers/2026-12-15-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
 
 ## Top bridge nodes
-- [[Amazon Bedrock Trusted Access API]] - degree 2, connects to 1 community
+- [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - degree 4, connects to 1 community
+- [[Feuilleton OpenAI BSD Conjecture]] - degree 4, connects to 1 community
+- [[BSD Rank Conjecture]] - degree 3, connects to 1 community
+- [[Clay Institute]] - degree 2, connects to 1 community

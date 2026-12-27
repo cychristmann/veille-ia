@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-24 : Marchés financiers & Investissements"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Dossier : Intensification des cyberattaques alimentées par l'IA
@@ -18,4 +18,4 @@ tags:
 - [[Office fédéral de la cybersécurité (OFCS)]] - `references` [EXTRACTED]
 - [[RevueTech]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-24__Marchés_financiers__Investissements
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

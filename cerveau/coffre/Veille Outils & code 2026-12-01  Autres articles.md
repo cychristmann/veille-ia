@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique"
+community: "Dell"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+  - community/Dell
 ---
 
 # Veille Outils & code 2026-12-01 : Autres articles
@@ -18,4 +18,4 @@ tags:
 - [[Raspberry Pi OS Security]] - `references` [EXTRACTED]
 - [[Weight2Shell Backdoor]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+#graphify/document #graphify/EXTRACTED #community/Dell

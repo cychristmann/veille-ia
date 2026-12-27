@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-28 : Infrastructure et calcul"
+community: "Veille États-Unis 2026-11-13 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+  - community/Veille_États-Unis_2026-11-13__Autres_articles
 ---
 
 # Keyrus
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-28__Infrastructure_et_calcul
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles

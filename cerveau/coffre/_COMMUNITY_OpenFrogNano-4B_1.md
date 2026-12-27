@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
-- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[OpenFrogNano-4B]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
+- [[Qwen3.5-4]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

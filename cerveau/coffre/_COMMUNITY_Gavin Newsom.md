@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community

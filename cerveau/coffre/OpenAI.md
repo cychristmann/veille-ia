@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0019.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+type: "concept"
 community: "ICAID"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/ICAID
 ---
@@ -104,7 +104,6 @@ tags:
 - [[Feuilleton OpenAI et Anthropic découvrent des failles cryptographiques critiques]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI visé par une enquête pénale]] - `references` [EXTRACTED]
 - [[Feuilleton Poursuites judiciaires d'États américains contre les géants de l'IA]] - `references` [EXTRACTED]
-- [[Feuilleton Sam Altman intensifie ses appels à Washington]] - `references` [EXTRACTED]
 - [[Feuilleton Wall Street en déroute après la chute des sociétés liées à l'IA]] - `references` [EXTRACTED]
 - [[Filiale OpenAI Chine]] - `references` [INFERRED]
 - [[Fujitsu]] - `conceptually_related_to` [EXTRACTED]
@@ -248,6 +247,7 @@ tags:
 - [[Veille France 2026-12-24  Culture, médias et divertissement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-25 (T5)]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-25  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-27  Régulation, gouvernance et éthique de l’IA]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -257,6 +257,7 @@ tags:
 - [[Veille Outils & code 2026-12-01]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-27]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
@@ -293,4 +294,4 @@ tags:
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/ICAID

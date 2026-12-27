@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t5.md"
 type: "concept"
-community: "ICAID"
+community: "Martel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Martel
 ---
 
 # Li Feifei Team
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Martel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Martel

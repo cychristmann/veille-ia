@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-26"
+community: "Veille France 2026-12-14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Veille_France_2026-12-14
 ---
 
 # SqliteSaver
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LangGraph]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-14

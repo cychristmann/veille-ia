@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-08 : Innovation technologique et standards"
+community: "Veille États-Unis 2026-11-22 : Régulation, politique et éthique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+  - community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
 ---
 
 # Tevai Clavel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique

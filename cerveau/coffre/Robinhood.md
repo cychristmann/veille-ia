@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "concept"
-community: "GemJam"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GemJam
+  - community/Tuhao_Yingyuan
 ---
 
 # Robinhood
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trading MCP Server]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GemJam
+#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan

@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-26 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-27 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -24,14 +24,18 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-26 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-27 : répond, mais rien publié depuis le 2018-09-23"
+   },
+   "雷峰网": {
+    "depuis": "2026-12-27",
+    "motif": "en panne 3 nuits d'affilée"
    }
   },
   "us": {
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-26 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-27 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -55,7 +59,7 @@
    "Embrace The Red": {
     "depuis": "2026-12-15",
     "motif": "abandonné : aucun article publié depuis le 2026-10-13",
-    "dernier_essai": "2026-12-26 : répond, mais rien publié depuis le 2026-10-13"
+    "dernier_essai": "2026-12-27 : répond, mais rien publié depuis le 2026-10-13"
    }
   }
  },
@@ -950,6 +954,33 @@
    "motif": "dernière recherche il y a 8 jours",
    "raison": "Découvrir de nouveaux médias pour la Chine afin d’augmenter les liens directs et remplacer la source en panne.",
    "resultat": "mis à l'essai : Windows Forum (Outils & code), Futurism (États-Unis)"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "annuler_reglage",
+   "section": "sec",
+   "source": "fenêtre de collecte (heures) 48 → 72",
+   "motif": "score 80.6/100 sur 5 nuits, contre 81.3 avant (-0.7 ; gain exigé : +2.6)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-27",
+   "action": "pause",
+   "section": "cn",
+   "source": "雷峰网",
+   "motif": "en panne 3 nuits d'affilée",
+   "raison": "雷峰网 est en panne depuis trois nuits, ce qui réduit le taux de liens directs en Chine ; le mettre en pause évite de compter des articles incomplets.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-27",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "fenêtre de collecte (heures) 24 → 36",
+   "motif": "score actuel 71.6/100",
+   "raison": "Allonger la fenêtre de collecte pour la Chine (24 h → 36 h) devrait permettre de récupérer plus d'articles récents et d'augmenter le pourcentage de liens directs.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -969,10 +1000,6 @@
   }
  },
  "lecons": [
-  {
-   "date": "2026-12-08",
-   "texte": "Surveiller quotidiennement la disponibilité des sources permet d'identifier rapidement les médias en panne et de les remplacer avant qu'ils n'impactent la qualité de la veille."
-  },
   {
    "date": "2026-12-09",
    "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
@@ -1008,6 +1035,10 @@
   {
    "date": "2026-12-24",
    "texte": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes."
+  },
+  {
+   "date": "2026-12-27",
+   "texte": "Lorsque le taux de liens directs chute brutalement dans une section, il faut immédiatement élargir la fenêtre de collecte et chercher de nouveaux médias afin de restaurer la qualité de la veille."
   }
  ],
  "derniere_decouverte": "2026-12-26",
@@ -1015,7 +1046,8 @@
   "cn": {
    "part_google": 1.0,
    "marge": 1.5,
-   "garantie": 0.4
+   "garantie": 0.4,
+   "heures_min": 36
   },
   "dev": {
    "part_google": 0.35,
@@ -1035,19 +1067,10 @@
   },
   "sec": {
    "marge": 1.5,
-   "heures_min": 72
+   "heures_min": 48
   }
  },
  "experiences": {
-  "sec": {
-   "param": "heures_min",
-   "avant": 48,
-   "apres": 72,
-   "base": 81.3,
-   "seuil": 2.6,
-   "depuis": "2026-12-22",
-   "hypothese": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA."
-  },
   "us": {
    "param": "heures_min",
    "avant": 24,
@@ -1056,6 +1079,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-23",
    "hypothese": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs."
+  },
+  "cn": {
+   "param": "heures_min",
+   "avant": 24,
+   "apres": 36,
+   "base": 71.6,
+   "seuil": 2.0,
+   "depuis": "2026-12-27",
+   "hypothese": "Allonger la fenêtre de collecte pour la Chine (24 h → 36 h) devrait permettre de récupérer plus d'articles récents et d'augmenter le pourcentage de liens directs."
   }
  },
  "experiences_passees": [
@@ -1325,6 +1357,19 @@
    "section": "cn",
    "fin": "2026-12-26",
    "score_apres": 72.2,
+   "verdict": "annule"
+  },
+  {
+   "param": "heures_min",
+   "avant": 48,
+   "apres": 72,
+   "base": 81.3,
+   "seuil": 2.6,
+   "depuis": "2026-12-22",
+   "hypothese": "Allonger la fenêtre de collecte à 48 → 72 h devrait permettre de récupérer plus d'articles et d'améliorer le score de la section Sécurité IA.",
+   "section": "sec",
+   "fin": "2026-12-27",
+   "score_apres": 80.6,
    "verdict": "annule"
   }
  ],

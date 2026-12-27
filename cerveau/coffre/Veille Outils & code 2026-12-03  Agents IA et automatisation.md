@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t4.md"
 type: "document"
-community: "米哈游"
+community: "ANSSI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/米哈游
+  - community/ANSSI
 ---
 
 # Veille Outils & code 2026-12-03 : Agents IA et automatisation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AWS AgentCore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/米哈游
+#graphify/document #graphify/EXTRACTED #community/ANSSI

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Geoffrey Irving
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Advanced Micro-Fabrication Equipment]] - concept - dossiers/2026-12-26-2.md
+- [[Japan's draft budget for robot AI]] - concept - veilles/veille-ia-us-2026-12-25-t6.md
+- [[Veille États-Unis 2026-12-25]] - document - veilles/veille-ia-us-2026-12-25-t6.md
 
 ## Live Query (requires Dataview plugin)
 

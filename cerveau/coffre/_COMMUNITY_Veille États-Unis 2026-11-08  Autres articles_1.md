@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Culture Numérique]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
-- [[Tongji University (同济大学)]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
-- [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - document - veilles/veille-ia-cn-2026-11-24-t5.md
+- [[Anthropic findings add urgency to post-quantum crypto migration plans]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Nebula UND pilot program]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Opinion  An AI ban is a terrible idea. Just look at Dune.]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Veille États-Unis 2026-12-15]] - document - veilles/veille-ia-us-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

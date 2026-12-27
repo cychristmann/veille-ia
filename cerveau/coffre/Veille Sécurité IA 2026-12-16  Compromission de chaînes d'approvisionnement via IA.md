@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t2.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "GPT-6 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/GPT-6_Astra
 ---
 
 # Veille Sécurité IA 2026-12-16 : Compromission de chaînes d'approvisionnement via IA
@@ -15,4 +15,4 @@ tags:
 - [[DEUTZ SerDia]] - `references` [EXTRACTED]
 - [[Vite dev server]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra

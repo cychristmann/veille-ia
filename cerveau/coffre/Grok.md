@@ -21,6 +21,7 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-20  Applications et produits IA]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-27 (T3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 

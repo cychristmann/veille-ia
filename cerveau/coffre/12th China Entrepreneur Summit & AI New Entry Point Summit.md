@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t6.md"
 type: "concept"
-community: "12th China Entrepreneur Summit & AI New Entry Point Summit"
+community: "AlphaProof Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/12th_China_Entrepreneur_Summit__AI_New_Entry_Point_Summit
+  - community/AlphaProof_Code
 ---
 
 # 12th China Entrepreneur Summit & AI New Entry Point Summit
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/12th_China_Entrepreneur_Summit__AI_New_Entry_Point_Summit
+#graphify/concept #graphify/EXTRACTED #community/AlphaProof_Code

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "Veille France 2026-12-11"
+community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
 ---
 
 # Australie
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Reuters]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/code #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise

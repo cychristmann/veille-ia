@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  Microsoft alerte sur risque d'accident IA imminent]] - document - feuilletons/f-0096.md
-- [[Surveillance des risques IA]] - concept - feuilletons/f-0096.md
+- [[AI in Health and Wellness]] - concept - veilles/veille-ia-us-2026-11-20-t2.md
+- [[Veille États-Unis 2026-11-20  Applications santé et bien‑être]] - document - veilles/veille-ia-us-2026-11-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

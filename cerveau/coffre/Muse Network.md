@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Meta]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-23  Agents et systèmes autonomes]] - `cites` [EXTRACTED]
+- [[Veille France 2026-12-27  Autres articles]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-23__Agents_et_systèmes_autonomes

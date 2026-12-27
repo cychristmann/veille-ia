@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t2.md"
 type: "document"
-community: "Zscaler"
+community: "DOJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Zscaler
+  - community/DOJ
 ---
 
 # Veille États-Unis 2026-12-17 : Sécurité et sûreté de l'IA
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[PromptArmor]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Zscaler
+#graphify/document #graphify/EXTRACTED #community/DOJ

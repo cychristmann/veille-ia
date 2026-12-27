@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t6.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Blaze AutoPose 2.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Blaze_AutoPose_20
 ---
 
 # Conférence sur l'IA et la parentalité à Lanta
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Blaze_AutoPose_20

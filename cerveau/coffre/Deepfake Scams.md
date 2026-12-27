@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-24-t5.md"
 type: "concept"
-community: "Deepfake Scams"
+community: "LLM 0.37.3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deepfake_Scams
+  - community/LLM_0373
 ---
 
 # Deepfake Scams
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-24  Deepfake et ingénierie sociale]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Deepfake_Scams
+#graphify/concept #graphify/EXTRACTED #community/LLM_0373

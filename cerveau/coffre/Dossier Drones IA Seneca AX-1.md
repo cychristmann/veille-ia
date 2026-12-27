@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "document"
-community: "Cisco"
+community: "Discovery Loop"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Discovery_Loop
 ---
 
 # Dossier: Drones IA Seneca AX-1
@@ -13,8 +13,8 @@ tags:
 ## Connections
 - [[AI Firefighting Drones Are Taking Off]] - `cites` [EXTRACTED]
 - [[Fighting Wildfires Before They Spread]] - `cites` [EXTRACTED]
-- [[Seneca AX-1]] - `references` [EXTRACTED]
+- [[Seneca AX-1 Drone]] - `references` [EXTRACTED]
 - [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - `cites` [EXTRACTED]
 - [[claimsjournal.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cisco
+#graphify/document #graphify/EXTRACTED #community/Discovery_Loop

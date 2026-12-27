@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[星之低语]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[米哈游]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[UpToDate Expert AI]] - concept - veilles/veille-ia-us-2026-12-25-t5.md
+- [[Veille États-Unis 2026-12-25  Santé et médecine]] - document - veilles/veille-ia-us-2026-12-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 

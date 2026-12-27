@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Amine Benyamina]] - concept - dossiers/2026-11-24-3.md
-- [[Comité d'experts français]] - concept - dossiers/2026-11-24-3.md
-- [[Raphaël Gaillard]] - concept - dossiers/2026-11-24-3.md
-- [[Shiptify]] - concept - veilles/veille-ia-fr-2026-11-24-t4.md
-- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - document - veilles/veille-ia-fr-2026-11-24-t4.md
-- [[eBay]] - concept - dossiers/2026-11-24-3.md
+- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[The New York Times]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
+- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - degree 4, connects to 2 communities
-- [[Comité d'experts français]] - degree 4, connects to 1 community
+- [[The New York Times]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community

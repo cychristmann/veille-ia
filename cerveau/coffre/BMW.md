@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0062.md"
+source_file: "veilles/veille-ia-fr-2026-12-03-t1.md"
 type: "concept"
 community: "Alliance européenne de l'IA industrielle"
 tags:

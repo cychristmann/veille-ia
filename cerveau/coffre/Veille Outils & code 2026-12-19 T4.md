@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-19-t4.md"
 type: "document"
-community: "AI Regulation"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Regulation
+  - community/Veille_France_2026-12-05
 ---
 
 # Veille Outils & code 2026-12-19 T4
@@ -19,4 +19,4 @@ tags:
 - [[Rattle]] - `references` [EXTRACTED]
 - [[ai-inventory]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Regulation
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05

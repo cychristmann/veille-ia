@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t6.md"
 type: "document"
-community: "Dossier: L’IA comme solution à la pénurie de compétences"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Veille Chine 2026-11-14 : Outils, plateformes et applications IA
@@ -14,4 +14,4 @@ tags:
 - [[DeepSeek API]] - `references` [EXTRACTED]
 - [[Moomoo AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

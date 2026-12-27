@@ -1,17 +1,17 @@
 ---
-source_file: "dossiers/2026-12-15-1.md"
+source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "FBI"
+community: "Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Chine
 ---
 
 # Chine
 
 ## Connections
-- [[Artex (IA Tool)]] - `conceptually_related_to` [INFERRED]
+- [[ARTEX]] - `conceptually_related_to` [INFERRED]
 - [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Projet de loi limitant l'accès aux puces IA pour la Chine]] - `conceptually_related_to` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[Veille Chine 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05  IA industrielle et économique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Chine

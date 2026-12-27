@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
 type: "code"
-community: "Adobe Creative Cloud"
+community: "Claude"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Adobe_Creative_Cloud
+  - community/Claude
 ---
 
 # Cognizant
@@ -15,4 +15,4 @@ tags:
 - [[Travelport]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Adobe_Creative_Cloud
+#graphify/code #graphify/EXTRACTED #community/Claude

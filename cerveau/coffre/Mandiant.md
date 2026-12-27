@@ -1,16 +1,17 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
+source_file: "dossiers/2026-12-27-1.md"
 type: "concept"
-community: "Google"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Mandiant
 
 ## Connections
 - [[Google]] - `references` [EXTRACTED]
+- [[exploit_agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-14-1.md"
-type: "concept"
-community: "Gemini"
+source_file: "dossiers/2026-12-20-1.md"
+type: "document"
+community: "ICAID"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/ICAID
 ---
 
 # boursorama.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ICAID]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/ICAID

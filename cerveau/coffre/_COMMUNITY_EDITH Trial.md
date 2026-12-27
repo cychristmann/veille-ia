@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GitHub MCP Registry]] - concept - veilles/veille-ia-dev-2026-12-22-t5.md
-- [[cTrader]] - code - veilles/veille-ia-dev-2026-12-22-t5.md
+- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

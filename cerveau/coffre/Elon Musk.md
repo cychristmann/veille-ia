@@ -22,7 +22,9 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-27  Régulation, gouvernance et éthique de l’IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - `references` [EXTRACTED]
+- [[Yann LeCun]] - `conceptually_related_to` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
 #graphify/concept #graphify/EXTRACTED #community/Elon_Musk

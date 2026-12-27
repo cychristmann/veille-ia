@@ -1,16 +1,22 @@
 ---
 type: community
-members: 3
+members: 9
 ---
 
 # AI Impact on Finance and Markets
 
-**Members:** 3 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Impact on Finance and Markets]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
-- [[John Langford]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
-- [[Veille Chine 2026-11-14  Finance, investissement et IA]] - document - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Elvis Presley Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Eminem Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Engadget]] - concept - feuilletons/f-0002.md
+- [[Feuilleton  Suno AI poursuivi de nouveau pour violation de droits d’auteur]] - document - feuilletons/f-0002.md
+- [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Suno AI]] - concept - feuilletons/f-0002.md
+- [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Regulation]]
+- 1 edge to [[_COMMUNITY_Formal Verification]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
 
 ## Top bridge nodes
-- [[John Langford]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 1 community
+- [[Engadget]] - degree 3, connects to 1 community

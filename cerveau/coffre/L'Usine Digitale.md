@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "document"
-community: "Agent Effectiveness"
+community: "Phai-E1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agent_Effectiveness
+  - community/Phai-E1
 ---
 
 # L'Usine Digitale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Discovery Loop lève 1,2 milliard]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agent_Effectiveness
+#graphify/document #graphify/EXTRACTED #community/Phai-E1

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cheops Technology]] - code - feuilletons/f-0076.md
+- [[france24.com]] - document - dossiers/2026-12-20-1.md
 
 ## Live Query (requires Dataview plugin)
 

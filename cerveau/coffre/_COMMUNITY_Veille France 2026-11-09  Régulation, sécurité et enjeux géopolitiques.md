@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[MIT + NO CLAUDE license]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[大华股份]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

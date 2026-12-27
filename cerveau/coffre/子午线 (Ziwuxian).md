@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "concept"
-community: "大华股份"
+community: "DeepL"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/大华股份
+  - community/DeepL
 ---
 
 # 子午线 (Ziwuxian)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[alphaXiv]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/大华股份
+#graphify/concept #graphify/EXTRACTED #community/DeepL

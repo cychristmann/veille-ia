@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "CASRAI"
+community: "Veille France 2026-12-03"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Veille_France_2026-12-03
 ---
 
 # Quartz en Français
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CASRAI
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-03

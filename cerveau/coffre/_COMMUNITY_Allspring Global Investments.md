@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Allspring Global Investments
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Brezhoweb]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
-- [[Marie Demers]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
-- [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 

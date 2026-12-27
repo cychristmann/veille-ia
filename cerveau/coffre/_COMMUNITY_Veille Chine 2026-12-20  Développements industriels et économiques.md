@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
-- [[Intelligence Artificielle]] - concept - feuilletons/f-0047.md
-- [[LibreOffice]] - concept - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[HPE AI Governance Tools]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[ScyllaDB]] - concept - veilles/veille-ia-dev-2026-12-04-t4.md
+- [[Veille Outils & code 2026-12-04  Infrastructure, gouvernance et sécurité de l’IA]] - document - veilles/veille-ia-dev-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 

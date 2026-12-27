@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-10 : Industries Créatives et Société"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # EUA calls for coordinated investment in AI-ready research data
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

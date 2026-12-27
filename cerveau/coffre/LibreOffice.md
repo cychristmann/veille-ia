@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-12-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-20 : Développements industriels et économiques"
+community: "Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques
+  - community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
 ---
 
 # LibreOffice
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Intelligence Artificielle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA

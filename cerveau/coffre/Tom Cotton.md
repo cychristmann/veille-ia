@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "AMD"
+community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
 ---
 
 # Tom Cotton
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[China]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AMD
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs

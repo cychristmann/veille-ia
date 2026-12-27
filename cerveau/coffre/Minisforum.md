@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-24 : Autres articles"
+community: "Veille France 2026-12-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-24__Autres_articles
+  - community/Veille_France_2026-12-18
 ---
 
 # Minisforum
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-24__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-18

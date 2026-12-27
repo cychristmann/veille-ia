@@ -11,7 +11,7 @@ tags:
 # CIA and FBI Network Breaches
 
 ## Connections
-- [[Artex AI Framework]] - `conceptually_related_to` [EXTRACTED]
+- [[ARTEX AI framework]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-05]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

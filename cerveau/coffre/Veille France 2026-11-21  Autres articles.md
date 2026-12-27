@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t6.md"
 type: "document"
-community: "AI Regulation"
+community: "Veille France 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Regulation
+  - community/Veille_France_2026-12-05
 ---
 
 # Veille France 2026-11-21 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Volatilité du marché liée à l'IA]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Regulation
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-05

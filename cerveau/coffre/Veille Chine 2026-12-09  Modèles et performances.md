@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t2.md"
 type: "document"
-community: "Enterprise RAG Systems"
+community: "Crunchbase"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Enterprise_RAG_Systems
+  - community/Crunchbase
 ---
 
 # Veille Chine 2026-12-09 : Modèles et performances
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Modèles d'IA et Benchmarks]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Enterprise_RAG_Systems
+#graphify/document #graphify/EXTRACTED #community/Crunchbase

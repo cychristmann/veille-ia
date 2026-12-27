@@ -115,6 +115,7 @@ tags:
 - [[Projet Kessel]] - `references` [EXTRACTED]
 - [[Puces IA Nvidia]] - `references` [EXTRACTED]
 - [[RTX Spark]] - `references` [EXTRACTED]
+- [[Rapid7]] - `references` [EXTRACTED]
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[Rivian]] - `references` [EXTRACTED]
 - [[Rubin]] - `references` [EXTRACTED]

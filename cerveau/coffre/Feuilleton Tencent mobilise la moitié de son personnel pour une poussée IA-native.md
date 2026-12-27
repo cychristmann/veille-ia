@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0014.md"
 type: "document"
-community: "Veille France 2026-11-18"
+community: "同花顺财经"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/同花顺财经
 ---
 
 # Feuilleton: Tencent mobilise la moitié de son personnel pour une poussée IA-native
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/document #graphify/EXTRACTED #community/同花顺财经

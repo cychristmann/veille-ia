@@ -28,10 +28,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 - 1 edge to [[_COMMUNITY_Commission LIBE]]
-- 1 edge to [[_COMMUNITY_Datasette]]
 - 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_2]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-02]] - degree 14, connects to 5 communities

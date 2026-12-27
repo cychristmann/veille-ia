@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-19-t5.md"
 type: "concept"
-community: "Veille France 2026-11-30 : Infrastructure et performances techniques"
+community: "Veille Outils & code 2026-12-15 T5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
+  - community/Veille_Outils__code_2026-12-15_T5
 ---
 
 # Gains de productivité de l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-19  Marché, productivité et perspectives économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T5

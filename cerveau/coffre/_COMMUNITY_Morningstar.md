@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SpaceXSI]] - concept - veilles/veille-ia-us-2026-12-09-t6.md
+- [[同花顺财经]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

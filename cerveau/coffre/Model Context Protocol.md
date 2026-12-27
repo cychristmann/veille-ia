@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-18-t1.md"
+type: "concept"
 community: "Model Context Protocol"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Model_Context_Protocol
 ---
@@ -15,6 +15,7 @@ tags:
 - [[AI Gateway]] - `references` [EXTRACTED]
 - [[ARGUS Assist]] - `references` [EXTRACTED]
 - [[ARGUS Assist MCP]] - `implements` [EXTRACTED]
+- [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude]] - `conceptually_related_to` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
@@ -45,4 +46,4 @@ tags:
 - [[Vercel]] - `references` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol

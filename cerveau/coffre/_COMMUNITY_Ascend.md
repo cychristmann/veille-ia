@@ -1,33 +1,22 @@
 ---
 type: community
-members: 20
+members: 9
 ---
 
 # Ascend
 
-**Members:** 20 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AI Infrastructure]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
-- [[Ascend]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[CUDA]] - concept - dossiers/2026-11-30-2.md
-- [[ChatPlayground AI]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
-- [[EvoInf]] - concept - veilles/veille-ia-cn-2026-12-18-t2.md
-- [[GLM]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[Go.AI]] - concept - veilles/veille-ia-fr-2026-12-15-t2.md
-- [[Hygon]] - concept - dossiers/2026-12-22-1.md
-- [[Infinigence AI]] - concept - veilles/veille-ia-cn-2026-12-18-t2.md
-- [[MetaX]] - concept - dossiers/2026-11-15-1.md
-- [[Michael Burry]] - concept - veilles/veille-ia-us-2026-11-27-t4.md
-- [[Moore Threads]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Oracle]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
-- [[Telecom Star]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[Thunderobot (雷神)]] - concept - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - document - veilles/veille-ia-cn-2026-11-20-t1.md
-- [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - document - veilles/veille-ia-cn-2026-11-24-t4.md
-- [[Veille France 2026-12-15  Financement, investissements et marché]] - document - veilles/veille-ia-fr-2026-12-15-t2.md
-- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - document - veilles/veille-ia-us-2026-11-27-t4.md
-- [[iFlytek Spark]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[Airia Control Plane]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
+- [[Daybreak Program]] - concept - dossiers/2026-12-23-3.md
+- [[Daybreak Red]] - concept - dossiers/2026-12-22-2.md
+- [[ExploitBench Plus]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
+- [[Feuilleton Déploiement et capacités du modèle GPT-6.2 Cyber d'OpenAI]] - document - feuilletons/f-0103.md
+- [[GPT-6.2 Cyber]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[LangChain]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
+- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - document - veilles/veille-ia-sec-2026-12-22-t4.md
+- [[Veille Sécurité IA 2026-12-23 (T3)]] - document - veilles/veille-ia-sec-2026-12-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,31 +26,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_NSA_1]]
-- 2 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_AI Regulation]]
-- 1 edge to [[_COMMUNITY_AI Security]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Zscaler]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Wikimedia Foundation_1]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04  Autres articles]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_EIM1]]
 
 ## Top bridge nodes
-- [[Ascend]] - degree 11, connects to 6 communities
-- [[AI Infrastructure]] - degree 9, connects to 6 communities
-- [[Veille États-Unis 2026-11-27  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
-- [[Oracle]] - degree 7, connects to 2 communities
-- [[Veille France 2026-12-15  Financement, investissements et marché]] - degree 4, connects to 2 communities
+- [[GPT-6.2 Cyber]] - degree 10, connects to 3 communities
+- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - degree 3, connects to 2 communities
+- [[Daybreak Red]] - degree 2, connects to 1 community

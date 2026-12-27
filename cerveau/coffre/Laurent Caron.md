@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "concept"
-community: "ISO/IEC 42001:2026"
+community: "AI Literacy Framework (2026 Edition)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ISO/IEC_420012026
+  - community/AI_Literacy_Framework_2026_Edition
 ---
 
 # Laurent Caron
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Institut EuropIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ISO/IEC_420012026
+#graphify/concept #graphify/EXTRACTED #community/AI_Literacy_Framework_2026_Edition

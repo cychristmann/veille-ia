@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "Samsung"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Samsung
+  - community/Veille_Chine_2026-12-15
 ---
 
 # Humanoid Robot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Samsung
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

@@ -65,7 +65,7 @@ tags:
 - [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-26 (T2)]] - `references` [EXTRACTED]
-- [[Windows 11 Photos Gallery]] - `calls` [EXTRACTED]
+- [[Windows Photos Gallery]] - `calls` [EXTRACTED]
 - [[Xcode]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]

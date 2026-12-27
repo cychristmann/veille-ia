@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t6.md"
 type: "concept"
-community: "Phai-E1"
+community: "Vector 35"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Phai-E1
+  - community/Vector_35
 ---
 
 # Joyoung
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Phai-E1
+#graphify/concept #graphify/EXTRACTED #community/Vector_35

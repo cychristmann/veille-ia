@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Plaud]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[Plaud Intelligence 3.0]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[AI-Driven Hiring Freeze]] - concept - veilles/veille-ia-us-2026-12-16-t5.md
+- [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 

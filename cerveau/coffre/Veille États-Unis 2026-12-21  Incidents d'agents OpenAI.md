@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t1.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "EIM1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/EIM1
 ---
 
 # Veille États-Unis 2026-12-21 : Incidents d'agents OpenAI
@@ -14,4 +14,4 @@ tags:
 - [[EIM1]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/EIM1

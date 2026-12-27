@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-03 : Applications sectorielles et santé"
+community: "Dossier: Failles de chiffrement révélées par les IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
 ---
 
 # Dossier: Failles de chiffrement révélées par les IA
@@ -14,4 +14,4 @@ tags:
 - [[astuce-aide-informatique.info]] - `cites` [EXTRACTED]
 - [[kingofgeek.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+#graphify/document #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA

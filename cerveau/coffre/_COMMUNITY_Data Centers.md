@@ -36,9 +36,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_DeepMind_2]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_1]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-13]] - degree 20, connects to 3 communities

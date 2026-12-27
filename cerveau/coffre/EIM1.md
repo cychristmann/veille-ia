@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t1.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "EIM1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/EIM1
 ---
 
 # EIM1
@@ -22,4 +22,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Incidents d'agents OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/EIM1

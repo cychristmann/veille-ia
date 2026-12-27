@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t4.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-20 : Gouvernance"
+community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
 ---
 
 # MSU AI Packaging Research
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Gouvernance
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA

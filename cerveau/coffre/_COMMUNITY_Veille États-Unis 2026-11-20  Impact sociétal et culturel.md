@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille États-Unis 2026-11-20 : Impact sociétal et culturel
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
-- [[Agentic Ecommerce Commons]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
-- [[Google Samsung Smart Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
-- [[Huawei Star River AI]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
-- [[Kunlun Wanwei SkyAudio]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
-- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
-- [[McKinsey AI Report]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
-- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
-- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
-- [[Veille Chine 2026-12-10]] - document - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[2026人工智能与产业数字化创新论坛在博鳌举行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[META接近与Crux AI达成数十亿美元芯片租赁协议]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Nvidia servers hit US$3m in China’s grey market as US closes loopholes]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[Veille Chine 2026-12-02  Économie, marché et compétitivité IA]] - document - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[人工智能赋能中小企业全国行]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
+- [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - concept - veilles/veille-ia-cn-2026-12-02-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-10]] - degree 7, connects to 1 community
-- [[AI Glasses]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t2.md"
 type: "concept"
-community: "AI-powered attacks"
+community: "Finlande"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI-powered_attacks
+  - community/Finlande
 ---
 
 # AI-powered attacks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-24  Sécurité et cyberattaques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI-powered_attacks
+#graphify/concept #graphify/EXTRACTED #community/Finlande

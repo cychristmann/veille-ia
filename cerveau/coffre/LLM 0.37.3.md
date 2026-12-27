@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Agensh 1.5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Agensh_15
 ---
 
 # LLM 0.37.3
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SQLite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Agensh_15

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t1.md"
 type: "document"
-community: "Amazon"
+community: "Veille États-Unis 2026-12-04 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_États-Unis_2026-12-04__Autres_articles
 ---
 
 # Veille Chine 2026-11-12 : Organisations intelligentes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Robin Li]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-04__Autres_articles

@@ -33,16 +33,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Claude]]
 - 3 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-25 T1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Trump Administration]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 10, connects to 3 communities
+- [[Hypothèse de Riemann]] - degree 10, connects to 4 communities
 - [[Lean]] - degree 5, connects to 3 communities
 - [[P-256]] - degree 3, connects to 2 communities
 - [[NSA (National Security Agency)]] - degree 6, connects to 1 community

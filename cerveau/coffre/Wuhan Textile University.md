@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
 type: "concept"
-community: "SpaceX and Anthropic listings flip the US stock supply story"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Wuhan Textile University
@@ -14,4 +14,4 @@ tags:
 - [[Hu Xinrong]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

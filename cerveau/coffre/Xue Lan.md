@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t3.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "Veille Chine 2026-12-26 : Sécurité, Risques et Éthique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/Veille_Chine_2026-12-26__Sécurité_Risques_et_Éthique
 ---
 
 # Xue Lan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-15  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Sécurité_Risques_et_Éthique

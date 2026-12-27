@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-26-t3.md"
+source_file: "feuilletons/f-0010.md"
 type: "concept"
 community: "DeepMind"
 tags:

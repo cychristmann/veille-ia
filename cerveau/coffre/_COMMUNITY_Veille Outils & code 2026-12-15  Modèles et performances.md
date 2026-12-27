@@ -1,25 +1,34 @@
 ---
 type: community
-members: 12
+members: 21
 ---
 
 # Veille Outils & code 2026-12-15 : Modèles et performances
 
-**Members:** 12 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[BFM]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[E. Philippe]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Hassan KOHEN]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Ifop]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ipsos]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[L'Alsace]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[La Revue française de Généalogie]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Legal 500]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Libération]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Medadom]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Orange Actualités]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Ouest-France]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Presse Agence]] - concept - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Science et vie]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[TF1 Info]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Veille France 2026-11-25  Santé, médecine et recherche]] - document - veilles/veille-ia-fr-2026-11-25-t2.md
+- [[Veille France 2026-12-04  Recherche, santé et société]] - document - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ici.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ina.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[l-express.ca]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Ant]]
-- 1 edge to [[_COMMUNITY_Claude Code_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-09  Régulation et gouvernance]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities
+- [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 2 communities
+- [[Ouest-France]] - degree 4, connects to 2 communities
+- [[Sud Ouest]] - degree 3, connects to 2 communities
+- [[BFM]] - degree 5, connects to 1 community

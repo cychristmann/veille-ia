@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Veille États-Unis 2026-12-20
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-fr-2026-12-20-t4.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Mathlib]] - concept - feuilletons/f-0036.md
-- [[Riemann Hypothesis]] - code - dossiers/2026-11-21-3.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Freedom Holding Corp.]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Friend (startup)]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Marvel Studios]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - document - veilles/veille-ia-fr-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,21 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Fable 5.2]]
-- 2 edges to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
-- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_DeepMind_2]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20_1]]
+- 1 edge to [[_COMMUNITY_Libertify]]
 
 ## Top bridge nodes
-- [[Levent Alpöge]] - degree 12, connects to 6 communities
-- [[Riemann Hypothesis]] - degree 11, connects to 6 communities
-- [[Lean 4]] - degree 8, connects to 3 communities
-- [[Mathlib]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-26]] - degree 13, connects to 7 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - degree 6, connects to 2 communities
+- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community
+- [[Freedom Holding Corp.]] - degree 2, connects to 1 community

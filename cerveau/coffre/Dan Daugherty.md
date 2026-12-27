@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t4.md"
 type: "concept"
-community: "LLM 0.37.3"
+community: "Dan Daugherty"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LLM_0373
+  - community/Dan_Daugherty
 ---
 
 # Dan Daugherty
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shutterstock]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LLM_0373
+#graphify/concept #graphify/EXTRACTED #community/Dan_Daugherty

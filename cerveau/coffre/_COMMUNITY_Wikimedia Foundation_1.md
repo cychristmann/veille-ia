@@ -23,7 +23,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Ascend_1]]
 
 ## Top bridge nodes
 - [[Wikimedia Foundation]] - degree 3, connects to 2 communities

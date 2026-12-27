@@ -1,29 +1,21 @@
 ---
 type: community
-members: 16
+members: 8
 ---
 
 # China
 
-**Members:** 16 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Adobe]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sony]] - concept - dossiers/2026-12-25-2.md
-- [[Straive]] - concept - veilles/veille-ia-fr-2026-12-25-t4.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
-- [[Veille France 2026-11-09  Autres articles]] - document - veilles/veille-ia-fr-2026-11-09-t5.md
-- [[Veille France 2026-12-25  Applications commerciales et marché]] - document - veilles/veille-ia-fr-2026-12-25-t4.md
+- [[Beal's Conjecture Paper]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Kumo-Labs Tabular Language Prediction]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Nemotron 3.5 Decision]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[Signal House SMS Plugin]] - concept - veilles/veille-ia-dev-2026-12-16-t2.md
+- [[Veille Outils & code 2026-12-15  Modèles et performances]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google_1]]
-- 1 edge to [[_COMMUNITY_NSA_1]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Tencent WorkBuddy]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Cursor_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-09  Autres articles]] - degree 6, connects to 4 communities
-- [[Veille France 2026-12-25  Applications commerciales et marché]] - degree 6, connects to 2 communities
-- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities
-- [[Andrej Karpathy]] - degree 5, connects to 1 community
-- [[Adobe]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-15  Modèles et performances]] - degree 7, connects to 3 communities
+- [[Signal House SMS Plugin]] - degree 3, connects to 2 communities

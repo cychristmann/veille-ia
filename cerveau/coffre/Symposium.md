@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t2.md"
 type: "concept"
-community: "Tuhao Yingyuan"
+community: "Perfect Corp"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tuhao_Yingyuan
+  - community/Perfect_Corp
 ---
 
 # Symposium
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agent Client Protocol (ACP)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan
+#graphify/concept #graphify/EXTRACTED #community/Perfect_Corp

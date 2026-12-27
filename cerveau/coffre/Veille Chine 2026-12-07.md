@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+community: "Veille Outils & code 2026-11-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/Veille_Outils__code_2026-11-15
 ---
 
 # Veille Chine 2026-12-07
@@ -23,4 +23,4 @@ tags:
 - [[VLAI Robotics]] - `references` [EXTRACTED]
 - [[Xiaomi AI Glasses Pro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-15

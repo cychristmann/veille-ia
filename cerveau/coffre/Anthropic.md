@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-28-t5.md"
+source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
 type: "concept"
 community: "Veille Outils & code 2026-11-22"
 tags:
@@ -108,7 +108,9 @@ tags:
 - [[Mercor]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 - [[Model 4]] - `conceptually_related_to` [INFERRED]
+- [[Model 7]] - `references` [EXTRACTED]
 - [[Model 8]] - `references` [EXTRACTED]
+- [[Model Context Protocol]] - `conceptually_related_to` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Mubadala]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
@@ -145,6 +147,7 @@ tags:
 - [[Science (Journal)]] - `references` [EXTRACTED]
 - [[Self-Improving AI]] - `references` [EXTRACTED]
 - [[Skala Technologies]] - `references` [EXTRACTED]
+- [[Snowflake]] - `conceptually_related_to` [EXTRACTED]
 - [[SpaceX]] - `conceptually_related_to` [EXTRACTED]
 - [[SpaceX and Anthropic listings flip the US stock supply story]] - `references` [EXTRACTED]
 - [[Trump Administration]] - `conceptually_related_to` [EXTRACTED]
@@ -229,6 +232,7 @@ tags:
 - [[Veille France 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-25  Applications commerciales et marché]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-26]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-27  Cybersécurité et IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T7]] - `references` [EXTRACTED]

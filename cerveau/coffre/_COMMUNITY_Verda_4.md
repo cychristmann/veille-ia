@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Tencent Cloud AI Gateway]] - concept - veilles/veille-ia-cn-2026-12-26-t1.md
+- [[Veille États-Unis 2026-12-18  Autres articles]] - document - veilles/veille-ia-us-2026-12-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 

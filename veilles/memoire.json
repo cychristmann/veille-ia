@@ -1,13 +1,164 @@
 {
-  "maj": "2026-12-26",
+  "maj": "2026-12-27",
   "feuilletons": [
     {
+      "id": "f-0111",
+      "titre": "Exploitation de failles zero-day PaperCut par l'IA",
+      "resume": "Des serveurs PaperCut NG et MF sont la cible de failles zero-day exploitées par des chaînes d'attaque générées par l'intelligence artificielle, en attendant un correctif.",
+      "statut": "actif",
+      "debut": "2026-12-27",
+      "derniere_activite": "2026-12-27",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-27",
+          "texte": "Des serveurs PaperCut ont été ciblés par des attaques zero-day assistées par l'IA.",
+          "articles": [
+            {
+              "titre": "PaperCut, des zero-days exploités par des chaînes d’attaque générées par l’IA, le correctif attendu le 28 décembre",
+              "source": "IT Social",
+              "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlR5UTRwYk9tZmdTNzNibVd4NVg1U2tPaHVEM0RrMV8ySXI2SmhXWnNMRjRVbHZuMGVGbFp0UUFnWWZ4eWYzLTNYWUdiQWRFQ3ZNanR5TUNMOUMtTFJZS1hWTkt1RlpTdnNrVjB3U3pzQzVaYjd1NmREV0JwczBmWTRxUzEyUlpsSGQta3hBUElQOFJJcXh3MmtKT2R3Zw?oc=5",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0110",
+      "titre": "Orlando Health touché par une cyberattaque liée au framework IA ARTEX",
+      "resume": "L'organisation de santé Orlando Health en Floride a confirmé subir une perturbation et des attaques informatiques impliquant le framework d'automatisation ARTEX, obligeant les équipes à traiter temporairement les tâches sur papier.",
+      "statut": "actif",
+      "debut": "2026-12-27",
+      "derniere_activite": "2026-12-27",
+      "regions": [
+        "cn",
+        "sec",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-27",
+          "texte": "Orlando Health a confirmé une perturbation liée à une cyberattaque impliquant le framework IA ARTEX.",
+          "articles": [
+            {
+              "titre": "Orlando Health confirme une cyberattaque impliquant le framework IA ARTEX",
+              "source": "SC Media",
+              "lien": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Orlando Health en Floride victime d’une attaque via le cadre d’automatisation ARTEX, les tâches sont temporairement traitées sur papier",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/048/038.htm",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Orlando Health confirme une perturbation causée par la cyberattaque ARTEX alimentée par l'IA",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+              "region": "sec",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0109",
+      "titre": "Des hackers nord-coréens volent 400 millions de dollars en cryptomonnaies",
+      "resume": "Des pirates nord-coréens ont dérobé 400 millions de dollars en cryptomonnaies en exploitant des outils d'intelligence artificielle américains, notamment dans le cadre d'un braquage baptisé FaceStealer.",
+      "statut": "actif",
+      "debut": "2026-12-27",
+      "derniere_activite": "2026-12-27",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-27",
+          "texte": "Un rapport révèle que des hackers nord-coréens ont utilisé des outils IA américains pour dérober 400 millions de dollars en cryptomonnaies.",
+          "articles": [
+            {
+              "titre": "Des hackers nord-coréens auraient volé 400 millions de dollars en cryptomonnaies grâce à l'IA américaine",
+              "source": "Anadolu Ajansı",
+              "lien": "https://www.aa.com.tr/fr/monde/des-hackers-nord-coréens-auraient-volé-400-millions-de-dollars-en-cryptomonnaies-grâce-à-lia-américaine/4172020",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des hackers nord‑coréens ont utilisé des outils IA américains dans le braquage crypto de 400 M$ « FaceStealer », selon un rapport",
+              "source": "The Jerusalem Post",
+              "lien": "https://www.jpost.com/international/article-919428",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0108",
+      "titre": "Vague de cyberattaques par IA contre des comptes de paiement chinois",
+      "resume": "Plus de 50 institutions financières et comptes de paiement chinois sont ciblés par des cyberattaques assistées par l'intelligence artificielle, entraînant des vols de plusieurs centaines de milliers de yuans. Les rapports confirment l'utilisation de méthodes automatisées sophistiquées par des hackers.",
+      "statut": "actif",
+      "debut": "2026-12-27",
+      "derniere_activite": "2026-12-27",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-27",
+          "texte": "Plus de 50 institutions financières et entreprises de paiement chinoises ont été visées par des cyberattaques assistées par l'IA.",
+          "articles": [
+            {
+              "titre": "Des comptes de paiement chinois visés par des cyberattaques assistées par IA",
+              "source": "Investing.com France",
+              "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjl1ajhlSkJ4VWlUaEhiLV95QnUtb2xuNTFTNkdDQnVidk5aa1ZONDNiOXJfUWRtdWVKUXFhUUQtcm5fNFI0Qkpjc3FuNFRuZG1FaVJlOTA0UmZPTUtGeHlyMlU5LUR5U1VTZU1fdUI5MlQ3Sm1IVlJTYllRZTMtNHVyOTVPXzB6X1c3eDhZWGwtM1U4MzMwUG9iN25ud2VsTlIwbVlhTl9jN2d4b1l0SWlEMExtTlljMlFZX0xaX3hZZUFUNlE?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Des cyberattaques alimentées par l’IA touchent plus de 50 entreprises de paiement chinoises",
+              "source": "Security Affairs",
+              "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0FTRTVMNW9LYVNWbzdEY2p1UzI0X1BmalpRckVfRkUwWVhFOUZPWnBZaUJmRGhwZXVfVC1lcGMzQmFrODN3UjhpU2pQZ1E0QjRSRHMza1FNX3EwdUhmZ1lCN19EcmhoSmt2VHFxS29FN205Z01tTVd5U0lKVXh2VUExbzFxZzZqQWVTV0hfTkhMZ1lFWmh3bU1KV3Z1Z1BmZmJSaXRMWkF3b3ExMW1V0gG0AUFVX3lxTFA3NHg1VzhwZTRqMVVJVlNnTkU3OEx3a2s1X3o2dWt1V0ZnV3JzUVpKNTByWDNUMG80ZXBGZTllSFRndm8yT2p2WWZVX1IyQzlMQng1TDJZWDlOZVdPd1BFYTlpWUhKVXlzMGFjQWtORk10VkpiUTlvbXJWSEJBTVpVTHU0bDJhWnRyYTBwMmpQR2l0LU16NXdyZDhoREV3RFQtYmZTUW5Kd2NOSV9rQ3RqTHBwcQ?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Première attaque IA en Chine : plus de 50 institutions financières ciblées — rapport de conformité",
+              "source": "21财经",
+              "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGpoam92OWRjOWpHb1ZscGFUc3VHUmpabG01VU10dFotVDRobGx1YkJIQ0h4SmVVTHg1LTB1TTlZaTdRZ1RsWnMzeGpVVmNvZjllM3cyeUxUYlF0a3ZmeDBlcFRXN1o4dGN0V1FHdno1d2ctY2FTQUZFVU03UHdTV0N6dXRNYTdZbEdtRg?oc=5",
+              "region": "cn",
+              "note": 9
+            },
+            {
+              "titre": "Des hackers utilisent l’IA pour attaquer les comptes de règlement des institutions de paiement chinoises, plusieurs entreprises volées de plusieurs centaines de milliers de yuans",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/048/031.htm",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-0107",
-      "titre": "Palo Alto Networks acquiert Terra Security pour 500 millions de dollars",
-      "resume": "Palo Alto Networks finalise son projet de rachat de Terra Security pour une estimation de 500 millions de dollars afin d'intégrer des tests d'attaque pilotés par l'intelligence artificielle à sa plateforme Cortex.",
+      "titre": "Palo Alto Networks acquiert Terra Security",
+      "resume": "Palo Alto Networks finalise l'acquisition de Terra Security afin d'intégrer des tests d'attaque pilotés par l'intelligence artificielle à sa plateforme Cortex, confirmant la stratégie de renforcement de sa sécurité.",
       "statut": "actif",
       "debut": "2026-12-25",
-      "derniere_activite": "2026-12-26",
+      "derniere_activite": "2026-12-27",
       "regions": [
         "sec"
       ],
@@ -56,6 +207,73 @@
               "lien": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
               "region": "sec",
               "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "texte": "Palo Alto Networks rachète Terra Security pour intégrer des tests d'attaque pilotés par l'IA à Cortex.",
+          "articles": [
+            {
+              "titre": "Palo Alto Networks rachète Terra Security pour ajouter des tests d'attaque pilotés par l'IA à Cortex",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+              "region": "sec",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0106",
+      "titre": "Le Japon déploie son modèle d'IA Noetra optimisé",
+      "resume": "Le gouvernement japonais poursuit ses investissements massifs dans son intelligence artificielle robotique nationale, avec un nouveau modèle Noetra de 8 milliards de paramètres adapté aux téléchargements légers.",
+      "statut": "actif",
+      "debut": "2026-12-25",
+      "derniere_activite": "2026-12-27",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-25",
+          "texte": "Le Japon double le financement de son modèle national d'IA robotique à 857,7 milliards de yens.",
+          "articles": [
+            {
+              "titre": "Le Japon propose 857,7 milliards de ¥ pour le développement d'IA robotique, le déploiement restant à venir",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/japan-proposes-857-7-billion-for-robot-ai-development-with-deployment-still-ahead",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Le projet de budget du Japon double le financement du modèle national d'IA robotique à 857,7 milliards de ¥",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/japan-2027-budget-physical-ai-foundation-model-857-billion-yen",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Le Japon investit 857,7 milliards de ¥ dans le modèle d'IA Noetra pour les robots et les usines",
+              "source": "Startup Fortune",
+              "lien": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "texte": "Le Japon déploie un nouveau modèle d'IA national compact de 8 milliards de paramètres.",
+          "articles": [
+            {
+              "titre": "Le nouveau modèle d’IA japonais à 8 milliards de paramètres tient dans un téléchargement de 5,5 Go",
+              "source": "Notebookcheck.fr",
+              "lien": "https://www.notebookcheck.biz/Le-nouveau-modele-d-IA-japonais-a-8-milliards-de-parametres-tient-dans-un-telechargement-de-5-5-Go.1489004.0.html",
+              "region": "fr",
+              "note": 6
             }
           ]
         }
@@ -645,46 +863,6 @@
               "lien": "https://fr.qz.com/trump-sign-bill-restricting-china-ai-chip-access-122526",
               "region": "fr",
               "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0106",
-      "titre": "Le Japon investit massivement dans le modèle d'IA Noetra pour les robots",
-      "resume": "Le gouvernement japonais propose un financement massif de 857,7 milliards de yens pour développer et déployer un modèle d'IA robotique national nommé Noetra destiné aux robots et aux usines.",
-      "statut": "actif",
-      "debut": "2026-12-25",
-      "derniere_activite": "2026-12-25",
-      "regions": [
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-25",
-          "texte": "Le Japon double le financement de son modèle national d'IA robotique à 857,7 milliards de yens.",
-          "articles": [
-            {
-              "titre": "Le Japon propose 857,7 milliards de ¥ pour le développement d'IA robotique, le déploiement restant à venir",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/japan-proposes-857-7-billion-for-robot-ai-development-with-deployment-still-ahead",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Le projet de budget du Japon double le financement du modèle national d'IA robotique à 857,7 milliards de ¥",
-              "source": "CASRAI",
-              "lien": "https://casrai.org/news/japan-2027-budget-physical-ai-foundation-model-857-billion-yen",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Le Japon investit 857,7 milliards de ¥ dans le modèle d'IA Noetra pour les robots et les usines",
-              "source": "Startup Fortune",
-              "lien": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/",
-              "region": "us",
-              "note": 7
             }
           ]
         }
@@ -3279,7 +3457,7 @@
       "id": "f-0083",
       "titre": "Déploiement de drones IA Seneca AX‑1 pour la lutte contre les incendies nocturnes",
       "resume": "Cette initiative, présentée comme un test pilote, vise à exploiter l'IA agentique pour des interventions rapides et sécurisées en conditions de faible visibilité. Le succès du programme pourrait ouvrir la voie à une adoption plus large de la technologie IA dans la gestion des catastrophes.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-12",
       "derniere_activite": "2026-12-12",
       "regions": [
@@ -3305,7 +3483,7 @@
       "id": "f-0071",
       "titre": "Exclusion de la musique générée par IA en Nouvelle-Zélande",
       "resume": "Suite à la décision de YouTube en France, la NZ suit le mouvement en interdisant la monétisation des pistes 100 % IA. Cette mesure relance le débat mondial sur la rémunération des créateurs face aux œuvres produites par l'intelligence artificielle.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-05",
       "derniere_activite": "2026-12-12",
       "regions": [

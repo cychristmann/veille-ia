@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-16-2.md"
 type: "code"
-community: "FBI"
+community: "Veille Chine 2026-12-11 : Accélération et productivité IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
 ---
 
 # Skydive
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 - [[macOS]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FBI
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Moonshot AI"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Moonshot_AI
+  - community/Gemini
 ---
 
 # The Hacker News
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Compromission du Microsoft Agent Framework]] - `cites` [EXTRACTED]
 - [[Suisse]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Moonshot_AI
+#graphify/document #graphify/EXTRACTED #community/Gemini

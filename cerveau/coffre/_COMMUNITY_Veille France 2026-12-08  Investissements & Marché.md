@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Investing.com]] - concept - feuilletons/f-0025.md
+- [[Veille Chine 2026-12-19  Politiques, régulation et standards IA]] - document - veilles/veille-ia-cn-2026-12-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Veille Outils & code 2026-11-12 : Déploiement et infrastructure IA
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
+- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
+- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Bedrock AgentCore]] - code - feuilletons/f-0076.md
+- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
+- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
+- [[SailPoint]] - code - feuilletons/f-0076.md
+- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
+- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,13 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Opus 5.5]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Copilot_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 2 edges to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-11  Accélération et productivité IA]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-25 (T3)]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 3 communities
-- [[Gemini Decisions API]] - degree 3, connects to 1 community
-- [[Trainium]] - degree 2, connects to 1 community
+- [[Bedrock AgentCore]] - degree 18, connects to 7 communities

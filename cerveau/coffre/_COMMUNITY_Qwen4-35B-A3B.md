@@ -26,13 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 - 2 edges to [[_COMMUNITY_Veille France 2026-12-26]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_DeepMind_2]]
 - 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_Discovery Loop]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
 
 ## Top bridge nodes
 - [[Qwen4-35B-A3B]] - degree 8, connects to 4 communities

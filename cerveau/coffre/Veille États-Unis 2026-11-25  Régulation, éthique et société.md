@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t4.md"
 type: "document"
-community: "Marvell"
+community: "CASRAI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Marvell
+  - community/CASRAI
 ---
 
 # Veille États-Unis 2026-11-25 : Régulation, éthique et société
@@ -17,4 +17,4 @@ tags:
 - [[Vorys’ Legal AI Advancements Featured on 60 Minutes]] - `cites` [EXTRACTED]
 - [[When AI Makes a Mistake, Who Is Held Accountable]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Marvell
+#graphify/document #graphify/EXTRACTED #community/CASRAI

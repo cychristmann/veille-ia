@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
 type: "concept"
-community: "Bryanna Marihugh"
+community: "Ming-Chi Kuo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bryanna_Marihugh
+  - community/Ming-Chi_Kuo
 ---
 
 # Linux 7.5
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bryanna Marihugh]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bryanna_Marihugh
+#graphify/concept #graphify/EXTRACTED #community/Ming-Chi_Kuo

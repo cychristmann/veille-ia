@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0039.md"
 type: "document"
-community: "Cisco"
+community: "Veille France 2026-12-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Veille_France_2026-12-26
 ---
 
 # Feuilleton: Microsoft impulsa standards ouverts
@@ -14,4 +14,4 @@ tags:
 - [[Foro3D]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cisco
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-26

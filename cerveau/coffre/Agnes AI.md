@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-26-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-26 : Économie et Médias"
+community: "Veille Outils & code 2026-12-18 (t7)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-26__Économie_et_Médias
+  - community/Veille_Outils__code_2026-12-18_t7
 ---
 
 # Agnes AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-26  Économie et Médias]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Économie_et_Médias
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t7

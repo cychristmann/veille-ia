@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t4.md"
 type: "document"
-community: "Veille France 2026-11-28 : Autres articles"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Autres_articles
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Veille États-Unis 2026-11-26 : Éthique et société
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

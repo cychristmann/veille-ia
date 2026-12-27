@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t7.md"
 type: "document"
-community: "WSJ"
+community: "Amazon Web Services"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/Amazon_Web_Services
 ---
 
 # Veille États-Unis 2026-11-14 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/WSJ
+#graphify/document #graphify/EXTRACTED #community/Amazon_Web_Services

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t3.md"
 type: "document"
-community: "Zscaler"
+community: "DOJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Zscaler
+  - community/DOJ
 ---
 
 # Veille États-Unis 2026-12-10 : Régulation, Droit et Éthique
@@ -16,4 +16,4 @@ tags:
 - [[Gov. Abigail Spanberger]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Zscaler
+#graphify/document #graphify/EXTRACTED #community/DOJ

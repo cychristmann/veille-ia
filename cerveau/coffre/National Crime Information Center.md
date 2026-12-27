@@ -11,7 +11,7 @@ tags:
 # National Crime Information Center
 
 ## Connections
-- [[Artex (IA Tool)]] - `conceptually_related_to` [EXTRACTED]
+- [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/FBI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique"
+community: "Dell"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+  - community/Dell
 ---
 
 # DoorDash MCP Search Gateway
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-01  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+#graphify/concept #graphify/EXTRACTED #community/Dell

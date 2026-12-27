@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24 : Autres articles"
+community: "Gemma 4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24__Autres_articles
+  - community/Gemma_4
 ---
 
 # Sequoia Capital
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Decart]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Gemma_4

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-19-t2.md"
-type: "concept"
-community: "Veille Chine 2026-11-19 : Régulation & Gouvernance IA"
+source_file: "veilles/veille-ia-cn-2026-11-17-t5.md"
+type: "code"
+community: "Datasette Agent"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
+  - community/Datasette_Agent
 ---
 
 # TCL
@@ -14,4 +14,4 @@ tags:
 - [[Li Dongsheng]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-19__Régulation__Gouvernance_IA
+#graphify/code #graphify/EXTRACTED #community/Datasette_Agent

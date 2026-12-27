@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-26-t3.md"
+source_file: "veilles/veille-ia-dev-2026-12-25-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06"
+community: "Veille Outils & code 2026-12-25 (T3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/Veille_Outils__code_2026-12-25_T3
 ---
 
 # BigQuery Graph
@@ -14,4 +14,4 @@ tags:
 - [[Gemini]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-12-25 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-25_T3

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t1.md"
 type: "concept"
-community: "FBI"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # Yuanli Xingxing (元力星星)
@@ -15,4 +15,4 @@ tags:
 - [[Shanghai Renyimen Technology (任意门)]] - `references` [EXTRACTED]
 - [[Shanghai Yuanxi Star Frequency Communication Technology (元汐)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

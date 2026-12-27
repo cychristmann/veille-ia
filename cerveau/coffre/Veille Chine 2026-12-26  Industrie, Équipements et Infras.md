@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-26-t2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-25 : Régulation, éthique et société"
+community: "Veille France 2026-11-27 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+  - community/Veille_France_2026-11-27__Autres_articles
 ---
 
 # Veille Chine 2026-12-26 : Industrie, Équipements et Infras
@@ -17,4 +17,4 @@ tags:
 - [[RayNeo AI Glasses Market]] - `references` [EXTRACTED]
 - [[Suzhou AI Economic Impact]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-27__Autres_articles

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Veille France 2026-12-08 : Investissements & Marché"
+community: "DeepSeek V4.1 Pro"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-08__Investissements__Marché
+  - community/DeepSeek_V41_Pro
 ---
 
 # Investing.com
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek_V41_Pro

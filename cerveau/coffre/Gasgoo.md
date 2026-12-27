@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-21"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-21
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # Gasgoo
@@ -15,4 +15,4 @@ tags:
 - [[Toyota]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-21
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Dossier : IA et découvertes scientifiques
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI agent loop detection threshold]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[AI Toys]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[Common Sense Media]] - code - veilles/veille-ia-us-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

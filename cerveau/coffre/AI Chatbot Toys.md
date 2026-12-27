@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0045.md"
 type: "concept"
-community: "User Access Reviews"
+community: "SageMaker AI Optimizer"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/User_Access_Reviews
+  - community/SageMaker_AI_Optimizer
 ---
 
 # AI Chatbot Toys
 
-#graphify/concept #graphify/EXTRACTED #community/User_Access_Reviews
+#graphify/concept #graphify/EXTRACTED #community/SageMaker_AI_Optimizer

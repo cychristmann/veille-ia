@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-07-t6.md"
 type: "document"
-community: "Workiva"
+community: "Veille France 2026-11-28 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workiva
+  - community/Veille_France_2026-11-28__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-07 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Workiva
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles

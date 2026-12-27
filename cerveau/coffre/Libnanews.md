@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Agentic Commerce Measurement"
+community: "AI Literacy Framework (2026 Edition)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agentic_Commerce_Measurement
+  - community/AI_Literacy_Framework_2026_Edition
 ---
 
 # Libnanews
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Finlande]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Agentic_Commerce_Measurement
+#graphify/document #graphify/EXTRACTED #community/AI_Literacy_Framework_2026_Edition

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Impact on Employment and Productivity]] - concept - veilles/veille-ia-cn-2026-12-26-t6.md
-- [[Veille Chine 2026-12-26  Travail et Efficacité]] - document - veilles/veille-ia-cn-2026-12-26-t6.md
+- [[Deletion Tuning]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
+- [[New York University]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t4.md"
 type: "document"
-community: "Directive UE sur les images d'abus sexuels générées par IA"
+community: "Veille Outils & code 2026-11-14 : Bibliothèques, outils et releases open‑source"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
+  - community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource
 ---
 
 # Veille Outils & code 2026-11-14 : Bibliothèques, outils et releases open‑source
@@ -14,4 +14,4 @@ tags:
 - [[XYBench]] - `references` [EXTRACTED]
 - [[agent-desktop]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-14__Bibliothèques_outils_et_releases_opensource

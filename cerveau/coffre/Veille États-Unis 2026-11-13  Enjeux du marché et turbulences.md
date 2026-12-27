@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-13-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

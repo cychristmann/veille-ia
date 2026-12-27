@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille Outils & code 2026-12-04
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Air Traffic Control System]] - concept - feuilletons/f-0098.md
-- [[Bryan Bedford]] - concept - dossiers/2026-12-19-1.md
-- [[Chicago O'Hare Airport]] - concept - dossiers/2026-12-19-1.md
-- [[FAA]] - concept - feuilletons/f-0098.md
-- [[Feuilleton 0098 FAA AI Integration]] - document - feuilletons/f-0098.md
-- [[Flow Management Data and Services (FMDS)]] - concept - dossiers/2026-12-20-1.md
-- [[Jennifer Homendy]] - concept - dossiers/2026-12-20-1.md
-- [[Michael Rejent]] - concept - dossiers/2026-12-19-1.md
-- [[NTSB (National Transportation Safety Board)]] - concept - dossiers/2026-12-20-1.md
-- [[Office of Special Counsel]] - concept - dossiers/2026-12-19-1.md
-- [[SMART AI System]] - concept - dossiers/2026-12-19-1.md
-- [[SMART Program]] - concept - dossiers/2026-12-20-1.md
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - document - veilles/veille-ia-us-2026-11-14-t1.md
+- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +25,3 @@ members: 13
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-04
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Regulation]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
-- 1 edge to [[_COMMUNITY_AMD_1]]
-
-## Top bridge nodes
-- [[FAA]] - degree 9, connects to 2 communities
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - degree 3, connects to 1 community

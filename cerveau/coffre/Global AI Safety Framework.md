@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0043.md"
 type: "concept"
-community: "António Guterres"
+community: "Veille Outils & code 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/António_Guterres
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # Global AI Safety Framework
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[António Guterres]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/António_Guterres
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

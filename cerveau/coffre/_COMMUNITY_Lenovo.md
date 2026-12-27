@@ -1,24 +1,19 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # Lenovo
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Dreamteam]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Harbour BioMed]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Lenovo]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
-- [[Memorial Sloan Kettering]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Noetik]] - concept - veilles/veille-ia-us-2026-11-19-t1.md
-- [[PANSTONE GPC]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - document - veilles/veille-ia-cn-2026-11-19-t2.md
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - document - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - document - veilles/veille-ia-us-2026-11-19-t1.md
-- [[Vyoma.AI]] - concept - veilles/veille-ia-cn-2026-11-25-t3.md
-- [[Xiamen University]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[AI Pollution]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Google AI Overviews]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Nvidia Chips]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Stellar Blade AI Controversy]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - document - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[WeChat Short Drama Rules]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-24]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - degree 4, connects to 3 communities
-- [[Lenovo]] - degree 6, connects to 2 communities
-- [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - degree 6, connects to 2 communities
-- [[Veille Chine 2026-11-25  Infrastructure, Matériel et Télécoms]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - degree 6, connects to 1 community

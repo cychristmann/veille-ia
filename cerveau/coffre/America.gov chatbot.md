@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t5.md"
 type: "concept"
-community: "Veille France 2026-12-23"
+community: "Veille Outils & code 2026-12-05"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-23
+  - community/Veille_Outils__code_2026-12-05
 ---
 
 # America.gov chatbot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-23
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05

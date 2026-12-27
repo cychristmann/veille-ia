@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t5.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Iowa’s prison system is using AI to try to reduce recidivism
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-14]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

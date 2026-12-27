@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t6.md"
 type: "code"
-community: "FAA"
+community: "Trump Administration"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FAA
+  - community/Trump_Administration
 ---
 
 # KPMG
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FAA
+#graphify/code #graphify/EXTRACTED #community/Trump_Administration

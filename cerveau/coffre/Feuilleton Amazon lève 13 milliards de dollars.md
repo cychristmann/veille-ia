@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0059.md"
 type: "document"
-community: "Feuilleton: Amazon lève 13 milliards de dollars"
+community: "Veille Chine 2026-11-20 : Éducation & Médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+  - community/Veille_Chine_2026-11-20__Éducation__Médias
 ---
 
 # Feuilleton: Amazon lève 13 milliards de dollars
@@ -15,4 +15,4 @@ tags:
 - [[Barron's]] - `cites` [EXTRACTED]
 - [[GeekWire]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Éducation__Médias

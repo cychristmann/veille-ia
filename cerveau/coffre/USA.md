@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-28-3.md"
+source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "FBI"
+community: "Chine"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/FBI
+  - community/Chine
 ---
 
 # USA
@@ -19,4 +19,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[Superpower Daily]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/FBI
+#graphify/concept #graphify/INFERRED #community/Chine

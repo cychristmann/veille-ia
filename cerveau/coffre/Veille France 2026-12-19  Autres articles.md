@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "document"
-community: "Veille France 2026-11-28 : Autres articles"
+community: "WSJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-28__Autres_articles
+  - community/WSJ
 ---
 
 # Veille France 2026-12-19 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/WSJ

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-1.md"
 type: "document"
-community: "NSA"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/DeepMind
 ---
 
 # Dossier: Pression de la NSA pour la cryptographie post-quantique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NSA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/DeepMind

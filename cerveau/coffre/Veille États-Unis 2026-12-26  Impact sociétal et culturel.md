@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t4.md"
 type: "document"
-community: "Federal Reserve"
+community: "Veille France 2026-11-22 : Marchés et finance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Veille_France_2026-11-22__Marchés_et_finance
 ---
 
 # Veille États-Unis 2026-12-26 : Impact sociétal et culturel
@@ -28,4 +28,4 @@ tags:
 - [[The Guardian Pope Leo AI risks]] - `cites` [EXTRACTED]
 - [[The Harvard Crimson Literature in age of AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance

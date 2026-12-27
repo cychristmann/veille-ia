@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t3.md"
 type: "concept"
-community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
+community: "Veille Chine 2026-11-21 : Applications sectorielles de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+  - community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA
 ---
 
 # 华为OSTA星芒 O1 Pro
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Applications_sectorielles_de_lIA

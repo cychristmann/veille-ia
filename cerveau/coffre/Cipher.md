@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t1.md"
 type: "concept"
-community: "Saviynt"
+community: "Veille États-Unis 2026-12-21 : Investissement et adoption de l'IA en entreprise"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Saviynt
+  - community/Veille_États-Unis_2026-12-21__Investissement_et_adoption_de_lIA_en_entreprise
 ---
 
 # Cipher
@@ -14,4 +14,4 @@ tags:
 - [[IREN]] - `conceptually_related_to` [INFERRED]
 - [[TeraWulf]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Saviynt
+#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-12-21__Investissement_et_adoption_de_lIA_en_entreprise

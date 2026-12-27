@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "Dossier : Désactivation à distance des puces IA"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Désactivation_à_distance_des_puces_IA
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # Dossier: Escalade des cyberattaques assistées par IA
@@ -19,4 +19,4 @@ tags:
 - [[Trump Federal Cybersecurity Memorandum]] - `references` [EXTRACTED]
 - [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Désactivation_à_distance_des_puces_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4

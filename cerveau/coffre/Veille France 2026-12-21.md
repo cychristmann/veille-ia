@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t6.md"
 type: "document"
-community: "FAA"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FAA
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Veille France 2026-12-21
@@ -24,4 +24,4 @@ tags:
 - [[Veolia]] - `references` [EXTRACTED]
 - [[Web3]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FAA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-2.md"
 type: "concept"
-community: "NSA"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA
+  - community/DeepMind
 ---
 
 # CIRG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-27",
+ "analyses": [
+  {
+   "signal": "montée",
+   "titre": "Vercel accélère le déploiement d'AI Gateway avec Auto Routing et nouveaux modèles",
+   "constat": "Le 27 decembre 2026, Vercel a lancé la version bêta publique d'AI Gateway Auto Routing, proposant quatre niveaux de difficulté sans surcharge de routage (AI Weekly). Le même jour, Vercel a publié un communiqué confirmant la disponibilité de l'Auto Routing sur AI Gateway (Vercel). La veille du 27 decembre, Vercel a également annoncé la mise à disposition du modèle Kimi K3.2 Flash sur AI Gateway (Vercel).",
+   "pourquoi": "Ces annonces montrent un renforcement rapide des fonctionnalités d'AI Gateway, facilitant l'intégration et la gestion des modèles IA pour les développeurs. L'absence de surcharge de routage et la variété de niveaux de difficulté pourraient stimuler l'adoption et la compétitivité de la plateforme.",
+   "a_surveiller": "L'évolution du nombre d'utilisateurs et les retours sur la version bêta d'Auto Routing dans les prochains jours.",
+   "entites": [
+    "AI Gateway"
+   ],
+   "sources": [
+    {
+     "titre": "Vercel opens AI Gateway Auto Routing public beta with four tiers",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOV9mWGhHUGxLU0lRSHRrdXZVQmwxSUNlWW9Bc1I2SXpDTUJaQlhTajVFbDFjWEN1VWJIejRLdmhKSVczQWdUNUZQWDhveXpDVUdWcTh5ZVJnLWFCeGt3S1Q3MzNVV212MjNjaVlHaW1iT3ZLaHQwXzV0NlFyaTNzOERiYmZUTGxVYWZzWVJNOTdyQXBTRUE?oc=5",
+     "source": "AI Weekly"
+    },
+    {
+     "titre": "Vercel Opens AI Gateway Auto Routing Public Beta With Four-Tier Difficulty Model and No Routing Surcharge",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb08xVm8yS3Q0dkhZdXRGMkJzb09JZnFURWF0TWlLeHM4WnhoMDJDZU5ZZlFfWmZrb3k1SktGcjM4V0xESHZjVEFHSkVMVXVKMHdaMWxmNWZNeWlIZ1FaVWFPeTZzRWZZVXZBa3hwLUFTOWlmenJ0SzFBUTk1VjBvSk1rRjRLUXd1Y2x0VGM5NlU4a0J6VXNEWThKd2dRWWhlMXZj?oc=5",
+     "source": "AI Weekly"
+    },
+    {
+     "titre": "Auto Routing is now available on AI Gateway",
+     "lien": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+     "source": "Vercel"
+    },
+    {
+     "titre": "Kimi K3.2 Flash now available on AI Gateway",
+     "lien": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+     "source": "Vercel"
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Snowflake et Anthropic annoncent une première collaboration en IA agentique",
+   "constat": "Le 27 décembre 2026, la presse Agence a publié un article intitulé « Snowflake et Anthropic s'allient pour l'IA agentique » (Presse Agence). C’est la première fois que les deux entreprises, suivies séparément jusqu'ici, sont mentionnées conjointement dans un même signal.",
+   "pourquoi": "Cette alliance signale une convergence entre une plateforme de données cloud (Snowflake) et un leader du modèle de langage (Anthropic), ce qui pourrait accélérer le déploiement d’applications d’IA agentique à grande échelle. Elle montre aussi l’intérêt croissant des acteurs du cloud à intégrer des capacités avancées d’IA générative.",
+   "a_surveiller": "Surveiller les annonces de projets pilotes ou de produits conjoints entre Snowflake et Anthropic dans les semaines à venir.",
+   "entites": [
+    "Snowflake",
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "titre": "Snowflake et Anthropic s'allient pour l'IA agentique",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaC0ySjJmRnpUUGloRFYyZjBvVU1xTW1TellOU3BpNWQxMWcxaGd2ckxyaWNRMjQtQW9yWVZWZFJUNjZRTDRBMl84RWM3c3UyVTNvZXpJMk5VcXN5VjRHekkxa0VWdHBBX2xUMU9vaURIbWN0Uzk0cmw2QjUwUVEyR2xKN2x0bV9peHhtZFZFVzVnVFVXbHd2ZzJXaXhFMGhyb3Q4ZG1Dc1VMMDlCOVFxMGhUMDhuX0U2?oc=5",
+     "source": "Presse Agence"
+    }
+   ]
+  },
+  {
+   "signal": "lien nouveau",
+   "titre": "Rapid7 intègre la technologie d'IA de Nvidia à Metasploit",
+   "constat": "Le 27 décembre 2026, SMBtech rapporte que Rapid7 a ajouté les capacités de test de sécurité basées sur l'IA de Nvidia à sa plateforme Metasploit. C’est la première fois que les deux entreprises sont mentionnées conjointement dans un même article.",
+   "pourquoi": "Cette intégration montre un rapprochement entre les solutions de cybersécurité et les technologies d'IA de Nvidia, ce qui pourrait renforcer l'efficacité des tests de vulnérabilité. Elle signale également un potentiel élargissement des offres de Rapid7 grâce à l'IA de Nvidia.",
+   "a_surveiller": "Surveiller les prochains communiqués de presse ou articles détaillant les fonctionnalités concrètes de l'intégration Nvidia‑AI dans Metasploit et les éventuelles collaborations supplémentaires entre Rapid7 et Nvidia.",
+   "entites": [
+    "Rapid7",
+    "NVIDIA"
+   ],
+   "sources": [
+    {
+     "titre": "Rapid7 Adds Nvidia AI Security Testing To Metasploit",
+     "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblBUQjBLem80c1JqN3dmOVFDWlRkSkt6bk15allja0k3UnVRaXc2ZUhLd0JSR1hwdXJPdzYzWGw0TXJ6MGMtWmFYc2hieXQyZXpxS2tGcTVvMEhHRnlvbUg4dWJtNmhyWlRMaXlIUWlLY0hYdTlpYTNfTVRhTDVqX1hoUQ?oc=5",
+     "source": "SMBtech"
+    }
+   ]
+  },
+  {
+   "signal": "écart régional",
+   "titre": "Google intensifie ses initiatives IA en France et aux États‑Unis, aucune trace en Chine",
+   "constat": "Deux articles aux États‑Unis ont été publiés : un sur le projet d’IA pour les feux de circulation visant à réduire la congestion (ABC7 Los Angeles, 27 déc.) et un autre sur les investissements massifs dans les puces alors que les revenus de recherche sont sous pression (Bloomberg, 25 déc.). En France, trois notes ont circulé : un article de Futura sur la suppression d’un billet de blog révélant des réserves de Google Cloud concernant son IA (27 déc.), et deux rapports (NeoTeo et Brief IA) annonçant la remise à zéro du quota Gemini dans Antigravity pour Noël, avec une indisponibilité temporaire de l’application mobile dans l’EEE, le Royaume‑Uni et la Suisse (25 déc.). Aucun extrait ne mentionne Google en Chine durant la même période.",
+   "pourquoi": "Ces publications montrent que Google met en avant des projets IA et des ajustements opérationnels en France et aux États‑Unis, ce qui peut influencer la perception du marché et les réglementations locales. L’absence de mentions en Chine pourrait indiquer une moindre visibilité médiatique ou une focalisation différente de l’entreprise dans cette région.",
+   "a_surveiller": "Surveiller les prochains jours pour d’éventuelles annonces ou couvertures médiatiques de Google en Chine, ainsi que les évolutions du quota Gemini et du projet de feux de circulation aux États‑Unis.",
+   "entites": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "titre": "Google's AI traffic light project aims to save drivers time and gas",
+     "lien": "https://abc7.com/videoClip/20198541/",
+     "source": "ABC7 Los Angeles"
+    },
+    {
+     "titre": "Google Bets Big on Chips With Search Revenue Under Pressure",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREtjZWZVQmliNVRSbTRBaWlLUHFtYWhqRnZJQWlZUW9OLVBDNTRhdjdMUzllZXJvOFF3MUY0VnpLWUhNNURWa1R0bGpNQTdBWlVFbE05Z1BVNnl5Z1NRSENGaGhyX2xOaUlESGp0ZFZsQmFUVmgwRlRFM3FtS0JTRldKSDZDODVsNU9yVDZvM1AtSW1PRWM5NmtrSEpBRmN6UVZ0azZCaENSV2oxLVZwajVB?oc=5",
+     "source": "Bloomberg.com"
+    },
+    {
+     "titre": "Google dans la tourmente : un article supprimé révèle ce que l'entreprise refusait d’admettre sur son IA",
+     "lien": "https://www.msn.com/fr-fr/technologie/logiciel/google-dans-la-tourmente-un-article-supprim%C3%A9-r%C3%A9v%C3%A8le-ce-que-l-entreprise-refusait-d-admettre-sur-son-ia/ar-AA2knmaf",
+     "source": "Futura, le média qui explore le monde"
+    },
+    {
+     "titre": "Google habría restablecido la cuota Gemini de Antigravity por Navidad",
+     "lien": "https://www.neoteo.com/es/google-habria-restablecido-la-cuota-gemini-de-antigravity-por-navidad",
+     "source": "NeoTeo"
+    },
+    {
+     "titre": "Google remet à zéro le quota Gemini dans Antigravity pour Noël",
+     "lien": "https://www.briefia.fr/article/google-remet-a-zero-le-quota-gemini-dans-antigravity-pour-noel",
+     "source": "Brief IA"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

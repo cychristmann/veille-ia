@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # CASRAI
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AP News]] - document - feuilletons/f-0030.md
-- [[Département du travail américain]] - code - feuilletons/f-0030.md
-- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Los Angeles Times]] - document - feuilletons/f-0030.md
-- [[Quartz en Français]] - concept - feuilletons/f-0058.md
-- [[Stateline]] - document - feuilletons/f-0030.md
+- [[CASRAI]] - concept - feuilletons/f-0065.md
+- [[Cellular AI Models]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[China Securities Regulatory Commission]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
+- [[EDPB]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[San Joaquin County]] - concept - veilles/veille-ia-us-2026-11-18-t3.md
+- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - document - veilles/veille-ia-us-2026-11-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +23,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-26  Économie et Médias]]
+- 1 edge to [[_COMMUNITY_Formal Verification]]
+- 1 edge to [[_COMMUNITY_Cognition]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Autres articles]]
 
 ## Top bridge nodes
-- [[Quartz en Français]] - degree 5, connects to 3 communities
+- [[CASRAI]] - degree 8, connects to 5 communities
+- [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - degree 5, connects to 2 communities

@@ -1,29 +1,41 @@
 ---
 type: community
-members: 16
+members: 28
 ---
 
 # Veille Outils & code 2026-12-11
 
-**Members:** 16 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Gemini Transcribe]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
-- [[Gemini Transcribe Live 1]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Jabra Evolve3]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
-- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Policy Compass]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
-- [[TestMu AI Venus]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
-- [[Veille Outils & code 2026-12-11  Outils vocaux et multimodaux]] - document - veilles/veille-ia-dev-2026-12-11-t5.md
-- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
-- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - document - veilles/veille-ia-us-2026-12-11-t3.md
-- [[ZAYA1.5-8B-Diffusion]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
+- [[AEX360]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
+- [[AI4.5 Chip]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Apple at Work Event]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[Cloudsmith]] - concept - veilles/veille-ia-cn-2026-12-27-t1.md
+- [[Feuilleton 0049]] - document - feuilletons/f-0049.md
+- [[Hongxin Electronics]] - concept - veilles/veille-ia-cn-2026-12-27-t1.md
+- [[Physical AI]] - concept - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Tencent Cloud]] - concept - veilles/veille-ia-cn-2026-12-27-t1.md
+- [[Tesla]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
+- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Turing Architecture]] - concept - feuilletons/f-0049.md
+- [[VLA]] - concept - feuilletons/f-0049.md
+- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Veille Chine 2026-11-27  IA industrielle et automobile]] - document - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[Veille Chine 2026-12-27 Gouvernance et agents IA]] - document - veilles/veille-ia-cn-2026-12-27-t1.md
+- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[Xpeng]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[Zhejiang Lab]] - concept - veilles/veille-ia-cn-2026-12-27-t1.md
+- [[三顿半 (Saturnbird Coffee)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[何小鹏]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[哈啰 (Hello Bike)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[汪氏皮影 (Wang's Shadow Puppetry)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[泽景股份]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
+- [[移远通信 (Quectel)]] - code - veilles/veille-ia-cn-2026-11-27-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
+- 1 edge to [[_COMMUNITY_FBI]]
 
 ## Top bridge nodes
-- [[Grok Bot]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - degree 7, connects to 1 community
-- [[KAIST]] - degree 2, connects to 1 community
-- [[ZAYA1.5-8B-Diffusion]] - degree 2, connects to 1 community
-- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community
+- [[Tesla]] - degree 4, connects to 2 communities
+- [[Apple at Work Event]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-12-27 Gouvernance et agents IA]] - degree 4, connects to 1 community

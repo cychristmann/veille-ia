@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Chine 2026-12-24 : Régulation et éthique
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
+- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 

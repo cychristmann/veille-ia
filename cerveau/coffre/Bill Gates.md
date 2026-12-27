@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AI-assisted Cybersecurity Threats]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
+- [[Donald Trump]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-06  Sécurité et chiffrement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-10]] - `references` [EXTRACTED]

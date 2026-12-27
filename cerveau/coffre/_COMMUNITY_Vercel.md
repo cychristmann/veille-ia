@@ -31,11 +31,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
-- 2 edges to [[_COMMUNITY_Mistral]]
+- 2 edges to [[_COMMUNITY_Fable 5.2]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Epic Games]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-21  Applications industrielles & produits_1]]
 
 ## Top bridge nodes
 - [[OVHcloud]] - degree 10, connects to 4 communities

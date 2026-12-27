@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
 type: "document"
-community: "Mistral"
+community: "Fable 5.2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral
+  - community/Fable_52
 ---
 
 # Veille France 2026-12-07
@@ -22,4 +22,4 @@ tags:
 - [[Taylor Finley]] - `references` [EXTRACTED]
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral
+#graphify/document #graphify/EXTRACTED #community/Fable_52

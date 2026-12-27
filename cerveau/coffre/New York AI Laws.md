@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-12 : Autres articles"
+community: "Veille France 2026-11-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Autres_articles
+  - community/Veille_France_2026-11-10
 ---
 
 # New York AI Laws
@@ -15,4 +15,4 @@ tags:
 - [[Digital Content Provenance Act (S6954BA6540E)]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-22  Régulation, fiscalité et gouvernance publique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10

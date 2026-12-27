@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "concept"
-community: "ChatGPT"
+community: "Synapse Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Synapse_Medicine
 ---
 
 # Autorités chinoises
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  IA  risque systémique pour la stabilité financière]] - `references` [EXTRACTED]
 - [[Risque systémique de l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/Synapse_Medicine

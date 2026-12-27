@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-17-t3.md"
 type: "concept"
-community: "36Kr"
+community: "Cheops Technology"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/36Kr
+  - community/Cheops_Technology
 ---
 
 # AI Swarms
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[VMware vCenter]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/36Kr
+#graphify/concept #graphify/EXTRACTED #community/Cheops_Technology

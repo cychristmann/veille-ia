@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t4.md"
 type: "concept"
-community: "Veille France 2026-12-17"
+community: "Clark Gable"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17
+  - community/Clark_Gable
 ---
 
 # Clark Gable
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-17
+#graphify/concept #graphify/EXTRACTED #community/Clark_Gable

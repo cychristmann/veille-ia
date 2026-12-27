@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t6.md"
 type: "document"
-community: "Sam Altman"
+community: "Veille Sécurité IA 2026-12-20 : Vulnérabilités"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
 ---
 
 # Veille États-Unis 2026-11-27 : Autres articles
@@ -28,4 +28,4 @@ tags:
 - [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - `references` [EXTRACTED]
 - [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités

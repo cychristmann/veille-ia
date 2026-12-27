@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t6.md"
 type: "document"
-community: "Crunchbase"
+community: "Enterprise RAG Systems"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Crunchbase
+  - community/Enterprise_RAG_Systems
 ---
 
 # Veille Chine 2026-12-14 : Éducation, compétitions et communauté
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Beijing AI Agent Conference]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Crunchbase
+#graphify/document #graphify/EXTRACTED #community/Enterprise_RAG_Systems

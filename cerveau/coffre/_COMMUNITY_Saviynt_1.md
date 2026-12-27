@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Cipher]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
-- [[IREN]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
-- [[TeraWulf]] - concept - veilles/veille-ia-us-2026-11-20-t1.md
+- [[London Stock Exchange Group]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Octus]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Reflexivity]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 

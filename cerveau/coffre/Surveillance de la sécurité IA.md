@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0102.md"
 type: "concept"
-community: "Alpamayo 2 Edge"
+community: "Employé OpenAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/Employé_OpenAI
 ---
 
 # Surveillance de la sécurité IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Employé OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/concept #graphify/EXTRACTED #community/Employé_OpenAI

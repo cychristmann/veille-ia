@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cliff Booth]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[Advanced Micro-Fabrication Equipment]] - concept - dossiers/2026-12-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

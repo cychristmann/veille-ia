@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
 type: "document"
-community: "Veille IA US 2026-12-03 T2"
+community: "Veille États-Unis 2026-12-05 : Sécurité et menaces liées à l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T2
+  - community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA
 ---
 
 # Veille France 2026-11-18
 
-#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05__Sécurité_et_menaces_liées_à_lIA
